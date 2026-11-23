@@ -1,0 +1,62 @@
+export const SKILLS = ['meaning','context','spelling','listening'];
+export const SKILL_LABELS={meaning:'认义',context:'语境',spelling:'拼写',listening:'听辨'};
+const DAY=86400000;
+export function normalize(text){return String(text??'').normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');}
+export function parseWords(text){const words={};for(const [index,line] of text.split(/\r?\n/).entries()){if(!line.trim()||line.startsWith('#'))continue;const p=line.split('|');if(p.length!==7)throw new Error('词条字段错误，行 '+(index+1));const [word,meaning,a,ta,b,tb,ds]=p;words[word]={id:word,word,meaning,senseId:word+':1',contexts:[{cloze:a,translation:ta},{cloze:b,translation:tb}],distractors:ds.split(',')};}return words;}
+export function validateCatalog(c){const errors=[];for(const b of c.books){if(!b.id||!b.name)errors.push('词书缺少名称或ID');const seen=new Set();for(const u of b.units){if(u.words.length!==20)errors.push(b.id+'/'+u.id+'需20个目标词义');for(const id of u.words){if(seen.has(id))errors.push('词书重复词条 '+id);seen.add(id);if(!c.words[id])errors.push('缺少词条 '+id);}}}for(const w of Object.values(c.words)){if(w.contexts.length<2)errors.push(w.id+'缺少复习语境');for(const ctx of w.contexts)if((ctx.cloze.match(/____/g)||[]).length!==1||!ctx.translation)errors.push(w.id+'例句结构错误');if(w.distractors.length!==3||new Set(w.distractors).size!==3||w.distractors.includes(w.word))errors.push(w.id+'选项结构错误');}return errors;}
+export function hash(s){let n=2166136261;for(const c of s)n=Math.imul(n^c.charCodeAt(0),16777619);return n>>>0;}
+export function shuffled(list,seed){return [...list].map((v,i)=>({v,n:hash(seed+':'+i+':'+String(v.id??v))})).sort((a,b)=>a.n-b.n).map(x=>x.v);}
+export function lessonsFor(book){return book.units.flatMap((u,ui)=>Array.from({length:6},(_,li)=>({id:book.id+'.'+u.id+'.'+li,bookId:book.id,unitIndex:ui,unitName:u.name,index:li,kind:li<4?'new':li===4?'unit-review':'checkpoint',title:li<4?['新词初识','词义与搭配','理解与回忆','词汇应用'][li]:li===4?'混合巩固':'阶段检测',words:li<4?u.words.slice(li*5,li*5+5):u.words,minutes:li<4?4:5})));}
+export function question(c,wordId,skill,variant=0,seed=''){const w=c.words[wordId];if(!w||!SKILLS.includes(skill))throw new Error('未知题目');const ctx=w.contexts[variant%w.contexts.length];return {id:wordId+'|'+skill+'|'+(variant%2),wordId,skill,variant:variant%2,word:w.word,meaning:w.meaning,cloze:ctx.cloze,translation:ctx.translation,answer:w.word,options:shuffled([w.word,...w.distractors],seed+wordId+skill)};}
+export function questionById(c,id,seed=''){const [word,skill,v]=String(id).split('|');if(!c.words[word]||!SKILLS.includes(skill)||!['0','1'].includes(v))return null;return question(c,word,skill,Number(v),seed);}
+export function makeQueue(c,{kind='lesson',bookId,lessonId,unitIndex=0,wordIds,seed='run',variant=0}){const b=c.books.find(b=>b.id===bookId);if(!b)throw new Error('未知词书');if(kind==='placement'){const ids=shuffled(b.units.flatMap(u=>u.words),seed).slice(0,12);return ids.map((id,i)=>question(c,id,i%3===0?'spelling':i%3===1?'meaning':'context',0,seed+i));}if(kind==='challenge'){return shuffled(b.units[Math.max(0,unitIndex-1)].words,seed).slice(0,10).map((id,i)=>question(c,id,i%2?'context':'spelling',1,seed+i));}if(kind==='review'){const ids=shuffled(wordIds||[],seed).slice(0,5);return ids.flatMap((id,i)=>[question(c,id,'context',1,seed+i),question(c,id,i%2?'spelling':'meaning',1,seed+i+'b')]);}const l=lessonsFor(b).find(l=>l.id===lessonId);if(!l)throw new Error('未知课程');if(l.kind==='new')return l.words.flatMap((id,i)=>[question(c,id,'meaning',0,seed+i),question(c,id,['context','spelling','listening','context','spelling'][i],variant,seed+i+'b')]);return shuffled(l.words,seed).slice(0,10).map((id,i)=>question(c,id,SKILLS[i%4],1,seed+i));}
+export function grade(q,answer){return normalize(answer)===normalize(q.answer);}
+export function mergeEvents(...sets){const map=new Map();for(const events of sets)for(const e of events||[])if(e?.id&&!map.has(e.id))map.set(e.id,e);return [...map.values()].sort((a,b)=>a.at-b.at||a.id.localeCompare(b.id));}
+export function dayKey(at,timeZone='Asia/Shanghai'){return new Intl.DateTimeFormat('en-CA',{timeZone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(at));}
+export function sanitizeEvent(e,c,now=Date.now()){
+ if(!e||typeof e.id!=='string'||e.id.length>130||!/^[a-zA-Z0-9:_-]+$/.test(e.id))throw new Error('无效记录ID');
+ const at=Number(e.at);if(!Number.isFinite(at)||at<946684800000||at>now+300000)throw new Error('记录时间无效');
+ if(e.type==='settings'){const book=c.books.some(b=>b.id===e.book)?e.book:undefined;const goal=[5,10,15].includes(e.goal)?e.goal:undefined;return {id:e.id,type:e.type,at,...book&&{book},...goal&&{goal},onboarded:!!e.onboarded};}
+ if(e.type==='attempt'){const q=questionById(c,e.qid);if(!q||typeof e.runId!=='string'||e.runId.length>90||!Number.isInteger(e.index)||e.index<0||e.index>60)throw new Error('题目记录无效');if(e.id!==e.runId+':a'+e.index)throw new Error('作答标识无效');const answer=String(e.answer||'').slice(0,150);const skipped=!!e.skipped;return {id:e.id,type:e.type,at,runId:e.runId,index:e.index,qid:q.id,answer,hinted:!!e.hinted,played:!!e.played,skipped,correct:!skipped&&grade(q,answer),durationMs:Math.max(0,Math.min(Number(e.durationMs)||0,90000))};}
+ if(e.type==='run_complete'){if(!['lesson','review','placement','challenge'].includes(e.kind)||typeof e.runId!=='string'||e.runId.length>90||e.id!==e.runId+':complete')throw new Error('课次记录无效');const b=c.books.find(b=>b.id===e.bookId);if(!b)throw new Error('词书不存在');if(e.kind==='lesson'&&!lessonsFor(b).some(l=>l.id===e.lessonId))throw new Error('课程不存在');return {id:e.id,type:e.type,at,runId:e.runId,kind:e.kind,bookId:b.id,lessonId:typeof e.lessonId==='string'?e.lessonId:null,unitIndex:e.unitIndex===1?1:0};}
+ throw new Error('未知记录类型');
+}
+export function derive(c,events,now=Date.now()){
+ const data={book:c.books[0].id,goal:10,onboarded:false,skills:{},runs:{},completed:{},unlocked:{},recommended:{},learned:new Set(),activeDays:new Set(),todayDone:0,minutes:0,xp:0};
+ const today=dayKey(now);const seenAttempt=new Set();const seenCompletion=new Set();
+ for(const e of mergeEvents(events)){
+  if(e.type==='settings'){if(c.books.some(b=>b.id===e.book))data.book=e.book;if([5,10,15].includes(e.goal))data.goal=e.goal;if(e.onboarded)data.onboarded=true;continue;}
+  if(e.type==='attempt'){
+   const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(seenAttempt.has(unique))continue;seenAttempt.add(unique);
+   const row={...e,correct:!e.skipped&&grade(q,e.answer)};(data.runs[e.runId]??=[]).push(row);
+   if(e.skipped||(q.skill==='listening'&&!e.played))continue;
+   data.activeDays.add(dayKey(e.at));data.learned.add(q.wordId);data.minutes+=Math.min(e.durationMs||0,90000)/60000;
+   const key=q.wordId+'|'+q.skill;const r=data.skills[key]??={wordId:q.wordId,skill:q.skill,count:0,correct:0,streak:0,days:new Set(),lastAt:0,dueAt:0,status:'learning'};
+   r.count++;r.lastAt=e.at;
+   if(row.correct&&!e.hinted){r.correct++;const day=dayKey(e.at);if(!r.days.has(day)){r.streak++;r.days.add(day);}r.dueAt=e.at+[.25,1,3,7,14,30][Math.min(Math.max(r.streak-1,0),5)]*DAY;r.status=r.streak>=3&&r.days.size>=3?'fluent':'learning';}
+   else if(row.correct){r.dueAt=e.at+3600000;r.status='learning';}
+   else{r.streak=0;r.dueAt=e.at+600000;r.status='weak';}
+  }
+ }
+ for(const e of mergeEvents(events))if(e.type==='run_complete'&&!seenCompletion.has(e.runId)){
+  const b=c.books.find(b=>b.id===e.bookId);if(!b)continue;const attempts=data.runs[e.runId]||[];
+  let required=2,allowed=b.units.flatMap(u=>u.words),l=null;
+  if(e.kind==='lesson'){l=lessonsFor(b).find(x=>x.id===e.lessonId);if(!l)continue;allowed=l.words;required=10;}
+  else if(e.kind==='placement')required=12;else if(e.kind==='challenge'){required=10;allowed=b.units[Math.max(0,(e.unitIndex||0)-1)].words;}
+  if(attempts.length<required||attempts.some(a=>!allowed.includes(a.qid.split('|')[0])))continue;
+  seenCompletion.add(e.runId);const valid=attempts.filter(a=>!a.skipped&&!(a.qid.includes('|listening|')&&!a.played));const correct=valid.filter(a=>a.correct&&!a.hinted).length;const ratio=valid.length?correct/valid.length:0;
+  const pass=ratio>=.8&&valid.length>=Math.ceil(required*.7);
+  data.runs[e.runId]={attempts,valid:valid.length,correct,ratio,skipped:attempts.length-valid.length,kind:e.kind,pass,at:e.at,complete:true,bookId:b.id,lessonId:e.lessonId};
+  if(valid.length){data.activeDays.add(dayKey(e.at));if(dayKey(e.at)===today)data.todayDone++;}
+  if(e.kind==='lesson'&&(l.kind!=='checkpoint'||pass)){if(!data.completed[l.id]){data.completed[l.id]=e.at;data.xp+=20;}}
+  else if(e.kind==='review'&&valid.length)data.xp+=5;
+  if(e.kind==='challenge'&&pass){data.unlocked[b.id]=Math.max(data.unlocked[b.id]||0,e.unitIndex||0);data.recommended[b.id]=e.unitIndex||0;}
+  if(e.kind==='placement'){const unit=pass?1:0;data.unlocked[b.id]=Math.max(data.unlocked[b.id]||0,unit);data.recommended[b.id]=unit;}
+ }
+ for(const b of c.books){const ls=lessonsFor(b);if(ls.filter(l=>l.unitIndex===0).every(l=>data.completed[l.id]))data.unlocked[b.id]=1;}
+ data.due=Object.values(data.skills).filter(r=>r.dueAt<=now).sort((a,b)=>a.dueAt-b.dueAt);data.dueWords=[...new Set(data.due.map(r=>r.wordId))];
+ data.streak=0;let cursor=new Date(today+'T12:00:00+08:00').getTime();if(!data.activeDays.has(today))cursor-=DAY;while(data.activeDays.has(dayKey(cursor))){data.streak++;cursor-=DAY;}
+ return data;
+}
+export function nextLesson(c,state,bookId){const b=c.books.find(b=>b.id===bookId);const ls=lessonsFor(b);const preferred=state.recommended[bookId]||0;return ls.find(l=>l.unitIndex>=preferred&&l.unitIndex<=(state.unlocked[bookId]||0)&&!state.completed[l.id])||ls.find(l=>!state.completed[l.id]&&l.unitIndex<=(state.unlocked[bookId]||0))||ls[ls.length-1];}
+export function runSummary(c,events,run){const rows=events.filter(e=>e.type==='attempt'&&e.runId===run.id);const valid=rows.filter(e=>!e.skipped&&!(e.qid.includes('|listening|')&&!e.played));return {total:rows.length,valid:valid.length,correct:valid.filter(e=>grade(questionById(c,e.qid),e.answer)&&!e.hinted).length,weak:[...new Set(valid.filter(e=>!grade(questionById(c,e.qid),e.answer)||e.hinted).map(e=>e.qid.split('|')[0]))],skipped:rows.length-valid.length};}

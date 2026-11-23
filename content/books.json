@@ -1,0 +1,14 @@
+{
+  "version":"2026.11-trial.1",
+  "notice":"试学课程，每本收录40个目标词义；不是完整考试词表。例句为本项目原创，正式扩充前继续校对。",
+  "books":[
+    {"id":"cet4","code":"CET-4","name":"四级核心词汇","category":"大学考试","description":"基础词义、常用搭配与语境应用","cover":"04","color":"blue","units":[
+      {"id":"campus","name":"校园与学习","words":["attend","course","lecture","review","prepare","improve","effort","focus","acquire","require","resource","method","progress","achieve","practice","knowledge","skill","explain","discuss","examine"]},
+      {"id":"society","name":"生活与社会","words":["maintain","benefit","factor","provide","reduce","increase","prevent","support","develop","environment","community","available","opportunity","consider","experience","manage","depend","protect","regular","quality"]}
+    ]},
+    {"id":"cet6","code":"CET-6","name":"六级进阶词汇","category":"大学考试","description":"进阶词义、研究表达与社会议题","cover":"06","color":"slate","units":[
+      {"id":"research","name":"研究与发展","words":["sustain","allocate","retain","assess","derive","establish","demonstrate","interpret","indicate","approach","conduct","evidence","valid","innovation","capacity","consequence","objective","mechanism","prioritize","collaborate"]},
+      {"id":"world","name":"社会与环境","words":["maintain","benefit","factor","resource","environment","substantial","inevitable","proportion","diverse","contribute","adapt","advocate","implement","enhance","emerge","conserve","distribute","regulate","transform","sustainable"]}
+    ]}
+  ]
+}

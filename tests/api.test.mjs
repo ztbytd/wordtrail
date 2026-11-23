@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {DatabaseSync} from 'node:sqlite';
+import {api} from '../server/api.mjs';
+import {catalog} from '../scripts/validate-content.mjs';
+const c=catalog();
+function env(){const db=new DatabaseSync(':memory:');db.exec(fs.readFileSync(new URL('../drizzle/0000_learning.sql',import.meta.url),'utf8'));function stmt(sql,args=[]){return {bind(...a){return stmt(sql,a);},async all(){return {results:db.prepare(sql).all(...args)};},async run(){return db.prepare(sql).run(...args);}};}return {db,DB:{prepare:sql=>stmt(sql),async batch(ss){db.exec('BEGIN');try{const result=[];for(const s of ss)result.push(await s.run());db.exec('COMMIT');return result;}catch(e){db.exec('ROLLBACK');throw e;}}}};}
+function req(path,body,user='alice',origin='https://wordtrail.test'){const headers={'origin':origin};if(user)headers['oai-authenticated-user-id']=user;if(body)headers['content-type']='application/json';return new Request('https://wordtrail.test'+path,{method:body?'POST':'GET',headers,body:body?JSON.stringify(body):undefined});}
+test('anonymous users cannot read or write cloud learning records',async()=>{const e=env();assert.equal((await api(req('/api/state',null,null),e,c)).status,401);e.db.close();});
+test('events are persisted, deduplicated, and isolated by signed-in user',async()=>{const e=env();const event={id:'settings_test',type:'settings',at:Date.now(),book:'cet4',goal:10,onboarded:true};for(let i=0;i<2;i++)assert.equal((await api(req('/api/sync',{events:[event]}),e,c)).status,200);const a=await(await api(req('/api/state'),e,c)).json();const b=await(await api(req('/api/state',null,'bob'),e,c)).json();assert.equal(a.events.length,1);assert.equal(b.events.length,0);e.db.close();});
+test('client user IDs do not grant access to another account',async()=>{const e=env();const event={id:'settings_scope',type:'settings',at:Date.now(),book:'cet6',goal:15,onboarded:true};await api(req('/api/sync',{user_id:'bob',events:[event]},'alice'),e,c);assert.equal((await(await api(req('/api/state',null,'bob'),e,c)).json()).events.length,0);e.db.close();});
+test('cross-origin mutation is rejected',async()=>{const e=env();assert.equal((await api(req('/api/sync',{events:[]},'alice','https://other.test'),e,c)).status,403);e.db.close();});
+test('an invalid record prevents a partially applied batch',async()=>{const e=env();const event={id:'settings_valid',type:'settings',at:Date.now(),book:'cet4',goal:10};const res=await api(req('/api/sync',{events:[event,{...event,id:'bad',type:'unknown'}]}),e,c);assert.equal(res.status,400);assert.equal((await(await api(req('/api/state'),e,c)).json()).events.length,0);e.db.close();});
+test('content feedback can be saved once with the same ID',async()=>{const e=env();for(let i=0;i<2;i++)assert.equal((await api(req('/api/feedback',{id:'feedback_test',qid:'maintain|context|1',message:'检查这条例句'}),e,c)).status,200);assert.equal(e.db.prepare('SELECT COUNT(*) AS n FROM content_feedback').get().n,1);e.db.close();});
