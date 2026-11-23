@@ -11,7 +11,7 @@ const html=fs.readFileSync('client/index.html','utf8').replace('__CATALOG_JSON__
 const assets={
  '/':{body:html,type:'text/html; charset=utf-8'},
  '/app.js':{body:app.outputFiles[0].text,type:'text/javascript; charset=utf-8'},
- '/style.css':{body:fs.readFileSync('client/style.css','utf8'),type:'text/css; charset=utf-8'},
+ '/style.css':{body:['client/style.css','client/dashboard.css'].map(file=>fs.readFileSync(file,'utf8')).join('\n'),type:'text/css; charset=utf-8'},
  '/vendor.js':{body:fs.readFileSync('vendor/wt-components.js','utf8'),type:'text/javascript; charset=utf-8'},
  '/vendor.css':{body:fs.readFileSync('vendor/wt-components.css','utf8'),type:'text/css; charset=utf-8'}
 };
