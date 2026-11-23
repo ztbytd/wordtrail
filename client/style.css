@@ -268,10 +268,8 @@
 #wordtrail-app .w2-review-summary h2{font-size:18px}
 #wordtrail-app .profile-actions{display:flex;flex-direction:column;gap:9px}
 #wordtrail-app .profile-actions>.van-button{background:var(--w2-surface);border-color:var(--w2-line);border-radius:10px;font-size:14px}
-#wordtrail-app .sign-in-link,#wordtrail-app .import-label{min-height:44px;display:flex;justify-content:center;align-items:center;font-size:14px;text-decoration:none;background:var(--w2-surface);border:1px solid var(--w2-line);border-radius:10px}
+#wordtrail-app .sign-in-link{min-height:44px;display:flex;justify-content:center;align-items:center;font-size:14px;text-decoration:none;background:var(--w2-surface);border:1px solid var(--w2-line);border-radius:10px}
 #wordtrail-app .sign-in-link{background:var(--w2-blue);color:var(--w2-onblue);border-color:var(--w2-blue)}
-#wordtrail-app .import-label{position:relative;overflow:hidden;cursor:pointer}
-#wordtrail-app .import-label input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
 #wordtrail-app .badges{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
 #wordtrail-app .badge{font-size:11px;display:flex;align-items:center;gap:5px;padding:6px 8px;background:var(--w2-surface);color:var(--w2-muted);border:1px solid var(--w2-line);border-radius:7px}
 #wordtrail-app .badge.earned{color:var(--w2-green);background:var(--w2-greenbg)}

@@ -1,4 +1,4 @@
-const CACHE='wordtrail-shell-20261124-1';
+const CACHE='wordtrail-shell-20261124-2';
 const ASSETS=['/','/app.js','/style.css','/vendor.js','/vendor.css','/icon.svg','/manifest.webmanifest'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)));self.skipWaiting();});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('wordtrail-shell-')&&k!==CACHE).map(k=>caches.delete(k)))));self.clients.claim();});
