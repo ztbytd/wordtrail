@@ -284,81 +284,118 @@
 @media(min-width:600px){#wordtrail-app{margin:22px auto;min-height:calc(100dvh - 44px);border-radius:24px;overflow:hidden;box-shadow:0 12px 55px #172c4d0a}#wordtrail-app .w2-phone{min-height:calc(100dvh - 44px)}#wordtrail-app .w2-main{min-height:calc(100dvh - 172px)}}
 @media(max-width:370px){#wordtrail-app .w2-main{padding-left:16px;padding-right:16px}#wordtrail-app .w2-book-card{padding:15px;gap:13px}#wordtrail-app .w2-cover{width:65px;height:96px}#wordtrail-app .w2-book-copy{gap:6px}#wordtrail-app .book-actions{gap:9px}#wordtrail-app .w2-sentence{font-size:18px}#wordtrail-app .w2-sheet-book.van-button{padding:13px}#wordtrail-app .w2-sheet-copy span{font-size:11px}#wordtrail-app .welcome-copy h1{font-size:19px}}
 
-/* Focused lesson screen: task, choices, one persistent action. */
-#wordtrail-app .is-practicing{background:var(--w2-surface);--practice-green:light-dark(#227454,#9cdebf);--practice-green-bg:light-dark(#e9f7ef,#203c30);--practice-red:light-dark(#ba414a,#ffadb2);--practice-red-bg:light-dark(#fff0f0,#422b32)}
-#wordtrail-app .view-exercise{min-height:100dvh;padding:0 24px;gap:0}
-#wordtrail-app .practice-top{display:flex;align-items:center;gap:16px;height:78px;flex-shrink:0}
-#wordtrail-app .practice-exit.van-button{display:grid;place-items:center;width:44px;height:44px;margin-left:-10px;padding:0;background:transparent;border:0;color:var(--w2-muted);border-radius:50%;flex-shrink:0}
-#wordtrail-app .practice-exit:hover{background:var(--w2-bg)}
-#wordtrail-app .practice-progress{flex:1;height:12px;border-radius:20px;background:var(--w2-track);overflow:hidden}
-#wordtrail-app .practice-progress>span{height:100%;display:block;background:var(--w2-blue);border-radius:inherit;transition:width .3s ease;position:relative;min-width:0}
-#wordtrail-app .practice-progress>span:after{content:'';position:absolute;top:3px;left:7px;right:7px;height:3px;border-radius:6px;background:#ffffff40}
-#wordtrail-app .practice-content{display:flex;flex-direction:column;gap:26px;padding:15px 0 270px;animation:practice-in .18s ease-out}
-#wordtrail-app .practice-instruction{font-size:19px;font-weight:650;line-height:1.5;letter-spacing:-.3px}
-#wordtrail-app .practice-meaning{font-size:23px;line-height:1.6;font-weight:500;padding:12px 0 7px}
-#wordtrail-app .practice-sentence{padding:8px 0 2px}
-#wordtrail-app .practice-sentence .w2-sentence{font-size:20px;line-height:1.8;letter-spacing:0}
-#wordtrail-app .practice-sentence .w2-sentence em{display:inline-block;padding:0 7px;margin:0 3px;border-radius:5px 5px 0 0;background:var(--w2-tint);line-height:1.3;letter-spacing:2px}
-#wordtrail-app .practice-sentence .spelling-meaning{font-size:14px;line-height:1.7;margin-top:16px}
-#wordtrail-app .practice-retry{display:flex;align-items:center;gap:6px;color:var(--w2-blue);font-size:13px;font-weight:500;margin-bottom:-10px}
-#wordtrail-app .view-exercise .w2-answers{gap:12px}
-#wordtrail-app .view-exercise .w2-answer.van-button{height:55px;padding:0 17px;border:2px solid var(--w2-line);border-bottom-width:4px;border-radius:14px;background:var(--w2-surface);transition:border-color .12s,background .12s,transform .12s}
-#wordtrail-app .view-exercise .w2-answer.is-selected{background:var(--w2-tint);border-color:var(--w2-blue);color:var(--w2-blue)}
-#wordtrail-app .view-exercise .w2-answer-word{font-size:16px;font-weight:500;letter-spacing:.1px}
-#wordtrail-app .answer-indicator{width:21px;height:21px;border:1.5px solid var(--w2-line);border-radius:50%;display:grid;place-items:center;flex-shrink:0;color:var(--w2-blue)}
-#wordtrail-app .is-selected .answer-indicator{border-color:currentColor;background:var(--w2-blue);color:var(--w2-onblue)}
-#wordtrail-app .view-exercise .w2-answer.is-right{background:var(--practice-green-bg);border-color:var(--practice-green);color:var(--practice-green)}
-#wordtrail-app .view-exercise .w2-answer.is-wrong{background:var(--practice-red-bg);border-color:var(--practice-red);color:var(--practice-red)}
-#wordtrail-app .is-right .answer-indicator{color:var(--practice-green);border-color:currentColor;background:transparent}
-#wordtrail-app .is-wrong .answer-indicator{color:var(--practice-red);border-color:currentColor;background:transparent}
-#wordtrail-app .view-exercise .spelling-field{padding:17px;border:2px solid var(--w2-line);border-bottom-width:4px;border-radius:14px;background:var(--w2-bg)}
+/* Word-focused practice, based on the selected mobile reference. */
+#wordtrail-app .is-practicing{--w2-muted:light-dark(#66738a,#adb6cd);--w2-blue:light-dark(#5964d5,#b6baff);--w2-onblue:light-dark(#fff,#252951);--practice-green:light-dark(#398465,#a1d8ba);--practice-red:light-dark(#b55d65,#efadb5);background:radial-gradient(ellipse at 90% 65%,light-dark(#d9dafa90,#34345188),transparent 63%),linear-gradient(155deg,light-dark(#eaf3ff,#1b293a),light-dark(#f0f3fc,#242839) 58%,light-dark(#ebecfb,#27273d));}
+#wordtrail-app .view-exercise{min-height:100dvh;padding:0 22px;gap:0}
+#wordtrail-app .practice-top{display:flex;align-items:center;gap:18px;height:66px;flex-shrink:0}
+#wordtrail-app .practice-exit.van-button{width:40px;height:40px;margin-left:-9px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--w2-ink);flex-shrink:0}
+#wordtrail-app .practice-top-progress{display:flex;align-items:center;gap:12px;flex:1;justify-content:flex-end}
+#wordtrail-app .practice-count{font-size:12px;color:var(--w2-muted);white-space:nowrap}
+#wordtrail-app .practice-progress{height:4px;border-radius:10px;background:light-dark(#d6def0,#3c465b);width:84px;overflow:hidden}
+#wordtrail-app .practice-progress>span{display:block;height:100%;border-radius:inherit;background:var(--w2-blue);transition:width .25s ease}
+#wordtrail-app .practice-content{flex:1;display:flex;flex-direction:column;gap:0;padding:0 0 16px;animation:practice-in .18s ease-out}
+#wordtrail-app .practice-prompt-zone{flex:1;min-height:220px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;padding:24px 0 30px}
+#wordtrail-app .word-prompt{width:100%;text-align:center;display:flex;align-items:center;flex-direction:column;gap:16px}
+#wordtrail-app .practice-word{font-size:36px;font-weight:650;letter-spacing:-.7px;line-height:1.25;max-width:100%;overflow-wrap:anywhere}
+#wordtrail-app .word-pronunciation{display:flex;gap:9px;align-items:center;justify-content:center}
+#wordtrail-app .pronunciation-chip.van-button{height:32px;padding:0 11px;border:0;border-radius:20px;background:light-dark(#ffffff9c,#ffffff0d);color:var(--w2-muted);font-size:12px}
+#wordtrail-app .pronunciation-chip .van-button__text{display:flex;gap:5px;align-items:center}
+#wordtrail-app .pronunciation-chip .app-icon{color:var(--w2-blue)}
+#wordtrail-app .practice-audio-error{font-size:13px;line-height:1.7;color:var(--w2-muted);max-width:290px;margin-top:2px!important;text-align:center}
+#wordtrail-app .practice-retry{font-size:12px;line-height:1.6;color:var(--w2-blue);background:light-dark(#ffffff8a,#ffffff0d);border-radius:20px;padding:4px 11px;display:flex;gap:5px;align-items:center}
+#wordtrail-app .practice-answer-zone{display:flex;flex-direction:column;gap:13px}
+#wordtrail-app .practice-instruction{text-align:center;font-size:13px;color:var(--w2-muted);font-weight:400;line-height:1.6}
+#wordtrail-app .view-exercise .w2-answers{gap:10px}
+#wordtrail-app .view-exercise .w2-answer.van-button{height:auto;min-height:52px;padding:13px 35px;border:1px solid transparent;border-radius:13px;background:light-dark(#ffffffb8,#ffffff0c);color:var(--w2-ink);box-shadow:0 3px 12px light-dark(#636bbb03,#00000003);transition:background .15s,border-color .15s}
+#wordtrail-app .view-exercise .w2-answer .answer-content{position:relative;justify-content:center;text-align:center;gap:0}
+#wordtrail-app .view-exercise .w2-answer-word{flex:1;font-size:15px;font-weight:400;line-height:1.6;letter-spacing:0;text-align:center}
+#wordtrail-app .answer-indicator{position:absolute;right:-21px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:20px;height:20px;color:var(--w2-blue)}
+#wordtrail-app .view-exercise .w2-answer.is-selected{border-color:light-dark(#a3aceb,#747cb3);background:light-dark(#ffffffed,#34394f);color:var(--w2-blue)}
+#wordtrail-app .view-exercise .w2-answer.is-right{border-color:light-dark(#b6d6c7,#4c7967);background:light-dark(#f5fcf8,#263e35);color:var(--w2-ink)}
+#wordtrail-app .view-exercise .w2-answer.is-wrong{border-color:light-dark(#dfb8bd,#88616a);background:light-dark(#fff8f8,#442e37);color:var(--w2-ink)}
+#wordtrail-app .is-right .answer-indicator{color:var(--practice-green)}
+#wordtrail-app .is-wrong .answer-indicator{color:var(--practice-red)}
+#wordtrail-app .practice-sentence{width:100%;text-align:center;padding:0 7px}
+#wordtrail-app .practice-sentence .w2-sentence{font-size:21px;font-weight:500;line-height:1.8;letter-spacing:0;text-align:center}
+#wordtrail-app .practice-sentence .w2-sentence em{font-style:normal;white-space:nowrap;letter-spacing:2px;color:var(--w2-blue);border-bottom:1px solid var(--w2-blue);padding:0 3px;margin:0 2px}
+#wordtrail-app .practice-sentence .spelling-meaning{font-size:14px;line-height:1.7;margin-top:17px;color:var(--w2-muted)}
+#wordtrail-app .view-exercise .spelling-field{padding:16px 18px;border:1px solid light-dark(#ffffffcc,#ffffff18);border-radius:13px;background:light-dark(#ffffffb8,#ffffff0d)}
+#wordtrail-app .view-exercise .spelling-field:focus-within{border-color:light-dark(#a3aceb,#747cb3)}
+#wordtrail-app .view-exercise .spelling-field input{font-size:18px;line-height:1.6;text-align:center;color:var(--w2-ink)}
 #wordtrail-app .view-exercise .spelling-field.is-right{border-color:var(--practice-green)}
 #wordtrail-app .view-exercise .spelling-field.is-wrong{border-color:var(--practice-red)}
-#wordtrail-app .view-exercise .spelling-field input{font-size:18px;line-height:1.5}
-#wordtrail-app .practice-audio{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:16px;min-height:142px}
-#wordtrail-app .practice-speaker.van-button{width:94px;height:94px;padding:0;border-radius:24px;border:0;border-bottom:4px solid light-dark(#c9d7ff,#334b79);background:var(--w2-tint);color:var(--w2-blue)}
-#wordtrail-app .practice-slow.van-button{height:44px;border:1px solid var(--w2-line);border-bottom-width:3px;border-radius:12px;color:var(--w2-blue);background:var(--w2-surface);font-size:14px;padding:0 12px}
-#wordtrail-app .practice-slow .van-button__text{display:flex;align-items:center;gap:6px}
-#wordtrail-app .practice-audio .inline-warning{flex-basis:100%;font-size:13px}
-#wordtrail-app .practice-footer{position:fixed;z-index:20;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,480px);padding:12px 24px calc(22px + env(safe-area-inset-bottom));background:var(--w2-surface);border-top:1px solid var(--w2-line)}
-#wordtrail-app .practice-tools{display:flex;align-items:center;justify-content:space-between;min-height:42px;margin:0 0 10px}
-#wordtrail-app .practice-tool.van-button{height:40px;padding:0 4px;border:0;background:transparent;color:var(--w2-muted);font-size:14px}
-#wordtrail-app .practice-tool .van-button__text{display:flex;align-items:center;gap:7px}
-#wordtrail-app .practice-submit.van-button{height:52px;border:0;border-bottom:4px solid light-dark(#2444b1,#637bc8);border-radius:14px;background:var(--w2-blue);color:var(--w2-onblue);font-size:16px;font-weight:600;letter-spacing:.3px}
-#wordtrail-app .practice-submit.van-button:active:not(:disabled){transform:translateY(2px);border-bottom-width:2px}
-#wordtrail-app .practice-submit.van-button:disabled{opacity:1;background:var(--w2-line);border-color:var(--w2-track);color:var(--w2-muted);cursor:default}
-#wordtrail-app .practice-footer.is-success{background:var(--practice-green-bg);border-color:transparent;color:var(--practice-green)}
-#wordtrail-app .practice-footer.is-error{background:var(--practice-red-bg);border-color:transparent;color:var(--practice-red)}
-#wordtrail-app .practice-footer.is-skipped{background:var(--w2-bg)}
-#wordtrail-app .is-success .practice-submit{background:light-dark(#288461,#77c9a7);border-color:light-dark(#1a6347,#53a686);color:light-dark(#fff,#153829)}
-#wordtrail-app .is-error .practice-submit{background:light-dark(#cd5058,#e78790);border-color:light-dark(#a63b43,#b55d67);color:light-dark(#fff,#411b23)}
-#wordtrail-app .practice-feedback{padding:3px 0 12px;line-height:1.6}
-#wordtrail-app .feedback-heading{display:flex;align-items:center;gap:9px;margin-bottom:8px}
-#wordtrail-app .feedback-heading h2{font-size:18px;font-weight:650}
-#wordtrail-app .feedback-symbol{width:23px;height:23px;display:grid;place-items:center;border-radius:50%;background:currentColor}
-#wordtrail-app .feedback-symbol>.app-icon{color:var(--w2-surface)}
-#wordtrail-app .feedback-flag.van-button{margin-left:auto;width:40px;height:40px;margin-top:-5px;margin-bottom:-5px;padding:0;background:transparent;border:0;color:currentColor;opacity:.75}
-#wordtrail-app .feedback-answer{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;line-height:1.7}
-#wordtrail-app .feedback-answer strong{font-size:18px;font-weight:600}
-#wordtrail-app .feedback-answer>span{font-size:14px}
-#wordtrail-app .feedback-retry-note{font-size:13px;margin-top:4px!important;opacity:.85}
-#wordtrail-app .practice-feedback .w2-text-button{font-size:14px;color:currentColor;height:34px;margin-top:2px;border-bottom:1px dashed currentColor;border-radius:0}
-#wordtrail-app .corrected-count{display:flex;align-items:center;gap:7px;color:var(--w2-green)}
-.app-popup{padding-bottom:calc(25px + env(safe-area-inset-bottom))!important}
-.app-popup .sheet-grip{width:34px;height:4px;border-radius:5px;background:var(--w2-line);margin:-8px auto 19px}
+#wordtrail-app .practice-audio{display:flex;align-items:center;flex-direction:column;gap:16px;width:100%}
+#wordtrail-app .practice-speaker.van-button{width:88px;height:88px;border:0;border-radius:50%;padding:0;background:light-dark(#ffffffc7,#ffffff10);color:var(--w2-blue);box-shadow:0 8px 26px light-dark(#6573ba08,#00000008)}
+#wordtrail-app .practice-footer{position:sticky;bottom:0;z-index:5;flex-shrink:0;min-height:145px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;margin:0 -22px;padding:10px 22px calc(24px + env(safe-area-inset-bottom));border:0;background:transparent;backdrop-filter:blur(16px)}
+#wordtrail-app .practice-tools{display:flex;align-items:center;justify-content:space-between;min-height:34px;margin:0}
+#wordtrail-app .practice-tool.van-button{padding:0 2px;height:34px;background:transparent;border:0;color:var(--w2-muted);font-size:13px}
+#wordtrail-app .practice-tool .van-button__text{display:flex;align-items:center;gap:5px}
+#wordtrail-app .practice-submit.van-button{height:47px;min-height:47px;padding:0 15px;border:0;border-radius:13px;background:var(--w2-blue);color:var(--w2-onblue);font-size:15px;font-weight:500;letter-spacing:0;box-shadow:none}
+#wordtrail-app .practice-submit.van-button:disabled{opacity:1;color:light-dark(#9ba5ba,#969eb6);background:light-dark(#dce3f1,#3a4055);cursor:default}
+#wordtrail-app .practice-feedback{line-height:1.6;color:var(--w2-ink);padding:0}
+#wordtrail-app .feedback-heading{display:flex;align-items:center;gap:7px;min-height:30px}
+#wordtrail-app .feedback-heading>strong{font-size:14px;font-weight:500;flex:1}
+#wordtrail-app .practice-feedback.is-success .feedback-heading>.app-icon{color:var(--practice-green)}
+#wordtrail-app .practice-feedback.is-error .feedback-heading>.app-icon{color:var(--practice-red)}
+#wordtrail-app .practice-feedback.is-skipped .feedback-heading>.app-icon{color:var(--w2-muted)}
+#wordtrail-app .feedback-flag.van-button{height:30px;width:28px;padding:0;border:0;background:transparent;color:var(--w2-muted)}
+#wordtrail-app .practice-feedback .w2-text-button{height:30px;min-width:34px;font-size:13px;color:var(--w2-muted);border:0}
+#wordtrail-app .feedback-answer{font-size:13px;color:var(--w2-muted);line-height:1.7;margin:3px 0 0!important;overflow-wrap:anywhere}
+#wordtrail-app .feedback-answer strong{font-size:13px;font-weight:500;color:var(--w2-ink)}
+.app-popup{padding-bottom:calc(23px + env(safe-area-inset-bottom))!important;border-radius:20px 20px 0 0}
+.app-popup .sheet-grip{width:30px;height:4px;background:var(--w2-line);border-radius:5px;margin:-8px auto 16px}
 .app-popup .w2-sheet-head .w2-back{background:transparent;color:var(--w2-muted)}
-.app-popup .hint-sheet{display:flex;flex-direction:column;gap:19px;padding:2px 0 0}
-.app-popup .hint-symbol{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:light-dark(#eef3ff,#26344f);color:var(--w2-blue)}
-.app-popup .hint-sheet p{font-size:16px;line-height:1.8;margin:0}
-.app-popup .hint-letters{font-size:21px;letter-spacing:2px;padding:18px 16px;background:light-dark(#f5f7fb,#293241);border-radius:12px;overflow-wrap:anywhere;color:var(--w2-blue)}
-.app-popup .hint-sheet .w2-primary,.app-popup .exit-sheet .w2-primary{height:48px;font-size:16px;margin-top:7px}
-.app-popup .exit-sheet p{font-size:15px;line-height:1.8;margin:0 0 22px;color:var(--w2-muted)}
-.app-popup .exit-secondary{height:46px;border:0;background:transparent;color:var(--w2-muted);font-size:15px;margin-top:8px}
-.app-popup .explanation-sheet h3{font-size:24px;margin:8px 0 0;font-weight:600}
+.app-popup .hint-sheet{display:flex;flex-direction:column;gap:15px;padding-top:2px}
+.app-popup .hint-sheet p{margin:0;font-size:16px;line-height:1.8}
+.app-popup .hint-sheet .hint-letter{font-size:14px;color:var(--w2-muted)}
+.app-popup .hint-sheet .w2-primary,.app-popup .exit-sheet .w2-primary{height:46px;font-size:15px;margin-top:5px}
+.app-popup .exit-sheet p{font-size:15px;line-height:1.8;color:var(--w2-muted);margin:0 0 20px}
+.app-popup .exit-secondary{height:44px;background:transparent;border:0;color:var(--w2-muted);font-size:14px;margin-top:6px}
+.app-popup .explanation-sheet h3{font-size:25px;font-weight:600;margin:4px 0 0}
 .app-popup .explanation-sheet p{font-size:16px;line-height:1.8}
-.app-popup .explanation-meaning{color:var(--w2-muted);margin:3px 0 23px}
-.app-popup .explanation-sentence{padding-top:19px;border-top:1px solid var(--w2-line)}
+.app-popup .explanation-meaning{color:var(--w2-muted);margin:3px 0 20px}
+.app-popup .explanation-sentence{padding-top:17px;border-top:1px solid var(--w2-line)}
 .app-popup .explanation-translation{color:var(--w2-muted);font-size:14px!important}
-@keyframes practice-in{from{opacity:.65;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
-@media(min-width:600px){#wordtrail-app .view-exercise{min-height:calc(100dvh - 44px)}#wordtrail-app .practice-footer{bottom:22px;border-radius:0 0 24px 24px}}
-@media(max-width:370px){#wordtrail-app .view-exercise{padding-left:20px;padding-right:20px}#wordtrail-app .practice-footer{padding-left:20px;padding-right:20px}#wordtrail-app .practice-instruction{font-size:18px}#wordtrail-app .practice-meaning{font-size:21px}}
+
+/* Grouped book list, with selection and progress kept on each row. */
+#wordtrail-app .view-library{--w2-muted:light-dark(#6b778a,#adb6cd);--w2-blue:light-dark(#5964d5,#b6baff);min-height:100dvh;padding:0 20px 132px;gap:20px;background:linear-gradient(180deg,light-dark(#efeffa,#202335),transparent 220px)}
+#wordtrail-app .book-library-top{height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-shrink:0;margin-bottom:-8px}
+#wordtrail-app .book-library-top h1{font-size:17px;font-weight:600;letter-spacing:0}
+#wordtrail-app .library-back.van-button{width:40px;height:40px;background:transparent;border:0;padding:0;color:var(--w2-ink);margin-left:-9px}
+#wordtrail-app .library-top-spacer{width:31px}
+#wordtrail-app .book-library-search .van-search__content{border:0;border-radius:12px;background:var(--w2-surface)}
+#wordtrail-app .book-library-search .van-field__control{font-size:14px}
+#wordtrail-app .book-group{display:flex;flex-direction:column;gap:11px}
+#wordtrail-app .book-group-heading{display:flex;align-items:baseline;justify-content:space-between;padding:0 2px;gap:12px}
+#wordtrail-app .book-group-heading h2{font-size:14px;font-weight:600;color:var(--w2-ink)}
+#wordtrail-app .book-group-heading>span{font-size:12px;color:var(--w2-muted)}
+#wordtrail-app .book-group-list{padding:5px;border-radius:17px;background:var(--w2-surface);display:flex;flex-direction:column;gap:2px}
+#wordtrail-app .book-entry.van-button{height:auto;padding:15px 12px 13px;border:1px solid transparent;border-radius:12px;background:transparent;white-space:normal;text-align:left;color:var(--w2-ink)}
+#wordtrail-app .book-entry.is-selected{background:var(--w2-tint);border-color:light-dark(#e1e5fb,#414a6b)}
+#wordtrail-app .book-entry .van-button__content,#wordtrail-app .book-entry .van-button__text{width:100%;display:block}
+#wordtrail-app .book-entry-content{display:flex;flex-direction:column;gap:13px;width:100%}
+#wordtrail-app .book-entry-main{display:flex;align-items:flex-start;gap:12px;width:100%}
+#wordtrail-app .book-entry .w2-cover.is-small{width:56px;height:74px;transform:none;padding:8px;border-radius:4px 7px 7px 4px;box-shadow:2px 3px 7px #142b520b;flex-shrink:0}
+#wordtrail-app .book-entry .w2-cover-label{font-size:10px;letter-spacing:.6px}
+#wordtrail-app .book-entry .w2-cover-number{font-size:27px}
+#wordtrail-app .book-entry-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px;padding-top:2px}
+#wordtrail-app .book-entry-copy>strong{font-size:15px;line-height:1.6;font-weight:600}
+#wordtrail-app .book-entry-description{font-size:12px;line-height:1.8;color:var(--w2-muted);display:block}
+#wordtrail-app .book-entry-check{width:19px;height:19px;border-radius:50%;margin-top:5px;flex-shrink:0;border:1px solid var(--w2-line);display:grid;place-items:center;color:var(--w2-surface)}
+#wordtrail-app .book-entry-check.is-chosen{background:var(--w2-blue);border-color:var(--w2-blue);color:light-dark(#fff,#252951)}
+#wordtrail-app .book-entry-progress{display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:12px;line-height:1.6;color:var(--w2-muted)}
+#wordtrail-app .book-entry-progress>span:first-child{white-space:nowrap}
+#wordtrail-app .book-entry-progress strong{font-weight:500;color:var(--w2-blue)}
+#wordtrail-app .book-entry-track{width:64px;height:3px;display:block;background:var(--w2-track);overflow:hidden;border-radius:5px}
+#wordtrail-app .book-entry-track>span{height:100%;display:block;background:var(--w2-blue);border-radius:inherit}
+#wordtrail-app .book-library-footer{position:fixed;z-index:10;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,480px);display:flex;flex-direction:column;align-items:center;gap:11px;padding:14px 20px calc(23px + env(safe-area-inset-bottom));background:light-dark(#f5f7fbeb,#151922ed);backdrop-filter:blur(15px)}
+#wordtrail-app .book-library-selection{font-size:13px;color:var(--w2-muted)}
+#wordtrail-app .book-library-footer .w2-primary{height:46px;background:var(--w2-blue);border-color:var(--w2-blue);font-size:15px;border-radius:12px}
+#wordtrail-app .view-onboarding .welcome-copy{padding-top:8px}
+#wordtrail-app .view-onboarding .welcome-copy h1{font-size:22px}
+#wordtrail-app .view-onboarding .book-group-heading>span{display:none}
+#wordtrail-app .view-onboarding .book-group-list{border:1px solid var(--w2-line)}
+@keyframes practice-in{from{opacity:.6;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:600px){#wordtrail-app .view-exercise{min-height:calc(100dvh - 44px)}#wordtrail-app .view-library{min-height:calc(100dvh - 44px)}#wordtrail-app .book-library-footer{bottom:22px;border-radius:0 0 24px 24px}}
+@media(max-height:720px){#wordtrail-app .practice-top{height:56px}#wordtrail-app .practice-prompt-zone{min-height:155px;padding:17px 0 22px}#wordtrail-app .practice-word{font-size:32px}#wordtrail-app .view-exercise .w2-answer.van-button{min-height:47px;padding-top:10px;padding-bottom:10px}#wordtrail-app .view-exercise .w2-answers{gap:8px}#wordtrail-app .practice-footer{min-height:128px;padding-top:6px;padding-bottom:18px;gap:9px}}
+@media(max-width:370px){#wordtrail-app .view-exercise{padding-left:18px;padding-right:18px}#wordtrail-app .practice-footer{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}#wordtrail-app .practice-word{font-size:32px}#wordtrail-app .practice-sentence .w2-sentence{font-size:19px}#wordtrail-app .book-entry.van-button{padding-left:10px;padding-right:10px}#wordtrail-app .book-entry-copy>strong{font-size:14px}}
