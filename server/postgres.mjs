@@ -68,7 +68,8 @@ export async function migrate(pool,{directory=new URL('../postgres/',import.meta
  return applied;
 }
 
-if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+const invokedPath=process.argv[1]?await fs.realpath(process.argv[1]).catch(()=>null):null;
+if(invokedPath&&import.meta.url===pathToFileURL(invokedPath).href){
  if(process.argv[2]!=='migrate'){console.error('Usage: node server/postgres.mjs migrate');process.exitCode=1;}
  else{let pool;try{pool=await createPostgresPool();const applied=await migrate(pool);console.log('Wordtrail migrations complete: '+applied.length);}catch{console.error('Wordtrail migration failed; inspect database access and migration state.');process.exitCode=1;}finally{await pool?.end();}}
 }

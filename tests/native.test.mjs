@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import {pathToFileURL} from 'node:url';
+import {pathToFileURL,fileURLToPath} from 'node:url';
+import {spawnSync} from 'node:child_process';
 import {postgresSQL,createPostgresDatabase,transaction} from '../server/postgres.mjs';
 import {nativeConfig,hashPassword,verifyPassword,createRateLimiter,createNativeApp,loadNativeAssets} from '../server/native.mjs';
 import {catalog} from '../scripts/validate-content.mjs';
@@ -66,4 +67,18 @@ test('native asset loading exposes only the explicit public files with their MIM
   for(const file of files)await fs.writeFile(path.join(directory,file),file);
   const assets=await loadNativeAssets(pathToFileURL(directory+path.sep));assert.equal(Object.keys(assets).length,8);assert.equal(assets['/'].body,'index.html');assert.equal(assets['/app.js'].type,'text/javascript; charset=utf-8');assert.equal(assets['/private.env'],undefined);
  }finally{for(const file of files)await fs.unlink(path.join(directory,file));await fs.rmdir(directory);}
+});
+
+test('CLI entry points run when invoked through the deployment directory symlink',async t=>{
+ const directory=await fs.mkdtemp(path.join(os.tmpdir(),'wordtrail-native-cli-')),link=path.join(directory,'current'),project=fileURLToPath(new URL('../',import.meta.url));
+ let linked=false;
+ try{
+  try{await fs.symlink(project,link,process.platform==='win32'?'junction':'dir');linked=true;}
+  catch(error){if(['EPERM','EACCES','ENOTSUP','EINVAL'].includes(error.code)){t.skip('Directory symlinks are unavailable in this environment');return;}throw error;}
+  const env={...process.env,APP_ORIGIN:'',DATABASE_URL:''};
+  for(const [file,args,message] of [['native.mjs',[],'Wordtrail startup failed'],['postgres.mjs',['migrate'],'Wordtrail migration failed']]){
+   const result=spawnSync(process.execPath,[path.join(link,'server',file),...args],{env,encoding:'utf8',timeout:10000});
+   assert.equal(result.error,undefined);assert.equal(result.status,1);assert(result.stderr.includes(message));assert.equal(result.stdout,'');
+  }
+ }finally{if(linked)await fs.unlink(link);await fs.rmdir(directory);}
 });

@@ -199,7 +199,8 @@ export async function startNative(env=process.env){
  }catch(error){await pool.end();throw error;}
 }
 
-if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+const invokedPath=process.argv[1]?await fs.realpath(process.argv[1]).catch(()=>null):null;
+if(invokedPath&&import.meta.url===pathToFileURL(invokedPath).href){
  try{const app=await startNative();console.log('Wordtrail server ready');for(const signal of ['SIGTERM','SIGINT'])process.once(signal,()=>{void app.close().catch(()=>{process.exitCode=1;});});}
  catch{console.error('Wordtrail startup failed; verify configuration, database migrations, and built assets.');process.exitCode=1;}
 }
