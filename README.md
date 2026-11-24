@@ -93,6 +93,8 @@ npm run build
 
 `.openai/hosting.json` 绑定当前 Sites 项目和 D1 数据库 `DB`。生产输出为 `dist/server/index.js`。发布遵循 Sites 的源代码推送、打包和保存版本流程；保持当前私人访问范围。
 
+独立服务器版本使用 Node.js 24、PostgreSQL 16 和 systemd，访问路径为 `/wordtrail/`。`npm run build` 同时生成 `dist/public` 静态文件；`npm run migrate` 应用独立 PostgreSQL 迁移，`npm start` 启动原生 API。配置写入服务器 `/etc/wordtrail/wordtrail.env`，不提交到 Git。操作步骤、备份和回退见 [原生部署](docs/native-deployment.md)。服务器账号和 Sites 账号分别保存，旧 Sites 的学习记录仍保留在原站。
+
 ## 后续阶段
 
 完整词表的选版与内容扩充、录制或授权音频、完整内容管理界面、真实用户内测指标、其他词书和客户端打包继续迭代。本版先验证真实学习闭环。

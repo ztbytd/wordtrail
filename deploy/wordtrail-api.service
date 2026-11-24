@@ -1,0 +1,35 @@
+[Unit]
+Description=Wordtrail learning API
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=simple
+User=wordtrail
+Group=wordtrail
+WorkingDirectory=/opt/wordtrail/current
+EnvironmentFile=/etc/wordtrail/wordtrail.env
+Environment=NODE_ENV=production
+ExecStart=/opt/wordtrail/runtime/node/bin/node /opt/wordtrail/current/server/native.mjs
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=30
+MemoryHigh=256M
+MemoryMax=384M
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+AmbientCapabilities=
+
+[Install]
+WantedBy=multi-user.target

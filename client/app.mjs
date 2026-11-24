@@ -3,12 +3,14 @@ import {meaningChoices} from '../shared/presentation.mjs';
 import {preparePractice,nextPracticeStep,practiceProgress} from '../shared/practice.mjs';
 import {adoptGuestRecords} from '../shared/device-records.mjs';
 import {sanitizeDraftRecord,draftRecordForRun,draftRecordKey,mergeDraftRecords,draftsFromRecords} from '../shared/drafts.mjs';
-import {requestJSON,readLastSession,rememberSession} from './network.mjs';
+import {requestJSON,readLastSession,rememberSession,normalizeBasePath} from './network.mjs';
 import {loadDeviceState,saveDeviceState,storageScope} from './storage.mjs';
 import {createSpeechController} from './audio.mjs';
 import {createNavigation} from './navigation.mjs';
 import {SKILLS,SKILL_LABELS,lessonsFor,makeQueue,questionById,grade,derive,nextLesson,mergeEvents,sanitizeEvent,runSummary,dayKey} from '../shared/core.mjs';
 const C=window.WORDTRAIL_CONTENT;
+const config=window.WORDTRAIL_CONFIG||{},basePath=normalizeBasePath(config.basePath),localAuth=config.authMode==='local';
+const apiRequest=(url,options={})=>requestJSON(fetch,url,{...options,basePath});
 const {createApp,h,reactive,computed,onMounted,Button,Popup,Search,Progress,Tabbar,TabbarItem,ConfigProvider,Icon,Field}=window.WTUi;
 const uid=()=>crypto.randomUUID();
 const s=reactive({ready:false,view:'home',events:[],ack:[],identity:null,syncing:false,syncError:'',syncedAt:0,localError:'',bookChoice:C.books[0].id,goalChoice:10,query:'',libraryFrom:'home',libraryChoice:C.books[0].id,expanded:0,drafts:{},run:null,answer:'',checked:false,hinted:false,played:false,playing:false,audioError:'',feedbackMessage:'',feedbackText:'',popup:'',wordId:null,summary:null,reviewScope:'all',notice:'',questionStart:0,storageKey:'',draftKey:'',now:Date.now()});
@@ -18,7 +20,7 @@ const lessons=computed(()=>lessonsFor(book.value));
 const activeLesson=computed(()=>nextLesson(C,state.value,book.value.id));
 const currentQ=computed(()=>s.run?s.run.queue[s.run.index]:null);
 const progressCount=computed(()=>lessons.value.filter(l=>state.value.completed[l.id]).length);
-Object.assign(s,{draftRecords:[],draftAck:{},protectedKeys:[],localReadIssue:false,storageUnavailable:false,reviewQuery:'',reviewFilter:'all'});
+Object.assign(s,{draftRecords:[],draftAck:{},protectedKeys:[],localReadIssue:false,storageUnavailable:false,reviewQuery:'',reviewFilter:'all',authMode:'login',authEmail:'',authPassword:'',authConfirm:'',authBusy:false,authError:'',accountError:''});
 let syncPromise=null,sessionPromise=null,syncTimer=null,storage=null,lastPopup='',popupReturnFocus=null;
 const names={book:'description',home:'apps-o',review:'replay',user:'user-o',check:'success',back:'arrow-left',next:'arrow',close:'cross',audio:'volume-o',flag:'flag-o',calendar:'calendar-o',search:'search',hint:'bulb-o',cloud:'cloud-o',lock:'lock',course:'notes-o',edit:'edit',clock:'clock-o',fire:'fire-o',help:'question-o',report:'comment-o',download:'down',settings:'setting-o'};
 const icon=(name,size=18)=>h(Icon,{name:names[name]||name,size,class:'app-icon','aria-hidden':'true'});
@@ -41,6 +43,7 @@ const navigation=createNavigation({host:window,read:()=>({view:s.view,popup:s.po
  if(view==='summary'&&(!s.summary||target.context?.runId!==s.summary.run.id))view='home';
  if(['hint','exit','explanation','feedback'].includes(popup)&&(view!=='exercise'||target.context?.runId!==s.run?.id||target.context?.index!==s.run?.index))popup='';
  if(popup==='word'){if(C.words[target.context?.wordId])s.wordId=target.context.wordId;else popup='';}
+ if(popup==='auth'&&(!localAuth||s.identity?.signedIn))popup='';
  if(!s.popup&&popup)popupReturnFocus={element:document.activeElement,view:s.view,runId:s.run?.id,index:s.run?.index};
  speech.stop();s.view=view;s.popup=popup||'';s.notice='';window.scrollTo({top:0,behavior:'instant'});
  if(view==='exercise'&&!popup)focusQuestion();
@@ -96,13 +99,13 @@ async function sync(){
   let snapshots=pendingDrafts();
   while(remaining.length||snapshots.length){
    const batch=remaining.slice(0,200),drafts=snapshots.splice(0,100).map(record=>({...record,run:record.run?{...record.run,queue:record.run.queue.map(q=>q.id)}:null}));
-   const remote=await requestJSON(fetch,'/api/sync',{method:'POST',expectedUserId:userId,body:{events:batch,drafts}});
+   const remote=await apiRequest('/api/sync',{method:'POST',expectedUserId:userId,body:{events:batch,drafts}});
    if(!current())return;
    s.ack=[...new Set([...s.ack,...remote.accepted])];acceptRemoteDrafts(remote.drafts);remaining=remaining.slice(batch.length);persistLocal({schedule:false,stamp:false});
   }
   let cursor=null;
   do{
-   const remote=await requestJSON(fetch,'/api/state'+(cursor?'?cursor='+encodeURIComponent(cursor):''),{expectedUserId:userId});
+   const remote=await apiRequest('/api/state'+(cursor?'?cursor='+encodeURIComponent(cursor):''),{expectedUserId:userId});
    if(!current())return;
    const events=remote.events.map(event=>sanitizeEvent(event,C));s.events=mergeEvents(events,s.events);s.ack=[...new Set([...s.ack,...events.map(e=>e.id)])];acceptRemoteDrafts(remote.drafts);cursor=remote.nextCursor;
    s.now=Date.now();persistLocal({schedule:false,stamp:false});
@@ -116,7 +119,7 @@ async function reconnect(){
  if(!navigator.onLine)return;
  if(sessionPromise)return sessionPromise;
  sessionPromise=(async()=>{try{
-  const remote=await requestJSON(fetch,'/api/session',{timeoutMs:3500});
+  const remote=await apiRequest('/api/session',{timeoutMs:3500});
   if(typeof remote.signedIn!=='boolean'||(remote.signedIn&&typeof remote.userId!=='string'))throw new Error('登录状态暂时不可用。');
   const identity={...remote,userId:remote.signedIn?remote.userId:null,verified:true};
   const previousId=s.identity?.signedIn?s.identity.userId:null,changed=previousId!==identity.userId;
@@ -130,6 +133,59 @@ async function reconnect(){
  finally{sessionPromise=null;}
  })();return sessionPromise;
 }
+function openAuth(mode='login'){
+ if(!localAuth||s.authBusy)return;
+ s.authMode=mode==='register'?'register':'login';s.authError='';s.accountError='';openPopup('auth');
+}
+function changeAuthMode(){if(!s.authBusy){s.authMode=s.authMode==='login'?'register':'login';s.authError='';}}
+const authFailure=error=>error.status?error.message:error.code==='TIMEOUT'?'请求较慢，请稍后重试。':'网络暂时不可用，请稍后重试。';
+async function submitAuth(){
+ if(!localAuth||s.authBusy)return;
+ const email=s.authEmail.trim(),password=s.authPassword,register=s.authMode==='register';
+ s.authError='';
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){s.authError='请输入有效的邮箱地址。';return;}
+ if(!password){s.authError='请输入密码。';return;}
+ if(register&&password.length<8){s.authError='密码至少需要 8 位。';return;}
+ if(register&&password!==s.authConfirm){s.authError='两次输入的密码不一致。';return;}
+ s.authBusy=true;persistLocal({schedule:false});
+ try{
+  const identity=await apiRequest('/api/auth/'+(register?'register':'login'),{method:'POST',body:{email,password}});
+  if(identity?.signedIn!==true||typeof identity.userId!=='string')throw new Error('登录状态暂时不可用。');
+  // A session request started before the cookie change must finish before the
+  // new identity is read, or its late response could restore the old account.
+  if(sessionPromise)await sessionPromise;
+  await reconnect();
+  if(!s.identity?.verified||!s.identity.signedIn||s.identity.userId!==identity.userId){s.authError='账户已验证，请联网后重试登录。';return;}
+  s.authPassword='';s.authConfirm='';s.authEmail=email;s.authError='';s.accountError='';
+  if(s.popup==='auth')go(s.view,{replace:true});
+ }catch(error){s.authError=authFailure(error);}
+ finally{s.authBusy=false;}
+}
+async function logout(){
+ if(!localAuth||s.authBusy||!s.identity?.signedIn)return;
+ s.authBusy=true;s.accountError='';persistLocal({schedule:false});
+ try{
+  await apiRequest('/api/auth/logout',{method:'POST',body:{}});
+  if(sessionPromise)await sessionPromise;
+  await reconnect();
+  if(s.identity?.signedIn){s.accountError='退出尚未完成，请联网后重试。';return;}
+  s.authPassword='';s.authConfirm='';s.authError='';
+ }catch(error){s.accountError=authFailure(error);}
+ finally{s.authBusy=false;}
+}
+function authForm(){
+ const register=s.authMode==='register';
+ const field=(id,label,props)=>h('div',{class:'auth-field'},[h('label',{for:id},label),h(Field,{id,border:false,readonly:s.authBusy,...props})]);
+ return h('form',{class:'auth-form',onSubmit:event=>{event.preventDefault();void submitAuth();}},[
+  field('auth-email','邮箱',{name:'email',type:'email',inputmode:'email',autocomplete:'username',autocapitalize:'off',spellcheck:false,maxlength:254,placeholder:'输入邮箱地址',modelValue:s.authEmail,'onUpdate:modelValue':value=>{s.authEmail=value;s.authError='';}}),
+  field('auth-password','密码',{name:'password',type:'password',autocomplete:register?'new-password':'current-password',placeholder:register?'至少 8 位':'输入密码',modelValue:s.authPassword,'onUpdate:modelValue':value=>{s.authPassword=value;s.authError='';}}),
+  register?field('auth-confirm','确认密码',{name:'password_confirmation',type:'password',autocomplete:'new-password',placeholder:'再次输入密码',modelValue:s.authConfirm,'onUpdate:modelValue':value=>{s.authConfirm=value;s.authError='';}}):null,
+  s.authError?h('p',{class:'auth-error',role:'alert'},s.authError):null,
+  button(register?'注册并登录':'登录',undefined,{type:'primary',nativeType:'submit',block:true,loading:s.authBusy,disabled:s.authBusy,class:'w2-primary app-button'}),
+  textButton(register?'已有账户？登录':'还没有账户？注册',changeAuthMode),
+  h('p',{class:'auth-note'},'独立版账户，与原 Sites 账户分开。')
+ ]);
+}
 async function initialize(){
  try{storage=localStorage;storage.getItem('wordtrail-check');}catch{const mem=new Map();storage={getItem:k=>mem.get(k)||null,setItem:(k,v)=>mem.set(k,v),removeItem:k=>mem.delete(k)};s.storageUnavailable=true;}
  s.identity=readLastSession(storage);hydrate(s.identity);s.bookChoice=state.value.book;s.goalChoice=state.value.goal;s.ready=true;
@@ -141,7 +197,7 @@ async function initialize(){
   const data=loadDeviceState(storage,s.identity?.signedIn?s.identity.userId:null,C);s.events=mergeEvents(s.events,data.events);s.ack=[...new Set([...s.ack,...data.ack])];acceptRemoteDrafts(data.draftRecords);scheduleSync();
  }});
  setInterval(()=>{s.now=Date.now();void reconnect();},60000);
- if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
+ if('serviceWorker'in navigator)navigator.serviceWorker.register(basePath+'/sw.js',{scope:basePath+'/'}).catch(()=>{});
  void reconnect();
 }
 function cover(b,small=false){return h('div',{class:['w2-cover',b.color==='slate'?'w2-cover-six':'',small?'is-small':''],'aria-hidden':'true'},[h('span',{class:'w2-cover-label'},'CET'),h('span',{class:'w2-cover-number'},b.cover),h('span',{class:'w2-cover-bottom'},'词途')]);}
@@ -242,7 +298,7 @@ function onboarding(){return [
  h('div',{class:'welcome-copy'},[h('h1','选择词书')]),...bookGroupRows(C.books,s.bookChoice,id=>s.bookChoice=id),
  h('div',{class:'w2-section-head'},[h('h2','每日目标')]),
  h('div',{class:'goal-options'},[5,10,15].map(n=>button(n+' 分钟',()=>s.goalChoice=n,{class:['goal-button app-button',s.goalChoice===n?'is-selected':''],'aria-pressed':s.goalChoice===n}))),
- h('div',{class:'bottom-actions'},[primary('摸底找起点',startPlacement),button('直接开始学习',startDirect,{block:true})])
+ h('div',{class:'bottom-actions'},[primary('摸底找起点',startPlacement),button('直接开始学习',startDirect,{block:true}),localAuth?textButton('已有账户？登录',()=>openAuth()):null])
  ];}
 function courses(){
  const draft=s.drafts[book.value.id];
@@ -355,22 +411,24 @@ function profile(){
  const completed=Object.keys(state.value.completed).length,activity=learningActivity(s.events,s.now);
  const milestones=[['第一小课',completed>=1,'book'],['温故知新',Object.values(state.value.runs).some(row=>row.complete&&row.kind==='review'),'review'],['三日坚持',state.value.streak>=3,'fire']];
  return [h('h1',{class:'sr-only'},'我的'),
-  h('section',{class:'learner-identity'},[h('span',{class:'learner-avatar'},icon('user',30)),h('div',[h('h2','学习者'),h('p',book.value.name)]),!s.identity?.signedIn?h('a',{href:'/signin-with-chatgpt?return_to=/',target:'_top',class:'learner-login'},'登录'):null]),
+  h('section',{class:'learner-identity'},[h('span',{class:'learner-avatar'},icon('user',30)),h('div',[h('h2','学习者'),h('p',localAuth&&s.identity?.email?s.identity.email:book.value.name)]),!s.identity?.signedIn?(localAuth?button('登录',()=>openAuth(),{class:'learner-login app-button'}):h('a',{href:'/signin-with-chatgpt?return_to=/',target:'_top',class:'learner-login'},'登录')):null]),
   h('section',{class:'learner-stat-grid'},[[state.value.learned.size,'已练习单词'],[completed,'完成课程'],[state.value.streak,'连续天数']].map(([value,label])=>h('div',[h('strong',String(value)),h('span',label)]))),
   h('section',{class:'activity-card'},[sectionTitle('近7天',h('span',{class:'activity-total'},[h('strong',formatMinutes(activity.totalMinutes)),h('span',' 分钟')])),weekStrip(activity)]),
   h('section',{class:'goal-setting-card'},[sectionTitle('每日目标'),h('div',{class:'goal-options'},[5,10,15].map(n=>button(n+' 分钟',()=>setPreferences({goal:n}),{class:['goal-button app-button',state.value.goal===n?'is-selected':''],'aria-pressed':state.value.goal===n}))) ]),
   h('section',{class:'milestone-card'},[sectionTitle('学习里程碑'),h('div',{class:'milestone-list'},milestones.map(([label,earned,symbol])=>h('div',{class:['milestone',earned?'is-earned':''],'aria-label':label+(earned?'，已获得':'，未获得')},[h('span',{class:'milestone-symbol'},icon(earned?symbol:'lock',23)),h('span',label)])))]),
-  h('div',{class:'learner-settings'},[h('div',{class:'experience-row'},[h('span',[icon('flag',18),'学习经验']),h('strong',state.value.xp+' XP')]),button(h('span',[icon('help',18),'关于词途']),()=>openPopup('about'),{block:true,class:'about-row app-button'})]),
+  h('div',{class:'learner-settings'},[h('div',{class:'experience-row'},[h('span',[icon('flag',18),'学习经验']),h('strong',state.value.xp+' XP')]),button(h('span',[icon('help',18),'关于词途']),()=>openPopup('about'),{block:true,class:'about-row app-button'}),localAuth&&s.identity?.signedIn?button('退出登录',()=>void logout(),{block:true,loading:s.authBusy,disabled:s.authBusy,class:'about-row account-logout app-button'}):null]),
+  localAuth&&s.accountError?h('p',{class:'inline-warning',role:'alert'},s.accountError):null,
   s.syncError&&s.identity?.signedIn?h('p',{class:'inline-warning',role:'status'},s.localError?'云端暂未连接，离线保存也暂不可用。':'进度已暂存，联网后自动保存。'):null
  ];
 }
-async function sendFeedback(){if(!s.feedbackText.trim())return;if(!s.identity?.signedIn||!s.identity.verified){s.feedbackMessage='请先联网并登录后提交，文字会留在当前页面。';return;}s.feedbackMessage='正在提交…';try{await requestJSON(fetch,'/api/feedback',{method:'POST',expectedUserId:s.identity.userId,body:{id:uid(),qid:currentQ.value?.id||'',message:s.feedbackText}});s.feedbackMessage='反馈已保存。';s.feedbackText='';}catch(e){s.feedbackMessage=e.message+'；文字仍保留，可以重试。';}}
+async function sendFeedback(){if(!s.feedbackText.trim())return;if(!s.identity?.signedIn||!s.identity.verified){s.feedbackMessage='请先联网并登录后提交，文字会留在当前页面。';return;}s.feedbackMessage='正在提交…';try{await apiRequest('/api/feedback',{method:'POST',expectedUserId:s.identity.userId,body:{id:uid(),qid:currentQ.value?.id||'',message:s.feedbackText}});s.feedbackMessage='反馈已保存。';s.feedbackText='';}catch(e){s.feedbackMessage=e.message+'；文字仍保留，可以重试。';}}
 function popup(){
  if(s.popup)lastPopup=s.popup;const mode=s.popup||lastPopup;
  const q=currentQ.value;
- const titles={word:'词汇详情',feedback:'题目反馈',hint:'提示',explanation:'解析',exit:'先休息一下？',about:'关于词途'};
+ const titles={word:'词汇详情',feedback:'题目反馈',hint:'提示',explanation:'解析',exit:'先休息一下？',about:'关于词途',auth:s.authMode==='register'?'注册账户':'登录'};
  let body;
- if(mode==='exit')body=h('div',{class:'exit-sheet'},[h('p','暂时退出，下次接着练。结束练习会保留已答记录。'),primary('继续练习',closePopup),button('暂时退出',exitRun,{block:true,class:'exit-secondary app-button'}),textButton('结束本次练习',endRun)]);
+ if(mode==='auth')body=authForm();
+ else if(mode==='exit')body=h('div',{class:'exit-sheet'},[h('p','暂时退出，下次接着练。结束练习会保留已答记录。'),primary('继续练习',closePopup),button('暂时退出',exitRun,{block:true,class:'exit-secondary app-button'}),textButton('结束本次练习',endRun)]);
  else if(mode==='hint'&&q)body=h('div',{class:'hint-sheet'},[
   q.skill==='meaning'?h('p',{class:'hint-example'},q.cloze.replace('____',q.word)):q.skill==='listening'?h('p','首字母 '+q.word[0].toUpperCase()+' · '+q.word.length+' 个字母'):h('p',q.translation),
   q.skill==='spelling'||q.skill==='context'?h('p',{class:'hint-letter'},'首字母 '+q.word[0].toUpperCase()):null,

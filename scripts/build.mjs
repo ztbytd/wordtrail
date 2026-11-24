@@ -24,4 +24,5 @@ for(const [file,type] of [['icon.svg','image/svg+xml'],['manifest.webmanifest','
 fs.writeFileSync('build/assets.json',JSON.stringify(assets));
 await esbuild.build({entryPoints:['server/worker.mjs'],outfile:'dist/server/index.js',bundle:true,format:'esm',platform:'browser',target:'es2022',minify:true,legalComments:'inline'});
 fs.copyFileSync('.openai/hosting.json','dist/.openai/hosting.json');
+const {writeNativeAssets}=await import('./build-native.mjs');writeNativeAssets();
 console.log(JSON.stringify({build:'passed',books:c.books.length,uniqueSenses:Object.keys(c.words).length,lessons:c.books.length*12,workerBytes:fs.statSync('dist/server/index.js').size}));

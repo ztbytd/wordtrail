@@ -1,6 +1,23 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {requestJSON,RequestError,readLastSession,rememberSession} from '../client/network.mjs';
+import {requestJSON,RequestError,readLastSession,rememberSession,normalizeBasePath} from '../client/network.mjs';
+
+test('native API requests use the configured prefix once and preserve query strings',async()=>{
+ const sent=[],fetcher=async url=>{sent.push(url);return Response.json({ok:true});};
+ for(const path of ['/api/session','/api/state?cursor=next','/wordtrail/api/session','https://example.test/api/session','/apiary'])await requestJSON(fetcher,path,{basePath:'/wordtrail/'});
+ assert.deepEqual(sent,['/wordtrail/api/session','/wordtrail/api/state?cursor=next','/wordtrail/api/session','https://example.test/api/session','/apiary']);
+ assert.equal(normalizeBasePath('/'), '');assert.equal(normalizeBasePath('/study/wordtrail/'),'/study/wordtrail');assert.equal(normalizeBasePath('/wordtrail/../'),'');
+});
+
+test('browser configuration applies automatically while explicit Sites mode keeps root API paths',async()=>{
+ const previous=globalThis.window,sent=[];
+ try{
+  globalThis.window={WORDTRAIL_CONFIG:{basePath:'/wordtrail'}};
+  const fetcher=async url=>{sent.push(url);return Response.json({ok:true});};
+  await requestJSON(fetcher,'/api/session');await requestJSON(fetcher,'/api/session',{basePath:''});
+  assert.deepEqual(sent,['/wordtrail/api/session','/api/session']);
+ }finally{if(previous===undefined)delete globalThis.window;else globalThis.window=previous;}
+});
 
 test('account requests carry the expected account and validate the response account',async()=>{
  let sent;

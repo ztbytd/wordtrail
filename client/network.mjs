@@ -2,7 +2,14 @@ export class RequestError extends Error{
  constructor(message,{code='NETWORK',status=0}={}){super(message);this.name='RequestError';this.code=code;this.status=status;}
 }
 
-export async function requestJSON(fetcher,url,{method='GET',body,expectedUserId,timeoutMs=8000}={}){
+export function normalizeBasePath(value=''){
+ if(typeof value!=='string')return '';
+ const path=value.trim().replace(/\/+$/,'');
+ return path&&/^\/(?:[a-zA-Z0-9_-]+\/?)+$/.test(path)?path:'';
+}
+
+export async function requestJSON(fetcher,url,{method='GET',body,expectedUserId,timeoutMs=8000,basePath=globalThis.window?.WORDTRAIL_CONFIG?.basePath}={}){
+ const prefix=normalizeBasePath(basePath),target=typeof url==='string'&&/^\/api(?:\/|\?|$)/.test(url)?prefix+url:url;
  const controller=new AbortController();let timer;
  const headers={'accept':'application/json'};
  if(expectedUserId)headers['x-wordtrail-user']=expectedUserId;
@@ -10,7 +17,7 @@ export async function requestJSON(fetcher,url,{method='GET',body,expectedUserId,
  const timeout=new Promise((_,reject)=>{timer=setTimeout(()=>{reject(new RequestError('网络响应较慢，稍后会自动重试。',{code:'TIMEOUT'}));controller.abort();},timeoutMs);});
  try{
   return await Promise.race([timeout,(async()=>{
-   const response=await fetcher(url,{method,headers,cache:'no-store',credentials:'same-origin',signal:controller.signal,...body!==undefined?{body:JSON.stringify(body)}:{}});
+   const response=await fetcher(target,{method,headers,cache:'no-store',credentials:'same-origin',signal:controller.signal,...body!==undefined?{body:JSON.stringify(body)}:{}});
    let data;try{data=await response.json();}catch{throw new RequestError('服务暂时不可用。',{status:response.status});}
    if(!response.ok)throw new RequestError(data.error||'暂时无法保存进度。',{code:data.code||([401,409,428].includes(response.status)?'SESSION_CHANGED':'NETWORK'),status:response.status});
    if(expectedUserId&&data.userId!==expectedUserId)throw new RequestError('登录状态已变化。',{code:'SESSION_CHANGED',status:409});

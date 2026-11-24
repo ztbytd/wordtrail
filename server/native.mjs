@@ -1,0 +1,205 @@
+import http from 'node:http';
+import fs from 'node:fs/promises';
+import {isIP} from 'node:net';
+import {randomBytes,randomUUID,createHash,scrypt,timingSafeEqual} from 'node:crypto';
+import {promisify} from 'node:util';
+import {pathToFileURL} from 'node:url';
+import {api} from './api.mjs';
+import {createPostgresDatabase,createPostgresPool,transaction} from './postgres.mjs';
+
+const deriveKey=promisify(scrypt),BODY_LIMIT=2000000,SESSION_SECONDS=30*24*60*60,COOKIE='wordtrail_session';
+const SCRYPT={N:32768,r:8,p:1,maxmem:64*1024*1024};
+const tokenHash=token=>createHash('sha256').update(token).digest('hex');
+class HttpError extends Error{constructor(status,message){super(message);this.status=status;}}
+
+export function nativeConfig(env=process.env){
+ if(!env.APP_ORIGIN)throw new Error('APP_ORIGIN is required');
+ const url=new URL(env.APP_ORIGIN);
+ if(!['https:','http:'].includes(url.protocol)||url.username||url.password||url.pathname!=='/'||url.search||url.hash)throw new Error('APP_ORIGIN must be an HTTP origin');
+ const basePath=(env.APP_BASE_PATH||'/wordtrail').replace(/\/$/,'');
+ if(!/^\/(?:[A-Za-z0-9_-]+\/)*[A-Za-z0-9_-]+$/.test(basePath))throw new Error('APP_BASE_PATH must be a dedicated path');
+ const port=Number(env.PORT||3101);if(!Number.isInteger(port)||port<1||port>65535)throw new Error('PORT is invalid');
+ return {origin:url.origin,basePath,host:env.HOST||'127.0.0.1',port};
+}
+
+export async function hashPassword(password){
+ const salt=randomBytes(16),key=await deriveKey(password,salt,64,SCRYPT);
+ return 'scrypt-v1$32768$8$1$'+salt.toString('hex')+'$'+key.toString('hex');
+}
+
+export async function verifyPassword(password,encoded){
+ const match=/^scrypt-v1\$32768\$8\$1\$([a-f0-9]{32})\$([a-f0-9]{128})$/.exec(String(encoded||''));
+ // Missing users take the same expensive path as a known account.
+ const salt=match?Buffer.from(match[1],'hex'):Buffer.alloc(16),expected=match?Buffer.from(match[2],'hex'):Buffer.alloc(64);
+ const actual=await deriveKey(password,salt,64,SCRYPT);
+ return timingSafeEqual(actual,expected)&&!!match;
+}
+
+export function createRateLimiter({now=Date.now,maxEntries=10000}={}){
+ const buckets=new Map();
+ return {take(key,limit,windowMs){
+  const time=now();let bucket=buckets.get(key);
+  if(!bucket||bucket.until<=time){
+   if(buckets.size>=maxEntries){for(const [entry,value] of buckets)if(value.until<=time)buckets.delete(entry);if(buckets.size>=maxEntries&&!bucket)return 60;}
+   bucket={count:0,until:time+windowMs};buckets.set(key,bucket);
+  }
+  if(bucket.count>=limit)return Math.max(1,Math.ceil((bucket.until-time)/1000));bucket.count++;return 0;
+ }};
+}
+
+function response(data,status=200,headers={}){return Response.json(data,{status,headers:{'cache-control':'no-store','x-content-type-options':'nosniff','referrer-policy':'same-origin',...headers}});}
+function sessionCookie(token,basePath,clear=false){return COOKIE+'='+token+'; Path='+basePath+'; HttpOnly; Secure; SameSite=Lax; Max-Age='+(clear?0:SESSION_SECONDS);}
+function readToken(headers){
+ const values=(headers.get('cookie')||'').split(';').map(value=>value.trim()).filter(value=>value.startsWith(COOKIE+'='));
+ if(values.length!==1)return null;const token=values[0].slice(COOKIE.length+1);return /^[A-Za-z0-9_-]{43}$/.test(token)?token:null;
+}
+function remoteIP(request,address){
+ // Only the loopback reverse proxy may supply the address used for throttling.
+ const forwarded=request.headers.get('x-real-ip');
+ if(['127.0.0.1','::1','::ffff:127.0.0.1'].includes(address)&&isIP(forwarded||''))return forwarded;
+ return isIP(address||'')?address:'unknown';
+}
+async function limitedBody(request){
+ const length=Number(request.headers.get('content-length'));if(length>BODY_LIMIT)throw new HttpError(413,'请求过大');
+ if(!request.body)return Buffer.alloc(0);
+ const chunks=[];let size=0;const reader=request.body.getReader();
+ try{while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>BODY_LIMIT){await reader.cancel().catch(()=>{});throw new HttpError(413,'请求过大');}chunks.push(Buffer.from(value));}}
+ finally{reader.releaseLock();}
+ return Buffer.concat(chunks,size);
+}
+function credentials(body){
+ let data;try{data=JSON.parse(body.toString('utf8'));}catch{throw new HttpError(400,'请填写邮箱和密码');}
+ if(!data||typeof data!=='object'||Array.isArray(data)||typeof data.email!=='string'||typeof data.password!=='string')throw new HttpError(400,'请填写邮箱和密码');
+ const email=data.email.trim().toLowerCase(),password=data.password;
+ if(email.length>254||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.includes('\0'))throw new HttpError(400,'请填写有效邮箱');
+ if(password.length<8||password.length>128||Buffer.byteLength(password,'utf8')>512)throw new HttpError(400,'密码需为8至128位');
+ return {email,password};
+}
+function identityHeaders(headers){
+ const clean=new Headers(headers);
+ for(const key of [...clean.keys()])if(/^(?:oai-authenticated-|x-authenticated-|x-forwarded-user$|x-user-id$|remote-user$)/i.test(key))clean.delete(key);
+ return clean;
+}
+
+export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),now=Date.now,limiter=createRateLimiter({now})}){
+ const DB=createPostgresDatabase(pool);let activeHashes=0;
+ async function expensive(work){if(activeHashes>=4)throw new HttpError(429,'请求较多，请稍后重试');activeHashes++;try{return await work();}finally{activeHashes--;}}
+ async function account(headers){
+  const token=readToken(headers);if(!token)return null;
+  const result=await pool.query('SELECT u.id,u.email FROM wordtrail_sessions s JOIN wordtrail_users u ON u.id=s.user_id WHERE s.token_hash=$1 AND s.expires_at>$2',[tokenHash(token),now()]);
+  return result.rows[0]||null;
+ }
+ async function issueSession(client,userId,headers){
+  const old=readToken(headers);if(old)await client.query('DELETE FROM wordtrail_sessions WHERE token_hash=$1',[tokenHash(old)]);
+  const token=randomBytes(32).toString('base64url'),time=now();
+  await client.query('DELETE FROM wordtrail_sessions WHERE expires_at<=$1',[time]);
+  await client.query('INSERT INTO wordtrail_sessions (token_hash,user_id,created_at,expires_at) VALUES ($1,$2,$3,$4)',[tokenHash(token),userId,time,time+SESSION_SECONDS*1000]);
+  return token;
+ }
+ return async function handle(request,{remoteAddress='unknown'}={}){
+  try{
+   const url=new URL(request.url),base=config.basePath;
+   if(url.origin!==config.origin)return response({error:'请求地址无效'},400);
+   if(url.pathname===base)return new Response(null,{status:308,headers:{location:base+'/'+url.search,'cache-control':'no-store'}});
+   if(!url.pathname.startsWith(base+'/'))return response({error:'页面不存在'},404);
+   const path=url.pathname.slice(base.length);
+   if(!path.startsWith('/api/')){
+    if(!['GET','HEAD'].includes(request.method))return response({error:'请求方法无效'},405,{allow:'GET, HEAD'});
+    const asset=assets[path];if(!asset)return response({error:'页面不存在'},404);
+    return new Response(request.method==='HEAD'?null:asset.body,{headers:{'content-type':asset.type,'cache-control':'no-cache','x-content-type-options':'nosniff','referrer-policy':'same-origin','x-frame-options':'DENY','permissions-policy':'camera=(), microphone=(), geolocation=()',...path==='/sw.js'?{'service-worker-allowed':base+'/'}:{}}});
+   }
+   const address=remoteIP(request,remoteAddress),retry=limiter.take('api:'+address,300,60000);
+   if(retry)return response({error:'请求较多，请稍后重试'},429,{'retry-after':String(retry)});
+   const unsafe=!['GET','HEAD','OPTIONS'].includes(request.method);
+   if(unsafe&&(request.headers.get('origin')!==config.origin||request.headers.get('sec-fetch-site')==='cross-site'))return response({error:'请求来源无效'},403);
+   if(path==='/api/health'){
+    if(request.method!=='GET')return response({error:'请求方法无效'},405,{allow:'GET'});
+    await pool.query('SELECT 1');return response({ok:true});
+   }
+   const headers=identityHeaders(request.headers),body=unsafe?await limitedBody(request):null;
+   if(path.startsWith('/api/auth/')){
+    if(!['/api/auth/register','/api/auth/login','/api/auth/logout'].includes(path))return response({error:'接口不存在'},404);
+    if(request.method!=='POST')return response({error:'请求方法无效'},405,{allow:'POST'});
+    if(path==='/api/auth/logout'){
+     const token=readToken(headers);if(token)await pool.query('DELETE FROM wordtrail_sessions WHERE token_hash=$1',[tokenHash(token)]);
+     return response({signedIn:false,userId:null},200,{'set-cookie':sessionCookie('',base,true)});
+    }
+    const authRetry=limiter.take('auth:'+address,40,15*60000);if(authRetry)return response({error:'尝试次数较多，请稍后重试'},429,{'retry-after':String(authRetry)});
+    const {email,password}=credentials(body),emailRetry=limiter.take('email:'+tokenHash(email),10,15*60000);
+    if(emailRetry)return response({error:'尝试次数较多，请稍后重试'},429,{'retry-after':String(emailRetry)});
+    if(path==='/api/auth/register'){
+     const passwordHash=await expensive(()=>hashPassword(password)),userId=randomUUID();let token;
+     try{token=await transaction(pool,async client=>{await client.query('INSERT INTO wordtrail_users (id,email,password_hash,created_at) VALUES ($1,$2,$3,$4)',[userId,email,passwordHash,now()]);return issueSession(client,userId,headers);});}
+     catch(error){if(error.code==='23505')return response({error:'此邮箱已注册，请登录'},409);throw error;}
+     return response({signedIn:true,userId,email},201,{'set-cookie':sessionCookie(token,base)});
+    }
+    const user=(await pool.query('SELECT id,email,password_hash FROM wordtrail_users WHERE email=$1',[email])).rows[0];
+    const valid=await expensive(()=>verifyPassword(password,user?.password_hash));
+    if(!user||!valid)return response({error:'邮箱或密码不正确'},401);
+    const token=await transaction(pool,client=>issueSession(client,user.id,headers));
+    return response({signedIn:true,userId:user.id,email:user.email},200,{'set-cookie':sessionCookie(token,base)});
+   }
+   const user=await account(headers);if(user)headers.set('oai-authenticated-user-id',user.id);
+   const internal=new URL(request.url);internal.pathname=path;
+   const result=await api(new Request(internal,{method:request.method,headers,...body!==null?{body}: {}}),{DB},catalog);
+   if(path==='/api/session'&&result.ok){const data=await result.json();return response({...data,email:user?.email||null});}
+   return result;
+  }catch(error){
+   if(error instanceof HttpError)return response({error:error.message},error.status,error.status===429?{'retry-after':'60'}:{});
+   return response({error:'服务暂时不可用，已保存的学习记录会在恢复后继续同步'},503);
+  }
+ };
+}
+
+function nodeBody(request){
+ return new Promise((resolve,reject)=>{
+  const chunks=[];let size=0,done=false;
+  const fail=error=>{if(done)return;done=true;request.pause();reject(error);};
+  request.on('data',chunk=>{if(done)return;size+=chunk.length;if(size>BODY_LIMIT){fail(new HttpError(413,'请求过大'));return;}chunks.push(chunk);});
+  request.once('end',()=>{if(!done){done=true;resolve(Buffer.concat(chunks,size));}});
+  request.once('error',()=>fail(new HttpError(400,'请求数据不完整')));request.once('aborted',()=>fail(new HttpError(400,'请求数据不完整')));
+ });
+}
+
+export function createNativeServer(handle,config){
+ const server=http.createServer({maxHeaderSize:16384},async(req,res)=>{
+  let result;
+  try{
+   if(!req.url?.startsWith('/')||req.url.startsWith('//'))throw new HttpError(400,'请求地址无效');
+   if(Number(req.headers['content-length'])>BODY_LIMIT)throw new HttpError(413,'请求过大');
+   const headers=new Headers();for(const [key,value] of Object.entries(req.headers))if(value!==undefined)headers.set(key,Array.isArray(value)?value.join(','):value);
+   const body=['GET','HEAD'].includes(req.method)?undefined:await nodeBody(req);
+   result=await handle(new Request(config.origin+req.url,{method:req.method,headers,...body!==undefined?{body}: {}}),{remoteAddress:req.socket.remoteAddress});
+  }catch(error){result=response({error:error instanceof HttpError?error.message:'服务暂时不可用'},error instanceof HttpError?error.status:503);}
+  if(res.destroyed)return;
+  res.writeHead(result.status,{...Object.fromEntries(result.headers),...result.status===413?{connection:'close'}:{}});
+  res.end(Buffer.from(await result.arrayBuffer()),()=>{if(result.status===413)req.destroy();});
+ });
+ server.requestTimeout=30000;server.headersTimeout=10000;server.keepAliveTimeout=5000;server.setTimeout(15000,socket=>socket.destroy());
+ server.on('clientError',(_,socket)=>{if(socket.writable)socket.end('HTTP/1.1 400 Bad Request\r\nConnection: close\r\n\r\n');});
+ return server;
+}
+
+export async function loadNativeAssets(directory=new URL('../dist/public/',import.meta.url)){
+ const types={'index.html':'text/html; charset=utf-8','app.js':'text/javascript; charset=utf-8','style.css':'text/css; charset=utf-8','vendor.js':'text/javascript; charset=utf-8','vendor.css':'text/css; charset=utf-8','icon.svg':'image/svg+xml','manifest.webmanifest':'application/manifest+json','sw.js':'text/javascript; charset=utf-8'};
+ return Object.fromEntries(await Promise.all(Object.entries(types).map(async([file,type])=>[file==='index.html'?'/':'/'+file,{body:await fs.readFile(new URL(file,directory),'utf8'),type}])));
+}
+
+export async function startNative(env=process.env){
+ const config=nativeConfig(env),pool=await createPostgresPool(env.DATABASE_URL);
+ try{
+  // Migrations are an explicit deployment step, never a request/startup side effect.
+  await pool.query('SELECT id FROM wordtrail_users LIMIT 0');await pool.query('SELECT user_id FROM learning_drafts LIMIT 0');
+  const [assets,catalog]=await Promise.all([loadNativeAssets(),fs.readFile(new URL('../content/catalog.json',import.meta.url),'utf8').then(JSON.parse)]);
+  const server=createNativeServer(createNativeApp({pool,catalog,assets,config}),config);
+  await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(config.port,config.host,resolve);});
+  let closing=false;
+  const close=async()=>{if(closing)return;closing=true;const force=setTimeout(()=>server.closeAllConnections(),5000);force.unref();await new Promise(resolve=>server.close(resolve));clearTimeout(force);await pool.end();};
+  return {server,pool,config,close};
+ }catch(error){await pool.end();throw error;}
+}
+
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+ try{const app=await startNative();console.log('Wordtrail server ready');for(const signal of ['SIGTERM','SIGINT'])process.once(signal,()=>{void app.close().catch(()=>{process.exitCode=1;});});}
+ catch{console.error('Wordtrail startup failed; verify configuration, database migrations, and built assets.');process.exitCode=1;}
+}

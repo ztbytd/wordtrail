@@ -181,6 +181,18 @@
 #wordtrail-app .practice-instruction{display:block}
 .app-popup .word-detail>.w2-primary{margin-top:18px}
 .app-popup .exit-sheet>.w2-text-button{width:100%;margin-top:5px}
+.app-popup .auth-form{display:flex;flex-direction:column;gap:16px;padding-top:2px}
+.app-popup .auth-field{display:flex;flex-direction:column;gap:7px}
+.app-popup .auth-field>label{font-size:13px;line-height:1.6;color:var(--w2-ink)}
+.app-popup .auth-field .van-field{border:1px solid var(--w2-line);border-radius:12px;background:light-dark(#f5f7fb,#252d40);padding:11px 13px}
+.app-popup .auth-field .van-field__control{font-size:16px;line-height:1.5;color:var(--w2-ink)}
+.app-popup .auth-form>.w2-primary{height:46px;min-height:46px;margin-top:3px;font-size:15px}
+.app-popup .auth-form>.w2-text-button{height:30px;min-height:30px;margin-top:-6px;font-size:13px}
+.app-popup .auth-note{font-size:12px;line-height:1.7;color:var(--w2-muted);text-align:center;margin:0}
+.app-popup .auth-error{font-size:13px;line-height:1.7;color:light-dark(#a44528,#f5b29d);margin:0}
+#wordtrail-app .learner-login.van-button{padding:0 14px;height:35px;font-size:13px}
+#wordtrail-app .learner-identity p{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#wordtrail-app .account-logout.van-button{border-top:1px solid var(--w2-line);color:var(--w2-muted)}
 .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
 @media(min-width:600px){#wordtrail-app .is-dashboard .w2-main{min-height:calc(100dvh - 110px)}#wordtrail-app .is-dashboard .view-courses,#wordtrail-app .is-dashboard .view-intro,#wordtrail-app .is-dashboard .view-summary{min-height:calc(100dvh - 44px)}}
 @media(max-width:370px){#wordtrail-app .is-dashboard .w2-main{padding-left:17px;padding-right:17px;gap:16px}#wordtrail-app .study-hero{padding:18px}#wordtrail-app .study-book-copy h2{font-size:18px}#wordtrail-app .study-book-heading .w2-cover{width:61px;height:85px}#wordtrail-app .learning-shortcut.van-button{padding:14px;min-height:124px}#wordtrail-app .learner-stat-grid span{font-size:12px}#wordtrail-app .course-row-copy strong{font-size:14px}#wordtrail-app .course-node{width:29px;height:31px}#wordtrail-app .course-row-content{gap:8px}#wordtrail-app .activity-week{gap:3px}}

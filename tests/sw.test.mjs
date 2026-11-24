@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import {nativeBody} from '../scripts/build-native.mjs';
 
 const ORIGIN='https://wordtrail.test';
 const swSource=fs.readFileSync(new URL('../client/sw.js',import.meta.url),'utf8');
@@ -29,7 +30,7 @@ function assetResponse(request){
  };
  const [type,body]=assets[path]||['text/plain','not found'];return new Response(body,{status:assets[path]?200:404,headers:{'content-type':type}});
 }
-function harness({version='release-one',storage=cacheStorage(),fetchImpl=assetResponse}={}){
+function harness({version='release-one',storage=cacheStorage(),fetchImpl=assetResponse,source=swSource}={}){
  const listeners=new Map(),timers=new Map(),calls=[];
  const state={skipped:0,claimed:0,aborted:0};let timerId=0;
  const context=vm.createContext({URL,Request,Response,AbortController,encodeURIComponent,Promise,Error,
@@ -38,7 +39,7 @@ function harness({version='release-one',storage=cacheStorage(),fetchImpl=assetRe
   fetch(request,options){calls.push({request,options});options?.signal?.addEventListener('abort',()=>state.aborted++);return fetchImpl(request,options);},
   setTimeout(callback,milliseconds){const id=++timerId;timers.set(id,{callback,milliseconds});return id;},clearTimeout(id){timers.delete(id);}
  });
- vm.runInContext(swSource.replaceAll('__ASSET_VERSION__',version),context);
+ vm.runInContext(source.replaceAll('__ASSET_VERSION__',version),context);
  return {version,storage,state,calls,timers,
   get cacheName(){return vm.runInContext('CACHE',context);},
   get assets(){return [...vm.runInContext('ASSETS',context)];},
@@ -61,6 +62,18 @@ test('only exact shell GET routes and the current asset version are intercepted'
  assert.equal(h.request('/app.js?v=release-one',{method:'POST'}).intercepted,false);
  assert.equal(h.request('https://other.test/app.js?v=release-one').intercepted,false);
  assert.equal(h.calls.length,0);
+});
+
+test('the native subpath shell remains offline-capable without touching quiz routes or caches',async()=>{
+ const source=nativeBody('/sw.js',swSource,{base:'/wordtrail',previous:'__ASSET_VERSION__',version:'native-release'}),storage=cacheStorage();
+ await storage.open('quiz-shell-production');let online=true;
+ const h=harness({source,storage,fetchImpl:request=>{
+  if(!online)throw new Error('offline');const url=new URL(request.url);url.pathname=url.pathname.slice('/wordtrail'.length);return assetResponse(new Request(url));
+ }});
+ assert(h.assets.every(path=>path.startsWith('/wordtrail/')));await h.lifecycle('install');await h.lifecycle('activate');
+ assert(storage.stores.has('quiz-shell-production'));
+ for(const path of ['/quiz/','/quiz/api/v1/health','/wordtrail/api/session','/wordtrail/api/auth/login','/'])assert.equal(h.request(path).intercepted,false,path);
+ online=false;const request=h.request('/wordtrail/');assert.equal(request.intercepted,true);assert.match(await(await request.response).text(),/wordtrail-app/);await request.finish();
 });
 
 test('installation reloads and validates the entire shell before becoming ready',async()=>{
