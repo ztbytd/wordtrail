@@ -4,6 +4,9 @@
 #wordtrail-app .dashboard-header{height:67px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-shrink:0;margin-bottom:-2px}
 #wordtrail-app .dashboard-title{display:flex;align-items:center;gap:7px;min-width:0}
 #wordtrail-app .dashboard-title h1{font-size:22px;font-weight:650;line-height:1.5;letter-spacing:-.4px}
+#wordtrail-app .view-home .dashboard-header{height:48px;margin-bottom:0}
+#wordtrail-app .view-home .dashboard-title h1{font-size:18px;font-weight:600}
+#wordtrail-app .is-dashboard .view-review,#wordtrail-app .is-dashboard .view-profile{padding-top:max(18px,env(safe-area-inset-top))}
 #wordtrail-app .dashboard-back.van-button{padding:0;width:36px;height:42px;margin-left:-9px;border:0;background:transparent;color:var(--w2-ink);flex-shrink:0}
 #wordtrail-app .dashboard-streak{display:flex;align-items:center;gap:5px;white-space:nowrap;font-size:13px;font-weight:500;background:var(--w2-surface);border:1px solid var(--w2-line);border-radius:24px;padding:6px 11px;color:var(--w2-ink)}
 #wordtrail-app .dashboard-streak .app-icon{color:light-dark(#c78c41,#efc68f)}
