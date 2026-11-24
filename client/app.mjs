@@ -342,7 +342,7 @@ function exercise(){
   button([icon('audio',17),'慢速播放'],()=>say(q.word,.65,true),{class:'pronunciation-chip app-button','aria-label':'慢速播放'}),
   s.audioError?h('p',{class:'practice-audio-error'},s.audioError):null
  ]);
- else{const parts=q.cloze.split('____');prompt=h('div',{class:'practice-sentence'},[h('p',{class:'w2-sentence'},[parts[0],h('em','____'),parts[1]]),h('p',{class:'spelling-meaning'},q.meaning)]);}
+ else{const parts=q.cloze.split('____');prompt=h('div',{class:'practice-sentence'},[h('p',{class:'w2-sentence'},[parts[0],h('em','____'),parts[1]]),q.skill==='spelling'?h('p',{class:'spelling-meaning'},q.meaning):null]);}
  const choices=q.skill==='meaning'?meaningChoices(C,q):q.options.map(word=>({value:word,label:word}));
  const answer=q.skill==='spelling'?h(Field,{
   modelValue:s.answer,'onUpdate:modelValue':v=>{if(!s.checked){s.answer=v;s.run.input=v;persistLocal();}},
@@ -374,20 +374,26 @@ function summary(){
  const x=s.summary;if(!x)return [primary('返回学习',()=>go('home'))];
  const {run,stats,result}=x,placement=run.kind==='placement',challenge=run.kind==='challenge',ratio=stats.valid?Math.round(stats.correct/stats.valid*100):0;
  const checkpoint=run.kind==='lesson'&&lessonsFor(C.books.find(b=>b.id===run.bookId)).find(l=>l.id===run.lessonId)?.kind==='checkpoint';
+ const firstByQ=new Map();for(const e of s.events.filter(e=>e.type==='attempt'&&e.runId===run.id).sort((a,b)=>a.index-b.index))if(!firstByQ.has(e.qid))firstByQ.set(e.qid,e);
+ const missed=new Set([...firstByQ.values()].filter(e=>!e.skipped&&(!e.correct||e.hinted)).map(e=>e.qid.split('|')[0]));
+ const wordIds=[...new Set((run.queue||[]).map(q=>q.wordId))].filter(id=>C.words[id]).sort((a,b)=>Number(missed.has(b))-Number(missed.has(a)));
  const title=placement?'找到你的学习起点':challenge?(result?.pass?'挑战通过':'挑战已完成'):checkpoint?(result?.pass?'检测通过':'再巩固一下'):'本课完成';
  return [h('section',{class:'learning-result'},[
   h('span',{class:'result-symbol'},icon('check',33)),h('h1',title),
   placement?h('p','建议从第 '+((state.value.recommended[run.bookId]||0)+1)+' 单元开始'):challenge&&!result?.pass?h('p','先巩固前面的词汇，再来挑战'):checkpoint&&!result?.pass?h('p','首次正确率达到 80% 可通过检测'):null,
   h('div',{class:'result-stat-grid'},[h('div',[h('strong',ratio+'%'),h('span','首次正确率')]),h('div',[h('strong',stats.corrected+' 题'),h('span','纠错完成')])]),
   stats.skipped?h('p',{class:'result-listening-note'},stats.skipped+' 道听力留待下次练习'):null
- ]),h('div',{class:'dashboard-bottom-action'},[primary(placement?'开始学习':challenge?'返回课程':'完成',()=>go(challenge?'courses':'home'))])];
+ ]),!placement&&wordIds.length?h('section',{class:'result-words','aria-label':'本次单词'},[
+  sectionTitle(run.kind==='lesson'?'本课单词':'本次单词',h('span',{class:'dashboard-meta'},missed.size?missed.size+' 个答错过':wordIds.length+' 词')),
+  h('div',{class:'preview-word-list'},wordIds.map(id=>{const word=C.words[id];return h('div',{class:'preview-word'},[h('div',[h('strong',[word.word,missed.has(id)?h('span',{class:'weak-word-label'},'答错过'):null]),h('p',word.meaning)]),button(icon('audio',20),()=>say(word.word),{'aria-label':'朗读'+word.word,class:'word-audio-button app-button'})]);}))
+ ]):null,h('div',{class:'dashboard-bottom-action'},[primary(placement?'开始学习':challenge?'返回课程':'完成',()=>go(challenge?'courses':'home'))])];
 }
 function review(){
  const scope=new Set(s.reviewScope==='current'?book.value.units.flatMap(u=>u.words):Object.keys(C.words));
  const due=state.value.dueWords.filter(id=>scope.has(id)),learned=[...state.value.learned].filter(id=>scope.has(id));
  const weak=new Set(Object.values(state.value.skills).filter(row=>row.status==='weak'&&scope.has(row.wordId)).map(row=>row.wordId)),draft=s.drafts[book.value.id];
  const query=s.reviewQuery.trim().toLowerCase(),dueSet=new Set(due),display=learned.filter(id=>(s.reviewFilter==='due'?dueSet.has(id):s.reviewFilter==='weak'?weak.has(id):true)&&(!query||[C.words[id].word,C.words[id].meaning].join(' ').toLowerCase().includes(query))).sort((a,b)=>Number(dueSet.has(b))-Number(dueSet.has(a))||C.words[a].word.localeCompare(C.words[b].word));
- return [h('h1',{class:'sr-only'},'复习'),
+ return [dashboardHeader('复习'),
   h('div',{class:'review-scope',role:'group','aria-label':'复习范围'},[['all','全部词书'],['current','当前词书']].map(([key,label])=>button(label,()=>s.reviewScope=key,{class:['review-scope-button app-button',s.reviewScope===key?'is-selected':''],'aria-pressed':s.reviewScope===key}))),
   h('section',{class:'review-focus-card'},[
    h('div',{class:'review-focus-heading'},[h('div',[h('span',{class:'dashboard-eyebrow'},'待复习单词'),h('p',{class:'review-total'},[h('strong',String(due.length)),h('span',' 个')])]),h('span',{class:'review-focus-symbol'},icon('review',34))]),
@@ -411,7 +417,7 @@ function profile(){
  const completed=Object.keys(state.value.completed).length,activity=learningActivity(s.events,s.now);
  const milestones=[['第一小课',completed>=1,'book'],['温故知新',Object.values(state.value.runs).some(row=>row.complete&&row.kind==='review'),'review'],['三日坚持',state.value.streak>=3,'fire']];
  return [h('h1',{class:'sr-only'},'我的'),
-  h('section',{class:'learner-identity'},[h('span',{class:'learner-avatar'},icon('user',30)),h('div',[h('h2','学习者'),h('p',localAuth&&s.identity?.email?s.identity.email:book.value.name)]),!s.identity?.signedIn?(localAuth?button('登录',()=>openAuth(),{class:'learner-login app-button'}):h('a',{href:'/signin-with-chatgpt?return_to=/',target:'_top',class:'learner-login'},'登录')):null]),
+  h('section',{class:'learner-identity'},[h('span',{class:'learner-avatar'},icon('user',30)),h('div',[h('h2','学习者'),h('p',localAuth&&s.identity?.email?s.identity.email:s.identity?.signedIn?book.value.name:'登录后可在其他设备同步进度')]),!s.identity?.signedIn?(localAuth?button('登录',()=>openAuth(),{class:'learner-login app-button'}):h('a',{href:'/signin-with-chatgpt?return_to=/',target:'_top',class:'learner-login'},'登录')):null]),
   h('section',{class:'learner-stat-grid'},[[state.value.learned.size,'已练习单词'],[completed,'完成课程'],[state.value.streak,'连续天数']].map(([value,label])=>h('div',[h('strong',String(value)),h('span',label)]))),
   h('section',{class:'activity-card'},[sectionTitle('近7天',h('span',{class:'activity-total'},[h('strong',formatMinutes(activity.totalMinutes)),h('span',' 分钟')])),weekStrip(activity)]),
   h('section',{class:'goal-setting-card'},[sectionTitle('每日目标'),h('div',{class:'goal-options'},[5,10,15].map(n=>button(n+' 分钟',()=>setPreferences({goal:n}),{class:['goal-button app-button',state.value.goal===n?'is-selected':''],'aria-pressed':state.value.goal===n}))) ]),
