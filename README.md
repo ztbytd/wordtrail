@@ -1,6 +1,8 @@
 # 词途 · 手机网页内测版
 
-本项目是可运行的 Vue 3 + Vant 移动网页应用，包含学习页面、课程内容、学习记录、复习排程、云端 API 和本地 SQLite 开发环境。
+词途是按词书学习英语的手机网页应用，界面使用 Vue 3 + Vant（已打包在 `vendor/`），包含学习页面、课程内容、学习记录、复习排程和同步 API。
+
+正式版本部署在独立服务器上，使用 Node.js 24、PostgreSQL 16 和 systemd，访问路径为 `/wordtrail/`，账号为词途自己的邮箱账号。本地开发使用 SQLite。原 Sites 托管版本仍保留，见文末“旧 Sites 版本”。
 
 ## 当前内容范围
 
@@ -9,7 +11,7 @@
 - 当前是试学内容，不代表完整考试词表；词书页和使用说明会标明范围。
 - 听辨使用设备提供的英语语音。没有英语语音时可跳过，听辨保持待确认。
 
-## 启动
+## 本地开发
 
 需要 Node.js 24 或更高版本。
 
@@ -23,7 +25,7 @@ npm run dev
 
 本地开发数据库在 `.local/wordtrail.sqlite`，只在启动开发服务时应用迁移。源码、部署包和源码归档都不包含个人学习数据库。
 
-本地“登录”只模拟开发账号；正式托管版本使用 Sites 提供的登录身份，开发模拟代码不进入生产 Worker。
+本地“登录”只模拟开发账号，仅用于开发服务。正式版本使用词途自己的邮箱账号，会话保存在 HttpOnly、Secure 的 cookie 中；账号与原 Sites 账号互不相通。
 
 ## 已实现的学习流程
 
@@ -69,7 +71,7 @@ npm run build
 ## 数据与同步
 
 - 浏览器按当前登录身份分开保存记录；匿名试学使用独立命名空间。
-- 云端以 Sites 注入的稳定用户 ID 归属记录，不接受客户端指定账号。
+- 服务端以登录会话对应的用户 ID 归属记录，不接受客户端指定账号。独立服务器使用词途邮箱账号，旧 Sites 版本使用 Sites 注入的用户 ID。
 - 客户端同时声明预期账号；身份漂移时拒绝读写并重新校验，避免旧标签页把记录写入新账号。
 - 记录 ID 去重；重复提交不会重复计入课程或奖励。
 - 学习记录按事件合并，课程进度、解锁和词义能力分别计算。
@@ -83,17 +85,45 @@ npm run build
 
 - `client/`：页面、交互、样式、安装清单与离线壳。
 - `shared/core.mjs`：出题、判分、课程、复习和记录合并逻辑。
-- `server/api.mjs`：身份隔离、云端同步和题目反馈。
-- `server/worker.mjs`：生产 Worker 入口。
-- `drizzle/`：数据库迁移，已发布迁移后续只追加。
-- `tests/`：学习与 API 测试。
+- `shared/`：练习流程、草稿、设备记录和活动统计等其余共用逻辑。
+- `server/api.mjs`：身份隔离、云端同步和题目反馈，两种部署共用。
+- `server/native.mjs`：独立服务器入口，负责邮箱账号、会话和 HTTP 服务。
+- `server/postgres.mjs`：PostgreSQL 连接与迁移（`npm run migrate`）。
+- `postgres/`：独立服务器的数据库迁移，已发布迁移后续只追加。
+- `deploy/`：发布、仅前端更新、回退、备份验证、代理配置和 systemd 服务文件。
+- `scripts/`：内容校验、开发服务、构建和发布打包。
+- `server/worker.mjs`、`drizzle/`：旧 Sites 版本的 Worker 入口和 D1 迁移。本地开发服务和接口测试仍用 `drizzle/` 建本地库，不能删除。
+- `tests/`：学习、API、离线壳和部署测试；`tests/native-postgres.integration.mjs` 需连接真实 PostgreSQL 单独运行。
 - `vendor/`：已打包 Vue/Vant 与对应 MIT notices，运行时不依赖组件 CDN。
 
-## 发布
+## 发布（独立服务器）
 
-`.openai/hosting.json` 绑定当前 Sites 项目和 D1 数据库 `DB`。生产输出为 `dist/server/index.js`。发布遵循 Sites 的源代码推送、打包和保存版本流程；保持当前私人访问范围。
+在已提交的版本上构建并打包，构建提交必须与发布提交一致：
 
-独立服务器版本使用 Node.js 24、PostgreSQL 16 和 systemd，访问路径为 `/wordtrail/`。`npm run build` 同时生成 `dist/public` 静态文件；`npm run migrate` 应用独立 PostgreSQL 迁移，`npm start` 启动原生 API。配置写入服务器 `/etc/wordtrail/wordtrail.env`，不提交到 Git。操作步骤、备份和回退见 [原生部署](docs/native-deployment.md)。服务器账号和 Sites 账号分别保存，旧 Sites 的学习记录仍保留在原站。
+```sh
+npm ci
+npm test
+npm run build
+node scripts/package-native.mjs ../wordtrail-native.tar.gz
+```
+
+`npm run build` 生成 `dist/public/` 静态文件（独立服务器使用），同时生成旧 Sites 版本的 `dist/server/index.js`。
+
+在服务器上核对包哈希并解压后，由 root 执行：
+
+| 场景 | 命令 |
+| --- | --- |
+| 全量更新 | `bash <解压目录>/deploy/release.sh <解压目录>` |
+| 含数据库迁移 | 追加 `--migrate`；不加时要求 `postgres/` 与当前版本完全一致 |
+| 仅更新界面 | 追加 `--frontend-only`；只切换静态文件，API 不重启 |
+| 回退 | `bash /opt/wordtrail/current/deploy/rollback.sh /var/backups/wordtrail/release-<编号>` |
+| 备份并验证恢复 | `bash /opt/wordtrail/current/deploy/backup.sh --verify` |
+
+每次发布前会自动备份数据库，并恢复到隔离库核对行数和内容哈希，通过后才切换版本。服务器配置在 `/etc/wordtrail/wordtrail.env`（root 所有，权限 0600），不进入 Git 或发布包。本地也可用 `npm run migrate` 和 `npm start` 连接 PostgreSQL 启动独立后端。完整步骤、代理配置和数据恢复见 [原生部署](docs/native-deployment.md)。
+
+## 旧 Sites 版本
+
+`.openai/hosting.json` 绑定原 Sites 项目和 D1 数据库 `DB`，生产输出为 `dist/server/index.js`，按 Sites 的源代码推送、打包和保存版本流程发布，保持私人访问范围。Sites 账号与词途独立账号分开保存；原 Sites 的学习记录仍保留在原站，未迁入独立服务器。
 
 ## 后续阶段
 
