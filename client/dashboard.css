@@ -168,5 +168,16 @@
 #wordtrail-app .is-dashboard .van-tabbar-item__icon{height:29px;min-width:43px;border-radius:11px;display:flex;align-items:center;justify-content:center;margin-bottom:2px}
 #wordtrail-app .is-dashboard .van-tabbar-item--active .van-tabbar-item__icon{background:var(--w2-tint)}
 .app-popup{--w2-blue:light-dark(#5964d5,#b6baff)}
+#wordtrail-app .review-list-tools{display:flex;flex-direction:column;gap:12px}
+#wordtrail-app .review-search{padding:0;background:transparent}
+#wordtrail-app .review-search .van-search__content{border-radius:12px;background:var(--w2-surface)}
+#wordtrail-app .review-filters{display:flex;gap:8px}
+#wordtrail-app .review-filter.van-button{height:32px;padding:0 14px;border:1px solid transparent;border-radius:10px;background:transparent;font-size:12px;color:var(--w2-muted)}
+#wordtrail-app .review-filter.is-selected.van-button{background:var(--w2-tint);color:var(--w2-blue)}
+#wordtrail-app .practice-prompt-zone:focus{outline:none}
+#wordtrail-app .practice-instruction{display:block}
+.app-popup .word-detail>.w2-primary{margin-top:18px}
+.app-popup .exit-sheet>.w2-text-button{width:100%;margin-top:5px}
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
 @media(min-width:600px){#wordtrail-app .is-dashboard .w2-main{min-height:calc(100dvh - 110px)}#wordtrail-app .is-dashboard .view-courses,#wordtrail-app .is-dashboard .view-intro,#wordtrail-app .is-dashboard .view-summary{min-height:calc(100dvh - 44px)}}
 @media(max-width:370px){#wordtrail-app .is-dashboard .w2-main{padding-left:17px;padding-right:17px;gap:16px}#wordtrail-app .study-hero{padding:18px}#wordtrail-app .study-book-copy h2{font-size:18px}#wordtrail-app .study-book-heading .w2-cover{width:61px;height:85px}#wordtrail-app .learning-shortcut.van-button{padding:14px;min-height:124px}#wordtrail-app .learner-stat-grid span{font-size:12px}#wordtrail-app .course-row-copy strong{font-size:14px}#wordtrail-app .course-node{width:29px;height:31px}#wordtrail-app .course-row-content{gap:8px}#wordtrail-app .activity-week{gap:3px}}
