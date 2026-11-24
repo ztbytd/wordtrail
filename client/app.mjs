@@ -236,6 +236,7 @@ function home(){
  const b=book.value,draft=s.drafts[b.id],target=Math.max(1,Math.round(state.value.goal/5)),goalPercent=Math.min(100,state.value.todayDone/target*100);
  const l=(draft?.lessonId&&lessons.value.find(x=>x.id===draft.lessonId))||activeLesson.value;
  const allDone=progressCount.value===lessons.value.length;
+ const activity=learningActivity(s.events,s.now);
  const taskTitle=draft?(draft.kind==='review'?'巩固已学单词':draft.kind==='placement'?'学习起点摸底':draft.kind==='challenge'?'单元挑战':l.title):allDone?'复习已学内容':l.title;
  const taskMeta=draft?'已保存至第 '+(draft.index+1)+' 题':allDone?'继续巩固已学单词':l.unitName+' · 约 '+l.minutes+' 分钟';
  return [dashboardHeader('词途',null,h('span',{class:'dashboard-streak'},[icon('fire',15),state.value.streak+' 天'])),
@@ -253,6 +254,7 @@ function home(){
    button(h('span',{class:'shortcut-content'},[h('span',{class:'shortcut-symbol is-review'},icon('review',22)),h('strong','到期复习'),h('span',{class:'shortcut-value'},[h('b',String(state.value.dueWords.length)),h('span',' 个单词')])]),()=>go('review'),{class:'learning-shortcut app-button','aria-label':'查看到期复习'}),
    button(h('span',{class:'shortcut-content'},[h('span',{class:'shortcut-symbol is-course'},icon('course',22)),h('strong','全部课程'),h('span',{class:'shortcut-value'},[h('b',String(b.units.length)),h('span',' 个单元')])]),()=>go('courses'),{class:'learning-shortcut app-button','aria-label':'全部课程'})
   ]),
+  h('section',{class:'activity-card home-activity'},[sectionTitle('近7天',h('span',{class:'activity-total'},[h('strong',formatMinutes(activity.totalMinutes)),h('span',' 分钟')])),weekStrip(activity)]),
   h('div',{class:'home-learning-footnote'},[h('span','本书已练习 '+b.units.flatMap(u=>u.words).filter(id=>state.value.learned.has(id)).length+' 词'),h('span','完成 '+progressCount.value+' 课')])
  ];
 }
