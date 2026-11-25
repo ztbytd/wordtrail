@@ -57,6 +57,7 @@ npm run dev
 - 已发布的义项 ID 不能删除：不再教授时在词条上加 `"retired": true`（词书不能再引用，复习也不再抽到，旧记录仍可解析）；需要改名或合并时在 `content/aliases.json` 写 `"旧ID": "新ID"`。
 - `content/published-ids.json`：所有发布过的义项 ID，校验时发现其中的 ID 既不在词条里、也没有别名就报错。每次上线新内容后运行 `node scripts/validate-content.mjs --record-published` 追加新 ID 并提交。
 - 课程数据带 `contentVersion`（词书、词条和别名的内容哈希），内容一改就会变化。
+- `scripts/draft-content.mjs`：AI 初稿。输入词表（每行一个词，可写 `单词|释义提示`），调用兼容 OpenAI 聊天接口的模型生成 `draft` 词条，按构建同样的结构和内容规则校验，不通过时带着错误重试一次；结果默认写入 `content/drafts/`，不进入构建，编辑审校后再移到 `content/words/`。需要环境变量 `WORDTRAIL_AI_KEY`、`WORDTRAIL_AI_MODEL`，可选 `WORDTRAIL_AI_URL`；没有配置时只提示并退出。编写要求见 [内容编写规范](docs/content-style-guide.md)。
 - `scripts/convert-words.mjs`：把旧版 `content/words.txt`（`|` 分隔）一次性转成上面的 JSON 格式，转换结果与原内容不一致时不写文件。
 - `content/catalog.json`：构建时生成的课程数据，不手工编辑。
 
