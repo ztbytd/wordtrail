@@ -28,6 +28,14 @@ function button(label,onClick,opts={}){return h(Button,{class:'app-button cursor
 const primary=(label,onClick,disabled=false)=>button(label,onClick,{type:'primary',block:true,disabled,class:'w2-primary app-button'});
 const textButton=(label,onClick)=>button(label,onClick,{class:'w2-text-button app-button'});
 const bar=(value)=>h(Progress,{percentage:Math.max(0,Math.min(100,value)),showPivot:false,strokeWidth:4,color:'var(--w2-blue)',trackColor:'var(--w2-track)'});
+// Theme: 'light' / 'dark' pin color-scheme on <html>; 'system' restores the
+// stylesheet default (light dark). The choice is mirrored to localStorage so
+// the inline script in index.html can apply it before first paint.
+function applyTheme(theme){
+ const value=theme==='light'||theme==='dark'?theme:'';const root=document.documentElement;
+ if(root.style.colorScheme===value)return;root.style.colorScheme=value;
+ try{localStorage.setItem('wordtrail-theme',value||'system');}catch{}
+}
 function flash(text){s.notice=text;setTimeout(()=>{if(s.notice===text)s.notice='';},4500);}
 const speech=createSpeechController({synth:window.speechSynthesis,Utterance:window.SpeechSynthesisUtterance,
  onState:patch=>Object.assign(s,patch),onPlayed:context=>{
@@ -423,6 +431,7 @@ function profile(){
   h('section',{class:'learner-stat-grid'},[[state.value.learned.size,'已练习单词'],[completed,'完成课程'],[state.value.streak,'连续天数']].map(([value,label])=>h('div',[h('strong',String(value)),h('span',label)]))),
   h('section',{class:'activity-card'},[sectionTitle('近7天',h('span',{class:'activity-total'},[h('strong',formatMinutes(activity.totalMinutes)),h('span',' 分钟')])),weekStrip(activity)]),
   h('section',{class:'goal-setting-card'},[sectionTitle('每日目标'),h('div',{class:'goal-options'},[5,10,15].map(n=>button(n+' 分钟',()=>setPreferences({goal:n}),{class:['goal-button app-button',state.value.goal===n?'is-selected':''],'aria-pressed':state.value.goal===n}))) ]),
+  h('section',{class:'goal-setting-card theme-setting-card'},[sectionTitle('外观'),h('div',{class:'goal-options'},[['system','跟随系统'],['light','浅色'],['dark','深色']].map(([value,label])=>button(label,()=>setPreferences({theme:value}),{class:['goal-button app-button',state.value.theme===value?'is-selected':''],'aria-pressed':state.value.theme===value})))]),
   h('section',{class:'milestone-card'},[sectionTitle('学习里程碑'),h('div',{class:'milestone-list'},milestones.map(([label,earned,symbol])=>h('div',{class:['milestone',earned?'is-earned':''],'aria-label':label+(earned?'，已获得':'，未获得')},[h('span',{class:'milestone-symbol'},icon(earned?symbol:'lock',23)),h('span',label)])))]),
   h('div',{class:'learner-settings'},[h('div',{class:'experience-row'},[h('span',[icon('flag',18),'学习经验']),h('strong',state.value.xp+' XP')]),button(h('span',[icon('help',18),'关于词途']),()=>openPopup('about'),{block:true,class:'about-row app-button'}),localAuth&&s.identity?.signedIn?button('退出登录',()=>void logout(),{block:true,loading:s.authBusy,disabled:s.authBusy,class:'about-row account-logout app-button'}):null]),
   localAuth&&s.accountError?h('p',{class:'inline-warning',role:'alert'},s.accountError):null,
@@ -465,9 +474,9 @@ function popup(){
  ]);
 }
 const screens={onboarding,home,library,courses,intro,exercise,summary,review,profile};
-createApp({setup(){onMounted(initialize);return()=>h(ConfigProvider,{class:['w2-phone app-shell',s.view==='exercise'?'is-practicing':['home','courses','intro','summary','review','profile'].includes(s.view)?'is-dashboard':'']},()=>[
+createApp({setup(){onMounted(initialize);return()=>(applyTheme(state.value.theme),h(ConfigProvider,{class:['w2-phone app-shell',s.view==='exercise'?'is-practicing':['home','courses','intro','summary','review','profile'].includes(s.view)?'is-dashboard':'']},()=>[
  s.view==='onboarding'?h('header',{class:'w2-top'},[h('div',{class:'w2-brand'},[h('span',{class:'w2-brand-mark'},[icon('book',16)]),'词途']),h('span',{class:'w2-streak'},[icon('fire',15),state.value.streak?'连续 '+state.value.streak+' 天':'今天开始'])]):null,
  !s.ready?h('main',{class:'w2-main loading-view'},[h('p','正在读取学习记录…')]):h('main',{class:['w2-main','view-'+s.view]},[s.localError?h('p',{class:'inline-warning'},s.localError):null,...screens[s.view]()]),
  s.ready&&['home','review','profile'].includes(s.view)?h('div',{class:'w2-navbar'},[h(Tabbar,{modelValue:{home:0,review:1,profile:2}[s.view],'onUpdate:modelValue':i=>go(['home','review','profile'][i]),fixed:false,border:false,safeAreaInsetBottom:true,'aria-label':'主导航'},()=>[['学习','home'],['复习','review'],['我的','user']].map(([name,key],i)=>h(TabbarItem,{name:i},{default:()=>name,icon:()=>icon(key,20)})))]):null,
  s.notice?h('div',{class:'app-toast',role:'status'},s.notice):null,popup()
- ]);}}).mount('#app');
+ ]));}}).mount('#app');

@@ -1,6 +1,7 @@
 export const SKILLS = ['meaning','context','spelling','listening'];
 export const SKILL_LABELS={meaning:'认义',context:'语境',spelling:'拼写',listening:'听辨'};
 const DAY=86400000;
+export const THEMES=['system','light','dark'];
 export function normalize(text){return String(text??'').normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');}
 export function parseWords(text){const words={};for(const [index,line] of text.split(/\r?\n/).entries()){if(!line.trim()||line.startsWith('#'))continue;const p=line.split('|');if(p.length!==7)throw new Error('词条字段错误，行 '+(index+1));const [word,meaning,a,ta,b,tb,ds]=p;words[word]={id:word,word,meaning,senseId:word+':1',contexts:[{cloze:a,translation:ta},{cloze:b,translation:tb}],distractors:ds.split(',')};}return words;}
 export function validateCatalog(c){const errors=[];for(const b of c.books){if(!b.id||!b.name)errors.push('词书缺少名称或ID');const seen=new Set();for(const u of b.units){if(u.words.length!==20)errors.push(b.id+'/'+u.id+'需20个目标词义');for(const id of u.words){if(seen.has(id))errors.push('词书重复词条 '+id);seen.add(id);if(!c.words[id])errors.push('缺少词条 '+id);}}}for(const w of Object.values(c.words)){if(w.contexts.length<2)errors.push(w.id+'缺少复习语境');for(const ctx of w.contexts)if((ctx.cloze.match(/____/g)||[]).length!==1||!ctx.translation)errors.push(w.id+'例句结构错误');if(w.distractors.length!==3||new Set(w.distractors).size!==3||w.distractors.includes(w.word))errors.push(w.id+'选项结构错误');}return errors;}
@@ -68,16 +69,16 @@ export function dayKey(at,timeZone='Asia/Shanghai'){return new Intl.DateTimeForm
 export function sanitizeEvent(e,c,now=Date.now()){
  if(!e||typeof e.id!=='string'||e.id.length>130||!/^[a-zA-Z0-9:_-]+$/.test(e.id))throw new Error('无效记录ID');
  const at=Number(e.at);if(!Number.isFinite(at)||at<946684800000||at>now+300000)throw new Error('记录时间无效');
- if(e.type==='settings'){const book=c.books.some(b=>b.id===e.book)?e.book:undefined;const goal=[5,10,15].includes(e.goal)?e.goal:undefined;return {id:e.id,type:e.type,at,...book&&{book},...goal&&{goal},onboarded:!!e.onboarded};}
+ if(e.type==='settings'){const book=c.books.some(b=>b.id===e.book)?e.book:undefined;const goal=[5,10,15].includes(e.goal)?e.goal:undefined;const theme=THEMES.includes(e.theme)?e.theme:undefined;return {id:e.id,type:e.type,at,...book&&{book},...goal&&{goal},...theme&&{theme},onboarded:!!e.onboarded};}
  if(e.type==='attempt'){const q=questionById(c,e.qid);if(!q||typeof e.runId!=='string'||e.runId.length>90||!Number.isSafeInteger(e.index)||e.index<0)throw new Error('题目记录无效');if(e.id!==e.runId+':a'+e.index)throw new Error('作答标识无效');const answer=String(e.answer||'').slice(0,150);const skipped=!!e.skipped;return {id:e.id,type:e.type,at,runId:e.runId,index:e.index,qid:q.id,answer,hinted:!!e.hinted,played:!!e.played,skipped,correct:!skipped&&grade(q,answer),durationMs:Math.max(0,Math.min(Number(e.durationMs)||0,90000))};}
  if(e.type==='run_complete'){if(!['lesson','review','placement','challenge'].includes(e.kind)||typeof e.runId!=='string'||e.runId.length>90||e.id!==e.runId+':complete')throw new Error('课次记录无效');const b=c.books.find(b=>b.id===e.bookId);if(!b)throw new Error('词书不存在');if(e.kind==='lesson'&&!lessonsFor(b).some(l=>l.id===e.lessonId))throw new Error('课程不存在');return {id:e.id,type:e.type,at,runId:e.runId,kind:e.kind,bookId:b.id,lessonId:typeof e.lessonId==='string'?e.lessonId:null,unitIndex:Number.isInteger(e.unitIndex)&&e.unitIndex>=0&&e.unitIndex<b.units.length?e.unitIndex:0,...e.practiceVersion===2?{practiceVersion:2}:{}};}
  throw new Error('未知记录类型');
 }
 export function derive(c,events,now=Date.now()){
- const data={book:c.books[0].id,goal:10,onboarded:false,skills:{},runs:{},completed:{},unlocked:{},recommended:{},learned:new Set(),activeDays:new Set(),todayDone:0,minutes:0,xp:0};
+ const data={book:c.books[0].id,goal:10,theme:'system',onboarded:false,skills:{},runs:{},completed:{},unlocked:{},recommended:{},learned:new Set(),activeDays:new Set(),todayDone:0,minutes:0,xp:0};
  const today=dayKey(now),timeline=mergeEvents(events).filter(e=>Number.isFinite(e.at)&&e.at<=now);const seenAttempt=new Set();const seenCompletion=new Set();
  for(const e of timeline){
-  if(e.type==='settings'){if(c.books.some(b=>b.id===e.book))data.book=e.book;if([5,10,15].includes(e.goal))data.goal=e.goal;if(e.onboarded)data.onboarded=true;continue;}
+  if(e.type==='settings'){if(c.books.some(b=>b.id===e.book))data.book=e.book;if([5,10,15].includes(e.goal))data.goal=e.goal;if(e.onboarded)data.onboarded=true;if(THEMES.includes(e.theme))data.theme=e.theme;continue;}
   if(e.type==='attempt'){
    const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(seenAttempt.has(unique))continue;seenAttempt.add(unique);
    const row={...e,correct:!e.skipped&&grade(q,e.answer)};(data.runs[e.runId]??=[]).push(row);
