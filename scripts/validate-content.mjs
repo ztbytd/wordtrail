@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {parseWords,validateCatalog,validateEntries,entriesToWords,validateAliases} from '../shared/core.mjs';
+import {checkContent,renderReport} from './content-checks.mjs';
 const contentDir=new URL('../content/',import.meta.url);
 // Word entries live in content/words/*.json (arrays of entries, see
 // docs/product-plan.md 1.2). A legacy content/words.txt is still read while it
@@ -43,10 +44,20 @@ export function catalog({statuses=['published'],publishedIds=new URL('published-
  if(publishedIds&&!errors.length)errors.push(...checkPublishedIds(readJSON(publishedIds,[]),words,aliases));
  const c={...books,words,aliases:aliasErrors.length?{}:aliases};
  errors.push(...validateCatalog(c));
+ // Quality checks need a structurally valid catalog; their errors block the build too.
+ if(!errors.length){lastCheck=checkContent(c,{basicWords:readBasicWords()});errors.push(...lastCheck.errors.map(e=>e.id+' '+e.message));}
  if(errors.length)throw new Error(errors.join('\n'));
  c.contentVersion=contentVersion(c);
  return c;
 }
+// Optional content/basic-words.txt (one word per line, # comments) enables the
+// out-of-scope word warning.
+export function readBasicWords(url=new URL('basic-words.txt',contentDir)){
+ if(!fs.existsSync(url))return null;
+ return fs.readFileSync(url,'utf8').split(/\r?\n/).map(l=>l.trim()).filter(l=>l&&!l.startsWith('#'));
+}
+let lastCheck=null;
+export function contentReport(c){return renderReport(lastCheck||checkContent(c,{basicWords:readBasicWords()}),{contentVersion:c.contentVersion});}
 // After a release goes live run with --record-published so its sense IDs are
 // protected from deletion in every later version.
-if(process.argv[1]&&import.meta.url.endsWith(process.argv[1].replaceAll('\\','/').split('/').pop())){const c=catalog();if(process.argv.includes('--record-published')){const url=new URL('published-ids.json',contentDir);fs.writeFileSync(url,JSON.stringify(recordPublishedIds(readJSON(url,[]),c.words),null,1)+'\n');}console.log(JSON.stringify({version:c.version,contentVersion:c.contentVersion,books:c.books.map(b=>({id:b.id,senses:b.units.flatMap(u=>u.words).length})),uniqueSenses:Object.keys(c.words).length,retired:Object.values(c.words).filter(w=>w.retired).length,aliases:Object.keys(c.aliases).length,contexts:Object.values(c.words).reduce((n,w)=>n+w.contexts.length,0)}));}
+if(process.argv[1]&&import.meta.url.endsWith(process.argv[1].replaceAll('\\','/').split('/').pop())){const c=catalog();if(process.argv.includes('--record-published')){const url=new URL('published-ids.json',contentDir);fs.writeFileSync(url,JSON.stringify(recordPublishedIds(readJSON(url,[]),c.words),null,1)+'\n');}fs.writeFileSync(new URL('../content-report.md',import.meta.url),contentReport(c));console.log(JSON.stringify({version:c.version,contentVersion:c.contentVersion,books:c.books.map(b=>({id:b.id,senses:b.units.flatMap(u=>u.words).length})),uniqueSenses:Object.keys(c.words).length,retired:Object.values(c.words).filter(w=>w.retired).length,aliases:Object.keys(c.aliases).length,contexts:Object.values(c.words).reduce((n,w)=>n+w.contexts.length,0)}));}
