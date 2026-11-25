@@ -9,10 +9,28 @@ export function shuffled(list,seed){return [...list].map((v,i)=>({v,n:hash(seed+
 export function lessonsFor(book){return book.units.flatMap((u,ui)=>Array.from({length:6},(_,li)=>({id:book.id+'.'+u.id+'.'+li,bookId:book.id,unitIndex:ui,unitName:u.name,index:li,kind:li<4?'new':li===4?'unit-review':'checkpoint',title:li<4?['新词初识','词义与搭配','理解与回忆','词汇应用'][li]:li===4?'混合巩固':'阶段检测',words:li<4?u.words.slice(li*5,li*5+5):u.words,minutes:li<4?4:5})));}
 export function question(c,wordId,skill,variant=0,seed=''){const w=c.words[wordId];if(!w||!SKILLS.includes(skill))throw new Error('未知题目');const ctx=w.contexts[variant%w.contexts.length];return {id:wordId+'|'+skill+'|'+(variant%2),wordId,skill,variant:variant%2,word:w.word,meaning:w.meaning,cloze:ctx.cloze,translation:ctx.translation,answer:w.word,options:shuffled([w.word,...w.distractors],seed+wordId+skill)};}
 export function questionById(c,id,seed=''){const [word,skill,v]=String(id).split('|');if(!c.words[word]||!SKILLS.includes(skill)||!['0','1'].includes(v))return null;return question(c,word,skill,Number(v),seed);}
+// Placement samples 12 words. Books with up to two units keep the original
+// whole-book draw so existing runs and drafts replay unchanged; larger books
+// spread the sample across units so the result can place a learner anywhere.
+export function placementWords(book,seed){
+ const units=book.units;
+ if(units.length<=2)return shuffled(units.flatMap(u=>u.words),seed).slice(0,12);
+ const slots=units.length>=12?Array.from({length:12},(_,k)=>Math.round(k*(units.length-1)/11)):Array.from({length:12},(_,k)=>k%units.length).sort((a,b)=>a-b);
+ const used=new Set(),ids=[];
+ for(const [k,unitIndex] of slots.entries()){const pick=shuffled(units[unitIndex].words,seed+':u'+unitIndex+':'+k).find(id=>!used.has(id));if(pick){used.add(pick);ids.push(pick);}}
+ return ids;
+}
+// A passed placement recommends the first sampled unit with a miss (at least
+// unit 2, matching the original two-unit rule); a failed one starts at unit 1.
+export function placementUnit(book,first,pass){
+ const last=book.units.length-1;if(!pass)return 0;
+ const missed=first.filter(a=>a.skipped||!a.correct||a.hinted).map(a=>book.units.findIndex(u=>u.words.includes(a.qid.split('|')[0]))).filter(i=>i>=0);
+ return Math.min(last,Math.max(1,missed.length?Math.min(...missed):last));
+}
 export function makeQueue(c,{kind='lesson',bookId,lessonId,unitIndex=0,wordIds,dueSkills=[],seed='run',variant=0}){
  const b=c.books.find(b=>b.id===bookId);if(!b)throw new Error('未知词书');
  if(kind==='placement'){
-  const ids=shuffled(b.units.flatMap(u=>u.words),seed).slice(0,12);
+  const ids=placementWords(b,seed);
   return ids.map((id,i)=>question(c,id,i%3===0?'spelling':i%3===1?'meaning':'context',0,seed+i));
  }
  if(kind==='challenge')return shuffled(b.units[Math.max(0,unitIndex-1)].words,seed).slice(0,10).map((id,i)=>question(c,id,i%2?'context':'spelling',1,seed+i));
@@ -52,7 +70,7 @@ export function sanitizeEvent(e,c,now=Date.now()){
  const at=Number(e.at);if(!Number.isFinite(at)||at<946684800000||at>now+300000)throw new Error('记录时间无效');
  if(e.type==='settings'){const book=c.books.some(b=>b.id===e.book)?e.book:undefined;const goal=[5,10,15].includes(e.goal)?e.goal:undefined;return {id:e.id,type:e.type,at,...book&&{book},...goal&&{goal},onboarded:!!e.onboarded};}
  if(e.type==='attempt'){const q=questionById(c,e.qid);if(!q||typeof e.runId!=='string'||e.runId.length>90||!Number.isSafeInteger(e.index)||e.index<0)throw new Error('题目记录无效');if(e.id!==e.runId+':a'+e.index)throw new Error('作答标识无效');const answer=String(e.answer||'').slice(0,150);const skipped=!!e.skipped;return {id:e.id,type:e.type,at,runId:e.runId,index:e.index,qid:q.id,answer,hinted:!!e.hinted,played:!!e.played,skipped,correct:!skipped&&grade(q,answer),durationMs:Math.max(0,Math.min(Number(e.durationMs)||0,90000))};}
- if(e.type==='run_complete'){if(!['lesson','review','placement','challenge'].includes(e.kind)||typeof e.runId!=='string'||e.runId.length>90||e.id!==e.runId+':complete')throw new Error('课次记录无效');const b=c.books.find(b=>b.id===e.bookId);if(!b)throw new Error('词书不存在');if(e.kind==='lesson'&&!lessonsFor(b).some(l=>l.id===e.lessonId))throw new Error('课程不存在');return {id:e.id,type:e.type,at,runId:e.runId,kind:e.kind,bookId:b.id,lessonId:typeof e.lessonId==='string'?e.lessonId:null,unitIndex:e.unitIndex===1?1:0,...e.practiceVersion===2?{practiceVersion:2}:{}};}
+ if(e.type==='run_complete'){if(!['lesson','review','placement','challenge'].includes(e.kind)||typeof e.runId!=='string'||e.runId.length>90||e.id!==e.runId+':complete')throw new Error('课次记录无效');const b=c.books.find(b=>b.id===e.bookId);if(!b)throw new Error('词书不存在');if(e.kind==='lesson'&&!lessonsFor(b).some(l=>l.id===e.lessonId))throw new Error('课程不存在');return {id:e.id,type:e.type,at,runId:e.runId,kind:e.kind,bookId:b.id,lessonId:typeof e.lessonId==='string'?e.lessonId:null,unitIndex:Number.isInteger(e.unitIndex)&&e.unitIndex>=0&&e.unitIndex<b.units.length?e.unitIndex:0,...e.practiceVersion===2?{practiceVersion:2}:{}};}
  throw new Error('未知记录类型');
 }
 export function derive(c,events,now=Date.now()){
@@ -88,9 +106,10 @@ export function derive(c,events,now=Date.now()){
   if(e.kind==='lesson'&&(l.kind!=='checkpoint'||pass)){if(!data.completed[l.id]){data.completed[l.id]=e.at;data.xp+=20;}}
   else if(e.kind==='review'&&valid.length)data.xp+=5;
   if(e.kind==='challenge'&&pass){data.unlocked[b.id]=Math.max(data.unlocked[b.id]||0,e.unitIndex||0);data.recommended[b.id]=e.unitIndex||0;}
-  if(e.kind==='placement'){const unit=pass?1:0;data.unlocked[b.id]=Math.max(data.unlocked[b.id]||0,unit);data.recommended[b.id]=unit;}
+  if(e.kind==='placement'){const unit=placementUnit(b,first,pass);data.unlocked[b.id]=Math.max(data.unlocked[b.id]||0,unit);data.recommended[b.id]=unit;}
  }
- for(const b of c.books){const ls=lessonsFor(b);if(ls.filter(l=>l.unitIndex===0).every(l=>data.completed[l.id]))data.unlocked[b.id]=1;}
+ // Finishing every lesson of a unit (checkpoint passed) opens the next unit.
+ for(const b of c.books){const ls=lessonsFor(b);for(let i=0;i<b.units.length-1;i++)if(ls.filter(l=>l.unitIndex===i).every(l=>data.completed[l.id]))data.unlocked[b.id]=Math.max(data.unlocked[b.id]||0,i+1);}
  data.due=Object.values(data.skills).filter(r=>r.dueAt<=now).sort((a,b)=>a.dueAt-b.dueAt);data.dueWords=[...new Set(data.due.map(r=>r.wordId))];
  data.streak=0;let cursor=new Date(today+'T12:00:00+08:00').getTime();if(!data.activeDays.has(today))cursor-=DAY;while(data.activeDays.has(dayKey(cursor))){data.streak++;cursor-=DAY;}
  return data;
