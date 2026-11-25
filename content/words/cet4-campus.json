@@ -1,0 +1,542 @@
+[
+  {
+    "id": "attend",
+    "word": "attend",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "attend",
+        "meaning": "参加；出席",
+        "contexts": [
+          {
+            "cloze": "All students should ____ the meeting.",
+            "translation": "所有学生都应参加这次会议。"
+          },
+          {
+            "cloze": "She plans to ____ a lecture this Friday.",
+            "translation": "她计划本周五去听一场讲座。"
+          }
+        ],
+        "distractors": [
+          "reduce",
+          "borrow",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "course",
+    "word": "course",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "course",
+        "meaning": "课程",
+        "contexts": [
+          {
+            "cloze": "This online ____ lasts six weeks.",
+            "translation": "这门在线课程持续六周。"
+          },
+          {
+            "cloze": "I chose a ____ in modern history.",
+            "translation": "我选择了一门现代史课程。"
+          }
+        ],
+        "distractors": [
+          "factor",
+          "effort",
+          "method"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lecture",
+    "word": "lecture",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "lecture",
+        "meaning": "讲座；授课",
+        "contexts": [
+          {
+            "cloze": "The professor gave a ____ on climate change.",
+            "translation": "教授作了一场关于气候变化的讲座。"
+          },
+          {
+            "cloze": "We took notes during the science ____.",
+            "translation": "我们在科学讲座上做了笔记。"
+          }
+        ],
+        "distractors": [
+          "resource",
+          "skill",
+          "quality"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "review",
+    "word": "review",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "review",
+        "meaning": "复习；回顾",
+        "contexts": [
+          {
+            "cloze": "You should ____ your notes before the exam.",
+            "translation": "考试前你应该复习笔记。"
+          },
+          {
+            "cloze": "We will ____ last week's vocabulary today.",
+            "translation": "今天我们将复习上周的词汇。"
+          }
+        ],
+        "distractors": [
+          "protect",
+          "provide",
+          "attend"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prepare",
+    "word": "prepare",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "prepare",
+        "meaning": "准备",
+        "contexts": [
+          {
+            "cloze": "I need to ____ for tomorrow's presentation.",
+            "translation": "我需要为明天的演讲做准备。"
+          },
+          {
+            "cloze": "They will ____ a report for the meeting.",
+            "translation": "他们将为会议准备一份报告。"
+          }
+        ],
+        "distractors": [
+          "depend",
+          "reduce",
+          "examine"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "improve",
+    "word": "improve",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "improve",
+        "meaning": "改善；提高",
+        "contexts": [
+          {
+            "cloze": "Daily practice can ____ your pronunciation.",
+            "translation": "每天练习可以改善你的发音。"
+          },
+          {
+            "cloze": "The team is trying to ____ service quality.",
+            "translation": "团队正在努力提高服务质量。"
+          }
+        ],
+        "distractors": [
+          "borrow",
+          "prevent",
+          "attend"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "effort",
+    "word": "effort",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "effort",
+        "meaning": "努力",
+        "contexts": [
+          {
+            "cloze": "Learning a language takes time and ____.",
+            "translation": "学习语言需要时间和努力。"
+          },
+          {
+            "cloze": "She made a great ____ to finish the project.",
+            "translation": "她为完成项目付出了很大努力。"
+          }
+        ],
+        "distractors": [
+          "lecture",
+          "course",
+          "environment"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "focus",
+    "word": "focus",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "focus",
+        "meaning": "集中注意力",
+        "contexts": [
+          {
+            "cloze": "Try to ____ on one task at a time.",
+            "translation": "试着一次集中精力做一件事。"
+          },
+          {
+            "cloze": "The discussion will ____ on public health.",
+            "translation": "讨论将集中于公共卫生。"
+          }
+        ],
+        "distractors": [
+          "borrow",
+          "prevent",
+          "attend"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "acquire",
+    "word": "acquire",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "acquire",
+        "meaning": "获得；学到",
+        "contexts": [
+          {
+            "cloze": "Children ____ new skills through play.",
+            "translation": "儿童通过游戏学习新技能。"
+          },
+          {
+            "cloze": "You can ____ useful knowledge from this course.",
+            "translation": "你可以从这门课程中获得有用的知识。"
+          }
+        ],
+        "distractors": [
+          "reduce",
+          "prevent",
+          "depend"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "require",
+    "word": "require",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "require",
+        "meaning": "需要；要求",
+        "contexts": [
+          {
+            "cloze": "Some plants ____ very little water.",
+            "translation": "有些植物只需要很少的水。"
+          },
+          {
+            "cloze": "These tasks ____ careful planning.",
+            "translation": "这些任务需要周密规划。"
+          }
+        ],
+        "distractors": [
+          "improve",
+          "protect",
+          "explain"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "resource",
+    "word": "resource",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "resource",
+        "meaning": "资源",
+        "contexts": [
+          {
+            "cloze": "The library is a valuable learning ____.",
+            "translation": "图书馆是一项宝贵的学习资源。"
+          },
+          {
+            "cloze": "Clean water is an essential natural ____.",
+            "translation": "洁净的水是一项必需的自然资源。"
+          }
+        ],
+        "distractors": [
+          "lecture",
+          "method",
+          "effort"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "method",
+    "word": "method",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "method",
+        "meaning": "方法",
+        "contexts": [
+          {
+            "cloze": "We need a better ____ of teaching vocabulary.",
+            "translation": "我们需要一种更好的词汇教学方法。"
+          },
+          {
+            "cloze": "This ____ makes the calculation easier.",
+            "translation": "这种方法使计算更容易。"
+          }
+        ],
+        "distractors": [
+          "community",
+          "course",
+          "factor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "progress",
+    "word": "progress",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "progress",
+        "meaning": "进步；进展",
+        "contexts": [
+          {
+            "cloze": "She has made steady ____ in English.",
+            "translation": "她在英语学习上取得了稳步进步。"
+          },
+          {
+            "cloze": "The manager asked about the project's ____.",
+            "translation": "经理询问了项目的进展。"
+          }
+        ],
+        "distractors": [
+          "lecture",
+          "resource",
+          "skill"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "achieve",
+    "word": "achieve",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "achieve",
+        "meaning": "实现；达到",
+        "contexts": [
+          {
+            "cloze": "We can ____ our goals through regular practice.",
+            "translation": "通过经常练习，我们可以实现目标。"
+          },
+          {
+            "cloze": "The team worked hard to ____ a better result.",
+            "translation": "团队努力取得更好的结果。"
+          }
+        ],
+        "distractors": [
+          "prevent",
+          "depend",
+          "discuss"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "practice",
+    "word": "practice",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "practice",
+        "meaning": "练习；实践",
+        "contexts": [
+          {
+            "cloze": "Regular ____ helps build confidence.",
+            "translation": "经常练习有助于建立信心。"
+          },
+          {
+            "cloze": "The skill becomes easier with ____.",
+            "translation": "这项技能随着练习会变得更容易。"
+          }
+        ],
+        "distractors": [
+          "lecture",
+          "factor",
+          "resource"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knowledge",
+    "word": "knowledge",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "knowledge",
+        "meaning": "知识",
+        "contexts": [
+          {
+            "cloze": "Reading broadens our ____ of the world.",
+            "translation": "阅读拓宽我们对世界的认识。"
+          },
+          {
+            "cloze": "She has extensive ____ of local history.",
+            "translation": "她对当地历史有丰富的知识。"
+          }
+        ],
+        "distractors": [
+          "effort",
+          "course",
+          "opportunity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "skill",
+    "word": "skill",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "skill",
+        "meaning": "技能",
+        "contexts": [
+          {
+            "cloze": "Clear writing is an important professional ____.",
+            "translation": "清晰写作是一项重要的职业技能。"
+          },
+          {
+            "cloze": "Cooking is a useful life ____.",
+            "translation": "烹饪是一项有用的生活技能。"
+          }
+        ],
+        "distractors": [
+          "resource",
+          "lecture",
+          "factor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "explain",
+    "word": "explain",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "explain",
+        "meaning": "解释；说明",
+        "contexts": [
+          {
+            "cloze": "Could you ____ how this machine works?",
+            "translation": "你能解释这台机器如何工作吗？"
+          },
+          {
+            "cloze": "The teacher used a diagram to ____ the idea.",
+            "translation": "老师用一幅图来解释这个概念。"
+          }
+        ],
+        "distractors": [
+          "acquire",
+          "reduce",
+          "protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "discuss",
+    "word": "discuss",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "discuss",
+        "meaning": "讨论",
+        "contexts": [
+          {
+            "cloze": "We will ____ the results after lunch.",
+            "translation": "午饭后我们将讨论结果。"
+          },
+          {
+            "cloze": "The students met to ____ their research topic.",
+            "translation": "学生们见面讨论研究主题。"
+          }
+        ],
+        "distractors": [
+          "achieve",
+          "provide",
+          "attend"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "examine",
+    "word": "examine",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "examine",
+        "meaning": "检查；仔细研究",
+        "contexts": [
+          {
+            "cloze": "The doctor will ____ your eyes.",
+            "translation": "医生将检查你的眼睛。"
+          },
+          {
+            "cloze": "Researchers will ____ the data in detail.",
+            "translation": "研究人员将详细检查数据。"
+          }
+        ],
+        "distractors": [
+          "provide",
+          "attend",
+          "acquire"
+        ]
+      }
+    ]
+  }
+]

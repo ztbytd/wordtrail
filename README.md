@@ -53,7 +53,8 @@ npm run dev
 ## 内容维护
 
 - `content/books.json`：词书、分类、单元与目标词义的关联。
-- `content/words.txt`：词义、两套语境和译文、干扰项；每行以 `|` 分隔。
+- `content/words/*.json`：词条内容，每个单元一个文件。每个词条包含单词、状态（`draft` / `reviewed` / `published`，只有 `published` 会进入课程）和一个或多个义项；义项包含释义、至少 2 条语境和译文、至少 3 个干扰项，可选音标、词性、搭配和变形。第一个义项的 ID 等于单词本身，之后依次为 `单词~2`、`单词~3`，已有学习记录依赖这些 ID，发布后不要修改。
+- `scripts/convert-words.mjs`：把旧版 `content/words.txt`（`|` 分隔）一次性转成上面的 JSON 格式，转换结果与原内容不一致时不写文件。
 - `content/catalog.json`：构建时生成的课程数据，不手工编辑。
 
 编辑后运行：
