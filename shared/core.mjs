@@ -40,8 +40,8 @@ export function validateEntries(entries){
    if(!isText(s?.meaning))errors.push(sid+' 缺少释义');
    if(s?.pos!==undefined&&!isText(s.pos))errors.push(sid+' 词性格式错误');
    if(!Array.isArray(s?.contexts)||s.contexts.length<2)errors.push(sid+' 至少需要2条语境');
-   else for(const ctx of s.contexts)if(!isText(ctx?.cloze)||(ctx.cloze.match(/____/g)||[]).length!==1||!isText(ctx.translation)||(ctx.level!==undefined&&!Number.isInteger(ctx.level)))errors.push(sid+' 例句结构错误');
-   if(!Array.isArray(s?.distractors)||s.distractors.length<3||!s.distractors.every(isText)||new Set(s.distractors).size!==s.distractors.length||s.distractors.includes(e.word))errors.push(sid+' 干扰项需至少3个且互不相同、不含答案');
+   else for(const ctx of s.contexts)if(!isText(ctx?.cloze)||(ctx.cloze.match(/____/g)||[]).length!==1||!isText(ctx.translation)||(ctx.level!==undefined&&!(Number.isInteger(ctx.level)&&ctx.level>0)))errors.push(sid+' 例句结构错误');
+   if(!Array.isArray(s?.distractors)||s.distractors.length<3||!s.distractors.every(isText)||new Set(s.distractors.map(d=>d.toLowerCase())).size!==s.distractors.length||s.distractors.some(d=>d.toLowerCase()===String(e.word).toLowerCase()))errors.push(sid+' 干扰项需至少3个且互不相同、不含答案');
    if(s?.collocations!==undefined&&!(Array.isArray(s.collocations)&&s.collocations.every(isText)))errors.push(sid+' 搭配格式错误');
   }
  }

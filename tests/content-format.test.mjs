@@ -34,6 +34,9 @@ test('invalid entries report each problem',()=>{
  assert.match(bad({},{distractors:['a','b']}),/干扰项/);
  assert.match(bad({},{distractors:['a','b','review']}),/干扰项/);
  assert.match(bad({},{distractors:['a','b','a']}),/干扰项/);
+ assert.match(bad({},{distractors:['a','b','Review']}),/干扰项/);
+ assert.match(bad({},{distractors:['a','b','A']}),/干扰项/);
+ for(const level of [0,-1,1.5])assert.match(bad({},{contexts:[ctx(1),{...ctx(2),level}]}),/例句结构错误/,String(level));
  assert.match(bad({},{meaning:''}),/缺少释义/);
  assert.match(validateEntries([entry(),entry()]).join('\n'),/词条重复/);
  assert.match(validateEntries([entry({senses:[entry().senses[0],{...entry().senses[1],id:'review~3'}]})]).join('\n'),/义项ID应为 review~2/);
