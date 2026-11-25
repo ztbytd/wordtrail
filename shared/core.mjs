@@ -4,12 +4,62 @@ const DAY=86400000;
 export const THEMES=['system','light','dark'];
 export function normalize(text){return String(text??'').normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');}
 export function parseWords(text){const words={};for(const [index,line] of text.split(/\r?\n/).entries()){if(!line.trim()||line.startsWith('#'))continue;const p=line.split('|');if(p.length!==7)throw new Error('词条字段错误，行 '+(index+1));const [word,meaning,a,ta,b,tb,ds]=p;words[word]={id:word,word,meaning,senseId:word+':1',contexts:[{cloze:a,translation:ta},{cloze:b,translation:tb}],distractors:ds.split(',')};}return words;}
-export function validateCatalog(c){const errors=[];for(const b of c.books){if(!b.id||!b.name)errors.push('词书缺少名称或ID');const seen=new Set();for(const u of b.units){if(u.words.length!==20)errors.push(b.id+'/'+u.id+'需20个目标词义');for(const id of u.words){if(seen.has(id))errors.push('词书重复词条 '+id);seen.add(id);if(!c.words[id])errors.push('缺少词条 '+id);}}}for(const w of Object.values(c.words)){if(w.contexts.length<2)errors.push(w.id+'缺少复习语境');for(const ctx of w.contexts)if((ctx.cloze.match(/____/g)||[]).length!==1||!ctx.translation)errors.push(w.id+'例句结构错误');if(w.distractors.length!==3||new Set(w.distractors).size!==3||w.distractors.includes(w.word))errors.push(w.id+'选项结构错误');}return errors;}
+export function validateCatalog(c){const errors=[];for(const b of c.books){if(!b.id||!b.name)errors.push('词书缺少名称或ID');const seen=new Set();for(const u of b.units){if(u.words.length!==20)errors.push(b.id+'/'+u.id+'需20个目标词义');for(const id of u.words){if(seen.has(id))errors.push('词书重复词条 '+id);seen.add(id);if(!c.words[id])errors.push('缺少词条 '+id);}}}for(const w of Object.values(c.words)){if(w.contexts.length<2)errors.push(w.id+'缺少复习语境');for(const ctx of w.contexts)if((ctx.cloze.match(/____/g)||[]).length!==1||!ctx.translation)errors.push(w.id+'例句结构错误');if(w.distractors.length<3||new Set(w.distractors).size!==w.distractors.length||w.distractors.includes(w.word))errors.push(w.id+'选项结构错误');}return errors;}
 export function hash(s){let n=2166136261;for(const c of s)n=Math.imul(n^c.charCodeAt(0),16777619);return n>>>0;}
 export function shuffled(list,seed){return [...list].map((v,i)=>({v,n:hash(seed+':'+i+':'+String(v.id??v))})).sort((a,b)=>a.n-b.n).map(x=>x.v);}
 export function lessonsFor(book){return book.units.flatMap((u,ui)=>Array.from({length:6},(_,li)=>({id:book.id+'.'+u.id+'.'+li,bookId:book.id,unitIndex:ui,unitName:u.name,index:li,kind:li<4?'new':li===4?'unit-review':'checkpoint',title:li<4?['新词初识','词义与搭配','理解与回忆','词汇应用'][li]:li===4?'混合巩固':'阶段检测',words:li<4?u.words.slice(li*5,li*5+5):u.words,minutes:li<4?4:5})));}
-export function question(c,wordId,skill,variant=0,seed=''){const w=c.words[wordId];if(!w||!SKILLS.includes(skill))throw new Error('未知题目');const ctx=w.contexts[variant%w.contexts.length];return {id:wordId+'|'+skill+'|'+(variant%2),wordId,skill,variant:variant%2,word:w.word,meaning:w.meaning,cloze:ctx.cloze,translation:ctx.translation,answer:w.word,options:shuffled([w.word,...w.distractors],seed+wordId+skill)};}
-export function questionById(c,id,seed=''){const [word,skill,v]=String(id).split('|');if(!c.words[word]||!SKILLS.includes(skill)||!['0','1'].includes(v))return null;return question(c,word,skill,Number(v),seed);}
+// The variant picks a context. With two contexts this is the original 0/1 rule,
+// so recorded question IDs keep resolving to the same sentence. Senses with more
+// than three distractors show a seeded draw of three; with exactly three the
+// options are the same as before.
+export function question(c,wordId,skill,variant=0,seed=''){const w=c.words[wordId];if(!w||!SKILLS.includes(skill))throw new Error('未知题目');const v=variant%w.contexts.length,ctx=w.contexts[v];const ds=w.distractors.length>3?shuffled(w.distractors,seed+wordId+skill+':d').slice(0,3):w.distractors;return {id:wordId+'|'+skill+'|'+v,wordId,skill,variant:v,word:w.word,meaning:w.meaning,cloze:ctx.cloze,translation:ctx.translation,answer:w.word,options:shuffled([w.word,...ds],seed+wordId+skill)};}
+export function questionById(c,id,seed=''){const [word,skill,v]=String(id).split('|');const w=c.words[word];if(!w||!SKILLS.includes(skill)||!/^(0|[1-9]\d{0,2})$/.test(v??'')||Number(v)>=w.contexts.length)return null;return question(c,word,skill,Number(v),seed);}
+export const CONTENT_STATUSES=['draft','reviewed','published'];
+const ENTRY_ID=/^[A-Za-z][A-Za-z'-]*$/;
+const isText=value=>typeof value==='string'&&value.trim()!=='';
+// JSON entries: one headword with one or more senses. The first sense ID equals
+// the headword and later ones are `headword~N`, so IDs recorded before this
+// format keep working. Returns error strings; an empty list means valid.
+export function validateEntries(entries){
+ if(!Array.isArray(entries))return ['词条数据必须是数组'];
+ const errors=[],senseIds=new Set(),entryIds=new Set();
+ for(const e of entries){
+  const name=typeof e?.id==='string'?e.id:'(缺少ID)';
+  if(!e||typeof e!=='object'||!ENTRY_ID.test(e.id??'')){errors.push(name+' 词条ID无效');continue;}
+  if(entryIds.has(e.id))errors.push(name+' 词条重复');entryIds.add(e.id);
+  if(!isText(e.word))errors.push(name+' 缺少单词');
+  if(!CONTENT_STATUSES.includes(e.status))errors.push(name+' 状态无效');
+  if(e.version!==undefined&&!(Number.isInteger(e.version)&&e.version>0))errors.push(name+' 版本号无效');
+  if(e.forms!==undefined&&!(Array.isArray(e.forms)&&e.forms.every(isText)))errors.push(name+' 变形格式错误');
+  if(e.phonetic!==undefined&&!(e.phonetic&&typeof e.phonetic==='object'&&Object.entries(e.phonetic).every(([k,v])=>['us','uk'].includes(k)&&isText(v))))errors.push(name+' 音标格式错误');
+  if(!Array.isArray(e.senses)||!e.senses.length){errors.push(name+' 至少需要一个义项');continue;}
+  for(const [index,s] of e.senses.entries()){
+   const sid=typeof s?.id==='string'?s.id:name+'#'+(index+1);
+   if(index===0?s?.id!==e.id:s?.id!==e.id+'~'+(index+1))errors.push(sid+' 义项ID应为 '+(index===0?e.id:e.id+'~'+(index+1)));
+   if(senseIds.has(sid))errors.push(sid+' 义项重复');senseIds.add(sid);
+   if(!isText(s?.meaning))errors.push(sid+' 缺少释义');
+   if(s?.pos!==undefined&&!isText(s.pos))errors.push(sid+' 词性格式错误');
+   if(!Array.isArray(s?.contexts)||s.contexts.length<2)errors.push(sid+' 至少需要2条语境');
+   else for(const ctx of s.contexts)if(!isText(ctx?.cloze)||(ctx.cloze.match(/____/g)||[]).length!==1||!isText(ctx.translation)||(ctx.level!==undefined&&!Number.isInteger(ctx.level)))errors.push(sid+' 例句结构错误');
+   if(!Array.isArray(s?.distractors)||s.distractors.length<3||!s.distractors.every(isText)||new Set(s.distractors).size!==s.distractors.length||s.distractors.includes(e.word))errors.push(sid+' 干扰项需至少3个且互不相同、不含答案');
+   if(s?.collocations!==undefined&&!(Array.isArray(s.collocations)&&s.collocations.every(isText)))errors.push(sid+' 搭配格式错误');
+  }
+ }
+ return errors;
+}
+// Each sense becomes one catalog word keyed by its sense ID. Optional fields are
+// only added when present, so converted entries match the old catalog exactly.
+export function entriesToWords(entries,{statuses=['published']}={}){
+ const words={};
+ for(const e of entries){
+  if(!statuses.includes(e.status))continue;
+  for(const [index,s] of e.senses.entries())words[s.id]={id:s.id,word:e.word,meaning:s.meaning,senseId:e.id+':'+(index+1),
+   contexts:s.contexts.map(ctx=>({cloze:ctx.cloze,translation:ctx.translation,...Number.isInteger(ctx.level)&&{level:ctx.level}})),
+   distractors:[...s.distractors],
+   ...index>0&&{entryId:e.id},...s.pos&&{pos:s.pos},...e.phonetic&&{phonetic:{...e.phonetic}},...s.collocations?.length&&{collocations:[...s.collocations]},...e.forms?.length&&{forms:[...e.forms]}};
+ }
+ return words;
+}
 // Placement samples 12 words. Books with up to two units keep the original
 // whole-book draw so existing runs and drafts replay unchanged; larger books
 // spread the sample across units so the result can place a learner anywhere.
