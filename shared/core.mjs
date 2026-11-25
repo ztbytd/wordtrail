@@ -4,7 +4,7 @@ const DAY=86400000;
 export const THEMES=['system','light','dark'];
 export function normalize(text){return String(text??'').normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');}
 export function parseWords(text){const words={};for(const [index,line] of text.split(/\r?\n/).entries()){if(!line.trim()||line.startsWith('#'))continue;const p=line.split('|');if(p.length!==7)throw new Error('词条字段错误，行 '+(index+1));const [word,meaning,a,ta,b,tb,ds]=p;words[word]={id:word,word,meaning,senseId:word+':1',contexts:[{cloze:a,translation:ta},{cloze:b,translation:tb}],distractors:ds.split(',')};}return words;}
-export function validateCatalog(c){const errors=[];for(const b of c.books){if(!b.id||!b.name)errors.push('词书缺少名称或ID');const seen=new Set();for(const u of b.units){if(u.words.length!==20)errors.push(b.id+'/'+u.id+'需20个目标词义');for(const id of u.words){if(seen.has(id))errors.push('词书重复词条 '+id);seen.add(id);if(!c.words[id])errors.push('缺少词条 '+id);}}}for(const w of Object.values(c.words)){if(w.contexts.length<2)errors.push(w.id+'缺少复习语境');for(const ctx of w.contexts)if((ctx.cloze.match(/____/g)||[]).length!==1||!ctx.translation)errors.push(w.id+'例句结构错误');if(w.distractors.length<3||new Set(w.distractors).size!==w.distractors.length||w.distractors.includes(w.word))errors.push(w.id+'选项结构错误');}return errors;}
+export function validateCatalog(c){const errors=[];for(const b of c.books){if(!b.id||!b.name)errors.push('词书缺少名称或ID');const seen=new Set();for(const u of b.units){if(u.words.length!==20)errors.push(b.id+'/'+u.id+'需20个目标词义');for(const id of u.words){if(seen.has(id))errors.push('词书重复词条 '+id);seen.add(id);if(!c.words[id])errors.push('缺少词条 '+id);else if(c.words[id].retired)errors.push('词书引用了已退役词条 '+id);}}}for(const w of Object.values(c.words)){if(w.contexts.length<2)errors.push(w.id+'缺少复习语境');for(const ctx of w.contexts)if((ctx.cloze.match(/____/g)||[]).length!==1||!ctx.translation)errors.push(w.id+'例句结构错误');if(w.distractors.length<3||new Set(w.distractors).size!==w.distractors.length||w.distractors.includes(w.word))errors.push(w.id+'选项结构错误');}return errors;}
 export function hash(s){let n=2166136261;for(const c of s)n=Math.imul(n^c.charCodeAt(0),16777619);return n>>>0;}
 export function shuffled(list,seed){return [...list].map((v,i)=>({v,n:hash(seed+':'+i+':'+String(v.id??v))})).sort((a,b)=>a.n-b.n).map(x=>x.v);}
 export function lessonsFor(book){return book.units.flatMap((u,ui)=>Array.from({length:6},(_,li)=>({id:book.id+'.'+u.id+'.'+li,bookId:book.id,unitIndex:ui,unitName:u.name,index:li,kind:li<4?'new':li===4?'unit-review':'checkpoint',title:li<4?['新词初识','词义与搭配','理解与回忆','词汇应用'][li]:li===4?'混合巩固':'阶段检测',words:li<4?u.words.slice(li*5,li*5+5):u.words,minutes:li<4?4:5})));}
@@ -13,7 +13,9 @@ export function lessonsFor(book){return book.units.flatMap((u,ui)=>Array.from({l
 // than three distractors show a seeded draw of three; with exactly three the
 // options are the same as before.
 export function question(c,wordId,skill,variant=0,seed=''){const w=c.words[wordId];if(!w||!SKILLS.includes(skill))throw new Error('未知题目');const v=variant%w.contexts.length,ctx=w.contexts[v];const ds=w.distractors.length>3?shuffled(w.distractors,seed+wordId+skill+':d').slice(0,3):w.distractors;return {id:wordId+'|'+skill+'|'+v,wordId,skill,variant:v,word:w.word,meaning:w.meaning,cloze:ctx.cloze,translation:ctx.translation,answer:w.word,options:shuffled([w.word,...ds],seed+wordId+skill)};}
-export function questionById(c,id,seed=''){const [word,skill,v]=String(id).split('|');const w=c.words[word];if(!w||!SKILLS.includes(skill)||!/^(0|[1-9]\d{0,2})$/.test(v??'')||Number(v)>=w.contexts.length)return null;return question(c,word,skill,Number(v),seed);}
+// A removed or renamed sense ID is looked up in c.aliases (old ID -> new ID), so
+// records made with the old ID resolve to the new sense and its question ID.
+export function questionById(c,id,seed=''){let [word,skill,v]=String(id).split('|');const aliased=!Object.hasOwn(c.words,word)&&Object.hasOwn(c.aliases||{},word);if(aliased)word=c.aliases[word];const w=Object.hasOwn(c.words,word)?c.words[word]:null;if(!w||!SKILLS.includes(skill)||!/^(0|[1-9]\d{0,2})$/.test(v??'')||(!aliased&&Number(v)>=w.contexts.length))return null;return question(c,word,skill,Number(v),seed);}
 export const CONTENT_STATUSES=['draft','reviewed','published'];
 const ENTRY_ID=/^[A-Za-z][A-Za-z'-]*$/;
 const isText=value=>typeof value==='string'&&value.trim()!=='';
@@ -30,6 +32,7 @@ export function validateEntries(entries){
   if(!isText(e.word))errors.push(name+' 缺少单词');
   if(!CONTENT_STATUSES.includes(e.status))errors.push(name+' 状态无效');
   if(e.version!==undefined&&!(Number.isInteger(e.version)&&e.version>0))errors.push(name+' 版本号无效');
+  if(e.retired!==undefined&&typeof e.retired!=='boolean')errors.push(name+' 退役标记格式错误');
   if(e.forms!==undefined&&!(Array.isArray(e.forms)&&e.forms.every(isText)))errors.push(name+' 变形格式错误');
   if(e.phonetic!==undefined&&!(e.phonetic&&typeof e.phonetic==='object'&&Object.entries(e.phonetic).every(([k,v])=>['us','uk'].includes(k)&&isText(v))))errors.push(name+' 音标格式错误');
   if(!Array.isArray(e.senses)||!e.senses.length){errors.push(name+' 至少需要一个义项');continue;}
@@ -56,9 +59,22 @@ export function entriesToWords(entries,{statuses=['published']}={}){
   for(const [index,s] of e.senses.entries())words[s.id]={id:s.id,word:e.word,meaning:s.meaning,senseId:e.id+':'+(index+1),
    contexts:s.contexts.map(ctx=>({cloze:ctx.cloze,translation:ctx.translation,...Number.isInteger(ctx.level)&&{level:ctx.level}})),
    distractors:[...s.distractors],
-   ...index>0&&{entryId:e.id},...s.pos&&{pos:s.pos},...e.phonetic&&{phonetic:{...e.phonetic}},...s.collocations?.length&&{collocations:[...s.collocations]},...e.forms?.length&&{forms:[...e.forms]}};
+   ...index>0&&{entryId:e.id},...s.pos&&{pos:s.pos},...e.phonetic&&{phonetic:{...e.phonetic}},...s.collocations?.length&&{collocations:[...s.collocations]},...e.forms?.length&&{forms:[...e.forms]},...e.retired===true&&{retired:true}};
  }
  return words;
+}
+// Retired senses stay in the catalog so old records resolve, but no book may
+// teach them. Aliases map an ID that no longer exists to a live sense.
+export function validateAliases(aliases,words){
+ if(!aliases||typeof aliases!=='object'||Array.isArray(aliases))return ['别名数据必须是对象'];
+ const errors=[];
+ for(const [from,to] of Object.entries(aliases)){
+  if(!/^[^\s|]+$/.test(from))errors.push(from+' 别名ID无效');
+  else if(Object.hasOwn(words,from))errors.push(from+' 别名与现有词条冲突');
+  if(typeof to!=='string'||!Object.hasOwn(words,to))errors.push(from+' 别名指向不存在的词条 '+to);
+  else if(words[to].retired)errors.push(from+' 别名指向已退役词条 '+to);
+ }
+ return errors;
 }
 // Placement samples 12 words. Books with up to two units keep the original
 // whole-book draw so existing runs and drafts replay unchanged; larger books
@@ -87,7 +103,7 @@ export function makeQueue(c,{kind='lesson',bookId,lessonId,unitIndex=0,wordIds,d
  if(kind==='challenge')return shuffled(b.units[Math.max(0,unitIndex-1)].words,seed).slice(0,10).map((id,i)=>question(c,id,i%2?'context':'spelling',1,seed+i));
  if(kind==='review'){
   if(!Array.isArray(wordIds||[])||!Array.isArray(dueSkills))throw new Error('复习范围无效');
-  const requested=[...new Set(wordIds||[])];
+  const requested=[...new Set(wordIds||[])].filter(id=>typeof id!=='string'||!c.words[id]?.retired);
   if(requested.some(id=>typeof id!=='string'||!c.words[id]))throw new Error('未知复习词条');
   const selected=new Set(requested),targets=new Map();
   for(const [index,row] of dueSkills.entries()){
@@ -131,7 +147,7 @@ export function derive(c,events,now=Date.now()){
   if(e.type==='settings'){if(c.books.some(b=>b.id===e.book))data.book=e.book;if([5,10,15].includes(e.goal))data.goal=e.goal;if(e.onboarded)data.onboarded=true;if(THEMES.includes(e.theme))data.theme=e.theme;continue;}
   if(e.type==='attempt'){
    const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(seenAttempt.has(unique))continue;seenAttempt.add(unique);
-   const row={...e,correct:!e.skipped&&grade(q,e.answer)};(data.runs[e.runId]??=[]).push(row);
+   const row={...e,qid:q.id,correct:!e.skipped&&grade(q,e.answer)};(data.runs[e.runId]??=[]).push(row);
    if(e.skipped||(q.skill==='listening'&&!e.played))continue;
    data.activeDays.add(dayKey(e.at));data.learned.add(q.wordId);data.minutes+=Math.min(e.durationMs||0,90000)/60000;
    const key=q.wordId+'|'+q.skill;const r=data.skills[key]??={wordId:q.wordId,skill:q.skill,count:0,correct:0,streak:0,days:new Set(),lastAt:0,dueAt:0,status:'learning'};
@@ -161,9 +177,9 @@ export function derive(c,events,now=Date.now()){
  }
  // Finishing every lesson of a unit (checkpoint passed) opens the next unit.
  for(const b of c.books){const ls=lessonsFor(b);for(let i=0;i<b.units.length-1;i++)if(ls.filter(l=>l.unitIndex===i).every(l=>data.completed[l.id]))data.unlocked[b.id]=Math.max(data.unlocked[b.id]||0,i+1);}
- data.due=Object.values(data.skills).filter(r=>r.dueAt<=now).sort((a,b)=>a.dueAt-b.dueAt);data.dueWords=[...new Set(data.due.map(r=>r.wordId))];
+ data.due=Object.values(data.skills).filter(r=>r.dueAt<=now&&!c.words[r.wordId]?.retired).sort((a,b)=>a.dueAt-b.dueAt);data.dueWords=[...new Set(data.due.map(r=>r.wordId))];
  data.streak=0;let cursor=new Date(today+'T12:00:00+08:00').getTime();if(!data.activeDays.has(today))cursor-=DAY;while(data.activeDays.has(dayKey(cursor))){data.streak++;cursor-=DAY;}
  return data;
 }
 export function nextLesson(c,state,bookId){const b=c.books.find(b=>b.id===bookId);const ls=lessonsFor(b);const preferred=state.recommended[bookId]||0;return ls.find(l=>l.unitIndex>=preferred&&l.unitIndex<=(state.unlocked[bookId]||0)&&!state.completed[l.id])||ls.find(l=>!state.completed[l.id]&&l.unitIndex<=(state.unlocked[bookId]||0))||ls[ls.length-1];}
-export function runSummary(c,events,run){const rows=events.filter(e=>e.type==='attempt'&&e.runId===run.id).sort((a,b)=>a.index-b.index);const first=firstAttempts(rows),last=new Map();for(const row of rows)last.set(row.qid,row);const valid=first.filter(e=>!e.skipped&&!(e.qid.includes('|listening|')&&!e.played));const weak=valid.filter(e=>!grade(questionById(c,e.qid),e.answer)||e.hinted);return {total:first.length,valid:valid.length,correct:valid.filter(e=>grade(questionById(c,e.qid),e.answer)&&!e.hinted).length,weak:[...new Set([...last.values()].filter(e=>!e.skipped&&(!e.correct||e.hinted)).map(e=>e.qid.split('|')[0]))],corrected:weak.filter(e=>{const a=last.get(e.qid);return a.correct&&!a.hinted;}).length,skipped:first.length-valid.length};}
+export function runSummary(c,events,run){const rows=events.filter(e=>e.type==='attempt'&&e.runId===run.id).sort((a,b)=>a.index-b.index);const first=firstAttempts(rows),last=new Map();for(const row of rows)last.set(row.qid,row);const valid=first.filter(e=>!e.skipped&&!(e.qid.includes('|listening|')&&!e.played));const weak=valid.filter(e=>!grade(questionById(c,e.qid),e.answer)||e.hinted);return {total:first.length,valid:valid.length,correct:valid.filter(e=>grade(questionById(c,e.qid),e.answer)&&!e.hinted).length,weak:[...new Set([...last.values()].filter(e=>!e.skipped&&(!e.correct||e.hinted)).map(e=>questionById(c,e.qid)?.wordId??e.qid.split('|')[0]))],corrected:weak.filter(e=>{const a=last.get(e.qid);return a.correct&&!a.hinted;}).length,skipped:first.length-valid.length};}

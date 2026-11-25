@@ -54,6 +54,9 @@ npm run dev
 
 - `content/books.json`：词书、分类、单元与目标词义的关联。
 - `content/words/*.json`：词条内容，每个单元一个文件。每个词条包含单词、状态（`draft` / `reviewed` / `published`，只有 `published` 会进入课程）和一个或多个义项；义项包含释义、至少 2 条语境和译文、至少 3 个干扰项，可选音标、词性、搭配和变形。第一个义项的 ID 等于单词本身，之后依次为 `单词~2`、`单词~3`，已有学习记录依赖这些 ID，发布后不要修改。
+- 已发布的义项 ID 不能删除：不再教授时在词条上加 `"retired": true`（词书不能再引用，复习也不再抽到，旧记录仍可解析）；需要改名或合并时在 `content/aliases.json` 写 `"旧ID": "新ID"`。
+- `content/published-ids.json`：所有发布过的义项 ID，校验时发现其中的 ID 既不在词条里、也没有别名就报错。每次上线新内容后运行 `node scripts/validate-content.mjs --record-published` 追加新 ID 并提交。
+- 课程数据带 `contentVersion`（词书、词条和别名的内容哈希），内容一改就会变化。
 - `scripts/convert-words.mjs`：把旧版 `content/words.txt`（`|` 分隔）一次性转成上面的 JSON 格式，转换结果与原内容不一致时不写文件。
 - `content/catalog.json`：构建时生成的课程数据，不手工编辑。
 
