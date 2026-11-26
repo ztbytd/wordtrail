@@ -10,8 +10,9 @@ import {catalog} from '../scripts/validate-content.mjs';
 import {lessonsFor} from '../shared/core.mjs';
 import {rememberSession} from '../client/network.mjs';
 import {saveDeviceState} from '../client/storage.mjs';
+import {catalogFiles,catalogResponder} from './catalog-fixture.mjs';
 
-const c=catalog(),origin='https://wordtrail.test';
+const c=catalog(),origin='https://wordtrail.test',shards=catalogFiles(c),serveCatalog=catalogResponder(shards.files);
 const lesson=lessonsFor(c.books[0])[0];
 const settings=(id,book='cet4',goal=10)=>({id,type:'settings',at:Date.now()-10000,book,goal,onboarded:true});
 
@@ -45,9 +46,11 @@ async function client(server,{storage=memoryStorage(),user='alice',online=true,h
   for(const specifier of match[1].split(',')){const [name,local=name]=specifier.trim().split(/\s+as\s+/);bindings[local]=module[name];}
  }
  source=source.replace(/^import\s+\{([^}]+)\}\s+from\s+['"]([^'"]+)['"];?\r?\n?/gm,'');
- const connection={user,online,hangSession},requests=[],listeners=new Map(),timers=new Map(),hanging=new Set();
+ const connection={user,online,hangSession},requests=[],catalogRequests=[],listeners=new Map(),timers=new Map(),hanging=new Set();
  let timerId=0,inFlight=0,closed=false;
  const transport=async(path,options={})=>{
+  // Catalog shards behave as if the service worker already cached them.
+  const shard=serveCatalog(path);if(shard){catalogRequests.push(new URL(path,origin).pathname);return shard;}
   if(closed)throw new TypeError('transport closed');
   if(!connection.online)throw new TypeError('offline');
   inFlight++;
@@ -67,12 +70,12 @@ async function client(server,{storage=memoryStorage(),user='alice',online=true,h
  const document={hidden:false,activeElement:null,addEventListener,removeEventListener,querySelector:()=>null,querySelectorAll:()=>[],getElementById:()=>null};
  const ui={reactive:value=>value,computed:get=>({get value(){return get();}}),h:()=>null,onMounted:()=>{},createApp:()=>({mount(){}})};
  const location={href:origin+'/',pathname:'/',search:'',hash:'',reload(){}};
- const window={WORDTRAIL_CONTENT:c,WTUi:ui,addEventListener,removeEventListener,scrollTo(){},history,location,document};
+ const window={WORDTRAIL_CATALOG_INDEX:shards.index,WTUi:ui,addEventListener,removeEventListener,scrollTo(){},history,location,document};
  const context={...bindings,console,URL,URLSearchParams,Headers,Request,Response,AbortController,Date,Intl,Set,Map,JSON,Math,Object,Number,String,Array,Promise,structuredClone,crypto:{randomUUID},localStorage:storage,fetch:transport,history,location,document,window,navigator:{get onLine(){return connection.online;}},
   setTimeout(fn,delay=0,...args){const id=++timerId;timers.set(id,{fn,delay,args});return id;},clearTimeout:id=>timers.delete(id),setInterval:()=>++timerId,clearInterval(){},requestAnimationFrame:fn=>{fn();return 0;},cancelAnimationFrame(){}};
  vm.createContext(context);
- vm.runInContext(source+'\nglobalThis.__testApp={s,initialize,sync,reconnect,persistLocal,addEvent,createRun,resume,endRun:typeof endRun==="function"?endRun:undefined,submit,advance};',context,{filename:'client/app.mjs'});
- const app=context.__testApp;
+ vm.runInContext(source+'\nglobalThis.__testApp={s,contentReady,catalogLoader,initialize,sync,reconnect,persistLocal,addEvent,createRun,resume,endRun:typeof endRun==="function"?endRun:undefined,submit,advance};',context,{filename:'client/app.mjs'});
+ const app=context.__testApp;await app.contentReady;
  async function settle(){
   let stable=0;
   for(let i=0;i<100;i++){
@@ -82,7 +85,7 @@ async function client(server,{storage=memoryStorage(),user='alice',online=true,h
   }
   throw new Error('Client background work did not settle');
  }
- return {app,storage,connection,requests,settle,async boot(){await app.initialize();await app.reconnect();await settle();await app.sync();await settle();},async close(){closed=true;timers.clear();for(const reject of hanging)reject(new Error('test finished'));hanging.clear();await nextTurn();}};
+ return {app,storage,connection,requests,catalogRequests,settle,async boot(){await app.initialize();await app.reconnect();await settle();await app.sync();await settle();},async close(){closed=true;timers.clear();for(const reject of hanging)reject(new Error('test finished'));hanging.clear();await nextTurn();}};
 }
 
 function fixture(t){

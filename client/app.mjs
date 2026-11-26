@@ -14,8 +14,14 @@ import {createCoursesPage} from './pages/courses.mjs';
 import {createPracticePages} from './pages/practice.mjs';
 import {createReviewPage} from './pages/review.mjs';
 import {createProfilePage} from './pages/profile.mjs';
-const C=window.WORDTRAIL_CONTENT;
+import {createCatalogLoader,readRecords} from './catalog.mjs';
 const config=window.WORDTRAIL_CONFIG||{},basePath=normalizeBasePath(config.basePath),localAuth=config.authMode==='local';
+// The page embeds only the catalog index; word shards are loaded before the app
+// mounts (current book first) and C gains each further shard as it arrives.
+const catalogLoader=createCatalogLoader({index:window.WORDTRAIL_CATALOG_INDEX,fetch:(url,options)=>fetch(url,options),basePath});
+const C=catalogLoader.C;
+const contentReady=catalogLoader.boot((()=>{try{localStorage.getItem('wordtrail-check');return localStorage;}catch{return null;}})());
+const recordShards=userIds=>[...new Set(userIds)].flatMap(userId=>catalogLoader.forRecords(readRecords(storage,userId)));
 const apiRequest=(url,options={})=>requestJSON(fetch,url,{...options,basePath});
 const {createApp,h,reactive,computed,onMounted,Button,Popup,Search,Progress,Tabbar,TabbarItem,ConfigProvider,Icon,Field}=window.WTUi;
 const uid=()=>crypto.randomUUID();
@@ -81,7 +87,10 @@ function hydrate(identity){
 function addEvent(e){const clean=sanitizeEvent({id:uid(),at:Date.now(),...e},C);s.events=mergeEvents(s.events,[clean]);s.now=Date.now();persistLocal();void sync();return clean;}
 function setPreferences(extra={}){addEvent({type:'settings',book:state.value.book,goal:state.value.goal,onboarded:true,...extra});}
 function openLibrary(){s.libraryFrom=['home','review','profile'].includes(s.view)?s.view:'home';s.query='';s.libraryChoice=book.value.id;go('library');}
-function chooseBook(id){if(id!==book.value.id)setPreferences({book:id});go(s.libraryFrom);}
+// A book's shard is loaded before the book becomes current; already loaded
+// shards switch synchronously.
+function withBook(id,then){if(catalogLoader.hasBook(id))return then();catalogLoader.loadBook(id).then(then,()=>flash('词书下载失败，联网后重试。'));}
+function chooseBook(id){if(id===book.value.id){go(s.libraryFrom);return;}withBook(id,()=>{setPreferences({book:id});go(s.libraryFrom);});}
 function pendingDrafts(){return s.draftRecords.filter(record=>s.draftAck[record.bookId]!==draftRecordKey(record));}
 function acceptRemoteDrafts(records=[]){
  const clean=records.map(record=>sanitizeDraftRecord(record,C));
@@ -103,12 +112,15 @@ async function sync(){
    const batch=remaining.slice(0,200),drafts=snapshots.splice(0,100).map(record=>({...record,run:record.run?{...record.run,queue:record.run.queue.map(q=>q.id)}:null}));
    const remote=await apiRequest('/api/sync',{method:'POST',expectedUserId:userId,body:{events:batch,drafts}});
    if(!current())return;
+   const shards=catalogLoader.forRecords({records:remote.drafts});if(!catalogLoader.has(shards)){await catalogLoader.load(shards);if(!current())return;}
    s.ack=[...new Set([...s.ack,...remote.accepted])];acceptRemoteDrafts(remote.drafts);remaining=remaining.slice(batch.length);persistLocal({schedule:false,stamp:false});
   }
   let cursor=null;
   do{
    const remote=await apiRequest('/api/state'+(cursor?'?cursor='+encodeURIComponent(cursor):''),{expectedUserId:userId});
    if(!current())return;
+   // Records from another device may use a book this device has not loaded yet.
+   const shards=catalogLoader.forRecords({events:remote.events,records:remote.drafts});if(!catalogLoader.has(shards)){await catalogLoader.load(shards);if(!current())return;}
    const events=remote.events.map(event=>sanitizeEvent(event,C));s.events=mergeEvents(events,s.events);s.ack=[...new Set([...s.ack,...events.map(e=>e.id)])];acceptRemoteDrafts(remote.drafts);cursor=remote.nextCursor;
    s.now=Date.now();persistLocal({schedule:false,stamp:false});
   }while(cursor);
@@ -126,6 +138,7 @@ async function reconnect(){
   const identity={...remote,userId:remote.signedIn?remote.userId:null,verified:true};
   const previousId=s.identity?.signedIn?s.identity.userId:null,changed=previousId!==identity.userId;
   persistLocal({schedule:false});
+  const shards=recordShards([null,identity.userId]);if(!catalogLoader.has(shards))await catalogLoader.load(shards);
   if(identity.signedIn)try{adoptGuestRecords(storage,identity.userId,C);}catch{s.localReadIssue=true;}
   const run=s.run;s.identity=identity;rememberSession(storage,identity);hydrate(identity);
   if(changed){s.run=null;s.summary=null;speech.stop();go(state.value.onboarded?'home':'onboarding',{replace:true});}
@@ -196,10 +209,20 @@ async function initialize(){
  document.addEventListener('visibilitychange',()=>{if(document.hidden){speech.stop();persistLocal();}else{s.now=Date.now();void reconnect();}});
  window.addEventListener('pagehide',()=>{speech.stop();persistLocal();});
  window.addEventListener('storage',event=>{if(event.key===s.storageKey||event.key==='wordtrail:draft-records:'+storageScope(s.identity?.userId)){
-  const data=loadDeviceState(storage,s.identity?.signedIn?s.identity.userId:null,C);s.events=mergeEvents(s.events,data.events);s.ack=[...new Set([...s.ack,...data.ack])];acceptRemoteDrafts(data.draftRecords);scheduleSync();
+  // Another tab may have switched to a book whose shards this tab has not loaded.
+  const userId=s.identity?.signedIn?s.identity.userId:null;
+  void catalogLoader.load(recordShards([userId])).then(()=>{
+   if((s.identity?.signedIn?s.identity.userId:null)!==userId)return;
+   const data=loadDeviceState(storage,userId,C);s.events=mergeEvents(s.events,data.events);s.ack=[...new Set([...s.ack,...data.ack])];acceptRemoteDrafts(data.draftRecords);scheduleSync();
+  },()=>{});
  }});
  setInterval(()=>{s.now=Date.now();void reconnect();},60000);
- if('serviceWorker'in navigator)navigator.serviceWorker.register(basePath+'/sw.js',{scope:basePath+'/'}).catch(()=>{});
+ if('serviceWorker'in navigator){
+  navigator.serviceWorker.register(basePath+'/sw.js',{scope:basePath+'/'}).catch(()=>{});
+  // Shards fetched before the first service worker took control are requested
+  // once more through it, so they are cached for offline use.
+  navigator.serviceWorker.addEventListener?.('controllerchange',()=>void catalogLoader.warm());
+ }
  void reconnect();
 }
 function canStart(l){if(l.unitIndex>(state.value.unlocked[l.bookId]||0))return false;if(l.index===0||state.value.completed[l.id])return true;const all=lessonsFor(C.books.find(b=>b.id===l.bookId));return all.filter(x=>x.unitIndex===l.unitIndex&&x.index<l.index).every(x=>state.value.completed[x.id]);}
@@ -211,8 +234,8 @@ function createRun({kind='lesson',lessonId,unitIndex=0,wordIds}={}){
 function resetQuestion(){speech.stop();s.answer=s.run?.input||'';s.checked=false;s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answer;s.checked=true;s.hinted=existing.hinted;s.played=existing.played;}}
 function startLesson(l){if(!canStart(l)){flash('先完成前面的课程，也可以在单元页挑战进入。');go('courses');return;}createRun({lessonId:l.id,unitIndex:l.unitIndex});}
 function resume(){s.run=s.drafts[book.value.id]||s.run;if(!s.run)return;s.run=preparePractice(C,s.run,s.events);resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');}
-function startPlacement(){setPreferences({book:s.bookChoice,goal:s.goalChoice});createRun({kind:'placement'});}
-function startDirect(){setPreferences({book:s.bookChoice,goal:s.goalChoice});go('home');}
+function startPlacement(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,goal:s.goalChoice});createRun({kind:'placement'});});}
+function startDirect(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,goal:s.goalChoice});go('home');});}
 function startReview(){const allowed=new Set(s.reviewScope==='current'?book.value.units.flatMap(u=>u.words):Object.keys(C.words));const due=state.value.dueWords.filter(w=>allowed.has(w));const learned=[...state.value.learned].filter(w=>allowed.has(w));createRun({kind:'review',wordIds:due.length?due:learned});}
 function say(text,rate=.85,questionAudio=false){speech.speak(text,{rate,questionAudio,context:{runId:s.run?.id,index:s.run?.index}});}
 function submit(skip=false){const q=currentQ.value;if(!q||s.checked)return;if(q.skill==='listening'&&!s.played&&!skip){flash('先播放音频，或暂时跳过听辨。');return;}if(!s.answer&&!skip)return;addEvent({type:'attempt',id:s.run.id+':a'+s.run.index,runId:s.run.id,index:s.run.index,qid:q.id,answer:s.answer,hinted:s.hinted,played:s.played,skipped:skip,durationMs:Date.now()-s.questionStart});s.checked=true;persistLocal();requestAnimationFrame(()=>document.querySelector('.practice-submit')?.focus({preventScroll:true}));}
@@ -269,9 +292,11 @@ function popup(){
  ]);
 }
 const screens={onboarding,home,library,courses,intro,exercise,summary,review,profile};
-createApp({setup(){onMounted(initialize);return()=>(applyTheme(state.value.theme),h(ConfigProvider,{class:['w2-phone app-shell',s.view==='exercise'?'is-practicing':['home','courses','intro','summary','review','profile'].includes(s.view)?'is-dashboard':'']},()=>[
+const app=createApp({setup(){onMounted(initialize);return()=>(applyTheme(state.value.theme),h(ConfigProvider,{class:['w2-phone app-shell',s.view==='exercise'?'is-practicing':['home','courses','intro','summary','review','profile'].includes(s.view)?'is-dashboard':'']},()=>[
  s.view==='onboarding'?h('header',{class:'w2-top'},[h('div',{class:'w2-brand'},[h('span',{class:'w2-brand-mark'},[icon('book',16)]),'词途']),h('span',{class:'w2-streak'},[icon('fire',15),state.value.streak?'连续 '+state.value.streak+' 天':'今天开始'])]):null,
  !s.ready?h('main',{class:'w2-main loading-view'},[h('p','正在读取学习记录…')]):h('main',{class:['w2-main','view-'+s.view]},[s.localError?h('p',{class:'inline-warning'},s.localError):null,...screens[s.view]()]),
  s.ready&&['home','review','profile'].includes(s.view)?h('div',{class:'w2-navbar'},[h(Tabbar,{modelValue:{home:0,review:1,profile:2}[s.view],'onUpdate:modelValue':i=>go(['home','review','profile'][i]),fixed:false,border:false,safeAreaInsetBottom:true,'aria-label':'主导航'},()=>[['学习','home'],['复习','review'],['我的','user']].map(([name,key],i)=>h(TabbarItem,{name:i},{default:()=>name,icon:()=>icon(key,20)})))]):null,
  s.notice?h('div',{class:'app-toast',role:'status'},s.notice):null,popup()
- ]));}}).mount('#app');
+ ]));}});
+// Mount only after the shards the stored records need are in C.
+contentReady.then(()=>app.mount('#app'),()=>{const root=document.getElementById('app');if(root)root.textContent='词库下载失败，请联网后刷新重试。';});

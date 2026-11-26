@@ -7,8 +7,9 @@ import {setImmediate as nextTurn} from 'node:timers/promises';
 import {catalog} from '../scripts/validate-content.mjs';
 import {lessonsFor} from '../shared/core.mjs';
 import {draftRecordForRun} from '../shared/drafts.mjs';
+import {catalogFiles,catalogResponder} from './catalog-fixture.mjs';
 
-const c=catalog(),lesson=lessonsFor(c.books[0])[0];
+const c=catalog(),lesson=lessonsFor(c.books[0])[0],shards=catalogFiles(c),serveCatalog=catalogResponder(shards.files);
 
 // Exercise the real client routing and playback callbacks without replacing the
 // production navigation, audio, persistence, or learning modules.
@@ -20,7 +21,7 @@ async function client(t,{config,request}={}){
   for(const specifier of match[1].split(',')){const [name,local=name]=specifier.trim().split(/\s+as\s+/);bindings[local]=module[name];}
  }
  source=source.replace(/^import\s+\{([^}]+)\}\s+from\s+['"]([^'"]+)['"];?\r?\n?/gm,'');
- const values=new Map(),listeners=new Map(),documentListeners=new Map(),timers=new Map(),frames=[],events=[],focuses=[],utterances=[],requests=[],registrations=[],connection={online:false};
+ const values=new Map(),listeners=new Map(),documentListeners=new Map(),timers=new Map(),frames=[],events=[],focuses=[],utterances=[],requests=[],catalogRequests=[],registrations=[],connection={online:false};
  const storage={getItem:key=>values.get(key)??null,setItem:(key,value)=>values.set(key,String(value)),removeItem:key=>values.delete(key)};
  let app,timerId=0,position=1,cancelled=0;
  const entries=[null,null];
@@ -43,13 +44,13 @@ async function client(t,{config,request}={}){
   },querySelectorAll:()=>[],getElementById:()=>null};
  const ui={reactive:value=>value,computed:get=>({get value(){return get();}}),h:(type,props,children)=>({type,props,children}),onMounted:()=>{},nextTick:fn=>Promise.resolve().then(fn),createApp:()=>({mount(){}})};
  for(const name of ['Button','Popup','Search','Progress','Tabbar','TabbarItem','ConfigProvider','Icon','Field'])ui[name]=name;
- const window={WORDTRAIL_CONTENT:c,WORDTRAIL_CONFIG:config,WTUi:ui,history,speechSynthesis:synth,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},
+ const window={WORDTRAIL_CATALOG_INDEX:shards.index,WORDTRAIL_CONFIG:config,WTUi:ui,history,speechSynthesis:synth,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},
   addEventListener:(type,fn)=>add(listeners,type,fn),removeEventListener:(type,fn)=>listeners.get(type)?.delete(fn),scrollTo(){}};
- const context={...bindings,console,URL,URLSearchParams,Headers,Request,Response,AbortController,Date,Intl,Set,Map,JSON,Math,Object,Number,String,Array,Promise,structuredClone,crypto:{randomUUID},localStorage:storage,window,document,navigator:{get onLine(){return connection.online;},serviceWorker:{register:(url,options)=>{registrations.push({url,options});return Promise.resolve();}}},fetch:async(path,options)=>{requests.push({path,options});if(request)return request(path,options);assert.equal(path,'/api/session');return new Response(JSON.stringify({signedIn:false,userId:null}),{headers:{'content-type':'application/json'}});},
+ const context={...bindings,console,URL,URLSearchParams,Headers,Request,Response,AbortController,Date,Intl,Set,Map,JSON,Math,Object,Number,String,Array,Promise,structuredClone,crypto:{randomUUID},localStorage:storage,window,document,navigator:{get onLine(){return connection.online;},serviceWorker:{register:(url,options)=>{registrations.push({url,options});return Promise.resolve();}}},fetch:async(path,options)=>{const shard=serveCatalog(path);if(shard){catalogRequests.push(path);return shard;}requests.push({path,options});if(request)return request(path,options);assert.equal(path,'/api/session');return new Response(JSON.stringify({signedIn:false,userId:null}),{headers:{'content-type':'application/json'}});},
   setTimeout(fn,delay=0,...args){const id=++timerId;timers.set(id,{fn,delay,args});return id;},clearTimeout:id=>timers.delete(id),setInterval:()=>++timerId,clearInterval(){},requestAnimationFrame:fn=>{frames.push(fn);return frames.length;},cancelAnimationFrame(){}};
  vm.createContext(context);
- vm.runInContext(source+'\nglobalThis.__testApp={s,initialize,reconnect,sync,go,openPopup,closePopup,startDirect,createRun,resume,exitRun,endRun,submit,advance,intro,exercise,say,speech,acceptRemoteDrafts,persistLocal,routeContext,openAuth,submitAuth,logout,authForm,profile};',context,{filename:'client/app.mjs'});
- app=context.__testApp;
+ vm.runInContext(source+'\nglobalThis.__testApp={s,contentReady,catalogLoader,initialize,reconnect,sync,go,openPopup,closePopup,startDirect,createRun,resume,exitRun,endRun,submit,advance,intro,exercise,say,speech,acceptRemoteDrafts,persistLocal,routeContext,openAuth,submitAuth,logout,authForm,profile};',context,{filename:'client/app.mjs'});
+ app=context.__testApp;await app.contentReady;
  t.after(()=>{app.speech.destroy();timers.clear();frames.length=0;});
  await app.initialize();app.startDirect();
  function flushHistory(){while(events.length)emit(listeners,'popstate',events.shift());}
@@ -64,7 +65,7 @@ async function client(t,{config,request}={}){
  }
  function start(){app.createRun({lessonId:lesson.id,unitIndex:lesson.unitIndex});assert.equal(app.s.view,'intro');button(app.intro(),'开始练习').props.onClick();assert.equal(app.s.view,'exercise');flushFrames();}
  function answer(){const q=app.s.run.queue[app.s.run.index];app.s.answer=q.answer;app.s.played=true;app.submit();app.advance();}
- return {app,start,answer,history,entries,flushHistory,flushFrames,focuses,utterances,connection,requests,registrations,button,get cancelled(){return cancelled;},
+ return {app,start,answer,history,entries,flushHistory,flushFrames,focuses,utterances,connection,requests,catalogRequests,registrations,button,get cancelled(){return cancelled;},
   hide(){document.hidden=true;emit(documentListeners,'visibilitychange');}};
 }
 

@@ -14,7 +14,7 @@ const distractorMeanings=Object.freeze({
 export function meaningChoices(catalog,question){
  if(!Array.isArray(question?.options))throw new Error('题目缺少选项');
  return question.options.map(value=>{
-  const label=value===question.answer?question.meaning:catalog.words[value]?.meaning??distractorMeanings[value];
+  const label=value===question.answer?question.meaning:catalog.words[value]?.meaning??catalog.meanings?.[value]??distractorMeanings[value];
   if(typeof label!=='string'||!label.trim())throw new Error('缺少中文释义：'+value);
   return {value,label};
  });

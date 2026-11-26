@@ -59,7 +59,8 @@ npm run dev
 - 课程数据带 `contentVersion`（词书、词条和别名的内容哈希），内容一改就会变化。
 - `scripts/draft-content.mjs`：AI 初稿。输入词表（每行一个词，可写 `单词|释义提示`），调用兼容 OpenAI 聊天接口的模型生成 `draft` 词条，只保留词条格式内的字段，按构建同样的结构和内容规则校验（含超纲词警告；长度、结尾标点、例句相似、干扰项词性和派生变形警告按错误处理）。通过校验的初稿再由模型在独立对话中复核：原形填空是否合乎语法、干扰项是否也能填、义项是否常用、译文是否对应、变形是否正确。只涉及第 2 个及以后义项的问题直接删去这些义项；其他问题带着错误清单退回重写，每个词最多三次（加 `--no-review` 跳过复核，最多两次）。复核模型可用 `WORDTRAIL_AI_REVIEW_MODEL` 单独指定，默认与初稿模型相同。结果默认写入 `content/drafts/`，不进入构建，编辑审校后再移到 `content/words/`。`content/words/` 中任何状态的词条、`content/drafts/` 里其他批次和 `aliases.json` 的旧 ID 都视为已占用，直接跳过。接口超时、限流（429）和 5xx 会退避后重发，不占用内容重试；401、404 等配置错误立即停止，剩余单词列为 `pending`。每通过一个词就写一次文件，中断时已通过的初稿保留。有失败或未处理的词时退出码为 1，已通过的初稿照常写入。需要环境变量 `WORDTRAIL_AI_KEY`、`WORDTRAIL_AI_MODEL`，可选 `WORDTRAIL_AI_URL`、`WORDTRAIL_AI_REVIEW_MODEL` 、`WORDTRAIL_AI_TEMPERATURE`（0–2，不设时使用模型默认值）和 `WORDTRAIL_AI_TIMEOUT`（每次请求的秒数，默认 300；推理模型写一个词条可能要两三分钟，回复没传完会报超时并重发）；没有配置时只提示并退出。编写要求见 [内容编写规范](docs/content-style-guide.md)。
 - `scripts/convert-words.mjs`：把旧版 `content/words.txt`（`|` 分隔）一次性转成上面的 JSON 格式，转换结果与原内容不一致时不写文件。
-- `content/catalog.json`：构建时生成的课程数据，不手工编辑。
+- `content/catalog.json`：构建时生成的课程数据，不手工编辑。服务端 `/api` 仍使用完整课程数据。
+- 词库分片（T11）：构建另外输出 `catalog/index.json`（`version`、`notice`、`books`、`aliases`、`contentVersion`，以及每个分片的路径、哈希和字节数）和按词书分片的词条文件 `catalog/<分片>.<内容哈希16位>.json`。只属于一本词书的词条进该词书分片，几本词书共用的词条进 `shared`，没有词书引用的（退役义项）进 `extra`，所以每个词条只在一个分片里，改一个词只改变它所在分片的哈希。页面只内嵌索引；客户端启动时先加载当前词书的分片，再加载学习记录涉及的其他词书分片，合并成原来的课程数据结构后再挂载；切换词书时先下载对应分片。干扰项释义若在未加载的分片里，由索引的 `meanings` 补充。带哈希的分片视为不可变：服务端返回 `immutable` 缓存头，服务工作线程按 URL 缓存（`wordtrail-catalog`），已缓存的不再下载，离线时直接使用；新版本安装时只下载本机已有词书中哈希变化的分片，激活后删除不再引用的旧分片。
 
 编辑后运行：
 

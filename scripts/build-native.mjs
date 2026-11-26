@@ -21,10 +21,10 @@ export function writeNativeAssets(){
  const assets=JSON.parse(fs.readFileSync(path.join(root,'build/assets.json'),'utf8'));
  const previous=assets['/sw.js'].body.match(/const VERSION='([^']+)'/)[1];
  const version=createHash('sha256').update(previous+'\0'+base+'\0local').digest('hex').slice(0,16);
- const output=path.join(root,'dist/public');fs.mkdirSync(output,{recursive:true});const hashes=[];
+ const output=path.join(root,'dist/public');fs.rmSync(path.join(output,'catalog'),{recursive:true,force:true});fs.mkdirSync(output,{recursive:true});const hashes=[];
  for(const [url,asset] of Object.entries(assets)){
   const filename=url==='/'?'index.html':url.slice(1),body=nativeBody(url,asset.body,{base,previous,version});
-  fs.writeFileSync(path.join(output,filename),body);hashes.push(createHash('sha256').update(body).digest('hex')+'  '+filename);
+  fs.mkdirSync(path.dirname(path.join(output,filename)),{recursive:true});fs.writeFileSync(path.join(output,filename),body);hashes.push(createHash('sha256').update(body).digest('hex')+'  '+filename);
  }
  const commit=process.env.WORDTRAIL_RELEASE||execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
  const release=JSON.stringify({commit,assetVersion:version,basePath:base,books:2,wordsPerBook:40,uniqueSenses:75,contexts:150,lessons:24});

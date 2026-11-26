@@ -106,7 +106,9 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
    if(!path.startsWith('/api/')){
     if(!['GET','HEAD'].includes(request.method))return response({error:'请求方法无效'},405,{allow:'GET, HEAD'});
     const asset=assets[path];if(!asset)return response({error:'页面不存在'},404);
-    return new Response(request.method==='HEAD'?null:asset.body,{headers:{'content-type':asset.type,'cache-control':'no-cache','x-content-type-options':'nosniff','referrer-policy':'same-origin','x-frame-options':'DENY','permissions-policy':'camera=(), microphone=(), geolocation=()',...path==='/sw.js'?{'service-worker-allowed':base+'/'}:{}}});
+    // Catalog shard names carry their content hash, so their content never changes.
+    const immutable=/^\/catalog\/[A-Za-z0-9_-]+\.[a-f0-9]{16}\.json$/.test(path);
+    return new Response(request.method==='HEAD'?null:asset.body,{headers:{'content-type':asset.type,'cache-control':immutable?'public,max-age=31536000,immutable':'no-cache','x-content-type-options':'nosniff','referrer-policy':'same-origin','x-frame-options':'DENY','permissions-policy':'camera=(), microphone=(), geolocation=()',...path==='/sw.js'?{'service-worker-allowed':base+'/'}:{}}});
    }
    const address=remoteIP(request,remoteAddress),retry=limiter.take('api:'+address,300,60000);
    if(retry)return response({error:'请求较多，请稍后重试'},429,{'retry-after':String(retry)});
@@ -182,6 +184,9 @@ export function createNativeServer(handle,config){
 
 export async function loadNativeAssets(directory=new URL('../dist/public/',import.meta.url)){
  const types={'index.html':'text/html; charset=utf-8','app.js':'text/javascript; charset=utf-8','style.css':'text/css; charset=utf-8','vendor.js':'text/javascript; charset=utf-8','vendor.css':'text/css; charset=utf-8','icon.svg':'image/svg+xml','manifest.webmanifest':'application/manifest+json','sw.js':'text/javascript; charset=utf-8'};
+ // T11 catalog index and hashed word shards live in catalog/.
+ let catalogFiles=[];try{catalogFiles=(await fs.readdir(new URL('catalog/',directory))).filter(name=>/^[A-Za-z0-9_-]+(?:\.[a-f0-9]{16})?\.json$/.test(name)).map(name=>'catalog/'+name);}catch{}
+ for(const file of catalogFiles)types[file]='application/json; charset=utf-8';
  return Object.fromEntries(await Promise.all(Object.entries(types).map(async([file,type])=>[file==='index.html'?'/':'/'+file,{body:await fs.readFile(new URL(file,directory),'utf8'),type}])));
 }
 
