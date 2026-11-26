@@ -1,43 +1,64 @@
 // AI first drafts for new words (docs/product-plan.md 2.4).
-// Usage: node scripts/draft-content.mjs <word-list.txt> [--out <file.json>] [--force]
+// Usage: node scripts/draft-content.mjs <word-list.txt> [--out <file.json>] [--force] [--no-review]
 // The list has one word per line, optionally "word|释义提示"; lines starting with
 // # are comments. The model endpoint is OpenAI-compatible chat completions,
 // configured by WORDTRAIL_AI_URL (optional), WORDTRAIL_AI_KEY,
-// WORDTRAIL_AI_MODEL and WORDTRAIL_AI_TEMPERATURE (optional, 0–2; the model's
+// WORDTRAIL_AI_MODEL, WORDTRAIL_AI_REVIEW_MODEL (optional, defaults to the
+// drafting model) and WORDTRAIL_AI_TEMPERATURE (optional, 0–2; the model's
 // default when unset). Without a key or model the script explains and exits
 // without writing anything, so builds never depend on it.
 // Every draft gets status "draft", keeps only the fields of the entry format
-// and is checked with the same structure and content rules as the build; a
-// draft with errors is retried once with the errors. Endpoint failures are not
-// content errors: timeouts, rate limits and 5xx are resent with backoff, and a
-// configuration error (401, 404, …) stops the run. Words already taken in
-// content/words/ (any status), in other draft files or by an alias are
-// skipped. Drafts are written to content/drafts/ by default, outside
-// content/words/, after every accepted word, so nothing reaches a build until
-// an editor reviews it and an interrupted run keeps what already passed.
+// and is checked with the same structure and content rules as the build, with
+// the length, ending, similarity, distractor part-of-speech and derived-form
+// warnings treated as errors. A draft that passes is then reviewed by the model
+// in a separate conversation: base form in the blank, distractors that also
+// fit, unnatural senses, translations and forms. Problems confined to later
+// senses drop those senses; any other problem sends the draft back with the
+// list, up to three attempts in all. Endpoint failures are not content errors:
+// timeouts, rate limits and 5xx are resent with backoff, and a configuration
+// error (401, 404, …) stops the run. Words already taken in content/words/ (any
+// status), in other draft files or by an alias are skipped. Drafts are written
+// to content/drafts/ by default, outside content/words/, after every accepted
+// word, so nothing reaches a build until an editor reviews it and an
+// interrupted run keeps what already passed.
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {validateEntries,entriesToWords,CONTENT_STATUSES} from '../shared/core.mjs';
+import {meaningChoices} from '../shared/presentation.mjs';
 import {checkContent} from './content-checks.mjs';
 import {catalog,readEntries,readBasicWords} from './validate-content.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 export const DEFAULT_URL='https://api.openai.com/v1/chat/completions';
-export const USAGE='用法：node scripts/draft-content.mjs <词表.txt> [--out <输出.json>] [--force]';
+export const USAGE='用法：node scripts/draft-content.mjs <词表.txt> [--out <输出.json>] [--force] [--no-review]';
 export const SYSTEM_PROMPT=[
  '你是英语词汇学习应用的内容编辑，为准备四六级的中国大学生编写原创词条初稿。',
  '只输出一个 JSON 对象，不要输出其他文字。格式：',
- '{"word":"单词原形","phonetic":{"us":"/…/","uk":"/…/"},"forms":["全部变形"],"senses":[{"pos":"v.","meaning":"中文释义","contexts":[{"cloze":"含一个 ____ 的英文例句。","translation":"中文译文。","level":1}],"distractors":["干扰词"],"collocations":["常用搭配"]}]}',
+ '{"word":"单词原形","phonetic":{"us":"/…/","uk":"/…/"},"forms":["屈折变化"],"senses":[{"pos":"v.","meaning":"中文释义","contexts":[{"cloze":"含一个 ____ 的英文例句。","translation":"中文译文。","level":1}],"distractors":["干扰词"],"collocations":["常用搭配"]}]}',
  '规则：',
- '- 只写考试常用义项，1 到 2 个；每个释义不超过 12 个汉字，近义释义用全角分号分隔。',
- '- 每个义项 3 条语境，由易到难，level 从 1 开始；每句 6 到 18 个英文单词，恰好一个 ____，目标词以原形填入空位。',
+ '- 默认只写 1 个义项，选这个词在四六级中最常考的意思。只有第二个意思同样常考、而且与第一个明显不同（例如词性不同）时才写第 2 个；拿不准就不写。',
+ '- 释义不超过 12 个汉字，近义释义用全角分号分隔。',
+ '- 每个义项 3 条语境，由易到难，level 从 1 开始；每句 6 到 18 个英文单词，恰好一个 ____。',
+ '- 判分只接受单词原形：把原形原样填进空位，句子必须完全合乎语法。动词空位放在 to、can、will、should、must、please 之后，或用 I、you、we、they 作主语的一般现在时；不要写需要过去式、第三人称单数、-ing 或被动语态的句子（例如 "Last week he ____ the dog."、"It was ____ by the rain."、"They were ____ in the story."）。名词空位用单数，形容词用原级。',
  '- 空位以外的例句和译文都不能出现目标词或它的任何变形。',
- '- 英文例句只用半角标点，以 . ? ! 结尾；译文是自然的中文，只用全角标点，以 。？！ 结尾，不含英文字母和全角字母数字。',
- '- 每个义项 4 个干扰项：与目标词同词性、难度接近，填进句子语法通顺但语义不对，不能是近义词或与答案同义。',
- '- forms 列出全部变形，包括不规则变形。',
+ '- 英文例句只用半角标点，以 . ? ! 结尾；译文只用全角标点，以 。？！ 结尾，不含英文字母和全角字母数字。',
+ '- 每个义项 4 个干扰项：与目标词同词性、难度接近，优先用四六级常见词，不能是近义词。逐句检查：每个干扰项填进该义项的每条例句后都必须明显说不通；只要有一句能说通（例如 "The new job offers a real ____." 里填 chance 也成立），就换掉这个干扰项。',
+ '- forms 只写这个单词自己的屈折变化：动词的三单、过去式、过去分词、现在分词，名词复数，形容词单个单词的比较级和最高级。不写原形本身、派生词（如加 -ly、-ness、in-、un-）、more/most 词组或其他单词的变形；不规则变化必须写。',
+ '- 译文忠实对应英文，不增不减，读起来是自然的中文。',
  '- 例句和译文必须原创，不使用真实人名、品牌和敏感话题。'
 ].join('\n');
+export const REVIEW_PROMPT=[
+ '你是英语词汇题的审校员。学习者看到带 ____ 的英文例句，要从“答案 + 干扰项”里选出答案或拼出答案，判分只接受单词原形。',
+ '逐个义项、逐条例句检查下面五类问题，只报告确定的问题，不报告风格偏好：',
+ '- form：filled 是把原形原样填进空位后的句子。它必须完全合乎语法；需要 -s、-ed、-ing、被动语态等变形才通顺的就是问题。',
+ '- distractor：把任一干扰项原样填进该义项的任一例句，句子语法和意思都成立、可以当作正确答案。',
+ '- sense：义项不是这个词的常用义，例句里的搭配不地道，或与同词其他义项意思重复。',
+ '- translation：译文与英文意思不对应，有漏译、错译或增译。',
+ '- forms：forms 里有派生词、词组、原形本身或其他单词的变形，或漏了不规则变化。',
+ '只输出一个 JSON 对象：{"issues":[{"sense":"义项 id","context":例句序号（与例句无关时写 0）,"type":"form|distractor|sense|translation|forms","detail":"简短中文说明"}]}。没有问题时输出 {"issues":[]}。'
+].join('\n');
+const REVIEW_TYPES={form:'空位需要变形',distractor:'干扰项也能填',sense:'义项不当',translation:'译文不对应',forms:'变形有误'};
 
 export function parseWordList(text){
  const items=[],seen=new Set();
@@ -68,22 +89,74 @@ function pickSense(s,id){
  if(Array.isArray(out.contexts))out.contexts=out.contexts.map(c=>isObject(c)?pick(c,CONTEXT_KEYS):c);
  return out;
 }
+const senseId=(word,i)=>i===0?word:word+'~'+(i+1);
 // The model cannot choose IDs or status: the entry ID is the requested word,
 // sense IDs follow the word / word~N rule and every draft starts as version 1.
+// The headword itself and repeats are dropped from forms.
 export function normalizeDraft(raw,word){
  if(!isObject(raw))throw new Error('模型输出不是 JSON 对象');
- const senses=Array.isArray(raw.senses)?raw.senses.map((s,i)=>pickSense(s,i===0?word:word+'~'+(i+1))):raw.senses;
- return {id:word,word,status:'draft',version:1,...pick(raw,ENTRY_KEYS),senses};
+ const senses=Array.isArray(raw.senses)?raw.senses.map((s,i)=>pickSense(s,senseId(word,i))):raw.senses;
+ const extra=pick(raw,ENTRY_KEYS);
+ if(Array.isArray(extra.forms)){
+  const seen=new Set([word]);
+  extra.forms=extra.forms.map(f=>typeof f==='string'?f.trim():f).filter(f=>{if(typeof f!=='string')return true;const k=f.toLowerCase();if(seen.has(k))return false;seen.add(k);return true;});
+  if(!extra.forms.length)delete extra.forms;
+ }
+ return {id:word,word,status:'draft',version:1,...extra,senses};
 }
+// Warnings an editor would have to fix anyway block a draft, so the model
+// rewrites it instead.
+const STRICT=new Set(['derived-form','length','ending','similar','distractor-pos']);
 export function checkDraft(entry,{words={},books=[],basicWords=null}={}){
  const structure=validateEntries([entry]);
  if(structure.length)return {errors:structure,warnings:[]};
  const own=entriesToWords([entry],{statuses:['draft']});
  const clash=Object.keys(own).filter(id=>Object.hasOwn(words,id));
  if(clash.length)return {errors:clash.map(id=>id+' 词条已存在'),warnings:[]};
- const r=checkContent({books,words:{...words,...own}},{basicWords});
- const mine=list=>list.filter(e=>Object.hasOwn(own,e.id)).map(e=>e.id+' '+e.message);
- return {errors:mine(r.errors),warnings:mine(r.warnings)};
+ const all={...words,...own},r=checkContent({books,words:all},{basicWords});
+ const mine=list=>list.filter(e=>Object.hasOwn(own,e.id)),text=e=>e.id+' '+e.message,warnings=mine(r.warnings);
+ // Meaning questions show each distractor's Chinese meaning; one the catalog
+ // cannot label would break the question once published.
+ const glossless=[];
+ for(const s of entry.senses)for(const d of s.distractors){try{meaningChoices({words:all},{options:[d],answer:null});}catch{glossless.push(s.id+' 干扰项 '+d+' 在词库中没有中文释义，发布前需补充，否则认义题无法显示');}}
+ return {errors:[...mine(r.errors),...warnings.filter(e=>STRICT.has(e.rule))].map(text),warnings:[...warnings.filter(e=>!STRICT.has(e.rule)).map(text),...glossless]};
+}
+export function reviewInput(entry){
+ return JSON.stringify({word:entry.word,forms:entry.forms||[],senses:entry.senses.map(s=>({id:s.id,pos:s.pos,meaning:s.meaning,distractors:s.distractors,
+  contexts:s.contexts.map((c,i)=>({no:i+1,cloze:c.cloze,filled:c.cloze.replace('____',entry.word),translation:c.translation}))}))});
+}
+export function parseReview(text){
+ const r=parseModelJSON(text);
+ if(!Array.isArray(r?.issues))throw new Error('复核输出格式无法识别');
+ return r.issues.map(i=>{
+  if(!isObject(i)||typeof i.detail!=='string'||!i.detail.trim())throw new Error('复核输出格式无法识别');
+  return {sense:typeof i.sense==='string'?i.sense:null,context:Number.isInteger(i.context)&&i.context>0?i.context:0,type:Object.hasOwn(REVIEW_TYPES,i.type)?i.type:'other',detail:i.detail.trim().slice(0,200)};
+ });
+}
+// Review runs in its own conversation so the reviewer never sees the drafting
+// instructions it is checking. An unreadable verdict is asked for once more;
+// endpoint errors propagate like drafting errors.
+export function createReview(request){
+ return async entry=>{
+  const messages=[{role:'system',content:REVIEW_PROMPT},{role:'user',content:'请审校这个词条：'+reviewInput(entry)}];
+  let last;
+  for(let k=0;k<2;k++){const text=await request(messages);try{return parseReview(text);}catch(error){last=error;}}
+  throw new Error('复核输出无法解析：'+last.message);
+ };
+}
+const describe=(entry,i)=>(i.sense||entry.id)+(i.context?' 语境'+i.context:'')+'：'+(REVIEW_TYPES[i.type]||'复核意见')+'，'+i.detail;
+// Problems that only concern later senses drop those senses (renumbered, which
+// is safe before publication); anything touching the first sense, the forms
+// or an unknown sense sends the whole draft back.
+export function applyReview(entry,issues){
+ if(!issues.length)return {entry,errors:[],notes:[]};
+ const ids=entry.senses.map(s=>s.id);
+ if(issues.every(i=>i.type!=='forms'&&ids.indexOf(i.sense)>0)){
+  const bad=new Set(issues.map(i=>i.sense));
+  const senses=entry.senses.filter(s=>!bad.has(s.id)).map((s,k)=>({...s,id:senseId(entry.id,k)}));
+  return {entry:{...entry,senses},errors:[],notes:issues.map(i=>'已删除义项 '+describe(entry,i))};
+ }
+ return {entry:null,errors:issues.map(i=>describe(entry,i)),notes:[]};
 }
 // Every entry ID in content/words/ (any status) or another draft file, and
 // every alias, is taken. Structurally valid entries also join the sentence
@@ -114,31 +187,37 @@ const retryPrompt=errors=>'上一版有以下问题，请修正后重新输出�
 
 // `request(messages)` returns the model's text; it retries endpoint failures
 // itself, so a failure here ends the word without a content retry, and one
-// marked `fatal` ends the run. Accepted drafts join the known words, so later
-// drafts in the same run cannot reuse their sentences; `onAccept` receives all
-// accepted entries after each one.
-export async function draftEntries(items,{request,words={},books=[],reserved=[],basicWords=null,log=()=>{},onAccept=()=>{}}){
+// marked `fatal` ends the run. `review(entry)` returns the reviewer's issues.
+// Accepted drafts join the known words, so later drafts in the same run cannot
+// reuse their sentences; `onAccept` receives all accepted entries after each one.
+export async function draftEntries(items,{request,review=null,attempts=2,words={},books=[],reserved=[],basicWords=null,log=()=>{},onAccept=()=>{}}){
  const accepted=[],failed=[],skipped=[],pending=[],known={...words},taken=new Set(reserved);
  let aborted=null;
  for(const item of items){
   if(aborted){pending.push(item.word);continue;}
   if(Object.hasOwn(known,item.word)||taken.has(item.word)){skipped.push(item.word);log({word:item.word,result:'skipped'});continue;}
   const messages=[{role:'system',content:SYSTEM_PROMPT},{role:'user',content:userPrompt(item)}];
-  let errors=[],done=false;
-  for(let attempt=1;attempt<=2;attempt++){
+  let errors=[],done=false,stop=false;
+  for(let attempt=1;attempt<=attempts&&!stop;attempt++){
    let text;
    try{text=await request(messages);}catch(error){errors=[error.message];if(error.fatal)aborted=error.message;break;}
+   const check=entry=>{const r=checkDraft(entry,{words:known,books,basicWords});if(r.errors.length){errors=r.errors;return null;}return r;};
    let entry=null,warnings=[];
-   try{
-    entry=normalizeDraft(parseModelJSON(text),item.word);
-    const result=checkDraft(entry,{words:known,books,basicWords});
-    if(result.errors.length){errors=result.errors;entry=null;}else warnings=result.warnings;
-   }catch(error){errors=[error.message];entry=null;}
+   try{entry=normalizeDraft(parseModelJSON(text),item.word);const r=check(entry);if(r)warnings=r.warnings;else entry=null;}catch(error){errors=[error.message];entry=null;}
+   if(entry&&review){
+    let issues;
+    try{issues=await review(entry);}catch(error){errors=[error.message];if(error.fatal)aborted=error.message;entry=null;stop=true;}
+    if(issues){
+     const outcome=applyReview(entry,issues);
+     if(outcome.errors.length){errors=outcome.errors;entry=null;}
+     else if(outcome.entry!==entry){const r=check(outcome.entry);entry=r?outcome.entry:null;if(r)warnings=[...r.warnings,...outcome.notes];}
+    }
+   }
    if(entry){
     accepted.push({entry,attempts:attempt,warnings});Object.assign(known,entriesToWords([entry],{statuses:['draft']}));done=true;
     await onAccept(accepted.map(a=>a.entry));break;
    }
-   if(attempt<2)messages.push({role:'assistant',content:text||'(无输出)'},{role:'user',content:retryPrompt(errors)});
+   if(!stop&&attempt<attempts)messages.push({role:'assistant',content:text||'(无输出)'},{role:'user',content:retryPrompt(errors)});
   }
   if(!done)failed.push({word:item.word,errors});
   log({word:item.word,result:done?'accepted':'failed'});
@@ -178,15 +257,16 @@ export function createRequest({url=DEFAULT_URL,key,model,temperature,fetch=globa
 }
 
 export function parseArgs(argv){
- const positional=[];let out=null,force=false;
+ const positional=[];let out=null,force=false,review=true;
  for(let i=0;i<argv.length;i++){
   const a=argv[i];
   if(a==='--out'){out=argv[++i];if(!out||out.startsWith('-'))return null;}
   else if(a==='--force')force=true;
+  else if(a==='--no-review')review=false;
   else if(a.startsWith('-'))return null;
   else positional.push(a);
  }
- return positional.length===1?{list:positional[0],out,force}:null;
+ return positional.length===1?{list:positional[0],out,force,review}:null;
 }
 export function readTemperature(value){
  if(value===undefined||value==='')return undefined;
@@ -198,7 +278,7 @@ export function readTemperature(value){
 export async function main(argv,env=process.env,{fetch=globalThis.fetch,print=console.log,sleep,draftsDir=path.join(root,'content','drafts')}={}){
  const args=parseArgs(argv);
  if(!args){print(USAGE);return 1;}
- if(!env.WORDTRAIL_AI_KEY||!env.WORDTRAIL_AI_MODEL){print(JSON.stringify({draft:'skipped',reason:'未配置模型接口：需要环境变量 WORDTRAIL_AI_KEY 和 WORDTRAIL_AI_MODEL，可选 WORDTRAIL_AI_URL（默认 '+DEFAULT_URL+'）和 WORDTRAIL_AI_TEMPERATURE'}));return 0;}
+ if(!env.WORDTRAIL_AI_KEY||!env.WORDTRAIL_AI_MODEL){print(JSON.stringify({draft:'skipped',reason:'未配置模型接口：需要环境变量 WORDTRAIL_AI_KEY 和 WORDTRAIL_AI_MODEL，可选 WORDTRAIL_AI_URL（默认 '+DEFAULT_URL+'）、WORDTRAIL_AI_REVIEW_MODEL 和 WORDTRAIL_AI_TEMPERATURE'}));return 0;}
  let temperature;
  try{temperature=readTemperature(env.WORDTRAIL_AI_TEMPERATURE);}catch(error){print(JSON.stringify({draft:'refused',reason:error.message}));return 1;}
  const items=parseWordList(fs.readFileSync(args.list,'utf8'));
@@ -206,13 +286,15 @@ export async function main(argv,env=process.env,{fetch=globalThis.fetch,print=co
  if(fs.existsSync(target)&&!args.force){print(JSON.stringify({draft:'refused',reason:'输出文件已存在，加 --force 覆盖',out:target}));return 1;}
  const c=catalog();
  const {words,reserved}=collectKnown(c,[readEntries(),...readDraftFiles(draftsDir,{exclude:target})]);
- const request=createRequest({url:env.WORDTRAIL_AI_URL||DEFAULT_URL,key:env.WORDTRAIL_AI_KEY,model:env.WORDTRAIL_AI_MODEL,temperature,fetch,...sleep&&{sleep}});
+ const endpoint={url:env.WORDTRAIL_AI_URL||DEFAULT_URL,key:env.WORDTRAIL_AI_KEY,temperature,fetch,...sleep&&{sleep}};
+ const request=createRequest({...endpoint,model:env.WORDTRAIL_AI_MODEL});
+ const review=args.review?createReview(createRequest({...endpoint,model:env.WORDTRAIL_AI_REVIEW_MODEL||env.WORDTRAIL_AI_MODEL})):null;
  // Written through a temporary file after every accepted word, so an
  // interrupted run keeps everything that already passed.
  const save=entries=>{fs.mkdirSync(path.dirname(target),{recursive:true});const tmp=target+'.tmp';fs.writeFileSync(tmp,JSON.stringify(entries,null,2)+'\n');fs.renameSync(tmp,target);};
- const result=await draftEntries(items,{request,words,books:c.books,reserved,basicWords:readBasicWords(),log:row=>print(JSON.stringify(row)),onAccept:save});
+ const result=await draftEntries(items,{request,review,attempts:review?3:2,words,books:c.books,reserved,basicWords:readBasicWords(),log:row=>print(JSON.stringify(row)),onAccept:save});
  const written=result.accepted.length>0;
- print(JSON.stringify({draft:written?'written':'empty',out:written?target:null,accepted:result.accepted.map(a=>({word:a.entry.word,attempts:a.attempts,warnings:a.warnings})),failed:result.failed,skipped:result.skipped,...result.pending.length?{pending:result.pending}:{},...result.aborted?{aborted:result.aborted}:{}}));
+ print(JSON.stringify({draft:written?'written':'empty',out:written?target:null,review:!!review,accepted:result.accepted.map(a=>({word:a.entry.word,attempts:a.attempts,warnings:a.warnings})),failed:result.failed,skipped:result.skipped,...result.pending.length?{pending:result.pending}:{},...result.aborted?{aborted:result.aborted}:{}}));
  return result.failed.length||result.pending.length?1:0;
 }
 

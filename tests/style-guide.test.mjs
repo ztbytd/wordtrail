@@ -6,7 +6,8 @@ import {checkContent,RULES} from '../scripts/content-checks.mjs';
 import {catalog} from '../scripts/validate-content.mjs';
 
 const guide=fs.readFileSync(new URL('../docs/content-style-guide.md',import.meta.url),'utf8');
-const example=JSON.parse(guide.match(/## 12\. 完整示例[\s\S]*?```json\n([\s\S]*?)\n```/)[1]);
+// The guide may be checked out with CRLF (core.autocrlf), so match either ending.
+const example=JSON.parse(guide.match(/## 12\. 完整示例[\s\S]*?```json\r?\n([\s\S]*?)\r?\n```/)[1]);
 
 test('the style guide example is a valid entry with no content errors',()=>{
  assert.deepEqual(validateEntries([example]),[]);

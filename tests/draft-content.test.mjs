@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {parseWordList,parseModelJSON,normalizeDraft,checkDraft,collectKnown,draftEntries,createRequest,parseArgs,readTemperature,main,SYSTEM_PROMPT} from '../scripts/draft-content.mjs';
+import {parseWordList,parseModelJSON,normalizeDraft,checkDraft,collectKnown,draftEntries,createRequest,parseArgs,readTemperature,main,SYSTEM_PROMPT,REVIEW_PROMPT,reviewInput,parseReview,applyReview,createReview} from '../scripts/draft-content.mjs';
 import {catalog} from '../scripts/validate-content.mjs';
 
 const c=catalog();
@@ -100,12 +100,13 @@ test('without a key the script explains, writes nothing and exits successfully',
 
 test('with a mocked endpoint the script writes checked drafts and refuses to overwrite',async()=>{
  const dir=tmp(),list=path.join(dir,'list.txt'),out=path.join(dir,'drafts','cet4-extra.json');fs.writeFileSync(list,'adjust\nattend\n');
- const fetch=async()=>({ok:true,json:async()=>({choices:[{message:{content:'```json\n'+JSON.stringify(good())+'\n```'}}]})});
+ const reply=content=>({ok:true,json:async()=>({choices:[{message:{content}}]})});
+ const fetch=async(u,init)=>JSON.parse(init.body).messages[0].content===REVIEW_PROMPT?reply('{"issues":[]}'):reply('```json\n'+JSON.stringify(good())+'\n```');
  const env={WORDTRAIL_AI_KEY:'k',WORDTRAIL_AI_MODEL:'m'},lines=[];
  assert.equal(await main([list,'--out',out],env,{fetch,print:l=>lines.push(l)}),0);
  const written=JSON.parse(fs.readFileSync(out,'utf8'));
  assert.deepEqual(written.map(e=>[e.id,e.status]),[['adjust','draft']]);
- const summary=JSON.parse(lines.at(-1));assert.equal(summary.draft,'written');assert.deepEqual(summary.skipped,['attend']);
+ const summary=JSON.parse(lines.at(-1));assert.equal(summary.draft,'written');assert.equal(summary.review,true);assert.deepEqual(summary.skipped,['attend']);
  assert.equal(await main([list,'--out',out],env,{fetch,print:()=>{}}),1);
  assert.equal(await main([list,'--out',out,'--force'],env,{fetch,print:()=>{}}),0);
  assert.equal(await main([],env,{print:()=>{}}),1);
@@ -170,7 +171,8 @@ test('rate limits, server errors and timeouts are resent with backoff; configura
 });
 
 test('unknown options, a missing --out value and a bad temperature are refused',async()=>{
- assert.deepEqual(parseArgs(['a.txt','--force']),{list:'a.txt',out:null,force:true});
+ assert.deepEqual(parseArgs(['a.txt','--force']),{list:'a.txt',out:null,force:true,review:true});
+ assert.equal(parseArgs(['a.txt','--no-review']).review,false);
  for(const argv of [['a.txt','--froce'],['a.txt','b.txt'],['a.txt','--out'],['a.txt','--out','--force'],[]])assert.equal(parseArgs(argv),null);
  assert.equal(readTemperature(undefined),undefined);assert.equal(readTemperature('0'),0);assert.throws(()=>readTemperature('hot'),/0 到 2/);
  const lines=[];
@@ -182,14 +184,67 @@ test('drafts are saved after every accepted word and other draft files block rep
  const dir=tmp(),drafts=path.join(dir,'drafts'),list=path.join(dir,'cet4-more.txt');
  fs.mkdirSync(drafts);fs.writeFileSync(path.join(drafts,'earlier.json'),JSON.stringify([normalizeDraft(modify(),'modify')]));
  fs.writeFileSync(list,'modify\nadjust\nmitigate\nscrutinize\n');
- const replies=[{ok:true,json:async()=>({choices:[{message:{content:JSON.stringify(good())}}]})},{ok:false,status:401,text:async()=>'bad key'}];
+ const replies=[{ok:true,json:async()=>({choices:[{message:{content:JSON.stringify(good())}}]})},{ok:true,json:async()=>({choices:[{message:{content:'{"issues":[]}'}}]})},{ok:false,status:401,text:async()=>'bad key'}];
  let calls=0;const fetch=async()=>{calls++;return replies.shift();};
  const lines=[];
  const code=await main([list],{WORDTRAIL_AI_KEY:'k',WORDTRAIL_AI_MODEL:'m'},{fetch,print:l=>lines.push(l),draftsDir:drafts,sleep:async()=>{}});
- assert.equal(code,1);assert.equal(calls,2);
+ assert.equal(code,1);assert.equal(calls,3);
  assert.deepEqual(JSON.parse(fs.readFileSync(path.join(drafts,'cet4-more.json'),'utf8')).map(e=>e.id),['adjust']);
  assert.equal(fs.existsSync(path.join(drafts,'cet4-more.json.tmp')),false);
  const s=JSON.parse(lines.at(-1));
  assert.deepEqual([s.draft,s.skipped,s.failed.map(f=>f.word),s.pending],['written',['modify'],['mitigate'],['scrutinize']]);
  assert.match(s.aborted,/401/);
+});
+
+test('the reviewer sees each sentence with the base form filled in',()=>{
+ const input=JSON.parse(reviewInput(normalizeDraft(good(),'adjust')));
+ assert.equal(input.word,'adjust');assert.deepEqual(input.forms,['adjusts','adjusted','adjusting']);
+ assert.equal(input.senses[0].id,'adjust');assert.deepEqual(input.senses[0].distractors,['protect','borrow','attend','reduce']);
+ assert.deepEqual(input.senses[0].contexts[0],{no:1,cloze:'You can ____ the seat to fit your height.',filled:'You can adjust the seat to fit your height.',translation:'你可以调整座椅来适合你的身高。'});
+ assert.match(REVIEW_PROMPT,/原形/);
+});
+
+test('review verdicts are read strictly and unknown types are kept as other',()=>{
+ assert.deepEqual(parseReview('{"issues":[]}'),[]);
+ assert.deepEqual(parseReview('```json\n{"issues":[{"sense":"adjust","context":2,"type":"distractor","detail":" reduce 也能填 "},{"sense":5,"context":-1,"type":"style","detail":"x"}]}\n```'),
+  [{sense:'adjust',context:2,type:'distractor',detail:'reduce 也能填'},{sense:null,context:0,type:'other',detail:'x'}]);
+ assert.throws(()=>parseReview('{"ok":true}'),/格式无法识别/);
+ assert.throws(()=>parseReview('{"issues":[{"type":"form"}]}'),/格式无法识别/);
+});
+
+test('issues in later senses drop them; anything else sends the draft back',()=>{
+ const base=normalizeDraft(good(),'adjust');
+ const two={...base,senses:[base.senses[0],{...base.senses[0],id:'adjust~2',meaning:'适应'},{...base.senses[0],id:'adjust~3',meaning:'校准'}]};
+ assert.deepEqual(applyReview(base,[]),{entry:base,errors:[],notes:[]});
+ const dropped=applyReview(two,[{sense:'adjust~2',context:1,type:'sense',detail:'不常用'}]);
+ assert.deepEqual(dropped.entry.senses.map(s=>[s.id,s.meaning]),[['adjust','调整；调节'],['adjust~2','校准']]);
+ assert.deepEqual(dropped.errors,[]);assert.match(dropped.notes[0],/已删除义项 adjust~2 语境1：义项不当，不常用/);
+ for(const issue of [{sense:'adjust',context:1,type:'form',detail:'需要过去式'},{sense:'adjust~2',context:0,type:'forms',detail:'多了派生词'},{sense:null,context:0,type:'other',detail:'x'}]){
+  const r=applyReview(two,[issue]);assert.equal(r.entry,null);assert.equal(r.errors.length,1);
+ }
+ assert.match(applyReview(two,[{sense:'adjust',context:3,type:'distractor',detail:'reduce 也能填'}]).errors[0],/adjust 语境3：干扰项也能填，reduce 也能填/);
+});
+
+test('review runs in its own conversation and asks once more for an unreadable verdict',async()=>{
+ let {request,calls}=scripted(['看不懂','{"issues":[]}']);
+ assert.deepEqual(await createReview(request)(normalizeDraft(good(),'adjust')),[]);
+ assert.equal(calls.length,2);assert.equal(calls[0][0].content,REVIEW_PROMPT);assert.equal(calls[0].length,2);
+ ({request,calls}=scripted(['看不懂','还是看不懂']));
+ await assert.rejects(createReview(request)(normalizeDraft(good(),'adjust')),/复核输出无法解析/);
+});
+
+test('review issues are sent back to the drafting conversation, up to three attempts',async()=>{
+ const issue=[{sense:'adjust',context:2,type:'distractor',detail:'reduce 也能填'}];
+ const verdicts=[issue,issue,[]],reviewed=[];
+ const review=async e=>{reviewed.push(e.id);return verdicts.shift();};
+ let {request,calls}=scripted([good(),good(),good()]);
+ let r=await draftEntries([{word:'adjust'}],{request,review,attempts:3,words:c.words,books:c.books});
+ assert.equal(calls.length,3);assert.equal(reviewed.length,3);assert.match(calls[1][3].content,/干扰项也能填，reduce 也能填/);
+ assert.equal(r.accepted[0].attempts,3);
+ ({request,calls}=scripted([leaky(),good()]));
+ const seen=[];r=await draftEntries([{word:'adjust'}],{request,review:async e=>{seen.push(e);return [];},attempts:3,words:c.words,books:c.books});
+ assert.equal(seen.length,1);assert.equal(r.accepted[0].attempts,2);
+ ({request,calls}=scripted([good(),good()]));
+ r=await draftEntries([{word:'adjust'},{word:'modify'}],{request,review:async()=>{throw Object.assign(new Error('模型接口返回 401：bad key'),{fatal:true});},attempts:3,words:c.words,books:c.books});
+ assert.equal(calls.length,1);assert.deepEqual(r.failed.map(f=>f.word),['adjust']);assert.deepEqual(r.pending,['modify']);assert.match(r.aborted,/401/);
 });
