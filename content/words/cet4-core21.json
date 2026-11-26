@@ -1,0 +1,759 @@
+[
+  {
+    "id": "highway",
+    "word": "highway",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "highways"
+    ],
+    "senses": [
+      {
+        "id": "highway",
+        "pos": "n.",
+        "meaning": "公路；高速公路",
+        "contexts": [
+          {
+            "cloze": "We drove along the ____ for three hours.",
+            "translation": "我们在公路上开了三个小时的车。",
+            "level": 1
+          },
+          {
+            "cloze": "There was a bad accident on the ____ this morning.",
+            "translation": "今天早上高速公路上发生了一起严重事故。",
+            "level": 1
+          },
+          {
+            "cloze": "The new ____ will connect the two cities.",
+            "translation": "新公路将把这两座城市连接起来。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "fortune",
+          "presentation",
+          "reaction",
+          "crown"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poetry",
+    "word": "poetry",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "poetry",
+        "pos": "n.",
+        "meaning": "诗歌",
+        "contexts": [
+          {
+            "cloze": "She likes to read ____ before she goes to bed.",
+            "translation": "她喜欢睡前读诗。",
+            "level": 1
+          },
+          {
+            "cloze": "Li Bai wrote some of the most famous ____ in China.",
+            "translation": "李白写下了中国最著名的一些诗篇。",
+            "level": 1
+          },
+          {
+            "cloze": "He started writing ____ when he was ten.",
+            "translation": "他十岁就开始写诗了。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "behalf",
+          "dawn",
+          "territory",
+          "tone"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "domestic",
+    "word": "domestic",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "domestic",
+        "pos": "adj.",
+        "meaning": "国内的；家庭的",
+        "contexts": [
+          {
+            "cloze": "We took a ____ flight from Beijing to Xi'an.",
+            "translation": "我们坐国内航班从北京飞往西安。",
+            "level": 1
+          },
+          {
+            "cloze": "The company sells most of its cars in the ____ market.",
+            "translation": "这家公司的大部分汽车在国内市场销售。",
+            "level": 1
+          },
+          {
+            "cloze": "Cats and dogs are ____ animals.",
+            "translation": "猫和狗是家养动物。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "amateur",
+          "raw",
+          "electrical",
+          "essential"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "incident",
+    "word": "incident",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "incidents"
+    ],
+    "senses": [
+      {
+        "id": "incident",
+        "pos": "n.",
+        "meaning": "事件；事故",
+        "contexts": [
+          {
+            "cloze": "The police are looking into the ____.",
+            "translation": "警方正在调查这起事件。",
+            "level": 1
+          },
+          {
+            "cloze": "Nobody was hurt in the ____ at the station.",
+            "translation": "车站发生的那起事件中没有人受伤。",
+            "level": 1
+          },
+          {
+            "cloze": "The trip ended without any ____.",
+            "translation": "这次旅行顺利结束，没有发生任何意外。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "reporter",
+          "protein",
+          "possibility",
+          "midnight"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "column",
+    "word": "column",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "columns"
+    ],
+    "senses": [
+      {
+        "id": "column",
+        "pos": "n.",
+        "meaning": "柱子；专栏；列",
+        "contexts": [
+          {
+            "cloze": "A tall stone ____ stands in front of the old temple.",
+            "translation": "古庙前立着一根高大的石柱。",
+            "level": 1
+          },
+          {
+            "cloze": "She writes a weekly ____ for the local paper.",
+            "translation": "她每周为当地报纸写一篇专栏文章。",
+            "level": 1
+          },
+          {
+            "cloze": "Write your name in the first ____ of the table.",
+            "translation": "把你的名字写在表格的第一列。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "territory",
+          "reporter",
+          "tone",
+          "reaction"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "explanation",
+    "word": "explanation",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "explanations"
+    ],
+    "senses": [
+      {
+        "id": "explanation",
+        "pos": "n.",
+        "meaning": "解释；说明",
+        "contexts": [
+          {
+            "cloze": "The teacher gave a clear ____ of the new rule.",
+            "translation": "老师把新规定解释得很清楚。",
+            "level": 1
+          },
+          {
+            "cloze": "Is there any ____ for his strange behavior?",
+            "translation": "他的奇怪举动有什么原因可以解释吗？",
+            "level": 1
+          },
+          {
+            "cloze": "She left the room without any ____.",
+            "translation": "她一句解释也没有就离开了房间。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "possibility",
+          "midnight",
+          "behalf",
+          "protein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fancy",
+    "word": "fancy",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "fancy",
+        "pos": "adj.",
+        "meaning": "高档的；花哨的",
+        "contexts": [
+          {
+            "cloze": "They had dinner at a ____ restaurant.",
+            "translation": "他们在一家高档餐厅吃了晚饭。",
+            "level": 1
+          },
+          {
+            "cloze": "I want a simple dress, nothing too ____.",
+            "translation": "我想要一条简单的裙子，别太花哨。",
+            "level": 1
+          },
+          {
+            "cloze": "He bought a ____ new car with lots of buttons.",
+            "translation": "他买了一辆有很多按钮的高档新车。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "permanent",
+          "initial",
+          "acid",
+          "electrical"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "approval",
+    "word": "approval",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "approval",
+        "pos": "n.",
+        "meaning": "批准；赞成",
+        "contexts": [
+          {
+            "cloze": "The plan needs the ____ of the school.",
+            "translation": "这个计划需要学校批准。",
+            "level": 1
+          },
+          {
+            "cloze": "You must get your parents' ____ before you join the trip.",
+            "translation": "参加这次旅行前你必须得到父母的同意。",
+            "level": 1
+          },
+          {
+            "cloze": "He looked at his son's work with ____.",
+            "translation": "他赞许地看着儿子的作品。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dawn",
+          "presentation",
+          "fortune",
+          "crown"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "happiness",
+    "word": "happiness",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "happiness",
+        "pos": "n.",
+        "meaning": "幸福；快乐",
+        "contexts": [
+          {
+            "cloze": "Many people believe that money cannot buy ____.",
+            "translation": "很多人认为金钱买不到幸福。",
+            "level": 1
+          },
+          {
+            "cloze": "We wish you health and ____ in the new year.",
+            "translation": "祝你新年健康快乐。",
+            "level": 1
+          },
+          {
+            "cloze": "Her face was full of ____ when she saw her family.",
+            "translation": "见到家人时，她满脸幸福。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "fortune",
+          "dawn",
+          "protein",
+          "possibility"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "combination",
+    "word": "combination",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "combinations"
+    ],
+    "senses": [
+      {
+        "id": "combination",
+        "pos": "n.",
+        "meaning": "结合；组合",
+        "contexts": [
+          {
+            "cloze": "Success is a ____ of hard work and luck.",
+            "translation": "成功是努力和运气的结合。",
+            "level": 1
+          },
+          {
+            "cloze": "I like the ____ of red and white in this room.",
+            "translation": "我喜欢这个房间里红白两色的搭配。",
+            "level": 1
+          },
+          {
+            "cloze": "Do you know the ____ to open this lock?",
+            "translation": "你知道打开这把锁的密码吗？",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "midnight",
+          "reporter",
+          "tone",
+          "behalf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historical",
+    "word": "historical",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "historical",
+        "pos": "adj.",
+        "meaning": "历史的；与历史有关的",
+        "contexts": [
+          {
+            "cloze": "This city has many ____ buildings.",
+            "translation": "这座城市有许多历史建筑。",
+            "level": 1
+          },
+          {
+            "cloze": "She enjoys reading ____ novels about ancient China.",
+            "translation": "她喜欢读关于古代中国的历史小说。",
+            "level": 1
+          },
+          {
+            "cloze": "The museum keeps important ____ records.",
+            "translation": "这座博物馆保存着重要的历史档案。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "amateur",
+          "essential",
+          "acid",
+          "permanent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anniversary",
+    "word": "anniversary",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "anniversaries"
+    ],
+    "senses": [
+      {
+        "id": "anniversary",
+        "pos": "n.",
+        "meaning": "周年纪念日",
+        "contexts": [
+          {
+            "cloze": "My parents will celebrate their wedding ____ next week.",
+            "translation": "我父母下周要庆祝结婚纪念日。",
+            "level": 1
+          },
+          {
+            "cloze": "Today is the tenth ____ of the school.",
+            "translation": "今天是学校建校十周年纪念日。",
+            "level": 1
+          },
+          {
+            "cloze": "They went back to Paris on their first ____.",
+            "translation": "他们在一周年纪念日那天重返巴黎。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "reaction",
+          "presentation",
+          "crown",
+          "territory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "passion",
+    "word": "passion",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "passions"
+    ],
+    "senses": [
+      {
+        "id": "passion",
+        "pos": "n.",
+        "meaning": "热情；酷爱",
+        "contexts": [
+          {
+            "cloze": "He has a ____ for music.",
+            "translation": "他酷爱音乐。",
+            "level": 1
+          },
+          {
+            "cloze": "She spoke about her work with great ____.",
+            "translation": "她满怀热情地谈论自己的工作。",
+            "level": 1
+          },
+          {
+            "cloze": "Cooking started as a hobby and became his ____.",
+            "translation": "做饭起初只是爱好，后来成了他的挚爱。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "crystal",
+          "presentation",
+          "privacy",
+          "personnel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "permit",
+    "word": "permit",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "permits",
+      "permitted",
+      "permitting"
+    ],
+    "senses": [
+      {
+        "id": "permit",
+        "pos": "v.",
+        "meaning": "允许；许可",
+        "contexts": [
+          {
+            "cloze": "The rules do not ____ smoking in the building.",
+            "translation": "规定不允许在楼内吸烟。",
+            "level": 1
+          },
+          {
+            "cloze": "The teacher will not ____ phones in class.",
+            "translation": "老师不允许课堂上用手机。",
+            "level": 1
+          },
+          {
+            "cloze": "My parents do not ____ me to stay out late.",
+            "translation": "我父母不允许我在外面待到很晚。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "respond",
+          "deserve",
+          "appeal",
+          "commit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "instant",
+    "word": "instant",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "instant",
+        "pos": "adj.",
+        "meaning": "立即的；速食的",
+        "contexts": [
+          {
+            "cloze": "The new song was an ____ success.",
+            "translation": "这首新歌一推出就大获成功。",
+            "level": 1
+          },
+          {
+            "cloze": "I had ____ noodles for lunch today.",
+            "translation": "我今天午饭吃的是方便面。",
+            "level": 1
+          },
+          {
+            "cloze": "This medicine gives ____ relief from pain.",
+            "translation": "这种药能立即止痛。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "raw",
+          "initial",
+          "acid",
+          "electrical"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "practical",
+    "word": "practical",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "practical",
+        "pos": "adj.",
+        "meaning": "实际的；实用的",
+        "contexts": [
+          {
+            "cloze": "We need a ____ way to solve this problem.",
+            "translation": "我们需要一个解决这个问题的实际办法。",
+            "level": 1
+          },
+          {
+            "cloze": "These shoes are not pretty, but they are very ____.",
+            "translation": "这双鞋不好看，但很实用。",
+            "level": 1
+          },
+          {
+            "cloze": "The course gives students ____ experience in a real office.",
+            "translation": "这门课让学生在真实的办公室里获得实际经验。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "amateur",
+          "permanent",
+          "initial",
+          "essential"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ignore",
+    "word": "ignore",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "ignores",
+      "ignored",
+      "ignoring"
+    ],
+    "senses": [
+      {
+        "id": "ignore",
+        "pos": "v.",
+        "meaning": "忽视；不理睬",
+        "contexts": [
+          {
+            "cloze": "Please do not ____ my advice this time.",
+            "translation": "这次请不要忽视我的建议。",
+            "level": 1
+          },
+          {
+            "cloze": "She tried to ____ the noise and kept reading.",
+            "translation": "她尽量不去理会噪音，继续看书。",
+            "level": 1
+          },
+          {
+            "cloze": "You cannot ____ a problem and hope it goes away.",
+            "translation": "你不能对问题视而不见，指望它自己消失。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "survive",
+          "deserve",
+          "replace",
+          "respond"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "destination",
+    "word": "destination",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "destinations"
+    ],
+    "senses": [
+      {
+        "id": "destination",
+        "pos": "n.",
+        "meaning": "目的地",
+        "contexts": [
+          {
+            "cloze": "We reached our ____ after a long drive.",
+            "translation": "开了很久的车后，我们到达了目的地。",
+            "level": 1
+          },
+          {
+            "cloze": "Hainan is a popular ____ for winter holidays.",
+            "translation": "海南是冬季度假的热门目的地。",
+            "level": 1
+          },
+          {
+            "cloze": "Please write the ____ on the front of the box.",
+            "translation": "请把目的地写在箱子正面。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "mood",
+          "contest",
+          "reaction",
+          "bone"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "definition",
+    "word": "definition",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "definitions"
+    ],
+    "senses": [
+      {
+        "id": "definition",
+        "pos": "n.",
+        "meaning": "定义；释义",
+        "contexts": [
+          {
+            "cloze": "Look up the ____ of this word in a dictionary.",
+            "translation": "在词典里查一下这个词的释义。",
+            "level": 1
+          },
+          {
+            "cloze": "Different people have a different ____ of success.",
+            "translation": "不同的人对成功有不同的定义。",
+            "level": 1
+          },
+          {
+            "cloze": "The teacher wrote a simple ____ on the board.",
+            "translation": "老师在黑板上写了一个简单的定义。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "stock",
+          "protein",
+          "platform",
+          "software"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leadership",
+    "word": "leadership",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "leadership",
+        "pos": "n.",
+        "meaning": "领导；领导能力",
+        "contexts": [
+          {
+            "cloze": "She showed strong ____ during the crisis.",
+            "translation": "危机期间她表现出很强的领导能力。",
+            "level": 1
+          },
+          {
+            "cloze": "The team won under the ____ of a new coach.",
+            "translation": "球队在新教练的带领下赢得了比赛。",
+            "level": 1
+          },
+          {
+            "cloze": "This course helps students develop ____ skills.",
+            "translation": "这门课帮助学生培养领导能力。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "trick",
+          "credit",
+          "disaster",
+          "tank"
+        ]
+      }
+    ]
+  }
+]
