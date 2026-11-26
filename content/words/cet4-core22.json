@@ -1,0 +1,769 @@
+[
+  {
+    "id": "affect",
+    "word": "affect",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "affects",
+      "affected",
+      "affecting"
+    ],
+    "senses": [
+      {
+        "id": "affect",
+        "pos": "v.",
+        "meaning": "影响；感动",
+        "contexts": [
+          {
+            "cloze": "Lack of sleep can ____ your health.",
+            "translation": "缺乏睡眠会影响你的健康。",
+            "level": 1
+          },
+          {
+            "cloze": "The bad weather may ____ our travel plans.",
+            "translation": "坏天气可能会影响我们的旅行计划。",
+            "level": 1
+          },
+          {
+            "cloze": "The sad film did not ____ him at all.",
+            "translation": "这部悲伤的电影一点也没有打动他。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "permit",
+          "ignore",
+          "replace",
+          "commit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "novel",
+    "word": "novel",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "novels"
+    ],
+    "senses": [
+      {
+        "id": "novel",
+        "pos": "n.",
+        "meaning": "小说",
+        "contexts": [
+          {
+            "cloze": "She is reading a ____ by a famous writer.",
+            "translation": "她正在读一位著名作家写的小说。",
+            "level": 1
+          },
+          {
+            "cloze": "This ____ has been made into a film.",
+            "translation": "这部小说已被拍成电影。",
+            "level": 1
+          },
+          {
+            "cloze": "He spent three years writing his first ____.",
+            "translation": "他花了三年时间写他的第一部小说。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "approval",
+          "anniversary",
+          "highway",
+          "incident"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academic",
+    "word": "academic",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "academic",
+        "pos": "adj.",
+        "meaning": "学术的；学业的",
+        "contexts": [
+          {
+            "cloze": "Her ____ results this year were excellent.",
+            "translation": "她今年的学习成绩非常优秀。",
+            "level": 1
+          },
+          {
+            "cloze": "The professor has written many ____ papers.",
+            "translation": "这位教授写了很多学术论文。",
+            "level": 1
+          },
+          {
+            "cloze": "The new ____ year starts in September.",
+            "translation": "新学年九月开始。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "domestic",
+          "fancy",
+          "instant",
+          "historical"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chamber",
+    "word": "chamber",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "chambers"
+    ],
+    "senses": [
+      {
+        "id": "chamber",
+        "pos": "n.",
+        "meaning": "房间；会议厅；腔室",
+        "contexts": [
+          {
+            "cloze": "The meeting was held in the council ____.",
+            "translation": "会议在议会厅举行。",
+            "level": 1
+          },
+          {
+            "cloze": "The king slept in a large ____ at the top of the castle.",
+            "translation": "国王睡在城堡顶层的一个大房间里。",
+            "level": 1
+          },
+          {
+            "cloze": "Blood flows into each ____ of the heart.",
+            "translation": "血液流进心脏的每个腔室。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "leadership",
+          "destination",
+          "definition",
+          "column"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "associate",
+    "word": "associate",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "associates",
+      "associated",
+      "associating"
+    ],
+    "senses": [
+      {
+        "id": "associate",
+        "pos": "v.",
+        "meaning": "把……联系在一起",
+        "contexts": [
+          {
+            "cloze": "Most people ____ summer with the beach.",
+            "translation": "大多数人一提到夏天就想到海滩。",
+            "level": 1
+          },
+          {
+            "cloze": "I always ____ this song with my school days.",
+            "translation": "我总是把这首歌和我的学生时代联系在一起。",
+            "level": 1
+          },
+          {
+            "cloze": "Doctors ____ smoking with many serious illnesses.",
+            "translation": "医生把吸烟与许多严重疾病联系起来。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "ignore",
+          "permit",
+          "appeal",
+          "respond"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reserve",
+    "word": "reserve",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "reserves",
+      "reserved",
+      "reserving"
+    ],
+    "senses": [
+      {
+        "id": "reserve",
+        "pos": "v.",
+        "meaning": "预订；保留",
+        "contexts": [
+          {
+            "cloze": "I would like to ____ a table for two tonight.",
+            "translation": "我想预订今晚的一张双人桌。",
+            "level": 1
+          },
+          {
+            "cloze": "You should ____ a hotel room before the holiday.",
+            "translation": "你应该在假期前预订酒店房间。",
+            "level": 1
+          },
+          {
+            "cloze": "Please ____ these seats for the old people.",
+            "translation": "请把这些座位留给老人。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "deserve",
+          "survive",
+          "permit",
+          "ignore"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "horrible",
+    "word": "horrible",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "horrible",
+        "pos": "adj.",
+        "meaning": "可怕的；糟糕的",
+        "contexts": [
+          {
+            "cloze": "I had a ____ dream last night.",
+            "translation": "我昨晚做了一个可怕的梦。",
+            "level": 1
+          },
+          {
+            "cloze": "The food at that hotel was ____.",
+            "translation": "那家酒店的饭菜糟透了。",
+            "level": 1
+          },
+          {
+            "cloze": "It was a ____ accident and many people were hurt.",
+            "translation": "那是一场可怕的事故，很多人受伤。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "practical",
+          "instant",
+          "historical",
+          "domestic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emotional",
+    "word": "emotional",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "emotional",
+        "pos": "adj.",
+        "meaning": "情感的；情绪激动的",
+        "contexts": [
+          {
+            "cloze": "She became very ____ when she said goodbye.",
+            "translation": "道别时她变得非常激动。",
+            "level": 1
+          },
+          {
+            "cloze": "Children need ____ support from their parents.",
+            "translation": "孩子需要父母的情感支持。",
+            "level": 1
+          },
+          {
+            "cloze": "The film is an ____ story about a lost dog.",
+            "translation": "这部电影讲述了一只走失的狗的感人故事。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "practical",
+          "fancy",
+          "historical",
+          "instant"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ideal",
+    "word": "ideal",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "ideal",
+        "pos": "adj.",
+        "meaning": "理想的；完美的",
+        "contexts": [
+          {
+            "cloze": "This is an ____ place for a picnic.",
+            "translation": "这是野餐的理想地点。",
+            "level": 1
+          },
+          {
+            "cloze": "The weather was ____ for a walk.",
+            "translation": "这天气非常适合散步。",
+            "level": 1
+          },
+          {
+            "cloze": "In an ____ world, everyone would have enough food.",
+            "translation": "在理想的世界里，人人都有足够的食物。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "raw",
+          "fancy",
+          "practical",
+          "domestic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "typical",
+    "word": "typical",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "typical",
+        "pos": "adj.",
+        "meaning": "典型的；有代表性的",
+        "contexts": [
+          {
+            "cloze": "This is a ____ house in this part of the country.",
+            "translation": "这是该国这一地区的典型房屋。",
+            "level": 1
+          },
+          {
+            "cloze": "It is ____ of him to be late.",
+            "translation": "迟到是他的一贯作风。",
+            "level": 1
+          },
+          {
+            "cloze": "On a ____ day, I get up at seven.",
+            "translation": "平常我七点起床。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "acid",
+          "fancy",
+          "loose",
+          "instant"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "draft",
+    "word": "draft",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "drafts"
+    ],
+    "senses": [
+      {
+        "id": "draft",
+        "pos": "n.",
+        "meaning": "草稿；初稿",
+        "contexts": [
+          {
+            "cloze": "Please send me the first ____ of your report.",
+            "translation": "请把你报告的初稿发给我。",
+            "level": 1
+          },
+          {
+            "cloze": "She wrote a quick ____ of her speech last night.",
+            "translation": "她昨晚匆匆写了演讲的草稿。",
+            "level": 1
+          },
+          {
+            "cloze": "The teacher read my ____ and gave me some advice.",
+            "translation": "老师看了我的草稿，给了我一些建议。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "poetry",
+          "happiness",
+          "explanation",
+          "combination"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cycle",
+    "word": "cycle",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "cycles"
+    ],
+    "senses": [
+      {
+        "id": "cycle",
+        "pos": "n.",
+        "meaning": "循环；周期",
+        "contexts": [
+          {
+            "cloze": "Rain is part of the water ____.",
+            "translation": "雨是水循环的一部分。",
+            "level": 1
+          },
+          {
+            "cloze": "The life ____ of a butterfly has four stages.",
+            "translation": "蝴蝶的生命周期有四个阶段。",
+            "level": 1
+          },
+          {
+            "cloze": "The moon goes through a ____ every month.",
+            "translation": "月亮每个月经历一次圆缺周期。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "passion",
+          "highway",
+          "column",
+          "poetry"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sequence",
+    "word": "sequence",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "sequences"
+    ],
+    "senses": [
+      {
+        "id": "sequence",
+        "pos": "n.",
+        "meaning": "顺序；一连串",
+        "contexts": [
+          {
+            "cloze": "Put these pictures in the right ____.",
+            "translation": "把这些图片按正确的顺序排好。",
+            "level": 1
+          },
+          {
+            "cloze": "Please follow the steps in ____ and do not skip any.",
+            "translation": "请按顺序完成这些步骤，不要跳过任何一步。",
+            "level": 1
+          },
+          {
+            "cloze": "A ____ of bad events ruined our holiday.",
+            "translation": "一连串的坏事毁了我们的假期。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "definition",
+          "combination",
+          "approval",
+          "leadership"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trace",
+    "word": "trace",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "traces"
+    ],
+    "senses": [
+      {
+        "id": "trace",
+        "pos": "n.",
+        "meaning": "痕迹；少许",
+        "contexts": [
+          {
+            "cloze": "The police found no ____ of the thief.",
+            "translation": "警察没有找到小偷的任何踪迹。",
+            "level": 1
+          },
+          {
+            "cloze": "The ship disappeared without a ____.",
+            "translation": "那艘船消失得无影无踪。",
+            "level": 1
+          },
+          {
+            "cloze": "There was a ____ of sadness in her voice.",
+            "translation": "她的声音里带着一丝悲伤。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "happiness",
+          "destination",
+          "explanation",
+          "anniversary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "salary",
+    "word": "salary",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "salaries"
+    ],
+    "senses": [
+      {
+        "id": "salary",
+        "pos": "n.",
+        "meaning": "薪水；工资",
+        "contexts": [
+          {
+            "cloze": "She gets a good ____ at the bank.",
+            "translation": "她在银行拿着不错的薪水。",
+            "level": 1
+          },
+          {
+            "cloze": "His ____ is paid at the end of each month.",
+            "translation": "他的工资每月月底发放。",
+            "level": 1
+          },
+          {
+            "cloze": "Teachers in this city want a higher ____.",
+            "translation": "这座城市的教师希望提高工资。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "passion",
+          "incident",
+          "happiness",
+          "anniversary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slip",
+    "word": "slip",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "slips",
+      "slipped",
+      "slipping"
+    ],
+    "senses": [
+      {
+        "id": "slip",
+        "pos": "v.",
+        "meaning": "滑倒；溜走",
+        "contexts": [
+          {
+            "cloze": "Be careful not to ____ on the wet floor.",
+            "translation": "小心别在湿地板上滑倒。",
+            "level": 1
+          },
+          {
+            "cloze": "Old people can easily ____ on the ice.",
+            "translation": "老年人在冰上很容易滑倒。",
+            "level": 1
+          },
+          {
+            "cloze": "She tried to ____ out of the room quietly.",
+            "translation": "她想悄悄溜出房间。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "respond",
+          "deserve",
+          "grab",
+          "charge"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fate",
+    "word": "fate",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "fate",
+        "pos": "n.",
+        "meaning": "命运",
+        "contexts": [
+          {
+            "cloze": "Nobody knows what ____ has in store for us.",
+            "translation": "没有人知道命运会给我们带来什么。",
+            "level": 1
+          },
+          {
+            "cloze": "They believed that ____ brought them together.",
+            "translation": "他们相信是命运让他们走到了一起。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ of the old building is still unknown.",
+            "translation": "那座老建筑的命运仍然未知。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "column",
+          "leadership",
+          "explanation",
+          "incident"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "conflict",
+    "word": "conflict",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "conflicts"
+    ],
+    "senses": [
+      {
+        "id": "conflict",
+        "pos": "n.",
+        "meaning": "冲突；矛盾",
+        "contexts": [
+          {
+            "cloze": "There is a ____ between the two countries.",
+            "translation": "两国之间存在冲突。",
+            "level": 1
+          },
+          {
+            "cloze": "She tries to avoid ____ with her boss.",
+            "translation": "她尽量避免和老板发生冲突。",
+            "level": 1
+          },
+          {
+            "cloze": "Many parents feel a ____ between work and family.",
+            "translation": "许多父母感到工作和家庭之间存在矛盾。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "destination",
+          "definition",
+          "highway",
+          "poetry"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "format",
+    "word": "format",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "formats"
+    ],
+    "senses": [
+      {
+        "id": "format",
+        "pos": "n.",
+        "meaning": "格式；形式",
+        "contexts": [
+          {
+            "cloze": "Please save the file in a different ____.",
+            "translation": "请把文件存成另一种格式。",
+            "level": 1
+          },
+          {
+            "cloze": "The exam will follow the same ____ as last year.",
+            "translation": "考试将沿用去年的形式。",
+            "level": 1
+          },
+          {
+            "cloze": "The book is also available in digital ____.",
+            "translation": "这本书也有电子版。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "combination",
+          "passion",
+          "approval",
+          "column"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "resistance",
+    "word": "resistance",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "resistance",
+        "pos": "n.",
+        "meaning": "抵抗；抵抗力",
+        "contexts": [
+          {
+            "cloze": "Regular exercise can build your ____ to illness.",
+            "translation": "经常锻炼可以增强你对疾病的抵抗力。",
+            "level": 1
+          },
+          {
+            "cloze": "The new plan met strong ____ from the workers.",
+            "translation": "新计划遭到了工人们的强烈反对。",
+            "level": 1
+          },
+          {
+            "cloze": "The army faced little ____ when it entered the city.",
+            "translation": "军队进城时几乎没有遇到抵抗。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "explanation",
+          "crown",
+          "label",
+          "highway"
+        ]
+      }
+    ]
+  }
+]
