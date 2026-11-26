@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {catalog} from '../scripts/validate-content.mjs';
 import {validateEntries,entriesToWords,question,questionById,validateCatalog,grade} from '../shared/core.mjs';
+import {TRIAL_IDS} from './trial-ids.mjs';
 
 const ctx=(n)=>({cloze:'Sentence '+n+' has one ____ here.',translation:'译文'+n});
 const entry=(over={})=>({id:'review',word:'review',phonetic:{us:'/rɪˈvjuː/'},status:'published',version:1,forms:['reviews','reviewed'],
@@ -67,7 +68,8 @@ test('more than three distractors show a stable draw of three',()=>{
 test('the real catalog keeps every existing question exactly as before',()=>{
  const c=catalog();
  assert.deepEqual(validateCatalog(c),[]);
- for(const [id,w] of Object.entries(c.words)){
+ assert.equal(TRIAL_IDS.size,75);
+ for(const [id,w] of Object.entries(c.words).filter(([id])=>TRIAL_IDS.has(id))){
   assert.equal(w.contexts.length,2);assert.equal(w.distractors.length,3);assert.equal(w.senseId,id+':1');
   for(const skill of ['meaning','context','spelling','listening'])for(const v of [0,1]){
    const q=questionById(c,id+'|'+skill+'|'+v,'seed');

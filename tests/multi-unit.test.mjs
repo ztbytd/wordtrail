@@ -59,6 +59,7 @@ test('placement recommends the first unit with a miss, or the last when all corr
 });
 
 test('two-unit books keep the original placement draw',()=>{
- for(const b of base.books)for(const seed of ['a','r_x','seed9'])
+ const small=[...base.books.filter(b=>b.units.length<=2),{...base.books[0],units:base.books[0].units.slice(0,2)}];
+ for(const b of small)for(const seed of ['a','r_x','seed9'])
   assert.deepEqual(placementWords(b,seed),shuffled(b.units.flatMap(u=>u.words),seed).slice(0,12));
 });
