@@ -210,3 +210,7 @@
 #wordtrail-app .exam-date-row{display:flex;align-items:center;gap:10px;margin-top:13px}
 #wordtrail-app .exam-date-input{flex:1;height:42px;padding:0 12px;border-radius:11px;border:1px solid transparent;background:var(--w2-bg);color:inherit;font:inherit;font-size:14px}
 #wordtrail-app .exam-date-input:focus-visible{outline:2px solid var(--w2-blue);outline-offset:1px}
+#wordtrail-app .focus-practice{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 10px;padding:10px 14px;border-radius:12px;background:var(--w2-bg);font-size:13px;color:var(--w2-muted)}
+#wordtrail-app .focus-practice .w2-text-button.van-button{align-self:center;font-size:13px}
+#wordtrail-app .bookmark-button.van-button{background:transparent;border:0;color:var(--w2-muted)}
+#wordtrail-app .bookmark-button.is-marked.van-button{color:#f5a623}

@@ -51,7 +51,7 @@ export function shardsFor(index,{events=[],records=[],legacy=null}={}){
  const run=(bookId,raw)=>{book(bookId);for(const item of list(raw?.queue))words.add(wordOf(item));};
  for(const e of list(events)){
   if(!e||typeof e!=='object')continue;
-  if(e.type==='settings')book(e.book);else if(e.type==='run_complete')book(e.bookId);else if(e.type==='attempt')words.add(wordOf(e.qid));
+  if(e.type==='settings')book(e.book);else if(e.type==='run_complete')book(e.bookId);else if(e.type==='bookmark')words.add(e.wordId);else if(e.type==='attempt')words.add(wordOf(e.qid));
  }
  for(const record of list(records))if(record&&typeof record==='object')run(record.bookId,record.run);
  if(legacy&&typeof legacy==='object'){if(Array.isArray(legacy.queue))run(legacy.bookId,legacy);else for(const [bookId,raw] of Object.entries(legacy))run(bookId,raw);}

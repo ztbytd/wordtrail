@@ -121,7 +121,8 @@ async function sync(){
    if(!current())return;
    // Records from another device may use a book this device has not loaded yet.
    const shards=catalogLoader.forRecords({events:remote.events,records:remote.drafts});if(!catalogLoader.has(shards)){await catalogLoader.load(shards);if(!current())return;}
-   const events=remote.events.map(event=>sanitizeEvent(event,C));s.events=mergeEvents(events,s.events);s.ack=[...new Set([...s.ack,...events.map(e=>e.id)])];acceptRemoteDrafts(remote.drafts);cursor=remote.nextCursor;
+   // Records of a type this version does not know (from a newer device) are left on the server.
+   const events=remote.events.flatMap(event=>{try{return [sanitizeEvent(event,C)];}catch{return [];}});s.events=mergeEvents(events,s.events);s.ack=[...new Set([...s.ack,...events.map(e=>e.id)])];acceptRemoteDrafts(remote.drafts);cursor=remote.nextCursor;
    s.now=Date.now();persistLocal({schedule:false,stamp:false});
   }while(cursor);
   s.syncedAt=Date.now();
@@ -237,6 +238,11 @@ function resume(){s.run=s.drafts[book.value.id]||s.run;if(!s.run)return;s.run=pr
 function startPlacement(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,newWords:s.goalChoice,goal:goalForNewWords(s.goalChoice)});createRun({kind:'placement'});});}
 function startDirect(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,newWords:s.goalChoice,goal:goalForNewWords(s.goalChoice)});go('home');});}
 function startReview(){const allowed=new Set(s.reviewScope==='current'?book.value.units.flatMap(u=>u.words):Object.keys(C.words));const due=state.value.dueWords.filter(w=>allowed.has(w));const learned=[...state.value.learned].filter(w=>allowed.has(w));createRun({kind:'review',wordIds:due.length?due:learned});}
+// T16 bookmarks and focused practice (bookmarks or the wrong-word list).
+function isBookmarked(wordId){return state.value.bookmarks.includes(wordId);}
+function toggleBookmark(wordId){const on=!isBookmarked(wordId);addEvent({type:'bookmark',wordId,on});flash(on?'已收藏':'已取消收藏');}
+function bookmarkButton(wordId,size){const on=isBookmarked(wordId);return button(icon(on?'starred':'star',size),()=>toggleBookmark(wordId),{class:['bookmark-button app-button',on?'is-marked':''],'aria-pressed':on,'aria-label':(on?'取消收藏 ':'收藏 ')+C.words[wordId].word});}
+function startFocus(ids){if(ids.length)createRun({kind:'review',wordIds:ids});}
 function say(text,rate=.85,questionAudio=false){speech.speak(text,{rate,questionAudio,context:{runId:s.run?.id,index:s.run?.index}});}
 function submit(skip=false){const q=currentQ.value;if(!q||s.checked)return;if(q.skill==='listening'&&!s.played&&!skip){flash('先播放音频，或暂时跳过听辨。');return;}if(!s.answer&&!skip)return;addEvent({type:'attempt',id:s.run.id+':a'+s.run.index,runId:s.run.id,index:s.run.index,qid:q.id,answer:s.answer,hinted:s.hinted,played:s.played,skipped:skip,durationMs:Date.now()-s.questionStart});s.checked=true;persistLocal();requestAnimationFrame(()=>document.querySelector('.practice-submit')?.focus({preventScroll:true}));}
 function advance(){
@@ -254,7 +260,7 @@ const {courseRow,courses}=createCoursesPage({bar,book,button,canStart,cover,crea
 const {bookGroupRows,library,onboarding}=createLibraryPages({C,Search,book,button,chooseBook,cover,go,h,icon,localAuth,openAuth,primary,s,startDirect,startPlacement,state,textButton});
 const {intro,exercise,summary}=createPracticePages({C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton});
 function openHint(){s.hinted=true;s.run.hinted=true;persistLocal();openPopup('hint');}
-const {review}=createReviewPage({C,Search,book,button,dashboardHeader,go,h,icon,openPopup,primary,resume,s,say,sectionTitle,startReview,state,textButton});
+const {review}=createReviewPage({C,Search,book,bookmarkButton,button,dashboardHeader,go,h,icon,openPopup,primary,resume,s,say,sectionTitle,startFocus,startReview,state,textButton});
 const {profile}=createProfilePage({book,button,h,icon,localAuth,logout,openAuth,openPopup,s,sectionTitle,setPreferences,state,textButton,weekStrip});
 async function sendFeedback(){if(!s.feedbackText.trim())return;if(!s.identity?.signedIn||!s.identity.verified){s.feedbackMessage='请先联网并登录后提交，文字会留在当前页面。';return;}s.feedbackMessage='正在提交…';try{await apiRequest('/api/feedback',{method:'POST',expectedUserId:s.identity.userId,body:{id:uid(),qid:currentQ.value?.id||'',message:s.feedbackText}});s.feedbackMessage='反馈已保存。';s.feedbackText='';}catch(e){s.feedbackMessage=e.message+'；文字仍保留，可以重试。';}}
 function popup(){
@@ -274,7 +280,7 @@ function popup(){
   h('p',{class:'explanation-sentence'},q.cloze.replace('____',q.word)),h('p',{class:'explanation-translation'},q.translation)
  ]);
  else if(mode==='word'&&s.wordId)body=h('div',{class:'word-detail'},[
-  h('div',{class:'word-detail-title'},[h('h2',C.words[s.wordId].word),button(icon('audio'),()=>say(C.words[s.wordId].word),{'aria-label':'朗读单词'})]),h('p',C.words[s.wordId].meaning),
+  h('div',{class:'word-detail-title'},[h('h2',C.words[s.wordId].word),button(icon('audio'),()=>say(C.words[s.wordId].word),{'aria-label':'朗读单词'}),bookmarkButton(s.wordId)]),h('p',C.words[s.wordId].meaning),
   h('div',{class:'skill-states'},SKILLS.map(skill=>{const r=state.value.skills[s.wordId+'|'+skill];return h('div',[h('span',SKILL_LABELS[skill]),h('strong',r?r.status==='fluent'?'较熟练':r.status==='weak'?'待巩固':'学习中':'待确认')]);})),
   ...C.words[s.wordId].contexts.map(ctx=>h('div',{class:'example'},[h('p',ctx.cloze.replace('____',C.words[s.wordId].word)),h('p',ctx.translation)])),
   primary(s.drafts[book.value.id]?'继续上次练习':'练习这个词',()=>{const wordId=s.wordId;s.drafts[book.value.id]?resume():createRun({kind:'review',wordIds:[wordId]});})
