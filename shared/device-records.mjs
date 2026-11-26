@@ -32,5 +32,7 @@ export function adoptGuestRecords(storage,userId,catalog){
  storage.removeItem('wordtrail:events:guest');
  storage.removeItem('wordtrail:draft:guest');
  storage.removeItem('wordtrail:draft-records:guest');
+ // The guest derivation snapshot no longer matches any records.
+ storage.removeItem('wordtrail:snapshot:guest');
  return {adopted:true};
 }

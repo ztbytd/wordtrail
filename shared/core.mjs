@@ -140,24 +140,44 @@ export function sanitizeEvent(e,c,now=Date.now()){
  if(e.type==='run_complete'){if(!['lesson','review','placement','challenge'].includes(e.kind)||typeof e.runId!=='string'||e.runId.length>90||e.id!==e.runId+':complete')throw new Error('课次记录无效');const b=c.books.find(b=>b.id===e.bookId);if(!b)throw new Error('词书不存在');if(e.kind==='lesson'&&!lessonsFor(b).some(l=>l.id===e.lessonId))throw new Error('课程不存在');return {id:e.id,type:e.type,at,runId:e.runId,kind:e.kind,bookId:b.id,lessonId:typeof e.lessonId==='string'?e.lessonId:null,unitIndex:Number.isInteger(e.unitIndex)&&e.unitIndex>=0&&e.unitIndex<b.units.length?e.unitIndex:0,...e.practiceVersion===2?{practiceVersion:2}:{}};}
  throw new Error('未知记录类型');
 }
-export function derive(c,events,now=Date.now()){
- const data={book:c.books[0].id,goal:10,theme:'system',onboarded:false,skills:{},runs:{},completed:{},unlocked:{},recommended:{},learned:new Set(),activeDays:new Set(),todayDone:0,minutes:0,xp:0};
- const today=dayKey(now),timeline=mergeEvents(events).filter(e=>Number.isFinite(e.at)&&e.at<=now);const seenAttempt=new Set();const seenCompletion=new Set();
- for(const e of timeline){
+// Learning state is folded from the timeline (mergeEvents order, events up to
+// `now`): settings and attempts first, then run completions, then the values
+// that depend on the clock (unit unlocks, today's lessons, due list, streak).
+// deriveIncremental keeps the folded values as a snapshot and later applies only
+// the events that sort after it. Anything that could change an earlier result
+// recomputes from the first event: an event sorting inside the snapshot (an
+// older record synced from another device, or the clock moving back), an
+// attempt for a run whose completion was already counted, other content, or a
+// new algorithm version.
+export const DERIVE_VERSION=1;
+const SNAPSHOT_FORMAT=1;
+function emptyFold(c){return {book:c.books[0].id,goal:10,theme:'system',onboarded:false,skills:{},runs:{},completed:{},unlocked:{},recommended:{},learned:new Set(),activeDays:new Set(),doneDays:{},minutes:0,xp:0,seenAttempt:new Set(),seenCompletion:new Set(),completions:new Set(),owned:new Set()};}
+// Later events change the copy, never the snapshot it came from; skill records
+// and attempt lists are copied the first time they change.
+function forkFold(f){return {...f,skills:{...f.skills},runs:{...f.runs},completed:{...f.completed},unlocked:{...f.unlocked},recommended:{...f.recommended},learned:new Set(f.learned),activeDays:new Set(f.activeDays),doneDays:{...f.doneDays},seenAttempt:new Set(f.seenAttempt),seenCompletion:new Set(f.seenCompletion),completions:new Set(f.completions),owned:new Set()};}
+function applyEvents(c,data,events){
+ const owned=data.owned;
+ for(const e of events){
   if(e.type==='settings'){if(c.books.some(b=>b.id===e.book))data.book=e.book;if([5,10,15].includes(e.goal))data.goal=e.goal;if(e.onboarded)data.onboarded=true;if(THEMES.includes(e.theme))data.theme=e.theme;continue;}
   if(e.type==='attempt'){
-   const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(seenAttempt.has(unique))continue;seenAttempt.add(unique);
-   const row={...e,qid:q.id,correct:!e.skipped&&grade(q,e.answer)};(data.runs[e.runId]??=[]).push(row);
+   const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(data.seenAttempt.has(unique))continue;data.seenAttempt.add(unique);
+   const row={...e,qid:q.id,correct:!e.skipped&&grade(q,e.answer)};
+   let rows=data.runs[e.runId];
+   if(rows==null){rows=data.runs[e.runId]=[];owned.add('r'+e.runId);}else if(!owned.has('r'+e.runId)){rows=data.runs[e.runId]=[...rows];owned.add('r'+e.runId);}
+   rows.push(row);
    if(e.skipped||(q.skill==='listening'&&!e.played))continue;
    data.activeDays.add(dayKey(e.at));data.learned.add(q.wordId);data.minutes+=Math.min(e.durationMs||0,90000)/60000;
-   const key=q.wordId+'|'+q.skill;const r=data.skills[key]??={wordId:q.wordId,skill:q.skill,count:0,correct:0,streak:0,days:new Set(),lastAt:0,dueAt:0,status:'learning'};
+   const key=q.wordId+'|'+q.skill;let r=data.skills[key];
+   if(r==null){r=data.skills[key]={wordId:q.wordId,skill:q.skill,count:0,correct:0,streak:0,days:new Set(),lastAt:0,dueAt:0,status:'learning'};owned.add('s'+key);}
+   else if(!owned.has('s'+key)){r=data.skills[key]={...r,days:new Set(r.days)};owned.add('s'+key);}
    r.count++;r.lastAt=e.at;
    if(row.correct&&!e.hinted){r.correct++;const day=dayKey(e.at);if(!r.days.has(day)){r.streak++;r.days.add(day);}r.dueAt=e.at+[.25,1,3,7,14,30][Math.min(Math.max(r.streak-1,0),5)]*DAY;r.status=r.streak>=3&&r.days.size>=3?'fluent':'learning';}
    else if(row.correct){r.streak=0;r.days.clear();r.dueAt=e.at+3600000;r.status='learning';}
    else{r.streak=0;r.days.clear();r.dueAt=e.at+600000;r.status='weak';}
   }
  }
- for(const e of timeline)if(e.type==='run_complete'&&!seenCompletion.has(e.runId)){
+ for(const e of events)if(e.type==='run_complete'){
+  data.completions.add(e.runId);if(data.seenCompletion.has(e.runId))continue;
   const b=c.books.find(b=>b.id===e.bookId);if(!b)continue;const attempts=data.runs[e.runId]||[];
   let required=2,allowed=b.units.flatMap(u=>u.words),l=null;
   if(e.kind==='review')allowed=Object.keys(c.words);
@@ -166,20 +186,79 @@ export function derive(c,events,now=Date.now()){
   const first=firstAttempts(attempts),last=new Map();for(const a of [...attempts].sort((a,b)=>a.index-b.index))last.set(a.qid,a);
   if(first.length<required||attempts.some(a=>!allowed.includes(a.qid.split('|')[0])))continue;
   if(e.practiceVersion===2&&[...last.values()].some(a=>!a.skipped&&(!a.correct||a.hinted)))continue;
-  seenCompletion.add(e.runId);const valid=first.filter(a=>!a.skipped&&!(a.qid.includes('|listening|')&&!a.played));const correct=valid.filter(a=>a.correct&&!a.hinted).length;const ratio=valid.length?correct/valid.length:0;
+  data.seenCompletion.add(e.runId);const valid=first.filter(a=>!a.skipped&&!(a.qid.includes('|listening|')&&!a.played));const correct=valid.filter(a=>a.correct&&!a.hinted).length;const ratio=valid.length?correct/valid.length:0;
   const pass=ratio>=.8&&valid.length>=Math.ceil(required*.7);
   data.runs[e.runId]={attempts,valid:valid.length,correct,ratio,skipped:first.length-valid.length,kind:e.kind,pass,at:e.at,complete:true,bookId:b.id,lessonId:e.lessonId};
-  if(valid.length){data.activeDays.add(dayKey(e.at));if(dayKey(e.at)===today)data.todayDone++;}
+  // Counted per day so today's total follows the clock without a recount.
+  if(valid.length){const day=dayKey(e.at);data.activeDays.add(day);data.doneDays[day]=(data.doneDays[day]||0)+1;}
   if(e.kind==='lesson'&&(l.kind!=='checkpoint'||pass)){if(!data.completed[l.id]){data.completed[l.id]=e.at;data.xp+=20;}}
   else if(e.kind==='review'&&valid.length)data.xp+=5;
   if(e.kind==='challenge'&&pass){data.unlocked[b.id]=Math.max(data.unlocked[b.id]||0,e.unitIndex||0);data.recommended[b.id]=e.unitIndex||0;}
   if(e.kind==='placement'){const unit=placementUnit(b,first,pass);data.unlocked[b.id]=Math.max(data.unlocked[b.id]||0,unit);data.recommended[b.id]=unit;}
  }
+}
+function finishFold(c,f,now){
+ const today=dayKey(now);
  // Finishing every lesson of a unit (checkpoint passed) opens the next unit.
- for(const b of c.books){const ls=lessonsFor(b);for(let i=0;i<b.units.length-1;i++)if(ls.filter(l=>l.unitIndex===i).every(l=>data.completed[l.id]))data.unlocked[b.id]=Math.max(data.unlocked[b.id]||0,i+1);}
+ // Unlocks only ever take the larger value, so repeating this is harmless.
+ for(const b of c.books){const ls=lessonsFor(b);for(let i=0;i<b.units.length-1;i++)if(ls.filter(l=>l.unitIndex===i).every(l=>f.completed[l.id]))f.unlocked[b.id]=Math.max(f.unlocked[b.id]||0,i+1);}
+ const data={book:f.book,goal:f.goal,theme:f.theme,onboarded:f.onboarded,skills:f.skills,runs:f.runs,completed:f.completed,unlocked:f.unlocked,recommended:f.recommended,learned:f.learned,activeDays:f.activeDays,todayDone:f.doneDays[today]||0,minutes:f.minutes,xp:f.xp};
  data.due=Object.values(data.skills).filter(r=>r.dueAt<=now&&!c.words[r.wordId]?.retired).sort((a,b)=>a.dueAt-b.dueAt);data.dueWords=[...new Set(data.due.map(r=>r.wordId))];
  data.streak=0;let cursor=new Date(today+'T12:00:00+08:00').getTime();if(!data.activeDays.has(today))cursor-=DAY;while(data.activeDays.has(dayKey(cursor))){data.streak++;cursor-=DAY;}
  return data;
 }
+// Identifies the content a snapshot was folded with. Client catalogs gain words
+// as shards load, so the word count is part of it.
+function foldKey(c){return [DERIVE_VERSION,c.contentVersion??'',Object.keys(c.words).length,Object.keys(c.aliases||{}).length,c.books.map(b=>b.id+':'+b.units.length).join(',')].join('|');}
+// Hash of the event IDs in timeline order; a snapshot continues only when the
+// first `count` events are exactly the ones it folded.
+function digestIds(timeline,from,to,h=2166136261){for(let i=from;i<to;i++){const id=String(timeline[i].id);for(let j=0;j<id.length;j++)h=Math.imul(h^id.charCodeAt(j),16777619);h=Math.imul(h^10,16777619);}return h>>>0;}
+function resumeFold(c,snap,timeline,key){
+ if(!snap||snap.v!==SNAPSHOT_FORMAT||snap.key!==key)return null;
+ const count=snap.count;if(!Number.isSafeInteger(count)||count<0||count>timeline.length)return null;
+ const digest=digestIds(timeline,0,count);if(digest!==snap.digest)return null;
+ const fold=snap.packed?(hash(JSON.stringify(snap.fold))===snap.check?unpackFold(c,snap.fold,timeline.slice(0,count)):null):snap.fold;
+ return fold?{fold,count,digest}:null;
+}
+// Stored form of a snapshot (plain JSON, with a checksum). Attempt rows are not
+// stored: they are rebuilt from the events the snapshot covers.
+export function packSnapshot(snapshot){
+ if(!snapshot||snapshot.packed)return snapshot||null;
+ const f=snapshot.fold;
+ const fold={book:f.book,goal:f.goal,theme:f.theme,onboarded:f.onboarded,completed:f.completed,unlocked:f.unlocked,recommended:f.recommended,doneDays:f.doneDays,minutes:f.minutes,xp:f.xp,learned:[...f.learned],activeDays:[...f.activeDays],seenCompletion:[...f.seenCompletion],completions:[...f.completions],
+  skills:Object.values(f.skills).map(r=>({...r,days:[...r.days]})),
+  runs:Object.entries(f.runs).filter(([,run])=>!Array.isArray(run)).map(([id,{attempts,...run}])=>[id,run])};
+ return {v:snapshot.v,key:snapshot.key,count:snapshot.count,digest:snapshot.digest,packed:true,check:hash(JSON.stringify(fold)),fold};
+}
+function unpackFold(c,p,prefix){
+ const list=v=>{if(!Array.isArray(v))throw new Error('快照无效');return v;};
+ const map=v=>{if(!v||typeof v!=='object'||Array.isArray(v))throw new Error('快照无效');return {...v};};
+ const f=emptyFold(c);
+ Object.assign(f,{book:p.book,goal:p.goal,theme:p.theme,onboarded:p.onboarded,minutes:p.minutes,xp:p.xp,completed:map(p.completed),unlocked:map(p.unlocked),recommended:map(p.recommended),doneDays:map(p.doneDays),
+  learned:new Set(list(p.learned)),activeDays:new Set(list(p.activeDays)),seenCompletion:new Set(list(p.seenCompletion)),completions:new Set(list(p.completions))});
+ for(const r of list(p.skills))f.skills[r.wordId+'|'+r.skill]={wordId:r.wordId,skill:r.skill,count:r.count,correct:r.correct,streak:r.streak,days:new Set(list(r.days)),lastAt:r.lastAt,dueAt:r.dueAt,status:r.status};
+ for(const e of prefix)if(e.type==='attempt'){
+  const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(f.seenAttempt.has(unique))continue;f.seenAttempt.add(unique);
+  (f.runs[e.runId]??=[]).push({...e,qid:q.id,correct:!e.skipped&&grade(q,e.answer)});
+ }
+ for(const [id,run] of list(p.runs))f.runs[id]={attempts:f.runs[id]||[],valid:run.valid,correct:run.correct,ratio:run.ratio,skipped:run.skipped,kind:run.kind,pass:run.pass,at:run.at,complete:run.complete,bookId:run.bookId,lessonId:run.lessonId};
+ f.owned=null;return f;
+}
+// Returns {state, snapshot, mode}. Pass the previous snapshot (in memory, or
+// stored with packSnapshot) to apply only newer events; the state is always
+// exactly what a full derivation of the same events gives.
+export function deriveIncremental(c,events,now=Date.now(),snapshot=null){
+ const timeline=mergeEvents(events).filter(e=>Number.isFinite(e.at)&&e.at<=now),key=foldKey(c);
+ let resumed=null;
+ if(snapshot)try{resumed=resumeFold(c,snapshot,timeline,key);}catch{resumed=null;}
+ if(resumed&&timeline.slice(resumed.count).some(e=>e.type==='attempt'&&resumed.fold.completions.has(e.runId)))resumed=null;
+ let fold,start=0,digest=2166136261;
+ if(resumed){({fold,digest}=resumed);start=resumed.count;if(start<timeline.length)fold=forkFold(fold);}
+ else fold=emptyFold(c);
+ if(start<timeline.length)applyEvents(c,fold,timeline.slice(start));
+ fold.owned=null;
+ return {mode:resumed?'incremental':'full',state:finishFold(c,fold,now),snapshot:{v:SNAPSHOT_FORMAT,key,count:timeline.length,digest:digestIds(timeline,start,timeline.length,digest),fold}};
+}
+export function derive(c,events,now=Date.now()){return deriveIncremental(c,events,now).state;}
 export function nextLesson(c,state,bookId){const b=c.books.find(b=>b.id===bookId);const ls=lessonsFor(b);const preferred=state.recommended[bookId]||0;return ls.find(l=>l.unitIndex>=preferred&&l.unitIndex<=(state.unlocked[bookId]||0)&&!state.completed[l.id])||ls.find(l=>!state.completed[l.id]&&l.unitIndex<=(state.unlocked[bookId]||0))||ls[ls.length-1];}
 export function runSummary(c,events,run){const rows=events.filter(e=>e.type==='attempt'&&e.runId===run.id).sort((a,b)=>a.index-b.index);const first=firstAttempts(rows),last=new Map();for(const row of rows)last.set(row.qid,row);const valid=first.filter(e=>!e.skipped&&!(e.qid.includes('|listening|')&&!e.played));const weak=valid.filter(e=>!grade(questionById(c,e.qid),e.answer)||e.hinted);return {total:first.length,valid:valid.length,correct:valid.filter(e=>grade(questionById(c,e.qid),e.answer)&&!e.hinted).length,weak:[...new Set([...last.values()].filter(e=>!e.skipped&&(!e.correct||e.hinted)).map(e=>questionById(c,e.qid)?.wordId??e.qid.split('|')[0]))],corrected:weak.filter(e=>{const a=last.get(e.qid);return a.correct&&!a.hinted;}).length,skipped:first.length-valid.length};}

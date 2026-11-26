@@ -25,7 +25,7 @@ const recordShards=userIds=>[...new Set(userIds)].flatMap(userId=>catalogLoader.
 const apiRequest=(url,options={})=>requestJSON(fetch,url,{...options,basePath});
 const {createApp,h,reactive,computed,onMounted,Button,Popup,Search,Progress,Tabbar,TabbarItem,ConfigProvider,Icon,Field}=window.WTUi;
 const uid=()=>crypto.randomUUID();
-const {s,state,book,lessons,activeLesson,currentQ,progressCount}=createState({C,computed,reactive});
+const {s,state,book,lessons,activeLesson,currentQ,progressCount,snapshots}=createState({C,computed,reactive});
 let syncPromise=null,sessionPromise=null,syncTimer=null,storage=null,lastPopup='',popupReturnFocus=null;
 const {names,icon,button,primary,textButton,bar,cover,dashboardHeader,sectionTitle,weekStrip,heading}=createComponents({Button,Icon,Progress,h});
 // Theme: 'light' / 'dark' pin color-scheme on <html>; 'system' restores the
@@ -74,12 +74,12 @@ function persistLocal({schedule=true,stamp=true}={}){
   }
  }
  normalizeClosedRecords();
- const saved=saveDeviceState(storage,s.identity?.signedIn?s.identity.userId:null,s,C,s.protectedKeys);
+ const saved=saveDeviceState(storage,s.identity?.signedIn?s.identity.userId:null,{events:s.events,ack:s.ack,draftRecords:s.draftRecords,snapshot:snapshots.get()},C,s.protectedKeys);
  s.localError=!saved||s.storageUnavailable?'此浏览器暂时无法保存离线进度。':s.localReadIssue?'部分旧记录无法读取，原始记录已保留。':'';
  if(schedule)scheduleSync();return saved&&!s.storageUnavailable;
 }
 function hydrate(identity){
- const data=loadDeviceState(storage,identity.signedIn?identity.userId:null,C);
+ const data=loadDeviceState(storage,identity.signedIn?identity.userId:null,C);snapshots.set(data.snapshot);
  s.events=data.events;s.ack=data.ack;s.draftRecords=data.draftRecords;s.drafts=data.drafts;s.draftAck={};s.protectedKeys=data.protectedKeys;s.localReadIssue=!!data.issues.length;
  const scope=storageScope(identity.signedIn?identity.userId:null);s.storageKey='wordtrail:events:'+scope;s.draftKey='wordtrail:draft:'+scope;s.now=Date.now();
  persistLocal({schedule:false,stamp:false});

@@ -1,4 +1,4 @@
-import {mergeEvents,sanitizeEvent} from '../shared/core.mjs';
+import {mergeEvents,sanitizeEvent,packSnapshot} from '../shared/core.mjs';
 import {preparePractice} from '../shared/practice.mjs';
 import {sanitizeDraftRecord,draftRecordForRun,mergeDraftRecords,draftsFromRecords} from '../shared/drafts.mjs';
 
@@ -36,10 +36,14 @@ export function loadDeviceState(storage,userId,catalog){
   const complete=rows.find(event=>event.type==='run_complete'&&event.runId===record.runId);
   return complete&&record.status==='active'?draftRecordForRun(record.run,'completed',Math.max(complete.at,record.changedAt)):record;
  });
- return {events:rows,ack,draftRecords:combined,drafts:draftsFromRecords(combined,rows),issues,protectedKeys};
+ // T12: the derivation snapshot is only a cache. A missing or unreadable one
+ // means a full derivation, so it is never reported as a read problem.
+ let snapshot=null;try{snapshot=JSON.parse(storage.getItem(snapshotKey(scope))||'null');}catch{snapshot=null;}
+ return {events:rows,ack,draftRecords:combined,drafts:draftsFromRecords(combined,rows),issues,protectedKeys,snapshot};
 }
+const snapshotKey=scope=>'wordtrail:snapshot:'+scope;
 
-export function saveDeviceState(storage,userId,{events,ack,draftRecords},catalog,protectedKeys=[]){
+export function saveDeviceState(storage,userId,{events,ack,draftRecords,snapshot},catalog,protectedKeys=[]){
  const scope=storageScope(userId),protectedSet=new Set(protectedKeys);
  const entries=[
   ['wordtrail:events:'+scope,{schema:1,version:catalog.version,events,ack}],
@@ -48,5 +52,8 @@ export function saveDeviceState(storage,userId,{events,ack,draftRecords},catalog
  ];
  let complete=true;
  for(const [key,value] of entries){if(protectedSet.has(key)){complete=false;continue;}try{storage.setItem(key,JSON.stringify(value));}catch{complete=false;}}
+ // Written after the records and dropped when it does not fit, so the cache
+ // never takes space the records need; its success does not affect the result.
+ if(snapshot!==undefined){const key=snapshotKey(scope);try{if(!complete||!snapshot)throw 0;storage.setItem(key,JSON.stringify(packSnapshot(snapshot)));}catch{try{storage.removeItem?.(key);}catch{}}}
  return complete;
 }
