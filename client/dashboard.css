@@ -203,3 +203,10 @@
 @media(min-width:600px){#wordtrail-app .is-dashboard .w2-main{min-height:calc(100dvh - 110px)}#wordtrail-app .is-dashboard .view-courses,#wordtrail-app .is-dashboard .view-intro,#wordtrail-app .is-dashboard .view-summary{min-height:calc(100dvh - 44px)}}
 @media(max-width:370px){#wordtrail-app .is-dashboard .w2-main{padding-left:17px;padding-right:17px;gap:16px}#wordtrail-app .study-hero{padding:18px}#wordtrail-app .study-book-copy h2{font-size:18px}#wordtrail-app .study-book-heading .w2-cover{width:61px;height:85px}#wordtrail-app .learning-shortcut.van-button{padding:14px;min-height:124px}#wordtrail-app .learner-stat-grid span{font-size:12px}#wordtrail-app .course-row-copy strong{font-size:14px}#wordtrail-app .course-node{width:29px;height:31px}#wordtrail-app .course-row-content{gap:8px}#wordtrail-app .activity-week{gap:3px}}
 #wordtrail-app .view-home .home-activity{margin-top:0}
+#wordtrail-app .daily-goal-copy .daily-plan-pace,#wordtrail-app .daily-goal-copy .daily-plan-exam{font-size:11px}
+#wordtrail-app .daily-goal-copy .daily-plan-exam{color:var(--w2-blue)}
+#wordtrail-app .review-limit-card .goal-button.van-button{font-size:13px}
+#wordtrail-app .setting-note{margin-top:10px;font-size:12px;color:var(--w2-muted)}
+#wordtrail-app .exam-date-row{display:flex;align-items:center;gap:10px;margin-top:13px}
+#wordtrail-app .exam-date-input{flex:1;height:42px;padding:0 12px;border-radius:11px;border:1px solid transparent;background:var(--w2-bg);color:inherit;font:inherit;font-size:14px}
+#wordtrail-app .exam-date-input:focus-visible{outline:2px solid var(--w2-blue);outline-offset:1px}

@@ -135,7 +135,7 @@ export function dayKey(at,timeZone='Asia/Shanghai'){return new Intl.DateTimeForm
 export function sanitizeEvent(e,c,now=Date.now()){
  if(!e||typeof e.id!=='string'||e.id.length>130||!/^[a-zA-Z0-9:_-]+$/.test(e.id))throw new Error('无效记录ID');
  const at=Number(e.at);if(!Number.isFinite(at)||at<946684800000||at>now+300000)throw new Error('记录时间无效');
- if(e.type==='settings'){const book=c.books.some(b=>b.id===e.book)?e.book:undefined;const goal=[5,10,15].includes(e.goal)?e.goal:undefined;const theme=THEMES.includes(e.theme)?e.theme:undefined;const reviewLimit=REVIEW_LIMITS.includes(e.reviewLimit)?e.reviewLimit:undefined;return {id:e.id,type:e.type,at,...book&&{book},...goal&&{goal},...theme&&{theme},...reviewLimit&&{reviewLimit},onboarded:!!e.onboarded};}
+ if(e.type==='settings'){const book=c.books.some(b=>b.id===e.book)?e.book:undefined;const goal=[5,10,15].includes(e.goal)?e.goal:undefined;const theme=THEMES.includes(e.theme)?e.theme:undefined;const reviewLimit=REVIEW_LIMITS.includes(e.reviewLimit)?e.reviewLimit:undefined;const newWords=NEW_WORD_GOALS.includes(e.newWords)?e.newWords:undefined;const examDate=e.examDate===''||isDay(e.examDate)?e.examDate:undefined;return {id:e.id,type:e.type,at,...book&&{book},...goal&&{goal},...theme&&{theme},...reviewLimit&&{reviewLimit},...newWords&&{newWords},...examDate!==undefined&&{examDate},onboarded:!!e.onboarded};}
  if(e.type==='attempt'){const q=questionById(c,e.qid);if(!q||typeof e.runId!=='string'||e.runId.length>90||!Number.isSafeInteger(e.index)||e.index<0)throw new Error('题目记录无效');if(e.id!==e.runId+':a'+e.index)throw new Error('作答标识无效');const answer=String(e.answer||'').slice(0,150);const skipped=!!e.skipped;return {id:e.id,type:e.type,at,runId:e.runId,index:e.index,qid:q.id,answer,hinted:!!e.hinted,played:!!e.played,skipped,correct:!skipped&&grade(q,answer),durationMs:Math.max(0,Math.min(Number(e.durationMs)||0,90000))};}
  if(e.type==='run_complete'){if(!['lesson','review','placement','challenge'].includes(e.kind)||typeof e.runId!=='string'||e.runId.length>90||e.id!==e.runId+':complete')throw new Error('课次记录无效');const b=c.books.find(b=>b.id===e.bookId);if(!b)throw new Error('词书不存在');if(e.kind==='lesson'&&!lessonsFor(b).some(l=>l.id===e.lessonId))throw new Error('课程不存在');return {id:e.id,type:e.type,at,runId:e.runId,kind:e.kind,bookId:b.id,lessonId:typeof e.lessonId==='string'?e.lessonId:null,unitIndex:Number.isInteger(e.unitIndex)&&e.unitIndex>=0&&e.unitIndex<b.units.length?e.unitIndex:0,...e.practiceVersion===2?{practiceVersion:2}:{}};}
  throw new Error('未知记录类型');
@@ -157,7 +157,14 @@ export const ALGORITHMS=[1,2];
 // counts twice; past the limit the least overdue words wait for the next day.
 export const REVIEW_LIMITS=[20,50,100,200,500];
 export const DEFAULT_REVIEW_LIMIT=100;
-const SNAPSHOT_FORMAT=2;
+// Daily new words (T15). Accounts that only ever chose a 5 / 10 / 15 minute goal
+// get 10 / 20 / 30 words; the minute goal is still written for older clients.
+export const NEW_WORD_GOALS=[10,20,30,50];
+const GOAL_NEW_WORDS={5:10,10:20,15:30};
+export function goalForNewWords(n){return n>=30?15:n>=20?10:5;}
+// An exam date is a calendar day (YYYY-MM-DD); an empty string clears it.
+export function isDay(v){if(typeof v!=='string'||!/^(20\d\d)-\d\d-\d\d$/.test(v))return false;const d=new Date(v+'T00:00:00Z');return !Number.isNaN(d.getTime())&&d.toISOString().slice(0,10)===v;}
+const SNAPSHOT_FORMAT=3;
 const INTERVALS={1:[.25,1,3,7,14,30],2:[.25,1,3,7,14,30,60,120]};
 // ±10% of the interval, taken from the event ID so every device agrees.
 export function dueJitter(id){return 1+((hash(String(id)+':due')%2001)-1000)/10000;}
@@ -174,14 +181,14 @@ function scheduleV2(r,e,correct){
 }
 // Words whose due skills were answered on a day count toward that day's limit.
 function noteReview(f,wordId,at){const day=dayKey(at);if(f.reviewed.day!==day)f.reviewed={day,words:new Set()};f.reviewed.words.add(wordId);}
-function emptyFold(c,algorithm=DERIVE_VERSION){return {algorithm,book:c.books[0].id,goal:10,theme:'system',onboarded:false,reviewLimit:DEFAULT_REVIEW_LIMIT,reviewed:{day:'',words:new Set()},skills:{},runs:{},completed:{},unlocked:{},recommended:{},learned:new Set(),activeDays:new Set(),doneDays:{},minutes:0,xp:0,seenAttempt:new Set(),seenCompletion:new Set(),completions:new Set(),owned:new Set()};}
+function emptyFold(c,algorithm=DERIVE_VERSION){return {algorithm,book:c.books[0].id,goal:10,theme:'system',onboarded:false,reviewLimit:DEFAULT_REVIEW_LIMIT,newWords:0,examDate:'',newDays:{},reviewed:{day:'',words:new Set()},skills:{},runs:{},completed:{},unlocked:{},recommended:{},learned:new Set(),activeDays:new Set(),doneDays:{},minutes:0,xp:0,seenAttempt:new Set(),seenCompletion:new Set(),completions:new Set(),owned:new Set()};}
 // Later events change the copy, never the snapshot it came from; skill records
 // and attempt lists are copied the first time they change.
-function forkFold(f){return {...f,reviewed:{day:f.reviewed.day,words:new Set(f.reviewed.words)},skills:{...f.skills},runs:{...f.runs},completed:{...f.completed},unlocked:{...f.unlocked},recommended:{...f.recommended},learned:new Set(f.learned),activeDays:new Set(f.activeDays),doneDays:{...f.doneDays},seenAttempt:new Set(f.seenAttempt),seenCompletion:new Set(f.seenCompletion),completions:new Set(f.completions),owned:new Set()};}
+function forkFold(f){return {...f,reviewed:{day:f.reviewed.day,words:new Set(f.reviewed.words)},skills:{...f.skills},runs:{...f.runs},completed:{...f.completed},unlocked:{...f.unlocked},recommended:{...f.recommended},learned:new Set(f.learned),activeDays:new Set(f.activeDays),doneDays:{...f.doneDays},newDays:{...f.newDays},seenAttempt:new Set(f.seenAttempt),seenCompletion:new Set(f.seenCompletion),completions:new Set(f.completions),owned:new Set()};}
 function applyEvents(c,data,events){
  const owned=data.owned;
  for(const e of events){
-  if(e.type==='settings'){if(c.books.some(b=>b.id===e.book))data.book=e.book;if([5,10,15].includes(e.goal))data.goal=e.goal;if(e.onboarded)data.onboarded=true;if(THEMES.includes(e.theme))data.theme=e.theme;if(REVIEW_LIMITS.includes(e.reviewLimit))data.reviewLimit=e.reviewLimit;continue;}
+  if(e.type==='settings'){if(c.books.some(b=>b.id===e.book))data.book=e.book;if([5,10,15].includes(e.goal))data.goal=e.goal;if(e.onboarded)data.onboarded=true;if(THEMES.includes(e.theme))data.theme=e.theme;if(REVIEW_LIMITS.includes(e.reviewLimit))data.reviewLimit=e.reviewLimit;if(NEW_WORD_GOALS.includes(e.newWords))data.newWords=e.newWords;if(e.examDate===''||isDay(e.examDate))data.examDate=e.examDate;continue;}
   if(e.type==='attempt'){
    const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(data.seenAttempt.has(unique))continue;data.seenAttempt.add(unique);
    const row={...e,qid:q.id,correct:!e.skipped&&grade(q,e.answer)};
@@ -189,7 +196,7 @@ function applyEvents(c,data,events){
    if(rows==null){rows=data.runs[e.runId]=[];owned.add('r'+e.runId);}else if(!owned.has('r'+e.runId)){rows=data.runs[e.runId]=[...rows];owned.add('r'+e.runId);}
    rows.push(row);
    if(e.skipped||(q.skill==='listening'&&!e.played))continue;
-   data.activeDays.add(dayKey(e.at));data.learned.add(q.wordId);data.minutes+=Math.min(e.durationMs||0,90000)/60000;
+   const seenOn=dayKey(e.at);data.activeDays.add(seenOn);if(!data.learned.has(q.wordId)){data.learned.add(q.wordId);data.newDays[seenOn]=(data.newDays[seenOn]||0)+1;}data.minutes+=Math.min(e.durationMs||0,90000)/60000;
    const key=q.wordId+'|'+q.skill;let r=data.skills[key];
    if(r==null){r=data.skills[key]={wordId:q.wordId,skill:q.skill,count:0,correct:0,streak:0,level:0,dropDay:'',days:new Set(),lastAt:0,dueAt:0,status:'learning'};owned.add('s'+key);}
    else{if(!owned.has('s'+key)){r=data.skills[key]={...r,days:new Set(r.days)};owned.add('s'+key);}if(r.dueAt<=e.at)noteReview(data,q.wordId,e.at);}
@@ -226,7 +233,7 @@ function finishFold(c,f,now){
  // Finishing every lesson of a unit (checkpoint passed) opens the next unit.
  // Unlocks only ever take the larger value, so repeating this is harmless.
  for(const b of c.books){const ls=lessonsFor(b);for(let i=0;i<b.units.length-1;i++)if(ls.filter(l=>l.unitIndex===i).every(l=>f.completed[l.id]))f.unlocked[b.id]=Math.max(f.unlocked[b.id]||0,i+1);}
- const data={algorithm:f.algorithm,book:f.book,goal:f.goal,theme:f.theme,onboarded:f.onboarded,reviewLimit:f.reviewLimit,skills:f.skills,runs:f.runs,completed:f.completed,unlocked:f.unlocked,recommended:f.recommended,learned:f.learned,activeDays:f.activeDays,todayDone:f.doneDays[today]||0,minutes:f.minutes,xp:f.xp};
+ const data={algorithm:f.algorithm,book:f.book,goal:f.goal,theme:f.theme,onboarded:f.onboarded,reviewLimit:f.reviewLimit,newWords:f.newWords||GOAL_NEW_WORDS[f.goal]||20,examDate:f.examDate,newToday:f.newDays[today]||0,skills:f.skills,runs:f.runs,completed:f.completed,unlocked:f.unlocked,recommended:f.recommended,learned:f.learned,activeDays:f.activeDays,todayDone:f.doneDays[today]||0,minutes:f.minutes,xp:f.xp};
  const due=Object.values(data.skills).filter(r=>r.dueAt<=now&&!c.words[r.wordId]?.retired).sort((a,b)=>a.dueAt-b.dueAt),words=[...new Set(due.map(r=>r.wordId))];
  // Version 2 caps today's review: words already reviewed today stay, the others
  // fill what is left of the limit, most overdue first; the rest wait.
@@ -254,7 +261,7 @@ function resumeFold(c,snap,timeline,key){
 export function packSnapshot(snapshot){
  if(!snapshot||snapshot.packed)return snapshot||null;
  const f=snapshot.fold;
- const fold={algorithm:f.algorithm,book:f.book,goal:f.goal,theme:f.theme,onboarded:f.onboarded,reviewLimit:f.reviewLimit,reviewed:{day:f.reviewed.day,words:[...f.reviewed.words]},completed:f.completed,unlocked:f.unlocked,recommended:f.recommended,doneDays:f.doneDays,minutes:f.minutes,xp:f.xp,learned:[...f.learned],activeDays:[...f.activeDays],seenCompletion:[...f.seenCompletion],completions:[...f.completions],
+ const fold={algorithm:f.algorithm,book:f.book,goal:f.goal,theme:f.theme,onboarded:f.onboarded,reviewLimit:f.reviewLimit,newWords:f.newWords,examDate:f.examDate,newDays:f.newDays,reviewed:{day:f.reviewed.day,words:[...f.reviewed.words]},completed:f.completed,unlocked:f.unlocked,recommended:f.recommended,doneDays:f.doneDays,minutes:f.minutes,xp:f.xp,learned:[...f.learned],activeDays:[...f.activeDays],seenCompletion:[...f.seenCompletion],completions:[...f.completions],
   skills:Object.values(f.skills).map(r=>({...r,days:[...r.days]})),
   runs:Object.entries(f.runs).filter(([,run])=>!Array.isArray(run)).map(([id,{attempts,...run}])=>[id,run])};
  return {v:snapshot.v,key:snapshot.key,count:snapshot.count,digest:snapshot.digest,packed:true,check:hash(JSON.stringify(fold)),fold};
@@ -263,7 +270,7 @@ function unpackFold(c,p,prefix){
  const list=v=>{if(!Array.isArray(v))throw new Error('快照无效');return v;};
  const map=v=>{if(!v||typeof v!=='object'||Array.isArray(v))throw new Error('快照无效');return {...v};};
  const f=emptyFold(c,p.algorithm);
- Object.assign(f,{book:p.book,goal:p.goal,theme:p.theme,onboarded:p.onboarded,reviewLimit:p.reviewLimit,reviewed:{day:String(map(p.reviewed).day??''),words:new Set(list(p.reviewed.words))},minutes:p.minutes,xp:p.xp,completed:map(p.completed),unlocked:map(p.unlocked),recommended:map(p.recommended),doneDays:map(p.doneDays),
+ Object.assign(f,{book:p.book,goal:p.goal,theme:p.theme,onboarded:p.onboarded,reviewLimit:p.reviewLimit,newWords:p.newWords,examDate:String(p.examDate??''),newDays:map(p.newDays),reviewed:{day:String(map(p.reviewed).day??''),words:new Set(list(p.reviewed.words))},minutes:p.minutes,xp:p.xp,completed:map(p.completed),unlocked:map(p.unlocked),recommended:map(p.recommended),doneDays:map(p.doneDays),
   learned:new Set(list(p.learned)),activeDays:new Set(list(p.activeDays)),seenCompletion:new Set(list(p.seenCompletion)),completions:new Set(list(p.completions))});
  for(const r of list(p.skills))f.skills[r.wordId+'|'+r.skill]={wordId:r.wordId,skill:r.skill,count:r.count,correct:r.correct,streak:r.streak,level:r.level,dropDay:r.dropDay,days:new Set(list(r.days)),lastAt:r.lastAt,dueAt:r.dueAt,status:r.status};
  for(const e of prefix)if(e.type==='attempt'){

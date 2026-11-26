@@ -5,7 +5,7 @@ import {requestJSON,readLastSession,rememberSession,normalizeBasePath} from './n
 import {loadDeviceState,saveDeviceState,storageScope} from './storage.mjs';
 import {createSpeechController} from './audio.mjs';
 import {createNavigation} from './navigation.mjs';
-import {SKILLS,SKILL_LABELS,lessonsFor,makeQueue,mergeEvents,sanitizeEvent,runSummary} from '../shared/core.mjs';
+import {SKILLS,SKILL_LABELS,lessonsFor,makeQueue,mergeEvents,sanitizeEvent,runSummary,goalForNewWords} from '../shared/core.mjs';
 import {createState} from './state.mjs';
 import {createComponents} from './components.mjs';
 import {createHomePage} from './pages/home.mjs';
@@ -143,7 +143,7 @@ async function reconnect(){
   const run=s.run;s.identity=identity;rememberSession(storage,identity);hydrate(identity);
   if(changed){s.run=null;s.summary=null;speech.stop();go(state.value.onboarded?'home':'onboarding',{replace:true});}
   else if(run){const winner=s.drafts[run.bookId];if(winner?.id===run.id){if(runFingerprint(winner)!==runFingerprint(run)){s.run=winner;resetQuestion();if(['exercise','intro'].includes(s.view))go(winner.preview?'intro':'exercise',{replace:true});}else s.run=run;}else{s.run=null;go('home',{replace:true});}}
-  s.bookChoice=state.value.book;s.goalChoice=state.value.goal;s.syncError='';void sync();
+  s.bookChoice=state.value.book;s.goalChoice=state.value.newWords;s.syncError='';void sync();
  }catch(error){s.syncError=error.message;}
  finally{sessionPromise=null;}
  })();return sessionPromise;
@@ -203,7 +203,7 @@ function authForm(){
 }
 async function initialize(){
  try{storage=localStorage;storage.getItem('wordtrail-check');}catch{const mem=new Map();storage={getItem:k=>mem.get(k)||null,setItem:(k,v)=>mem.set(k,v),removeItem:k=>mem.delete(k)};s.storageUnavailable=true;}
- s.identity=readLastSession(storage);hydrate(s.identity);s.bookChoice=state.value.book;s.goalChoice=state.value.goal;s.ready=true;
+ s.identity=readLastSession(storage);hydrate(s.identity);s.bookChoice=state.value.book;s.goalChoice=state.value.newWords;s.ready=true;
  navigation.init(state.value.onboarded?'home':'onboarding');
  window.addEventListener('online',()=>void reconnect());
  document.addEventListener('visibilitychange',()=>{if(document.hidden){speech.stop();persistLocal();}else{s.now=Date.now();void reconnect();}});
@@ -234,8 +234,8 @@ function createRun({kind='lesson',lessonId,unitIndex=0,wordIds}={}){
 function resetQuestion(){speech.stop();s.answer=s.run?.input||'';s.checked=false;s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answer;s.checked=true;s.hinted=existing.hinted;s.played=existing.played;}}
 function startLesson(l){if(!canStart(l)){flash('先完成前面的课程，也可以在单元页挑战进入。');go('courses');return;}createRun({lessonId:l.id,unitIndex:l.unitIndex});}
 function resume(){s.run=s.drafts[book.value.id]||s.run;if(!s.run)return;s.run=preparePractice(C,s.run,s.events);resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');}
-function startPlacement(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,goal:s.goalChoice});createRun({kind:'placement'});});}
-function startDirect(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,goal:s.goalChoice});go('home');});}
+function startPlacement(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,newWords:s.goalChoice,goal:goalForNewWords(s.goalChoice)});createRun({kind:'placement'});});}
+function startDirect(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,newWords:s.goalChoice,goal:goalForNewWords(s.goalChoice)});go('home');});}
 function startReview(){const allowed=new Set(s.reviewScope==='current'?book.value.units.flatMap(u=>u.words):Object.keys(C.words));const due=state.value.dueWords.filter(w=>allowed.has(w));const learned=[...state.value.learned].filter(w=>allowed.has(w));createRun({kind:'review',wordIds:due.length?due:learned});}
 function say(text,rate=.85,questionAudio=false){speech.speak(text,{rate,questionAudio,context:{runId:s.run?.id,index:s.run?.index}});}
 function submit(skip=false){const q=currentQ.value;if(!q||s.checked)return;if(q.skill==='listening'&&!s.played&&!skip){flash('先播放音频，或暂时跳过听辨。');return;}if(!s.answer&&!skip)return;addEvent({type:'attempt',id:s.run.id+':a'+s.run.index,runId:s.run.id,index:s.run.index,qid:q.id,answer:s.answer,hinted:s.hinted,played:s.played,skipped:skip,durationMs:Date.now()-s.questionStart});s.checked=true;persistLocal();requestAnimationFrame(()=>document.querySelector('.practice-submit')?.focus({preventScroll:true}));}
@@ -255,7 +255,7 @@ const {bookGroupRows,library,onboarding}=createLibraryPages({C,Search,book,butto
 const {intro,exercise,summary}=createPracticePages({C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton});
 function openHint(){s.hinted=true;s.run.hinted=true;persistLocal();openPopup('hint');}
 const {review}=createReviewPage({C,Search,book,button,dashboardHeader,go,h,icon,openPopup,primary,resume,s,say,sectionTitle,startReview,state,textButton});
-const {profile}=createProfilePage({book,button,h,icon,localAuth,logout,openAuth,openPopup,s,sectionTitle,setPreferences,state,weekStrip});
+const {profile}=createProfilePage({book,button,h,icon,localAuth,logout,openAuth,openPopup,s,sectionTitle,setPreferences,state,textButton,weekStrip});
 async function sendFeedback(){if(!s.feedbackText.trim())return;if(!s.identity?.signedIn||!s.identity.verified){s.feedbackMessage='请先联网并登录后提交，文字会留在当前页面。';return;}s.feedbackMessage='正在提交…';try{await apiRequest('/api/feedback',{method:'POST',expectedUserId:s.identity.userId,body:{id:uid(),qid:currentQ.value?.id||'',message:s.feedbackText}});s.feedbackMessage='反馈已保存。';s.feedbackText='';}catch(e){s.feedbackMessage=e.message+'；文字仍保留，可以重试。';}}
 function popup(){
  if(s.popup)lastPopup=s.popup;const mode=s.popup||lastPopup;

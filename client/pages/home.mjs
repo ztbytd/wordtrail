@@ -1,9 +1,13 @@
 // Home page. Moved verbatim from app.mjs; dependencies arrive through ctx.
 import {formatMinutes,learningActivity} from '../../shared/activity.mjs';
+import {dailyPlan,formatDay} from '../../shared/plan.mjs';
 export function createHomePage(ctx){
 const {activeLesson,bar,book,button,cover,dashboardHeader,go,h,icon,lessons,openLibrary,primary,progressCount,resume,s,sectionTitle,startLesson,state,textButton,weekStrip}=ctx;
 function home(){
- const b=book.value,draft=s.drafts[b.id],target=Math.max(1,Math.round(state.value.goal/5)),goalPercent=Math.min(100,state.value.todayDone/target*100);
+ const b=book.value,draft=s.drafts[b.id],plan=dailyPlan(b,state.value,s.now),goalPercent=Math.min(100,plan.newDone/plan.perDay*100);
+ const planLine=plan.left?'新词 '+plan.newWords+' 个 · 复习 '+plan.review+' 个 · 约 '+plan.minutes+' 分钟':'复习 '+plan.review+' 个 · 约 '+plan.minutes+' 分钟';
+ const paceLine=plan.finishDate?'按当前速度，预计 '+formatDay(plan.finishDate,plan.today)+' 学完本书':'本书单词已全部学过';
+ const examLine=plan.examDays==null?null:plan.examDays>0?'距考试 '+plan.examDays+' 天'+(plan.finishesBeforeExam===false?'，按当前速度考前学不完':''):plan.examDays===0?'今天考试，加油':null;
  const l=(draft?.lessonId&&lessons.value.find(x=>x.id===draft.lessonId))||activeLesson.value;
  const allDone=progressCount.value===lessons.value.length;
  const activity=learningActivity(s.events,s.now);
@@ -11,8 +15,8 @@ function home(){
  const taskMeta=draft?'已保存至第 '+(draft.index+1)+' 题':allDone?'继续巩固已学单词':l.unitName+' · 约 '+l.minutes+' 分钟';
  return [dashboardHeader('词途',null,h('span',{class:'dashboard-streak'},[icon('fire',15),state.value.streak+' 天'])),
   h('section',{class:'daily-goal-card'},[
-   h('div',{class:'daily-goal-ring',role:'progressbar','aria-label':'今日任务进度','aria-valuenow':Math.round(goalPercent),'aria-valuemin':0,'aria-valuemax':100,style:{'--goal-progress':goalPercent+'%'}},[h('span',state.value.todayDone+'/'+target)]),
-   h('div',{class:'daily-goal-copy'},[h('h2','今日任务'),h('p','计划约 '+state.value.goal+' 分钟')]),textButton('调整',()=>go('profile'))
+   h('div',{class:'daily-goal-ring',role:'progressbar','aria-label':'今日新词进度','aria-valuenow':Math.round(goalPercent),'aria-valuemin':0,'aria-valuemax':100,style:{'--goal-progress':goalPercent+'%'}},[h('span',Math.min(plan.newDone,plan.perDay)+'/'+plan.perDay)]),
+   h('div',{class:'daily-goal-copy'},[h('h2','今日计划'),h('p',{class:'daily-plan-line'},planLine),h('p',{class:'daily-plan-pace'},paceLine),examLine?h('p',{class:'daily-plan-exam'},examLine):null]),textButton('调整',()=>go('profile'))
   ]),
   h('section',{class:'study-hero'},[
    h('div',{class:'study-book-heading'},[h('div',{class:'study-book-copy'},[h('span',{class:'dashboard-eyebrow'},'正在学习'),h('h2',b.name),textButton('切换词书',openLibrary)]),cover(b)]),
