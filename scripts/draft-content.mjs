@@ -4,8 +4,9 @@
 // # are comments. The model endpoint is OpenAI-compatible chat completions,
 // configured by WORDTRAIL_AI_URL (optional), WORDTRAIL_AI_KEY,
 // WORDTRAIL_AI_MODEL, WORDTRAIL_AI_REVIEW_MODEL (optional, defaults to the
-// drafting model) and WORDTRAIL_AI_TEMPERATURE (optional, 0–2; the model's
-// default when unset). Without a key or model the script explains and exits
+// drafting model), WORDTRAIL_AI_TEMPERATURE (optional, 0–2; the model's
+// default when unset) and WORDTRAIL_AI_TIMEOUT (optional, seconds per request,
+// default 300). Without a key or model the script explains and exits
 // without writing anything, so builds never depend on it.
 // Every draft gets status "draft", keeps only the fields of the entry format
 // and is checked with the same structure and content rules as the build, with
@@ -243,7 +244,10 @@ export function createRequest({url=DEFAULT_URL,key,model,temperature,fetch=globa
    const retry=RETRY_STATUS.has(res.status)||res.status>=500;
    throw apiError('模型接口返回 '+res.status+(detail?'：'+detail:''),{retry,fatal:!retry,wait:retryAfter(res)});
   }
-  let data;try{data=await res.json();}catch{throw apiError('模型接口返回的不是 JSON',{retry:true});}
+  // The timeout also covers reading the body: a reasoning model can start
+  // answering at once and keep streaming past the limit, which must be
+  // reported as a timeout rather than as a malformed reply.
+  let data;try{data=await res.json();}catch(error){throw apiError(error?.name==='TimeoutError'||error?.name==='AbortError'?'模型接口超时（'+Math.round(timeoutMs/1000)+' 秒），回复未传完':'模型接口返回的不是 JSON',{retry:true});}
   const text=data?.choices?.[0]?.message?.content;
   if(typeof text!=='string')throw apiError('模型接口返回格式无法识别',{});
   return text;
@@ -275,18 +279,27 @@ export function readTemperature(value){
  return t;
 }
 
+// Seconds per request; reasoning models can take minutes for one entry.
+export const DEFAULT_TIMEOUT_SECONDS=300;
+export function readTimeout(value){
+ if(value===undefined||value==='')return DEFAULT_TIMEOUT_SECONDS*1000;
+ const t=Number(value);
+ if(!Number.isFinite(t)||t<=0||t>3600)throw new Error('WORDTRAIL_AI_TIMEOUT 应为 1 到 3600 之间的秒数：'+value);
+ return Math.round(t*1000);
+}
+
 export async function main(argv,env=process.env,{fetch=globalThis.fetch,print=console.log,sleep,draftsDir=path.join(root,'content','drafts')}={}){
  const args=parseArgs(argv);
  if(!args){print(USAGE);return 1;}
- if(!env.WORDTRAIL_AI_KEY||!env.WORDTRAIL_AI_MODEL){print(JSON.stringify({draft:'skipped',reason:'未配置模型接口：需要环境变量 WORDTRAIL_AI_KEY 和 WORDTRAIL_AI_MODEL，可选 WORDTRAIL_AI_URL（默认 '+DEFAULT_URL+'）、WORDTRAIL_AI_REVIEW_MODEL 和 WORDTRAIL_AI_TEMPERATURE'}));return 0;}
- let temperature;
- try{temperature=readTemperature(env.WORDTRAIL_AI_TEMPERATURE);}catch(error){print(JSON.stringify({draft:'refused',reason:error.message}));return 1;}
+ if(!env.WORDTRAIL_AI_KEY||!env.WORDTRAIL_AI_MODEL){print(JSON.stringify({draft:'skipped',reason:'未配置模型接口：需要环境变量 WORDTRAIL_AI_KEY 和 WORDTRAIL_AI_MODEL，可选 WORDTRAIL_AI_URL（默认 '+DEFAULT_URL+'）、WORDTRAIL_AI_REVIEW_MODEL、WORDTRAIL_AI_TEMPERATURE 和 WORDTRAIL_AI_TIMEOUT（秒，默认 '+DEFAULT_TIMEOUT_SECONDS+'）'}));return 0;}
+ let temperature,timeoutMs;
+ try{temperature=readTemperature(env.WORDTRAIL_AI_TEMPERATURE);timeoutMs=readTimeout(env.WORDTRAIL_AI_TIMEOUT);}catch(error){print(JSON.stringify({draft:'refused',reason:error.message}));return 1;}
  const items=parseWordList(fs.readFileSync(args.list,'utf8'));
  const target=path.resolve(args.out||path.join(draftsDir,path.basename(args.list).replace(/\.[^.]*$/,'')+'.json'));
  if(fs.existsSync(target)&&!args.force){print(JSON.stringify({draft:'refused',reason:'输出文件已存在，加 --force 覆盖',out:target}));return 1;}
  const c=catalog();
  const {words,reserved}=collectKnown(c,[readEntries(),...readDraftFiles(draftsDir,{exclude:target})]);
- const endpoint={url:env.WORDTRAIL_AI_URL||DEFAULT_URL,key:env.WORDTRAIL_AI_KEY,temperature,fetch,...sleep&&{sleep}};
+ const endpoint={url:env.WORDTRAIL_AI_URL||DEFAULT_URL,key:env.WORDTRAIL_AI_KEY,temperature,timeoutMs,fetch,...sleep&&{sleep}};
  const request=createRequest({...endpoint,model:env.WORDTRAIL_AI_MODEL});
  const review=args.review?createReview(createRequest({...endpoint,model:env.WORDTRAIL_AI_REVIEW_MODEL||env.WORDTRAIL_AI_MODEL})):null;
  // Written through a temporary file after every accepted word, so an

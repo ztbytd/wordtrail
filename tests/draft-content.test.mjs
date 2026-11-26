@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {parseWordList,parseModelJSON,normalizeDraft,checkDraft,collectKnown,draftEntries,createRequest,parseArgs,readTemperature,main,SYSTEM_PROMPT,REVIEW_PROMPT,reviewInput,parseReview,applyReview,createReview} from '../scripts/draft-content.mjs';
+import {parseWordList,parseModelJSON,normalizeDraft,checkDraft,collectKnown,draftEntries,createRequest,parseArgs,readTemperature,readTimeout,main,SYSTEM_PROMPT,REVIEW_PROMPT,reviewInput,parseReview,applyReview,createReview} from '../scripts/draft-content.mjs';
 import {catalog} from '../scripts/validate-content.mjs';
 
 const c=catalog();
@@ -168,6 +168,19 @@ test('rate limits, server errors and timeouts are resent with backoff; configura
  assert.equal(s.bodies.length,1);
  s=seq(ok);await createRequest({key:'k',model:'m',temperature:0.3,fetch:s.fetch,sleep})([]);
  assert.equal(s.bodies[0].temperature,0.3);
+ // A reply that starts in time but is still streaming at the limit is a
+ // timeout, not a malformed reply.
+ const slow={ok:true,json:async()=>{throw timeout();}};
+ s=seq(slow,slow,slow);
+ await assert.rejects(createRequest({key:'k',model:'m',fetch:s.fetch,sleep,timeoutMs:45000})([]),e=>/超时（45 秒），回复未传完/.test(e.message)&&!e.fatal);
+ assert.equal(s.bodies.length,3);
+ s=seq({ok:true,json:async()=>{throw new SyntaxError('Unexpected token');}});
+ await assert.rejects(createRequest({key:'k',model:'m',fetch:s.fetch,sleep,retries:0})([]),/不是 JSON/);
+});
+
+test('the request timeout defaults to 300 seconds and can be set in seconds',()=>{
+ assert.equal(readTimeout(undefined),300000);assert.equal(readTimeout(''),300000);assert.equal(readTimeout('90'),90000);
+ for(const v of ['0','-5','soon','4000'])assert.throws(()=>readTimeout(v),/WORDTRAIL_AI_TIMEOUT/);
 });
 
 test('unknown options, a missing --out value and a bad temperature are refused',async()=>{
