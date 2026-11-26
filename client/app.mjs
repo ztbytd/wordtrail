@@ -5,7 +5,7 @@ import {requestJSON,readLastSession,rememberSession,normalizeBasePath} from './n
 import {loadDeviceState,saveDeviceState,storageScope} from './storage.mjs';
 import {createSpeechController} from './audio.mjs';
 import {createNavigation} from './navigation.mjs';
-import {SKILLS,SKILL_LABELS,lessonsFor,makeQueue,mergeEvents,sanitizeEvent,runSummary,goalForNewWords} from '../shared/core.mjs';
+import {SKILLS,SKILL_LABELS,lessonsFor,makeQueue,mergeEvents,sanitizeEvent,runSummary,goalForNewWords,grade,isNearMiss} from '../shared/core.mjs';
 import {createState} from './state.mjs';
 import {createComponents} from './components.mjs';
 import {createHomePage} from './pages/home.mjs';
@@ -232,7 +232,7 @@ function createRun({kind='lesson',lessonId,unitIndex=0,wordIds}={}){
  const id='r_'+uid();const queue=makeQueue(C,{kind,bookId:book.value.id,lessonId,unitIndex,wordIds,dueSkills:state.value.due,seed:id});if(!queue.length){flash('先完成一小课，再来复习。');return;}
  s.run={id,kind,lessonId,unitIndex,bookId:book.value.id,queue,baseCount:queue.length,practiceVersion:2,index:0,startedAt:Math.max(Date.now(),(s.draftRecords.find(record=>record.bookId===book.value.id)?.startedAt||0)+1),preview:kind==='lesson'&&lessons.value.find(l=>l.id===lessonId)?.kind==='new'};s.summary=null;resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');
 }
-function resetQuestion(){speech.stop();s.answer=s.run?.input||'';s.checked=false;s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answer;s.checked=true;s.hinted=existing.hinted;s.played=existing.played;}}
+function resetQuestion(){speech.stop();s.answer=s.run?.input||'';s.checked=false;s.nearMiss='';s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answer;s.checked=true;s.hinted=existing.hinted;s.played=existing.played;}}
 function startLesson(l){if(!canStart(l)){flash('先完成前面的课程，也可以在单元页挑战进入。');go('courses');return;}createRun({lessonId:l.id,unitIndex:l.unitIndex});}
 function resume(){s.run=s.drafts[book.value.id]||s.run;if(!s.run)return;s.run=preparePractice(C,s.run,s.events);resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');}
 function startPlacement(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,newWords:s.goalChoice,goal:goalForNewWords(s.goalChoice)});createRun({kind:'placement'});});}
@@ -244,7 +244,11 @@ function toggleBookmark(wordId){const on=!isBookmarked(wordId);addEvent({type:'b
 function bookmarkButton(wordId,size){const on=isBookmarked(wordId);return button(icon(on?'starred':'star',size),()=>toggleBookmark(wordId),{class:['bookmark-button app-button',on?'is-marked':''],'aria-pressed':on,'aria-label':(on?'取消收藏 ':'收藏 ')+C.words[wordId].word});}
 function startFocus(ids){if(ids.length)createRun({kind:'review',wordIds:ids});}
 function say(text,rate=.85,questionAudio=false){speech.speak(text,{rate,questionAudio,context:{runId:s.run?.id,index:s.run?.index}});}
-function submit(skip=false){const q=currentQ.value;if(!q||s.checked)return;if(q.skill==='listening'&&!s.played&&!skip){flash('先播放音频，或暂时跳过听辨。');return;}if(!s.answer&&!skip)return;addEvent({type:'attempt',id:s.run.id+':a'+s.run.index,runId:s.run.id,index:s.run.index,qid:q.id,answer:s.answer,hinted:s.hinted,played:s.played,skipped:skip,durationMs:Date.now()-s.questionStart});s.checked=true;persistLocal();requestAnimationFrame(()=>document.querySelector('.practice-submit')?.focus({preventScroll:true}));}
+function submit(skip=false){const q=currentQ.value;if(!q||s.checked)return;if(q.skill==='listening'&&!s.played&&!skip){flash('先播放音频，或暂时跳过听辨。');return;}if(!s.answer&&!skip)return;
+ // T17: one letter off earns one more try; the attempt still counts as wrong (and as hinted for older versions).
+ if(!skip&&q.skill==='spelling'&&!s.nearMiss&&isNearMiss(q,s.answer)){s.nearMiss=s.answer;return;}
+ const near=!skip&&q.skill==='spelling'?s.nearMiss:'';
+ addEvent({type:'attempt',id:s.run.id+':a'+s.run.index,runId:s.run.id,index:s.run.index,qid:q.id,answer:s.answer,hinted:s.hinted||!!near,...near&&{nearMiss:near},played:s.played,skipped:skip,durationMs:Date.now()-s.questionStart});s.checked=true;persistLocal();requestAnimationFrame(()=>document.querySelector('.practice-submit')?.focus({preventScroll:true}));}
 function advance(){
  if(!s.checked)return;
  const next=nextPracticeStep(C,s.run,s.events);

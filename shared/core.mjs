@@ -12,7 +12,7 @@ export function lessonsFor(book){return book.units.flatMap((u,ui)=>Array.from({l
 // so recorded question IDs keep resolving to the same sentence. Senses with more
 // than three distractors show a seeded draw of three; with exactly three the
 // options are the same as before.
-export function question(c,wordId,skill,variant=0,seed=''){const w=c.words[wordId];if(!w||!SKILLS.includes(skill))throw new Error('未知题目');const v=variant%w.contexts.length,ctx=w.contexts[v];const ds=w.distractors.length>3?shuffled(w.distractors,seed+wordId+skill+':d').slice(0,3):w.distractors;return {id:wordId+'|'+skill+'|'+v,wordId,skill,variant:v,word:w.word,meaning:w.meaning,cloze:ctx.cloze,translation:ctx.translation,answer:w.word,options:shuffled([w.word,...ds],seed+wordId+skill)};}
+export function question(c,wordId,skill,variant=0,seed=''){const w=c.words[wordId];if(!w||!SKILLS.includes(skill))throw new Error('未知题目');const v=variant%w.contexts.length,ctx=w.contexts[v];const ds=w.distractors.length>3?shuffled(w.distractors,seed+wordId+skill+':d').slice(0,3):w.distractors;return {id:wordId+'|'+skill+'|'+v,wordId,skill,variant:v,word:w.word,meaning:w.meaning,cloze:ctx.cloze,translation:ctx.translation,answer:w.word,...w.variants?.length&&{variants:[...w.variants]},options:shuffled([w.word,...ds],seed+wordId+skill)};}
 // A removed or renamed sense ID is looked up in c.aliases (old ID -> new ID), so
 // records made with the old ID resolve to the new sense and its question ID.
 export function questionById(c,id,seed=''){let [word,skill,v]=String(id).split('|');const aliased=!Object.hasOwn(c.words,word)&&Object.hasOwn(c.aliases||{},word);if(aliased)word=c.aliases[word];const w=Object.hasOwn(c.words,word)?c.words[word]:null;if(!w||!SKILLS.includes(skill)||!/^(0|[1-9]\d{0,2})$/.test(v??'')||(!aliased&&Number(v)>=w.contexts.length))return null;return question(c,word,skill,Number(v),seed);}
@@ -34,6 +34,7 @@ export function validateEntries(entries){
   if(e.version!==undefined&&!(Number.isInteger(e.version)&&e.version>0))errors.push(name+' 版本号无效');
   if(e.retired!==undefined&&typeof e.retired!=='boolean')errors.push(name+' 退役标记格式错误');
   if(e.forms!==undefined&&!(Array.isArray(e.forms)&&e.forms.every(isText)))errors.push(name+' 变形格式错误');
+  if(e.variants!==undefined&&!(Array.isArray(e.variants)&&e.variants.every(isText)&&new Set(e.variants.map(v=>v.toLowerCase())).size===e.variants.length&&!e.variants.some(v=>v.toLowerCase()===String(e.word).toLowerCase())))errors.push(name+' 变体拼写格式错误');
   if(e.phonetic!==undefined&&!(e.phonetic&&typeof e.phonetic==='object'&&Object.entries(e.phonetic).every(([k,v])=>['us','uk'].includes(k)&&isText(v))))errors.push(name+' 音标格式错误');
   if(!Array.isArray(e.senses)||!e.senses.length){errors.push(name+' 至少需要一个义项');continue;}
   for(const [index,s] of e.senses.entries()){
@@ -59,7 +60,7 @@ export function entriesToWords(entries,{statuses=['published']}={}){
   for(const [index,s] of e.senses.entries())words[s.id]={id:s.id,word:e.word,meaning:s.meaning,senseId:e.id+':'+(index+1),
    contexts:s.contexts.map(ctx=>({cloze:ctx.cloze,translation:ctx.translation,...Number.isInteger(ctx.level)&&{level:ctx.level}})),
    distractors:[...s.distractors],
-   ...index>0&&{entryId:e.id},...s.pos&&{pos:s.pos},...e.phonetic&&{phonetic:{...e.phonetic}},...s.collocations?.length&&{collocations:[...s.collocations]},...e.forms?.length&&{forms:[...e.forms]},...e.retired===true&&{retired:true}};
+   ...index>0&&{entryId:e.id},...s.pos&&{pos:s.pos},...e.phonetic&&{phonetic:{...e.phonetic}},...s.collocations?.length&&{collocations:[...s.collocations]},...e.forms?.length&&{forms:[...e.forms]},...e.variants?.length&&{variants:[...e.variants]},...e.retired===true&&{retired:true}};
  }
  return words;
 }
@@ -128,7 +129,23 @@ export function makeQueue(c,{kind='lesson',bookId,lessonId,unitIndex=0,wordIds,d
  if(l.kind==='new')return l.words.flatMap((id,i)=>[question(c,id,'meaning',0,seed+i),question(c,id,['context','spelling','listening','context','spelling'][i],variant,seed+i+'b')]);
  return shuffled(l.words,seed).slice(0,10).map((id,i)=>question(c,id,SKILLS[i%4],1,seed+i));
 }
-export function grade(q,answer){return normalize(answer)===normalize(q.answer);}
+// Variant spellings (colour / color) listed on the entry are also correct.
+export function grade(q,answer){const a=normalize(answer);return a===normalize(q.answer)||(q.variants||[]).some(v=>normalize(v)===a);}
+// Optimal string alignment distance: one wrong, missing or extra letter, or two
+// neighbouring letters swapped, each count as 1.
+export function editDistance(a,b){
+ a=[...a];b=[...b];if(Math.abs(a.length-b.length)>2)return 3;
+ const d=Array.from({length:a.length+1},(_,i)=>Array.from({length:b.length+1},(_,j)=>i||j?0:0));
+ for(let i=0;i<=a.length;i++)d[i][0]=i;for(let j=0;j<=b.length;j++)d[0][j]=j;
+ for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){
+  d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+  if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1);
+ }
+ return d[a.length][b.length];
+}
+// T17: a wrong spelling one edit away from the answer (or a variant) earns one
+// more try. Words shorter than three letters never do.
+export function isNearMiss(q,answer){const a=normalize(answer);if(!a||grade(q,a))return false;return [q.answer,...(q.variants||[])].some(t=>{t=normalize(t);return t.length>=3&&editDistance(a,t)===1;});}
 export function firstAttempts(rows){const first=new Map();for(const row of [...rows].sort((a,b)=>a.index-b.index))if(!first.has(row.qid))first.set(row.qid,row);return [...first.values()];}
 export function mergeEvents(...sets){const map=new Map();for(const events of sets)for(const e of events||[])if(e?.id&&!map.has(e.id))map.set(e.id,e);return [...map.values()].sort((a,b)=>a.at-b.at||(a.type==='attempt'&&b.type==='attempt'&&a.runId===b.runId?a.index-b.index:0)||a.id.localeCompare(b.id));}
 export function dayKey(at,timeZone='Asia/Shanghai'){return new Intl.DateTimeFormat('en-CA',{timeZone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(at));}
@@ -136,7 +153,7 @@ export function sanitizeEvent(e,c,now=Date.now()){
  if(!e||typeof e.id!=='string'||e.id.length>130||!/^[a-zA-Z0-9:_-]+$/.test(e.id))throw new Error('无效记录ID');
  const at=Number(e.at);if(!Number.isFinite(at)||at<946684800000||at>now+300000)throw new Error('记录时间无效');
  if(e.type==='settings'){const book=c.books.some(b=>b.id===e.book)?e.book:undefined;const goal=[5,10,15].includes(e.goal)?e.goal:undefined;const theme=THEMES.includes(e.theme)?e.theme:undefined;const reviewLimit=REVIEW_LIMITS.includes(e.reviewLimit)?e.reviewLimit:undefined;const newWords=NEW_WORD_GOALS.includes(e.newWords)?e.newWords:undefined;const examDate=e.examDate===''||isDay(e.examDate)?e.examDate:undefined;return {id:e.id,type:e.type,at,...book&&{book},...goal&&{goal},...theme&&{theme},...reviewLimit&&{reviewLimit},...newWords&&{newWords},...examDate!==undefined&&{examDate},onboarded:!!e.onboarded};}
- if(e.type==='attempt'){const q=questionById(c,e.qid);if(!q||typeof e.runId!=='string'||e.runId.length>90||!Number.isSafeInteger(e.index)||e.index<0)throw new Error('题目记录无效');if(e.id!==e.runId+':a'+e.index)throw new Error('作答标识无效');const answer=String(e.answer||'').slice(0,150);const skipped=!!e.skipped;return {id:e.id,type:e.type,at,runId:e.runId,index:e.index,qid:q.id,answer,hinted:!!e.hinted,played:!!e.played,skipped,correct:!skipped&&grade(q,answer),durationMs:Math.max(0,Math.min(Number(e.durationMs)||0,90000))};}
+ if(e.type==='attempt'){const q=questionById(c,e.qid);if(!q||typeof e.runId!=='string'||e.runId.length>90||!Number.isSafeInteger(e.index)||e.index<0)throw new Error('题目记录无效');if(e.id!==e.runId+':a'+e.index)throw new Error('作答标识无效');const answer=String(e.answer||'').slice(0,150);const skipped=!!e.skipped,nearMiss=typeof e.nearMiss==='string'?e.nearMiss.slice(0,150):'';return {id:e.id,type:e.type,at,runId:e.runId,index:e.index,qid:q.id,answer,hinted:!!e.hinted,played:!!e.played,skipped,...nearMiss&&{nearMiss},correct:!skipped&&!nearMiss&&grade(q,answer),durationMs:Math.max(0,Math.min(Number(e.durationMs)||0,90000))};}
  if(e.type==='run_complete'){if(!['lesson','review','placement','challenge'].includes(e.kind)||typeof e.runId!=='string'||e.runId.length>90||e.id!==e.runId+':complete')throw new Error('课次记录无效');const b=c.books.find(b=>b.id===e.bookId);if(!b)throw new Error('词书不存在');if(e.kind==='lesson'&&!lessonsFor(b).some(l=>l.id===e.lessonId))throw new Error('课程不存在');return {id:e.id,type:e.type,at,runId:e.runId,kind:e.kind,bookId:b.id,lessonId:typeof e.lessonId==='string'?e.lessonId:null,unitIndex:Number.isInteger(e.unitIndex)&&e.unitIndex>=0&&e.unitIndex<b.units.length?e.unitIndex:0,...e.practiceVersion===2?{practiceVersion:2}:{}};}
  // T16: a bookmark turns a word on or off; the latest record for a word wins.
  if(e.type==='bookmark'){let w=e.wordId;if(typeof w==='string'&&!Object.hasOwn(c.words,w)&&Object.hasOwn(c.aliases||{},w))w=c.aliases[w];if(typeof w!=='string'||!Object.hasOwn(c.words,w))throw new Error('收藏记录无效');return {id:e.id,type:e.type,at,wordId:w,on:e.on!==false};}
@@ -194,7 +211,7 @@ function applyEvents(c,data,events){
   if(e.type==='bookmark'){if(e.on)data.bookmarks[e.wordId]=e.at;else delete data.bookmarks[e.wordId];continue;}
   if(e.type==='attempt'){
    const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(data.seenAttempt.has(unique))continue;data.seenAttempt.add(unique);
-   const row={...e,qid:q.id,correct:!e.skipped&&grade(q,e.answer)};
+   const row={...e,qid:q.id,correct:!e.skipped&&!e.nearMiss&&grade(q,e.answer)};
    let rows=data.runs[e.runId];
    if(rows==null){rows=data.runs[e.runId]=[];owned.add('r'+e.runId);}else if(!owned.has('r'+e.runId)){rows=data.runs[e.runId]=[...rows];owned.add('r'+e.runId);}
    rows.push(row);
@@ -281,7 +298,7 @@ function unpackFold(c,p,prefix){
  for(const r of list(p.skills))f.skills[r.wordId+'|'+r.skill]={wordId:r.wordId,skill:r.skill,count:r.count,correct:r.correct,streak:r.streak,level:r.level,dropDay:r.dropDay,days:new Set(list(r.days)),lastAt:r.lastAt,dueAt:r.dueAt,status:r.status};
  for(const e of prefix)if(e.type==='attempt'){
   const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(f.seenAttempt.has(unique))continue;f.seenAttempt.add(unique);
-  (f.runs[e.runId]??=[]).push({...e,qid:q.id,correct:!e.skipped&&grade(q,e.answer)});
+  (f.runs[e.runId]??=[]).push({...e,qid:q.id,correct:!e.skipped&&!e.nearMiss&&grade(q,e.answer)});
  }
  for(const [id,run] of list(p.runs))f.runs[id]={attempts:f.runs[id]||[],valid:run.valid,correct:run.correct,ratio:run.ratio,skipped:run.skipped,kind:run.kind,pass:run.pass,at:run.at,complete:run.complete,bookId:run.bookId,lessonId:run.lessonId};
  f.owned=null;return f;

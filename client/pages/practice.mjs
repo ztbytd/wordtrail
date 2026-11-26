@@ -1,7 +1,7 @@
 // Lesson intro, exercise and summary pages. Moved verbatim from app.mjs; dependencies arrive through ctx.
 import {practiceProgress} from '../../shared/practice.mjs';
 import {meaningChoices} from '../../shared/presentation.mjs';
-import {lessonsFor} from '../../shared/core.mjs';
+import {lessonsFor,grade} from '../../shared/core.mjs';
 export function createPracticePages(ctx){
 const {C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton}=ctx;
 function intro(){
@@ -36,7 +36,7 @@ function exercise(){
  const answer=q.skill==='spelling'?h(Field,{
   modelValue:s.answer,'onUpdate:modelValue':v=>{if(!s.checked){s.answer=v;s.run.input=v;persistLocal();}},
   id:'spelling-answer',placeholder:'输入英文单词',readonly:s.checked,autocapitalize:'off',autocomplete:'off',spellcheck:false,
-  class:['spelling-field',s.checked?(correct?'is-right':'is-wrong'):''],'aria-label':'拼写答案',onKeydown:e=>{if(e.key==='Enter'&&!s.checked)submit();}
+  class:['spelling-field',s.checked?(correct?'is-right':'is-wrong'):s.nearMiss?'is-near':''],'aria-label':'拼写答案',onKeydown:e=>{if(e.key==='Enter'&&!s.checked)submit();}
  }):h('div',{class:'w2-answers',role:'group','aria-label':'答案选项'},choices.map(choice=>{
   const selected=s.answer===choice.value,right=s.checked&&!skipped&&choice.value===q.answer,wrong=s.checked&&!skipped&&selected&&!correct;
   return button(h('span',{class:'answer-content'},[h('span',{class:'w2-answer-word'},choice.label),(selected||right)?h('span',{class:'answer-indicator'},icon(wrong?'close':'check',16)):null]),()=>{if(!s.checked){s.answer=choice.value;s.run.input=choice.value;persistLocal();}},
@@ -47,10 +47,10 @@ function exercise(){
   h('div',{class:'practice-top-progress'},[h('span',{class:'practice-count'},'本课 '+progress.resolved+' / '+progress.total),h('div',{class:'practice-progress',role:'progressbar','aria-label':'本课进度','aria-valuemin':0,'aria-valuemax':100,'aria-valuenow':Math.round(progress.percent)},[h('span',{style:{width:progress.percent+'%'}})])])
  ]),h('section',{class:'practice-content',key:s.run.index},[
   h('div',{class:'practice-prompt-zone',tabindex:-1,'aria-label':'第 '+(s.run.index+1)+' 题，'+instruction},[progress.retrying?h('span',{class:'practice-retry'},[icon('review',14),'再练一次']):null,prompt]),
-  h('div',{class:'practice-answer-zone'},[q.skill==='spelling'?h('label',{for:'spelling-answer',class:'practice-instruction'},instruction):h('p',{class:'practice-instruction'},instruction),answer])
+  h('div',{class:'practice-answer-zone'},[q.skill==='spelling'?h('label',{for:'spelling-answer',class:'practice-instruction'},instruction):h('p',{class:'practice-instruction'},instruction),answer,s.nearMiss&&!s.checked?h('p',{class:'near-miss-note',role:'status','aria-live':'polite'},'很接近了，检查一下拼写再试一次。'):null])
  ]),h('footer',{class:['practice-footer',s.checked?'has-feedback':'']},[
   s.checked?h('div',{class:['practice-feedback',skipped?'is-skipped':correct?'is-success':'is-error'],role:'status','aria-live':'polite'},[
-   h('div',{class:'feedback-heading'},[icon(skipped?'review':correct?'check':'close',17),h('strong',skipped?'听力留待下次':correct?'答对了':'稍后再练一次'),!skipped?textButton('解析',()=>openPopup('explanation')):null,button(icon('flag',17),()=>{s.feedbackText='';s.feedbackMessage='';openPopup('feedback');},{class:'feedback-flag app-button','aria-label':'反馈题目问题'})]),
+   h('div',{class:'feedback-heading'},[icon(skipped?'review':correct?'check':'close',17),h('strong',skipped?'听力留待下次':correct?'答对了':record?.nearMiss&&grade(q,record.answer)?'改对了，稍后再练一次':'稍后再练一次'),!skipped?textButton('解析',()=>openPopup('explanation')):null,button(icon('flag',17),()=>{s.feedbackText='';s.feedbackMessage='';openPopup('feedback');},{class:'feedback-flag app-button','aria-label':'反馈题目问题'})]),
    !correct&&!skipped?h('p',{class:'feedback-answer'},[h('span','正确答案：'),h('strong',q.skill==='meaning'?q.meaning:q.word+' · '+q.meaning)]):correct&&record?.hinted?h('p',{class:'feedback-answer'},'稍后独立再练一次'):null
   ]):h('div',{class:'practice-tools'},[
    button([icon('hint',17),'提示'],openHint,{class:'practice-tool app-button','aria-label':'查看提示'}),

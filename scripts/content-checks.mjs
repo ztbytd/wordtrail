@@ -25,11 +25,11 @@ export function checkContent(c,{basicWords=null}={}){
  const words=Object.values(c.words),byText=new Map();
  for(const w of words){const k=w.word.toLowerCase();(byText.get(k)||byText.set(k,[]).get(k)).push(w);}
  let allowed=null;
- if(basicWords){allowed=new Set([...basicWords].map(t=>t.toLowerCase()));for(const w of words){for(const t of inflections(w.word,w.forms))allowed.add(t);for(const d of w.distractors)allowed.add(d.toLowerCase());}}
+ if(basicWords){allowed=new Set([...basicWords].map(t=>t.toLowerCase()));for(const w of words){for(const t of inflections(w.word,[...(w.forms||[]),...(w.variants||[])]))allowed.add(t);for(const d of w.distractors)allowed.add(d.toLowerCase());}}
  else notes.push('未提供基础词表 content/basic-words.txt，已跳过超纲词检查。');
  const seen=new Map();
  for(const w of words){
-  const own=inflections(w.word,w.forms);
+  const own=inflections(w.word,[...(w.forms||[]),...(w.variants||[])]);
   for(const [i,ctx] of w.contexts.entries()){
    const where='语境'+(i+1)+'：',cloze=ctx.cloze,tr=ctx.translation;
    const leaked=[...new Set(tokens(cloze.replace(BLANK,' ')).filter(t=>own.has(t)))];

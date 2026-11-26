@@ -14,6 +14,6 @@ const lessons=computed(()=>lessonsFor(book.value));
 const activeLesson=computed(()=>nextLesson(C,state.value,book.value.id));
 const currentQ=computed(()=>s.run?s.run.queue[s.run.index]:null);
 const progressCount=computed(()=>lessons.value.filter(l=>state.value.completed[l.id]).length);
-Object.assign(s,{draftRecords:[],draftAck:{},protectedKeys:[],localReadIssue:false,storageUnavailable:false,reviewQuery:'',reviewFilter:'all',authMode:'login',authEmail:'',authPassword:'',authConfirm:'',authBusy:false,authError:'',accountError:''});
+Object.assign(s,{draftRecords:[],draftAck:{},protectedKeys:[],localReadIssue:false,storageUnavailable:false,reviewQuery:'',reviewFilter:'all',nearMiss:'',authMode:'login',authEmail:'',authPassword:'',authConfirm:'',authBusy:false,authError:'',accountError:''});
 return {s,state,book,lessons,activeLesson,currentQ,progressCount,snapshots};
 }
