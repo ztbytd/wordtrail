@@ -1,0 +1,761 @@
+[
+  {
+    "id": "recall",
+    "word": "recall",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "recalls",
+      "recalled",
+      "recalling"
+    ],
+    "senses": [
+      {
+        "id": "recall",
+        "pos": "v.",
+        "meaning": "回想起；召回",
+        "contexts": [
+          {
+            "cloze": "I cannot ____ the name of that hotel.",
+            "translation": "我想不起那家酒店的名字了。",
+            "level": 1
+          },
+          {
+            "cloze": "Do you ____ where you put the keys?",
+            "translation": "你记得你把钥匙放哪儿了吗？",
+            "level": 1
+          },
+          {
+            "cloze": "The company had to ____ thousands of faulty cars.",
+            "translation": "这家公司不得不召回数千辆有缺陷的汽车。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "cure",
+          "settle",
+          "contain",
+          "assist"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "candidate",
+    "word": "candidate",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "candidates"
+    ],
+    "senses": [
+      {
+        "id": "candidate",
+        "pos": "n.",
+        "meaning": "候选人；应试者",
+        "contexts": [
+          {
+            "cloze": "She is the best ____ for the job.",
+            "translation": "她是这份工作的最佳人选。",
+            "level": 1
+          },
+          {
+            "cloze": "Each ____ will give a short speech on Friday.",
+            "translation": "每位候选人都将在周五发表简短演讲。",
+            "level": 1
+          },
+          {
+            "cloze": "Every ____ must finish the exam in two hours.",
+            "translation": "每位考生必须在两小时内完成考试。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "input",
+          "reputation",
+          "existence",
+          "atmosphere"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "majority",
+    "word": "majority",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "majority",
+        "pos": "n.",
+        "meaning": "大多数；多数",
+        "contexts": [
+          {
+            "cloze": "The ____ of students walk to school.",
+            "translation": "大多数学生步行上学。",
+            "level": 1
+          },
+          {
+            "cloze": "The plan was supported by a large ____.",
+            "translation": "这个计划得到了绝大多数人的支持。",
+            "level": 1
+          },
+          {
+            "cloze": "She won the vote by a small ____.",
+            "translation": "她以微弱多数赢得了投票。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "angle",
+          "merchant",
+          "citizen",
+          "aircraft"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "debate",
+    "word": "debate",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "debates"
+    ],
+    "senses": [
+      {
+        "id": "debate",
+        "pos": "n.",
+        "meaning": "辩论；争论",
+        "contexts": [
+          {
+            "cloze": "Our class will hold a ____ on school uniforms.",
+            "translation": "我们班将就校服问题举行辩论。",
+            "level": 1
+          },
+          {
+            "cloze": "There is a lot of ____ about the new law.",
+            "translation": "关于新法律有很多争论。",
+            "level": 1
+          },
+          {
+            "cloze": "He won the ____ with his clear argument.",
+            "translation": "他凭借清晰的论证赢得了辩论。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "membership",
+          "entrance",
+          "luxury",
+          "chart"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "commitment",
+    "word": "commitment",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "commitments"
+    ],
+    "senses": [
+      {
+        "id": "commitment",
+        "pos": "n.",
+        "meaning": "承诺；投入",
+        "contexts": [
+          {
+            "cloze": "Thank you for your ____ to the team.",
+            "translation": "感谢你对团队的投入。",
+            "level": 1
+          },
+          {
+            "cloze": "He made a ____ to stop smoking.",
+            "translation": "他承诺要戒烟。",
+            "level": 1
+          },
+          {
+            "cloze": "Learning to play the piano takes time and ____.",
+            "translation": "学钢琴需要时间和投入。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "atmosphere",
+          "existence",
+          "citizen",
+          "aircraft"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "urban",
+    "word": "urban",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "urban",
+        "pos": "adj.",
+        "meaning": "城市的",
+        "contexts": [
+          {
+            "cloze": "More and more people live in ____ areas.",
+            "translation": "越来越多的人住在城市地区。",
+            "level": 1
+          },
+          {
+            "cloze": "Traffic is a big problem in ____ life.",
+            "translation": "交通是城市生活中的大问题。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ population has grown fast.",
+            "translation": "城市人口增长得很快。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "desperate",
+          "universal",
+          "exclusive",
+          "precious"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "define",
+    "word": "define",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "defines",
+      "defined",
+      "defining"
+    ],
+    "senses": [
+      {
+        "id": "define",
+        "pos": "v.",
+        "meaning": "给……下定义；明确",
+        "contexts": [
+          {
+            "cloze": "It is hard to ____ the word \"love\".",
+            "translation": "很难给“爱”这个词下定义。",
+            "level": 1
+          },
+          {
+            "cloze": "Dictionaries ____ words in simple language.",
+            "translation": "词典用简单的语言解释词义。",
+            "level": 1
+          },
+          {
+            "cloze": "You should ____ your goals before you start.",
+            "translation": "开始之前你应该明确自己的目标。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "assist",
+          "cure",
+          "contain",
+          "permit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "genius",
+    "word": "genius",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "geniuses"
+    ],
+    "senses": [
+      {
+        "id": "genius",
+        "pos": "n.",
+        "meaning": "天才；天赋",
+        "contexts": [
+          {
+            "cloze": "Einstein was a ____ in science.",
+            "translation": "爱因斯坦是科学天才。",
+            "level": 1
+          },
+          {
+            "cloze": "You do not have to be a ____ to learn English.",
+            "translation": "学英语不一定要是天才。",
+            "level": 1
+          },
+          {
+            "cloze": "She has a ____ for making people laugh.",
+            "translation": "她有逗人发笑的天赋。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "input",
+          "luxury",
+          "chart",
+          "merchant"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "curious",
+    "word": "curious",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "curious",
+        "pos": "adj.",
+        "meaning": "好奇的；奇怪的",
+        "contexts": [
+          {
+            "cloze": "Young children are ____ about everything around them.",
+            "translation": "小孩子对身边的一切都很好奇。",
+            "level": 1
+          },
+          {
+            "cloze": "I am ____ to know what happened next.",
+            "translation": "我很想知道接下来发生了什么。",
+            "level": 1
+          },
+          {
+            "cloze": "There was a ____ smell in the kitchen.",
+            "translation": "厨房里有一股奇怪的味道。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "universal",
+          "exclusive",
+          "precious",
+          "desperate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dramatic",
+    "word": "dramatic",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "dramatic",
+        "pos": "adj.",
+        "meaning": "巨大的；戏剧性的",
+        "contexts": [
+          {
+            "cloze": "There has been a ____ change in the city.",
+            "translation": "这座城市发生了巨大的变化。",
+            "level": 1
+          },
+          {
+            "cloze": "Prices saw a ____ rise last month.",
+            "translation": "上个月价格大幅上涨。",
+            "level": 1
+          },
+          {
+            "cloze": "The film has a very ____ ending.",
+            "translation": "这部电影的结局很有戏剧性。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "universal",
+          "superior",
+          "desperate",
+          "precious"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tradition",
+    "word": "tradition",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "traditions"
+    ],
+    "senses": [
+      {
+        "id": "tradition",
+        "pos": "n.",
+        "meaning": "传统；惯例",
+        "contexts": [
+          {
+            "cloze": "It is a ____ to eat dumplings at the Spring Festival.",
+            "translation": "春节吃饺子是一种传统。",
+            "level": 1
+          },
+          {
+            "cloze": "The school has a long ____ of music.",
+            "translation": "这所学校有着悠久的音乐传统。",
+            "level": 1
+          },
+          {
+            "cloze": "By ____, the youngest child opens the first gift.",
+            "translation": "按照惯例，最小的孩子先拆第一份礼物。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "entrance",
+          "angle",
+          "reputation",
+          "membership"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "accurate",
+    "word": "accurate",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "accurate",
+        "pos": "adj.",
+        "meaning": "准确的；精确的",
+        "contexts": [
+          {
+            "cloze": "Please give me an ____ count of the guests.",
+            "translation": "请给我一个准确的客人数目。",
+            "level": 1
+          },
+          {
+            "cloze": "The weather report was not very ____ today.",
+            "translation": "今天的天气预报不太准。",
+            "level": 1
+          },
+          {
+            "cloze": "My new watch keeps very ____ time.",
+            "translation": "我的新手表走时很准。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "exclusive",
+          "constant",
+          "superior",
+          "desperate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "context",
+    "word": "context",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "contexts"
+    ],
+    "senses": [
+      {
+        "id": "context",
+        "pos": "n.",
+        "meaning": "上下文；背景",
+        "contexts": [
+          {
+            "cloze": "You can guess the meaning from the ____.",
+            "translation": "你可以根据上下文猜出意思。",
+            "level": 1
+          },
+          {
+            "cloze": "It is important to read the sentence in ____.",
+            "translation": "结合上下文读句子很重要。",
+            "level": 1
+          },
+          {
+            "cloze": "We should study history in its social ____.",
+            "translation": "我们应该把历史放在社会背景中研究。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "entrance",
+          "luxury",
+          "chart",
+          "aircraft"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "broad",
+    "word": "broad",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "broad",
+        "pos": "adj.",
+        "meaning": "宽阔的；广泛的",
+        "contexts": [
+          {
+            "cloze": "The river is very ____ near the city.",
+            "translation": "这条河在城市附近很宽。",
+            "level": 1
+          },
+          {
+            "cloze": "He has ____ shoulders and strong arms.",
+            "translation": "他肩膀宽阔，手臂强壮。",
+            "level": 1
+          },
+          {
+            "cloze": "The course covers a ____ range of topics.",
+            "translation": "这门课涵盖的话题很广泛。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "musical",
+          "relevant",
+          "universal",
+          "ordinary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "origin",
+    "word": "origin",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "origins"
+    ],
+    "senses": [
+      {
+        "id": "origin",
+        "pos": "n.",
+        "meaning": "起源；来源",
+        "contexts": [
+          {
+            "cloze": "Nobody knows the ____ of this old story.",
+            "translation": "没有人知道这个古老故事的起源。",
+            "level": 1
+          },
+          {
+            "cloze": "What is the ____ of this festival?",
+            "translation": "这个节日的起源是什么？",
+            "level": 1
+          },
+          {
+            "cloze": "The river has its ____ in the mountains.",
+            "translation": "这条河发源于山里。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "reputation",
+          "merchant",
+          "existence",
+          "input"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "external",
+    "word": "external",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "external",
+        "pos": "adj.",
+        "meaning": "外部的；外面的",
+        "contexts": [
+          {
+            "cloze": "This cream is for ____ use only.",
+            "translation": "这种药膏仅供外用。",
+            "level": 1
+          },
+          {
+            "cloze": "Workers are painting the ____ part of the old school.",
+            "translation": "工人们正在粉刷旧校舍的外部。",
+            "level": 1
+          },
+          {
+            "cloze": "The company asked an ____ expert for advice.",
+            "translation": "公司请了一位外部专家来提建议。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "domestic",
+          "stable",
+          "initial",
+          "immediate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intelligent",
+    "word": "intelligent",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "intelligent",
+        "pos": "adj.",
+        "meaning": "聪明的；有智慧的",
+        "contexts": [
+          {
+            "cloze": "Dolphins are among the most ____ animals in the sea.",
+            "translation": "海豚是海里最聪明的动物之一。",
+            "level": 1
+          },
+          {
+            "cloze": "She is an ____ girl who learns fast.",
+            "translation": "她是个学得很快的聪明女孩。",
+            "level": 1
+          },
+          {
+            "cloze": "The robot can give ____ answers to simple questions.",
+            "translation": "这个机器人能对简单问题给出聪明的回答。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "innocent",
+          "entire",
+          "odd",
+          "sensitive"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "struggle",
+    "word": "struggle",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "struggles",
+      "struggled",
+      "struggling"
+    ],
+    "senses": [
+      {
+        "id": "struggle",
+        "pos": "v.",
+        "meaning": "努力；挣扎",
+        "contexts": [
+          {
+            "cloze": "Many students ____ with math at first.",
+            "translation": "许多学生起初学数学都很吃力。",
+            "level": 1
+          },
+          {
+            "cloze": "The family had to ____ to pay the rent.",
+            "translation": "这家人不得不努力挣钱付房租。",
+            "level": 1
+          },
+          {
+            "cloze": "The fish began to ____ in the net.",
+            "translation": "鱼开始在网里挣扎。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "settle",
+          "assist",
+          "cure",
+          "contain"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "technique",
+    "word": "technique",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "techniques"
+    ],
+    "senses": [
+      {
+        "id": "technique",
+        "pos": "n.",
+        "meaning": "技巧；技术",
+        "contexts": [
+          {
+            "cloze": "She is learning a new painting ____.",
+            "translation": "她正在学习一种新的绘画技巧。",
+            "level": 1
+          },
+          {
+            "cloze": "Good ____ is important in swimming.",
+            "translation": "游泳中好的技术很重要。",
+            "level": 1
+          },
+          {
+            "cloze": "The doctor used a new ____ in the operation.",
+            "translation": "医生在手术中采用了一种新技术。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "citizen",
+          "membership",
+          "atmosphere",
+          "angle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "decent",
+    "word": "decent",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "decent",
+        "pos": "adj.",
+        "meaning": "像样的；体面的",
+        "contexts": [
+          {
+            "cloze": "He found a ____ job with good pay.",
+            "translation": "他找到了一份报酬不错的像样工作。",
+            "level": 1
+          },
+          {
+            "cloze": "We need a ____ meal after the long trip.",
+            "translation": "长途旅行后我们需要好好吃一顿。",
+            "level": 1
+          },
+          {
+            "cloze": "Everyone deserves a ____ place to live.",
+            "translation": "每个人都应该有一个像样的住处。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "anonymous",
+          "precious",
+          "historical",
+          "legal"
+        ]
+      }
+    ]
+  }
+]
