@@ -1,0 +1,770 @@
+[
+  {
+    "id": "apply",
+    "word": "apply",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "applies",
+      "applied",
+      "applying"
+    ],
+    "senses": [
+      {
+        "id": "apply",
+        "pos": "v.",
+        "meaning": "申请；应用",
+        "contexts": [
+          {
+            "cloze": "She wants to ____ for a job at the bank.",
+            "translation": "她想申请银行的一份工作。",
+            "level": 1
+          },
+          {
+            "cloze": "You can ____ what you learn in class to real life.",
+            "translation": "你可以把课堂上学到的东西应用到现实生活中。",
+            "level": 1
+          },
+          {
+            "cloze": "Many students ____ to several colleges at the same time.",
+            "translation": "许多学生同时申请好几所大学。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "borrow",
+          "omit",
+          "grab",
+          "admit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "switch",
+    "word": "switch",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "switches",
+      "switched",
+      "switching"
+    ],
+    "senses": [
+      {
+        "id": "switch",
+        "pos": "v.",
+        "meaning": "转换；切换",
+        "contexts": [
+          {
+            "cloze": "Please ____ off the lights when you leave.",
+            "translation": "离开时请关灯。",
+            "level": 1
+          },
+          {
+            "cloze": "He decided to ____ to a cheaper phone plan.",
+            "translation": "他决定换一个更便宜的手机套餐。",
+            "level": 1
+          },
+          {
+            "cloze": "Can we ____ seats so I can sit by the window?",
+            "translation": "我们能换个座位让我坐在窗边吗？",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "borrow",
+          "omit",
+          "grab",
+          "admit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "transfer",
+    "word": "transfer",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "transfers",
+      "transferred",
+      "transferring"
+    ],
+    "senses": [
+      {
+        "id": "transfer",
+        "pos": "v.",
+        "meaning": "转移；调动",
+        "contexts": [
+          {
+            "cloze": "The bank will ____ the money to your account today.",
+            "translation": "银行今天会把钱转到你的账户上。",
+            "level": 1
+          },
+          {
+            "cloze": "She asked to ____ to another school near her home.",
+            "translation": "她申请转到家附近的另一所学校。",
+            "level": 1
+          },
+          {
+            "cloze": "You can ____ the photos from your phone to the computer.",
+            "translation": "你可以把照片从手机传到电脑上。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "borrow",
+          "omit",
+          "grab",
+          "admit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "journal",
+    "word": "journal",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "journals"
+    ],
+    "senses": [
+      {
+        "id": "journal",
+        "pos": "n.",
+        "meaning": "期刊；日志",
+        "contexts": [
+          {
+            "cloze": "He keeps a ____ of everything he does each day.",
+            "translation": "他把每天做的事情都记在日志里。",
+            "level": 1
+          },
+          {
+            "cloze": "Her paper was published in a science ____.",
+            "translation": "她的论文发表在一份科学期刊上。",
+            "level": 1
+          },
+          {
+            "cloze": "Doctors read this famous medical ____ every month.",
+            "translation": "医生们每个月都读这份著名的医学期刊。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "leather"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "option",
+    "word": "option",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "options"
+    ],
+    "senses": [
+      {
+        "id": "option",
+        "pos": "n.",
+        "meaning": "选择；选项",
+        "contexts": [
+          {
+            "cloze": "We have no ____ but to wait for the next bus.",
+            "translation": "我们别无选择，只能等下一班公交车。",
+            "level": 1
+          },
+          {
+            "cloze": "Taking the train is the cheapest ____ for us.",
+            "translation": "坐火车对我们来说是最便宜的选择。",
+            "level": 1
+          },
+          {
+            "cloze": "A salad is a healthy ____ for lunch.",
+            "translation": "沙拉是午餐的一个健康选择。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "tank"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "additional",
+    "word": "additional",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "additional",
+        "pos": "adj.",
+        "meaning": "额外的；附加的",
+        "contexts": [
+          {
+            "cloze": "There is an ____ charge for a bigger room.",
+            "translation": "大一点的房间要额外收费。",
+            "level": 1
+          },
+          {
+            "cloze": "We need ____ help to finish the work on time.",
+            "translation": "我们需要额外的帮助才能按时完成工作。",
+            "level": 1
+          },
+          {
+            "cloze": "The teacher gave us ____ time to finish the test.",
+            "translation": "老师给了我们额外的时间完成测试。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "loose",
+          "romantic",
+          "guilty",
+          "musical"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "technical",
+    "word": "technical",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "technical",
+        "pos": "adj.",
+        "meaning": "技术的；技能的",
+        "contexts": [
+          {
+            "cloze": "The flight was late because of a ____ problem.",
+            "translation": "航班因技术问题而延误。",
+            "level": 1
+          },
+          {
+            "cloze": "This job needs strong ____ skills.",
+            "translation": "这份工作需要很强的技术能力。",
+            "level": 1
+          },
+          {
+            "cloze": "He went to a ____ school to learn how to fix cars.",
+            "translation": "他去了一所技术学校学习修车。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "loose",
+          "romantic",
+          "guilty",
+          "innocent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "youth",
+    "word": "youth",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "youth",
+        "pos": "n.",
+        "meaning": "青年时期；青年",
+        "contexts": [
+          {
+            "cloze": "In his ____, he played football every day.",
+            "translation": "他年轻时每天都踢足球。",
+            "level": 1
+          },
+          {
+            "cloze": "The town built a new ____ center last year.",
+            "translation": "镇上去年新建了一个青少年活动中心。",
+            "level": 1
+          },
+          {
+            "cloze": "Many of our ____ leave the village to work in cities.",
+            "translation": "我们村的许多年轻人离开村子去城里工作。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "mood"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sample",
+    "word": "sample",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "samples"
+    ],
+    "senses": [
+      {
+        "id": "sample",
+        "pos": "n.",
+        "meaning": "样品；样本",
+        "contexts": [
+          {
+            "cloze": "The shop gave us a free ____ of the new tea.",
+            "translation": "商店给了我们一份新茶的免费样品。",
+            "level": 1
+          },
+          {
+            "cloze": "The nurse took a blood ____ from my arm.",
+            "translation": "护士从我胳膊上抽了一份血样。",
+            "level": 1
+          },
+          {
+            "cloze": "The study used a ____ of five hundred students.",
+            "translation": "这项研究以五百名学生为样本。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "leather"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nation",
+    "word": "nation",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "nations"
+    ],
+    "senses": [
+      {
+        "id": "nation",
+        "pos": "n.",
+        "meaning": "国家；民族",
+        "contexts": [
+          {
+            "cloze": "The whole ____ watched the final game on TV.",
+            "translation": "全国人民都在电视上观看了决赛。",
+            "level": 1
+          },
+          {
+            "cloze": "Leaders of every ____ met to talk about climate change.",
+            "translation": "各国领导人会面讨论气候变化问题。",
+            "level": 1
+          },
+          {
+            "cloze": "China is a ____ with a long history.",
+            "translation": "中国是一个历史悠久的国家。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "tank"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "category",
+    "word": "category",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "categories"
+    ],
+    "senses": [
+      {
+        "id": "category",
+        "pos": "n.",
+        "meaning": "类别；种类",
+        "contexts": [
+          {
+            "cloze": "Each book in the library belongs to one ____.",
+            "translation": "图书馆里的每本书都属于一个类别。",
+            "level": 1
+          },
+          {
+            "cloze": "She won first prize in the under-twenty ____.",
+            "translation": "她在二十岁以下组中获得一等奖。",
+            "level": 1
+          },
+          {
+            "cloze": "Which ____ does this question belong to?",
+            "translation": "这个问题属于哪一类？",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "mood"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "former",
+    "word": "former",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "former",
+        "pos": "adj.",
+        "meaning": "以前的；前任的",
+        "contexts": [
+          {
+            "cloze": "He is a ____ student of our school.",
+            "translation": "他是我们学校以前的学生。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ president gave a talk at the university.",
+            "translation": "前任总统在这所大学作了一场讲座。",
+            "level": 1
+          },
+          {
+            "cloze": "The old factory is now a museum, but its ____ workers still visit.",
+            "translation": "那座旧工厂现在成了博物馆，但以前的工人们仍会来参观。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "loose",
+          "romantic",
+          "guilty",
+          "rough"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "entry",
+    "word": "entry",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "entries"
+    ],
+    "senses": [
+      {
+        "id": "entry",
+        "pos": "n.",
+        "meaning": "进入；入口；参赛作品",
+        "contexts": [
+          {
+            "cloze": "The sign on the door says \"No ____\".",
+            "translation": "门上的牌子写着\"禁止入内\"。",
+            "level": 1
+          },
+          {
+            "cloze": "____ to the museum is free on Sundays.",
+            "translation": "星期天博物馆免费入场。",
+            "level": 1
+          },
+          {
+            "cloze": "Her ____ won first prize in the photo contest.",
+            "translation": "她的参赛作品在摄影比赛中获得一等奖。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "leather"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "damage",
+    "word": "damage",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "damage",
+        "pos": "n.",
+        "meaning": "损坏；损害",
+        "contexts": [
+          {
+            "cloze": "The storm caused serious ____ to the houses.",
+            "translation": "暴风雨对房屋造成了严重的损坏。",
+            "level": 1
+          },
+          {
+            "cloze": "Smoking can do great ____ to your lungs.",
+            "translation": "吸烟会对你的肺造成很大伤害。",
+            "level": 1
+          },
+          {
+            "cloze": "The insurance will pay for the ____ to your car.",
+            "translation": "保险会赔偿你车子的损坏。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "tank"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic",
+    "word": "classic",
+    "status": "published",
+    "version": 1,
+    "senses": [
+      {
+        "id": "classic",
+        "pos": "adj.",
+        "meaning": "经典的；典型的",
+        "contexts": [
+          {
+            "cloze": "Casablanca is a ____ film that everyone should see.",
+            "translation": "《卡萨布兰卡》是一部人人都该看的经典电影。",
+            "level": 1
+          },
+          {
+            "cloze": "That is a ____ example of bad planning.",
+            "translation": "那是计划不周的一个典型例子。",
+            "level": 1
+          },
+          {
+            "cloze": "She always wears a ____ black dress to parties.",
+            "translation": "她参加聚会时总是穿一条经典的黑色连衣裙。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "loose",
+          "romantic",
+          "guilty",
+          "innocent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "debt",
+    "word": "debt",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "debts"
+    ],
+    "senses": [
+      {
+        "id": "debt",
+        "pos": "n.",
+        "meaning": "债务；欠款",
+        "contexts": [
+          {
+            "cloze": "He worked hard to pay off his ____.",
+            "translation": "他努力工作以还清债务。",
+            "level": 1
+          },
+          {
+            "cloze": "The company is deep in ____ this year.",
+            "translation": "这家公司今年负债累累。",
+            "level": 1
+          },
+          {
+            "cloze": "I am in ____ to my friend for his kind help.",
+            "translation": "我很感激朋友的热心帮助。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "leather"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "device",
+    "word": "device",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "devices"
+    ],
+    "senses": [
+      {
+        "id": "device",
+        "pos": "n.",
+        "meaning": "装置；设备",
+        "contexts": [
+          {
+            "cloze": "This small ____ can measure your heart rate.",
+            "translation": "这个小装置可以测量你的心率。",
+            "level": 1
+          },
+          {
+            "cloze": "Please turn off every electronic ____ before the flight.",
+            "translation": "起飞前请关闭所有电子设备。",
+            "level": 1
+          },
+          {
+            "cloze": "A phone is the ____ most people use every day.",
+            "translation": "手机是大多数人每天都用的设备。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "mood"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "error",
+    "word": "error",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "errors"
+    ],
+    "senses": [
+      {
+        "id": "error",
+        "pos": "n.",
+        "meaning": "错误；差错",
+        "contexts": [
+          {
+            "cloze": "There is a spelling ____ in your essay.",
+            "translation": "你的文章里有一个拼写错误。",
+            "level": 1
+          },
+          {
+            "cloze": "The accident was caused by human ____.",
+            "translation": "这起事故是人为失误造成的。",
+            "level": 1
+          },
+          {
+            "cloze": "The computer showed an ____ message and closed the program.",
+            "translation": "电脑显示了一条错误信息并关闭了程序。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "tank"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "signal",
+    "word": "signal",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "signals"
+    ],
+    "senses": [
+      {
+        "id": "signal",
+        "pos": "n.",
+        "meaning": "信号；标志",
+        "contexts": [
+          {
+            "cloze": "My phone has no ____ in the mountains.",
+            "translation": "我的手机在山里没有信号。",
+            "level": 1
+          },
+          {
+            "cloze": "The driver waited for the traffic ____ to turn green.",
+            "translation": "司机等着交通信号灯变绿。",
+            "level": 1
+          },
+          {
+            "cloze": "A raised hand is a ____ that you want to speak.",
+            "translation": "举手是你想发言的信号。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "leather"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zone",
+    "word": "zone",
+    "status": "published",
+    "version": 1,
+    "forms": [
+      "zones"
+    ],
+    "senses": [
+      {
+        "id": "zone",
+        "pos": "n.",
+        "meaning": "地区；区域",
+        "contexts": [
+          {
+            "cloze": "You cannot park your car in this ____.",
+            "translation": "你不能把车停在这个区域。",
+            "level": 1
+          },
+          {
+            "cloze": "Beijing and Shanghai are in the same time ____.",
+            "translation": "北京和上海在同一个时区。",
+            "level": 1
+          },
+          {
+            "cloze": "The area near the school is a quiet ____ for traffic.",
+            "translation": "学校附近是交通安静区。",
+            "level": 2
+          }
+        ],
+        "distractors": [
+          "dust",
+          "crystal",
+          "bone",
+          "mood"
+        ]
+      }
+    ]
+  }
+]
