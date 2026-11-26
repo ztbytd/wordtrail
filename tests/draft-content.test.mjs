@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {parseWordList,parseModelJSON,normalizeDraft,checkDraft,draftEntries,createRequest,main,SYSTEM_PROMPT} from '../scripts/draft-content.mjs';
+import {parseWordList,parseModelJSON,normalizeDraft,checkDraft,collectKnown,draftEntries,createRequest,parseArgs,readTemperature,main,SYSTEM_PROMPT} from '../scripts/draft-content.mjs';
 import {catalog} from '../scripts/validate-content.mjs';
 
 const c=catalog();
@@ -109,4 +109,87 @@ test('with a mocked endpoint the script writes checked drafts and refuses to ove
  assert.equal(await main([list,'--out',out],env,{fetch,print:()=>{}}),1);
  assert.equal(await main([list,'--out',out,'--force'],env,{fetch,print:()=>{}}),0);
  assert.equal(await main([],env,{print:()=>{}}),1);
+});
+
+const modify=()=>good('modify',{senses:[{...good().senses[0],meaning:'修改',contexts:[
+ {cloze:'Please ____ the plan before the meeting.',translation:'请在会议前修改计划。'},
+ {cloze:'We may ____ the design after the test.',translation:'测试后我们可能会修改设计。'}]}]});
+
+test('fields outside the entry format are dropped',()=>{
+ const raw=good();raw.notes='x';raw.senses[0].source='dict';raw.senses[0].contexts[0].hint='y';
+ const e=normalizeDraft(raw,'adjust');
+ assert.deepEqual(Object.keys(e),['id','word','status','version','forms','senses']);
+ assert.equal('source' in e.senses[0],false);
+ assert.deepEqual(Object.keys(e.senses[0].contexts[0]),['cloze','translation','level']);
+});
+
+test('the out-of-scope check runs when a basic word list is given',()=>{
+ const e=normalizeDraft(good(),'adjust');
+ assert.deepEqual(checkDraft(e,c).warnings.filter(w=>/基础词表/.test(w)),[]);
+ assert.ok(checkDraft(e,{...c,basicWords:['you']}).warnings.some(w=>/基础词表/.test(w)));
+});
+
+test('unpublished entries, other draft files and aliases all count as taken',()=>{
+ const reviewed={...normalizeDraft(modify(),'modify'),status:'reviewed'};
+ const k=collectKnown({words:c.words,aliases:{'old-id':'attend'}},[[reviewed],[{id:'broken'}]]);
+ assert.ok(k.words.modify);assert.equal(k.words.attend,c.words.attend);
+ assert.deepEqual([...k.reserved].sort(),['broken','modify','old-id']);
+ const reuse=good('adjust',{senses:[{...good().senses[0],contexts:[modify().senses[0].contexts[0],...good().senses[0].contexts.slice(1)]}]});
+ assert.match(checkDraft(normalizeDraft(reuse,'adjust'),{words:k.words,books:c.books}).errors.join('\n'),/相同/);
+});
+
+test('reserved IDs are skipped and every accepted draft is handed over at once',async()=>{
+ const {request}=scripted([good(),modify()]);const saved=[];
+ const r=await draftEntries([{word:'old-id'},{word:'adjust'},{word:'modify'}],{request,words:c.words,books:c.books,reserved:['old-id'],onAccept:list=>{saved.push(list.map(e=>e.id));}});
+ assert.deepEqual(r.skipped,['old-id']);assert.deepEqual(saved,[['adjust'],['adjust','modify']]);
+});
+
+test('an endpoint failure does not use the content retry and a fatal one stops the run',async()=>{
+ const {request,calls}=scripted([new Error('模型接口超时（60 秒）'),Object.assign(new Error('模型接口返回 401：bad key'),{fatal:true})]);
+ const r=await draftEntries([{word:'adjust'},{word:'modify'},{word:'mitigate'}],{request,words:c.words,books:c.books});
+ assert.equal(calls.length,2);
+ assert.deepEqual(r.failed.map(f=>f.word),['adjust','modify']);assert.deepEqual(r.pending,['mitigate']);assert.match(r.aborted,/401/);
+});
+
+test('rate limits, server errors and timeouts are resent with backoff; configuration errors are not',async()=>{
+ const waits=[],sleep=async ms=>{waits.push(ms);};
+ const ok={ok:true,json:async()=>({choices:[{message:{content:'done'}}]})};
+ const timeout=()=>Object.assign(new Error('The operation was aborted due to timeout'),{name:'TimeoutError'});
+ const seq=(...rs)=>{const bodies=[];return {bodies,fetch:async(u,init)=>{bodies.push(JSON.parse(init.body));const r=rs.shift();if(r instanceof Error)throw r;return r;}};};
+ let s=seq({ok:false,status:429,headers:{get:k=>k==='retry-after'?'3':null},text:async()=>'slow down'},{ok:false,status:503,text:async()=>''},ok);
+ assert.equal(await createRequest({key:'k',model:'m',fetch:s.fetch,sleep})([]),'done');
+ assert.deepEqual(waits,[3000,4000]);assert.equal(s.bodies.length,3);assert.equal('temperature' in s.bodies[0],false);
+ s=seq(timeout(),timeout(),timeout());
+ await assert.rejects(createRequest({key:'k',model:'m',fetch:s.fetch,sleep,timeoutMs:30000})([]),e=>/超时（30 秒）/.test(e.message)&&!e.fatal);
+ assert.equal(s.bodies.length,3);
+ s=seq({ok:false,status:401,text:async()=>'bad key'});
+ await assert.rejects(createRequest({key:'k',model:'m',fetch:s.fetch,sleep})([]),e=>e.fatal===true);
+ assert.equal(s.bodies.length,1);
+ s=seq(ok);await createRequest({key:'k',model:'m',temperature:0.3,fetch:s.fetch,sleep})([]);
+ assert.equal(s.bodies[0].temperature,0.3);
+});
+
+test('unknown options, a missing --out value and a bad temperature are refused',async()=>{
+ assert.deepEqual(parseArgs(['a.txt','--force']),{list:'a.txt',out:null,force:true});
+ for(const argv of [['a.txt','--froce'],['a.txt','b.txt'],['a.txt','--out'],['a.txt','--out','--force'],[]])assert.equal(parseArgs(argv),null);
+ assert.equal(readTemperature(undefined),undefined);assert.equal(readTemperature('0'),0);assert.throws(()=>readTemperature('hot'),/0 到 2/);
+ const lines=[];
+ assert.equal(await main(['a.txt'],{WORDTRAIL_AI_KEY:'k',WORDTRAIL_AI_MODEL:'m',WORDTRAIL_AI_TEMPERATURE:'3'},{print:l=>lines.push(l)}),1);
+ assert.match(lines[0],/refused/);
+});
+
+test('drafts are saved after every accepted word and other draft files block repeats',async()=>{
+ const dir=tmp(),drafts=path.join(dir,'drafts'),list=path.join(dir,'cet4-more.txt');
+ fs.mkdirSync(drafts);fs.writeFileSync(path.join(drafts,'earlier.json'),JSON.stringify([normalizeDraft(modify(),'modify')]));
+ fs.writeFileSync(list,'modify\nadjust\nmitigate\nscrutinize\n');
+ const replies=[{ok:true,json:async()=>({choices:[{message:{content:JSON.stringify(good())}}]})},{ok:false,status:401,text:async()=>'bad key'}];
+ let calls=0;const fetch=async()=>{calls++;return replies.shift();};
+ const lines=[];
+ const code=await main([list],{WORDTRAIL_AI_KEY:'k',WORDTRAIL_AI_MODEL:'m'},{fetch,print:l=>lines.push(l),draftsDir:drafts,sleep:async()=>{}});
+ assert.equal(code,1);assert.equal(calls,2);
+ assert.deepEqual(JSON.parse(fs.readFileSync(path.join(drafts,'cet4-more.json'),'utf8')).map(e=>e.id),['adjust']);
+ assert.equal(fs.existsSync(path.join(drafts,'cet4-more.json.tmp')),false);
+ const s=JSON.parse(lines.at(-1));
+ assert.deepEqual([s.draft,s.skipped,s.failed.map(f=>f.word),s.pending],['written',['modify'],['mitigate'],['scrutinize']]);
+ assert.match(s.aborted,/401/);
 });
