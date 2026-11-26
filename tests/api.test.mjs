@@ -74,7 +74,11 @@ test('provided sync collections must be arrays, while omitted events allow snaps
 });
 test('state pagination returns every event beyond one thousand, including timestamp ties',async()=>{
  const e=env(),insert=e.db.prepare('INSERT INTO learning_events (user_id,event_id,event_json,occurred_at,created_at) VALUES (?,?,?,?,?)');e.db.exec('BEGIN');for(let index=0;index<2205;index++){const event=settings('page_'+String(index).padStart(4,'0'));event.at=NOW-10000+Math.floor(index/1100);insert.run('alice',event.id,JSON.stringify(event),event.at,NOW);}e.db.exec('COMMIT');await api(req('/api/sync',{drafts:[draft()]}),e,c);
- let cursor=null;const ids=[],sizes=[];do{const page=await(await api(req('/api/state'+(cursor?'?cursor='+encodeURIComponent(cursor):'')),e,c)).json();assert.equal(page.userId,'alice');assert.equal(page.drafts.length,1);sizes.push(page.events.length);ids.push(...page.events.map(event=>event.id));cursor=page.nextCursor;}while(cursor);
+ // T13: a cold start returns the account snapshot (plus later events) in one response.
+ const expected=Array.from({length:2205},(_,index)=>'page_'+String(index).padStart(4,'0'));
+ const cold=await(await api(req('/api/state'),e,c)).json();assert.equal(cold.nextCursor,null);assert.equal(cold.drafts.length,1);assert.deepEqual(cold.events.map(event=>event.id),expected);
+ // An explicit cursor bypasses the snapshot and still pages through every event, including timestamp ties.
+ let cursor=btoa(JSON.stringify({v:1,at:946684800000,id:'a'})).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');const ids=[],sizes=[];do{const page=await(await api(req('/api/state'+(cursor?'?cursor='+encodeURIComponent(cursor):'')),e,c)).json();assert.equal(page.userId,'alice');assert.equal(page.drafts.length,1);sizes.push(page.events.length);ids.push(...page.events.map(event=>event.id));cursor=page.nextCursor;}while(cursor);
  assert.deepEqual(sizes,[1000,1000,205]);assert.equal(ids.length,2205);assert.equal(new Set(ids).size,2205);assert.equal(ids[0],'page_0000');assert.equal(ids.at(-1),'page_2204');e.db.close();
 });
 test('malformed pagination cursors return a clear client error',async()=>{

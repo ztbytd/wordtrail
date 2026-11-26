@@ -24,7 +24,7 @@ test('native HTTP authentication and shared API on PostgreSQL',{skip:!databaseUR
  });
  await admin.query('CREATE SCHEMA "'+schema+'"');
  pool=new Pool({connectionString:databaseURL,options:'-c search_path='+schema,max:5});
- const first=await migrate(pool);assert.equal(first.length,1);assert.deepEqual(await migrate(pool),[]);
+ const first=await migrate(pool);assert.deepEqual(first,['0001_initial.sql','0002_learning_snapshots.sql']);assert.deepEqual(await migrate(pool),[]);
  const config=nativeConfig({APP_ORIGIN:appOrigin,APP_BASE_PATH:'/wordtrail'});
  server=createNativeServer(createNativeApp({pool,catalog:c,config,assets:{'/':{type:'text/html',body:'<main>wordtrail</main>'}}}),config);
  await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve);});
@@ -89,9 +89,15 @@ test('native HTTP authentication and shared API on PostgreSQL',{skip:!databaseUR
  await t.test('PostgreSQL bigint timestamps retain lossless event pagination',async()=>{
   const at=Date.now()-20000,rows=Array.from({length:1050},(_,index)=>({...settings('page_'+String(index).padStart(4,'0')),at}));
   for(let index=0;index<rows.length;index+=200)assert.equal((await request('/api/sync',{cookie:aliceCookie,userId:aliceId,body:{events:rows.slice(index,index+200)}})).status,200);
-  const first=await(await request('/api/state',{cookie:aliceCookie,userId:aliceId})).json();assert.equal(first.events.length,1000);assert.equal(typeof first.nextCursor,'string');
+  // T13: a cold start returns the account snapshot plus later events in one response.
+  const cold=await(await request('/api/state',{cookie:aliceCookie,userId:aliceId})).json();assert.equal(cold.nextCursor,null);
+  assert.equal(new Set(cold.events.map(event=>event.id)).size,1051);assert.equal(cold.events.length,1051);
+  // An explicit cursor bypasses the snapshot and pages through bigint timestamps without loss.
+  const start=btoa(JSON.stringify({v:1,at:946684800000,id:'a'})).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');
+  const first=await(await request('/api/state?cursor='+encodeURIComponent(start),{cookie:aliceCookie,userId:aliceId})).json();assert.equal(first.events.length,1000);assert.equal(typeof first.nextCursor,'string');
   const last=await(await request('/api/state?cursor='+encodeURIComponent(first.nextCursor),{cookie:aliceCookie,userId:aliceId})).json();assert.equal(last.nextCursor,null);
   assert.equal(new Set([...first.events,...last.events].map(event=>event.id)).size,1051);
+  assert.equal((await pool.query('SELECT event_count FROM learning_snapshots')).rows.length,1);
  });
 
  await t.test('a second login resumes canonical questions, input and correction order without reviving a stopped run',async()=>{

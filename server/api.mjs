@@ -1,5 +1,6 @@
 import {sanitizeEvent} from '../shared/core.mjs';
 import {sanitizeDraftRecord,mergeDraftRecords,draftRecordKey} from '../shared/drafts.mjs';
+import {currentSnapshot,refreshSnapshot} from './snapshots.mjs';
 const json=(data,status=200)=>Response.json(data,{status,headers:{'cache-control':'no-store','x-content-type-options':'nosniff'}});
 const EVENT_PAGE_SIZE=1000;
 const ACCOUNT_PATHS=new Set(['/api/state','/api/sync','/api/feedback']);
@@ -27,11 +28,17 @@ export async function api(request,env,c){
  if(!env.DB)return json({error:'云端存储暂时不可用，本机记录已保留。'},503);
  if(request.method==='GET'&&url.pathname==='/api/state'){
   let cursor;try{const value=url.searchParams.get('cursor');if(value!==null)cursor=decodeCursor(value);}catch{return json({error:'分页标识无效',code:'BAD_CURSOR'},400);}
+  // T13: a first page starts from the account snapshot (when it has one) and
+  // continues with the events after its cursor, so a large account needs one
+  // or two requests. The response format is unchanged.
+  let base=null;if(!cursor)try{base=await currentSnapshot(env,userId);}catch{base=null;}
+  if(base)cursor=base.cursor;
   const statement=cursor?
    env.DB.prepare('SELECT event_json,occurred_at,event_id FROM learning_events WHERE user_id = ? AND (occurred_at > ? OR (occurred_at = ? AND event_id > ?)) ORDER BY occurred_at,event_id LIMIT 1001').bind(userId,cursor.at,cursor.at,cursor.id):
    env.DB.prepare('SELECT event_json,occurred_at,event_id FROM learning_events WHERE user_id = ? ORDER BY occurred_at,event_id LIMIT 1001').bind(userId);
   const rows=(await statement.all()).results,page=rows.slice(0,EVENT_PAGE_SIZE);
-  return json({userId,events:page.map(row=>JSON.parse(row.event_json)),nextCursor:rows.length>EVENT_PAGE_SIZE?encodeCursor(page.at(-1)):null,drafts:await storedDrafts(env,userId)});
+  const events=page.map(row=>JSON.parse(row.event_json));
+  return json({userId,events:base?base.events.concat(events):events,nextCursor:rows.length>EVENT_PAGE_SIZE?encodeCursor(page.at(-1)):null,drafts:await storedDrafts(env,userId)});
  }
  if(request.method!=='POST')return json({error:'接口不存在'},404);
  const origin=request.headers.get('origin');if(origin&&origin!==url.origin)return json({error:'请求来源无效'},403);
@@ -45,6 +52,8 @@ export async function api(request,env,c){
   const statements=events.map(event=>env.DB.prepare('INSERT OR IGNORE INTO learning_events (user_id,event_id,event_json,occurred_at,created_at) VALUES (?,?,?,?,?)').bind(userId,event.id,JSON.stringify(event),event.at,now));
   for(const record of drafts)statements.push(env.DB.prepare('INSERT INTO learning_drafts (user_id,book_id,run_id,started_at,changed_at,status,sort_key,draft_json) VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(user_id,book_id) DO UPDATE SET run_id = excluded.run_id, started_at = excluded.started_at, changed_at = excluded.changed_at, status = excluded.status, sort_key = excluded.sort_key, draft_json = excluded.draft_json WHERE excluded.sort_key > learning_drafts.sort_key').bind(userId,record.bookId,record.runId,record.startedAt,record.changedAt,record.status,draftRecordKey(record),JSON.stringify(record)));
   if(statements.length)await env.DB.batch(statements);
+  // The snapshot is a cache: a failure to refresh it never fails the sync.
+  if(events.length)try{await refreshSnapshot(env,userId);}catch{}
   return json({userId,accepted:events.map(event=>event.id),drafts:await storedDrafts(env,userId),syncedAt:now});
  }
  if(url.pathname==='/api/feedback'){
