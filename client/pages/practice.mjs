@@ -3,7 +3,7 @@ import {practiceProgress} from '../../shared/practice.mjs';
 import {meaningChoices} from '../../shared/presentation.mjs';
 import {lessonsFor,grade} from '../../shared/core.mjs';
 export function createPracticePages(ctx){
-const {C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton}=ctx;
+const {C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,openWord,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton}=ctx;
 function intro(){
  const ids=[...new Set(s.run.queue.map(q=>q.wordId))],lesson=lessons.value.find(l=>l.id===s.run.lessonId);
  return [dashboardHeader('本课词汇',exitRun,h('span',{class:'dashboard-meta'},ids.length+' 词')),
@@ -51,7 +51,7 @@ function exercise(){
  ]),h('footer',{class:['practice-footer',s.checked?'has-feedback':'']},[
   s.checked?h('div',{class:['practice-feedback',skipped?'is-skipped':correct?'is-success':'is-error'],role:'status','aria-live':'polite'},[
    h('div',{class:'feedback-heading'},[icon(skipped?'review':correct?'check':'close',17),h('strong',skipped?'听力留待下次':correct?'答对了':record?.nearMiss&&grade(q,record.answer)?'改对了，稍后再练一次':'稍后再练一次'),!skipped?textButton('解析',()=>openPopup('explanation')):null,button(icon('flag',17),()=>{s.feedbackText='';s.feedbackMessage='';openPopup('feedback');},{class:'feedback-flag app-button','aria-label':'反馈题目问题'})]),
-   !correct&&!skipped?h('p',{class:'feedback-answer'},[h('span','正确答案：'),h('strong',q.skill==='meaning'?q.meaning:q.word+' · '+q.meaning)]):correct&&record?.hinted?h('p',{class:'feedback-answer'},'稍后独立再练一次'):null
+   !correct&&!skipped?h('p',{class:'feedback-answer'},[h('span','正确答案：'),h('strong',q.skill==='meaning'?q.meaning:q.word+' · '+q.meaning),textButton('查看词条',()=>openWord(q.wordId))]):correct&&record?.hinted?h('p',{class:'feedback-answer'},'稍后独立再练一次'):null
   ]):h('div',{class:'practice-tools'},[
    button([icon('hint',17),'提示'],openHint,{class:'practice-tool app-button','aria-label':'查看提示'}),
    q.skill==='listening'?button('跳过听力',()=>submit(true),{class:'practice-tool app-button'}):null
@@ -74,7 +74,7 @@ function summary(){
   stats.skipped?h('p',{class:'result-listening-note'},stats.skipped+' 道听力留待下次练习'):null
  ]),!placement&&wordIds.length?h('section',{class:'result-words','aria-label':'本次单词'},[
   sectionTitle(run.kind==='lesson'?'本课单词':'本次单词',h('span',{class:'dashboard-meta'},missed.size?missed.size+' 个答错过':wordIds.length+' 词')),
-  h('div',{class:'preview-word-list'},wordIds.map(id=>{const word=C.words[id];return h('div',{class:'preview-word'},[h('div',[h('strong',[word.word,missed.has(id)?h('span',{class:'weak-word-label'},'答错过'):null]),h('p',word.meaning)]),button(icon('audio',20),()=>say(word.word),{'aria-label':'朗读'+word.word,class:'word-audio-button app-button'})]);}))
+  h('div',{class:'preview-word-list'},wordIds.map(id=>{const word=C.words[id];return h('div',{class:'preview-word'},[button(h('span',{class:'preview-word-copy'},[h('strong',[word.word,missed.has(id)?h('span',{class:'weak-word-label'},'答错过'):null]),h('span',{class:'preview-word-meaning'},word.meaning)]),()=>openWord(id),{class:'review-word-detail app-button','aria-label':'查看'+word.word}),button(icon('audio',20),()=>say(word.word),{'aria-label':'朗读'+word.word,class:'word-audio-button app-button'})]);}))
  ]):null,h('div',{class:'dashboard-bottom-action'},[primary(placement?'开始学习':challenge?'返回课程':'完成',()=>go(challenge?'courses':'home'))])];
 }
 return {intro,exercise,summary};

@@ -14,6 +14,7 @@ import {createCoursesPage} from './pages/courses.mjs';
 import {createPracticePages} from './pages/practice.mjs';
 import {createReviewPage} from './pages/review.mjs';
 import {createProfilePage} from './pages/profile.mjs';
+import {createWordPage} from './pages/word.mjs';
 import {createCatalogLoader,readRecords} from './catalog.mjs';
 const config=window.WORDTRAIL_CONFIG||{},basePath=normalizeBasePath(config.basePath),localAuth=config.authMode==='local';
 // The page embeds only the catalog index; word shards are loaded before the app
@@ -242,6 +243,7 @@ function startReview(){const allowed=new Set(s.reviewScope==='current'?book.valu
 function isBookmarked(wordId){return state.value.bookmarks.includes(wordId);}
 function toggleBookmark(wordId){const on=!isBookmarked(wordId);addEvent({type:'bookmark',wordId,on});flash(on?'已收藏':'已取消收藏');}
 function bookmarkButton(wordId,size){const on=isBookmarked(wordId);return button(icon(on?'starred':'star',size),()=>toggleBookmark(wordId),{class:['bookmark-button app-button',on?'is-marked':''],'aria-pressed':on,'aria-label':(on?'取消收藏 ':'收藏 ')+C.words[wordId].word});}
+function openWord(wordId){if(!C.words[wordId])return;s.wordId=wordId;openPopup('word');}
 function startFocus(ids){if(ids.length)createRun({kind:'review',wordIds:ids});}
 function say(text,rate=.85,questionAudio=false){speech.speak(text,{rate,questionAudio,context:{runId:s.run?.id,index:s.run?.index}});}
 function submit(skip=false){const q=currentQ.value;if(!q||s.checked)return;if(q.skill==='listening'&&!s.played&&!skip){flash('先播放音频，或暂时跳过听辨。');return;}if(!s.answer&&!skip)return;
@@ -260,11 +262,12 @@ function completeRun(){const run=closeRun('completed');if(!run)return;addEvent({
 function exitRun(){const saved=persistLocal();go('home',{replace:true});flash(saved?'已保存当前进度，可随时继续。':'离线进度暂未保存，请保持页面打开。');}
 function endRun(){closeRun('stopped');persistLocal();go('home',{replace:true});flash('本次练习已结束，已答记录保留。');}
 const {home}=createHomePage({activeLesson,bar,book,button,cover,dashboardHeader,go,h,icon,lessons,openLibrary,primary,progressCount,resume,s,sectionTitle,startLesson,state,textButton,weekStrip});
-const {courseRow,courses}=createCoursesPage({bar,book,button,canStart,cover,createRun,dashboardHeader,go,h,icon,lessons,progressCount,resume,s,startLesson,state,textButton});
+const {courseRow,courses}=createCoursesPage({C,Search,bar,book,button,canStart,cover,createRun,dashboardHeader,go,h,icon,lessons,progressCount,resume,s,startLesson,state,textButton});
 const {bookGroupRows,library,onboarding}=createLibraryPages({C,Search,book,button,chooseBook,cover,go,h,icon,localAuth,openAuth,primary,s,startDirect,startPlacement,state,textButton});
-const {intro,exercise,summary}=createPracticePages({C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton});
+const {intro,exercise,summary}=createPracticePages({C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,openWord,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton});
 function openHint(){s.hinted=true;s.run.hinted=true;persistLocal();openPopup('hint');}
 const {review}=createReviewPage({C,Search,book,bookmarkButton,button,dashboardHeader,go,h,icon,openPopup,primary,resume,s,say,sectionTitle,startFocus,startReview,state,textButton});
+const {wordSheet}=createWordPage({C,book,bookmarkButton,button,createRun,h,icon,primary,resume,s,say,sectionTitle,state});
 const {profile}=createProfilePage({book,button,h,icon,localAuth,logout,openAuth,openPopup,s,sectionTitle,setPreferences,state,textButton,weekStrip});
 async function sendFeedback(){if(!s.feedbackText.trim())return;if(!s.identity?.signedIn||!s.identity.verified){s.feedbackMessage='请先联网并登录后提交，文字会留在当前页面。';return;}s.feedbackMessage='正在提交…';try{await apiRequest('/api/feedback',{method:'POST',expectedUserId:s.identity.userId,body:{id:uid(),qid:currentQ.value?.id||'',message:s.feedbackText}});s.feedbackMessage='反馈已保存。';s.feedbackText='';}catch(e){s.feedbackMessage=e.message+'；文字仍保留，可以重试。';}}
 function popup(){
@@ -283,12 +286,7 @@ function popup(){
   h('h3',q.word),h('p',{class:'explanation-meaning'},q.meaning),
   h('p',{class:'explanation-sentence'},q.cloze.replace('____',q.word)),h('p',{class:'explanation-translation'},q.translation)
  ]);
- else if(mode==='word'&&s.wordId)body=h('div',{class:'word-detail'},[
-  h('div',{class:'word-detail-title'},[h('h2',C.words[s.wordId].word),button(icon('audio'),()=>say(C.words[s.wordId].word),{'aria-label':'朗读单词'}),bookmarkButton(s.wordId)]),h('p',C.words[s.wordId].meaning),
-  h('div',{class:'skill-states'},SKILLS.map(skill=>{const r=state.value.skills[s.wordId+'|'+skill];return h('div',[h('span',SKILL_LABELS[skill]),h('strong',r?r.status==='fluent'?'较熟练':r.status==='weak'?'待巩固':'学习中':'待确认')]);})),
-  ...C.words[s.wordId].contexts.map(ctx=>h('div',{class:'example'},[h('p',ctx.cloze.replace('____',C.words[s.wordId].word)),h('p',ctx.translation)])),
-  primary(s.drafts[book.value.id]?'继续上次练习':'练习这个词',()=>{const wordId=s.wordId;s.drafts[book.value.id]?resume():createRun({kind:'review',wordIds:[wordId]});})
- ]);
+ else if(mode==='word'&&s.wordId)body=wordSheet(s.wordId);
  else if(mode==='feedback')body=h('div',{class:'feedback-form'},[h('label',{for:'feedback-text',class:'sr-only'},'反馈内容'),h(Field,{id:'feedback-text',modelValue:s.feedbackText,'onUpdate:modelValue':v=>s.feedbackText=v,type:'textarea',rows:4,maxlength:1000,placeholder:'描述题目问题',class:'feedback-input','aria-label':'反馈内容'}),primary('提交反馈',()=>void sendFeedback(),!s.feedbackText.trim()),h('p',{role:'status'},s.feedbackMessage)]);
  else body=h('div',{class:'about-copy'},[h('p','当前提供四级、六级课程，各 40 词；后续继续扩充。'),h('p','学习进度自动保存。登录后可在其他设备继续学习。'),h('p','听力朗读使用设备英语语音。')]);
  return h(Popup,{show:!!s.popup,'onUpdate:show':v=>{if(!v)closePopup();},position:'bottom',round:true,duration:.18,role:'dialog',tabindex:0,'aria-modal':true,class:'app-popup',

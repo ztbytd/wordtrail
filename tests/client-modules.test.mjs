@@ -9,6 +9,7 @@ import {createCoursesPage} from '../client/pages/courses.mjs';
 import {createPracticePages} from '../client/pages/practice.mjs';
 import {createReviewPage} from '../client/pages/review.mjs';
 import {createProfilePage} from '../client/pages/profile.mjs';
+import {createWordPage} from '../client/pages/word.mjs';
 
 // Page modules receive everything from app.mjs through ctx. A name that was
 // moved but not passed in only fails when that branch renders, so call every
@@ -31,7 +32,7 @@ function anything(){
  });
 }
 const ctx=new Proxy({},{get:(_,key)=>anything()});
-const factories={createState,createComponents,createHomePage,createLibraryPages,createCoursesPage,createPracticePages,createReviewPage,createProfilePage};
+const factories={createState,createComponents,createHomePage,createLibraryPages,createCoursesPage,createPracticePages,createReviewPage,createProfilePage,createWordPage};
 
 test('every page function only uses names it imports or receives',()=>{
  for(const [name,factory] of Object.entries(factories)){
