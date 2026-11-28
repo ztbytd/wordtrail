@@ -83,7 +83,7 @@ function identityHeaders(headers){
  return clean;
 }
 
-export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),now=Date.now,limiter=createRateLimiter({now}),mailer=createMailer({now})}){
+export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),now=Date.now,limiter=createRateLimiter({now}),mailer=createMailer({now}),log=line=>console.log(line),random=Math.random,clientErrorSampleRate=Number.isFinite(Number(process.env.CLIENT_ERROR_SAMPLE_RATE))?Math.min(1,Math.max(0,Number(process.env.CLIENT_ERROR_SAMPLE_RATE))):0.2}){
  const DB=createPostgresDatabase(pool);let activeHashes=0;
  async function expensive(work){if(activeHashes>=4)throw new HttpError(429,'请求较多，请稍后重试');activeHashes++;try{return await work();}finally{activeHashes--;}}
  async function account(headers){
@@ -102,68 +102,93 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
   await client.query('INSERT INTO wordtrail_sessions (token_hash,user_id,created_at,expires_at,user_agent,last_seen_at) VALUES ($1,$2,$3,$4,$5,$3)',[tokenHash(token),userId,time,time+SESSION_SECONDS*1000,userAgent]);
   return token;
  }
+ // T21: logs identify a user only by this truncated digest, never the raw account id.
+ const userIdHash=id=>createHash('sha256').update('uid:'+id).digest('hex').slice(0,16);
+ async function recordClientError(body,headers){
+  let data;try{data=JSON.parse(body.toString('utf8'));}catch{return response({ok:true});}
+  if(!data||typeof data!=='object'||Array.isArray(data)||typeof data.message!=='string'||!data.message.trim())return response({ok:true});
+  // Sampled: most reports are dropped before storage, but every request is still acknowledged.
+  if(random()<clientErrorSampleRate){
+   const path=typeof data.path==='string'?data.path.slice(0,300):null,stack=typeof data.stack==='string'?data.stack.slice(0,4000):null;
+   try{await pool.query('INSERT INTO client_errors (created_at,message,stack,path,user_agent) VALUES ($1,$2,$3,$4,$5)',[now(),data.message.slice(0,500),stack,path,String(headers.get('user-agent')||'').slice(0,300)]);}catch{}
+  }
+  return response({ok:true});
+ }
  const accounts=createAccounts({pool,config,now,limiter,mailer,transaction,expensive,hashPassword,verifyPassword,issueSession,response,sessionCookie,HttpError});
  return async function handle(request,{remoteAddress='unknown'}={}){
-  try{
-   const url=new URL(request.url),base=config.basePath;
-   if(url.origin!==config.origin)return response({error:'请求地址无效'},400);
-   if(url.pathname===base)return new Response(null,{status:308,headers:{location:base+'/'+url.search,'cache-control':'no-store'}});
-   if(!url.pathname.startsWith(base+'/'))return response({error:'页面不存在'},404);
-   const path=url.pathname.slice(base.length);
-   if(!path.startsWith('/api/')){
-    if(!['GET','HEAD'].includes(request.method))return response({error:'请求方法无效'},405,{allow:'GET, HEAD'});
-    const asset=assets[path];if(!asset)return response({error:'页面不存在'},404);
-    // Catalog shard names carry their content hash, so their content never changes.
-    const immutable=/^\/catalog\/[A-Za-z0-9_-]+\.[a-f0-9]{16}\.json$/.test(path);
-    return new Response(request.method==='HEAD'?null:asset.body,{headers:{'content-type':asset.type,'cache-control':immutable?'public,max-age=31536000,immutable':'no-cache','x-content-type-options':'nosniff','referrer-policy':'same-origin','x-frame-options':'DENY','permissions-policy':'camera=(), microphone=(), geolocation=()',...path==='/sw.js'?{'service-worker-allowed':base+'/'}:{}}});
-   }
-   const address=remoteIP(request,remoteAddress),retry=limiter.take('api:'+address,300,60000);
-   if(retry)return response({error:'请求较多，请稍后重试'},429,{'retry-after':String(retry)});
-   const unsafe=!['GET','HEAD','OPTIONS'].includes(request.method);
-   if(unsafe&&(request.headers.get('origin')!==config.origin||request.headers.get('sec-fetch-site')==='cross-site'))return response({error:'请求来源无效'},403);
-   if(path==='/api/health'){
-    if(request.method!=='GET')return response({error:'请求方法无效'},405,{allow:'GET'});
-    await pool.query('SELECT 1');return response({ok:true});
-   }
-   const headers=identityHeaders(request.headers),body=unsafe?await limitedBody(request):null;
-   if(path.startsWith('/api/auth/')){
-    if(!['/api/auth/register','/api/auth/login','/api/auth/logout','/api/auth/forgot','/api/auth/reset','/api/auth/verify'].includes(path))return response({error:'接口不存在'},404);
-    if(request.method!=='POST')return response({error:'请求方法无效'},405,{allow:'POST'});
-    if(path==='/api/auth/logout'){
-     const token=readToken(headers);if(token)await pool.query('DELETE FROM wordtrail_sessions WHERE token_hash=$1',[tokenHash(token)]);
-     return response({signedIn:false,userId:null},200,{'set-cookie':sessionCookie('',base,true)});
+  const reqId=randomUUID(),start=now();let userHash=null;
+  const result=await (async()=>{
+   try{
+    const url=new URL(request.url),base=config.basePath;
+    if(url.origin!==config.origin)return response({error:'请求地址无效'},400);
+    if(url.pathname===base)return new Response(null,{status:308,headers:{location:base+'/'+url.search,'cache-control':'no-store'}});
+    if(!url.pathname.startsWith(base+'/'))return response({error:'页面不存在'},404);
+    const path=url.pathname.slice(base.length);
+    if(!path.startsWith('/api/')){
+     if(!['GET','HEAD'].includes(request.method))return response({error:'请求方法无效'},405,{allow:'GET, HEAD'});
+     const asset=assets[path];if(!asset)return response({error:'页面不存在'},404);
+     // Catalog shard names carry their content hash, so their content never changes.
+     const immutable=/^\/catalog\/[A-Za-z0-9_-]+\.[a-f0-9]{16}\.json$/.test(path);
+     return new Response(request.method==='HEAD'?null:asset.body,{headers:{'content-type':asset.type,'cache-control':immutable?'public,max-age=31536000,immutable':'no-cache','x-content-type-options':'nosniff','referrer-policy':'same-origin','x-frame-options':'DENY','permissions-policy':'camera=(), microphone=(), geolocation=()',...path==='/sw.js'?{'service-worker-allowed':base+'/'}:{}}});
     }
-    const authRetry=limiter.take('auth:'+address,40,15*60000);if(authRetry)return response({error:'尝试次数较多，请稍后重试'},429,{'retry-after':String(authRetry)});
-    if(path==='/api/auth/forgot')return accounts.forgot(body);
-    if(path==='/api/auth/reset')return accounts.reset(body,headers);
-    if(path==='/api/auth/verify')return accounts.verify(body);
-    const {email,password}=credentials(body),emailRetry=limiter.take('email:'+tokenHash(email),10,15*60000);
-    if(emailRetry)return response({error:'尝试次数较多，请稍后重试'},429,{'retry-after':String(emailRetry)});
-    if(path==='/api/auth/register'){
-     const passwordHash=await expensive(()=>hashPassword(password)),userId=randomUUID();let token;
-     try{token=await transaction(pool,async client=>{await client.query('INSERT INTO wordtrail_users (id,email,password_hash,created_at) VALUES ($1,$2,$3,$4)',[userId,email,passwordHash,now()]);return issueSession(client,userId,headers);});}
-     catch(error){if(error.code==='23505')return response({error:'此邮箱已注册，请登录'},409);throw error;}
-     // Verification never blocks sign-up or learning.
-     await accounts.sendVerification({id:userId,email}).catch(()=>{});
-     return response({signedIn:true,userId,email},201,{'set-cookie':sessionCookie(token,base)});
+    const address=remoteIP(request,remoteAddress),retry=limiter.take('api:'+address,300,60000);
+    if(retry)return response({error:'请求较多，请稍后重试'},429,{'retry-after':String(retry)});
+    const unsafe=!['GET','HEAD','OPTIONS'].includes(request.method);
+    if(unsafe&&(request.headers.get('origin')!==config.origin||request.headers.get('sec-fetch-site')==='cross-site'))return response({error:'请求来源无效'},403);
+    if(path==='/api/health'){
+     if(request.method!=='GET')return response({error:'请求方法无效'},405,{allow:'GET'});
+     await pool.query('SELECT 1');return response({ok:true});
     }
-    const user=(await pool.query('SELECT id,email,password_hash FROM wordtrail_users WHERE email=$1',[email])).rows[0];
-    const valid=await expensive(()=>verifyPassword(password,user?.password_hash));
-    if(!user||!valid)return response({error:'邮箱或密码不正确'},401);
-    const token=await transaction(pool,client=>issueSession(client,user.id,headers));
-    return response({signedIn:true,userId:user.id,email:user.email},200,{'set-cookie':sessionCookie(token,base)});
+    const headers=identityHeaders(request.headers),body=unsafe?await limitedBody(request):null;
+    if(path==='/api/client-error'){
+     if(request.method!=='POST')return response({error:'请求方法无效'},405,{allow:'POST'});
+     const errorRetry=limiter.take('clienterror:'+address,20,10*60000);
+     if(errorRetry)return response({error:'请求较多，请稍后重试'},429,{'retry-after':String(errorRetry)});
+     return await recordClientError(body,headers);
+    }
+    if(path.startsWith('/api/auth/')){
+     if(!['/api/auth/register','/api/auth/login','/api/auth/logout','/api/auth/forgot','/api/auth/reset','/api/auth/verify'].includes(path))return response({error:'接口不存在'},404);
+     if(request.method!=='POST')return response({error:'请求方法无效'},405,{allow:'POST'});
+     if(path==='/api/auth/logout'){
+      const token=readToken(headers);if(token)await pool.query('DELETE FROM wordtrail_sessions WHERE token_hash=$1',[tokenHash(token)]);
+      return response({signedIn:false,userId:null},200,{'set-cookie':sessionCookie('',base,true)});
+     }
+     const authRetry=limiter.take('auth:'+address,40,15*60000);if(authRetry)return response({error:'尝试次数较多，请稍后重试'},429,{'retry-after':String(authRetry)});
+     if(path==='/api/auth/forgot')return accounts.forgot(body);
+     if(path==='/api/auth/reset')return accounts.reset(body,headers);
+     if(path==='/api/auth/verify')return accounts.verify(body);
+     const {email,password}=credentials(body),emailRetry=limiter.take('email:'+tokenHash(email),10,15*60000);
+     if(emailRetry)return response({error:'尝试次数较多，请稍后重试'},429,{'retry-after':String(emailRetry)});
+     if(path==='/api/auth/register'){
+      const passwordHash=await expensive(()=>hashPassword(password)),userId=randomUUID();let token;
+      try{token=await transaction(pool,async client=>{await client.query('INSERT INTO wordtrail_users (id,email,password_hash,created_at) VALUES ($1,$2,$3,$4)',[userId,email,passwordHash,now()]);return issueSession(client,userId,headers);});}
+      catch(error){if(error.code==='23505')return response({error:'此邮箱已注册，请登录'},409);throw error;}
+      // Verification never blocks sign-up or learning.
+      await accounts.sendVerification({id:userId,email}).catch(()=>{});
+      return response({signedIn:true,userId,email},201,{'set-cookie':sessionCookie(token,base)});
+     }
+     const user=(await pool.query('SELECT id,email,password_hash FROM wordtrail_users WHERE email=$1',[email])).rows[0];
+     const valid=await expensive(()=>verifyPassword(password,user?.password_hash));
+     if(!user||!valid)return response({error:'邮箱或密码不正确'},401);
+     const token=await transaction(pool,client=>issueSession(client,user.id,headers));
+     return response({signedIn:true,userId:user.id,email:user.email},200,{'set-cookie':sessionCookie(token,base)});
+    }
+    const user=await account(headers);
+    userHash=user?userIdHash(user.id):null;
+    if(path.startsWith('/api/account/'))return await accounts.account(path,request.method,body,user);
+    if(user)headers.set('oai-authenticated-user-id',user.id);
+    const internal=new URL(request.url);internal.pathname=path;
+    const result=await api(new Request(internal,{method:request.method,headers,...body!==null?{body}: {}}),{DB},catalog);
+    if(path==='/api/session'&&result.ok){const data=await result.json();return response({...data,email:user?.email||null,emailVerified:!!user?.emailVerified});}
+    return result;
+   }catch(error){
+    if(error instanceof HttpError)return response({error:error.message},error.status,error.status===429?{'retry-after':'60'}:{});
+    return response({error:'服务暂时不可用，已保存的学习记录会在恢复后继续同步'},503);
    }
-   const user=await account(headers);
-   if(path.startsWith('/api/account/'))return await accounts.account(path,request.method,body,user);
-   if(user)headers.set('oai-authenticated-user-id',user.id);
-   const internal=new URL(request.url);internal.pathname=path;
-   const result=await api(new Request(internal,{method:request.method,headers,...body!==null?{body}: {}}),{DB},catalog);
-   if(path==='/api/session'&&result.ok){const data=await result.json();return response({...data,email:user?.email||null,emailVerified:!!user?.emailVerified});}
-   return result;
-  }catch(error){
-   if(error instanceof HttpError)return response({error:error.message},error.status,error.status===429?{'retry-after':'60'}:{});
-   return response({error:'服务暂时不可用，已保存的学习记录会在恢复后继续同步'},503);
-  }
+  })();
+  result.headers.set('x-request-id',reqId);
+  log(JSON.stringify({level:result.status>=500?'error':'info',event:'request',reqId,method:request.method,path:new URL(request.url).pathname,status:result.status,ms:now()-start,userHash}));
+  return result;
  };
 }
 
