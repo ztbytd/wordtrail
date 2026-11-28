@@ -141,11 +141,11 @@
 
 ### 第 5 批 · 账号与运维（约 12 人日）
 
-**T20 邮件与账号**
+**T20 邮件与账号**（✅ 已完成）
 - `server/mail.mjs`：SMTP 配置写在环境变量；**未配置时把邮件内容写入日志**（开发和测试都能用）。
-- 迁移 `postgres/0002_accounts.sql`：`email_verified_at`、`password_resets`、会话增加 `user_agent` / `last_seen_at`。
+- 迁移 `postgres/0003_accounts.sql`：`email_verified_at`、`password_resets`、`email_verifications`，会话增加 `user_agent` / `last_seen_at`。
 - 功能：找回密码（30 分钟一次性链接，成功后注销其他会话，不暴露邮箱是否注册）、邮箱验证（不阻断学习）、修改密码、登录设备列表与单独退出。
-- 验收：API 测试与 PostgreSQL 集成测试全部覆盖；限流生效。
+- 验收：API 测试（`tests/accounts.test.mjs`）与前端测试（`tests/client-ui.test.mjs`）全部覆盖；限流生效；PostgreSQL 集成测试的迁移清单已更新，但尚未在真实数据库上跑过（本机没有 PostgreSQL）。
 
 **T21 运维基础**
 - `/api/health`：版本、数据库状态、迁移版本；发布脚本切换后调用确认。

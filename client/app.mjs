@@ -27,6 +27,8 @@ const apiRequest=(url,options={})=>requestJSON(fetch,url,{...options,basePath});
 const {createApp,h,reactive,computed,onMounted,Button,Popup,Search,Progress,Tabbar,TabbarItem,ConfigProvider,Icon,Field}=window.WTUi;
 const uid=()=>crypto.randomUUID();
 const {s,state,book,lessons,activeLesson,currentQ,progressCount,snapshots}=createState({C,computed,reactive});
+// T20 account state: reset and verification links, password change, signed-in devices.
+Object.assign(s,{authNotice:'',resetToken:'',accountBusy:false,passwordCurrent:'',passwordNext:'',passwordConfirm:'',passwordError:'',devices:[],devicesLoading:false,devicesError:''});
 let syncPromise=null,sessionPromise=null,syncTimer=null,storage=null,lastPopup='',popupReturnFocus=null;
 const {names,icon,button,primary,textButton,bar,cover,dashboardHeader,sectionTitle,weekStrip,heading}=createComponents({Button,Icon,Progress,h});
 // Theme: 'light' / 'dark' pin color-scheme on <html>; 'system' restores the
@@ -52,7 +54,9 @@ const navigation=createNavigation({host:window,read:()=>({view:s.view,popup:s.po
  if(view==='summary'&&(!s.summary||target.context?.runId!==s.summary.run.id))view='home';
  if(['hint','exit','explanation','feedback'].includes(popup)&&(view!=='exercise'||target.context?.runId!==s.run?.id||target.context?.index!==s.run?.index))popup='';
  if(popup==='word'){if(C.words[target.context?.wordId])s.wordId=target.context.wordId;else popup='';}
- if(popup==='auth'&&(!localAuth||s.identity?.signedIn))popup='';
+ // A reset link may be opened on a device that is still signed in.
+ if(popup==='auth'&&(!localAuth||(s.identity?.signedIn&&s.authMode!=='reset')))popup='';
+ if(['password','devices'].includes(popup)&&(!localAuth||!s.identity?.signedIn))popup='';
  if(!s.popup&&popup)popupReturnFocus={element:document.activeElement,view:s.view,runId:s.run?.id,index:s.run?.index};
  speech.stop();s.view=view;s.popup=popup||'';s.notice='';window.scrollTo({top:0,behavior:'instant'});
  if(view==='exercise'&&!popup)focusQuestion();
@@ -152,12 +156,116 @@ async function reconnect(){
 }
 function openAuth(mode='login'){
  if(!localAuth||s.authBusy)return;
- s.authMode=mode==='register'?'register':'login';s.authError='';s.accountError='';openPopup('auth');
+ s.authMode=['register','forgot'].includes(mode)?mode:'login';s.authError='';s.authNotice='';s.accountError='';openPopup('auth');
 }
-function changeAuthMode(){if(!s.authBusy){s.authMode=s.authMode==='login'?'register':'login';s.authError='';}}
+function changeAuthMode(mode){if(!s.authBusy){s.authMode=mode||(s.authMode==='login'?'register':'login');s.authError='';s.authNotice='';}}
+const LINK_TOKEN=/^[A-Za-z0-9_-]{43}$/;
+// Emailed links carry their token in the fragment (#reset=… / #verify=…), which
+// browsers never send to the server; it is removed from the address bar at once.
+function readEmailLink(){
+ let hash='';try{hash=String(window.location?.hash||'');}catch{}
+ const kind=hash.startsWith('#reset=')?'reset':hash.startsWith('#verify=')?'verify':'';if(!kind)return null;
+ try{window.history?.replaceState?.(window.history.state,'',window.location.pathname+window.location.search);}catch{}
+ const token=hash.slice(kind.length+2);return {kind,token:LINK_TOKEN.test(token)?token:''};
+}
+async function requestReset(){
+ const email=s.authEmail.trim();s.authError='';s.authNotice='';
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){s.authError='请输入有效的邮箱地址。';return;}
+ s.authBusy=true;
+ try{await apiRequest('/api/auth/forgot',{method:'POST',body:{email}});s.authNotice='如果这个邮箱已注册，重置链接已经发出，30 分钟内有效。没收到请查看垃圾邮件。';}
+ catch(error){s.authError=authFailure(error);}
+ finally{s.authBusy=false;}
+}
+async function submitReset(){
+ const next=s.authPassword;s.authError='';s.authNotice='';
+ if(!LINK_TOKEN.test(s.resetToken)){s.authError='重置链接无效，请重新申请。';return;}
+ if(next.length<8){s.authError='密码至少需要 8 位。';return;}
+ if(next!==s.authConfirm){s.authError='两次输入的密码不一致。';return;}
+ s.authBusy=true;persistLocal({schedule:false});
+ try{
+  const identity=await apiRequest('/api/auth/reset',{method:'POST',body:{token:s.resetToken,password:next}});
+  if(identity?.signedIn!==true||typeof identity.userId!=='string')throw new Error('登录状态暂时不可用。');
+  s.resetToken='';s.authPassword='';s.authConfirm='';
+  if(sessionPromise)await sessionPromise;
+  await reconnect();
+  if(!s.identity?.signedIn||s.identity.userId!==identity.userId){s.authMode='login';s.authNotice='密码已重置，请联网后用新密码登录。';return;}
+  s.authMode='login';if(s.popup==='auth')go(s.view,{replace:true});
+  flash('密码已重置，其他设备已退出登录。');
+ }catch(error){s.authError=authFailure(error);}
+ finally{s.authBusy=false;}
+}
+async function confirmEmail(token){
+ if(!token){flash('验证链接无效，可以在“我的”页重新发送。');return;}
+ try{
+  await apiRequest('/api/auth/verify',{method:'POST',body:{token}});
+  if(s.identity?.signedIn)s.identity={...s.identity,emailVerified:true};
+  flash('邮箱已验证。');
+  // A session read started before the link was used would report the old state.
+  if(sessionPromise)await sessionPromise;
+  await reconnect();
+ }catch(error){flash(error.status?error.message:'网络暂时不可用，请稍后再打开邮件里的链接。');}
+}
+async function resendVerification(){
+ if(!localAuth||s.accountBusy||!s.identity?.signedIn)return;
+ s.accountBusy=true;s.accountError='';
+ try{
+  const result=await apiRequest('/api/account/verify-email',{method:'POST',body:{}});
+  if(result.verified){s.identity={...s.identity,emailVerified:true};flash('邮箱已经验证过了。');}
+  else flash('验证邮件已发送'+(s.identity.email?'到 '+s.identity.email:'')+'，7 天内有效。');
+ }catch(error){s.accountError=authFailure(error);}
+ finally{s.accountBusy=false;}
+}
+function openPasswordForm(){
+ if(!localAuth||!s.identity?.signedIn)return;
+ Object.assign(s,{passwordCurrent:'',passwordNext:'',passwordConfirm:'',passwordError:''});openPopup('password');
+}
+async function changePassword(){
+ if(s.accountBusy)return;
+ const current=s.passwordCurrent,next=s.passwordNext;s.passwordError='';
+ if(!current){s.passwordError='请输入当前密码。';return;}
+ if(next.length<8){s.passwordError='新密码至少需要 8 位。';return;}
+ if(next!==s.passwordConfirm){s.passwordError='两次输入的新密码不一致。';return;}
+ if(next===current){s.passwordError='新密码不能与当前密码相同。';return;}
+ s.accountBusy=true;
+ try{
+  const result=await apiRequest('/api/account/password',{method:'POST',body:{current,password:next}});
+  Object.assign(s,{passwordCurrent:'',passwordNext:'',passwordConfirm:''});
+  if(s.popup==='password')go(s.view,{replace:true});
+  flash(result.signedOut?'密码已修改，其他 '+result.signedOut+' 台设备已退出登录。':'密码已修改。');
+ }catch(error){s.passwordError=authFailure(error);}
+ finally{s.accountBusy=false;}
+}
+async function loadDevices(){
+ s.devicesLoading=true;s.devicesError='';
+ try{const result=await apiRequest('/api/account/sessions');s.devices=Array.isArray(result.sessions)?result.sessions:[];}
+ catch(error){s.devicesError=authFailure(error);}
+ finally{s.devicesLoading=false;}
+}
+async function openDevices(){
+ if(!localAuth||!s.identity?.signedIn)return;
+ s.devices=[];s.devicesError='';openPopup('devices');await loadDevices();
+}
+async function revokeDevice(id){
+ if(s.accountBusy)return;
+ s.accountBusy=true;s.devicesError='';
+ try{
+  const result=await apiRequest('/api/account/sessions/revoke',{method:'POST',body:{id}});
+  s.devices=s.devices.filter(device=>device.id!==id);
+  if(result.current){if(sessionPromise)await sessionPromise;await reconnect();return;}
+  flash('该设备已退出登录。');
+ }catch(error){if(error.status===404)s.devices=s.devices.filter(device=>device.id!==id);else s.devicesError=authFailure(error);}
+ finally{s.accountBusy=false;}
+}
+function lastActive(time){
+ const diff=Date.now()-time;
+ if(!(diff<5*60000))return diff<3600000?Math.floor(diff/60000)+' 分钟前活跃':diff<86400000?Math.floor(diff/3600000)+' 小时前活跃':new Date(time).toLocaleDateString('zh-CN',{month:'numeric',day:'numeric'})+' 活跃';
+ return '刚刚活跃';
+}
 const authFailure=error=>error.status?error.message:error.code==='TIMEOUT'?'请求较慢，请稍后重试。':'网络暂时不可用，请稍后重试。';
 async function submitAuth(){
  if(!localAuth||s.authBusy)return;
+ if(s.authMode==='forgot')return requestReset();
+ if(s.authMode==='reset')return submitReset();
  const email=s.authEmail.trim(),password=s.authPassword,register=s.authMode==='register';
  s.authError='';
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){s.authError='请输入有效的邮箱地址。';return;}
@@ -191,22 +299,69 @@ async function logout(){
  finally{s.authBusy=false;}
 }
 function authForm(){
+ if(s.authMode==='forgot')return forgotForm();
+ if(s.authMode==='reset')return resetForm();
  const register=s.authMode==='register';
  const field=(id,label,props)=>h('div',{class:'auth-field'},[h('label',{for:id},label),h(Field,{id,border:false,readonly:s.authBusy,...props})]);
  return h('form',{class:'auth-form',onSubmit:event=>{event.preventDefault();void submitAuth();}},[
   field('auth-email','邮箱',{name:'email',type:'email',inputmode:'email',autocomplete:'username',autocapitalize:'off',spellcheck:false,maxlength:254,placeholder:'输入邮箱地址',modelValue:s.authEmail,'onUpdate:modelValue':value=>{s.authEmail=value;s.authError='';}}),
   field('auth-password','密码',{name:'password',type:'password',autocomplete:register?'new-password':'current-password',placeholder:register?'至少 8 位':'输入密码',modelValue:s.authPassword,'onUpdate:modelValue':value=>{s.authPassword=value;s.authError='';}}),
   register?field('auth-confirm','确认密码',{name:'password_confirmation',type:'password',autocomplete:'new-password',placeholder:'再次输入密码',modelValue:s.authConfirm,'onUpdate:modelValue':value=>{s.authConfirm=value;s.authError='';}}):null,
-  s.authError?h('p',{class:'auth-error',role:'alert'},s.authError):null,
+  ...authMessages(),
   button(register?'注册并登录':'登录',undefined,{type:'primary',nativeType:'submit',block:true,loading:s.authBusy,disabled:s.authBusy,class:'w2-primary app-button'}),
-  textButton(register?'已有账户？登录':'还没有账户？注册',changeAuthMode),
+  textButton(register?'已有账户？登录':'还没有账户？注册',()=>changeAuthMode()),
+  register?null:textButton('忘记密码？',()=>changeAuthMode('forgot')),
   h('p',{class:'auth-note'},'独立版账户，与原 Sites 账户分开。')
+ ]);
+}
+function authMessages(){return [s.authError?h('p',{class:'auth-error',role:'alert'},s.authError):null,s.authNotice?h('p',{class:'auth-notice',role:'status'},s.authNotice):null];}
+function authField(id,label,props){return h('div',{class:'auth-field'},[h('label',{for:id},label),h(Field,{id,border:false,readonly:s.authBusy,...props})]);}
+const authSubmit=label=>button(label,undefined,{type:'primary',nativeType:'submit',block:true,loading:s.authBusy,disabled:s.authBusy,class:'w2-primary app-button'});
+function forgotForm(){
+ return h('form',{class:'auth-form',onSubmit:event=>{event.preventDefault();void submitAuth();}},[
+  h('p',{class:'auth-note'},'输入注册时的邮箱，我们会发送一封重置密码的邮件。'),
+  authField('auth-email','邮箱',{name:'email',type:'email',inputmode:'email',autocomplete:'username',autocapitalize:'off',spellcheck:false,maxlength:254,placeholder:'输入邮箱地址',modelValue:s.authEmail,'onUpdate:modelValue':value=>{s.authEmail=value;s.authError='';}}),
+  ...authMessages(),authSubmit('发送重置邮件'),
+  textButton('返回登录',()=>changeAuthMode('login'))
+ ]);
+}
+function resetForm(){
+ const field=(id,label,key,placeholder)=>authField(id,label,{name:id==='auth-password'?'password':'password_confirmation',type:'password',autocomplete:'new-password',maxlength:128,placeholder,modelValue:s[key],'onUpdate:modelValue':value=>{s[key]=value;s.authError='';}});
+ return h('form',{class:'auth-form',onSubmit:event=>{event.preventDefault();void submitAuth();}},[
+  field('auth-password','新密码','authPassword','至少 8 位'),field('auth-confirm','确认新密码','authConfirm','再次输入新密码'),
+  ...authMessages(),authSubmit('设置新密码并登录'),
+  textButton('重新申请链接',()=>changeAuthMode('forgot')),
+  h('p',{class:'auth-note'},'设置成功后，其他设备上的登录会全部退出。')
+ ]);
+}
+function passwordForm(){
+ const field=(id,label,key,autocomplete,placeholder)=>h('div',{class:'auth-field'},[h('label',{for:id},label),h(Field,{id,border:false,type:'password',readonly:s.accountBusy,autocomplete,maxlength:128,placeholder,modelValue:s[key],'onUpdate:modelValue':value=>{s[key]=value;s.passwordError='';}})]);
+ return h('form',{class:'auth-form',onSubmit:event=>{event.preventDefault();void changePassword();}},[
+  field('password-current','当前密码','passwordCurrent','current-password','输入当前密码'),
+  field('password-next','新密码','passwordNext','new-password','至少 8 位'),
+  field('password-confirm','确认新密码','passwordConfirm','new-password','再次输入新密码'),
+  s.passwordError?h('p',{class:'auth-error',role:'alert'},s.passwordError):null,
+  button('修改密码',undefined,{type:'primary',nativeType:'submit',block:true,loading:s.accountBusy,disabled:s.accountBusy,class:'w2-primary app-button'}),
+  h('p',{class:'auth-note'},'修改后本机保持登录，其他设备需要重新登录。')
+ ]);
+}
+function deviceList(){
+ return h('div',{class:'device-sheet'},[
+  s.devicesLoading&&!s.devices.length?h('p',{role:'status'},'正在读取登录设备…'):null,
+  h('ul',{class:'device-list'},s.devices.map(device=>h('li',{class:'device-row',key:device.id},[
+   h('div',{class:'device-info'},[h('strong',device.device),h('span',device.current?'当前设备':lastActive(device.lastSeenAt))]),
+   device.current?h('span',{class:'device-current'},'本机'):textButton('退出',()=>void revokeDevice(device.id))
+  ]))),
+  s.devicesError?h('p',{class:'auth-error',role:'alert'},s.devicesError):null,
+  h('p',{class:'setting-note'},'不认识的设备可以在这里退出；修改密码会让其他设备全部退出。')
  ]);
 }
 async function initialize(){
  try{storage=localStorage;storage.getItem('wordtrail-check');}catch{const mem=new Map();storage={getItem:k=>mem.get(k)||null,setItem:(k,v)=>mem.set(k,v),removeItem:k=>mem.delete(k)};s.storageUnavailable=true;}
  s.identity=readLastSession(storage);hydrate(s.identity);s.bookChoice=state.value.book;s.goalChoice=state.value.newWords;s.ready=true;
+ const emailLink=localAuth?readEmailLink():null;
  navigation.init(state.value.onboarded?'home':'onboarding');
+ if(emailLink?.kind==='reset'){Object.assign(s,{resetToken:emailLink.token,authMode:'reset',authPassword:'',authConfirm:'',authError:emailLink.token?'':'重置链接无效，请重新申请。',authNotice:''});openPopup('auth');}
  window.addEventListener('online',()=>void reconnect());
  document.addEventListener('visibilitychange',()=>{if(document.hidden){speech.stop();persistLocal();}else{s.now=Date.now();void reconnect();}});
  window.addEventListener('pagehide',()=>{speech.stop();persistLocal();});
@@ -226,6 +381,7 @@ async function initialize(){
   navigator.serviceWorker.addEventListener?.('controllerchange',()=>void catalogLoader.warm());
  }
  void reconnect();
+ if(emailLink?.kind==='verify')void confirmEmail(emailLink.token);
 }
 function canStart(l){if(l.unitIndex>(state.value.unlocked[l.bookId]||0))return false;if(l.index===0||state.value.completed[l.id])return true;const all=lessonsFor(C.books.find(b=>b.id===l.bookId));return all.filter(x=>x.unitIndex===l.unitIndex&&x.index<l.index).every(x=>state.value.completed[x.id]);}
 function createRun({kind='lesson',lessonId,unitIndex=0,wordIds}={}){
@@ -268,14 +424,16 @@ const {intro,exercise,summary}=createPracticePages({C,Field,advance,book,button,
 function openHint(){s.hinted=true;s.run.hinted=true;persistLocal();openPopup('hint');}
 const {review}=createReviewPage({C,Search,book,bookmarkButton,button,dashboardHeader,go,h,icon,openPopup,primary,resume,s,say,sectionTitle,startFocus,startReview,state,textButton});
 const {wordSheet}=createWordPage({C,book,bookmarkButton,button,createRun,h,icon,primary,resume,s,say,sectionTitle,state});
-const {profile}=createProfilePage({book,button,h,icon,localAuth,logout,openAuth,openPopup,s,sectionTitle,setPreferences,state,textButton,weekStrip});
+const {profile}=createProfilePage({book,button,h,icon,localAuth,logout,openAuth,openDevices,openPasswordForm,openPopup,resendVerification,s,sectionTitle,setPreferences,state,textButton,weekStrip});
 async function sendFeedback(){if(!s.feedbackText.trim())return;if(!s.identity?.signedIn||!s.identity.verified){s.feedbackMessage='请先联网并登录后提交，文字会留在当前页面。';return;}s.feedbackMessage='正在提交…';try{await apiRequest('/api/feedback',{method:'POST',expectedUserId:s.identity.userId,body:{id:uid(),qid:currentQ.value?.id||'',message:s.feedbackText}});s.feedbackMessage='反馈已保存。';s.feedbackText='';}catch(e){s.feedbackMessage=e.message+'；文字仍保留，可以重试。';}}
 function popup(){
  if(s.popup)lastPopup=s.popup;const mode=s.popup||lastPopup;
  const q=currentQ.value;
- const titles={word:'词汇详情',feedback:'题目反馈',hint:'提示',explanation:'解析',exit:'先休息一下？',about:'关于词途',auth:s.authMode==='register'?'注册账户':'登录'};
+ const titles={word:'词汇详情',feedback:'题目反馈',hint:'提示',explanation:'解析',exit:'先休息一下？',about:'关于词途',auth:{register:'注册账户',forgot:'找回密码',reset:'设置新密码'}[s.authMode]||'登录',password:'修改密码',devices:'登录设备'};
  let body;
  if(mode==='auth')body=authForm();
+ else if(mode==='password')body=passwordForm();
+ else if(mode==='devices')body=deviceList();
  else if(mode==='exit')body=h('div',{class:'exit-sheet'},[h('p','暂时退出，下次接着练。结束练习会保留已答记录。'),primary('继续练习',closePopup),button('暂时退出',exitRun,{block:true,class:'exit-secondary app-button'}),textButton('结束本次练习',endRun)]);
  else if(mode==='hint'&&q)body=h('div',{class:'hint-sheet'},[
   q.skill==='meaning'?h('p',{class:'hint-example'},q.cloze.replace('____',q.word)):q.skill==='listening'?h('p','首字母 '+q.word[0].toUpperCase()+' · '+q.word.length+' 个字母'):h('p',q.translation),

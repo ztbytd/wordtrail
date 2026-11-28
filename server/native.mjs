@@ -6,6 +6,8 @@ import {promisify} from 'node:util';
 import {pathToFileURL} from 'node:url';
 import {api} from './api.mjs';
 import {createPostgresDatabase,createPostgresPool,transaction} from './postgres.mjs';
+import {createAccounts} from './accounts.mjs';
+import {createMailer} from './mail.mjs';
 
 const deriveKey=promisify(scrypt),BODY_LIMIT=2000000,SESSION_SECONDS=30*24*60*60,COOKIE='wordtrail_session';
 const SCRYPT={N:32768,r:8,p:1,maxmem:64*1024*1024};
@@ -81,21 +83,26 @@ function identityHeaders(headers){
  return clean;
 }
 
-export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),now=Date.now,limiter=createRateLimiter({now})}){
+export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),now=Date.now,limiter=createRateLimiter({now}),mailer=createMailer({now})}){
  const DB=createPostgresDatabase(pool);let activeHashes=0;
  async function expensive(work){if(activeHashes>=4)throw new HttpError(429,'请求较多，请稍后重试');activeHashes++;try{return await work();}finally{activeHashes--;}}
  async function account(headers){
   const token=readToken(headers);if(!token)return null;
-  const result=await pool.query('SELECT u.id,u.email FROM wordtrail_sessions s JOIN wordtrail_users u ON u.id=s.user_id WHERE s.token_hash=$1 AND s.expires_at>$2',[tokenHash(token),now()]);
-  return result.rows[0]||null;
+  const digest=tokenHash(token),time=now();
+  const row=(await pool.query('SELECT u.id,u.email,u.email_verified_at,s.last_seen_at FROM wordtrail_sessions s JOIN wordtrail_users u ON u.id=s.user_id WHERE s.token_hash=$1 AND s.expires_at>$2',[digest,time])).rows[0];
+  if(!row)return null;
+  // The device list's "last active" time is refreshed at most every five minutes.
+  if(row.last_seen_at==null||Number(row.last_seen_at)<time-5*60000)await pool.query('UPDATE wordtrail_sessions SET last_seen_at=$1 WHERE token_hash=$2',[time,digest]);
+  return {id:row.id,email:row.email,emailVerified:row.email_verified_at!=null,tokenHash:digest};
  }
  async function issueSession(client,userId,headers){
   const old=readToken(headers);if(old)await client.query('DELETE FROM wordtrail_sessions WHERE token_hash=$1',[tokenHash(old)]);
-  const token=randomBytes(32).toString('base64url'),time=now();
+  const token=randomBytes(32).toString('base64url'),time=now(),userAgent=String(headers.get('user-agent')||'').slice(0,300);
   await client.query('DELETE FROM wordtrail_sessions WHERE expires_at<=$1',[time]);
-  await client.query('INSERT INTO wordtrail_sessions (token_hash,user_id,created_at,expires_at) VALUES ($1,$2,$3,$4)',[tokenHash(token),userId,time,time+SESSION_SECONDS*1000]);
+  await client.query('INSERT INTO wordtrail_sessions (token_hash,user_id,created_at,expires_at,user_agent,last_seen_at) VALUES ($1,$2,$3,$4,$5,$3)',[tokenHash(token),userId,time,time+SESSION_SECONDS*1000,userAgent]);
   return token;
  }
+ const accounts=createAccounts({pool,config,now,limiter,mailer,transaction,expensive,hashPassword,verifyPassword,issueSession,response,sessionCookie,HttpError});
  return async function handle(request,{remoteAddress='unknown'}={}){
   try{
    const url=new URL(request.url),base=config.basePath;
@@ -120,19 +127,24 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
    }
    const headers=identityHeaders(request.headers),body=unsafe?await limitedBody(request):null;
    if(path.startsWith('/api/auth/')){
-    if(!['/api/auth/register','/api/auth/login','/api/auth/logout'].includes(path))return response({error:'接口不存在'},404);
+    if(!['/api/auth/register','/api/auth/login','/api/auth/logout','/api/auth/forgot','/api/auth/reset','/api/auth/verify'].includes(path))return response({error:'接口不存在'},404);
     if(request.method!=='POST')return response({error:'请求方法无效'},405,{allow:'POST'});
     if(path==='/api/auth/logout'){
      const token=readToken(headers);if(token)await pool.query('DELETE FROM wordtrail_sessions WHERE token_hash=$1',[tokenHash(token)]);
      return response({signedIn:false,userId:null},200,{'set-cookie':sessionCookie('',base,true)});
     }
     const authRetry=limiter.take('auth:'+address,40,15*60000);if(authRetry)return response({error:'尝试次数较多，请稍后重试'},429,{'retry-after':String(authRetry)});
+    if(path==='/api/auth/forgot')return accounts.forgot(body);
+    if(path==='/api/auth/reset')return accounts.reset(body,headers);
+    if(path==='/api/auth/verify')return accounts.verify(body);
     const {email,password}=credentials(body),emailRetry=limiter.take('email:'+tokenHash(email),10,15*60000);
     if(emailRetry)return response({error:'尝试次数较多，请稍后重试'},429,{'retry-after':String(emailRetry)});
     if(path==='/api/auth/register'){
      const passwordHash=await expensive(()=>hashPassword(password)),userId=randomUUID();let token;
      try{token=await transaction(pool,async client=>{await client.query('INSERT INTO wordtrail_users (id,email,password_hash,created_at) VALUES ($1,$2,$3,$4)',[userId,email,passwordHash,now()]);return issueSession(client,userId,headers);});}
      catch(error){if(error.code==='23505')return response({error:'此邮箱已注册，请登录'},409);throw error;}
+     // Verification never blocks sign-up or learning.
+     await accounts.sendVerification({id:userId,email}).catch(()=>{});
      return response({signedIn:true,userId,email},201,{'set-cookie':sessionCookie(token,base)});
     }
     const user=(await pool.query('SELECT id,email,password_hash FROM wordtrail_users WHERE email=$1',[email])).rows[0];
@@ -141,10 +153,12 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
     const token=await transaction(pool,client=>issueSession(client,user.id,headers));
     return response({signedIn:true,userId:user.id,email:user.email},200,{'set-cookie':sessionCookie(token,base)});
    }
-   const user=await account(headers);if(user)headers.set('oai-authenticated-user-id',user.id);
+   const user=await account(headers);
+   if(path.startsWith('/api/account/'))return await accounts.account(path,request.method,body,user);
+   if(user)headers.set('oai-authenticated-user-id',user.id);
    const internal=new URL(request.url);internal.pathname=path;
    const result=await api(new Request(internal,{method:request.method,headers,...body!==null?{body}: {}}),{DB},catalog);
-   if(path==='/api/session'&&result.ok){const data=await result.json();return response({...data,email:user?.email||null});}
+   if(path==='/api/session'&&result.ok){const data=await result.json();return response({...data,email:user?.email||null,emailVerified:!!user?.emailVerified});}
    return result;
   }catch(error){
    if(error instanceof HttpError)return response({error:error.message},error.status,error.status===429?{'retry-after':'60'}:{});
@@ -195,8 +209,11 @@ export async function startNative(env=process.env){
  try{
   // Migrations are an explicit deployment step, never a request/startup side effect.
   await pool.query('SELECT id FROM wordtrail_users LIMIT 0');await pool.query('SELECT user_id FROM learning_drafts LIMIT 0');
+  await pool.query('SELECT token_hash FROM password_resets LIMIT 0');await pool.query('SELECT user_agent,last_seen_at FROM wordtrail_sessions LIMIT 0');
+  // Invalid SMTP settings stop startup instead of silently dropping mail.
+  const mailer=createMailer({env});
   const [assets,catalog]=await Promise.all([loadNativeAssets(),fs.readFile(new URL('../content/catalog.json',import.meta.url),'utf8').then(JSON.parse)]);
-  const server=createNativeServer(createNativeApp({pool,catalog,assets,config}),config);
+  const server=createNativeServer(createNativeApp({pool,catalog,assets,config,mailer}),config);
   await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(config.port,config.host,resolve);});
   let closing=false;
   const close=async()=>{if(closing)return;closing=true;const force=setTimeout(()=>server.closeAllConnections(),5000);force.unref();await new Promise(resolve=>server.close(resolve));clearTimeout(force);await pool.end();};

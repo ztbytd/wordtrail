@@ -13,7 +13,7 @@ const c=catalog(),lesson=lessonsFor(c.books[0])[0],shards=catalogFiles(c),serveC
 
 // Exercise the real client routing and playback callbacks without replacing the
 // production navigation, audio, persistence, or learning modules.
-async function client(t,{config,request}={}){
+async function client(t,{config,request,location}={}){
  let source=fs.readFileSync(new URL('../client/app.mjs',import.meta.url),'utf8');
  const bindings={};
  for(const match of source.matchAll(/^import\s+\{([^}]+)\}\s+from\s+['"]([^'"]+)['"];?\r?$/gm)){
@@ -44,12 +44,12 @@ async function client(t,{config,request}={}){
   },querySelectorAll:()=>[],getElementById:()=>null};
  const ui={reactive:value=>value,computed:get=>({get value(){return get();}}),h:(type,props,children)=>({type,props,children}),onMounted:()=>{},nextTick:fn=>Promise.resolve().then(fn),createApp:()=>({mount(){}})};
  for(const name of ['Button','Popup','Search','Progress','Tabbar','TabbarItem','ConfigProvider','Icon','Field'])ui[name]=name;
- const window={WORDTRAIL_CATALOG_INDEX:shards.index,WORDTRAIL_CONFIG:config,WTUi:ui,history,speechSynthesis:synth,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},
+ const window={location,WORDTRAIL_CATALOG_INDEX:shards.index,WORDTRAIL_CONFIG:config,WTUi:ui,history,speechSynthesis:synth,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},
   addEventListener:(type,fn)=>add(listeners,type,fn),removeEventListener:(type,fn)=>listeners.get(type)?.delete(fn),scrollTo(){}};
  const context={...bindings,console,URL,URLSearchParams,Headers,Request,Response,AbortController,Date,Intl,Set,Map,JSON,Math,Object,Number,String,Array,Promise,structuredClone,crypto:{randomUUID},localStorage:storage,window,document,navigator:{get onLine(){return connection.online;},serviceWorker:{register:(url,options)=>{registrations.push({url,options});return Promise.resolve();}}},fetch:async(path,options)=>{const shard=serveCatalog(path);if(shard){catalogRequests.push(path);return shard;}requests.push({path,options});if(request)return request(path,options);assert.equal(path,'/api/session');return new Response(JSON.stringify({signedIn:false,userId:null}),{headers:{'content-type':'application/json'}});},
   setTimeout(fn,delay=0,...args){const id=++timerId;timers.set(id,{fn,delay,args});return id;},clearTimeout:id=>timers.delete(id),setInterval:()=>++timerId,clearInterval(){},requestAnimationFrame:fn=>{frames.push(fn);return frames.length;},cancelAnimationFrame(){}};
  vm.createContext(context);
- vm.runInContext(source+'\nglobalThis.__testApp={s,contentReady,catalogLoader,initialize,reconnect,sync,go,openPopup,closePopup,startDirect,createRun,resume,exitRun,endRun,submit,advance,intro,exercise,say,speech,acceptRemoteDrafts,persistLocal,routeContext,openAuth,submitAuth,logout,authForm,profile};',context,{filename:'client/app.mjs'});
+ vm.runInContext(source+'\nglobalThis.__testApp={s,contentReady,catalogLoader,initialize,reconnect,sync,go,openPopup,closePopup,startDirect,createRun,resume,exitRun,endRun,submit,advance,intro,exercise,say,speech,acceptRemoteDrafts,persistLocal,routeContext,openAuth,submitAuth,logout,authForm,profile,changeAuthMode,changePassword,openPasswordForm,openDevices,revokeDevice,resendVerification,deviceList,passwordForm};',context,{filename:'client/app.mjs'});
  app=context.__testApp;await app.contentReady;
  t.after(()=>{app.speech.destroy();timers.clear();frames.length=0;});
  await app.initialize();app.startDirect();
@@ -242,4 +242,91 @@ test('Sites keeps its ChatGPT login link and never opens the local account form'
  const link=vnodes(x.app.profile()).find(node=>node.type==='a'&&node.props.href.includes('signin-with-chatgpt'));
  assert(link);assert.equal(link.props.href,'/signin-with-chatgpt?return_to=/');
  assert.equal(x.registrations[0].url,'/sw.js');assert.equal(x.registrations[0].options.scope,'/');
+});
+
+// T20 account flows on the client.
+test('forgot password posts only the email and shows the same notice either way',async t=>{
+ const x=await client(t,{config:nativeConfig,request:()=>Response.json({ok:true})});
+ x.app.openAuth();x.app.changeAuthMode('forgot');assert.equal(vnodes(x.app.authForm()).filter(node=>node.type==='Field').length,1);
+ x.app.s.authEmail=' person@example.test ';await x.app.submitAuth();
+ assert.equal(x.requests[0].path,'/wordtrail/api/auth/forgot');assert.deepEqual(JSON.parse(x.requests[0].options.body),{email:'person@example.test'});
+ assert.match(x.app.s.authNotice,/如果这个邮箱已注册/);assert.equal(x.app.s.authError,'');
+});
+
+test('a reset link opens the new-password form and signs in with the new password',async t=>{
+ const token='A'.repeat(43),server=authServer();
+ const x=await client(t,{config:nativeConfig,location:{hash:'#reset='+token,pathname:'/wordtrail/',search:''},request:(path,options)=>{
+  if(path==='/wordtrail/api/auth/reset'){
+   const body=JSON.parse(options.body);assert.deepEqual(body,{token,password:'new password 123'});
+   return server.request('/wordtrail/api/auth/login',{...options,body:JSON.stringify({email:'person@example.test',password:body.password})});
+  }
+  return server.request(path,options);
+ }});
+ assert.equal(x.app.s.authMode,'reset');assert.equal(x.app.s.resetToken,token);
+ x.connection.online=true;x.app.openPopup('auth');assert.equal(x.app.s.popup,'auth');
+ Object.assign(x.app.s,{authPassword:'short',authConfirm:'short'});await x.app.submitAuth();
+ assert.match(x.app.s.authError,/8 位/);assert.equal(x.requests.length,0);
+ Object.assign(x.app.s,{authPassword:'new password 123',authConfirm:'new password 123'});await x.app.submitAuth();
+ assert.equal(x.app.s.identity.userId,'local_account');assert.equal(x.app.s.resetToken,'');assert.equal(x.app.s.authPassword,'');
+ assert.equal(x.app.s.authMode,'login');assert.equal(x.app.s.popup,'');
+});
+
+test('a malformed reset link never reaches the server',async t=>{
+ const x=await client(t,{config:nativeConfig,location:{hash:'#reset=not-a-token',pathname:'/wordtrail/',search:''},request:()=>{throw new Error('no request expected');}});
+ assert.equal(x.app.s.resetToken,'');x.app.openPopup('auth');
+ Object.assign(x.app.s,{authPassword:'new password 123',authConfirm:'new password 123'});await x.app.submitAuth();
+ assert.match(x.app.s.authError,/链接无效/);assert.equal(x.requests.length,0);
+});
+
+test('a verification link is confirmed and the profile then shows the verified state',async t=>{
+ const token='B'.repeat(43);let verified=false;
+ const x=await client(t,{config:nativeConfig,location:{hash:'#verify='+token,pathname:'/wordtrail/',search:''},request:async(path,options)=>{
+  if(path==='/wordtrail/api/auth/verify'){assert.deepEqual(JSON.parse(options.body),{token});verified=true;return Response.json({verified:true});}
+  if(path==='/wordtrail/api/session')return Response.json({signedIn:true,userId:'local_account',email:'person@example.test',emailVerified:verified});
+  if(path==='/wordtrail/api/state')return Response.json({userId:'local_account',events:[],drafts:[],nextCursor:null});
+  if(path==='/wordtrail/api/sync'){const body=JSON.parse(options.body);return Response.json({userId:'local_account',accepted:body.events.map(event=>event.id),drafts:body.drafts});}
+  throw new Error('Unexpected request: '+path);
+ }});
+ for(let i=0;i<10&&!verified;i++)await nextTurn();
+ for(let i=0;i<10&&x.app.s.notice!=='邮箱已验证。';i++)await nextTurn();
+ assert.equal(verified,true);assert.equal(x.app.s.notice,'邮箱已验证。');
+ x.connection.online=true;await x.app.reconnect();
+ assert.equal(x.app.s.identity.emailVerified,true);
+ const texts=vnodes(x.app.profile()).map(node=>node?.children);
+ assert(texts.includes('邮箱已验证'));assert(!texts.includes('发送验证邮件'));
+});
+
+test('signed-in local accounts can resend verification, change password and sign out another device',async t=>{
+ const server=authServer(),calls=[];
+ const sessions=[{id:'here',device:'Windows · Chrome',createdAt:1,lastSeenAt:Date.now(),current:true},{id:'phone',device:'iPhone · Safari',createdAt:1,lastSeenAt:Date.now()-2*3600000,current:false}];
+ const x=await client(t,{config:nativeConfig,request:(path,options)=>{
+  const route=path.slice('/wordtrail'.length),body=options.body?JSON.parse(options.body):null;
+  if(route.startsWith('/api/account/'))calls.push({route,body});
+  if(route==='/api/account/verify-email')return Response.json({sent:true,verified:false});
+  if(route==='/api/account/password')return Response.json({ok:true,signedOut:1});
+  if(route==='/api/account/sessions')return Response.json({sessions});
+  if(route==='/api/account/sessions/revoke'){sessions.splice(sessions.findIndex(row=>row.id===body.id),1);return Response.json({ok:true,current:false});}
+  return server.request(path,options);
+ }});
+ x.connection.online=true;
+ assert(!vnodes(x.app.profile()).some(node=>node?.children==='账户安全'||node?.children==='邮箱未验证'));
+ x.app.openAuth();Object.assign(x.app.s,{authEmail:'person@example.test',authPassword:'correct horse 123'});await x.app.submitAuth();
+ assert(vnodes(x.app.profile()).some(node=>node?.children==='邮箱未验证'));
+ await x.app.resendVerification();assert.equal(calls[0].route,'/api/account/verify-email');assert.match(x.app.s.notice,/验证邮件已发送/);
+ x.app.openPasswordForm();assert.equal(x.app.s.popup,'password');assert.equal(vnodes(x.app.passwordForm()).filter(node=>node.type==='Field').length,3);
+ Object.assign(x.app.s,{passwordCurrent:'correct horse 123',passwordNext:'correct horse 123',passwordConfirm:'correct horse 123'});await x.app.changePassword();
+ assert.match(x.app.s.passwordError,/不能与当前密码相同/);assert.equal(calls.length,1);
+ Object.assign(x.app.s,{passwordNext:'new horse 4567',passwordConfirm:'new horse 4567'});await x.app.changePassword();
+ assert.deepEqual(calls[1],{route:'/api/account/password',body:{current:'correct horse 123',password:'new horse 4567'}});
+ assert.equal(x.app.s.popup,'');assert.equal(x.app.s.passwordCurrent,'');assert.match(x.app.s.notice,/其他 1 台设备/);
+ await x.app.openDevices();assert.equal(x.app.s.popup,'devices');assert.equal(x.app.s.devices.length,2);
+ assert.equal(vnodes(x.app.deviceList()).filter(node=>node?.type==='li').length,2);
+ await x.app.revokeDevice('phone');assert.deepEqual(calls.at(-1),{route:'/api/account/sessions/revoke',body:{id:'phone'}});
+ assert.deepEqual(x.app.s.devices.map(device=>device.id),['here']);assert.equal(x.app.s.identity.signedIn,true);
+});
+
+test('password and device sheets cannot open for guests',async t=>{
+ const x=await client(t,{config:nativeConfig});
+ x.app.openPasswordForm();assert.equal(x.app.s.popup,'');
+ x.app.openPopup('devices');assert.equal(x.app.s.popup,'');
 });

@@ -2,7 +2,19 @@
 import {formatMinutes,learningActivity} from '../../shared/activity.mjs';
 import {NEW_WORD_GOALS,REVIEW_LIMITS,goalForNewWords,dayKey,isDay} from '../../shared/core.mjs';
 export function createProfilePage(ctx){
-const {book,button,h,icon,localAuth,logout,openAuth,openPopup,s,sectionTitle,setPreferences,state,textButton,weekStrip}=ctx;
+const {book,button,h,icon,localAuth,logout,openAuth,openDevices,openPasswordForm,openPopup,resendVerification,s,sectionTitle,setPreferences,state,textButton,weekStrip}=ctx;
+// T20: verification status, password change and signed-in devices for local accounts.
+function accountCard(){
+ if(!localAuth||!s.identity?.signedIn)return null;
+ const verified=!!s.identity.emailVerified;
+ return h('section',{class:'goal-setting-card account-card'},[
+  sectionTitle('账户安全'),
+  h('div',{class:'account-email-row'},[h('span',{class:['account-badge',verified?'is-verified':'is-unverified']},verified?'邮箱已验证':'邮箱未验证'),verified?null:textButton('发送验证邮件',()=>void resendVerification())]),
+  verified?null:h('p',{class:'setting-note'},'验证后可以用邮件找回密码；不验证也不影响学习。'),
+  button('修改密码',()=>openPasswordForm(),{block:true,class:'about-row account-password app-button'}),
+  button('登录设备',()=>void openDevices(),{block:true,class:'about-row account-devices app-button'})
+ ]);
+}
 function profile(){
  const completed=Object.keys(state.value.completed).length,activity=learningActivity(s.events,s.now);
  const milestones=[['第一小课',completed>=1,'book'],['温故知新',Object.values(state.value.runs).some(row=>row.complete&&row.kind==='review'),'review'],['三日坚持',state.value.streak>=3,'fire']];
@@ -14,6 +26,7 @@ function profile(){
   h('section',{class:'goal-setting-card review-limit-card'},[sectionTitle('每日复习上限'),h('div',{class:'goal-options'},REVIEW_LIMITS.map(n=>button(String(n),()=>setPreferences({reviewLimit:n}),{class:['goal-button app-button',state.value.reviewLimit===n?'is-selected':''],'aria-pressed':state.value.reviewLimit===n,'aria-label':'每天最多复习 '+n+' 个单词'}))),h('p',{class:'setting-note'},'超出上限的到期单词顺延到之后几天，逾期最久的先复习。')]),
   h('section',{class:'goal-setting-card exam-date-card'},[sectionTitle('考试日期'),h('div',{class:'exam-date-row'},[h('label',{for:'exam-date',class:'sr-only'},'考试日期'),h('input',{id:'exam-date',type:'date',class:'exam-date-input',value:state.value.examDate,min:dayKey(s.now),onChange:event=>{const v=event?.target?.value??'';if(v===''||isDay(v))setPreferences({examDate:v});}}),state.value.examDate?textButton('清除',()=>setPreferences({examDate:''})):null]),h('p',{class:'setting-note'},state.value.examDate?'首页会显示距考试的天数。':'设置后首页会显示倒计时。')]),
   h('section',{class:'goal-setting-card theme-setting-card'},[sectionTitle('外观'),h('div',{class:'goal-options'},[['system','跟随系统'],['light','浅色'],['dark','深色']].map(([value,label])=>button(label,()=>setPreferences({theme:value}),{class:['goal-button app-button',state.value.theme===value?'is-selected':''],'aria-pressed':state.value.theme===value})))]),
+  accountCard(),
   h('section',{class:'milestone-card'},[sectionTitle('学习里程碑'),h('div',{class:'milestone-list'},milestones.map(([label,earned,symbol])=>h('div',{class:['milestone',earned?'is-earned':''],'aria-label':label+(earned?'，已获得':'，未获得')},[h('span',{class:'milestone-symbol'},icon(earned?symbol:'lock',23)),h('span',label)])))]),
   h('div',{class:'learner-settings'},[h('div',{class:'experience-row'},[h('span',[icon('flag',18),'学习经验']),h('strong',state.value.xp+' XP')]),button(h('span',[icon('help',18),'关于词途']),()=>openPopup('about'),{block:true,class:'about-row app-button'}),localAuth&&s.identity?.signedIn?button('退出登录',()=>void logout(),{block:true,loading:s.authBusy,disabled:s.authBusy,class:'about-row account-logout app-button'}):null]),
   localAuth&&s.accountError?h('p',{class:'inline-warning',role:'alert'},s.accountError):null,
