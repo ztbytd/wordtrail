@@ -169,11 +169,15 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
 
 function nodeBody(request){
  return new Promise((resolve,reject)=>{
-  const chunks=[];let size=0,done=false;
-  const fail=error=>{if(done)return;done=true;request.pause();reject(error);};
-  request.on('data',chunk=>{if(done)return;size+=chunk.length;if(size>BODY_LIMIT){fail(new HttpError(413,'请求过大'));return;}chunks.push(chunk);});
-  request.once('end',()=>{if(!done){done=true;resolve(Buffer.concat(chunks,size));}});
-  request.once('error',()=>fail(new HttpError(400,'请求数据不完整')));request.once('aborted',()=>fail(new HttpError(400,'请求数据不完整')));
+  const chunks=[];let size=0,over=false,settled=false;
+  // An over-limit body is still drained to its end instead of abandoned: Node
+  // resets the TCP connection (ECONNRESET for the client) if it is closed
+  // while bytes the client is still sending sit unread in the socket buffer.
+  const finish=()=>{if(settled)return;settled=true;if(over)reject(new HttpError(413,'请求过大'));else resolve(Buffer.concat(chunks,size));};
+  request.on('data',chunk=>{size+=chunk.length;if(size>BODY_LIMIT){over=true;return;}chunks.push(chunk);});
+  request.once('end',finish);
+  request.once('error',()=>{if(settled)return;settled=true;reject(new HttpError(400,'请求数据不完整'));});
+  request.once('aborted',()=>{if(settled)return;settled=true;reject(new HttpError(400,'请求数据不完整'));});
  });
 }
 
@@ -182,14 +186,16 @@ export function createNativeServer(handle,config){
   let result;
   try{
    if(!req.url?.startsWith('/')||req.url.startsWith('//'))throw new HttpError(400,'请求地址无效');
-   if(Number(req.headers['content-length'])>BODY_LIMIT)throw new HttpError(413,'请求过大');
    const headers=new Headers();for(const [key,value] of Object.entries(req.headers))if(value!==undefined)headers.set(key,Array.isArray(value)?value.join(','):value);
+   // The size cap is enforced by nodeBody as bytes actually arrive (it drains
+   // the rest before rejecting), not from the declared content-length header,
+   // so a request is never abandoned half-read.
    const body=['GET','HEAD'].includes(req.method)?undefined:await nodeBody(req);
    result=await handle(new Request(config.origin+req.url,{method:req.method,headers,...body!==undefined?{body}: {}}),{remoteAddress:req.socket.remoteAddress});
   }catch(error){result=response({error:error instanceof HttpError?error.message:'服务暂时不可用'},error instanceof HttpError?error.status:503);}
   if(res.destroyed)return;
   res.writeHead(result.status,{...Object.fromEntries(result.headers),...result.status===413?{connection:'close'}:{}});
-  res.end(Buffer.from(await result.arrayBuffer()),()=>{if(result.status===413)req.destroy();});
+  res.end(Buffer.from(await result.arrayBuffer()));
  });
  server.requestTimeout=30000;server.headersTimeout=10000;server.keepAliveTimeout=5000;server.setTimeout(15000,socket=>socket.destroy());
  server.on('clientError',(_,socket)=>{if(socket.writable)socket.end('HTTP/1.1 400 Bad Request\r\nConnection: close\r\n\r\n');});
