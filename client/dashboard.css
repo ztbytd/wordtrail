@@ -255,3 +255,56 @@
 #wordtrail-app .course-group.is-current .course-group-toggle.van-button{box-shadow:inset 0 0 0 1.5px var(--w2-accent,#2563eb)}
 #wordtrail-app .course-group-body{margin-top:12px}
 #wordtrail-app .course-empty{padding:24px 0;text-align:center;color:var(--w2-muted);font-size:14px}
+
+/* UI consistency pass: one title scale, one card surface (background + border + radius), one control style. */
+#wordtrail-app .is-dashboard{--w2-card-radius:18px;--w2-card-pad:18px}
+/* Page titles and top bars: same size and height on every tab page. */
+#wordtrail-app .is-dashboard .w2-main .dashboard-header{height:56px;margin-bottom:0}
+#wordtrail-app .is-dashboard .w2-main .dashboard-title h1{font-size:22px;font-weight:650;line-height:1.5;letter-spacing:-.4px}
+/* Section titles inside cards share one size. */
+#wordtrail-app .is-dashboard .dashboard-section-title h2{font-size:16px;font-weight:600;line-height:1.6}
+#wordtrail-app .is-dashboard .daily-goal-copy h2,#wordtrail-app .is-dashboard .course-unit-title h2{font-size:15px}
+/* Cards: same background, 1px border and radius. */
+#wordtrail-app .is-dashboard .daily-goal-card,#wordtrail-app .is-dashboard .activity-card,#wordtrail-app .is-dashboard .goal-setting-card,#wordtrail-app .is-dashboard .milestone-card,#wordtrail-app .is-dashboard .review-focus-card,#wordtrail-app .is-dashboard .review-word-list,#wordtrail-app .is-dashboard .learner-stat-grid,#wordtrail-app .is-dashboard .learner-settings,#wordtrail-app .is-dashboard .course-book-summary,#wordtrail-app .is-dashboard .course-unit-list,#wordtrail-app .is-dashboard .preview-word-list,#wordtrail-app .is-dashboard .result-stat-grid,#wordtrail-app .is-dashboard .learning-shortcut.van-button,#wordtrail-app .is-dashboard .course-group-toggle.van-button{background:var(--w2-surface);border:1px solid var(--w2-line);border-radius:var(--w2-card-radius)}
+#wordtrail-app .is-dashboard .study-hero{border-radius:20px}
+#wordtrail-app .is-dashboard .daily-goal-card{padding:16px var(--w2-card-pad)}
+#wordtrail-app .is-dashboard .review-focus-card{padding:var(--w2-card-pad)}
+#wordtrail-app .is-dashboard .review-word-list,#wordtrail-app .is-dashboard .preview-word-list,#wordtrail-app .is-dashboard .learner-settings{padding-left:var(--w2-card-pad);padding-right:var(--w2-card-pad)}
+/* Option buttons (goal, scope, filter): same height, background and border. */
+#wordtrail-app .is-dashboard .goal-setting-card .goal-button.van-button:not(.is-selected){background:var(--w2-bg);border:1px solid var(--w2-line)}
+#wordtrail-app .is-dashboard .goal-setting-card .goal-button.van-button,#wordtrail-app .is-dashboard .review-limit-card .goal-button.van-button{height:42px;font-size:14px;border-radius:11px}
+#wordtrail-app .is-dashboard .review-filter.van-button:not(.is-selected){background:var(--w2-surface);border:1px solid var(--w2-line)}
+#wordtrail-app .is-dashboard .review-filter.is-selected.van-button{border-color:var(--w2-blue)}
+#wordtrail-app .is-dashboard .review-filter.van-button{height:34px;font-size:13px}
+/* Explanatory notes under controls: restore the spacing the global p reset removed. */
+#wordtrail-app .goal-setting-card .setting-note{margin-top:12px;line-height:1.7}
+#wordtrail-app .goal-setting-card .exam-date-row+.setting-note{margin-top:10px}
+/* Tab pages: the title sits at the same height on home, review and course pages. */
+#wordtrail-app .is-dashboard .view-review{padding-top:0}
+/* Course page: theme-coloured current group, readable group header, muted locked status. */
+#wordtrail-app .course-group.is-current .course-group-toggle.van-button{box-shadow:none;border-color:var(--w2-blue)}
+#wordtrail-app .course-group-head>span:first-child{flex:1;min-width:0}
+#wordtrail-app .course-group-head .app-icon{color:var(--w2-muted);transition:transform .15s}
+#wordtrail-app .course-group-toggle[aria-expanded=true] .app-icon{transform:rotate(-90deg)}
+#wordtrail-app .course-group-head strong{font-size:15px;font-weight:600}
+#wordtrail-app .course-row.van-button:disabled .course-row-status{color:var(--w2-muted)}
+#wordtrail-app .unit-number{border:1px solid var(--w2-line)}
+/* Sub pages: library header matches the course and lesson headers (left aligned, same size and height). */
+#wordtrail-app .book-library-top{height:56px;justify-content:flex-start;gap:7px;margin-bottom:0}
+#wordtrail-app .book-library-top h1{flex:1;font-size:22px;font-weight:650;line-height:1.5;letter-spacing:-.4px}
+#wordtrail-app .library-top-spacer{display:none}
+#wordtrail-app .library-back.van-button{width:36px;height:42px;margin-left:-9px}
+/* Library: search box and list get the same border as every other card. */
+#wordtrail-app .book-library-search .van-search__content{border:1px solid var(--w2-line)}
+#wordtrail-app .view-library .book-group-list{border:1px solid var(--w2-line)}
+/* Practice: answer options get a visible border in the default state (selected/right/wrong keep their own colours). */
+#wordtrail-app .view-exercise .w2-answer.van-button:not([class*="is-"]){border:1px solid light-dark(#d9e0f2,#ffffff1f)}
+/* Wrong-answer feedback: answer text and the word-entry link sit on one aligned row with a gap. */
+#wordtrail-app .practice-feedback .feedback-answer{display:flex;align-items:center;flex-wrap:wrap;gap:2px 10px}
+#wordtrail-app .practice-feedback .feedback-answer>strong{flex:1 1 auto;min-width:0}
+#wordtrail-app .practice-feedback .feedback-answer .w2-text-button.van-button{flex:none;height:28px;padding:0;color:var(--w2-blue)}
+#wordtrail-app .practice-feedback .feedback-answer>span:first-child{margin-right:-8px}
+/* Plan card: keep words and numbers together when a line wraps; tighter spacing on narrow phones. */
+#wordtrail-app .daily-goal-copy p{word-break:keep-all;overflow-wrap:normal}
+#wordtrail-app .daily-goal-card .w2-text-button.van-button{min-width:0;flex-shrink:0}
+@media(max-width:370px){#wordtrail-app .is-dashboard .daily-goal-card{gap:10px;padding:14px}#wordtrail-app .daily-goal-card .w2-text-button.van-button{padding:0 2px}}
