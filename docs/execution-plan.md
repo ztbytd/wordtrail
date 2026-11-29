@@ -145,7 +145,7 @@
 - `server/mail.mjs`：SMTP 配置写在环境变量；**未配置时把邮件内容写入日志**（开发和测试都能用）。
 - 迁移 `postgres/0003_accounts.sql`：`email_verified_at`、`password_resets`、`email_verifications`，会话增加 `user_agent` / `last_seen_at`。
 - 功能：找回密码（30 分钟一次性链接，成功后注销其他会话，不暴露邮箱是否注册）、邮箱验证（不阻断学习）、修改密码、登录设备列表与单独退出。
-- 验收：API 测试（`tests/accounts.test.mjs`）与前端测试（`tests/client-ui.test.mjs`）全部覆盖；限流生效；PostgreSQL 集成测试的迁移清单已更新，但尚未在真实数据库上跑过（本机没有 PostgreSQL）。
+- 验收：API 测试（`tests/accounts.test.mjs`）与前端测试（`tests/client-ui.test.mjs`）全部覆盖；限流生效；PostgreSQL 集成测试（`tests/native-postgres.integration.mjs`）已在真实 PostgreSQL 16 上跑通，迁移 0001–0006 全部应用成功。
 
 **T21 运维基础**（✅ 已完成；异地备份不做）
 - `/api/health`：版本、数据库状态、迁移版本；发布脚本切换后调用确认。
@@ -160,7 +160,7 @@
 - 每日汇总任务（systemd timer）写入 `daily_metrics`：日活、次日 / 7 日 / 30 日留存、激活率、课次与时长、听辨跳过率、复习完成率。
 - 题目质量：首次正确率、各干扰项被选比例、平均耗时。
 - 新增 `role` 字段与仅管理员可访问的「数据」页。
-- 实际做法：迁移 `postgres/0005_metrics.sql` 增加 `wordtrail_users.role`（`user` / `admin`，默认 `user`）以及 `daily_metrics`、`question_daily` 两张表（`drizzle/0004_metrics.sql` 为不含 `role` 的镜像）。`server/metrics.mjs` 的 `summarizeDay` 是纯函数，`scripts/compute-metrics.mjs` 默认重算最近 3 个已结束日，用 upsert 写入，重复运行结果一致；日期按中国时间划分。systemd timer 每天 00:20（16:20 UTC）运行，由 `release.sh` 在 API 健康后安装，失败或回退时恢复或移除。题目质量只列首次作答不少于 5 次的题，按首次正确率从低到高；干扰项选择比例只统计词义和语境题，每题最多记 20 个。`GET /api/metrics?days=N` 仅管理员（未登录 401，非管理员 403）；「我的」页对管理员显示「数据」入口，非管理员进入该页会被送回「我的」。`scripts/set-role.mjs <邮箱> <admin|user>` 设置角色。验收由 `tests/t22-t24.test.mjs` 与 `deploy/deployment.test.mjs` 覆盖；PostgreSQL 专用写法（`ON CONFLICT`、`ANY($2)`）尚未在真实数据库上跑过。
+- 实际做法：迁移 `postgres/0005_metrics.sql` 增加 `wordtrail_users.role`（`user` / `admin`，默认 `user`）以及 `daily_metrics`、`question_daily` 两张表（`drizzle/0004_metrics.sql` 为不含 `role` 的镜像）。`server/metrics.mjs` 的 `summarizeDay` 是纯函数，`scripts/compute-metrics.mjs` 默认重算最近 3 个已结束日，用 upsert 写入，重复运行结果一致；日期按中国时间划分。systemd timer 每天 00:20（16:20 UTC）运行，由 `release.sh` 在 API 健康后安装，失败或回退时恢复或移除。题目质量只列首次作答不少于 5 次的题，按首次正确率从低到高；干扰项选择比例只统计词义和语境题，每题最多记 20 个。`GET /api/metrics?days=N` 仅管理员（未登录 401，非管理员 403）；「我的」页对管理员显示「数据」入口，非管理员进入该页会被送回「我的」。`scripts/set-role.mjs <邮箱> <admin|user>` 设置角色。验收由 `tests/t22-t24.test.mjs` 与 `deploy/deployment.test.mjs` 覆盖；PostgreSQL 专用写法（`ON CONFLICT`、`ANY($2)`、`SUM(...)::float`）已在真实 PostgreSQL 16 上由 `tests/t22-t24.postgres.integration.mjs` 验证（CI 中运行），三个命令行脚本也在真实库上跑通。
 
 **T23 权益与兑换码**（✅ 已完成）
 - 新表 `entitlements`、`redeem_codes`；`books.json` 增加 `access: free / premium`；付费词书免费试学第一单元；权益判断集中在一个函数。
