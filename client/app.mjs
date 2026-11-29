@@ -125,6 +125,7 @@ async function sync(){
    if(!current())return;
    const shards=catalogLoader.forRecords({records:remote.drafts});if(!catalogLoader.has(shards)){await catalogLoader.load(shards);if(!current())return;}
    s.ack=[...new Set([...s.ack,...remote.accepted])];acceptRemoteDrafts(remote.drafts);remaining=remaining.slice(batch.length);persistLocal({schedule:false,stamp:false});
+   if(remote.refused?.length)flash('有学习记录属于未解锁的单元，没有保存到云端。');
   }
   let cursor=null;
   do{

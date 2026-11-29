@@ -1,4 +1,5 @@
 import {sanitizeEvent} from '../shared/core.mjs';
+import {eventLocked} from '../shared/entitlements.mjs';
 import {sanitizeDraftRecord,mergeDraftRecords,draftRecordKey} from '../shared/drafts.mjs';
 import {currentSnapshot,refreshSnapshot} from './snapshots.mjs';
 const json=(data,status=200)=>Response.json(data,{status,headers:{'cache-control':'no-store','x-content-type-options':'nosniff'}});
@@ -49,12 +50,21 @@ export async function api(request,env,c){
   if(!Array.isArray(incomingDrafts)||incomingDrafts.length>100)return json({error:'单次最多同步100项练习快照'},400);
   const now=Date.now();let events,drafts;
   try{events=incomingEvents.map(event=>sanitizeEvent(event,c,now));drafts=mergeDraftRecords(incomingDrafts.map(record=>sanitizeDraftRecord(record,c,now)));}catch(error){return json({error:error.message},400);}
-  const statements=events.map(event=>env.DB.prepare('INSERT OR IGNORE INTO learning_events (user_id,event_id,event_json,occurred_at,created_at) VALUES (?,?,?,?,?)').bind(userId,event.id,JSON.stringify(event),event.at,now));
+  // T23: finished lessons and challenges in a locked unit of a premium book are
+  // not stored. They are still acknowledged (`accepted`) so the client does not
+  // retry them forever, and listed in `refused` so it can tell the user.
+  let refused=new Set();
+  if(typeof env.entitlements==='function'&&events.some(event=>event.type==='run_complete'&&(event.kind==='lesson'||event.kind==='challenge'))){
+   const owned=await env.entitlements(userId);
+   refused=new Set(events.filter(event=>eventLocked(c,event,owned,now)).map(event=>event.id));
+  }
+  const kept=events.filter(event=>!refused.has(event.id));
+  const statements=kept.map(event=>env.DB.prepare('INSERT OR IGNORE INTO learning_events (user_id,event_id,event_json,occurred_at,created_at) VALUES (?,?,?,?,?)').bind(userId,event.id,JSON.stringify(event),event.at,now));
   for(const record of drafts)statements.push(env.DB.prepare('INSERT INTO learning_drafts (user_id,book_id,run_id,started_at,changed_at,status,sort_key,draft_json) VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(user_id,book_id) DO UPDATE SET run_id = excluded.run_id, started_at = excluded.started_at, changed_at = excluded.changed_at, status = excluded.status, sort_key = excluded.sort_key, draft_json = excluded.draft_json WHERE excluded.sort_key > learning_drafts.sort_key').bind(userId,record.bookId,record.runId,record.startedAt,record.changedAt,record.status,draftRecordKey(record),JSON.stringify(record)));
   if(statements.length)await env.DB.batch(statements);
   // The snapshot is a cache: a failure to refresh it never fails the sync.
-  if(events.length)try{await refreshSnapshot(env,userId);}catch{}
-  return json({userId,accepted:events.map(event=>event.id),drafts:await storedDrafts(env,userId),syncedAt:now});
+  if(kept.length)try{await refreshSnapshot(env,userId);}catch{}
+  return json({userId,accepted:events.map(event=>event.id),...refused.size&&{refused:[...refused]},drafts:await storedDrafts(env,userId),syncedAt:now});
  }
  if(url.pathname==='/api/feedback'){
   if(typeof raw.id!=='string'||!/^[a-zA-Z0-9_-]{6,90}$/.test(raw.id)||typeof raw.qid!=='string'||typeof raw.message!=='string'||!raw.message.trim()||raw.message.length>1000)return json({error:'请填写有效反馈（最多1000字）'},400);

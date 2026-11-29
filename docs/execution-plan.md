@@ -166,7 +166,7 @@
 - 新表 `entitlements`、`redeem_codes`；`books.json` 增加 `access: free / premium`；付费词书免费试学第一单元；权益判断集中在一个函数。
 - 生成兑换码的命令行脚本。
 - 验收：权益过期、重复兑换、并发兑换测试通过。
-- 实际做法：迁移 `postgres/0006_entitlements.sql` 增加 `redeem_codes` 与 `entitlements`，并用唯一索引 `(user_id, code_hash)` 防止同一账号重复兑换。`books.json` 的 `access` 只允许 `free` 或 `premium`（缺省为免费，`validateCatalog` 校验），现有两本词书均标为 `free`。访问判断只在 `shared/entitlements.mjs`（`bookAccess`、`unitAccessible`）：付费词书所有人可学第一单元，其余单元需要未过期的权益。兑换码 12 位、字符表去掉易混字符，显示为 `XXXX-XXXX-XXXX`，库里只存 SHA-256 摘要；兑换用一条带 `used_count<max_uses` 条件的 `UPDATE`，并发下不会超发；已有权益在剩余时间上顺延；每账号 15 分钟最多 10 次。接口 `GET /api/entitlements`、`POST /api/redeem`（无效 400、已兑换 409），`/api/session` 同时返回权益。`scripts/redeem-codes.mjs` 生成兑换码。客户端：「我的」页有兑换入口，锁定的单元显示「兑换码解锁」。**限制：权益只在客户端强制，`/api/state` 与 `/api/sync` 不按权益拦截学习数据**；本批没有付费词书，因此暂时没有实际影响，上线付费词书前需要补服务端校验。
+- 实际做法：迁移 `postgres/0006_entitlements.sql` 增加 `redeem_codes` 与 `entitlements`，并用唯一索引 `(user_id, code_hash)` 防止同一账号重复兑换。`books.json` 的 `access` 只允许 `free` 或 `premium`（缺省为免费，`validateCatalog` 校验），现有两本词书均标为 `free`。访问判断只在 `shared/entitlements.mjs`（`bookAccess`、`unitAccessible`）：付费词书所有人可学第一单元，其余单元需要未过期的权益。兑换码 12 位、字符表去掉易混字符，显示为 `XXXX-XXXX-XXXX`，库里只存 SHA-256 摘要；兑换用一条带 `used_count<max_uses` 条件的 `UPDATE`，并发下不会超发；已有权益在剩余时间上顺延；每账号 15 分钟最多 10 次。接口 `GET /api/entitlements`、`POST /api/redeem`（无效 400、已兑换 409），`/api/session` 同时返回权益。`scripts/redeem-codes.mjs` 生成兑换码。客户端：「我的」页有兑换入口，锁定的单元显示「兑换码解锁」。服务端校验：`/api/sync` 对付费词书未解锁单元的「课程 / 挑战完成」记录不保存，但仍计入 `accepted` 避免客户端无限重试，并在响应里用 `refused` 列出 ID（`shared/entitlements.mjs` 的 `eventLocked`，课程 ID 里的单元也会核对，伪造 `unitIndex` 无效）。作答记录、练习快照、复习与摸底不拦截：它们不构成解锁进度，且拦截快照会造成同步无限重试。验收由 `tests/entitlement-enforcement.test.mjs` 覆盖。
 
 **T24 多端准备**（✅ 已完成）
 - 服务端在保留 cookie 的同时支持 `Authorization: Bearer` 令牌。

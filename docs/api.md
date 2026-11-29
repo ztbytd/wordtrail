@@ -72,6 +72,7 @@
 
 ### `POST /api/sync`
 需登录。请求：`{"events":[…最多200],"drafts":[…最多100]}`。响应：`{"userId","accepted":[事件ID],"drafts":[…],"syncedAt"}`。记录按 ID 去重，重复提交安全。
+付费词书（`access` 为 `premium`）里，账号没有有效权益时，未解锁单元的「课程 / 挑战完成」记录不会保存：它们仍出现在 `accepted` 里（客户端不再重试），同时列在响应的 `refused`（记录 ID 数组，没有被拒记录时不返回该字段）。作答、设置、复习、摸底和收藏记录不受影响。
 
 ### `POST /api/feedback`
 需登录。请求：`{"id":"…","qid":"…","message":"…"}`（最多 1000 字）。响应：`{"userId","ok":true}`。

@@ -196,7 +196,7 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
     if(path.startsWith('/api/account/'))return await accounts.account(path,request.method,body,user);
     if(user)headers.set('oai-authenticated-user-id',user.id);
     const internal=new URL(request.url);internal.pathname=path;
-    const result=await api(new Request(internal,{method:request.method,headers,...body!==null?{body}: {}}),{DB},catalog);
+    const result=await api(new Request(internal,{method:request.method,headers,...body!==null?{body}: {}}),{DB,entitlements:id=>entitlements.list(id)},catalog);
     if(path==='/api/session'&&result.ok){const data=await result.json();return response({...data,email:user?.email||null,emailVerified:!!user?.emailVerified,role:user?.role||'user',entitlements:user?await entitlements.list(user.id):[]});}
     return result;
    }catch(error){
