@@ -11,6 +11,8 @@ BACKUPS=/var/backups/wordtrail
 ENV_FILE=/etc/wordtrail/wordtrail.env
 NODE=$ROOT/runtime/node/bin/node
 UNIT=/etc/systemd/system/wordtrail-api.service
+METRICS_SERVICE=/etc/systemd/system/wordtrail-metrics.service
+METRICS_TIMER=/etc/systemd/system/wordtrail-metrics.timer
 HEALTH=http://127.0.0.1:3101/wordtrail/api/health
 
 fail() { printf 'Wordtrail: %s\n' "$*" >&2; exit 1; }

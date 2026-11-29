@@ -24,6 +24,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run validate:content
+      - run: node scripts/check-shared-imports.mjs
       - run: npm test
         env:
           WORDTRAIL_TEST_DATABASE_URL: postgres://wordtrail_test:local-ci-only-password@127.0.0.1:5432/wordtrail_test

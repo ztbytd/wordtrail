@@ -18,6 +18,17 @@ systemctl stop wordtrail-api.service
 atomic_link "$previous_current" "$CURRENT"
 atomic_link "$previous_static" "$STATIC"
 install -m 0644 "$backup/wordtrail-api.service" "$UNIT"
+# The metrics timer follows the restored release: back to its recorded units, or removed if it did not exist.
+systemctl stop wordtrail-metrics.timer >/dev/null 2>&1 || true
+if [[ -f $backup/wordtrail-metrics.service && -f $backup/wordtrail-metrics.timer ]]; then
+  install -m 0644 "$backup/wordtrail-metrics.service" "$METRICS_SERVICE"
+  install -m 0644 "$backup/wordtrail-metrics.timer" "$METRICS_TIMER"
+  systemctl daemon-reload
+  systemctl enable --now wordtrail-metrics.timer >/dev/null 2>&1 || true
+else
+  systemctl disable wordtrail-metrics.timer >/dev/null 2>&1 || true
+  rm -f -- "$METRICS_SERVICE" "$METRICS_TIMER"
+fi
 systemctl daemon-reload
 systemctl restart wordtrail-api.service
 health_check || fail 'Previous service did not become healthy. No database restore was attempted.'

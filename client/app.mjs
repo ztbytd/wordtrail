@@ -14,6 +14,8 @@ import {createCoursesPage} from './pages/courses.mjs';
 import {createPracticePages} from './pages/practice.mjs';
 import {createReviewPage} from './pages/review.mjs';
 import {createProfilePage} from './pages/profile.mjs';
+import {createMetricsPage} from './pages/metrics.mjs';
+import {unitAccessible} from '../shared/entitlements.mjs';
 import {createWordPage} from './pages/word.mjs';
 import {createCatalogLoader,readRecords} from './catalog.mjs';
 const config=window.WORDTRAIL_CONFIG||{},basePath=normalizeBasePath(config.basePath),localAuth=config.authMode==='local';
@@ -26,6 +28,8 @@ const recordShards=userIds=>[...new Set(userIds)].flatMap(userId=>catalogLoader.
 const apiRequest=(url,options={})=>requestJSON(fetch,url,{...options,basePath});
 const {createApp,h,reactive,computed,onMounted,Button,Popup,Search,Progress,Tabbar,TabbarItem,ConfigProvider,Icon,Field}=window.WTUi;
 const uid=()=>crypto.randomUUID();
+// T23: premium books open their first unit for everyone; later units need an entitlement.
+const unitLocked=(bookId,unitIndex)=>{const b=C.books.find(x=>x.id===bookId);return !!b&&!unitAccessible(b,unitIndex,s.identity?.entitlements||[],Date.now());};
 const {s,state,book,lessons,activeLesson,currentQ,progressCount,snapshots}=createState({C,computed,reactive});
 // T20 account state: reset and verification links, password change, signed-in devices.
 Object.assign(s,{authNotice:'',resetToken:'',accountBusy:false,passwordCurrent:'',passwordNext:'',passwordConfirm:'',passwordError:'',devices:[],devicesLoading:false,devicesError:''});
@@ -47,7 +51,7 @@ const speech=createSpeechController({synth:window.speechSynthesis,Utterance:wind
 function routeContext(){return {wordId:s.wordId,runId:s.run?.id||(s.view==='summary'?s.summary?.run.id:null)||null,index:s.run?.index??null};}
 function focusQuestion(){const runId=s.run?.id,index=s.run?.index;requestAnimationFrame(()=>{if(s.view==='exercise'&&!s.popup&&s.run?.id===runId&&s.run?.index===index)document.querySelector('.practice-prompt-zone')?.focus({preventScroll:true});});}
 const navigation=createNavigation({host:window,read:()=>({view:s.view,popup:s.popup,context:routeContext()}),apply:target=>{
- const allowed=['onboarding','home','library','courses','intro','exercise','summary','review','profile'];
+ const allowed=['onboarding','home','library','courses','intro','exercise','summary','review','profile','metrics'];
  let view=allowed.includes(target.view)?target.view:'home',popup=target.popup;
  if(['exercise','intro'].includes(view)&&(!s.run||target.context?.runId!==s.run.id))view='home';
  if(view==='intro'&&s.run&&!s.run.preview)view='exercise';
@@ -56,7 +60,9 @@ const navigation=createNavigation({host:window,read:()=>({view:s.view,popup:s.po
  if(popup==='word'){if(C.words[target.context?.wordId])s.wordId=target.context.wordId;else popup='';}
  // A reset link may be opened on a device that is still signed in.
  if(popup==='auth'&&(!localAuth||(s.identity?.signedIn&&s.authMode!=='reset')))popup='';
- if(['password','devices'].includes(popup)&&(!localAuth||!s.identity?.signedIn))popup='';
+ if(['password','devices','redeem'].includes(popup)&&(!localAuth||!s.identity?.signedIn))popup='';
+ // The data page is for administrators; the server enforces it too.
+ if(view==='metrics'&&s.identity?.role!=='admin')view='profile';
  if(!s.popup&&popup)popupReturnFocus={element:document.activeElement,view:s.view,runId:s.run?.id,index:s.run?.index};
  speech.stop();s.view=view;s.popup=popup||'';s.notice='';window.scrollTo({top:0,behavior:'instant'});
  if(view==='exercise'&&!popup)focusQuestion();
@@ -245,6 +251,43 @@ async function openDevices(){
  if(!localAuth||!s.identity?.signedIn)return;
  s.devices=[];s.devicesError='';openPopup('devices');await loadDevices();
 }
+// T23: redeem a code for a premium book.
+const extraTitles={redeem:'兑换码'};
+function openRedeem(){
+ if(!localAuth)return;
+ if(!s.identity?.signedIn){openAuth();return;}
+ Object.assign(s,{redeemCode:'',redeemError:'',redeemBusy:false});openPopup('redeem');
+}
+async function submitRedeem(){
+ if(s.redeemBusy)return;
+ const code=String(s.redeemCode||'').trim();
+ if(!code){s.redeemError='请输入兑换码。';return;}
+ s.redeemBusy=true;s.redeemError='';
+ try{
+  const result=await apiRequest('/api/redeem',{method:'POST',body:{code}});
+  s.identity={...s.identity,entitlements:Array.isArray(result.entitlements)?result.entitlements:[]};
+  if(s.popup==='redeem')go(s.view,{replace:true});
+  const name=C.books.find(b=>b.id===result.bookId)?.name||'词书';
+  flash('已解锁「'+name+'」'+(result.expiresAt?'，有效期至 '+new Date(result.expiresAt).toLocaleDateString('zh-CN')+'。':'。'));
+ }catch(error){s.redeemError=authFailure(error);}
+ finally{s.redeemBusy=false;}
+}
+function redeemForm(){
+ return h('div',{class:'account-form redeem-form'},[
+  h('label',{for:'redeem-code',class:'sr-only'},'兑换码'),
+  h(Field,{id:'redeem-code',modelValue:s.redeemCode,'onUpdate:modelValue':v=>s.redeemCode=v,placeholder:'XXXX-XXXX-XXXX',maxlength:20,autocomplete:'off',class:'redeem-input','aria-label':'兑换码'}),
+  s.redeemError?h('p',{class:'inline-warning',role:'alert'},s.redeemError):null,
+  primary('兑换',()=>void submitRedeem(),s.redeemBusy||!String(s.redeemCode||'').trim())
+ ]);
+}
+// T22: the administrator data page.
+async function openMetrics(){
+ if(s.identity?.role!=='admin')return;
+ Object.assign(s,{metrics:null,metricsError:'',metricsLoading:true});go('metrics');
+ try{s.metrics=await apiRequest('/api/metrics?days=30');}
+ catch(error){s.metricsError=authFailure(error);}
+ finally{s.metricsLoading=false;}
+}
 async function revokeDevice(id){
  if(s.accountBusy)return;
  s.accountBusy=true;s.devicesError='';
@@ -383,14 +426,15 @@ async function initialize(){
  void reconnect();
  if(emailLink?.kind==='verify')void confirmEmail(emailLink.token);
 }
-function canStart(l){if(l.unitIndex>(state.value.unlocked[l.bookId]||0))return false;if(l.index===0||state.value.completed[l.id])return true;const all=lessonsFor(C.books.find(b=>b.id===l.bookId));return all.filter(x=>x.unitIndex===l.unitIndex&&x.index<l.index).every(x=>state.value.completed[x.id]);}
+function canStart(l){if(unitLocked(l.bookId,l.unitIndex))return false;if(l.unitIndex>(state.value.unlocked[l.bookId]||0))return false;if(l.index===0||state.value.completed[l.id])return true;const all=lessonsFor(C.books.find(b=>b.id===l.bookId));return all.filter(x=>x.unitIndex===l.unitIndex&&x.index<l.index).every(x=>state.value.completed[x.id]);}
 function createRun({kind='lesson',lessonId,unitIndex=0,wordIds}={}){
+ if(kind==='challenge'&&unitLocked(book.value.id,unitIndex)){flash('这本词书的后续单元需要兑换码解锁。');return;}
  if(s.drafts[book.value.id]){resume();flash('已恢复这本词书尚未完成的练习。');return;}
  const id='r_'+uid();const queue=makeQueue(C,{kind,bookId:book.value.id,lessonId,unitIndex,wordIds,dueSkills:state.value.due,seed:id});if(!queue.length){flash('先完成一小课，再来复习。');return;}
  s.run={id,kind,lessonId,unitIndex,bookId:book.value.id,queue,baseCount:queue.length,practiceVersion:2,index:0,startedAt:Math.max(Date.now(),(s.draftRecords.find(record=>record.bookId===book.value.id)?.startedAt||0)+1),preview:kind==='lesson'&&lessons.value.find(l=>l.id===lessonId)?.kind==='new'};s.summary=null;resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');
 }
 function resetQuestion(){speech.stop();s.answer=s.run?.input||'';s.checked=false;s.nearMiss='';s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answer;s.checked=true;s.hinted=existing.hinted;s.played=existing.played;}}
-function startLesson(l){if(!canStart(l)){flash('先完成前面的课程，也可以在单元页挑战进入。');go('courses');return;}createRun({lessonId:l.id,unitIndex:l.unitIndex});}
+function startLesson(l){if(unitLocked(l.bookId,l.unitIndex)){flash('这本词书的后续单元需要兑换码解锁。');go('courses');return;}if(!canStart(l)){flash('先完成前面的课程，也可以在单元页挑战进入。');go('courses');return;}createRun({lessonId:l.id,unitIndex:l.unitIndex});}
 function resume(){s.run=s.drafts[book.value.id]||s.run;if(!s.run)return;s.run=preparePractice(C,s.run,s.events);resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');}
 function startPlacement(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,newWords:s.goalChoice,goal:goalForNewWords(s.goalChoice)});createRun({kind:'placement'});});}
 function startDirect(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,newWords:s.goalChoice,goal:goalForNewWords(s.goalChoice)});go('home');});}
@@ -418,13 +462,14 @@ function completeRun(){const run=closeRun('completed');if(!run)return;addEvent({
 function exitRun(){const saved=persistLocal();go('home',{replace:true});flash(saved?'已保存当前进度，可随时继续。':'离线进度暂未保存，请保持页面打开。');}
 function endRun(){closeRun('stopped');persistLocal();go('home',{replace:true});flash('本次练习已结束，已答记录保留。');}
 const {home}=createHomePage({activeLesson,bar,book,button,cover,dashboardHeader,go,h,icon,lessons,openLibrary,primary,progressCount,resume,s,sectionTitle,startLesson,state,textButton,weekStrip});
-const {courseRow,courses}=createCoursesPage({C,Search,bar,book,button,canStart,cover,createRun,dashboardHeader,go,h,icon,lessons,progressCount,resume,s,startLesson,state,textButton});
+const {courseRow,courses}=createCoursesPage({C,Search,bar,book,button,canStart,cover,createRun,dashboardHeader,go,h,icon,lessons,openRedeem,progressCount,resume,s,startLesson,state,textButton,unitLocked});
 const {bookGroupRows,library,onboarding}=createLibraryPages({C,Search,book,button,chooseBook,cover,go,h,icon,localAuth,openAuth,primary,s,startDirect,startPlacement,state,textButton});
 const {intro,exercise,summary}=createPracticePages({C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,openWord,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton});
 function openHint(){s.hinted=true;s.run.hinted=true;persistLocal();openPopup('hint');}
 const {review}=createReviewPage({C,Search,book,bookmarkButton,button,dashboardHeader,go,h,icon,openPopup,primary,resume,s,say,sectionTitle,startFocus,startReview,state,textButton});
 const {wordSheet}=createWordPage({C,book,bookmarkButton,button,createRun,h,icon,primary,resume,s,say,sectionTitle,state});
-const {profile}=createProfilePage({book,button,h,icon,localAuth,logout,openAuth,openDevices,openPasswordForm,openPopup,resendVerification,s,sectionTitle,setPreferences,state,textButton,weekStrip});
+const {profile}=createProfilePage({C,book,button,h,icon,localAuth,logout,openAuth,openDevices,openMetrics,openPasswordForm,openPopup,openRedeem,resendVerification,s,sectionTitle,setPreferences,state,textButton,weekStrip});
+const {metrics}=createMetricsPage({dashboardHeader,go,h,s,sectionTitle});
 async function sendFeedback(){if(!s.feedbackText.trim())return;if(!s.identity?.signedIn||!s.identity.verified){s.feedbackMessage='请先联网并登录后提交，文字会留在当前页面。';return;}s.feedbackMessage='正在提交…';try{await apiRequest('/api/feedback',{method:'POST',expectedUserId:s.identity.userId,body:{id:uid(),qid:currentQ.value?.id||'',message:s.feedbackText}});s.feedbackMessage='反馈已保存。';s.feedbackText='';}catch(e){s.feedbackMessage=e.message+'；文字仍保留，可以重试。';}}
 function popup(){
  if(s.popup)lastPopup=s.popup;const mode=s.popup||lastPopup;
@@ -434,6 +479,7 @@ function popup(){
  if(mode==='auth')body=authForm();
  else if(mode==='password')body=passwordForm();
  else if(mode==='devices')body=deviceList();
+ else if(mode==='redeem')body=redeemForm();
  else if(mode==='exit')body=h('div',{class:'exit-sheet'},[h('p','暂时退出，下次接着练。结束练习会保留已答记录。'),primary('继续练习',closePopup),button('暂时退出',exitRun,{block:true,class:'exit-secondary app-button'}),textButton('结束本次练习',endRun)]);
  else if(mode==='hint'&&q)body=h('div',{class:'hint-sheet'},[
   q.skill==='meaning'?h('p',{class:'hint-example'},q.cloze.replace('____',q.word)):q.skill==='listening'?h('p','首字母 '+q.word[0].toUpperCase()+' · '+q.word.length+' 个字母'):h('p',q.translation),
@@ -453,12 +499,12 @@ function popup(){
  onKeydown:event=>{if(event.key==='Escape'){event.preventDefault();closePopup();}else if(event.key==='Tab'){
   const elements=[...event.currentTarget.querySelectorAll('button:not(:disabled),input:not(:disabled),textarea:not(:disabled),a[href],[tabindex="0"]')].filter(el=>el.getClientRects().length);
   const first=elements[0],last=elements.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus();}
- }},style:{width:'min(100%,480px)',left:0,right:0,margin:'auto',maxHeight:'85dvh'},'aria-label':titles[mode]||'详情'},()=>[
-  h('div',{class:'sheet-grip','aria-hidden':'true'}),h('div',{class:'w2-sheet-head'},[h('h2',titles[mode]||'详情'),button(icon('close',20),closePopup,{class:'w2-back app-button','aria-label':'关闭'})]),body
+ }},style:{width:'min(100%,480px)',left:0,right:0,margin:'auto',maxHeight:'85dvh'},'aria-label':titles[mode]||extraTitles[mode]||'详情'},()=>[
+  h('div',{class:'sheet-grip','aria-hidden':'true'}),h('div',{class:'w2-sheet-head'},[h('h2',titles[mode]||extraTitles[mode]||'详情'),button(icon('close',20),closePopup,{class:'w2-back app-button','aria-label':'关闭'})]),body
  ]);
 }
-const screens={onboarding,home,library,courses,intro,exercise,summary,review,profile};
-const app=createApp({setup(){onMounted(initialize);return()=>(applyTheme(state.value.theme),h(ConfigProvider,{class:['w2-phone app-shell',s.view==='exercise'?'is-practicing':['home','courses','intro','summary','review','profile'].includes(s.view)?'is-dashboard':'']},()=>[
+const screens={onboarding,home,library,courses,intro,exercise,summary,review,profile,metrics};
+const app=createApp({setup(){onMounted(initialize);return()=>(applyTheme(state.value.theme),h(ConfigProvider,{class:['w2-phone app-shell',s.view==='exercise'?'is-practicing':['home','courses','intro','summary','review','profile','metrics'].includes(s.view)?'is-dashboard':'']},()=>[
  s.view==='onboarding'?h('header',{class:'w2-top'},[h('div',{class:'w2-brand'},[h('span',{class:'w2-brand-mark'},[icon('book',16)]),'词途']),h('span',{class:'w2-streak'},[icon('fire',15),state.value.streak?'连续 '+state.value.streak+' 天':'今天开始'])]):null,
  !s.ready?h('main',{class:'w2-main loading-view'},[h('p','正在读取学习记录…')]):h('main',{class:['w2-main','view-'+s.view]},[s.localError?h('p',{class:'inline-warning'},s.localError):null,...screens[s.view]()]),
  s.ready&&['home','review','profile'].includes(s.view)?h('div',{class:'w2-navbar'},[h(Tabbar,{modelValue:{home:0,review:1,profile:2}[s.view],'onUpdate:modelValue':i=>go(['home','review','profile'][i]),fixed:false,border:false,safeAreaInsetBottom:true,'aria-label':'主导航'},()=>[['学习','home'],['复习','review'],['我的','user']].map(([name,key],i)=>h(TabbarItem,{name:i},{default:()=>name,icon:()=>icon(key,20)})))]):null,

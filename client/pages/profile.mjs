@@ -2,7 +2,17 @@
 import {formatMinutes,learningActivity} from '../../shared/activity.mjs';
 import {NEW_WORD_GOALS,REVIEW_LIMITS,goalForNewWords,dayKey,isDay} from '../../shared/core.mjs';
 export function createProfilePage(ctx){
-const {book,button,h,icon,localAuth,logout,openAuth,openDevices,openPasswordForm,openPopup,resendVerification,s,sectionTitle,setPreferences,state,textButton,weekStrip}=ctx;
+const {C,book,button,h,icon,localAuth,logout,openAuth,openDevices,openMetrics,openPasswordForm,openPopup,openRedeem,resendVerification,s,sectionTitle,setPreferences,state,textButton,weekStrip}=ctx;
+// T23/T24: unlocked books with their end date, the redeem entry, and (for administrators) the data page.
+function entitlementCard(){
+ if(!localAuth||!s.identity?.signedIn)return null;
+ const rows=(s.identity.entitlements||[]).map(item=>h('p',{class:'setting-note',key:item.bookId+item.grantedAt},(C.books.find(b=>b.id===item.bookId)?.name||item.bookId)+(item.expiresAt?' · 有效期至 '+new Date(item.expiresAt).toLocaleDateString('zh-CN'):' · 长期有效')));
+ return h('section',{class:'goal-setting-card entitlement-card'},[
+  sectionTitle('词书权益'),...rows,
+  button('兑换码',()=>openRedeem(),{block:true,class:'about-row account-redeem app-button'}),
+  s.identity.role==='admin'?button('数据',()=>void openMetrics(),{block:true,class:'about-row account-metrics app-button'}):null
+ ]);
+}
 // T20: verification status, password change and signed-in devices for local accounts.
 function accountCard(){
  if(!localAuth||!s.identity?.signedIn)return null;
@@ -27,6 +37,7 @@ function profile(){
   h('section',{class:'goal-setting-card exam-date-card'},[sectionTitle('考试日期'),h('div',{class:'exam-date-row'},[h('label',{for:'exam-date',class:'sr-only'},'考试日期'),h('input',{id:'exam-date',type:'date',class:'exam-date-input',value:state.value.examDate,min:dayKey(s.now),onChange:event=>{const v=event?.target?.value??'';if(v===''||isDay(v))setPreferences({examDate:v});}}),state.value.examDate?textButton('清除',()=>setPreferences({examDate:''})):null]),h('p',{class:'setting-note'},state.value.examDate?'首页会显示距考试的天数。':'设置后首页会显示倒计时。')]),
   h('section',{class:'goal-setting-card theme-setting-card'},[sectionTitle('外观'),h('div',{class:'goal-options'},[['system','跟随系统'],['light','浅色'],['dark','深色']].map(([value,label])=>button(label,()=>setPreferences({theme:value}),{class:['goal-button app-button',state.value.theme===value?'is-selected':''],'aria-pressed':state.value.theme===value})))]),
   accountCard(),
+  entitlementCard(),
   h('section',{class:'milestone-card'},[sectionTitle('学习里程碑'),h('div',{class:'milestone-list'},milestones.map(([label,earned,symbol])=>h('div',{class:['milestone',earned?'is-earned':''],'aria-label':label+(earned?'，已获得':'，未获得')},[h('span',{class:'milestone-symbol'},icon(earned?symbol:'lock',23)),h('span',label)])))]),
   h('div',{class:'learner-settings'},[h('div',{class:'experience-row'},[h('span',[icon('flag',18),'学习经验']),h('strong',state.value.xp+' XP')]),button(h('span',[icon('help',18),'关于词途']),()=>openPopup('about'),{block:true,class:'about-row app-button'}),localAuth&&s.identity?.signedIn?button('退出登录',()=>void logout(),{block:true,loading:s.authBusy,disabled:s.authBusy,class:'about-row account-logout app-button'}):null]),
   localAuth&&s.accountError?h('p',{class:'inline-warning',role:'alert'},s.accountError):null,

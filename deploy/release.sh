@@ -50,6 +50,8 @@ printf '%s\n' "$old_current" > "$backup/previous-current"
 printf '%s\n' "$old_static" > "$backup/previous-static"
 printf '%s\n' "$sha" > "$backup/new-release"
 [[ ! -f $UNIT ]] || cp -a -- "$UNIT" "$backup/wordtrail-api.service"
+[[ ! -f $METRICS_SERVICE ]] || cp -a -- "$METRICS_SERVICE" "$backup/wordtrail-metrics.service"
+[[ ! -f $METRICS_TIMER ]] || cp -a -- "$METRICS_TIMER" "$backup/wordtrail-metrics.timer"
 [[ ! -d /etc/caddy ]] || cp -a -- /etc/caddy "$backup/proxy/caddy"
 [[ ! -d /etc/nginx ]] || cp -a -- /etc/nginx "$backup/proxy/nginx"
 if [[ -n $old_static ]]; then tar -czf "$backup/frontend.tar.gz" -C "$old_static" .; fi
@@ -61,6 +63,8 @@ was_active=false
 was_enabled=false
 systemctl is-active --quiet wordtrail-api.service && was_active=true || true
 systemctl is-enabled --quiet wordtrail-api.service && was_enabled=true || true
+timer_was_enabled=false
+systemctl is-enabled --quiet wordtrail-metrics.timer 2>/dev/null && timer_was_enabled=true || true
 rollback() {
   local status=$?
   trap - EXIT INT TERM
@@ -71,8 +75,12 @@ rollback() {
       systemctl stop wordtrail-api.service >/dev/null 2>&1 || true
       if [[ -n $old_current ]]; then atomic_link "$old_current" "$CURRENT"; else rm -f -- "$CURRENT"; fi
       if [[ -f $backup/wordtrail-api.service ]]; then cp -a -- "$backup/wordtrail-api.service" "$UNIT"; else rm -f -- "$UNIT"; fi
+      systemctl stop wordtrail-metrics.timer >/dev/null 2>&1 || true
+      if [[ -f $backup/wordtrail-metrics.service ]]; then cp -a -- "$backup/wordtrail-metrics.service" "$METRICS_SERVICE"; else rm -f -- "$METRICS_SERVICE"; fi
+      if [[ -f $backup/wordtrail-metrics.timer ]]; then cp -a -- "$backup/wordtrail-metrics.timer" "$METRICS_TIMER"; else rm -f -- "$METRICS_TIMER"; fi
       systemctl daemon-reload || true
       if [[ $was_enabled == true ]]; then systemctl enable wordtrail-api.service >/dev/null 2>&1 || true; else systemctl disable wordtrail-api.service >/dev/null 2>&1 || true; fi
+      if [[ $timer_was_enabled == true ]]; then systemctl enable --now wordtrail-metrics.timer >/dev/null 2>&1 || true; else systemctl disable wordtrail-metrics.timer >/dev/null 2>&1 || true; fi
       if [[ $was_active == true ]]; then systemctl start wordtrail-api.service && health_check || log 'Previous API did not become healthy; inspect the service journal.'; fi
     fi
     log "Rollback preserved database writes. Pre-change database backup: $backup"
@@ -121,7 +129,14 @@ if [[ $frontend_only == false ]]; then
 fi
 atomic_link "$static_release" "$STATIC"
 health_check || fail 'API failed after the frontend switch.'
-if [[ $frontend_only == false ]]; then systemctl enable wordtrail-api.service >/dev/null; fi
+if [[ $frontend_only == false ]]; then
+  systemctl enable wordtrail-api.service >/dev/null
+  # Daily metrics job (T22): installed only after the API is healthy; rollback restores or removes it.
+  install -m 0644 "$release/deploy/wordtrail-metrics.service" "$METRICS_SERVICE"
+  install -m 0644 "$release/deploy/wordtrail-metrics.timer" "$METRICS_TIMER"
+  systemctl daemon-reload
+  systemctl enable --now wordtrail-metrics.timer >/dev/null
+fi
 printf '%s\n' "$release" > "$backup/published-release"
 changed=false
 log "Published $sha (frontend-only=$frontend_only). Backup: $backup"

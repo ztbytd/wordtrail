@@ -35,16 +35,16 @@
 
 ### 第 1 批 · 打地基（约 5 人日）
 
-**T01 启用持续集成**
+**T01 启用持续集成**（✅ 已完成）
 - 依据 `docs/ci-check.yml.example` 生成 `.github/workflows/ci.yml`：内容校验、单元测试、构建；PostgreSQL 服务容器跑集成测试。
 - 验收：推送后 GitHub Actions 全绿。
 
-**T02 拆分 `client/app.mjs`**
+**T02 拆分 `client/app.mjs`**（✅ 已完成）
 - 按页面拆到 `client/pages/`（首页、课程、练习、复习、词书库、个人），公共状态放 `client/state.mjs`。
 - **只搬迁，不改行为**；构建脚本同步调整。
 - 验收：现有全部测试通过；构建产物功能不变。
 
-**T03 多单元解锁**
+**T03 多单元解锁**（✅ 已完成）
 - `shared/core.mjs`：
   - `sanitizeEvent`：`unitIndex` 改为校验 `0 ≤ n < 单元数` 的整数；
   - `derive`：第 N 单元 6 关完成（阶段检测通过）→ 解锁 N+1；
@@ -53,39 +53,39 @@
 - 新增 5 单元测试夹具。
 - 验收：5 单元词书可逐单元解锁、可跳级；用现有记录回放，推导结果与改动前**完全一致**。
 
-**T04 主题切换**
+**T04 主题切换**（✅ 已完成）
 - 个人页增加「浅色 / 深色 / 跟随系统」，写入根元素 `color-scheme`；偏好存本机并通过 `settings` 事件同步；页面加载前读取，避免闪烁。
 - 验收：三种模式切换生效；刷新后保持；旧客户端收到新字段不报错。
 
 ### 第 2 批 · 内容格式与工具（约 8 人日）
 
-**T05 词条新格式**
+**T05 词条新格式**（✅ 已完成）
 - 新格式：`content/words/*.json`，字段见 `product-plan.md` 1.2（音标、词性、多义项、≥2 条语境、≥3 个干扰项、搭配、变形、状态）。
 - 第一个义项 ID 等于单词本身，保证旧 `qid` 有效；`questionById` 放宽变体范围并兼容旧 ID。
 - 出题时干扰项多于 3 个则随机抽 3 个。
 - 构建只打包 `status: published`。
 - 验收：解析、出题、判分测试全部通过；旧记录回放一致。
 
-**T06 旧内容转换**
+**T06 旧内容转换**（✅ 已完成）
 - 脚本 `scripts/convert-words.mjs`：`words.txt` → 新格式；转换后删除 `words.txt`，更新 README。
 - 验收：转换前后生成的题目逐一比对一致。
 
-**T07 ID 稳定性**
+**T07 ID 稳定性**（✅ 已完成）
 - 词条支持 `retired: true`；新增 `content/aliases.json`（旧 ID → 新 ID）。
 - 校验：与上一个发布版本对比，已发布 ID 消失即报错。
 - 目录增加 `contentVersion`。
 - 验收：删除已发布词条时校验失败；退役词条的旧记录仍可解析。
 
-**T08 内容校验增强**
+**T08 内容校验增强**（✅ 已完成）
 - 答案泄露、干扰项词性与冲突、例句长度、标点与全角、重复例句、相似语境、超纲词（警告）。
 - 输出 `content-report.md`，按错误 / 警告分组。
 - 验收：每类问题有对应的失败用例测试；现有内容无错误（警告允许）。
 
-**T09 编写规范文档**
+**T09 编写规范文档**（✅ 已完成）
 - `docs/content-style-guide.md`：释义、例句、空位、语境、译文、干扰项、原创要求。
 - 附一个完整的示例词条。
 
-**T10 AI 初稿脚本**
+**T10 AI 初稿脚本**（✅ 已完成）
 - `scripts/draft-content.mjs`：输入词表片段 → 生成 `status: draft` 词条 → 自动校验 → 模型独立复核 → 不通过带着问题重写（含复核最多三次，`--no-review` 时两次）。
 - 模型接口通过环境变量配置；**没有密钥时脚本提示后退出**，不影响构建。
 - 验收：用模拟接口跑通测试。
@@ -147,29 +147,32 @@
 - 功能：找回密码（30 分钟一次性链接，成功后注销其他会话，不暴露邮箱是否注册）、邮箱验证（不阻断学习）、修改密码、登录设备列表与单独退出。
 - 验收：API 测试（`tests/accounts.test.mjs`）与前端测试（`tests/client-ui.test.mjs`）全部覆盖；限流生效；PostgreSQL 集成测试的迁移清单已更新，但尚未在真实数据库上跑过（本机没有 PostgreSQL）。
 
-**T21 运维基础**
+**T21 运维基础**（✅ 已完成；异地备份不做）
 - `/api/health`：版本、数据库状态、迁移版本；发布脚本切换后调用确认。
 - 结构化日志：每个请求一行 JSON，带请求 ID；用户 ID 只记哈希；响应头返回请求 ID。
 - 前端错误上报 `/api/client-error`：采样、限流、新表存储。
-- 异地备份：`deploy/backup.sh` 增加上传到对象存储（加密、保留 7 日 / 4 周 / 6 月）和每月恢复演练；**未配置存储时跳过上传并在日志里提示**。
-- 验收：各接口有测试；`deploy/deployment.test.mjs` 覆盖新的备份参数。
+- 异地备份：**不做**（按你的决定不在本项目内开发上传和每月恢复演练）。`docs/native-deployment.md` 仍提醒把私有备份复制到独立存储，由你自行处理。
+- 验收：各接口有测试。
 
 ### 第 6 批 · 数据与预留（约 10 人日）
 
-**T22 学习指标**
+**T22 学习指标**（✅ 已完成）
 - 每日汇总任务（systemd timer）写入 `daily_metrics`：日活、次日 / 7 日 / 30 日留存、激活率、课次与时长、听辨跳过率、复习完成率。
 - 题目质量：首次正确率、各干扰项被选比例、平均耗时。
 - 新增 `role` 字段与仅管理员可访问的「数据」页。
+- 实际做法：迁移 `postgres/0005_metrics.sql` 增加 `wordtrail_users.role`（`user` / `admin`，默认 `user`）以及 `daily_metrics`、`question_daily` 两张表（`drizzle/0004_metrics.sql` 为不含 `role` 的镜像）。`server/metrics.mjs` 的 `summarizeDay` 是纯函数，`scripts/compute-metrics.mjs` 默认重算最近 3 个已结束日，用 upsert 写入，重复运行结果一致；日期按中国时间划分。systemd timer 每天 00:20（16:20 UTC）运行，由 `release.sh` 在 API 健康后安装，失败或回退时恢复或移除。题目质量只列首次作答不少于 5 次的题，按首次正确率从低到高；干扰项选择比例只统计词义和语境题，每题最多记 20 个。`GET /api/metrics?days=N` 仅管理员（未登录 401，非管理员 403）；「我的」页对管理员显示「数据」入口，非管理员进入该页会被送回「我的」。`scripts/set-role.mjs <邮箱> <admin|user>` 设置角色。验收由 `tests/t22-t24.test.mjs` 与 `deploy/deployment.test.mjs` 覆盖；PostgreSQL 专用写法（`ON CONFLICT`、`ANY($2)`）尚未在真实数据库上跑过。
 
-**T23 权益与兑换码**
+**T23 权益与兑换码**（✅ 已完成）
 - 新表 `entitlements`、`redeem_codes`；`books.json` 增加 `access: free / premium`；付费词书免费试学第一单元；权益判断集中在一个函数。
 - 生成兑换码的命令行脚本。
 - 验收：权益过期、重复兑换、并发兑换测试通过。
+- 实际做法：迁移 `postgres/0006_entitlements.sql` 增加 `redeem_codes` 与 `entitlements`，并用唯一索引 `(user_id, code_hash)` 防止同一账号重复兑换。`books.json` 的 `access` 只允许 `free` 或 `premium`（缺省为免费，`validateCatalog` 校验），现有两本词书均标为 `free`。访问判断只在 `shared/entitlements.mjs`（`bookAccess`、`unitAccessible`）：付费词书所有人可学第一单元，其余单元需要未过期的权益。兑换码 12 位、字符表去掉易混字符，显示为 `XXXX-XXXX-XXXX`，库里只存 SHA-256 摘要；兑换用一条带 `used_count<max_uses` 条件的 `UPDATE`，并发下不会超发；已有权益在剩余时间上顺延；每账号 15 分钟最多 10 次。接口 `GET /api/entitlements`、`POST /api/redeem`（无效 400、已兑换 409），`/api/session` 同时返回权益。`scripts/redeem-codes.mjs` 生成兑换码。客户端：「我的」页有兑换入口，锁定的单元显示「兑换码解锁」。**限制：权益只在客户端强制，`/api/state` 与 `/api/sync` 不按权益拦截学习数据**；本批没有付费词书，因此暂时没有实际影响，上线付费词书前需要补服务端校验。
 
-**T24 多端准备**
+**T24 多端准备**（✅ 已完成）
 - 服务端在保留 cookie 的同时支持 `Authorization: Bearer` 令牌。
 - 持续集成增加检查：纯 Node 环境导入 `shared/` 全部模块必须成功。
 - `docs/api.md`：全部接口的请求与响应格式。
+- 实际做法：令牌与 cookie 是同一个会话令牌（只存 SHA-256 摘要）。请求带 `Authorization: Bearer` 头时只认这个头，格式错误也不会回退到 cookie。原生客户端在登录、注册、重置密码时加 `X-Wordtrail-Client: native`，响应体返回 `token` 和 `expiresIn` 而不设置 cookie，且写请求不要求 `Origin`。`scripts/check-shared-imports.mjs` 检查 `shared/` 全部模块能在纯 Node 里导入，已加入 CI 并有对应测试。`docs/api.md` 覆盖认证、运维、账号、学习数据、权益与管理员指标接口。
 
 ---
 
@@ -189,7 +192,7 @@
 | --- | --- | --- |
 | T10 AI 初稿 | 大模型接口密钥 | 脚本提示后退出 |
 | T20 邮件 | SMTP 服务地址、账号、发信域名 | 邮件写入日志 |
-| T21 异地备份 | 对象存储的地址与密钥 | 跳过上传 |
+| T21 异地备份 | 不做，无需提供 | — |
 | 音频（下一份计划） | 语音合成服务商与密钥 | 继续用设备语音 |
 
 拿到后写进服务器的 `/etc/wordtrail/wordtrail.env`，不进入 Git。

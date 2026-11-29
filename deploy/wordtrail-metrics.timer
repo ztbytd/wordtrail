@@ -1,0 +1,13 @@
+[Unit]
+Description=Run Wordtrail daily metrics shortly after China midnight
+
+[Timer]
+# 00:20 China time = 16:20 UTC. Persistent catches up after downtime; the job
+# recomputes the last three days, so a missed run leaves no gap.
+OnCalendar=*-*-* 16:20:00 UTC
+Persistent=true
+RandomizedDelaySec=120
+Unit=wordtrail-metrics.service
+
+[Install]
+WantedBy=timers.target

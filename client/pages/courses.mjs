@@ -2,7 +2,7 @@
 // by default), with "jump to current" and a search by unit name or word.
 import {GROUP_SIZE,groupOf,unitGroups} from '../../shared/course-groups.mjs';
 export function createCoursesPage(ctx){
-const {C,Search,bar,book,button,canStart,cover,createRun,dashboardHeader,go,h,icon,lessons,progressCount,resume,s,startLesson,state,textButton}=ctx;
+const {C,Search,bar,book,button,canStart,cover,createRun,dashboardHeader,go,h,icon,lessons,openRedeem,progressCount,resume,s,startLesson,state,textButton,unitLocked}=ctx;
 function courseRow(l){
  const draft=s.drafts[book.value.id],done=!!state.value.completed[l.id],available=canStart(l),continuing=draft?.kind==='lesson'&&draft.lessonId===l.id,blocked=!!draft&&!continuing,current=available&&!blocked&&(!done||continuing);
  return button(h('span',{class:'course-row-content'},[
@@ -17,9 +17,9 @@ function currentUnit(){
  return l?l.unitIndex:Math.min(state.value.unlocked[book.value.id]||0,book.value.units.length-1);
 }
 function unitSection(unit,index,draft){
- const unitLessons=lessons.value.filter(l=>l.unitIndex===index),done=unitLessons.filter(l=>state.value.completed[l.id]).length,locked=index>(state.value.unlocked[book.value.id]||0);
+ const unitLessons=lessons.value.filter(l=>l.unitIndex===index),done=unitLessons.filter(l=>state.value.completed[l.id]).length,locked=index>(state.value.unlocked[book.value.id]||0),gated=!!unitLocked?.(book.value.id,index);
  return h('section',{class:'course-unit',id:'course-unit-'+index,role:'region','aria-label':unit.name+'课程'},[
-  h('div',{class:'course-unit-header'},[h('span',{class:['unit-number',locked?'is-locked':'']},String(index+1)),h('div',{class:'course-unit-title'},[h('h2',unit.name),h('p',done+' / '+unitLessons.length+' 课 · '+unit.words.length+' 个单词')]),locked&&!draft?button('挑战进入',()=>createRun({kind:'challenge',unitIndex:index}),{size:'small',class:'unit-challenge app-button'}):null]),
+  h('div',{class:'course-unit-header'},[h('span',{class:['unit-number',locked?'is-locked':'']},String(index+1)),h('div',{class:'course-unit-title'},[h('h2',unit.name),h('p',done+' / '+unitLessons.length+' 课 · '+unit.words.length+' 个单词')]),gated?button('兑换码解锁',()=>openRedeem?.(),{size:'small',class:'unit-challenge app-button'}):locked&&!draft?button('挑战进入',()=>createRun({kind:'challenge',unitIndex:index}),{size:'small',class:'unit-challenge app-button'}):null]),
   h('div',{class:'course-unit-list'},unitLessons.map(courseRow))
  ]);
 }

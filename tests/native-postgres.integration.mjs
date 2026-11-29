@@ -24,7 +24,7 @@ test('native HTTP authentication and shared API on PostgreSQL',{skip:!databaseUR
  });
  await admin.query('CREATE SCHEMA "'+schema+'"');
  pool=new Pool({connectionString:databaseURL,options:'-c search_path='+schema,max:5});
- const first=await migrate(pool);assert.deepEqual(first,['0001_initial.sql','0002_learning_snapshots.sql','0003_accounts.sql']);assert.deepEqual(await migrate(pool),[]);
+ const first=await migrate(pool);assert.deepEqual(first,['0001_initial.sql','0002_learning_snapshots.sql','0003_accounts.sql','0004_client_errors.sql','0005_metrics.sql','0006_entitlements.sql']);assert.deepEqual(await migrate(pool),[]);
  const config=nativeConfig({APP_ORIGIN:appOrigin,APP_BASE_PATH:'/wordtrail'});
  server=createNativeServer(createNativeApp({pool,catalog:c,config,assets:{'/':{type:'text/html',body:'<main>wordtrail</main>'}}}),config);
  await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve);});

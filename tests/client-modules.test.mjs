@@ -72,5 +72,5 @@ test('page modules receive every app-level name they mention',()=>{
 test('app.mjs builds every screen from the page modules',()=>{
  const source=fs.readFileSync(new URL('../client/app.mjs',import.meta.url),'utf8');
  for(const name of Object.keys(factories))assert.match(source,new RegExp('^import \\{'+name+'\\} from ','m'));
- assert.match(source,/const screens=\{onboarding,home,library,courses,intro,exercise,summary,review,profile\};/);
+ assert.match(source,/const screens=\{onboarding,home,library,courses,intro,exercise,summary,review,profile,metrics\};/);
 });

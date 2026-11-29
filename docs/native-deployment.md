@@ -139,6 +139,26 @@ bash /opt/wordtrail/current/deploy/backup.sh --verify-existing /var/backups/word
 
 每次发布备份还含旧前端压缩包、旧活动链接、旧systemd文件及原 `/etc/caddy`、`/etc/nginx` 副本。数据库和代理日志都保存在0700目录内，不在部署输出中展示连接串或密码。备份保留在同一磁盘只能处理逻辑错误；管理员还应将这些私有备份复制到独立存储，并按业务保留周期清理。脚本不自动删除历史发布或备份。
 
+## 学习指标定时任务、管理员与兑换码
+
+完整发布（非 `--frontend-only`）会在 API 健康后安装并启用 `wordtrail-metrics.service` 与 `wordtrail-metrics.timer`。定时器每天 00:20（中国时间，即 16:20 UTC）运行，重新计算最近 3 个已结束日的指标，重复运行结果一致，错过的运行会在开机后补上。发布失败或执行 `rollback.sh` 时，定时器恢复到上一次记录的版本；上一版本没有它则停用并删除。
+
+本次包含迁移 `postgres/0005_metrics.sql` 和 `postgres/0006_entitlements.sql`，**必须带 `--migrate` 发布**，新服务启动时会检查这些表和 `role` 字段。
+
+```sh
+# 首次回填最近 60 天的指标
+node --env-file=/etc/wordtrail/wordtrail.env /opt/wordtrail/current/scripts/compute-metrics.mjs --days 60
+# 设置管理员（可访问「我的」页的「数据」入口）
+node --env-file=/etc/wordtrail/wordtrail.env /opt/wordtrail/current/scripts/set-role.mjs <邮箱> admin
+# 生成兑换码，明文只在这次输出中显示，库里只保存摘要
+node --env-file=/etc/wordtrail/wordtrail.env /opt/wordtrail/current/scripts/redeem-codes.mjs --book cet6 --count 20 --days 365
+# 查看定时器
+systemctl list-timers wordtrail-metrics.timer --no-pager
+journalctl -u wordtrail-metrics.service -n 50 --no-pager
+```
+
+新增的表只追加，回退到旧版本不会删除它们，旧版本也不会使用它们。
+
 ## 回退与恢复
 
 手动回退一份发布记录中的前端和后端：

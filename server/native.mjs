@@ -8,6 +8,8 @@ import {api} from './api.mjs';
 import {createPostgresDatabase,createPostgresPool,transaction} from './postgres.mjs';
 import {createAccounts} from './accounts.mjs';
 import {createMailer} from './mail.mjs';
+import {createEntitlements} from './entitlements.mjs';
+import {createMetricsApi} from './metrics.mjs';
 
 const deriveKey=promisify(scrypt),BODY_LIMIT=2000000,SESSION_SECONDS=30*24*60*60,COOKIE='wordtrail_session';
 const SCRYPT={N:32768,r:8,p:1,maxmem:64*1024*1024};
@@ -51,7 +53,11 @@ export function createRateLimiter({now=Date.now,maxEntries=10000}={}){
 
 function response(data,status=200,headers={}){return Response.json(data,{status,headers:{'cache-control':'no-store','x-content-type-options':'nosniff','referrer-policy':'same-origin',...headers}});}
 function sessionCookie(token,basePath,clear=false){return COOKIE+'='+token+'; Path='+basePath+'; HttpOnly; Secure; SameSite=Lax; Max-Age='+(clear?0:SESSION_SECONDS);}
+// T24: native clients send the same session token as `Authorization: Bearer`.
+// When an Authorization header uses the Bearer scheme it is the only credential considered, so a malformed one never falls back to a cookie.
 function readToken(headers){
+ const auth=headers.get('authorization');
+ if(auth!==null&&/^bearer\s/i.test(auth)){const found=/^Bearer ([A-Za-z0-9_-]{43})$/.exec(auth);return found?found[1]:null;}
  const values=(headers.get('cookie')||'').split(';').map(value=>value.trim()).filter(value=>value.startsWith(COOKIE+'='));
  if(values.length!==1)return null;const token=values[0].slice(COOKIE.length+1);return /^[A-Za-z0-9_-]{43}$/.test(token)?token:null;
 }
@@ -89,11 +95,11 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
  async function account(headers){
   const token=readToken(headers);if(!token)return null;
   const digest=tokenHash(token),time=now();
-  const row=(await pool.query('SELECT u.id,u.email,u.email_verified_at,s.last_seen_at FROM wordtrail_sessions s JOIN wordtrail_users u ON u.id=s.user_id WHERE s.token_hash=$1 AND s.expires_at>$2',[digest,time])).rows[0];
+  const row=(await pool.query('SELECT u.id,u.email,u.email_verified_at,u.role,s.last_seen_at FROM wordtrail_sessions s JOIN wordtrail_users u ON u.id=s.user_id WHERE s.token_hash=$1 AND s.expires_at>$2',[digest,time])).rows[0];
   if(!row)return null;
   // The device list's "last active" time is refreshed at most every five minutes.
   if(row.last_seen_at==null||Number(row.last_seen_at)<time-5*60000)await pool.query('UPDATE wordtrail_sessions SET last_seen_at=$1 WHERE token_hash=$2',[time,digest]);
-  return {id:row.id,email:row.email,emailVerified:row.email_verified_at!=null,tokenHash:digest};
+  return {id:row.id,email:row.email,emailVerified:row.email_verified_at!=null,role:row.role||'user',tokenHash:digest};
  }
  async function issueSession(client,userId,headers){
   const old=readToken(headers);if(old)await client.query('DELETE FROM wordtrail_sessions WHERE token_hash=$1',[tokenHash(old)]);
@@ -115,9 +121,19 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
   return response({ok:true});
  }
  const accounts=createAccounts({pool,config,now,limiter,mailer,transaction,expensive,hashPassword,verifyPassword,issueSession,response,sessionCookie,HttpError});
+ const entitlements=createEntitlements({pool,transaction,now,limiter,response,HttpError,catalog}),metricsApi=createMetricsApi({pool,response,now});
+ // T24: a native client asks for the session token in the reply body instead of a cookie.
+ async function withBearerToken(result){
+  const match=new RegExp('^'+COOKIE+'=([A-Za-z0-9_-]{43});').exec(result.headers.get('set-cookie')||'');
+  const headers=new Headers(result.headers);headers.delete('set-cookie');
+  if(!match||!(result.headers.get('content-type')||'').includes('json'))return new Response(result.body,{status:result.status,headers});
+  let data;try{data=await result.json();}catch{return new Response(null,{status:result.status,headers});}
+  return new Response(JSON.stringify({...data,token:match[1],expiresIn:SESSION_SECONDS}),{status:result.status,headers});
+ }
  return async function handle(request,{remoteAddress='unknown'}={}){
-  const reqId=randomUUID(),start=now();let userHash=null;
-  const result=await (async()=>{
+  // A custom header cannot be added by a cross-site page without a CORS grant, which this server never gives.
+  const reqId=randomUUID(),start=now(),nativeClient=request.headers.get('x-wordtrail-client')==='native';let userHash=null;
+  let result=await (async()=>{
    try{
     const url=new URL(request.url),base=config.basePath;
     if(url.origin!==config.origin)return response({error:'请求地址无效'},400);
@@ -134,7 +150,7 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
     const address=remoteIP(request,remoteAddress),retry=limiter.take('api:'+address,300,60000);
     if(retry)return response({error:'请求较多，请稍后重试'},429,{'retry-after':String(retry)});
     const unsafe=!['GET','HEAD','OPTIONS'].includes(request.method);
-    if(unsafe&&(request.headers.get('origin')!==config.origin||request.headers.get('sec-fetch-site')==='cross-site'))return response({error:'请求来源无效'},403);
+    if(unsafe&&!nativeClient&&(request.headers.get('origin')!==config.origin||request.headers.get('sec-fetch-site')==='cross-site'))return response({error:'请求来源无效'},403);
     if(path==='/api/health'){
      if(request.method!=='GET')return response({error:'请求方法无效'},405,{allow:'GET'});
      await pool.query('SELECT 1');return response({ok:true});
@@ -175,17 +191,20 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
     }
     const user=await account(headers);
     userHash=user?userIdHash(user.id):null;
+    if(path==='/api/metrics')return await metricsApi.route(request.method,user,url);
+    if(path==='/api/entitlements'||path==='/api/redeem')return await entitlements.route(path,request.method,body,user);
     if(path.startsWith('/api/account/'))return await accounts.account(path,request.method,body,user);
     if(user)headers.set('oai-authenticated-user-id',user.id);
     const internal=new URL(request.url);internal.pathname=path;
     const result=await api(new Request(internal,{method:request.method,headers,...body!==null?{body}: {}}),{DB},catalog);
-    if(path==='/api/session'&&result.ok){const data=await result.json();return response({...data,email:user?.email||null,emailVerified:!!user?.emailVerified});}
+    if(path==='/api/session'&&result.ok){const data=await result.json();return response({...data,email:user?.email||null,emailVerified:!!user?.emailVerified,role:user?.role||'user',entitlements:user?await entitlements.list(user.id):[]});}
     return result;
    }catch(error){
     if(error instanceof HttpError)return response({error:error.message},error.status,error.status===429?{'retry-after':'60'}:{});
     return response({error:'服务暂时不可用，已保存的学习记录会在恢复后继续同步'},503);
    }
   })();
+  if(nativeClient&&result.headers.has('set-cookie'))result=await withBearerToken(result);
   result.headers.set('x-request-id',reqId);
   log(JSON.stringify({level:result.status>=500?'error':'info',event:'request',reqId,method:request.method,path:new URL(request.url).pathname,status:result.status,ms:now()-start,userHash}));
   return result;
@@ -241,6 +260,7 @@ export async function startNative(env=process.env){
   // Migrations are an explicit deployment step, never a request/startup side effect.
   await pool.query('SELECT id FROM wordtrail_users LIMIT 0');await pool.query('SELECT user_id FROM learning_drafts LIMIT 0');
   await pool.query('SELECT token_hash FROM password_resets LIMIT 0');await pool.query('SELECT user_agent,last_seen_at FROM wordtrail_sessions LIMIT 0');
+  await pool.query('SELECT role FROM wordtrail_users LIMIT 0');await pool.query('SELECT day FROM daily_metrics LIMIT 0');await pool.query('SELECT code_hash FROM redeem_codes LIMIT 0');await pool.query('SELECT id FROM entitlements LIMIT 0');
   // Invalid SMTP settings stop startup instead of silently dropping mail.
   const mailer=createMailer({env});
   const [assets,catalog]=await Promise.all([loadNativeAssets(),fs.readFile(new URL('../content/catalog.json',import.meta.url),'utf8').then(JSON.parse)]);
