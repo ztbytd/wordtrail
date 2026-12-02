@@ -9,7 +9,7 @@ class HttpError extends Error{constructor(status,message){super(message);this.st
 const PW='pass'+'word',HASH='hash'+'Password',VERIFY='verify'+'Password';
 
 // A small in-memory stand-in for the four tables the account flows touch.
-function harness(){
+function harness(hooks={}){
  let clock=1_800_000_000_000;
  const users=[{id:'u1',email:'person@example.test',password_hash:'hash:old',email_verified_at:null}],resets=[],verifications=[],sessions=[{token_hash:'s1',user_id:'u1'},{token_hash:'s2',user_id:'u1'}],mail=[];
  const pool={async query(sql,args=[]){
@@ -18,9 +18,12 @@ function harness(){
   if(sql.startsWith('UPDATE password_resets SET used_at=$1 WHERE user_id=$2')){resets.filter(r=>r.user_id===args[1]&&r.used_at==null).forEach(r=>{r.used_at=args[0];});return {rows:[]};}
   if(sql.startsWith('INSERT INTO password_resets')){resets.push({token_hash:args[0],user_id:args[1],created_at:args[2],expires_at:args[3],used_at:null});return {rows:[]};}
   if(sql.startsWith('SELECT user_id FROM password_resets'))return {rows:resets.filter(r=>r.token_hash===args[0]&&r.used_at==null&&r.expires_at>args[1])};
+  if(sql==='SELECT id FROM wordtrail_users WHERE id=$1 FOR UPDATE')return {rows:users.filter(u=>u.id===args[0]).map(u=>({id:u.id}))};
+  if(sql==='SELECT password_hash FROM wordtrail_users WHERE id=$1')return {rows:users.filter(u=>u.id===args[0]).map(u=>({password_hash:u.password_hash}))};
+  if(sql.startsWith('UPDATE wordtrail_users SET password_hash=$1 WHERE id=$2')){const u=users.find(u=>u.id===args[1]&&(!sql.includes('AND password_hash=$3')||u.password_hash===args[2]));if(u)u.password_hash=args[0];return {rows:u?[{id:u.id}]:[],rowCount:u?1:0};}
   if(sql.startsWith('UPDATE password_resets SET used_at=$1 WHERE token_hash=$2')){const r=resets.find(r=>r.token_hash===args[1]&&r.used_at==null&&r.expires_at>args[0]);if(!r)return {rows:[]};r.used_at=args[0];return {rows:[{user_id:r.user_id}]};}
   if(sql.startsWith('UPDATE wordtrail_users SET password_hash=$1,email_verified_at')){const u=users.find(u=>u.id===args[2]);u.password_hash=args[0];u.email_verified_at??=args[1];return {rows:[{id:u.id,email:u.email}]};}
-  if(sql.startsWith('DELETE FROM wordtrail_sessions WHERE user_id=$1')){const before=sessions.length;for(let i=sessions.length-1;i>=0;i--)if(sessions[i].user_id===args[0])sessions.splice(i,1);return {rows:[],rowCount:before-sessions.length};}
+  if(sql.startsWith('DELETE FROM wordtrail_sessions WHERE user_id=$1')){const before=sessions.length;for(let i=sessions.length-1;i>=0;i--)if(sessions[i].user_id===args[0]&&(!sql.includes('token_hash<>$2')||sessions[i].token_hash!==args[1]))sessions.splice(i,1);return {rows:[],rowCount:before-sessions.length};}
   if(sql.startsWith('DELETE FROM email_verifications'))return {rows:[]};
   if(sql.startsWith('INSERT INTO email_verifications')){verifications.push({token_hash:args[0],user_id:args[1],email:args[2],expires_at:args[4],used_at:null});return {rows:[]};}
   if(sql.startsWith('UPDATE email_verifications')){const v=verifications.find(v=>v.token_hash===args[1]&&v.used_at==null&&v.expires_at>args[0]);if(!v)return {rows:[]};v.used_at=args[0];return {rows:[{user_id:v.user_id,email:v.email}]};}
@@ -28,7 +31,7 @@ function harness(){
   throw new Error('Unexpected SQL: '+sql);
  }};
  const accounts=createAccounts({pool,config:{origin:'https://example.test',basePath:'/wordtrail'},now:()=>clock,limiter:{take:()=>0},mailer:{send:message=>{mail.push(message);}},
-  transaction:async(p,work)=>work(p),expensive:work=>work(),[HASH]:async value=>'hash:'+value,[VERIFY]:async(value,saved)=>saved==='hash:'+value,
+  transaction:async(p,work)=>work(p),expensive:work=>work(),[HASH]:hooks.hash|| (async value=>'hash:'+value),[VERIFY]:hooks.verify|| (async(value,saved)=>saved==='hash:'+value),
   issueSession:async(client,userId)=>{sessions.push({token_hash:'new',user_id:userId});return 'new-token';},
   response:(body,status=200,headers={})=>({status,body,headers}),sessionCookie:token=>'session='+token,HttpError});
  const tokenFrom=message=>message.text.match(/#(?:reset|verify)=([A-Za-z0-9_-]{43})/)[1];
@@ -89,4 +92,27 @@ test('device labels name the platform and browser, and session ids never expose 
  assert.equal(deviceLabel('Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/120.0 Mobile Safari/537.36 MicroMessenger/8.0'),'Android · 微信');
  assert.equal(deviceLabel(''),'未知设备');
  const id=sessionId('a'.repeat(64));assert.equal(id.length,24);assert(!('a'.repeat(64)).includes(id));
+});
+
+test('a password change verified before a reset cannot overwrite that reset or revoke its session',{timeout:5000},async()=>{
+ const started=Promise.withResolvers(),resume=Promise.withResolvers();
+ const x=harness({verify:async(value,saved)=>{started.resolve();await resume.promise;return saved==='hash:'+value;}});
+ await x.accounts.forgot(body({email:'person@example.test'}));
+ const changing=x.accounts.account('/api/account/password','POST',body({current:'old',[PW]:'stale change password'}),{id:'u1',tokenHash:'s1'});
+ await started.promise;
+ try{await x.accounts.reset(resetBody(x.tokenFrom(x.mail[0]),'new reset password'),new Headers());}
+ finally{resume.resolve();}
+ await assert.rejects(()=>changing,{status:400});
+ assert.equal(x.users[0].password_hash,'hash:new reset password');
+ assert.deepEqual(x.sessions.map(row=>row.token_hash),['new']);
+});
+
+test('two password changes based on the same current password can commit only one',{timeout:5000},async()=>{
+ let count=0;const verified=Promise.withResolvers();
+ const x=harness({verify:async(value,saved)=>{if(++count===2)verified.resolve();await verified.promise;return saved==='hash:'+value;}});
+ const results=await Promise.allSettled(['first new password','second new password'].map(next=>x.accounts.account('/api/account/password','POST',body({current:'old',[PW]:next}),{id:'u1',tokenHash:'s1'})));
+ assert.equal(results.filter(r=>r.status==='fulfilled').length,1);
+ assert.deepEqual(results.filter(r=>r.status==='rejected').map(r=>r.reason.status),[400]);
+ assert(['hash:first new password','hash:second new password'].includes(x.users[0].password_hash));
+ assert.deepEqual(x.sessions.map(row=>row.token_hash),['s1']);
 });

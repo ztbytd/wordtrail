@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
+import {assertCatalogStats} from '../scripts/release-metadata.mjs';
 
 export function verifyTree(directory,manifest,{exclude=[]}={}) {
  const root=fs.realpathSync(directory),entries=new Map();
@@ -38,6 +39,7 @@ if(process.argv[1]&&path.resolve(process.argv[1])===path.resolve(import.meta.fil
    verifyTree(path.join(root,'dist/public'),'SHA256SUMS');
    const release=JSON.parse(fs.readFileSync(path.join(root,'dist/public/release.json'),'utf8'));
    if(release.commit!==sha||release.basePath!=='/wordtrail')throw new Error('Release commit or base path mismatch');
+   assertCatalogStats(release,JSON.parse(fs.readFileSync(path.join(root,'content/catalog.json'),'utf8')));
    for(const file of ['package-lock.json','server/native.mjs','server/postgres.mjs','deploy/wordtrail-api.service'])if(!fs.statSync(path.join(root,file)).isFile())throw new Error('Missing production file');
    console.log(JSON.stringify({commit:sha,verified:count,basePath:release.basePath}));
   }

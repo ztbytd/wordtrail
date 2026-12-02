@@ -10,6 +10,7 @@ import {bookShards,shardOfWord,mergeCatalog,SHARED_SHARD} from '../shared/catalo
 import {createCatalogLoader} from '../client/catalog.mjs';
 import {meaningChoices} from '../shared/presentation.mjs';
 import {makeQueue,lessonsFor} from '../shared/core.mjs';
+import {nativeBody} from '../scripts/build-native.mjs';
 
 const c=catalog(),{index,files}=shardCatalog(c);
 const shardURL=id=>'/'+index.shards[id].path;
@@ -74,19 +75,20 @@ const swSource=fs.readFileSync(new URL('../client/sw.js',import.meta.url),'utf8'
 const ORIGIN='https://wordtrail.test',key=input=>new URL(typeof input==='string'?input:input.url,ORIGIN).href;
 class MemoryCache{constructor(){this.entries=new Map();}async put(i,r){this.entries.set(key(i),r.clone());}async match(i){return this.entries.get(key(i))?.clone();}async delete(i){return this.entries.delete(key(i));}async keys(){return [...this.entries.keys()].map(url=>new Request(url));}}
 function cacheStorage(){const stores=new Map();return {stores,async keys(){return [...stores.keys()];},async open(n){if(!stores.has(n))stores.set(n,new MemoryCache());return stores.get(n);},async delete(n){return stores.delete(n);},async has(n){return stores.has(n);}};}
-function site(catalogFiles){
- const page='<!doctype html><div id="wordtrail-app"><div id="app"></div></div><script>window.WORDTRAIL_CATALOG_INDEX='+catalogFiles['catalog/index.json']+';</script>';
+function site(catalogFiles,version='release-one',base=''){
+ const page='<!doctype html><div id="wordtrail-app"><div id="app"></div></div><script>window.WORDTRAIL_CATALOG_INDEX='+catalogFiles['catalog/index.json']+';</script>'+['vendor.css','style.css'].map(path=>'<link rel="stylesheet" href="'+base+'/'+path+'?v='+version+'">').join('')+['vendor.js','app.js'].map(path=>'<script src="'+base+'/'+path+'?v='+version+'"></script>').join('');
  const assets={'/':['text/html',page],'/app.js':['text/javascript','1'],'/style.css':['text/css','b{}'],'/vendor.js':['text/javascript','2'],'/vendor.css':['text/css','a{}'],'/icon.svg':['image/svg+xml','<svg xmlns="http://www.w3.org/2000/svg"></svg>'],'/manifest.webmanifest':['application/manifest+json','{}']};
- return path=>{if(path.startsWith('/catalog/')){const body=catalogFiles[path.slice(1)];return body?json(body):new Response('',{status:404});}const [type,body]=assets[path]||[];return body?new Response(body,{headers:{'content-type':type}}):new Response('',{status:404});};
+ return path=>{path=path.slice(base.length);if(path.startsWith('/catalog/')){const body=catalogFiles[path.slice(1)];return body?json(body):new Response('',{status:404});}const [type,body]=assets[path]||[];return body?new Response(body,{headers:{'content-type':type}}):new Response('',{status:404});};
 }
-function worker({version,storage,serve,online}){
- const listeners=new Map(),calls=[];
+function worker({version,storage,serve,online,base='',clients=[{url:ORIGIN+base+'/'}]}){
+ const listeners=new Map(),calls=[],state={skipped:0,claimed:0};
  const context=vm.createContext({URL,Request,Response,AbortController,encodeURIComponent,Promise,Error,JSON,caches:storage,
-  self:{location:{origin:ORIGIN},addEventListener(t,h){listeners.set(t,h);},async skipWaiting(){},clients:{async claim(){}}},
+  self:{location:{origin:ORIGIN},addEventListener(t,h){listeners.set(t,h);},async skipWaiting(){state.skipped++;},clients:{async claim(){state.claimed++;},async matchAll(){if(clients instanceof Error)throw clients;return clients;}}},
   fetch:async request=>{const path=new URL(typeof request==='string'?request:request.url,ORIGIN).pathname;calls.push(path);if(!online())throw new TypeError('offline');return serve(path);},
   setTimeout:()=>0,clearTimeout(){}});
- vm.runInContext(swSource.replaceAll('__ASSET_VERSION__',version),context);
- return {calls,
+ const source=base?nativeBody('/sw.js',swSource,{base,previous:'__ASSET_VERSION__',version}):swSource.replaceAll('__ASSET_VERSION__',version);
+ vm.runInContext(source,context);
+ return {calls,state,cacheName:vm.runInContext('CACHE',context),
   async lifecycle(type){const p=[];listeners.get(type)({waitUntil(x){p.push(x);}});await Promise.all(p);},
   async get(path){const p=[];let result;listeners.get('fetch')({request:new Request(new URL(path,ORIGIN)),respondWith(r){result=Promise.resolve(r);},waitUntil(x){p.push(x);}});assert(result,path+' 未被拦截');const response=await result;await Promise.all(p);return response;}};
 }
@@ -119,10 +121,49 @@ test('a new release downloads only the shards whose words changed',async()=>{
  for(const id of bookShards(index,c.books[0].id))await one.get(shardURL(id));
  const edited=structuredClone(c),word=c.books[0].units[0].words.find(id=>shardOfWord(c.books,id)===c.books[0].id);
  edited.words[word].meaning+='（修订）';
- const next=shardCatalog(edited),two=worker({version:'release-two',storage,serve:site(next.files),online:()=>true});
+ const next=shardCatalog(edited),two=worker({version:'release-two',storage,serve:site(next.files,'release-two'),online:()=>true});
  await two.lifecycle('install');
  assert.deepEqual(two.calls.filter(p=>p.startsWith('/catalog/')),['/'+next.index.shards[c.books[0].id].path]);
  await two.lifecycle('activate');
- const kept=[...(await storage.open('wordtrail-catalog')).entries.keys()].map(url=>new URL(url).pathname).sort();
- assert.deepEqual(kept,bookShards(next.index,c.books[0].id).map(id=>'/'+next.index.shards[id].path).sort());
+ const content=await storage.open('wordtrail-catalog'),paths=()=>[...content.entries.keys()].map(url=>new URL(url).pathname).sort();
+ assert.deepEqual(paths(),[...new Set([...bookShards(index,c.books[0].id).map(shardURL),...bookShards(next.index,c.books[0].id).map(id=>'/'+next.index.shards[id].path)])].sort());
+ const three=worker({version:'release-three',storage,serve:site(next.files,'release-three'),online:()=>true,clients:[]});
+ await three.lifecycle('install');await three.lifecycle('activate');
+ assert.deepEqual(paths(),bookShards(next.index,c.books[0].id).map(id=>'/'+next.index.shards[id].path).sort());
+ assert(!storage.stores.has(one.cacheName));assert(!storage.stores.has(two.cacheName));
+});
+
+test('a changed shard 503 aborts the release and preserves the old shell and current book offline',async()=>{
+ for(const base of ['', '/wordtrail']){
+  const storage=cacheStorage();let online=true;
+  const old=worker({version:'release-one',storage,base,serve:site(files,'release-one',base),online:()=>online});
+  await old.lifecycle('install');await old.lifecycle('activate');
+  for(const id of bookShards(index,c.books[0].id))await old.get(base+shardURL(id));
+  const word=c.books[0].units[0].words.find(id=>shardOfWord(c.books,id)===c.books[0].id),edited=structuredClone(c);
+  edited.words[word].meaning+='（修订）';const next=shardCatalog(edited),changed=base+'/'+next.index.shards[c.books[0].id].path;
+  const serve=site(next.files,'release-two',base);
+  const failed=worker({version:'release-two',storage,base,online:()=>online,serve:path=>path===changed?new Response('unavailable',{status:503,headers:{'content-type':'application/json'}}):serve(path)});
+  await assert.rejects(failed.lifecycle('install'),/Invalid catalog response/);
+  assert.equal(failed.state.skipped,0);assert(!storage.stores.has(failed.cacheName));assert(storage.stores.has(old.cacheName));
+  online=false;
+  const html=await(await old.get(base+'/')).text();assert.match(html,/v=release-one/);assert.doesNotMatch(html,/v=release-two/);
+  const loader=createCatalogLoader({index,basePath:base,fetch:url=>old.get(url)});await loader.boot(memoryStorage());
+  assert.equal(loader.C.words[word].meaning,c.words[word].meaning);
+  // A later successful upgrade also leaves a still-open old page's hash usable.
+  online=true;const upgraded=worker({version:'release-two',storage,base,serve,online:()=>online});
+  await upgraded.lifecycle('install');await upgraded.lifecycle('activate');online=false;
+  const oldPage=createCatalogLoader({index,basePath:base,fetch:url=>upgraded.get(url)});await oldPage.boot(memoryStorage());
+  assert.equal(oldPage.C.words[word].meaning,c.words[word].meaning);
+  const newPage=createCatalogLoader({index:next.index,basePath:base,fetch:url=>upgraded.get(url)});await newPage.boot(memoryStorage());
+  assert.equal(newPage.C.words[word].meaning,edited.words[word].meaning);
+ }
+});
+
+test('activation rejects a committed release if a required cached book shard is missing',async()=>{
+ const storage=cacheStorage(),old=worker({version:'release-one',storage,serve:site(files),online:()=>true});
+ await old.lifecycle('install');for(const id of bookShards(index,c.books[0].id))await old.get(shardURL(id));
+ const edited=structuredClone(c),word=c.books[0].units[0].words.find(id=>shardOfWord(c.books,id)===c.books[0].id);edited.words[word].meaning+='（修订）';
+ const next=shardCatalog(edited),two=worker({version:'release-two',storage,serve:site(next.files,'release-two'),online:()=>true});
+ await two.lifecycle('install');await(await storage.open('wordtrail-catalog')).delete('/'+next.index.shards[c.books[0].id].path);
+ await assert.rejects(two.lifecycle('activate'),/incomplete/);assert.equal(two.state.claimed,0);assert(storage.stores.has(old.cacheName));
 });

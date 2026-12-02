@@ -4,6 +4,8 @@ const CACHE=PREFIX+VERSION;
 const ORIGIN=self.location.origin;
 const READY=new URL('/__wordtrail_shell_ready__?v='+encodeURIComponent(VERSION),ORIGIN).href;
 const ASSETS=['/','/app.js?v='+VERSION,'/style.css?v='+VERSION,'/vendor.js?v='+VERSION,'/vendor.css?v='+VERSION,'/icon.svg','/manifest.webmanifest'];
+const PAGE=ASSETS[0];
+const VERSIONED=ASSETS.filter(key=>key.includes('?v='));
 const CONTENT_TYPES={
  '/':['text/html'],
  '/app.js':['text/javascript','application/javascript'],
@@ -27,7 +29,11 @@ function shellSpec(request){
  const url=new URL(request.url);
  if(url.origin!==ORIGIN)return null;
  const key=url.pathname+url.search;
- return ASSETS.includes(key)?{key,path:url.pathname,url:new URL(key,ORIGIN).href}:null;
+ if(ASSETS.includes(key))return {key,path:url.pathname,url:url.href,version:VERSION};
+ // A page already open during clients.claim() can still request its release's
+ // scripts. Serve its committed snapshot, without treating API/auth as assets.
+ if(VERSIONED.some(asset=>asset.split('?')[0]===url.pathname)&&/^\?v=[A-Za-z0-9_-]+$/.test(url.search))return {key,path:url.pathname,url:url.href,version:url.search.slice(3)};
+ return null;
 }
 
 function shardSpec(request){
@@ -38,13 +44,19 @@ function shardSpec(request){
  return match?{id:match[1],url:new URL(url.pathname,ORIGIN).href}:null;
 }
 
-async function validShell(response,spec){
+async function validShell(response,spec,onPage){
  if(!response?.ok||response.redirected||['opaque','opaqueredirect'].includes(response.type))return false;
  const type=(response.headers.get('content-type')||'').split(';',1)[0].trim().toLowerCase();
  if(!CONTENT_TYPES[spec.path]?.includes(type))return false;
  // Read the complete body before accepting it. A response that sends headers
  // but stalls midway is covered by the same download deadline.
- if(spec.path==='/')return /\bid\s*=\s*["']wordtrail-app["']/i.test(await response.clone().text());
+ if(spec.path===PAGE){
+  const html=await response.clone().text();
+  const appPage=/\bid\s*=\s*["']wordtrail-app["']/i.test(html);onPage?.(appPage);
+  if(!appPage)return false;
+  const links=[...html.matchAll(/\b(?:src|href)\s*=\s*["']([^"']+)["']/gi)].map(match=>new URL(match[1],new URL(PAGE,ORIGIN)).href);
+  return VERSIONED.every(key=>links.includes(new URL(key,ORIGIN).href));
+ }
  await response.clone().arrayBuffer();return true;
 }
 
@@ -65,15 +77,30 @@ async function download(request,validate,label){
  }finally{clearTimeout(timer);}
 }
 
-const downloadShell=(request,spec)=>download(request,response=>validShell(response,spec),'Shell');
+async function downloadShell(request,spec){
+ let appPage=false;
+ const result=await download(request,response=>validShell(response,spec,value=>{appPage=value;}),'Shell');
+ return {...result,appPage};
+}
+
+function readyURL(version){const url=new URL(READY);url.searchParams.set('v',version);return url.href;}
+async function readyData(cache,version){
+ const marker=await cache.match(readyURL(version));if(!marker)return null;
+ const text=await marker.text();
+ // Releases installed before the manifest was introduced still hold resources
+ // needed by open pages. Their old VERSION marker remains a committed snapshot.
+ if(text===version)return {version,shards:[]};
+ try{const data=JSON.parse(text);return data.version===version&&Array.isArray(data.shards)?data:null;}catch{return null;}
+}
 
 async function completeCache(cache){
- const marker=await cache.match(READY);
- if(!marker||await marker.text()!==VERSION)return false;
+ const ready=await readyData(cache,VERSION);if(!ready)return false;
  for(const key of ASSETS){
   const spec=shellSpec(new Request(new URL(key,ORIGIN)));
   if(!await validShell(await cache.match(spec.url),spec))return false;
  }
+ const content=await caches.open(CONTENT_CACHE);
+ for(const url of ready.shards){const spec=shardSpec(new Request(url));if(!spec||!await validShard(await content.match(url),spec))return false;}
  return true;
 }
 
@@ -85,31 +112,25 @@ const cacheKeyURL=entry=>new URL(typeof entry==='string'?entry:entry.url,ORIGIN)
 
 // A new release brings new hashes only for shards whose words changed. Of the
 // books this device already has, only those shards are downloaded; unchanged
-// shards keep their cached copy. Best effort: a failure never blocks the shell.
+// shards keep their cached copy. These downloads are part of the install: a
+// release must not replace a working offline book with an unavailable hash.
 async function updateShards(html){
- try{
-  const content=await caches.open(CONTENT_CACHE);
-  const cached=new Set((await content.keys()).map(cacheKeyURL));
-  const held=new Set([...cached].map(url=>SHARD_NAME.exec(new URL(url).pathname.slice(SHARD_PREFIX.length))?.[1]).filter(Boolean));
-  await Promise.allSettled(pageShards(html).filter(spec=>held.has(spec.id)&&!cached.has(spec.url)).map(async spec=>{
+ const content=await caches.open(CONTENT_CACHE),cached=new Set((await content.keys()).map(cacheKeyURL));
+ const held=new Set([...cached].map(url=>shardSpec(new Request(url))?.id).filter(Boolean));
+ const required=pageShards(html).filter(spec=>held.has(spec.id));
+ const downloads=await Promise.all(required.map(async spec=>{
+   if(cached.has(spec.url)&&await validShard(await content.match(spec.url),spec))return null;
    const request=new Request(spec.url,{credentials:'same-origin'});
    const {response,valid}=await download(request,response=>validShard(response,spec),'Catalog');
-   if(valid)await content.put(spec.url,response);
+   if(!valid)throw new Error('Invalid catalog response: '+spec.id);
+   return {spec,response};
   }));
- }catch{}
-}
-
-// Once a release is active, shards its page no longer lists are removed.
-async function pruneShards(cache){
- try{
-  const page=await cache.match(new URL(ASSETS[0],ORIGIN).href);if(!page)return;
-  const keep=new Set(pageShards(await page.text()).map(spec=>spec.url)),content=await caches.open(CONTENT_CACHE);
-  for(const entry of await content.keys())if(!keep.has(cacheKeyURL(entry)))await content.delete(entry);
- }catch{}
+ return {required:required.map(spec=>spec.url),downloads:downloads.filter(Boolean)};
 }
 
 async function installShell(){
  const existed=(await caches.keys()).includes(CACHE);
+ if(existed&&await completeCache(await caches.open(CACHE))){await self.skipWaiting();return;}
  try{
   // Fetch and validate the whole release before changing its persistent cache.
   const downloads=await Promise.all(ASSETS.map(async key=>{
@@ -118,40 +139,74 @@ async function installShell(){
    if(!result.valid)throw new Error('Invalid shell response: '+spec.path);
    return {spec,response:result.response};
   }));
+  const page=downloads.find(item=>item.spec.path===PAGE);
+  const shards=await updateShards(await page.response.clone().text());
   const cache=await caches.open(CACHE);
+  await cache.delete(READY);
   for(const {spec,response} of downloads)await cache.put(spec.url,response);
-  await cache.put(READY,new Response(VERSION,{headers:{'content-type':'text/plain'}}));
-  const page=downloads.find(item=>item.spec.path==='/');
-  if(page)await updateShards(await(await cache.match(page.spec.url)).text());
+  const content=await caches.open(CONTENT_CACHE);
+  for(const {spec,response} of shards.downloads)await content.put(spec.url,response);
+  // The marker is the commit point. Until this write, activation is forbidden.
+  await cache.put(READY,new Response(JSON.stringify({version:VERSION,shards:shards.required}),{headers:{'content-type':'application/json'}}));
   await self.skipWaiting();
  }catch(error){
   // A failed update must leave a previously usable release in place.
-  if(!existed)await caches.delete(CACHE);
+  await caches.delete(CACHE);
   throw error;
  }
+}
+
+async function pruneUnusedSnapshots(cache){
+ // Without a page-to-worker version protocol, a live window may still need
+ // any committed release. Reclaim history on upgrades made with the app closed.
+ try{
+  if(!self.clients.matchAll)return;
+  const windows=await self.clients.matchAll({type:'window',includeUncontrolled:true});
+  if(windows.some(client=>{const url=new URL(client.url);return url.origin===ORIGIN&&url.pathname.startsWith(PAGE);}))return;
+  for(const name of await caches.keys()){
+   if(!name.startsWith(PREFIX)||name===CACHE)continue;
+   // The ready URL includes the application base, so other scopes are retained.
+   if(await readyData(await caches.open(name),name.slice(PREFIX.length)))await caches.delete(name);
+  }
+  const page=await cache.match(new URL(PAGE,ORIGIN).href),keep=new Set(pageShards(await page.text()).map(spec=>spec.url));
+  const content=await caches.open(CONTENT_CACHE);
+  for(const entry of await content.keys())if(shardSpec(entry)&&!keep.has(cacheKeyURL(entry)))await content.delete(entry);
+ }catch{}
 }
 
 async function activateShell(){
  const cache=await caches.open(CACHE);
  if(!await completeCache(cache))throw new Error('Offline shell is incomplete');
  await self.clients.claim();
- const keys=await caches.keys();
- await Promise.all(keys.filter(key=>key.startsWith(PREFIX)&&key!==CACHE).map(key=>caches.delete(key)));
- await pruneShards(cache);
+ // Keep committed releases and immutable shards: open pages can still hold an
+ // older catalog index or script URL after this worker takes control. Removing
+ // those snapshots here would break their next offline request.
+ await pruneUnusedSnapshots(cache);
 }
 
-async function networkFirst(request,spec,updates){
+async function cachedShell(spec){
+ const name=PREFIX+spec.version;
+ if(!(await caches.keys()).includes(name))return null;
+ const cache=await caches.open(name);
+ if(!await readyData(cache,spec.version))return null;
+ const response=await cache.match(spec.url);
+ return await validShell(response,spec)?response:null;
+}
+
+async function networkFirst(request,spec){
+ // Hashed files belong to an immutable release. The server may have moved on
+ // and return different code even when an old query string is requested.
+ if(spec.path!==PAGE)try{const cached=await cachedShell(spec);if(cached)return cached;}catch{}
  try{
-  const {response,valid}=await downloadShell(request,spec);
-  if(valid)updates.push(caches.open(CACHE).then(cache=>cache.put(spec.url,response.clone())));
-  return response;
+  const {response,valid,appPage}=await downloadShell(request,spec);
+  if(valid)return response;
+  // A newer app page must wait for its complete release to install. Login and
+  // other non-app HTML keep their ordinary network behavior.
+  if(response.ok&&!appPage)return response;
  }catch{
-  try{
-   const cached=await(await caches.open(CACHE)).match(spec.url);
-   if(await validShell(cached,spec))return cached;
-  }catch{}
-  return new Response('当前离线，页面尚未缓存。联网后再试。',{status:503,headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}});
  }
+ try{const cached=await cachedShell(spec);if(cached)return cached;}catch{}
+ return new Response('当前离线，页面尚未缓存。联网后再试。',{status:503,headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store'}});
 }
 
 // Cache first: a hashed shard URL always names the same content.
@@ -173,10 +228,10 @@ self.addEventListener('install',event=>event.waitUntil(installShell()));
 self.addEventListener('activate',event=>event.waitUntil(activateShell()));
 self.addEventListener('fetch',event=>{
  const shard=shardSpec(event.request),spec=shard?null:shellSpec(event.request);
- // API, authentication, other routes and other asset versions stay with the
+ // API, authentication and other routes stay with the
  // browser/network. In particular, an API failure can never become HTML.
  if(!shard&&!spec)return;
- const updates=[],response=shard?cacheFirst(event.request,shard,updates):networkFirst(event.request,spec,updates);
+ const updates=[],response=shard?cacheFirst(event.request,shard,updates):networkFirst(event.request,spec);
  event.respondWith(response);
  event.waitUntil(response.then(()=>Promise.allSettled(updates)));
 });

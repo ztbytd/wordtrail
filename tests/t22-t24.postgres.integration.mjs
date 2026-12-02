@@ -5,7 +5,7 @@ import {catalog} from '../scripts/validate-content.mjs';
 import {dayKey} from '../shared/core.mjs';
 import {migrate} from '../server/postgres.mjs';
 import {createNativeApp,createNativeServer,nativeConfig} from '../server/native.mjs';
-import {generateCodes} from '../server/entitlements.mjs';
+import {generateCodes,hashCode} from '../server/entitlements.mjs';
 import {refreshMetrics,dayStart,shiftDay} from '../server/metrics.mjs';
 
 // T22-T24 on a real PostgreSQL: redeem codes (including races), bearer tokens
@@ -80,7 +80,7 @@ test('entitlements, bearer tokens and metrics on PostgreSQL',{skip:!databaseURL,
   const results=await Promise.all([1,2,3,4].map(()=>redeem(carol,code)));
   const statuses=results.map(r=>r.status).sort();
   assert.deepEqual(statuses,[200,409,409,409],'statuses '+statuses);
-  const rows=(await pool.query('SELECT COUNT(*)::int AS n FROM entitlements WHERE user_id=$1 AND code_hash IS NOT NULL',[carol.id])).rows[0];
+  const rows=(await pool.query('SELECT COUNT(*)::int AS n FROM entitlements WHERE user_id=$1 AND code_hash=$2',[carol.id,hashCode(code)])).rows[0];
   assert.equal(rows.n,1);
   const used=(await pool.query('SELECT used_count FROM redeem_codes WHERE max_uses=5')).rows[0].used_count;
   assert.equal(used,1,'a refused repeat must not consume a use');

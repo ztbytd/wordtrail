@@ -2,13 +2,14 @@ import {lessonsFor,questionById} from './core.mjs';
 
 const MIN_TIME=946684800000;
 const RUN_ID=/^[a-zA-Z0-9:_-]{1,90}$/;
+const QUESTION_ID=/^[^\s|]+\|(meaning|context|spelling|listening)\|(0|[1-9]\d{0,2})$/;
 const KINDS=new Set(['lesson','review','placement','challenge']);
 const STATUS_RANK={active:0,stopped:1,completed:2};
 export const MAX_DRAFT_QUESTIONS=1000;
 
 const isObject=value=>value&&typeof value==='object'&&!Array.isArray(value);
 const questionId=value=>typeof value==='string'?value:value?.id;
-const cloneRun=run=>({...run,queue:run.queue.map(q=>typeof q==='string'?q:{...q,options:Array.isArray(q.options)?[...q.options]:q.options})});
+const cloneRun=run=>({...run,...Array.isArray(run.sourceQueue)&&{sourceQueue:[...run.sourceQueue]},queue:run.queue.map(q=>typeof q==='string'?q:{...q,options:Array.isArray(q.options)?[...q.options]:q.options})});
 
 function timestamp(value,now){
  const at=Number(value);
@@ -45,19 +46,27 @@ export function sanitizeDraftRecord(record,catalog,now=Date.now()){
  }else if(raw.kind==='placement')allowed=new Set(book.units.flatMap(unit=>unit.words));
  else allowed=new Set(Object.keys(catalog.words));
  if(!Array.isArray(raw.queue)||!raw.queue.length||raw.queue.length>MAX_DRAFT_QUESTIONS)throw new Error('练习快照题目数量无效');
+ if(raw.sourceQueue!==undefined&&(!Array.isArray(raw.sourceQueue)||raw.sourceQueue.length!==raw.queue.length))throw new Error('练习快照原始题目无效');
+ const sourceQueue=raw.sourceQueue??raw.queue.map(questionId);
  const queue=raw.queue.map((item,index)=>{
-  const id=questionId(item),question=questionById(catalog,id,record.runId+':draft:'+index);
-  if(typeof id!=='string'||!question||question.id!==id||!allowed.has(question.wordId))throw new Error('练习快照题目无效');
+  const id=questionId(item),sourceId=sourceQueue[index];
+  if(typeof id!=='string'||!QUESTION_ID.test(id)||typeof sourceId!=='string'||!QUESTION_ID.test(sourceId))throw new Error('练习快照题目无效');
+  const question=questionById(catalog,id,record.runId+':draft:'+index),source=questionById(catalog,sourceId);
+  if(!question||!source||question.id!==source.id||!allowed.has(question.wordId))throw new Error('练习快照题目无效');
   return question;
  });
  if(!Number.isInteger(raw.index)||raw.index<0||raw.index>=queue.length)throw new Error('练习快照进度无效');
  if(!Number.isInteger(raw.baseCount)||raw.baseCount<1||raw.baseCount>Math.min(queue.length,64))throw new Error('练习快照初始题数无效');
- const originalIds=new Set(queue.slice(0,raw.baseCount).map(q=>q.id));
- if(originalIds.size!==raw.baseCount||queue.slice(raw.baseCount).some(q=>!originalIds.has(q.id)))throw new Error('练习快照纠错队列无效');
+ // Aliases can merge old senses or context variants. Keep their original
+ // positions for attempt indexes, and retain validated source IDs so a second
+ // sanitize still distinguishes those originals from a forged duplicate.
+ const originalSources=new Set(sourceQueue.slice(0,raw.baseCount)),originalIds=new Set(queue.slice(0,raw.baseCount).map(q=>q.id));
+ if(originalSources.size!==raw.baseCount||queue.slice(raw.baseCount).some(q=>!originalIds.has(q.id)))throw new Error('练习快照纠错队列无效');
  if(raw.input!==undefined&&(typeof raw.input!=='string'||raw.input.length>150))throw new Error('练习快照输入过长');
+ if(raw.nearMiss!==undefined&&(typeof raw.nearMiss!=='string'||raw.nearMiss.length>150||raw.nearMiss&&queue[raw.index].skill!=='spelling'))throw new Error('练习快照近似拼写无效');
  for(const key of ['preview','hinted','played'])if(raw[key]!==undefined&&typeof raw[key]!=='boolean')throw new Error('练习快照作答状态无效');
  if(raw.preview&&(raw.kind!=='lesson'||raw.index!==0))throw new Error('练习快照预习状态无效');
- result.run={id:record.runId,kind:raw.kind,lessonId,unitIndex,bookId:book.id,queue,index:raw.index,baseCount:raw.baseCount,practiceVersion:2,startedAt,preview:!!raw.preview,input:raw.input??'',hinted:!!raw.hinted,played:!!raw.played};
+ result.run={id:record.runId,kind:raw.kind,lessonId,unitIndex,bookId:book.id,queue,index:raw.index,baseCount:raw.baseCount,practiceVersion:2,startedAt,preview:!!raw.preview,input:raw.input??'',hinted:!!raw.hinted,played:!!raw.played,...raw.nearMiss&&{nearMiss:raw.nearMiss},...sourceQueue.some((id,index)=>id!==queue[index].id)&&{sourceQueue:[...sourceQueue]}};
  return result;
 }
 
@@ -76,7 +85,7 @@ export function draftRecordForRun(run,status='active',changedAt=Date.now()){
 // A terminator below every legal run-ID character preserves prefix ordering.
 export function draftRecordKey(record){
  const run=record.run;
- const payload=run?[run.kind,run.lessonId??'',run.unitIndex??0,run.baseCount??0,!!run.preview,run.input??'',!!run.hinted,!!run.played,run.queue.map(questionId)]:[];
+ const payload=run?[run.kind,run.lessonId??'',run.unitIndex??0,run.baseCount??0,!!run.preview,run.input??'',!!run.hinted,!!run.played,run.queue.map(questionId),run.nearMiss??'',run.sourceQueue??[]]:[];
  const tie=JSON.stringify(payload).replace(/[\u007f-\uffff]/g,char=>'\\u'+char.charCodeAt(0).toString(16).padStart(4,'0'));
  return record.bookId+'!'+String(record.startedAt).padStart(16,'0')+'!'+record.runId+'!'+STATUS_RANK[record.status]+'!'+String(run?.index??0).padStart(6,'0')+'!'+String(record.changedAt).padStart(16,'0')+'!'+tie;
 }

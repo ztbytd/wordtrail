@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import {catalog} from '../scripts/validate-content.mjs';
 import {makeQueue,lessonsFor,sanitizeEvent,derive,runSummary} from '../shared/core.mjs';
 import {preparePractice,nextPracticeStep,practiceProgress} from '../shared/practice.mjs';
+import {sanitizeDraftRecord,draftRecordForRun} from '../shared/drafts.mjs';
+import {aliasDraftFixture} from './draft-alias-fixture.mjs';
 
 const c=catalog(),now=Date.now(),lessonId=lessonsFor(c.books[0])[0].id;
 function run(kind='lesson'){
@@ -69,4 +71,30 @@ test('long correction sessions remain valid and cannot become fluent in one day'
  for(let i=0;i<65;i++){events.push(answer(r,{wrong:true}));r=nextPracticeStep(c,r,events).run;}
  events.push(answer(r));assert(nextPracticeStep(c,r,events).complete);
  assert.equal(derive(c,events,now).skills[r.queue[0].wordId+'|'+r.queue[0].skill].status,'learning');
+});
+
+test('advancing clears a near miss and schedules a clean independent spelling retry',()=>{
+ const r=run();r.index=r.queue.findIndex(q=>q.skill==='spelling');Object.assign(r,{input:'course',nearMiss:'coursz',hinted:true,played:true});
+ const row=sanitizeEvent({...answer(r,{hinted:true}),nearMiss:'coursz'},c),next=nextPracticeStep(c,r,[row]);
+ assert.equal(row.correct,false);assert.equal(next.run.queue.at(-1).id,r.queue[r.index].id);
+ for(const field of ['input','nearMiss','hinted','played'])assert.equal(next.run[field],undefined);
+ assert.equal(r.nearMiss,'coursz');
+});
+
+test('merged alias originals count unique questions without moving indexes or losing retry provenance',()=>{
+ const {content,run:old,at}=aliasDraftFixture();
+ let r=sanitizeDraftRecord(draftRecordForRun({...old,index:0,input:'',nearMiss:''},'active',at+1000),content).run,events=[];
+ assert.equal(practiceProgress(r,events).total,2);assert.equal(r.baseCount,3);
+ const respond=wrong=>{
+  const q=r.queue[r.index],row=sanitizeEvent({id:r.id+':a'+r.index,type:'attempt',at:Date.now(),runId:r.id,index:r.index,qid:q.id,answer:wrong?'incorrect_answer':q.answer,played:true},content);
+  events.push(row);const next=nextPracticeStep(content,r,events);r=next.run;
+  if(!next.complete)r=sanitizeDraftRecord(draftRecordForRun(r),content).run;
+  return next.complete;
+ };
+ assert.equal(respond(true),false);assert.equal(r.index,1);assert.equal(r.queue.length,6);assert.equal(r.sourceQueue.length,6);
+ assert.equal(respond(false),false);assert.equal(respond(false),false);
+ assert.equal(r.index,3);assert.equal(practiceProgress(r,events).percent,100);
+ while(r.index<r.queue.length-1)assert.equal(respond(false),false);
+ assert.equal(respond(false),true);assert.equal(practiceProgress(r,events).percent,100);
+ assert.deepEqual(events.map(e=>e.index),[0,1,2,3,4,5]);
 });

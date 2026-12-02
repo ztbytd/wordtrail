@@ -47,6 +47,11 @@ export function createEntitlements({pool,transaction,now,limiter,response,HttpEr
   let granted;
   try{
    granted=await transaction(pool,async client=>{
+    // Lock an existing parent row even for the first grant. Different codes
+    // for this account then observe each other's committed extension. Always
+    // take this lock before the code row to keep the lock order consistent.
+    if(!(await client.query('SELECT id FROM wordtrail_users WHERE id=$1 FOR UPDATE',[user.id])).rows.length)return null;
+    if((await client.query('SELECT id FROM entitlements WHERE user_id=$1 AND code_hash=$2',[user.id,hash])).rows.length)throw new HttpError(409,'你已经兑换过这个兑换码');
     // One conditional UPDATE both checks and uses the code, so two requests for
     // the last use cannot both succeed.
     const row=(await client.query('UPDATE redeem_codes SET used_count=used_count+1 WHERE code_hash=$1 AND used_count<max_uses AND (expires_at IS NULL OR expires_at>$2) RETURNING book_id,days',[hash,time])).rows[0];
