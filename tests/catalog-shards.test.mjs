@@ -5,8 +5,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import {catalog} from '../scripts/validate-content.mjs';
-import {shardCatalog,SHARD_FILE} from '../scripts/catalog-shards.mjs';
-import {bookShards,shardOfWord,mergeCatalog,SHARED_SHARD} from '../shared/catalog.mjs';
+import {shardCatalog,shardHash,SHARD_FILE} from '../scripts/catalog-shards.mjs';
+import {bookShards,shardOfWord,wordShard,mergeCatalog,SHARED_SHARD,shardsFor} from '../shared/catalog.mjs';
 import {createCatalogLoader} from '../client/catalog.mjs';
 import {meaningChoices} from '../shared/presentation.mjs';
 import {makeQueue,lessonsFor} from '../shared/core.mjs';
@@ -37,9 +37,9 @@ test('every word is in exactly one hashed shard and the shards rebuild the full 
 test('changing one word changes only the hash of the shard that holds it',()=>{
  const own=c.books[0].units[0].words.find(id=>shardOfWord(c.books,id)===c.books[0].id);
  const edited=structuredClone(c);edited.words[own].contexts[0].translation+='。';
- assert.deepEqual(changedShards(shardCatalog(c),shardCatalog(edited)),[c.books[0].id]);
+ assert.deepEqual(changedShards(shardCatalog(c),shardCatalog(edited)),[wordShard(index,own)]);
  const shared=Object.keys(c.words).find(id=>shardOfWord(c.books,id)===SHARED_SHARD);
- if(shared){const both=structuredClone(c);both.words[shared].meaning+='（修订）';assert.deepEqual(changedShards(shardCatalog(c),shardCatalog(both)),[SHARED_SHARD]);}
+ if(shared){const both=structuredClone(c);both.words[shared].meaning+='（修订）';assert.deepEqual(changedShards(shardCatalog(c),shardCatalog(both)),[wordShard(index,shared)]);}
  assert.deepEqual(changedShards(shardCatalog(c),shardCatalog(structuredClone(c))),[]);
 });
 
@@ -65,7 +65,7 @@ test('a learner on another book loads that book first, then the books in their r
  await Promise.resolve();await Promise.resolve();
  assert.deepEqual([...requested].sort(),bookShards(index,second.id).map(shardURL).sort());
  await boot;
- assert(requested.includes(shardURL(first.id)));assert(loader.C.words[word]);
+ assert(requested.includes(shardURL(wordShard(index,word))));assert(loader.C.words[word]);
  const later=requested.length;await loader.loadBook(first.id);assert.equal(requested.length,later,'loaded shards are not downloaded again');
 });
 
@@ -97,17 +97,17 @@ test('cached shards are never downloaded again and keep working offline',async()
  let online=true;const storage=cacheStorage();
  const sw=worker({version:'release-one',storage,serve:site(files),online:()=>online});
  await sw.lifecycle('install');await sw.lifecycle('activate');
- const current=shardURL(c.books[0].id);
+ const currentId=bookShards(index,c.books[0].id)[0],current=shardURL(currentId);
  assert.equal((await sw.get(current)).status,200);
- assert.equal((await (await sw.get(current)).json()).id,c.books[0].id);
+ assert.equal((await (await sw.get(current)).json()).id,currentId);
  assert.equal(sw.calls.filter(p=>p===current).length,1,'a cached shard is served without a download');
  // The first screen fetched every shard of the current book (own + shared).
  for(const id of bookShards(index,c.books[0].id))assert.equal((await sw.get(shardURL(id))).status,200);
  online=false;
  const offline=await sw.get(current);assert.equal(offline.status,200);
- const data=await offline.json();assert.equal(data.id,c.books[0].id);assert(Object.keys(data.words).length>0);
- const other=c.books.find(b=>!bookShards(index,c.books[0].id).includes(b.id));
- if(other)assert.equal((await sw.get(shardURL(other.id))).status,503);
+ const data=await offline.json();assert.equal(data.id,currentId);assert(Object.keys(data.words).length>0);
+ const other=Object.keys(index.shards).find(id=>!bookShards(index,c.books[0].id).includes(id));
+ if(other)assert.equal((await sw.get(shardURL(other))).status,503);
  // The offline client boots from the cached shards.
  const loader=createCatalogLoader({index,fetch:url=>sw.get(url)});
  await loader.boot(memoryStorage());
@@ -123,7 +123,7 @@ test('a new release downloads only the shards whose words changed',async()=>{
  edited.words[word].meaning+='（修订）';
  const next=shardCatalog(edited),two=worker({version:'release-two',storage,serve:site(next.files,'release-two'),online:()=>true});
  await two.lifecycle('install');
- assert.deepEqual(two.calls.filter(p=>p.startsWith('/catalog/')),['/'+next.index.shards[c.books[0].id].path]);
+ assert.deepEqual(two.calls.filter(p=>p.startsWith('/catalog/')),['/'+next.index.shards[wordShard(next.index,word)].path]);
  await two.lifecycle('activate');
  const content=await storage.open('wordtrail-catalog'),paths=()=>[...content.entries.keys()].map(url=>new URL(url).pathname).sort();
  assert.deepEqual(paths(),[...new Set([...bookShards(index,c.books[0].id).map(shardURL),...bookShards(next.index,c.books[0].id).map(id=>'/'+next.index.shards[id].path)])].sort());
@@ -140,7 +140,7 @@ test('a changed shard 503 aborts the release and preserves the old shell and cur
   await old.lifecycle('install');await old.lifecycle('activate');
   for(const id of bookShards(index,c.books[0].id))await old.get(base+shardURL(id));
   const word=c.books[0].units[0].words.find(id=>shardOfWord(c.books,id)===c.books[0].id),edited=structuredClone(c);
-  edited.words[word].meaning+='（修订）';const next=shardCatalog(edited),changed=base+'/'+next.index.shards[c.books[0].id].path;
+  edited.words[word].meaning+='（修订）';const next=shardCatalog(edited),changed=base+'/'+next.index.shards[wordShard(next.index,word)].path;
   const serve=site(next.files,'release-two',base);
   const failed=worker({version:'release-two',storage,base,online:()=>online,serve:path=>path===changed?new Response('unavailable',{status:503,headers:{'content-type':'application/json'}}):serve(path)});
   await assert.rejects(failed.lifecycle('install'),/Invalid catalog response/);
@@ -164,6 +164,73 @@ test('activation rejects a committed release if a required cached book shard is 
  await old.lifecycle('install');for(const id of bookShards(index,c.books[0].id))await old.get(shardURL(id));
  const edited=structuredClone(c),word=c.books[0].units[0].words.find(id=>shardOfWord(c.books,id)===c.books[0].id);edited.words[word].meaning+='（修订）';
  const next=shardCatalog(edited),two=worker({version:'release-two',storage,serve:site(next.files,'release-two'),online:()=>true});
- await two.lifecycle('install');await(await storage.open('wordtrail-catalog')).delete('/'+next.index.shards[c.books[0].id].path);
+ await two.lifecycle('install');await(await storage.open('wordtrail-catalog')).delete('/'+next.index.shards[wordShard(next.index,word)].path);
  await assert.rejects(two.lifecycle('activate'),/incomplete/);assert.equal(two.state.claimed,0);assert(storage.stores.has(old.cacheName));
+});
+
+test('small owner-set buckets exclude words shared only by other books and keep edits local',()=>{
+ const books=['a','b','c'].map(id=>({id,units:[{words:[]}]})),words={};
+ const add=(id,owners)=>{words[id]={id,word:id,meaning:'词义',contexts:[],distractors:[]};for(const owner of owners)books.find(book=>book.id===owner).units[0].words.push(id);};
+ for(let i=0;i<900;i++)add('a'+i,['a']);
+ for(let i=0;i<500;i++)add('bc'+i,['b','c']);
+ for(let i=0;i<300;i++)add('ab'+i,['a','b']);
+ const fixture={version:1,books,words,aliases:{},contentVersion:'fixture'},one=shardCatalog(fixture);
+ const aWords=Object.assign({},...bookShards(one.index,'a').map(id=>JSON.parse(one.files[one.index.shards[id].path]).words));
+ assert.equal(Object.keys(aWords).length,1200);assert(!Object.keys(aWords).some(id=>id.startsWith('bc')));
+ assert(Object.values(one.index.shards).every(shard=>shard.count<=200));
+ const changed=structuredClone(fixture);changed.words.a40.meaning='修改释义';const two=shardCatalog(changed);
+ assert.deepEqual(changedShards(one,two),[wordShard(one.index,'a40')]);
+ const inserted=structuredClone(fixture);inserted.words.added={...words.a0,id:'added',word:'added'};inserted.books[0].units[0].words.push('added');const three=shardCatalog(inserted);
+ assert.deepEqual(changedShards(one,three),[wordShard(three.index,'added')]);
+ for(const id of Object.keys(words))assert.equal(wordShard(one.index,id),wordShard(three.index,id));
+});
+
+test('detail requests deduplicate concurrent loads and draft records retain all queue words and aliases',async()=>{
+ const requested=[],loader=createCatalogLoader({index,fetch:async url=>{requested.push(url);return json(files[url.slice(1)]);}}),word=c.books[0].units[0].words[0];
+ const [a,b]=await Promise.all([loader.loadWord(word),loader.loadWord(word)]);assert.equal(a,b);assert.equal(requested.length,1);assert.equal(a.id,word);
+ const aliasIndex={...index,aliases:{...index.aliases,'old-word':word}};
+ const required=shardsFor(aliasIndex,{records:[{bookId:c.books[1].id,run:{queue:[word+'|meaning|0','old-word|spelling|1']}}],legacy:{bookId:c.books[0].id,queue:[word+'|context|0']}});
+ assert(required.includes(wordShard(index,word)));for(const shard of bookShards(index,c.books[0].id))assert(required.includes(shard));
+ const aliased=createCatalogLoader({index:aliasIndex,fetch:async url=>json(files[url.slice(1)])});assert.equal((await aliased.loadWord('old-word')).id,word);
+});
+
+test('opening one sense loads all senses of its entry even when different books put them in different shards',async()=>{
+ const fixture={version:1,contentVersion:'senses',aliases:{},books:[{id:'a',units:[{words:['bank']}]},{id:'b',units:[{words:['bank~2']}]}],words:{bank:{id:'bank',word:'bank',meaning:'银行',contexts:[],distractors:[]},'bank~2':{id:'bank~2',entryId:'bank',word:'bank',meaning:'河岸',contexts:[],distractors:[]}}};
+ const built=shardCatalog(fixture),requested=[],loader=createCatalogLoader({index:built.index,fetch:async path=>{requested.push(path);return json(built.files[path.slice(1)]);}});
+ assert.equal((await loader.loadWord('bank~2')).meaning,'河岸');assert.equal(loader.C.words.bank.meaning,'银行');assert.equal(requested.length,2);
+});
+
+function legacyFiles(){
+ const grouped={},legacy={...index,shards:{},bookShards:{}};delete legacy.shardLayout;delete legacy.search;
+ for(const [id,word] of Object.entries(c.words)){const owner=shardOfWord(c.books,id);(grouped[owner]??={})[id]=word;}
+ const result={};
+ for(const [id,words] of Object.entries(grouped)){const body=JSON.stringify({id,words}),hash=shardHash(body),path='catalog/'+id+'.'+hash+'.json';result[path]=body;legacy.shards[id]={path,hash};}
+ for(const book of c.books)legacy.bookShards[book.id]=[...new Set(book.units.flatMap(unit=>unit.words).map(id=>shardOfWord(c.books,id)))];
+ result['catalog/index.json']=JSON.stringify(legacy);return {index:legacy,files:result};
+}
+
+test('legacy whole-book caches migrate transactionally to small buckets and survive a bucket 503',async()=>{
+ for(const base of ['', '/wordtrail']){
+  const storage=cacheStorage(),legacy=legacyFiles();let online=true;
+  const old=worker({version:'legacy-release',storage,base,serve:site(legacy.files,'legacy-release',base),online:()=>online});
+  await old.lifecycle('install');await old.lifecycle('activate');
+  for(const id of bookShards(legacy.index,c.books[0].id))await old.get(base+'/'+legacy.index.shards[id].path);
+  const blocked=base+'/'+index.shards[bookShards(index,c.books[0].id)[0]].path,serve=site(files,'release-two',base);
+  const failed=worker({version:'release-two',storage,base,serve:path=>path===blocked?new Response('unavailable',{status:503,headers:{'content-type':'application/json'}}):serve(path),online:()=>online});
+  await assert.rejects(failed.lifecycle('install'),/Invalid catalog response/);assert.equal(failed.state.skipped,0);assert(storage.stores.has(old.cacheName));
+  online=false;const oldLoader=createCatalogLoader({index:legacy.index,basePath:base,fetch:url=>old.get(url)});await oldLoader.boot(memoryStorage());
+  for(const id of c.books[0].units.flatMap(unit=>unit.words))assert(oldLoader.C.words[id]);
+  online=true;const next=worker({version:'release-two',storage,base,serve,online:()=>online});await next.lifecycle('install');await next.lifecycle('activate');online=false;
+  const newLoader=createCatalogLoader({index,basePath:base,fetch:url=>next.get(url)});await newLoader.boot(memoryStorage());
+  for(const id of c.books[0].units.flatMap(unit=>unit.words))assert(newLoader.C.words[id]);
+  for(const id of bookShards(legacy.index,c.books[0].id))assert.equal((await next.get(base+'/'+legacy.index.shards[id].path)).status,200);
+ }
+});
+
+test('the lightweight search index works offline without downloading word details',async()=>{
+ let online=true;const storage=cacheStorage(),sw=worker({version:'release-one',storage,serve:site(files),online:()=>online});await sw.lifecycle('install');await sw.lifecycle('activate');
+ const loader=createCatalogLoader({index,fetch:url=>sw.get(url)}),word=c.words[c.books[0].units[0].words[0]],results=await loader.search(word.word,{bookId:c.books[0].id});
+ assert(results.some(result=>result.id===word.id));assert.equal(Object.keys(loader.C.words).length,0);assert.deepEqual(sw.calls.filter(path=>path.startsWith('/catalog/')),['/'+index.search.path]);
+ online=false;const offline=createCatalogLoader({index,fetch:url=>sw.get(url)});assert((await offline.search(word.meaning)).some(result=>result.id===word.id));
+ await assert.rejects(offline.loadWord(word.id),/词库下载失败/);assert.equal(Object.keys(offline.C.words).length,0);
 });

@@ -49,7 +49,7 @@ async function client(t,{config,request,location,storage:providedStorage}={}){
  const context={...bindings,console,URL,URLSearchParams,Headers,Request,Response,AbortController,Date,Intl,Set,Map,JSON,Math,Object,Number,String,Array,Promise,structuredClone,crypto:{randomUUID},localStorage:storage,window,document,navigator:{get onLine(){return connection.online;},serviceWorker:{register:(url,options)=>{registrations.push({url,options});return Promise.resolve();}}},fetch:async(path,options)=>{const shard=serveCatalog(path);if(shard){catalogRequests.push(path);return shard;}requests.push({path,options});if(request)return request(path,options);assert.equal(path,'/api/session');return new Response(JSON.stringify({signedIn:false,userId:null}),{headers:{'content-type':'application/json'}});},
   setTimeout(fn,delay=0,...args){const id=++timerId;timers.set(id,{fn,delay,args});return id;},clearTimeout:id=>timers.delete(id),setInterval:()=>++timerId,clearInterval(){},requestAnimationFrame:fn=>{frames.push(fn);return frames.length;},cancelAnimationFrame(){}};
  vm.createContext(context);
- vm.runInContext(source+'\nglobalThis.__testApp={s,contentReady,catalogLoader,initialize,reconnect,sync,go,openPopup,closePopup,startDirect,createRun,resume,exitRun,endRun,submit,advance,intro,exercise,say,speech,acceptRemoteDrafts,persistLocal,routeContext,openAuth,submitAuth,logout,authForm,profile,changeAuthMode,changePassword,openPasswordForm,openDevices,revokeDevice,resendVerification,deviceList,passwordForm};',context,{filename:'client/app.mjs'});
+ vm.runInContext(source+'\nglobalThis.__testApp={s,contentReady,catalogLoader,initialize,reconnect,sync,go,openPopup,closePopup,startDirect,createRun,resume,exitRun,endRun,submit,advance,intro,exercise,say,speech,acceptRemoteDrafts,persistLocal,routeContext,openAuth,submitAuth,logout,authForm,profile,changeAuthMode,changePassword,openPasswordForm,openDevices,revokeDevice,resendVerification,deviceList,passwordForm,searchDictionary,openDictionary,openDictionaryWord,dictionary};',context,{filename:'client/app.mjs'});
  app=context.__testApp;await app.contentReady;
  t.after(()=>{app.speech.destroy();timers.clear();frames.length=0;});
  await app.initialize();app.startDirect();
@@ -362,4 +362,33 @@ test('password and device sheets cannot open for guests',async t=>{
  const x=await client(t,{config:nativeConfig});
  x.app.openPasswordForm();assert.equal(x.app.s.popup,'');
  x.app.openPopup('devices');assert.equal(x.app.s.popup,'');
+});
+
+test('dictionary UI searches the selected scope and opens a loaded result without affecting progress',async t=>{
+ const x=await client(t),before=JSON.stringify(x.app.s.events);
+ x.app.openDictionary();assert.equal(x.app.s.view,'dictionary');
+ await x.app.searchDictionary('attend');assert(x.app.s.dictionaryResults.some(e=>e.id==='attend'));
+ assert(x.catalogRequests.some(path=>path.includes('search.')));
+ await x.app.openDictionaryWord('attend');assert.equal(x.app.s.popup,'word');assert.equal(x.app.s.wordId,'attend');
+ assert.equal(JSON.stringify(x.app.s.events),before);
+ await x.app.searchDictionary('');assert.equal(x.app.s.dictionaryResults.length,0);assert.equal(x.app.s.dictionaryMore,false);
+});
+
+test('a stale dictionary request cannot replace the newest query results',async t=>{
+ const x=await client(t),pending=[];
+ x.app.catalogLoader.search=query=>new Promise(resolve=>pending.push({query,resolve}));
+ const first=x.app.searchDictionary('old'),second=x.app.searchDictionary('new');
+ pending[1].resolve([{id:'new',word:'new',meaning:'新的'}]);await second;
+ pending[0].resolve([{id:'old',word:'old',meaning:'旧的'}]);await first;
+ assert.equal(x.app.s.dictionaryResults[0].id,'new');assert.equal(x.app.s.dictionaryLoading,false);
+});
+
+test('sense selections resume explicitly while stored drafts and events keep legacy readable answers',async t=>{
+ const x=await client(t);x.start();const q=x.app.s.run.queue[x.app.s.run.index];
+ assert.notEqual(q.skill,'spelling');
+ x.app.s.answer=q.answerValue;x.app.s.run.input=q.answer;x.app.s.run.inputSenseId=q.answerId;x.app.persistLocal();
+ x.app.exitRun();x.app.resume();assert.equal(x.app.s.answer,q.answerValue);assert.equal(x.app.s.run.input,q.answer);assert.equal(x.app.s.run.inputSenseId,q.answerId);
+ x.app.s.played=true;x.app.submit();const e=x.app.s.events.find(e=>e.type==='attempt'&&e.runId===x.app.s.run.id);
+ assert.equal(e.correct,true);assert.equal(e.answer,q.answer);assert.equal(e.answerSenseId,q.answerId);
+ assert.equal(e.answer.trim().toLowerCase(),q.answer.trim().toLowerCase());
 });

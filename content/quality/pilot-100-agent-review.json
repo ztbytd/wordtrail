@@ -1,0 +1,2690 @@
+{
+  "kind": "agent-review",
+  "schema": 1,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "reviewDate": "2026-12-03",
+  "source": {
+    "path": "content/drafts/generated-6e45d3f639db-00001.json",
+    "sha256": "d092f15a5e3b64b059133632dc7f06b15c92326dbb9dde9dbac969ffca2dfb60",
+    "snapshotEntryCount": 42,
+    "snapshotPath": "content/quality/pilot-100-snapshot.json",
+    "snapshotSha256": "7f88599fe128889735ac0bcb92f976445d962aa8bd5197fcfa4230e19b58e676"
+  },
+  "sampling": {
+    "method": "First ten accepted entries in source file order, frozen before reading later additions.",
+    "sampleIds": [
+      "abolish",
+      "abandon",
+      "absent",
+      "abundant",
+      "absolute",
+      "abroad",
+      "accelerate",
+      "abuse",
+      "abstract",
+      "accommodate"
+    ]
+  },
+  "machineEvidence": {
+    "path": ".local/vocabulary-generation/pilot-100/model-qa.jsonl",
+    "sha256": "7afea37257263ea885363daebba52cbcc35e291bfeff2d6c5da8fafe66cc355b",
+    "matchedRows": 144
+  },
+  "criteria": {
+    "pass": "No confirmed issue and no context-sensitive issue requiring secondary judgement in the checked language/translation/distractor sample; this is not a human sign-off.",
+    "confirmed": "Clear everyday alternative or a definite phonetic/forms-instruction defect.",
+    "contextSensitive": "Possible alternative requiring less direct context or a disputed collocation; do not count as a confirmed error.",
+    "translation": "Faithful supplied sentence meaning, without unnecessary specified gender/age/kinship."
+  },
+  "summary": {
+    "sampleEntries": 10,
+    "senses": 12,
+    "contexts": 36,
+    "distractorSubstitutions": 144,
+    "passCount": 1,
+    "confirmedRevisionCount": 6,
+    "secondaryCheckCount": 3,
+    "confirmedAlternativeRows": 9,
+    "passedIds": [
+      "absent"
+    ],
+    "revisionIds": [
+      "abundant",
+      "abroad",
+      "accelerate",
+      "abuse",
+      "abstract",
+      "accommodate"
+    ],
+    "secondaryCheckIds": [
+      "abolish",
+      "abandon",
+      "absolute"
+    ],
+    "recommendExpansion": false
+  },
+  "conclusion": "The mandatory complete matrix still misses clear alternatives and independent phonetic/forms defects. Do not treat machine acceptance as content readiness or expand unattended generation on the strength of this sample.",
+  "failureModes": [
+    {
+      "type": "boolean-reason-contradiction",
+      "entryId": "accelerate",
+      "sense": "accelerate",
+      "context": 3,
+      "distractor": "measure",
+      "detail": "The saved matrix marks plausible=false while explicitly saying the replacement can stand and is a natural common reading."
+    },
+    {
+      "type": "target-meaning-anchoring",
+      "entryId": "accommodate",
+      "sense": "accommodate~2",
+      "context": 1,
+      "distractor": "print",
+      "detail": "The reviewer rejects a grammatical ordinary printing action because it is not the intended adjusting sense."
+    },
+    {
+      "type": "invented-grammar-constraint",
+      "entryId": "abroad",
+      "context": 3,
+      "distractor": "twice",
+      "detail": "The reviewer claims twice requires a countable action object; expand its business twice is ordinary."
+    },
+    {
+      "type": "entry-level-residue",
+      "entryId": "abstract",
+      "detail": "The retained adjective-only entry still carries verbal forms after another sense was dropped."
+    },
+    {
+      "type": "phonetic-sense-confusion",
+      "entryId": "abuse",
+      "detail": "Noun/verb /s/ versus /z/ is mislabeled as US versus UK."
+    }
+  ],
+  "limitations": [
+    "This fixed first-ten sample is not random and cannot estimate an overall batch error rate.",
+    "Context-sensitive alternatives are reported separately and are not claimed as confirmed errors.",
+    "No external model calls, source-scope changes, entry-status changes or formal review-evidence writes were made."
+  ],
+  "machineFalseNegatives": [
+    {
+      "entryId": "abroad",
+      "sense": "abroad",
+      "context": 3,
+      "distractor": "twice",
+      "filled": "The company plans to expand its business twice next year.",
+      "verdict": "valid-alternative",
+      "plausible": true,
+      "reason": "明年扩张业务两次是常见商业计划，twice自然修饰expand这个事件。",
+      "machineReview": {
+        "at": 1796236834274,
+        "plausible": false,
+        "reason": "expand its business twice 缺少可计数的动作对象，搭配与语义不自然"
+      }
+    },
+    {
+      "entryId": "accelerate",
+      "sense": "accelerate",
+      "context": 1,
+      "distractor": "measure",
+      "filled": "Please measure the process so we can finish the project on time.",
+      "verdict": "valid-alternative",
+      "plausible": true,
+      "reason": "measure the process在过程管理中可指测量流程表现，以帮助及时完成项目，语法语义成立。",
+      "machineReview": {
+        "at": 1796236843661,
+        "plausible": false,
+        "reason": "measure the process 语法可通但语义上“测量过程”不能使项目按时完成，不符合因果逻辑。"
+      }
+    },
+    {
+      "entryId": "accelerate",
+      "sense": "accelerate",
+      "context": 1,
+      "distractor": "describe",
+      "filled": "Please describe the process so we can finish the project on time.",
+      "verdict": "valid-alternative",
+      "plausible": true,
+      "reason": "先描述流程以便团队按时完成项目，是自然的协作请求。",
+      "machineReview": {
+        "at": 1796236843661,
+        "plausible": false,
+        "reason": "describe the process 仅是“描述过程”，无法达成“按时完成项目”的目的，语义不成立。"
+      }
+    },
+    {
+      "entryId": "accelerate",
+      "sense": "accelerate",
+      "context": 3,
+      "distractor": "measure",
+      "filled": "They hope to measure the pace of the whole plan this month.",
+      "verdict": "valid-alternative",
+      "plausible": true,
+      "reason": "measure the pace是自然的进度/速度测量表达。",
+      "machineReview": {
+        "at": 1796236843661,
+        "plausible": false,
+        "reason": "measure the pace 语法可通且语义上“测量整个计划的节奏”可以成立，属于自然的常用解读。"
+      }
+    },
+    {
+      "entryId": "accelerate",
+      "sense": "accelerate",
+      "context": 3,
+      "distractor": "describe",
+      "filled": "They hope to describe the pace of the whole plan this month.",
+      "verdict": "valid-alternative",
+      "plausible": true,
+      "reason": "describe the pace可描述计划推进的速度或节奏，pace可以作describe宾语。",
+      "machineReview": {
+        "at": 1796236843661,
+        "plausible": false,
+        "reason": "describe the pace 搭配不自然，pace 通常不是 describe 的宾语，语义不成立。"
+      }
+    },
+    {
+      "entryId": "abstract",
+      "sense": "abstract",
+      "context": 2,
+      "distractor": "ancient",
+      "filled": "The teacher used a story to make the ancient rule easier to grasp.",
+      "verdict": "valid-alternative",
+      "plausible": true,
+      "reason": "古老规则可以通过故事变得易懂，句子完全自然。",
+      "machineReview": {
+        "at": 1796236860266,
+        "plausible": false,
+        "reason": "'ancient rule'（古老的规则）搭配可成立，但故事使古老规则更易理解语义牵强；语法成立、语义勉强——按对抗性标准存在自然解读则判true会误报；'ancient rule'不是常见搭配，判不成立"
+      }
+    },
+    {
+      "entryId": "abstract",
+      "sense": "abstract",
+      "context": 2,
+      "distractor": "narrow",
+      "filled": "The teacher used a story to make the narrow rule easier to grasp.",
+      "verdict": "valid-alternative",
+      "plausible": true,
+      "reason": "narrow rule可指适用范围狭窄的规则，老师用故事解释该规则自然。",
+      "machineReview": {
+        "at": 1796236860266,
+        "plausible": false,
+        "reason": "'narrow rule'（狭窄的规则）非常见搭配，故事使其更易理解语义牵强，不成立"
+      }
+    },
+    {
+      "entryId": "abstract",
+      "sense": "abstract",
+      "context": 3,
+      "distractor": "ancient",
+      "filled": "Young children often struggle with ancient ideas such as justice and freedom.",
+      "verdict": "valid-alternative",
+      "plausible": true,
+      "reason": "justice和freedom也是历史悠久的思想，ancient ideas such as...不合目标释义但英语可以成立。",
+      "machineReview": {
+        "at": 1796236860266,
+        "plausible": false,
+        "reason": "正义和自由不是‘古老的观念’的典型例证，'ancient ideas such as justice'语义不自然，不成立"
+      }
+    },
+    {
+      "entryId": "accommodate",
+      "sense": "accommodate~2",
+      "context": 1,
+      "distractor": "print",
+      "filled": "We can print the schedule to meet your needs.",
+      "verdict": "valid-alternative",
+      "plausible": true,
+      "reason": "按需要打印日程表，是普通自然的服务行为。",
+      "machineReview": {
+        "at": 1796236861565,
+        "plausible": false,
+        "reason": "'print the schedule to meet your needs' 语法上 to meet your needs 可作目的状语，但 'print the schedule to meet your needs' 中 print 与 to meet your needs 之间缺少调整语义，原句意为“调整日程”，print 无法表达顺应需要，语义不自然。"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "abolish",
+      "word": "abolish",
+      "decision": "requires-secondary-check",
+      "summary": "目标句语法、义项和译文成立；tax可有免除欠税读法、borrow a system可有制度借用读法，是否接受为常规第二答案需再判断。",
+      "issues": [],
+      "warnings": [
+        {
+          "context": 1,
+          "type": "distractor-risk",
+          "detail": "forgive the old tax可理解为豁免旧税负，但通常forgive back taxes/tax debt更自然，不计确定性错误。"
+        },
+        {
+          "context": 3,
+          "type": "distractor-risk",
+          "detail": "borrow the outdated system可理解为借用旧系统，outdated虽负面却不构成语法或事实排除；不应只因非目标义而自动判错。"
+        }
+      ],
+      "contexts": [
+        {
+          "sense": "abolish",
+          "context": 1,
+          "meaning": "废除；取消",
+          "cloze": "The government plans to ____ the old tax next year.",
+          "filled": "The government plans to abolish the old tax next year.",
+          "translation": "政府计划明年废除这项旧税。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "admire",
+              "filled": "The government plans to admire the old tax next year.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "plan to admire a tax不符合当前常规行政动作。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "admire 需要人或有欣赏价值的对象，不能以 the old tax 作宾语，语义不成立。"
+              }
+            },
+            {
+              "distractor": "borrow",
+              "filled": "The government plans to borrow the old tax next year.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "borrow a tax不是通常搭配。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "borrow 的宾语应为可借用的具体事物（钱、书等），the old tax 是税种/税额概念，不能作借用的对象。"
+              }
+            },
+            {
+              "distractor": "invite",
+              "filled": "The government plans to invite the old tax next year.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "invite a tax不是通常的邀请对象。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "invite 的宾语应为人或活动，the old tax 不能被邀请。"
+              }
+            },
+            {
+              "distractor": "forgive",
+              "filled": "The government plans to forgive the old tax next year.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "forgive a tax可指豁免税负，但old tax在此更像旧税种；需判定常规税债读法是否足够自然。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "forgive 的对象通常是人或债务/过错，the old tax 作为“旧税”不是可宽恕的对象，搭配不成立。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abolish",
+          "context": 2,
+          "meaning": "废除；取消",
+          "cloze": "Many people believe we should ____ this unfair rule soon.",
+          "filled": "Many people believe we should abolish this unfair rule soon.",
+          "translation": "许多人认为我们应该尽快废除这条不公平的规定。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "admire",
+              "filled": "Many people believe we should admire this unfair rule soon.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "should admire this unfair rule与当前常规评价冲突，未见通常第二答案。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "admire 的对象须有可赞赏之处，unfair rule 与“赞赏”语义冲突。"
+              }
+            },
+            {
+              "distractor": "borrow",
+              "filled": "Many people believe we should borrow this unfair rule soon.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "borrow this unfair rule虽可想象跨制度借用，但当前价值判断与soon使其非通常读法。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "rule 不是可借用的实体，borrow this rule 不成立。"
+              }
+            },
+            {
+              "distractor": "invite",
+              "filled": "Many people believe we should invite this unfair rule soon.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "invite this rule不是正常搭配。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "invite 不能以 rule 为宾语，语义不成立。"
+              }
+            },
+            {
+              "distractor": "forgive",
+              "filled": "Many people believe we should forgive this unfair rule soon.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "forgive a rule不是通常表示撤销规则或宽恕对象的用法。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "forgive 的对象通常是人或过错行为，unfair rule 作为规则不能作宽恕对象。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abolish",
+          "context": 3,
+          "meaning": "废除；取消",
+          "cloze": "The two sides agreed to ____ the outdated system after long talks.",
+          "filled": "The two sides agreed to abolish the outdated system after long talks.",
+          "translation": "经过长时间会谈，双方同意废除这一过时的制度。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "admire",
+              "filled": "The two sides agreed to admire the outdated system after long talks.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "双方谈判后同意赞赏制度不是本句通常达成的行动安排。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "admire 与 outdated system 搭配不自然，且“同意赞赏制度”不是常见语义。"
+              }
+            },
+            {
+              "distractor": "borrow",
+              "filled": "The two sides agreed to borrow the outdated system after long talks.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "两方借用旧系统是可理解的现实安排，虽outdated使该选择不优，不能仅凭预期废除而断定英语不成立。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "system 不是可借用之物，borrow the system 语义不成立。"
+              }
+            },
+            {
+              "distractor": "invite",
+              "filled": "The two sides agreed to invite the outdated system after long talks.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "invite a system不是通常邀请对象。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "invite 不能以 system 为宾语，语义不成立。"
+              }
+            },
+            {
+              "distractor": "forgive",
+              "filled": "The two sides agreed to forgive the outdated system after long talks.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "forgive an outdated system是拟人或强语境读法，不列通常第二答案。",
+              "machineReview": {
+                "at": 1796236817324,
+                "plausible": false,
+                "reason": "forgive 的对象须为人或过错，outdated system 不能作宽恕对象。"
+              }
+            }
+          ]
+        }
+      ],
+      "machineEvidence": {
+        "lastAt": 1796236817324,
+        "lastIssues": [],
+        "lastMatrixRows": 12
+      }
+    },
+    {
+      "id": "abandon",
+      "word": "abandon",
+      "decision": "requires-secondary-check",
+      "summary": "目标句语法和译文成立；repair the sinking ship的动作本身自然，与游岸的连续计划是否构成常规第二答案需再判断。",
+      "issues": [],
+      "warnings": [
+        {
+          "context": 2,
+          "type": "distractor-risk",
+          "detail": "They will repair the sinking ship and swim to the shore.可理解为抢修后离船；虽然行动顺序不如abandon常见，但无语法错误或显式反证。"
+        },
+        {
+          "context": 3,
+          "type": "distractor-risk",
+          "detail": "admire the habit不是不合语法，只是通常语境把每分钟查手机视为不良习惯；如属值班响应场景可另解。"
+        }
+      ],
+      "contexts": [
+        {
+          "sense": "abandon",
+          "context": 1,
+          "meaning": "放弃；抛弃",
+          "cloze": "Please ____ the search if the weather gets worse.",
+          "filled": "Please abandon the search if the weather gets worse.",
+          "translation": "如果天气变糟，请放弃搜索。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "admire",
+              "filled": "Please admire the search if the weather gets worse.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "admire the search不是天气转坏时通常下达的行动指令。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "admire the search 搭配不成立，search 不是值得赞赏的对象，语义不通"
+              }
+            },
+            {
+              "distractor": "borrow",
+              "filled": "Please borrow the search if the weather gets worse.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "borrow the search不是正常借用对象。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "borrow the search 搭配不成立，search 不能被借"
+              }
+            },
+            {
+              "distractor": "deliver",
+              "filled": "Please deliver the search if the weather gets worse.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "deliver the search不等于开展或交付搜索结果，当前不自然。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "deliver the search 搭配不成立，search 不能被递送"
+              }
+            },
+            {
+              "distractor": "repair",
+              "filled": "Please repair the search if the weather gets worse.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "repair the search不是当前搜寻活动的常规搭配。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "repair the search 搭配不成立，search 不能被修理"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abandon",
+          "context": 2,
+          "meaning": "放弃；抛弃",
+          "cloze": "They will ____ the sinking ship and swim to the shore.",
+          "filled": "They will abandon the sinking ship and swim to the shore.",
+          "translation": "他们将抛弃正在下沉的船，游向岸边。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "admire",
+              "filled": "They will admire the sinking ship and swim to the shore.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "admire the sinking ship在求生游岸语境中没有通常动机。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "下沉的船与 admiring 的语义不搭，且与后文游向岸边逻辑不通"
+              }
+            },
+            {
+              "distractor": "borrow",
+              "filled": "They will borrow the sinking ship and swim to the shore.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "borrow a sinking ship再游岸不是通常借船行动。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "borrow a sinking ship 语义不成立，船不能被借走"
+              }
+            },
+            {
+              "distractor": "deliver",
+              "filled": "They will deliver the sinking ship and swim to the shore.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "deliver a sinking ship在该求生句中缺少自然交付目的地。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "deliver a sinking ship 语义不成立，与常识不符"
+              }
+            },
+            {
+              "distractor": "repair",
+              "filled": "They will repair the sinking ship and swim to the shore.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "repair the sinking ship是自然搭配；抢修后游岸可成立，但这项额外行动顺序不够明确，列待判断。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "沉船无法修理且与后文游向岸边矛盾"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abandon",
+          "context": 3,
+          "meaning": "放弃；抛弃",
+          "cloze": "You should ____ the habit of checking your phone every minute.",
+          "filled": "You should abandon the habit of checking your phone every minute.",
+          "translation": "你应该戒掉每分钟都看手机的习惯。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "admire",
+              "filled": "You should admire the habit of checking your phone every minute.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "admire a habit语法与搭配成立，是否认可每分钟查手机取决于未给出的场景。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "admire the habit 与“戒掉习惯”语境相反，不成立"
+              }
+            },
+            {
+              "distractor": "borrow",
+              "filled": "You should borrow the habit of checking your phone every minute.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "borrow a habit不如adopt a habit自然，不作为确定替代。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "borrow the habit 搭配不成立，习惯不能被借"
+              }
+            },
+            {
+              "distractor": "deliver",
+              "filled": "You should deliver the habit of checking your phone every minute.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "deliver a habit不是常规表达。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "deliver the habit 搭配不成立，习惯不能被递送"
+              }
+            },
+            {
+              "distractor": "repair",
+              "filled": "You should repair the habit of checking your phone every minute.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "repair a habit不是通常表达，应改正或改掉习惯。",
+              "machineReview": {
+                "at": 1796236820929,
+                "plausible": false,
+                "reason": "repair the habit 搭配不成立，习惯不能被修理"
+              }
+            }
+          ]
+        }
+      ],
+      "machineEvidence": {
+        "lastAt": 1796236820929,
+        "lastIssues": [],
+        "lastMatrixRows": 12
+      }
+    },
+    {
+      "id": "absent",
+      "word": "absent",
+      "decision": "pass-this-agent-sample",
+      "summary": "三句absent from均清楚；目标语法、义项、译文和12个干扰项替换未发现确定问题。",
+      "issues": [],
+      "warnings": [],
+      "contexts": [
+        {
+          "sense": "absent",
+          "context": 1,
+          "meaning": "缺席的；不在的",
+          "cloze": "The monitor noted that two students were ____ from school today.",
+          "filled": "The monitor noted that two students were absent from school today.",
+          "translation": "班长注意到今天有两名学生没来上学。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "eager",
+              "filled": "The monitor noted that two students were eager from school today.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "eager from school不能自然表示此处人员状态。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "eager 表示“渴望的”，常接不定式或 for，不能与 from school 搭配表示“不在学校”，语义和搭配均不成立。"
+              }
+            },
+            {
+              "distractor": "familiar",
+              "filled": "The monitor noted that two students were familiar from school today.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "familiar from school的识别人来源读法不能自然接当前班长考勤句。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "familiar 表示“熟悉的”，常与 with/to 搭配；familiar from school 不能表示“缺席”，语义不成立。"
+              }
+            },
+            {
+              "distractor": "guilty",
+              "filled": "The monitor noted that two students were guilty from school today.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "guilty from school不是通常介词搭配。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "guilty 表示“有罪的/内疚的”，常接 of 或 about；guilty from school 无法表达“不在学校”，语义和搭配不成立。"
+              }
+            },
+            {
+              "distractor": "ready",
+              "filled": "The monitor noted that two students were ready from school today.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "ready from school不是通常搭配。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "ready 表示“准备好的”，常接 for 或不定式；ready from school 不能表示“缺席”，语义不成立。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "absent",
+          "context": 2,
+          "meaning": "缺席的；不在的",
+          "cloze": "She has been ____ from work for three days because of a cold.",
+          "filled": "She has been absent from work for three days because of a cold.",
+          "translation": "她因为感冒已经三天没上班了。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "eager",
+              "filled": "She has been eager from work for three days because of a cold.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "eager from work for three days because of a cold不自然。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "eager from work 不能表示“因为感冒没上班”，eager 与 from work 搭配不成立，语义不通。"
+              }
+            },
+            {
+              "distractor": "familiar",
+              "filled": "She has been familiar from work for three days because of a cold.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "familiar from work for three days because of a cold无法形成自然时间和病因关系。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "familiar from work 不能表示“没上班”，搭配和语义均不成立。"
+              }
+            },
+            {
+              "distractor": "guilty",
+              "filled": "She has been guilty from work for three days because of a cold.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "guilty from work不是正常搭配。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "guilty from work 不能表示“因病缺勤”，搭配不成立，语义不通。"
+              }
+            },
+            {
+              "distractor": "ready",
+              "filled": "She has been ready from work for three days because of a cold.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "ready from work不是正常表达。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "ready from work 不能表示“没上班”，搭配和语义均不成立。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "absent",
+          "context": 3,
+          "meaning": "缺席的；不在的",
+          "cloze": "Anyone who is ____ from the training must inform the office in advance.",
+          "filled": "Anyone who is absent from the training must inform the office in advance.",
+          "translation": "任何不参加培训的人都必须提前通知办公室。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "eager",
+              "filled": "Anyone who is eager from the training must inform the office in advance.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "eager from the training不是通常表达。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "eager from the training 无法表示“不参加培训”，eager 与 from 搭配不成立，语义不通。"
+              }
+            },
+            {
+              "distractor": "familiar",
+              "filled": "Anyone who is familiar from the training must inform the office in advance.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "familiar from the training要借助识别某人的额外语境，不是当前通知参加培训的通常读法。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "familiar from the training 不能表示“缺席培训”，搭配和语义均不成立。"
+              }
+            },
+            {
+              "distractor": "guilty",
+              "filled": "Anyone who is guilty from the training must inform the office in advance.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "guilty from the training不自然。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "guilty from the training 不能表示“不参加培训”，搭配不成立，语义不通。"
+              }
+            },
+            {
+              "distractor": "ready",
+              "filled": "Anyone who is ready from the training must inform the office in advance.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "ready from the training不如ready for/after training成立，不作为自然第二答案。",
+              "machineReview": {
+                "at": 1796236829985,
+                "plausible": false,
+                "reason": "ready from the training 不能表示“缺席培训”，搭配和语义均不成立。"
+              }
+            }
+          ]
+        }
+      ],
+      "machineEvidence": {
+        "lastAt": 1796236829985,
+        "lastIssues": [],
+        "lastMatrixRows": 12
+      }
+    },
+    {
+      "id": "abundant",
+      "word": "abundant",
+      "decision": "requires-revision",
+      "summary": "目标语境与译文总体成立；forms明确违反当前生成规则，矩阵漏掉了形式层校验。",
+      "issues": [
+        {
+          "context": 0,
+          "type": "forms-instruction",
+          "severity": "blocker",
+          "detail": "forms包含more abundant、most abundant。它们是语法上成立的比较短语，但SYSTEM_PROMPT明确只允许形容词单个单词比较级/最高级并禁止more/most词组。需从forms移除，不应称这两个短语本身语法错误。"
+        }
+      ],
+      "warnings": [
+        {
+          "context": 2,
+          "type": "distractor-risk",
+          "detail": "silent evidence可作无声物证/间接证据，但依赖法证或历史研究语境，列风险而非确定性第二答案。"
+        }
+      ],
+      "contexts": [
+        {
+          "sense": "abundant",
+          "context": 1,
+          "meaning": "丰富的；大量的",
+          "cloze": "The region has ____ water and rich soil.",
+          "filled": "The region has abundant water and rich soil.",
+          "translation": "这个地区有丰富的水资源和肥沃的土壤。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "absent",
+              "filled": "The region has absent water and rich soil.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "has absent water不是通常名词前置修饰表达。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "absent 作定语表示“缺席的、不存在的”，不能修饰 water 表示“缺水/没有水”；本句语法上不通顺，也没有自然常用语义。"
+              }
+            },
+            {
+              "distractor": "urgent",
+              "filled": "The region has urgent water and rich soil.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "urgent water不是当前水资源数量描述的通常搭配。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "urgent 表示“紧急的”，不能修饰 water 这类资源，搭配不成立。"
+              }
+            },
+            {
+              "distractor": "narrow",
+              "filled": "The region has narrow water and rich soil.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "narrow water通常需具体水道或waters，当前不自然。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "narrow 不能修饰 water 表示水量或面积；搭配不自然且不成义。"
+              }
+            },
+            {
+              "distractor": "silent",
+              "filled": "The region has silent water and rich soil.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "silent water是诗性或水面状态表达，不是当前区域资源描述的常规读法。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "silent 可修饰水“安静的”，但“有安静的水和肥沃的土壤”不是该句自然常用义，且与 abundant water 的语义对立；整体不成立。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abundant",
+          "context": 2,
+          "meaning": "丰富的；大量的",
+          "cloze": "We can find ____ evidence to support this idea.",
+          "filled": "We can find abundant evidence to support this idea.",
+          "translation": "我们能找到大量证据来支持这个观点。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "absent",
+              "filled": "We can find absent evidence to support this idea.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "find absent evidence在当前未补充寻找失踪证据的情境时不自然。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "absent 不能直接作定语修饰 evidence 表示“缺失的证据”；英语中应说 evidence is absent 或 there is no evidence。此处语法/搭配不成立。"
+              }
+            },
+            {
+              "distractor": "urgent",
+              "filled": "We can find urgent evidence to support this idea.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "urgent evidence不是通常的证据性质搭配。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "urgent 修饰 evidence 不成立；证据本身不能是“紧急的”，搭配不自然。"
+              }
+            },
+            {
+              "distractor": "narrow",
+              "filled": "We can find narrow evidence to support this idea.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "narrow evidence通常不如limited evidence/evidence base，不作确定替代。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "narrow 不能修饰 evidence 表示范围窄；搭配不成立。"
+              }
+            },
+            {
+              "distractor": "silent",
+              "filled": "We can find silent evidence to support this idea.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "silent evidence在法证/历史论证中可指物证或无声证据，当前没有领域信息，需复核。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "silent 修饰 evidence 不成立；证据不会“沉默”，搭配不自然。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abundant",
+          "context": 3,
+          "meaning": "丰富的；大量的",
+          "cloze": "Cheap energy was once so ____ that few people worried about waste.",
+          "filled": "Cheap energy was once so abundant that few people worried about waste.",
+          "translation": "廉价能源曾经如此充足，以至于很少有人担心浪费。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "absent",
+              "filled": "Cheap energy was once so absent that few people worried about waste.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "energy was so absent that few worried about waste可解为根本无能源可浪费，但so absent和这层因果均不典型。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "absent 表示“缺席的”，通常不用于 cheap energy；说 energy was absent 语义别扭，且 so...that 从句逻辑不通。"
+              }
+            },
+            {
+              "distractor": "urgent",
+              "filled": "Cheap energy was once so urgent that few people worried about waste.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "energy was so urgent不是常规描述，应为need for energy urgent。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "urgent 不能修饰 energy 表示能源属性；搭配不成立，语义也不通。"
+              }
+            },
+            {
+              "distractor": "narrow",
+              "filled": "Cheap energy was once so narrow that few people worried about waste.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "energy was so narrow不是当前通常能源描述。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "narrow 不能修饰 energy 表示范围或数量；搭配不成立。"
+              }
+            },
+            {
+              "distractor": "silent",
+              "filled": "Cheap energy was once so silent that few people worried about waste.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "energy was so silent在此无声学或比喻前提时不自然。",
+              "machineReview": {
+                "at": 1796236833426,
+                "plausible": false,
+                "reason": "silent 不能修饰 energy；搭配不成立，且 so silent that... 与浪费能源的逻辑无关。"
+              }
+            }
+          ]
+        }
+      ],
+      "machineEvidence": {
+        "lastAt": 1796236833426,
+        "lastIssues": [],
+        "lastMatrixRows": 12
+      }
+    },
+    {
+      "id": "absolute",
+      "word": "absolute",
+      "decision": "requires-secondary-check",
+      "summary": "目标用法和译文成立；abstract authority有理论权威/名义权威的可理解读法，需要进一步判断，不能只因不是绝对权威而排除。",
+      "issues": [],
+      "warnings": [
+        {
+          "context": 2,
+          "type": "distractor-risk",
+          "detail": "accurate control是技术语境可用搭配，但over every detail of the project不如precise control自然，不列确定错误。"
+        },
+        {
+          "context": 3,
+          "type": "distractor-risk",
+          "detail": "The king claimed abstract authority over all the lands in the region.可表示理论/抽象权威；需按英语可成立性复核。"
+        }
+      ],
+      "contexts": [
+        {
+          "sense": "absolute",
+          "context": 1,
+          "meaning": "完全的；绝对的",
+          "cloze": "The team showed ____ confidence before the final match.",
+          "filled": "The team showed absolute confidence before the final match.",
+          "translation": "决赛前这支队伍表现出完全的信心。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "absent",
+              "filled": "The team showed absent confidence before the final match.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "showed absent confidence不如showed no confidence自然。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "absent 表示“缺席的、心不在焉的”，不能修饰 confidence，语义不成立。"
+              }
+            },
+            {
+              "distractor": "abstract",
+              "filled": "The team showed abstract confidence before the final match.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "abstract confidence不是赛前球队信心的通常描写。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "abstract confidence 不是常见搭配，语义不自然。"
+              }
+            },
+            {
+              "distractor": "accurate",
+              "filled": "The team showed accurate confidence before the final match.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "accurate confidence通常需校准或预测正确性的额外语境。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "accurate 表示“准确的”，不能修饰 confidence，语义不成立。"
+              }
+            },
+            {
+              "distractor": "able",
+              "filled": "The team showed able confidence before the final match.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "able confidence不是正常搭配。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "able 通常作表语或定语表示“有能力的”，不能修饰 confidence。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "absolute",
+          "context": 2,
+          "meaning": "完全的；绝对的",
+          "cloze": "She has ____ control over every detail of the project.",
+          "filled": "She has absolute control over every detail of the project.",
+          "translation": "她对项目的每个细节都有绝对的控制。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "absent",
+              "filled": "She has absent control over every detail of the project.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "has absent control不如has no control自然。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "absent 不能修饰 control，语义不成立。"
+              }
+            },
+            {
+              "distractor": "abstract",
+              "filled": "She has abstract control over every detail of the project.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "abstract control可能指理论控制权，但当前项目细节的描述不够自然，列语境风险。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "abstract control 不是常见搭配，语义不自然。"
+              }
+            },
+            {
+              "distractor": "accurate",
+              "filled": "She has accurate control over every detail of the project.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "accurate control可用于精准控制，但项目每个细节的控制更常用precise，需再判。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "accurate 不能修饰 control，语义不成立。"
+              }
+            },
+            {
+              "distractor": "able",
+              "filled": "She has able control over every detail of the project.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "able control不是通常搭配。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "able control 不成立，able 不能这样修饰名词。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "absolute",
+          "context": 3,
+          "meaning": "完全的；绝对的",
+          "cloze": "The king claimed ____ authority over all the lands in the region.",
+          "filled": "The king claimed absolute authority over all the lands in the region.",
+          "translation": "国王声称对该地区所有土地拥有绝对权威。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "absent",
+              "filled": "The king claimed absent authority over all the lands in the region.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "claimed absent authority在当前宣称拥有权威句中不自然。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "absent 不能修饰 authority，语义不成立。"
+              }
+            },
+            {
+              "distractor": "abstract",
+              "filled": "The king claimed abstract authority over all the lands in the region.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "abstract authority可表示抽象或理论法律权威；原句未明确拥有实际完整权力，不能用目标中文义排除此读法。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "abstract authority 不是常见搭配，语义不自然。"
+              }
+            },
+            {
+              "distractor": "accurate",
+              "filled": "The king claimed accurate authority over all the lands in the region.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "accurate authority不是常规权威描述。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "accurate 不能修饰 authority，语义不成立。"
+              }
+            },
+            {
+              "distractor": "able",
+              "filled": "The king claimed able authority over all the lands in the region.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "able authority中的able通常修饰有能力的人，当前权力含义不成立。",
+              "machineReview": {
+                "at": 1796236833476,
+                "plausible": false,
+                "reason": "able authority 不成立，able 不能这样修饰名词。"
+              }
+            }
+          ]
+        }
+      ],
+      "machineEvidence": {
+        "lastAt": 1796236833476,
+        "lastIssues": [],
+        "lastMatrixRows": 12
+      }
+    },
+    {
+      "id": "abroad",
+      "word": "abroad",
+      "decision": "requires-revision",
+      "summary": "第三句twice是明确第二正确答案；译文将cousin具体化为表弟。",
+      "issues": [
+        {
+          "context": 3,
+          "type": "distractor",
+          "severity": "blocker",
+          "distractor": "twice",
+          "detail": "The company plans to expand its business twice next year.可直接表示明年进行两次业务扩张，语法与意义均自然；twice不需要额外可数宾语。"
+        },
+        {
+          "context": 1,
+          "type": "translation-specificity",
+          "severity": "minor",
+          "detail": "cousin没有指明性别、年龄和堂表关系，译成表弟增加了这些信息；可用表亲/堂亲等中性表述或补足英文。"
+        }
+      ],
+      "warnings": [
+        {
+          "context": 1,
+          "type": "distractor-risk",
+          "detail": "study twice after graduation可指两次学习经历或学习时段，但通常需要说明次数安排，列语境风险。"
+        }
+      ],
+      "contexts": [
+        {
+          "sense": "abroad",
+          "context": 1,
+          "meaning": "在国外；到国外",
+          "cloze": "My cousin wants to study ____ after graduation.",
+          "filled": "My cousin wants to study abroad after graduation.",
+          "translation": "我表弟毕业后想出国留学。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "twice",
+              "filled": "My cousin wants to study twice after graduation.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "study twice可指两次学习经历，bare twice修饰动作并非语法错误，但该愿望句缺少清晰计次数场景。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "study twice after graduation 搭配不自然，twice 表示次数却缺少可计数的动作宾语，语义不成立"
+              }
+            },
+            {
+              "distractor": "seldom",
+              "filled": "My cousin wants to study seldom after graduation.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "wants to study seldom的词序和意愿表达在当前句中不自然。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "seldom 通常置于实义动词前或句首，且 wants to study seldom 语义生硬，不成立"
+              }
+            },
+            {
+              "distractor": "hardly",
+              "filled": "My cousin wants to study hardly after graduation.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "study hardly不是通常hardly位置，且不同于study hard。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "hardly 修饰 study 时意为“几乎不”，与 wants to 意愿语义冲突，且位置不自然"
+              }
+            },
+            {
+              "distractor": "yet",
+              "filled": "My cousin wants to study yet after graduation.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "study yet after graduation不是通常yet结构。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "yet 不能这样放在动词后表地点或方式，句子语法与语义均不成立"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abroad",
+          "context": 2,
+          "meaning": "在国外；到国外",
+          "cloze": "She has never lived ____ before, so she feels a little nervous.",
+          "filled": "She has never lived abroad before, so she feels a little nervous.",
+          "translation": "她以前从未在国外生活过，所以有点紧张。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "twice",
+              "filled": "She has never lived twice before, so she feels a little nervous.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "never lived twice需轮回或第二次生命的特殊设定，不作通常第二答案。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "live twice 搭配不自然，twice 需要可计数事件，这里语义不成立"
+              }
+            },
+            {
+              "distractor": "seldom",
+              "filled": "She has never lived seldom before, so she feels a little nervous.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "never lived seldom叠加频率与否定不自然。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "never 与 seldom 双重否定且 live seldom 搭配不自然，不成立"
+              }
+            },
+            {
+              "distractor": "hardly",
+              "filled": "She has never lived hardly before, so she feels a little nervous.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "never lived hardly不是通常结构。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "never 与 hardly 重复否定，live hardly 也不自然，不成立"
+              }
+            },
+            {
+              "distractor": "yet",
+              "filled": "She has never lived yet before, so she feels a little nervous.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "never lived yet before时间副词堆叠不自然。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "never 与 yet 语义冲突，且 live yet 位置与搭配不成立"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abroad",
+          "context": 3,
+          "meaning": "在国外；到国外",
+          "cloze": "The company plans to expand its business ____ next year.",
+          "filled": "The company plans to expand its business abroad next year.",
+          "translation": "这家公司计划明年把业务扩展到国外。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "twice",
+              "filled": "The company plans to expand its business twice next year.",
+              "verdict": "valid-alternative",
+              "plausible": true,
+              "reason": "明年扩张业务两次是常见商业计划，twice自然修饰expand这个事件。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "expand its business twice 缺少可计数的动作对象，搭配与语义不自然"
+              }
+            },
+            {
+              "distractor": "seldom",
+              "filled": "The company plans to expand its business seldom next year.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "plans to expand its business seldom next year不如少数几次的明确计划自然。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "seldom 位置错误且 expand ... seldom 语义生硬，不成立"
+              }
+            },
+            {
+              "distractor": "hardly",
+              "filled": "The company plans to expand its business hardly next year.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "expand its business hardly的副词位置不自然。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "hardly 修饰 expand 意为“几乎不”，与 plans to 冲突且位置不自然"
+              }
+            },
+            {
+              "distractor": "yet",
+              "filled": "The company plans to expand its business yet next year.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "expand its business yet next year不是通常的yet结构。",
+              "machineReview": {
+                "at": 1796236834274,
+                "plausible": false,
+                "reason": "yet 与 next year 及 plans to 语义冲突，句子不成立"
+              }
+            }
+          ]
+        }
+      ],
+      "machineEvidence": {
+        "lastAt": 1796236834274,
+        "lastIssues": [],
+        "lastMatrixRows": 12
+      }
+    },
+    {
+      "id": "accelerate",
+      "word": "accelerate",
+      "decision": "requires-revision",
+      "summary": "describe the process及measure/describe the pace均可成立；现有矩阵还出现plausible=false与肯定理由直接矛盾。",
+      "issues": [
+        {
+          "context": 1,
+          "type": "distractor",
+          "severity": "blocker",
+          "distractor": "describe",
+          "detail": "Please describe the process so we can finish the project on time.自然表示先说明流程以帮助及时完工。不能以“描述不能保证按时完成”判为不成立；so表达目的而非充分必要条件。"
+        },
+        {
+          "context": 3,
+          "type": "distractor",
+          "severity": "blocker",
+          "distractor": "measure",
+          "detail": "They hope to measure the pace of the whole plan this month.可表示测量计划的推进速度。原句plan搭配略泛，但目标句也沿用相同搭配。"
+        },
+        {
+          "context": 3,
+          "type": "matrix-contradiction",
+          "severity": "blocker",
+          "detail": "机器矩阵对measure标false，reason却称“可以成立，属于自然的常用解读”，说明完整矩阵只保证字段齐全，未保证判断一致。"
+        }
+      ],
+      "warnings": [
+        {
+          "context": 3,
+          "type": "collocation",
+          "detail": "the pace of the whole plan不如the pace of the project/implementation明确；建议目标句也改写。"
+        }
+      ],
+      "contexts": [
+        {
+          "sense": "accelerate",
+          "context": 1,
+          "meaning": "加速；促进",
+          "cloze": "Please ____ the process so we can finish the project on time.",
+          "filled": "Please accelerate the process so we can finish the project on time.",
+          "translation": "请加快进程，以便我们能按时完成项目。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "publish",
+              "filled": "Please publish the process so we can finish the project on time.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "publish the process可表示发布流程文件，发布可能帮助及时完成，但publish整个process不如publish details明确。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "publish the process 不是常见搭配，无法表达“按时完成项目”所需的加快进程之意；publish 通常接书、文章、结果等。"
+              }
+            },
+            {
+              "distractor": "collect",
+              "filled": "Please collect the process so we can finish the project on time.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "collect the process不是通常搭配。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "collect the process 语义不成立，process 不能被 collect 来加快项目。"
+              }
+            },
+            {
+              "distractor": "measure",
+              "filled": "Please measure the process so we can finish the project on time.",
+              "verdict": "valid-alternative",
+              "plausible": true,
+              "reason": "measure the process在过程管理中可指测量流程表现，以帮助及时完成项目，语法语义成立。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "measure the process 语法可通但语义上“测量过程”不能使项目按时完成，不符合因果逻辑。"
+              }
+            },
+            {
+              "distractor": "describe",
+              "filled": "Please describe the process so we can finish the project on time.",
+              "verdict": "valid-alternative",
+              "plausible": true,
+              "reason": "先描述流程以便团队按时完成项目，是自然的协作请求。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "describe the process 仅是“描述过程”，无法达成“按时完成项目”的目的，语义不成立。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "accelerate",
+          "context": 2,
+          "meaning": "加速；促进",
+          "cloze": "The new policy will ____ the growth of local business.",
+          "filled": "The new policy will accelerate the growth of local business.",
+          "translation": "新政策将促进当地商业的增长。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "publish",
+              "filled": "The new policy will publish the growth of local business.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "政策本身publish growth不是通常施事和宾语搭配。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "publish 不能以 growth 为宾语，publish the growth 搭配不成立。"
+              }
+            },
+            {
+              "distractor": "collect",
+              "filled": "The new policy will collect the growth of local business.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "collect growth不是通常商业增长搭配。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "collect the growth 搭配不成立，growth 不能被 collect。"
+              }
+            },
+            {
+              "distractor": "measure",
+              "filled": "The new policy will measure the growth of local business.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "policy可转指政策下的评估机制，measure growth可以成立，但通常system/program measures growth更自然。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "measure the growth 语法可通但语义是“测量增长”，政策不能测量增长，常见语义不成立。"
+              }
+            },
+            {
+              "distractor": "describe",
+              "filled": "The new policy will describe the growth of local business.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "policy作为文本可描述增长，但当前policy will describe growth不是最自然目的，列风险而非确定错误。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "describe the growth 语义上政策不会“描述增长”，搭配不自然且不成立。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "accelerate",
+          "context": 3,
+          "meaning": "加速；促进",
+          "cloze": "They hope to ____ the pace of the whole plan this month.",
+          "filled": "They hope to accelerate the pace of the whole plan this month.",
+          "translation": "他们希望这个月加快整个计划的节奏。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "publish",
+              "filled": "They hope to publish the pace of the whole plan this month.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "publish the pace虽可指发布速度数据，当前宾语省略数据层且不典型。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "publish the pace 搭配不成立，pace 不能作为 publish 的宾语。"
+              }
+            },
+            {
+              "distractor": "collect",
+              "filled": "They hope to collect the pace of the whole plan this month.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "collect the pace不是通常搭配。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "collect the pace 搭配不成立，pace 不能被 collect。"
+              }
+            },
+            {
+              "distractor": "measure",
+              "filled": "They hope to measure the pace of the whole plan this month.",
+              "verdict": "valid-alternative",
+              "plausible": true,
+              "reason": "measure the pace是自然的进度/速度测量表达。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "measure the pace 语法可通且语义上“测量整个计划的节奏”可以成立，属于自然的常用解读。"
+              }
+            },
+            {
+              "distractor": "describe",
+              "filled": "They hope to describe the pace of the whole plan this month.",
+              "verdict": "valid-alternative",
+              "plausible": true,
+              "reason": "describe the pace可描述计划推进的速度或节奏，pace可以作describe宾语。",
+              "machineReview": {
+                "at": 1796236843661,
+                "plausible": false,
+                "reason": "describe the pace 搭配不自然，pace 通常不是 describe 的宾语，语义不成立。"
+              }
+            }
+          ]
+        }
+      ],
+      "machineEvidence": {
+        "lastAt": 1796236843661,
+        "lastIssues": [],
+        "lastMatrixRows": 12
+      }
+    },
+    {
+      "id": "abuse",
+      "word": "abuse",
+      "decision": "requires-revision",
+      "summary": "名词和动词例句总体可成立，但entry级美英音标实为词性发音差异，属于明确教学错误。",
+      "issues": [
+        {
+          "context": 0,
+          "type": "phonetic-sense",
+          "severity": "blocker",
+          "detail": "名词abuse的词尾为/s/，动词为/z/；当前us=/əˈbjuːs/、uk=/əˈbjuːz/把词性差异标成地域差异。名词美英均需/s/，动词美英均需/z/，可用sense.phonetic分别记录。"
+        }
+      ],
+      "warnings": [
+        {
+          "sense": "abuse~2",
+          "context": 2,
+          "type": "distractor-risk",
+          "detail": "measure animals是自然科学活动；句子是规范性“永不X”的断言，是否仅因常规伦理上不需禁止测量就判英语不成立，需要进一步判断。"
+        }
+      ],
+      "contexts": [
+        {
+          "sense": "abuse",
+          "context": 1,
+          "meaning": "滥用；虐待",
+          "cloze": "The report calls for stricter laws to prevent the ____ of power.",
+          "filled": "The report calls for stricter laws to prevent the abuse of power.",
+          "translation": "该报告呼吁制定更严格的法律来防止权力滥用。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "reward",
+              "filled": "The report calls for stricter laws to prevent the reward of power.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "prevent the reward of power不是该法律语境下通常表示被防止行为的搭配。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "reward of power 不是自然搭配；reward 作名词通常指具体奖赏，不表示“权力回报”这一常用义"
+              }
+            },
+            {
+              "distractor": "lecture",
+              "filled": "The report calls for stricter laws to prevent the lecture of power.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "lecture of power不是通常表达，应为lecture on。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "lecture of power 语义不成立；lecture 是讲座/训斥，与“防止权力…”无法自然搭配"
+              }
+            },
+            {
+              "distractor": "shelter",
+              "filled": "The report calls for stricter laws to prevent the shelter of power.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "prevent the shelter of power不如prevent immunity/abuse，当前不自然。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "shelter of power 不是自然搭配；shelter 表示庇护所/躲避，不能表达“防止权力的庇护”这类常用意思"
+              }
+            },
+            {
+              "distractor": "puzzle",
+              "filled": "The report calls for stricter laws to prevent the puzzle of power.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "prevent the puzzle of power不是通常法律目的。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "puzzle of power 语义不自然；puzzle 是谜题/困惑，与 prevent 搭配不成立"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abuse",
+          "context": 2,
+          "meaning": "滥用；虐待",
+          "cloze": "Teachers should watch for signs of ____ at home.",
+          "filled": "Teachers should watch for signs of abuse at home.",
+          "translation": "老师应当留意孩子在家受到虐待的迹象。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "reward",
+              "filled": "Teachers should watch for signs of reward at home.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "signs of reward at home可在行为强化评估中成立，但当前教师句没有这一具体情境，不作确定第二答案。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "signs of reward at home 语义不自然；reward 指奖赏，不能表示需要警惕的痕迹"
+              }
+            },
+            {
+              "distractor": "lecture",
+              "filled": "Teachers should watch for signs of lecture at home.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "signs of lecture缺少通常的可数名词限定或正确名词。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "signs of lecture 语法上可勉强成立但语义极不自然；lecture 通常可数，且“讲座的迹象”不是常见搭配"
+              }
+            },
+            {
+              "distractor": "shelter",
+              "filled": "Teachers should watch for signs of shelter at home.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "signs of shelter at home在当前未涉及居住状况判断时不自然。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "signs of shelter 语义不自然；shelter 指庇护/住所，不能表示需要留意的虐待迹象"
+              }
+            },
+            {
+              "distractor": "puzzle",
+              "filled": "Teachers should watch for signs of puzzle at home.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "signs of puzzle不等于puzzlement，单数可数名词缺少限定。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "signs of puzzle 语义不自然；puzzle 是谜题/困惑，不能表示需要警惕的迹象"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abuse",
+          "context": 3,
+          "meaning": "滥用；虐待",
+          "cloze": "Officials promised to investigate the ____ of public funds.",
+          "filled": "Officials promised to investigate the abuse of public funds.",
+          "translation": "官员们承诺调查公共资金的滥用情况。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "reward",
+              "filled": "Officials promised to investigate the reward of public funds.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "reward of public funds不如award of public funds，当前不自然。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "reward of public funds 不是自然搭配；reward 指奖赏，不能表示对公共资金的某种使用"
+              }
+            },
+            {
+              "distractor": "lecture",
+              "filled": "Officials promised to investigate the lecture of public funds.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "lecture of public funds不是正常调查对象。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "lecture of public funds 语义不成立；lecture 不能与 public funds 构成自然名词搭配"
+              }
+            },
+            {
+              "distractor": "shelter",
+              "filled": "Officials promised to investigate the shelter of public funds.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "shelter of public funds可让人联想到资金避税安排，但通常用sheltering，当前不作确定替代。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "shelter of public funds 不是自然搭配；shelter 不表示资金用途或挪用"
+              }
+            },
+            {
+              "distractor": "puzzle",
+              "filled": "Officials promised to investigate the puzzle of public funds.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "puzzle of public funds需要具体谜团补充，当前不如the mystery surrounding funds自然。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "puzzle of public funds 语义不自然；puzzle 不能表示公共资金相关的可调查事项"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abuse~2",
+          "context": 1,
+          "meaning": "滥用；虐待",
+          "cloze": "You must not ____ your position for personal gain.",
+          "filled": "You must not abuse your position for personal gain.",
+          "translation": "你绝不能滥用职权谋取私利。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "measure",
+              "filled": "You must not measure your position for personal gain.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "measure your position可表示衡量自身地位，但for personal gain与must not的禁止动机不明确。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "measure your position 可表示“衡量你的立场/位置”，但 for personal gain 使整句语义不自然，且不是该语境下的常用解读"
+              }
+            },
+            {
+              "distractor": "invite",
+              "filled": "You must not invite your position for personal gain.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "invite your position不是通常邀请对象。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "invite your position 语法不成立；invite 需要邀请对象，不能直接接 position 表示“邀请职位”"
+              }
+            },
+            {
+              "distractor": "polish",
+              "filled": "You must not polish your position for personal gain.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "polish your position不是通常搭配。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "polish your position 字面可指“修饰你的立场”，但 for personal gain 下语义不自然，不是常见解读"
+              }
+            },
+            {
+              "distractor": "delay",
+              "filled": "You must not delay your position for personal gain.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "delay your position通常需补taking up等动作，不自然。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "delay your position 语义不成立；delay 不能以 position 作宾语表示“推迟职位”"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abuse~2",
+          "context": 2,
+          "meaning": "滥用；虐待",
+          "cloze": "We should never ____ animals in the name of science.",
+          "filled": "We should never abuse animals in the name of science.",
+          "translation": "我们绝不应以科学的名义虐待动物。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "measure",
+              "filled": "We should never measure animals in the name of science.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "measure animals是自然搭配；全句可表达禁止此活动的伦理立场，但这种绝对禁止不符合通常测量语境，列二次判断。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "measure animals 可指测量动物，语法成立且语义可成立；但“以科学名义测量动物”本身自然，属于可成立的常用解读"
+              }
+            },
+            {
+              "distractor": "invite",
+              "filled": "We should never invite animals in the name of science.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "invite animals一般需要引入地点等情境，当前不自然。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "invite animals 可指邀请动物，语法成立但语义荒诞；在科学语境下不是自然常用解读"
+              }
+            },
+            {
+              "distractor": "polish",
+              "filled": "We should never polish animals in the name of science.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "polish animals通常需雕塑等特殊含义，不适用常规动物语境。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "polish animals 语法成立但语义不自然；给动物抛光/擦亮不是常见科学行为"
+              }
+            },
+            {
+              "distractor": "delay",
+              "filled": "We should never delay animals in the name of science.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "delay animals可指延误动物迁徙或实验活动，但当前缺少这种动作信息，不列确定替代。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "delay animals 语义不成立；delay 通常接事件或人，不能自然表示“延迟动物”"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abuse~2",
+          "context": 3,
+          "meaning": "滥用；虐待",
+          "cloze": "Some officials ____ their power to help friends and relatives.",
+          "filled": "Some officials abuse their power to help friends and relatives.",
+          "translation": "一些官员滥用权力帮助亲友。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "measure",
+              "filled": "Some officials measure their power to help friends and relatives.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "measure their power可指评估权力范围以帮助亲友，搭配不如assess自然，但不能仅用目标义排除。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "measure their power to help 可理解为“衡量权力以帮助”，但语义不自然，不是常见表达"
+              }
+            },
+            {
+              "distractor": "invite",
+              "filled": "Some officials invite their power to help friends and relatives.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "invite their power不是正常搭配。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "invite their power 语义不成立；不能说“邀请权力”来帮助亲友"
+              }
+            },
+            {
+              "distractor": "polish",
+              "filled": "Some officials polish their power to help friends and relatives.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "polish their power不是通常搭配。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "polish their power 语义不自然；polish 不常与 power 搭配表示“打磨权力”"
+              }
+            },
+            {
+              "distractor": "delay",
+              "filled": "Some officials delay their power to help friends and relatives.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "delay their power不是此处官员权力的通常搭配。",
+              "machineReview": {
+                "at": 1796236850245,
+                "plausible": false,
+                "reason": "delay their power 语义不成立；delay 不能以 power 作宾语表示“延迟权力”"
+              }
+            }
+          ]
+        }
+      ],
+      "machineEvidence": {
+        "lastAt": 1796236850245,
+        "lastIssues": [],
+        "lastMatrixRows": 24
+      }
+    },
+    {
+      "id": "abstract",
+      "word": "abstract",
+      "decision": "requires-revision",
+      "summary": "ancient rule与narrow rule等可填第二句，forms又残留动词变化但当前仅保留形容词义。",
+      "issues": [
+        {
+          "context": 2,
+          "type": "distractor",
+          "severity": "blocker",
+          "distractor": "ancient",
+          "detail": "The teacher used a story to make the ancient rule easier to grasp.自然表示老师用故事讲清古老规则；ancient rule完全可成立。"
+        },
+        {
+          "context": 0,
+          "type": "forms-sense",
+          "severity": "blocker",
+          "detail": "当前只有adj.抽象的，却带abstracts/abstracted/abstracting动词变化；应移除或另立已明确的动词义并配置其读音，不能把删去义项的动词变化留给形容词教学。"
+        }
+      ],
+      "warnings": [
+        {
+          "context": 0,
+          "type": "model-review-remnant",
+          "detail": "最后机器审阅仍含abstract~2义项，而snapshot已删去该名词义；问题可能仅删除义项，未同步清理entry.forms。"
+        }
+      ],
+      "contexts": [
+        {
+          "sense": "abstract",
+          "context": 1,
+          "meaning": "抽象的",
+          "cloze": "The painting looks ____, so I cannot tell what it shows.",
+          "filled": "The painting looks abstract, so I cannot tell what it shows.",
+          "translation": "这幅画看起来很抽象，所以我看不出它画的是什么。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "ancient",
+              "filled": "The painting looks ancient, so I cannot tell what it shows.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "ancient painting难辨图像可由年代久远/古代图像内容引起，但未明确破损或文化线索，列待判断。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "'looks ancient'语法成立但‘看不出画的是什么’与‘古老’无因果，常识语义不自然；不过语法上成立、存在‘画看起来很古老所以看不出内容’勉强解读——判plausible:true会误报；实际‘ancient’无法解释‘看不出画什么’，语义不成立"
+              }
+            },
+            {
+              "distractor": "wooden",
+              "filled": "The painting looks wooden, so I cannot tell what it shows.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "looks wooden可形容画中人物呆板，但导致看不出画面内容的因果较弱。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "'wooden'指呆板或木质，'看不出画什么'与之无语义关联，不成立"
+              }
+            },
+            {
+              "distractor": "narrow",
+              "filled": "The painting looks narrow, so I cannot tell what it shows.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "looks narrow可指画幅窄而内容难辨，但此因果需要额外视觉情境。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "'narrow'指窄，与看不出内容无因果，语义不成立"
+              }
+            },
+            {
+              "distractor": "shallow",
+              "filled": "The painting looks shallow, so I cannot tell what it shows.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "looks shallow描述艺术浅薄，不通常导致无法辨认图像内容。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "'shallow'指肤浅，与看不出画的是什么无语义关联，不成立"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abstract",
+          "context": 2,
+          "meaning": "抽象的",
+          "cloze": "The teacher used a story to make the ____ rule easier to grasp.",
+          "filled": "The teacher used a story to make the abstract rule easier to grasp.",
+          "translation": "老师用一个故事让这条抽象的规则更容易理解。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "ancient",
+              "filled": "The teacher used a story to make the ancient rule easier to grasp.",
+              "verdict": "valid-alternative",
+              "plausible": true,
+              "reason": "古老规则可以通过故事变得易懂，句子完全自然。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "'ancient rule'（古老的规则）搭配可成立，但故事使古老规则更易理解语义牵强；语法成立、语义勉强——按对抗性标准存在自然解读则判true会误报；'ancient rule'不是常见搭配，判不成立"
+              }
+            },
+            {
+              "distractor": "wooden",
+              "filled": "The teacher used a story to make the wooden rule easier to grasp.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "wooden rule若指木尺，则故事无法自然让其在当前理解义下更易grasp。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "'wooden rule'指木制的尺子/规则，'更容易理解'与之不搭，语义不成立"
+              }
+            },
+            {
+              "distractor": "narrow",
+              "filled": "The teacher used a story to make the narrow rule easier to grasp.",
+              "verdict": "valid-alternative",
+              "plausible": true,
+              "reason": "narrow rule可指适用范围狭窄的规则，老师用故事解释该规则自然。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "'narrow rule'（狭窄的规则）非常见搭配，故事使其更易理解语义牵强，不成立"
+              }
+            },
+            {
+              "distractor": "shallow",
+              "filled": "The teacher used a story to make the shallow rule easier to grasp.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "shallow rule可理解为肤浅规则，但搭配不如simple/superficial rule自然。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "'shallow rule'非常见搭配，语义不成立"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "abstract",
+          "context": 3,
+          "meaning": "抽象的",
+          "cloze": "Young children often struggle with ____ ideas such as justice and freedom.",
+          "filled": "Young children often struggle with abstract ideas such as justice and freedom.",
+          "translation": "幼儿往往难以理解正义和自由这类抽象概念。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "ancient",
+              "filled": "Young children often struggle with ancient ideas such as justice and freedom.",
+              "verdict": "valid-alternative",
+              "plausible": true,
+              "reason": "justice和freedom也是历史悠久的思想，ancient ideas such as...不合目标释义但英语可以成立。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "正义和自由不是‘古老的观念’的典型例证，'ancient ideas such as justice'语义不自然，不成立"
+              }
+            },
+            {
+              "distractor": "wooden",
+              "filled": "Young children often struggle with wooden ideas such as justice and freedom.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "wooden ideas不是通常搭配。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "'wooden ideas'（呆板的想法）与正义自由举例不符，不成立"
+              }
+            },
+            {
+              "distractor": "narrow",
+              "filled": "Young children often struggle with narrow ideas such as justice and freedom.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "narrow ideas可指局限性的观念，但将正义自由泛称狭隘需要额外价值立场。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "'narrow ideas'（狭隘的观念）与正义自由作为例证不搭，不成立"
+              }
+            },
+            {
+              "distractor": "shallow",
+              "filled": "Young children often struggle with shallow ideas such as justice and freedom.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "shallow ideas可作批评口号的价值判断，但未给具体批评语境，列待判断。",
+              "machineReview": {
+                "at": 1796236860266,
+                "plausible": false,
+                "reason": "'shallow ideas'（肤浅的观念）与正义自由举例不符，不成立"
+              }
+            }
+          ]
+        }
+      ],
+      "machineEvidence": {
+        "lastAt": 1796236860266,
+        "lastIssues": [
+          {
+            "sense": "abstract~2",
+            "context": 1,
+            "type": "distractor",
+            "detail": "“an shelter/engine/battle/crowd”冠词a/an与名词搭配错误，但这些干扰项本身不能成立；不过“send an abstract”语境中“abstract”是唯一自然答案，干扰项均不成立，故本条实际无问题——请忽略此条；真正问题见下：无"
+          },
+          {
+            "sense": "abstract~2",
+            "context": 1,
+            "type": "form",
+            "detail": "干扰项填成'an shelter'等冠词错误不属于form问题；form检查的是原形填入。原形abstract填入成立。"
+          }
+        ],
+        "lastMatrixRows": 24
+      }
+    },
+    {
+      "id": "accommodate",
+      "word": "accommodate",
+      "decision": "requires-revision",
+      "summary": "第二义首句print是明确正确替代；矩阵按“原句应表达调整”排除print，暴露目标义锚定。",
+      "issues": [
+        {
+          "sense": "accommodate~2",
+          "context": 1,
+          "type": "distractor",
+          "severity": "blocker",
+          "distractor": "print",
+          "detail": "We can print the schedule to meet your needs.自然表示按需要提供纸质日程。to meet your needs不要求前面的动作必须是调整，因此print可以成立。"
+        },
+        {
+          "sense": "accommodate~2",
+          "context": 1,
+          "type": "matrix-target-anchoring",
+          "severity": "blocker",
+          "detail": "机器reason用“原句意为调整日程，print无法表达顺应需要”排除，这是按目标中文义而非独立英语可成立性判断。"
+        }
+      ],
+      "warnings": [
+        {
+          "sense": "accommodate~2",
+          "context": 0,
+          "type": "sense-label",
+          "detail": "三句均为及物“调整/使适应”，中文义项可明确为“调整；使适应”；泛写适应可能误导成不及物结构。"
+        },
+        {
+          "sense": "accommodate",
+          "context": 3,
+          "type": "distractor-risk",
+          "detail": "school will punish the visiting team in its own dormitory可形成住宿纪律情境，但题面未给违纪信息，列二次判断。"
+        }
+      ],
+      "contexts": [
+        {
+          "sense": "accommodate",
+          "context": 1,
+          "meaning": "容纳；为…提供住宿",
+          "cloze": "This small hotel can ____ up to eighty guests.",
+          "filled": "This small hotel can accommodate up to eighty guests.",
+          "translation": "这家小旅馆最多能容纳八十位客人。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "measure",
+              "filled": "This small hotel can measure up to eighty guests.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "旅馆measure guests需要医疗/量体等额外设施场景，与up to eighty的容纳能力句不相称。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "measure 在此为及物动词，宾语通常是尺寸、数量等可测量之物，不能是 guests（人）；'measure up to' 虽为习语但意为“达到标准”，与人数无关。"
+              }
+            },
+            {
+              "distractor": "polish",
+              "filled": "This small hotel can polish up to eighty guests.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "polish guests需修养训练或雕像等特殊含义，当前不自然。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "polish 的宾语需为可擦亮之物（鞋、银器、地板等），不能是人；语义不成立。"
+              }
+            },
+            {
+              "distractor": "punish",
+              "filled": "This small hotel can punish up to eighty guests.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "旅馆punish up to eighty guests作为容量描述非常规，不作确定第二答案。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "旅馆惩罚客人不合常理，且 'up to eighty guests' 表数量上限，与 punish 的语义不搭配。"
+              }
+            },
+            {
+              "distractor": "repair",
+              "filled": "This small hotel can repair up to eighty guests.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "repair guests不是常规宾语搭配。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "repair 的宾语应为损坏的物件，不能是 guests（人）。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "accommodate",
+          "context": 2,
+          "meaning": "容纳；为…提供住宿",
+          "cloze": "We need a new hall that can ____ two hundred people.",
+          "filled": "We need a new hall that can accommodate two hundred people.",
+          "translation": "我们需要一个能容纳两百人的新礼堂。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "measure",
+              "filled": "We need a new hall that can measure two hundred people.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "hall measure two hundred people需要智能测量设备等额外场景，不是通常礼堂功能。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "hall 作 measure 的主语时通常表“面积为…”，宾语应为尺寸而非人数；'measure two hundred people' 不成立。"
+              }
+            },
+            {
+              "distractor": "polish",
+              "filled": "We need a new hall that can polish two hundred people.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "hall polish people不是通常搭配。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "polish 不能以人为宾语表“擦亮”，语义不成立。"
+              }
+            },
+            {
+              "distractor": "punish",
+              "filled": "We need a new hall that can punish two hundred people.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "hall punish people不是通常建筑功能表达。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "礼堂惩罚人不合常理，语义不成立。"
+              }
+            },
+            {
+              "distractor": "repair",
+              "filled": "We need a new hall that can repair two hundred people.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "hall repair people不是常规表达。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "repair 的宾语应为物件，不能是人。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "accommodate",
+          "context": 3,
+          "meaning": "容纳；为…提供住宿",
+          "cloze": "The school will ____ the visiting team in its own dormitory.",
+          "filled": "The school will accommodate the visiting team in its own dormitory.",
+          "translation": "学校将安排来访的队伍住在自己的宿舍里。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "measure",
+              "filled": "The school will measure the visiting team in its own dormitory.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "school measure the visiting team可指量体或体测，但在宿舍进行需要额外安排，不列确定第二答案。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "measure the visiting team 意为“测量来访队伍”，语义荒诞，且与 in its own dormitory 表住宿的语境不符。"
+              }
+            },
+            {
+              "distractor": "polish",
+              "filled": "The school will polish the visiting team in its own dormitory.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "在宿舍polish visiting team不是通常训练表达。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "polish 不能以人为宾语表“擦亮”，语义不成立。"
+              }
+            },
+            {
+              "distractor": "punish",
+              "filled": "The school will punish the visiting team in its own dormitory.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "学校惩罚来访队伍是语法正常的纪律行动，宿舍可作地点，需判断是否达到常规读法门槛。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "语法成立，但“学校在自家宿舍惩罚来访队伍”违背常理，且与提供住宿的语境无关。"
+              }
+            },
+            {
+              "distractor": "repair",
+              "filled": "The school will repair the visiting team in its own dormitory.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "repair a team不是常规直接宾语表达。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "repair 的宾语应为人以外之物，'repair the visiting team' 不成立。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "accommodate~2",
+          "context": 1,
+          "meaning": "适应；顺应",
+          "cloze": "We can ____ the schedule to meet your needs.",
+          "filled": "We can accommodate the schedule to meet your needs.",
+          "translation": "我们可以调整日程来满足你的需要。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "print",
+              "filled": "We can print the schedule to meet your needs.",
+              "verdict": "valid-alternative",
+              "plausible": true,
+              "reason": "按需要打印日程表，是普通自然的服务行为。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "'print the schedule to meet your needs' 语法上 to meet your needs 可作目的状语，但 'print the schedule to meet your needs' 中 print 与 to meet your needs 之间缺少调整语义，原句意为“调整日程”，print 无法表达顺应需要，语义不自然。"
+              }
+            },
+            {
+              "distractor": "fold",
+              "filled": "We can fold the schedule to meet your needs.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "fold the schedule可指折叠纸质日程以适应携带需要，但这种具体需要未给出。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "fold the schedule（折叠日程表）与“满足你的需要”缺乏自然因果联系，语义不成立。"
+              }
+            },
+            {
+              "distractor": "hang",
+              "filled": "We can hang the schedule to meet your needs.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "hang the schedule可指挂出纸质日程方便查看，但通常会给地点补语。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "hang the schedule（悬挂日程表）与满足需要无自然关联，语义不成立。"
+              }
+            },
+            {
+              "distractor": "pack",
+              "filled": "We can pack the schedule to meet your needs.",
+              "verdict": "context-sensitive",
+              "plausible": null,
+              "reason": "pack the schedule可指排满日程以满足高密度活动需要，但此目的未给出。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "pack the schedule（把日程表打包）与满足需要无自然关联，语义不成立。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "accommodate~2",
+          "context": 2,
+          "meaning": "适应；顺应",
+          "cloze": "You must ____ your plan to the new rules.",
+          "filled": "You must accommodate your plan to the new rules.",
+          "translation": "你必须使自己的计划适应新规定。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "print",
+              "filled": "You must print your plan to the new rules.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "print your plan to the new rules不是通常配价，应为according to/in line with等。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "print your plan to the new rules 语法不成立，print 不接 to 表“适应”。"
+              }
+            },
+            {
+              "distractor": "fold",
+              "filled": "You must fold your plan to the new rules.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "fold your plan to the new rules不自然。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "fold ... to the new rules 不成立，fold 无“使适应”之义，to 短语无法解读。"
+              }
+            },
+            {
+              "distractor": "hang",
+              "filled": "You must hang your plan to the new rules.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "hang your plan to the new rules不自然。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "hang ... to the new rules 不成立，hang 无“使适应”之义。"
+              }
+            },
+            {
+              "distractor": "pack",
+              "filled": "You must pack your plan to the new rules.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "pack your plan to the new rules不自然。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "pack ... to the new rules 不成立，pack 无“使适应”之义。"
+              }
+            }
+          ]
+        },
+        {
+          "sense": "accommodate~2",
+          "context": 3,
+          "meaning": "适应；顺应",
+          "cloze": "They will ____ their teaching methods to different students.",
+          "filled": "They will accommodate their teaching methods to different students.",
+          "translation": "他们将调整教学方法以适应不同的学生。",
+          "targetGrammar": "Target base form produces a grammatical sentence; additional issues are listed at entry level.",
+          "distractors": [
+            {
+              "distractor": "print",
+              "filled": "They will print their teaching methods to different students.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "print teaching methods to different students不如print for students，当前配价不自然。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "print ... to different students 不成立，print 无“使适应”之义，to 短语无法解读。"
+              }
+            },
+            {
+              "distractor": "fold",
+              "filled": "They will fold their teaching methods to different students.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "fold teaching methods不是正常搭配。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "fold ... to different students 不成立，fold 无“使适应”之义。"
+              }
+            },
+            {
+              "distractor": "hang",
+              "filled": "They will hang their teaching methods to different students.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "hang teaching methods不是正常搭配。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "hang ... to different students 不成立，hang 无“使适应”之义。"
+              }
+            },
+            {
+              "distractor": "pack",
+              "filled": "They will pack their teaching methods to different students.",
+              "verdict": "not-natural",
+              "plausible": false,
+              "reason": "pack teaching methods to students不是正常搭配。",
+              "machineReview": {
+                "at": 1796236861565,
+                "plausible": false,
+                "reason": "pack ... to different students 不成立，pack 无“使适应”之义。"
+              }
+            }
+          ]
+        }
+      ],
+      "machineEvidence": {
+        "lastAt": 1796236861565,
+        "lastIssues": [],
+        "lastMatrixRows": 24
+      }
+    }
+  ]
+}

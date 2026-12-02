@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "date": "2026-12-03",
+  "model": "deepseek-flash",
+  "reviewModel": "deepseek-flash",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "trial": {
+    "at": 1796237054437,
+    "started": 100,
+    "stopped": null,
+    "counts": {
+      "accepted": 52,
+      "failed": 48,
+      "skipped": 0,
+      "pending": 4773
+    }
+  },
+  "notes": [
+    "Machine acceptance is a draft-production result and does not establish correctness.",
+    "Independent non-random sample found definite content issues; production expansion waits for stronger blind checking and editorial review.",
+    "No published course membership or content was changed."
+  ],
+  "draftBatches": [
+    "generated-6e45d3f639db-00001.json"
+  ],
+  "usage": {
+    "requests": 509,
+    "promptTokens": 688816,
+    "completionTokens": 287613,
+    "totalTokens": 976429,
+    "unknownTokens": 0,
+    "reservedTokens": 0
+  }
+}

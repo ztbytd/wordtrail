@@ -10,6 +10,7 @@ import {createPracticePages} from '../client/pages/practice.mjs';
 import {createReviewPage} from '../client/pages/review.mjs';
 import {createProfilePage} from '../client/pages/profile.mjs';
 import {createWordPage} from '../client/pages/word.mjs';
+import {createDictionaryPage} from '../client/pages/dictionary.mjs';
 
 // Page modules receive everything from app.mjs through ctx. A name that was
 // moved but not passed in only fails when that branch renders, so call every
@@ -32,7 +33,7 @@ function anything(){
  });
 }
 const ctx=new Proxy({},{get:(_,key)=>anything()});
-const factories={createState,createComponents,createHomePage,createLibraryPages,createCoursesPage,createPracticePages,createReviewPage,createProfilePage,createWordPage};
+const factories={createState,createComponents,createHomePage,createLibraryPages,createCoursesPage,createPracticePages,createReviewPage,createProfilePage,createWordPage,createDictionaryPage};
 
 test('every page function only uses names it imports or receives',()=>{
  for(const [name,factory] of Object.entries(factories)){
@@ -72,5 +73,5 @@ test('page modules receive every app-level name they mention',()=>{
 test('app.mjs builds every screen from the page modules',()=>{
  const source=fs.readFileSync(new URL('../client/app.mjs',import.meta.url),'utf8');
  for(const name of Object.keys(factories))assert.match(source,new RegExp('^import \\{'+name+'\\} from ','m'));
- assert.match(source,/const screens=\{onboarding,home,library,courses,intro,exercise,summary,review,profile,metrics\};/);
+ assert.match(source,/const screens=\{onboarding,home,library,courses,dictionary,intro,exercise,summary,review,profile,metrics\};/);
 });

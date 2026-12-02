@@ -2,12 +2,12 @@
 // by default), with "jump to current" and a search by unit name or word.
 import {GROUP_SIZE,groupOf,unitGroups} from '../../shared/course-groups.mjs';
 export function createCoursesPage(ctx){
-const {C,Search,bar,book,button,canStart,cover,createRun,dashboardHeader,go,h,icon,lessons,openRedeem,progressCount,resume,s,startLesson,state,textButton,unitLocked}=ctx;
+const {C,Search,bar,book,button,canStart,cover,createRun,dashboardHeader,go,h,icon,lessons,openDictionary,openRedeem,progressCount,resume,s,startLesson,state,textButton,unitLocked}=ctx;
 function courseRow(l){
  const draft=s.drafts[book.value.id],done=!!state.value.completed[l.id],available=canStart(l),continuing=draft?.kind==='lesson'&&draft.lessonId===l.id,blocked=!!draft&&!continuing,current=available&&!blocked&&(!done||continuing);
  return button(h('span',{class:'course-row-content'},[
   h('span',{class:['course-node',done?'is-done':current?'is-current':'']},icon(done?'check':current?'course':'lock',18)),
-  h('span',{class:'course-row-copy'},[h('strong',l.title),h('span',(l.kind==='new'?'5 个单词':'复习与检测')+' · '+l.minutes+' 分钟')]),
+  h('span',{class:'course-row-copy'},[h('strong',l.title),h('span',(l.kind==='new'?l.words.length+' 个词汇':'复习与检测')+' · '+l.minutes+' 分钟')]),
   h('span',{class:['course-row-status',done?'is-done':'']},!available?'待解锁':continuing?'继续':blocked?(done?'稍后复习':'稍后学习'):done?'复习':'开始')
  ]),()=>startLesson(l),{block:true,disabled:!available||blocked,class:['course-row app-button',current?'is-current':'',done?'is-done':''],'aria-label':l.title});
 }
@@ -56,7 +56,7 @@ function groupedUnits(draft){
 function courses(){
  const draft=s.drafts[book.value.id],many=book.value.units.length>GROUP_SIZE;
  return [dashboardHeader('课程',()=>go('home')),
-  h('section',{class:'course-book-summary'},[cover(book.value,true),h('div',[h('h2',book.value.name),h('p','已完成 '+progressCount.value+' / '+lessons.value.length+' 课'),bar(progressCount.value/lessons.value.length*100)])]),
+  h('section',{class:'course-book-summary'},[cover(book.value,true),h('div',[h('h2',book.value.name),h('p','已完成 '+progressCount.value+' / '+lessons.value.length+' 课'),bar(progressCount.value/lessons.value.length*100)]),openDictionary?textButton('查词',openDictionary):null]),
   draft&&draft.kind!=='lesson'?h('section',{class:'course-pending-practice'},[h('span','上次练习还没结束'),button('继续练习',resume,{size:'small',type:'primary',class:'app-button'})]):null,
   ...(many?groupedUnits(draft):book.value.units.map((unit,index)=>unitSection(unit,index,draft))),
   !draft?textButton('重新摸底',()=>createRun({kind:'placement'})):null

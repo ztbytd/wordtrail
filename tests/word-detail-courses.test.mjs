@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {catalog} from '../scripts/validate-content.mjs';
-import {derive,sanitizeEvent,question,SKILLS} from '../shared/core.mjs';
+import {derive,sanitizeEvent,question,SKILLS,lessonsFor} from '../shared/core.mjs';
 import {wordDetail,dayLabel} from '../shared/word-detail.mjs';
 import {GROUP_SIZE,groupOf,unitGroups} from '../shared/course-groups.mjs';
 import {createCoursesPage} from '../client/pages/courses.mjs';
@@ -100,8 +100,7 @@ test('searching units matches unit names and words and opens the matching groups
 });
 
 function coursesCtx(b,completedUnits=0){
- const lessonsOf=book=>book.units.flatMap((u,ui)=>Array.from({length:6},(_,li)=>({id:book.id+'.'+u.id+'.'+li,bookId:book.id,unitIndex:ui,index:li,kind:li<4?'new':'checkpoint',title:u.name+' 第 '+(li+1)+' 课',minutes:5})));
- const ls=lessonsOf(b),completed=Object.fromEntries(ls.filter(l=>l.unitIndex<completedUnits).map(l=>[l.id,true]));
+ const ls=lessonsFor(b),completed=Object.fromEntries(ls.filter(l=>l.unitIndex<completedUnits).map(l=>[l.id,true]));
  const s={drafts:{},courseQuery:'',courseOpen:{}};
  const ctx={C:c,Search:'search',bar:()=>null,book:{value:b},button,canStart:l=>l.unitIndex<=completedUnits,cover:()=>null,createRun(){},dashboardHeader:t=>h('header',t),go(){},h,icon:()=>null,lessons:{value:ls},progressCount:{value:Object.keys(completed).length},resume(){},s,startLesson(){},state:{value:{completed,unlocked:{[b.id]:completedUnits}}},textButton:(label,fn)=>button(label,fn,{class:'w2-text-button'})};
  return {ctx,s};

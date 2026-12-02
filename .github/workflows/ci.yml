@@ -24,6 +24,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run validate:content
+      - run: npm run validate:vocabulary
       - run: node scripts/check-shared-imports.mjs
       - run: npm test
         env:

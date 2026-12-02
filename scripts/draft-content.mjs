@@ -25,16 +25,18 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {randomBytes,randomInt} from 'node:crypto';
 import {validateEntries,entriesToWords,CONTENT_STATUSES} from '../shared/core.mjs';
 import {meaningChoices} from '../shared/presentation.mjs';
 import {checkContent} from './content-checks.mjs';
 import {catalog,readEntries,readBasicWords} from './validate-content.mjs';
+import {stableEntryId} from './import-dictionary.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 export const DEFAULT_URL='https://api.openai.com/v1/chat/completions';
 export const USAGE='用法：node scripts/draft-content.mjs <词表.txt> [--out <输出.json>] [--force] [--no-review]';
 export const SYSTEM_PROMPT=[
- '你是英语词汇学习应用的内容编辑，为准备四六级的中国大学生编写原创词条初稿。',
+ '你是英语词汇学习应用的内容编辑，为准备四级、六级和广东普通专升本公共英语的中国学生编写原创词条初稿。输入给出词书与义项提示时必须遵守。',
  '只输出一个 JSON 对象，不要输出其他文字。格式：',
  '{"word":"单词原形","phonetic":{"us":"/…/","uk":"/…/"},"forms":["屈折变化"],"senses":[{"pos":"v.","meaning":"中文释义","contexts":[{"cloze":"含一个 ____ 的英文例句。","translation":"中文译文。","level":1}],"distractors":["干扰词"],"collocations":["常用搭配"]}]}',
  '规则：',
@@ -45,6 +47,8 @@ export const SYSTEM_PROMPT=[
  '- 空位以外的例句和译文都不能出现目标词或它的任何变形。',
  '- 英文例句只用半角标点，以 . ? ! 结尾；译文只用全角标点，以 。？！ 结尾，不含英文字母和全角字母数字。',
  '- 每个义项 4 个干扰项：与目标词同词性、难度接近，优先用四六级常见词，不能是近义词。逐句检查：每个干扰项填进该义项的每条例句后都必须明显说不通；只要有一句能说通（例如 "The new job offers a real ____." 里填 chance 也成立），就换掉这个干扰项。',
+ '- 语境本身必须给出事实、因果或转折线索排除干扰项，不能依靠中文译文、老师的意图或预期答案。拒绝 "Many students find this ____ hard to remember." 这类任意名词都能填的泛句。',
+ '- 正例思路：abnormal 可用 "The doctor called the result ____ because it was far outside the normal range."，句内异常范围的原因排除 typical/natural/ordinary；abbreviation 可用 "We write cm instead of centimeter; this shortened form is an ____."，用 kg/kilogram、cm/centimeter 的缩写与全称对照提供明确线索。不要照搬整句，需逐句替换全部干扰项确认。',
  '- forms 只写这个单词自己的屈折变化：动词的三单、过去式、过去分词、现在分词，名词复数，形容词单个单词的比较级和最高级。不写原形本身、派生词（如加 -ly、-ness、in-、un-）、more/most 词组或其他单词的变形；不规则变化必须写。',
  '- 译文忠实对应英文，不增不减，读起来是自然的中文。',
  '- 例句和译文必须原创，不使用真实人名、品牌和敏感话题。'
@@ -61,14 +65,27 @@ export const REVIEW_PROMPT=[
 ].join('\n');
 const REVIEW_TYPES={form:'空位需要变形',distractor:'干扰项也能填',sense:'义项不当',translation:'译文不对应',forms:'变形有误'};
 
+export function draftItem(value){
+ if(!value||typeof value!=='object'||Array.isArray(value)||typeof value.word!=='string')throw new Error('词表条目必须包含 word');
+ const word=value.word.normalize('NFKC').replace(/\s+/g,' ').trim();
+ if(!/^[\p{Script=Latin}][\p{Script=Latin}\p{M}0-9'. -]*$/u.test(word)||word.length>100)throw new Error('词表单词或短语无效：'+word);
+ const id=value.id??stableEntryId(word);
+ if(!/^[a-zA-Z][a-zA-Z0-9_'\-]{0,89}$/.test(id))throw new Error('词表 ID 无效');
+ return {word,...id!==word&&{id},...value.kind&&{kind:value.kind},...value.caseSensitive!==undefined&&{caseSensitive:value.caseSensitive},
+  ...value.variants&&{variants:value.variants},...value.hint&&{hint:value.hint},...value.bookIds&&{bookIds:value.bookIds},...value.sourceRefs&&{sourceRefs:value.sourceRefs}};
+}
 export function parseWordList(text){
+ if(String(text).trim().startsWith('[')){
+  const list=JSON.parse(text);if(!Array.isArray(list))throw new Error('词表必须为数组');
+  const seen=new Set();return list.map(draftItem).filter(item=>{const id=item.id??item.word;if(seen.has(id))return false;seen.add(id);return true;});
+ }
  const items=[],seen=new Set();
  for(const [index,raw] of String(text).split(/\r?\n/).entries()){
   const line=raw.trim();if(!line||line.startsWith('#'))continue;
   const [first,...rest]=line.split('|');const word=first.trim().toLowerCase(),hint=rest.join('|').trim();
-  if(!/^[a-z][a-z'-]*$/.test(word))throw new Error('词表第 '+(index+1)+' 行单词无效：'+first.trim());
+  if(!/^[a-z][a-z' -]*$/.test(word))throw new Error('词表第 '+(index+1)+' 行单词无效：'+first.trim());
   if(seen.has(word))continue;seen.add(word);
-  items.push(hint?{word,hint}:{word});
+  items.push(draftItem(hint?{word,hint}:{word}));
  }
  return items;
 }
@@ -81,7 +98,7 @@ export function parseModelJSON(text){
 // Only the fields of the entry format survive; anything else the model adds
 // (notes, sources, …) is dropped. Non-object values are kept so validation
 // reports them.
-const ENTRY_KEYS=['phonetic','forms'],SENSE_KEYS=['pos','meaning','contexts','distractors','collocations'],CONTEXT_KEYS=['cloze','translation','level'];
+const ENTRY_KEYS=['phonetic','forms','variants'],SENSE_KEYS=['pos','meaning','contexts','distractors','collocations','phonetic'],CONTEXT_KEYS=['cloze','translation','level'];
 const isObject=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
 const pick=(o,keys)=>Object.fromEntries(keys.filter(k=>o[k]!==undefined).map(k=>[k,o[k]]));
 function pickSense(s,id){
@@ -94,16 +111,17 @@ const senseId=(word,i)=>i===0?word:word+'~'+(i+1);
 // The model cannot choose IDs or status: the entry ID is the requested word,
 // sense IDs follow the word / word~N rule and every draft starts as version 1.
 // The headword itself and repeats are dropped from forms.
-export function normalizeDraft(raw,word){
+export function normalizeDraft(raw,requested){
  if(!isObject(raw))throw new Error('模型输出不是 JSON 对象');
- const senses=Array.isArray(raw.senses)?raw.senses.map((s,i)=>pickSense(s,senseId(word,i))):raw.senses;
+ const item=typeof requested==='string'?draftItem({word:requested}):draftItem(requested),word=item.word,id=item.id??word;
+ const senses=Array.isArray(raw.senses)?raw.senses.map((s,i)=>pickSense(s,senseId(id,i))):raw.senses;
  const extra=pick(raw,ENTRY_KEYS);
  if(Array.isArray(extra.forms)){
   const seen=new Set([word]);
   extra.forms=extra.forms.map(f=>typeof f==='string'?f.trim():f).filter(f=>{if(typeof f!=='string')return true;const k=f.toLowerCase();if(seen.has(k))return false;seen.add(k);return true;});
   if(!extra.forms.length)delete extra.forms;
  }
- return {id:word,word,status:'draft',version:1,...extra,senses};
+ return {id,word,status:'draft',version:1,...extra,...item.kind&&{kind:item.kind},...item.caseSensitive!==undefined&&{caseSensitive:item.caseSensitive},...item.variants&&{variants:item.variants},senses};
 }
 // Warnings an editor would have to fix anyway block a draft, so the model
 // rewrites it instead.
@@ -114,7 +132,7 @@ export function checkDraft(entry,{words={},books=[],basicWords=null}={}){
  const own=entriesToWords([entry],{statuses:['draft']});
  const clash=Object.keys(own).filter(id=>Object.hasOwn(words,id));
  if(clash.length)return {errors:clash.map(id=>id+' 词条已存在'),warnings:[]};
- const all={...words,...own},r=checkContent({books,words:all},{basicWords});
+ const all={...words,...own},r=checkContent({books,words:all},{basicWords,focusIds:Object.keys(own)});
  const mine=list=>list.filter(e=>Object.hasOwn(own,e.id)),text=e=>e.id+' '+e.message,warnings=mine(r.warnings);
  // Meaning questions show each distractor's Chinese meaning; one the catalog
  // cannot label would break the question once published.
@@ -137,11 +155,113 @@ export function parseReview(text){
 // Review runs in its own conversation so the reviewer never sees the drafting
 // instructions it is checking. An unreadable verdict is asked for once more;
 // endpoint errors propagate like drafting errors.
-export function createReview(request){
+export const EVIDENCE_PROMPT=[
+ '进行对抗性审校。把每个 alternatives 中的 filled 当作独立英文句子，只判断语法和常见语义是否自然成立。',
+ '不要用中文译文、目标词、预期答案或题目意图排除本来能成立的干扰项。例如 subject、sentence、method 填入后只要存在自然的常用解读就判 plausible:true。',
+ '自然常见解读须符合日常语言和该完整句子的搭配，不用牵强拟人、临时造义、罕见专业义或另加长篇情境强行救句。例如 her weather/hobby sounds local 不能仅凭可编故事就视为正常用法。纯粹能造出语法结构不足以判true。',
+ 'issues只列确定存在的问题。认为“无问题”“不构成plausible”“没有distractor问题”时不得写进issues；没有问题就issues:[]，正常说明写在矩阵reason。不要把排除问题的理由误当成问题。',
+ '每个义项的每条例句×每个干扰项必须有一行矩阵证据，不得省略或重复。逐字复制 sense/context/distractor/filled，填写 plausible 布尔值和具体 reason。',
+ '输出 {"issues":[原有五类问题],"matrix":[{"sense":"义项ID","context":1,"distractor":"干扰项ID","filled":"完整替换句","plausible":false,"reason":"明确说明语法、搭配或常识语义为何不能成立"}]}。',
+ '任何 plausible:true 都是 distractor 问题，必须报告。issues:[] 不能替代矩阵。矩阵全部填完后再提交。'
+].join('\n');
+function reviewAlternatives(entry,words){
+ return entry.senses.flatMap(sense=>sense.contexts.flatMap((context,index)=>sense.distractors.map(distractor=>({sense:sense.id,context:index+1,distractor,filled:context.cloze.replace('____',words[distractor]?.word??distractor)}))));
+}
+export function validateReviewEvidence(entry,value,{words={}}={}){
+ const expected=reviewAlternatives(entry,words),key=row=>JSON.stringify([row.sense,row.context,row.distractor]),byKey=new Map(expected.map(row=>[key(row),row])),seen=new Set();
+ if(!Array.isArray(value.matrix)||value.matrix.length!==expected.length)throw new Error('对抗矩阵必须完整覆盖每句与每个干扰项');
+ const text=value=>String(value).normalize('NFKC').replace(/\s+/g,' ').trim();
+ for(const row of value.matrix){
+  if(!isObject(row)||typeof row.plausible!=='boolean'||typeof row.reason!=='string'||row.reason.trim().length<4)throw new Error('对抗矩阵缺少布尔判定或具体理由');
+  validateReasonConsistency(row);
+  const id=key(row),original=byKey.get(id);if(!original||seen.has(id)||text(row.filled)!==text(original.filled))throw new Error('对抗矩阵包含重复、未知或替换不一致的句子');seen.add(id);
+ }
+ return value.matrix.map(row=>({sense:row.sense,context:row.context,distractor:row.distractor,filled:row.filled,plausible:row.plausible,reason:row.reason.trim()}));
+}
+// Reject explicit contradictions, while allowing a grammatical construction
+// to be rejected for unnatural meaning or collocation. This is a consistency
+// guard; linguistic truth still comes from the independent review.
+export function validateReasonConsistency({plausible,reason}){
+ const text=String(reason),negative=/(?:语义|搭配|解读|用法)[^。；;]{0,16}(?:不自然|不成立|牵强|生硬|错误)|\b(?:semantically unnatural|unnatural meaning|implausible meaning|not a natural (?:reading|sentence))\b/i;
+ if(plausible===false&&/(?:原句意|目标词|原意|预期答案)|\b(?:intended meaning|target word|expected answer)\b/i.test(text))throw new Error('invalid-review: rejecting a candidate by an assumed intended answer is not independent evidence');
+ for(const clause of text.split(/[。；;]/)){
+  const semanticPositive=/(?:语义|句意)[^。；;]{0,40}(?:可以成立|能够成立|自然成立)|(?<!不)(?:属于|构成|具有)(?:一种|一个)?[^。；;]{0,12}自然(?:的)?(?:常见|常用)?解读|\b(?:is|remains|sounds)\s+(?:a\s+)?(?:perfectly\s+)?(?:natural|plausible)(?:\s+(?:and\s+)?common)?\s*(?:reading|sentence|interpretation)?\b/i.test(clause);
+  const generalPositive=/(?:句子|表达|读法)[^。；;]{0,16}(?:可以成立|能够成立|完全自然)|\b(?:can|does) work (?:naturally|in (?:a )?common usage)\b/i.test(clause);
+  const negated=/(?:不|没|无|非)(?:属于|构成|具有)|\b(?:is|sounds|remains)\s+not\b/i.test(clause);
+  if(plausible===false&&!negated&&(semanticPositive||generalPositive&&!negative.test(clause)))throw new Error('invalid-review: plausible=false contradicts an explicitly affirmative reason');
+ }
+ if(plausible===true&&/^(?:不成立|无法成立|语法错误|语义不自然|cannot form a natural sentence|this sentence is ungrammatical)/i.test(text.trim()))throw new Error('invalid-review: plausible=true contradicts an explicitly negative reason');
+}
+
+export const BLIND_CONTEXT_PROMPT=[
+ 'BLIND_CONTEXT_REVIEW',
+ 'Evaluate every candidate independently in each English cloze. There is no indicated intended answer. Do not infer an intended lesson or translate the sentence.',
+ 'For every context id and every option id, substitute that option word literally for ____ and decide whether the complete sentence has a natural, ordinary grammatical and semantic reading.',
+ 'A natural reading is enough even if another word is also natural. Do not reject a reading because it differs from an assumed intended meaning. Do not rescue a sentence using contrived personification, invented meanings or an elaborate unusual story. Grammar alone is insufficient when the collocation or meaning is unnatural.',
+ 'Return JSON only: {"matrix":[{"context":"opaque context id","option":"opaque option id","filled":"the complete substituted sentence","plausible":true,"reason":"specific explanation in English"}]}.',
+ 'Cover every context-option pair exactly once, copy ids exactly, and include the entire substituted sentence. The boolean and explanation must agree. Do not choose a single best option; evaluate all options, including any that could work together.'
+].join('\n');
+const opaque=()=>randomBytes(12).toString('hex');
+export function prepareBlindContextReview(entry,{words={},token=opaque,pick=randomInt}={}){
+ const contexts=[],hidden=new Map(),used=new Set();
+ const nextId=()=>{let id;do{id=token();}while(used.has(id));used.add(id);return id;};
+ for(const sense of entry.senses)for(const [index,context] of sense.contexts.entries()){
+  const pool=[{word:entry.word,target:true},...sense.distractors.map(id=>({word:words[id]?.word??id,distractor:id,target:false}))];
+  for(let i=pool.length-1;i>0;i--){const j=pick(i+1);[pool[i],pool[j]]=[pool[j],pool[i]];}
+  const id=nextId(),options=pool.map(candidate=>({id:nextId(),word:candidate.word}));
+  contexts.push({id,cloze:context.cloze,options});hidden.set(id,{sense:sense.id,index:index+1,cloze:context.cloze,options:new Map(options.map((option,i)=>[option.id,{...pool[i],id:option.id}]))});
+ }
+ for(let i=contexts.length-1;i>0;i--){const j=pick(i+1);[contexts[i],contexts[j]]=[contexts[j],contexts[i]];}
+ if(/\p{Script=Han}/u.test(JSON.stringify(contexts)))throw new Error('Blind review requires English clozes and option text');
+ return {payload:{contexts},hidden};
+}
+export function validateBlindContextEvidence(prepared,value){
+ const expected=[...prepared.hidden.values()].reduce((count,context)=>count+context.options.size,0),seen=new Set();
+ if(!Array.isArray(value?.matrix)||value.matrix.length!==expected)throw new Error('invalid-review: matrix must cover every context-option pair');
+ const clean=value=>String(value).normalize('NFKC').trim().replace(/\s+/g,' ');
+ for(const row of value.matrix){
+  if(!isObject(row)||typeof row.plausible!=='boolean'||typeof row.reason!=='string'||row.reason.trim().length<4)throw new Error('invalid-review: matrix requires a boolean and a specific reason');
+  const context=prepared.hidden.get(row.context),option=context?.options.get(row.option),key=JSON.stringify([row.context,row.option]);
+  if(!option||seen.has(key)||clean(row.filled)!==clean(context.cloze.replace('____',option.word)))throw new Error('invalid-review: duplicate, unknown, or incorrectly substituted matrix row');
+  validateReasonConsistency(row);seen.add(key);
+ }
+ return value.matrix.map(row=>({...row,reason:row.reason.trim()}));
+}
+export function createBlindContextReview(request,{words={},onEvidence=()=>{},prepare=prepareBlindContextReview}={}){
+ return async entry=>{
+  const prepared=prepare(entry,{words}),messages=[{role:'system',content:BLIND_CONTEXT_PROMPT},{role:'user',content:JSON.stringify(prepared.payload)}];let last;
+  for(let attempt=1;attempt<=2;attempt++){
+   const text=await request(messages);let matrix,verdict;
+   try{verdict=parseModelJSON(text);matrix=validateBlindContextEvidence(prepared,verdict);}
+   catch(error){last=error;const detail=error.message.startsWith('invalid-review:')?error.message:'invalid-review: response must be a valid JSON object containing the complete matrix';await onEvidence({phase:'blind-context',entryId:entry.id,attempt,status:'invalid-review',error:detail,...Array.isArray(verdict?.matrix)&&{matrix:verdict.matrix},humanReviewed:false});messages.push({role:'user',content:'Return a complete, consistent matrix. '+detail});continue;}
+   const issues=[];
+   for(const row of matrix){const context=prepared.hidden.get(row.context),option=context.options.get(row.option);
+    if(option.target&&!row.plausible)issues.push({sense:context.sense,context:context.index,type:'form',detail:'目标词填入后不自然：'+row.filled+'；'+row.reason});
+    if(!option.target&&row.plausible)issues.push({sense:context.sense,context:context.index,type:'distractor',detail:option.distractor+' 也能填：'+row.filled+'；'+row.reason});
+   }
+   await onEvidence({phase:'blind-context',entryId:entry.id,attempt,status:issues.length?'rejected':'passed',contexts:prepared.payload.contexts,matrix,issues,humanReviewed:false});return issues;
+  }
+  throw new Error('盲审输出无法解析：'+last.message);
+ };
+}
+export function createReview(request,{requireEvidence=false,words={},onEvidence=()=>{}}={}){
+ if(requireEvidence){
+  const blind=createBlindContextReview(request,{words,onEvidence});
+  const metadataPrompt=REVIEW_PROMPT.split('\n').filter(line=>!line.startsWith('- distractor')).join('\n')+'\n本请求只核对目标义项、译文、变形与原形语法，不判断干扰项可填性。语境候选是否唯一由独立盲审负责；不要报告distractor问题。issues只列确定的问题，无问题说明不得列为issue。';
+  return async entry=>{
+   const messages=[{role:'system',content:metadataPrompt},{role:'user',content:'请审校这个词条：'+reviewInput(entry)}];let metadataIssues,last;
+   for(let attempt=1;attempt<=2;attempt++){const text=await request(messages);try{metadataIssues=parseReview(text);break;}catch(error){last=error;}}
+   if(!metadataIssues)throw new Error('复核输出无法解析：'+last.message);
+   await onEvidence({phase:'metadata-review',entryId:entry.id,issues:metadataIssues,humanReviewed:false});
+   const blindIssues=await blind(entry);return [...metadataIssues.filter(issue=>issue.type!=='distractor'),...blindIssues];
+  };
+ }
  return async entry=>{
   const messages=[{role:'system',content:REVIEW_PROMPT},{role:'user',content:'请审校这个词条：'+reviewInput(entry)}];
   let last;
-  for(let k=0;k<2;k++){const text=await request(messages);try{return parseReview(text);}catch(error){last=error;}}
+  for(let k=0;k<2;k++){
+   const text=await request(messages);try{return parseReview(text);}catch(error){last=error;}
+  }
   throw new Error('复核输出无法解析：'+last.message);
  };
 }
@@ -191,29 +311,32 @@ const retryPrompt=errors=>'上一版有以下问题，请修正后重新输出�
 // marked `fatal` ends the run. `review(entry)` returns the reviewer's issues.
 // Accepted drafts join the known words, so later drafts in the same run cannot
 // reuse their sentences; `onAccept` receives all accepted entries after each one.
-export async function draftEntries(items,{request,review=null,attempts=2,words={},books=[],reserved=[],basicWords=null,log=()=>{},onAccept=()=>{}}){
+export async function draftEntries(items,{request,review=null,attempts=2,words={},books=[],reserved=[],basicWords=null,log=()=>{},onAccept=()=>{},onCandidate=()=>{}}){
  const accepted=[],failed=[],skipped=[],pending=[],known={...words},taken=new Set(reserved);
  let aborted=null;
  for(const item of items){
   if(aborted){pending.push(item.word);continue;}
-  if(Object.hasOwn(known,item.word)||taken.has(item.word)){skipped.push(item.word);log({word:item.word,result:'skipped'});continue;}
+  const entryId=item.id??item.word;
+  if(Object.hasOwn(known,entryId)||taken.has(entryId)){skipped.push(item.word);log({word:item.word,result:'skipped'});continue;}
   const messages=[{role:'system',content:SYSTEM_PROMPT},{role:'user',content:userPrompt(item)}];
   let errors=[],done=false,stop=false;
   for(let attempt=1;attempt<=attempts&&!stop;attempt++){
    let text;
    try{text=await request(messages);}catch(error){errors=[error.message];if(error.fatal)aborted=error.message;break;}
    const check=entry=>{const r=checkDraft(entry,{words:known,books,basicWords});if(r.errors.length){errors=r.errors;return null;}return r;};
-   let entry=null,warnings=[];
-   try{entry=normalizeDraft(parseModelJSON(text),item.word);const r=check(entry);if(r)warnings=r.warnings;else entry=null;}catch(error){errors=[error.message];entry=null;}
+   let entry=null,candidate=null,warnings=[],qaOutcome='content-rejected',reviewIssues=[];
+   try{entry=normalizeDraft(parseModelJSON(text),item);if(!validateEntries([entry]).length)candidate=entry;const r=check(entry);if(r)warnings=r.warnings;else entry=null;}catch(error){errors=[error.message];entry=null;}
    if(entry&&review){
     let issues;
-    try{issues=await review(entry);}catch(error){errors=[error.message];if(error.fatal)aborted=error.message;entry=null;stop=true;}
+    try{issues=await review(entry);}catch(error){errors=[error.message];if(error.fatal)aborted=error.message;entry=null;stop=true;qaOutcome='review-error';}
     if(issues){
+     reviewIssues=issues;
      const outcome=applyReview(entry,issues);
      if(outcome.errors.length){errors=outcome.errors;entry=null;}
      else if(outcome.entry!==entry){const r=check(outcome.entry);entry=r?outcome.entry:null;if(r)warnings=[...r.warnings,...outcome.notes];}
     }
    }
+   if(candidate)await onCandidate({entryId:candidate.id,entry:candidate,attempt,qaOutcome:entry?(review?(reviewIssues.length?'model-revised':'model-pass'):'not-reviewed'):qaOutcome==='review-error'?'review-error':reviewIssues.length?'model-rejected':'content-rejected',errors:entry?[]:[...errors],issues:reviewIssues,humanReviewed:false});
    if(entry){
     accepted.push({entry,attempts:attempt,warnings});Object.assign(known,entriesToWords([entry],{statuses:['draft']}));done=true;
     await onAccept(accepted.map(a=>a.entry));break;
@@ -234,11 +357,11 @@ function retryAfter(res){
  const v=res.headers?.get?.('retry-after'),n=Number(v);
  return v&&Number.isFinite(n)&&n>=0?Math.min(n*1000,60000):undefined;
 }
-export function createRequest({url=DEFAULT_URL,key,model,temperature,fetch=globalThis.fetch,timeoutMs=60000,retries=2,backoffMs=2000,sleep=ms=>new Promise(r=>setTimeout(r,ms))}){
+export function createRequest({url=DEFAULT_URL,key,model,temperature,reasoningEffort,maxTokens,onUsage=()=>{},fetch=globalThis.fetch,timeoutMs=60000,retries=2,backoffMs=2000,sleep=ms=>new Promise(r=>setTimeout(r,ms))}){
  const once=async messages=>{
   let res;
-  try{res=await fetch(url,{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+key},body:JSON.stringify({model,messages,...temperature!==undefined&&{temperature}}),signal:AbortSignal.timeout(timeoutMs)});}
-  catch(error){throw apiError(error?.name==='TimeoutError'?'模型接口超时（'+Math.round(timeoutMs/1000)+' 秒）':'无法连接模型接口：'+(error?.message||error),{retry:true});}
+  try{res=await fetch(url,{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+key},body:JSON.stringify({model,messages,...temperature!==undefined&&{temperature},...reasoningEffort&&{reasoning_effort:reasoningEffort},...maxTokens&&{max_tokens:maxTokens}}),signal:AbortSignal.timeout(timeoutMs)});}
+  catch(error){if(error?.budget)throw error;throw apiError(error?.name==='TimeoutError'?'模型接口超时（'+Math.round(timeoutMs/1000)+' 秒）':'无法连接模型接口：'+(error?.message||error),{retry:true});}
   if(!res.ok){
    let detail='';try{detail=(await res.text()).slice(0,200);}catch{}
    const retry=RETRY_STATUS.has(res.status)||res.status>=500;
@@ -250,6 +373,8 @@ export function createRequest({url=DEFAULT_URL,key,model,temperature,fetch=globa
   let data;try{data=await res.json();}catch(error){throw apiError(error?.name==='TimeoutError'||error?.name==='AbortError'?'模型接口超时（'+Math.round(timeoutMs/1000)+' 秒），回复未传完':'模型接口返回的不是 JSON',{retry:true});}
   const text=data?.choices?.[0]?.message?.content;
   if(typeof text!=='string')throw apiError('模型接口返回格式无法识别',{});
+  onUsage(data.usage||{});
+  if(data.choices[0].finish_reason==='length')throw apiError('模型回复达到输出上限，需要增加输出额度或减少内容',{});
   return text;
  };
  return async messages=>{
@@ -299,7 +424,7 @@ export async function main(argv,env=process.env,{fetch=globalThis.fetch,print=co
  if(fs.existsSync(target)&&!args.force){print(JSON.stringify({draft:'refused',reason:'输出文件已存在，加 --force 覆盖',out:target}));return 1;}
  const c=catalog();
  const {words,reserved}=collectKnown(c,[readEntries(),...readDraftFiles(draftsDir,{exclude:target})]);
- const endpoint={url:env.WORDTRAIL_AI_URL||DEFAULT_URL,key:env.WORDTRAIL_AI_KEY,temperature,timeoutMs,fetch,...sleep&&{sleep}};
+ const endpoint={url:env.WORDTRAIL_AI_URL||DEFAULT_URL,key:env.WORDTRAIL_AI_KEY,temperature,timeoutMs,fetch,...env.WORDTRAIL_AI_REASONING_EFFORT&&{reasoningEffort:env.WORDTRAIL_AI_REASONING_EFFORT},...env.WORDTRAIL_AI_MAX_TOKENS&&{maxTokens:Number(env.WORDTRAIL_AI_MAX_TOKENS)},...sleep&&{sleep}};
  const request=createRequest({...endpoint,model:env.WORDTRAIL_AI_MODEL});
  const review=args.review?createReview(createRequest({...endpoint,model:env.WORDTRAIL_AI_REVIEW_MODEL||env.WORDTRAIL_AI_MODEL})):null;
  // Written through a temporary file after every accepted word, so an

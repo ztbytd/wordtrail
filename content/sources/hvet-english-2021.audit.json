@@ -1,0 +1,567 @@
+{
+  "id": "hvet-english-2021-count-audit",
+  "sourceId": "hvet-english-2021",
+  "type": "extraction-audit",
+  "engine": "pypdf",
+  "engineVersion": "6.4.2",
+  "method": "Independently reconstruct three text-column bands and multiline rows from PDF content-stream text matrices; compare every raw row, grade marker and ordering with MuPDF ruled-table extraction, ignoring whitespace only.",
+  "headwordRows": 3000,
+  "byGrade": {
+    "entry": 2100,
+    "extension": 400,
+    "foundation": 500
+  },
+  "allPagesAgree": true,
+  "pages": [
+    {
+      "pdfPage": 23,
+      "page": 21,
+      "pymupdfHeadwordRows": 71,
+      "pypdfHeadwordRows": 71,
+      "pymupdfRowsSha256": "04cb9e108e4decfb9531790ac9cc0bd138688b809a3699f9b0ccac1958a36f14",
+      "pypdfRowsSha256": "04cb9e108e4decfb9531790ac9cc0bd138688b809a3699f9b0ccac1958a36f14",
+      "byGrade": {
+        "entry": 45,
+        "extension": 13,
+        "foundation": 13
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 24,
+      "page": 22,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "85aa1f0ab38b7d7735baac7f669e48270b6075b308302effd082f90616475296",
+      "pypdfRowsSha256": "85aa1f0ab38b7d7735baac7f669e48270b6075b308302effd082f90616475296",
+      "byGrade": {
+        "foundation": 15,
+        "entry": 48,
+        "extension": 14
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 25,
+      "page": 23,
+      "pymupdfHeadwordRows": 76,
+      "pypdfHeadwordRows": 76,
+      "pymupdfRowsSha256": "af9a8a3f07314040ac8f483c408232fded6aca8d9b5621a5ae0267435a1a00f3",
+      "pypdfRowsSha256": "af9a8a3f07314040ac8f483c408232fded6aca8d9b5621a5ae0267435a1a00f3",
+      "byGrade": {
+        "entry": 54,
+        "foundation": 12,
+        "extension": 10
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 26,
+      "page": 24,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "58cd9b438b6ddc03edd66314a3cfda1c958200b27b3f98529665b9917e8c327f",
+      "pypdfRowsSha256": "58cd9b438b6ddc03edd66314a3cfda1c958200b27b3f98529665b9917e8c327f",
+      "byGrade": {
+        "entry": 59,
+        "foundation": 15,
+        "extension": 4
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 27,
+      "page": 25,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "79c95af19d43c696d8e0e58129b97cee5c7900a9330b5170ecd61410c5114b26",
+      "pypdfRowsSha256": "79c95af19d43c696d8e0e58129b97cee5c7900a9330b5170ecd61410c5114b26",
+      "byGrade": {
+        "entry": 54,
+        "foundation": 13,
+        "extension": 10
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 28,
+      "page": 26,
+      "pymupdfHeadwordRows": 76,
+      "pypdfHeadwordRows": 76,
+      "pymupdfRowsSha256": "ff267b102b94e04201ba21a43a8d7d3da6f67f092d4912ddc96355bd80962023",
+      "pypdfRowsSha256": "ff267b102b94e04201ba21a43a8d7d3da6f67f092d4912ddc96355bd80962023",
+      "byGrade": {
+        "entry": 49,
+        "foundation": 12,
+        "extension": 15
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 29,
+      "page": 27,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "2ed377545f8c39c017939f85564ffa520683a3863c48d484bda3a18e0c713d18",
+      "pypdfRowsSha256": "2ed377545f8c39c017939f85564ffa520683a3863c48d484bda3a18e0c713d18",
+      "byGrade": {
+        "entry": 52,
+        "foundation": 16,
+        "extension": 10
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 30,
+      "page": 28,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "3a2bf83aa1c711b3fd3e39d7ba1a031ebcaea25f0c64eb42932b08d69fc4dab5",
+      "pypdfRowsSha256": "3a2bf83aa1c711b3fd3e39d7ba1a031ebcaea25f0c64eb42932b08d69fc4dab5",
+      "byGrade": {
+        "foundation": 22,
+        "entry": 38,
+        "extension": 18
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 31,
+      "page": 29,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "ae51191c66ea50a6d26c2db4befd26eade31790d3eb1b1ecf9770c64605bee64",
+      "pypdfRowsSha256": "ae51191c66ea50a6d26c2db4befd26eade31790d3eb1b1ecf9770c64605bee64",
+      "byGrade": {
+        "foundation": 14,
+        "entry": 51,
+        "extension": 13
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 32,
+      "page": 30,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "c271e545cdd756a1a515a31b9e1c80581e2fe807c46a9f64fb9fe5476baffc2e",
+      "pypdfRowsSha256": "c271e545cdd756a1a515a31b9e1c80581e2fe807c46a9f64fb9fe5476baffc2e",
+      "byGrade": {
+        "entry": 51,
+        "extension": 9,
+        "foundation": 17
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 33,
+      "page": 31,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "23d9b9563a56926e007aff9a3d1715afed3943df84b8b7a578c9a4cf90629433",
+      "pypdfRowsSha256": "23d9b9563a56926e007aff9a3d1715afed3943df84b8b7a578c9a4cf90629433",
+      "byGrade": {
+        "entry": 52,
+        "foundation": 10,
+        "extension": 16
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 34,
+      "page": 32,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "1d771d6ec3a149e2bb78c70b060e83f5e87ba73aca4a7ec5bdd4938f2d196ade",
+      "pypdfRowsSha256": "1d771d6ec3a149e2bb78c70b060e83f5e87ba73aca4a7ec5bdd4938f2d196ade",
+      "byGrade": {
+        "entry": 53,
+        "extension": 13,
+        "foundation": 11
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 35,
+      "page": 33,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "623d02490b5f86d809513b68b5ef3aa3fbdd6d28fb4194e564c1eafcc3274e13",
+      "pypdfRowsSha256": "623d02490b5f86d809513b68b5ef3aa3fbdd6d28fb4194e564c1eafcc3274e13",
+      "byGrade": {
+        "foundation": 18,
+        "entry": 51,
+        "extension": 8
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 36,
+      "page": 34,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "1b70b3fc831292ea439eae0e797e1835119175389df88b8f78a834df6340552d",
+      "pypdfRowsSha256": "1b70b3fc831292ea439eae0e797e1835119175389df88b8f78a834df6340552d",
+      "byGrade": {
+        "entry": 63,
+        "foundation": 11,
+        "extension": 4
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 37,
+      "page": 35,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "04811cbf9af5c76b717e347f4c02c3a2363875fc95c6bc5e48e2251fa15d922e",
+      "pypdfRowsSha256": "04811cbf9af5c76b717e347f4c02c3a2363875fc95c6bc5e48e2251fa15d922e",
+      "byGrade": {
+        "entry": 51,
+        "foundation": 15,
+        "extension": 11
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 38,
+      "page": 36,
+      "pymupdfHeadwordRows": 75,
+      "pypdfHeadwordRows": 75,
+      "pymupdfRowsSha256": "22e088e52ccb1c995404ef89abc073010ffceb2ec427976322af74087f1d4178",
+      "pypdfRowsSha256": "22e088e52ccb1c995404ef89abc073010ffceb2ec427976322af74087f1d4178",
+      "byGrade": {
+        "entry": 56,
+        "extension": 6,
+        "foundation": 13
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 39,
+      "page": 37,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "d82617d9b37556aab20dfffee94156b42ffabe5108888d8125264ba640b8c391",
+      "pypdfRowsSha256": "d82617d9b37556aab20dfffee94156b42ffabe5108888d8125264ba640b8c391",
+      "byGrade": {
+        "entry": 59,
+        "foundation": 13,
+        "extension": 6
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 40,
+      "page": 38,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "d1778421c49b4a36fd2d074f51d9d2c09c3389240040e1e5d8e5e033e7a6f6a5",
+      "pypdfRowsSha256": "d1778421c49b4a36fd2d074f51d9d2c09c3389240040e1e5d8e5e033e7a6f6a5",
+      "byGrade": {
+        "foundation": 12,
+        "entry": 55,
+        "extension": 10
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 41,
+      "page": 39,
+      "pymupdfHeadwordRows": 76,
+      "pypdfHeadwordRows": 76,
+      "pymupdfRowsSha256": "a725df38dce6dd339e3d1e0a288968a5ac47bd523eb75ec0fc7c0377fabaa961",
+      "pypdfRowsSha256": "a725df38dce6dd339e3d1e0a288968a5ac47bd523eb75ec0fc7c0377fabaa961",
+      "byGrade": {
+        "extension": 13,
+        "foundation": 20,
+        "entry": 43
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 42,
+      "page": 40,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "33ceb3f96c2b5176686030e1e5b949bacad75ee72ffbb6bbadcd65085f63cc37",
+      "pypdfRowsSha256": "33ceb3f96c2b5176686030e1e5b949bacad75ee72ffbb6bbadcd65085f63cc37",
+      "byGrade": {
+        "entry": 56,
+        "foundation": 15,
+        "extension": 6
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 43,
+      "page": 41,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "2f86f2a3d847b6518100edbe5e4ebd85cf230027038466d8ac8827546a77829e",
+      "pypdfRowsSha256": "2f86f2a3d847b6518100edbe5e4ebd85cf230027038466d8ac8827546a77829e",
+      "byGrade": {
+        "extension": 8,
+        "entry": 57,
+        "foundation": 12
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 44,
+      "page": 42,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "b16b38b4adcdc38e39bcad5105f11105f9a920b9d7d305e07e37e285c4e2abe3",
+      "pypdfRowsSha256": "b16b38b4adcdc38e39bcad5105f11105f9a920b9d7d305e07e37e285c4e2abe3",
+      "byGrade": {
+        "entry": 53,
+        "foundation": 11,
+        "extension": 14
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 45,
+      "page": 43,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "29aa6f162e36e761a7cd07656643fff0960d3db2f04e185d1869d3235716a03f",
+      "pypdfRowsSha256": "29aa6f162e36e761a7cd07656643fff0960d3db2f04e185d1869d3235716a03f",
+      "byGrade": {
+        "entry": 51,
+        "extension": 16,
+        "foundation": 10
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 46,
+      "page": 44,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "0d7d045019a25388a78193cb3744916ce2fd0760349df751c8456133549eedae",
+      "pypdfRowsSha256": "0d7d045019a25388a78193cb3744916ce2fd0760349df751c8456133549eedae",
+      "byGrade": {
+        "entry": 62,
+        "foundation": 13,
+        "extension": 2
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 47,
+      "page": 45,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "13dbd3d4aed89360735348963e95353a9c443dd4b987f91129ffa50ba806b241",
+      "pypdfRowsSha256": "13dbd3d4aed89360735348963e95353a9c443dd4b987f91129ffa50ba806b241",
+      "byGrade": {
+        "foundation": 18,
+        "entry": 55,
+        "extension": 4
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 48,
+      "page": 46,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "e4f4611f16c48e7980d07b9e595a3b89230c2e7af78d10da87c9f505b0ff71b1",
+      "pypdfRowsSha256": "e4f4611f16c48e7980d07b9e595a3b89230c2e7af78d10da87c9f505b0ff71b1",
+      "byGrade": {
+        "entry": 53,
+        "extension": 12,
+        "foundation": 12
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 49,
+      "page": 47,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "9d917e9b78c558a1810cbd39d014218fa3c0d62097614f24445f29553c6cc32c",
+      "pypdfRowsSha256": "9d917e9b78c558a1810cbd39d014218fa3c0d62097614f24445f29553c6cc32c",
+      "byGrade": {
+        "entry": 49,
+        "foundation": 16,
+        "extension": 13
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 50,
+      "page": 48,
+      "pymupdfHeadwordRows": 76,
+      "pypdfHeadwordRows": 76,
+      "pymupdfRowsSha256": "fc405d97297f703af4f7fad57db1fec1f246264360ba0fa70a8fbd039e5f137a",
+      "pypdfRowsSha256": "fc405d97297f703af4f7fad57db1fec1f246264360ba0fa70a8fbd039e5f137a",
+      "byGrade": {
+        "entry": 52,
+        "foundation": 14,
+        "extension": 10
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 51,
+      "page": 49,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "5157903dd3e0f96cf0dead3dff509a4bdf9fd509b194f48f384fd9397549c285",
+      "pypdfRowsSha256": "5157903dd3e0f96cf0dead3dff509a4bdf9fd509b194f48f384fd9397549c285",
+      "byGrade": {
+        "entry": 48,
+        "extension": 14,
+        "foundation": 16
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 52,
+      "page": 50,
+      "pymupdfHeadwordRows": 76,
+      "pypdfHeadwordRows": 76,
+      "pymupdfRowsSha256": "24b5f6c4a0331454a0db167afecf6fcc108aead59b7796e5eed3cb4e6486b285",
+      "pypdfRowsSha256": "24b5f6c4a0331454a0db167afecf6fcc108aead59b7796e5eed3cb4e6486b285",
+      "byGrade": {
+        "extension": 8,
+        "entry": 57,
+        "foundation": 11
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 53,
+      "page": 51,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "54fb219d2d19c69fb80599f45bb92972692019b189749ae352ee969413d30de7",
+      "pypdfRowsSha256": "54fb219d2d19c69fb80599f45bb92972692019b189749ae352ee969413d30de7",
+      "byGrade": {
+        "entry": 61,
+        "extension": 8,
+        "foundation": 9
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 54,
+      "page": 52,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "b89ec0accb2894b2035ab672d13506395cc80f19c89bd604459fc3d8c2e28f4d",
+      "pypdfRowsSha256": "b89ec0accb2894b2035ab672d13506395cc80f19c89bd604459fc3d8c2e28f4d",
+      "byGrade": {
+        "entry": 70,
+        "extension": 5,
+        "foundation": 3
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 55,
+      "page": 53,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "fae1d234f161067ef2a1eebcbfb6efe1ae801034a52a9b5de98281f8713377af",
+      "pypdfRowsSha256": "fae1d234f161067ef2a1eebcbfb6efe1ae801034a52a9b5de98281f8713377af",
+      "byGrade": {
+        "entry": 50,
+        "foundation": 13,
+        "extension": 15
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 56,
+      "page": 54,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "861a57d28e1e2a1e3351633b112a78b1ec0696cac528f35a2744f6eb0e7ed815",
+      "pypdfRowsSha256": "861a57d28e1e2a1e3351633b112a78b1ec0696cac528f35a2744f6eb0e7ed815",
+      "byGrade": {
+        "entry": 60,
+        "foundation": 8,
+        "extension": 9
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 57,
+      "page": 55,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "394d89d7d7a5107c7939ca6ef10236f3eea7b5c497fe91c31b52fc50770544c6",
+      "pypdfRowsSha256": "394d89d7d7a5107c7939ca6ef10236f3eea7b5c497fe91c31b52fc50770544c6",
+      "byGrade": {
+        "entry": 61,
+        "extension": 11,
+        "foundation": 6
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 58,
+      "page": 56,
+      "pymupdfHeadwordRows": 78,
+      "pypdfHeadwordRows": 78,
+      "pymupdfRowsSha256": "b1140d05cadfdcd6ee8f709df2fdba92d6986211a0fe402d8f8696f0e1c62e6d",
+      "pypdfRowsSha256": "b1140d05cadfdcd6ee8f709df2fdba92d6986211a0fe402d8f8696f0e1c62e6d",
+      "byGrade": {
+        "extension": 11,
+        "entry": 58,
+        "foundation": 9
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 59,
+      "page": 57,
+      "pymupdfHeadwordRows": 76,
+      "pypdfHeadwordRows": 76,
+      "pymupdfRowsSha256": "2736056eeca33ee7fb200f95fe23148a746006f17e1671d4c1760ca00cae0c23",
+      "pypdfRowsSha256": "2736056eeca33ee7fb200f95fe23148a746006f17e1671d4c1760ca00cae0c23",
+      "byGrade": {
+        "entry": 50,
+        "foundation": 13,
+        "extension": 13
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 60,
+      "page": 58,
+      "pymupdfHeadwordRows": 77,
+      "pypdfHeadwordRows": 77,
+      "pymupdfRowsSha256": "830a272a8f8c3397ee26bbeb3d0864361ff59cb1c7b471b33d3d6b090935e01a",
+      "pypdfRowsSha256": "830a272a8f8c3397ee26bbeb3d0864361ff59cb1c7b471b33d3d6b090935e01a",
+      "byGrade": {
+        "extension": 9,
+        "entry": 54,
+        "foundation": 14
+      },
+      "agree": true
+    },
+    {
+      "pdfPage": 61,
+      "page": 59,
+      "pymupdfHeadwordRows": 73,
+      "pypdfHeadwordRows": 73,
+      "pymupdfRowsSha256": "460ba697f25bea5359f6172db1ee02243b5bc6cee8cdea389a251c5d903b9e7a",
+      "pypdfRowsSha256": "460ba697f25bea5359f6172db1ee02243b5bc6cee8cdea389a251c5d903b9e7a",
+      "byGrade": {
+        "entry": 59,
+        "extension": 9,
+        "foundation": 5
+      },
+      "agree": true
+    }
+  ],
+  "sourceSha256": "727f1530c98a6076fa90122e7d4074651d0ecc1a1ce8cebe6bc21cc7a15d525d",
+  "scopeHashes": {
+    "hvet-english-2021": "e3bb1ca0f04e675858fc4a9d67a0120624a153c45cd32066c45ecc5e963c0551"
+  }
+}

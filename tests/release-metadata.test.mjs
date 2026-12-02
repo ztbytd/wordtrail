@@ -14,9 +14,9 @@ test('release metadata describes the complete current catalog rather than the tr
 
 test('counts follow added books, shared senses, units and example changes',()=>{
  const c={contentVersion:'fixture',books:[{id:'a',units:[{id:'one',words:['same','a']}]},{id:'b',units:[{id:'one',words:['same','b']},{id:'two',words:['c']}]}],words:{same:{contexts:[{},{}]},a:{contexts:[{}]},b:{contexts:[{},{},{}]},c:{contexts:[{},{}]}}};
- assert.deepEqual(catalogStats(c),{books:2,wordsPerBook:{a:2,b:3},uniqueSenses:4,contexts:8,lessons:18,contentVersion:'fixture'});
+ assert.deepEqual(catalogStats(c),{books:2,wordsPerBook:{a:2,b:3},lexemesPerBook:{a:2,b:3},sensesPerBook:{a:2,b:3},phrasesPerBook:{a:0,b:0},uniqueLexemes:4,uniqueSenses:4,contexts:8,lessons:9,contentVersion:'fixture'});
  c.books.push({id:'c',units:[{id:'one',words:['same']}]});c.words.a.contexts.push({});
- assert.deepEqual(catalogStats(c),{books:3,wordsPerBook:{a:2,b:3,c:1},uniqueSenses:4,contexts:9,lessons:24,contentVersion:'fixture'});
+ assert.deepEqual(catalogStats(c),{books:3,wordsPerBook:{a:2,b:3,c:1},lexemesPerBook:{a:2,b:3,c:1},sensesPerBook:{a:2,b:3,c:1},phrasesPerBook:{a:0,b:0,c:0},uniqueLexemes:4,uniqueSenses:4,contexts:9,lessons:12,contentVersion:'fixture'});
 });
 
 test('release verification refuses stale or incomplete catalog statistics',()=>{

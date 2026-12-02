@@ -8,16 +8,17 @@ const c=catalog();
 function checkChoices(q){
  const choices=meaningChoices(c,q);
  assert.equal(choices.length,4,q.id);
- assert.deepEqual(choices.map(choice=>choice.value),q.options,q.id);
+ assert.deepEqual(choices.map(choice=>choice.word),q.options,q.id);
+ assert.deepEqual(choices.map(choice=>choice.value),q.optionRefs.map(ref=>'@sense:'+ref.id),q.id);
  assert.equal(new Set(choices.map(choice=>choice.label)).size,4,'重复释义：'+q.id);
  for(const choice of choices){
   assert.match(choice.label,/\p{Script=Han}/u,'缺少中文释义：'+choice.value);
-  assert.equal(grade(q,choice.value),choice.value===q.answer,q.id);
+  assert.equal(grade(q,choice.value),choice.value===q.answerValue,q.id);
  }
- assert.equal(choices.find(choice=>choice.value===q.answer).label,q.meaning);
+ assert.equal(choices.find(choice=>choice.value===q.answerValue).label,q.meaning);
 }
 
-test('every target word has four distinct Chinese meaning choices with unchanged values',()=>{
+test('every target word has four distinct Chinese meaning choices with explicit sense values',()=>{
  for(const id of Object.keys(c.words))for(const variant of [0,1])checkChoices(question(c,id,'meaning',variant,'labels-'+variant));
 });
 
@@ -35,13 +36,13 @@ test('display labels leave the question and persisted answer grading compatible'
  const before=structuredClone(q),choices=meaningChoices(c,q),now=Date.now();
  for(const [index,choice]of choices.entries()){
   const event=sanitizeEvent({type:'attempt',id:'r_label:a'+index,runId:'r_label',index,qid:q.id,at:now,answer:choice.value},c,now);
-  assert.equal(event.answer,choice.value);
-  assert.equal(event.correct,choice.value===q.answer);
+  assert.equal(event.answer,choice.word);assert.equal(event.answerSenseId,choice.value.slice(7));
+  assert.equal(event.correct,choice.value===q.answerValue);
  }
  assert.deepEqual(q,before);
- assert(choices.some(choice=>choice.value==='borrow'&&choice.label==='借入；借用'));
+ assert(choices.some(choice=>choice.value==='@sense:borrow'&&choice.label==='借入；借用'));
  const overridden={...q,meaning:'参加活动'};
- assert.equal(meaningChoices(c,overridden).find(choice=>choice.value===q.answer).label,'参加活动');
+ assert.equal(meaningChoices(c,overridden).find(choice=>choice.value===q.answerValue).label,'参加活动');
 });
 
 test('missing translations fail explicitly instead of showing English as a meaning',()=>{

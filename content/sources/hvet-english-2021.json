@@ -1,0 +1,53 @@
+{
+  "id": "hvet-english-2021",
+  "title": "高等职业教育专科英语课程标准（2021年版）",
+  "authority": "中华人民共和国教育部",
+  "version": "2021",
+  "url": "https://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/W020210409562365459062.pdf",
+  "landingUrl": "https://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/t20210409_525482.html",
+  "sha256": "727f1530c98a6076fa90122e7d4074651d0ecc1a1ce8cebe6bc21cc7a15d525d",
+  "declaredHeadwordCount": 3000,
+  "printedPages": [
+    21,
+    59
+  ],
+  "pdfPages": [
+    23,
+    61
+  ],
+  "retrievedAt": "2026-12-03",
+  "localPath": ".local/sources/hvet-english-2021.pdf",
+  "pdfPageCount": 61,
+  "extraction": {
+    "script": "scripts/extract-vocabulary-scopes.py",
+    "engine": "PyMuPDF",
+    "engineVersion": "1.26.7"
+  },
+  "counts": {
+    "headwordRows": 3000,
+    "distinctHeadwords": 2999,
+    "variantForms": 47,
+    "relatedRows": 3,
+    "byGrade": {
+      "entry": 2100,
+      "extension": 400,
+      "foundation": 500
+    }
+  },
+  "countDiscrepancy": 0,
+  "status": "extracted",
+  "countBasis": "Visible headword rows; slash alternatives and optional spellings remain variants in the same row; homographs remain separate; related-column forms are excluded.",
+  "scopeLimitations": [
+    "The 2021 curriculum appendix is a complete baseline inventory, not confirmation of Guangdong 2027 examination requirements."
+  ],
+  "reviewedPdfPages": [
+    23,
+    24,
+    40,
+    61
+  ],
+  "independentAudit": {
+    "path": "content/sources/hvet-english-2021.audit.json",
+    "sha256": "418c2eead5b5b51bbe12624994ad13d9f35477f67eb1d20c6a2c564360930458"
+  }
+}

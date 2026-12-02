@@ -1,0 +1,1183 @@
+{
+  "kind": "agent-review",
+  "schema": 1,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "reviewDate": "2026-12-03",
+  "source": {
+    "path": "content/drafts/pilot-20261203.json",
+    "sha256": "353f1e6ada2be8ecd84f5451440f48dee725191a4eb04abad7c809d93735968d"
+  },
+  "method": "Independent agent reading of the supplied English, Chinese translations and all 60 distractor substitutions. No model API calls, publication status updates or formal review records.",
+  "limitations": [
+    "This is not a human editorial sign-off.",
+    "Alternative-answer judgements examine the English sentence on its own, following the generation instruction that each distractor must be implausible in every context; a visible Chinese translation could disambiguate some meanings but does not fix the English-only question.",
+    "AD positioning is a usage assessment here, not a claim of a single mandatory house style."
+  ],
+  "summary": {
+    "entries": 5,
+    "contexts": 15,
+    "distractorSubstitutions": 60,
+    "rewriteRequired": [
+      "abbreviation",
+      "abnormal",
+      "according_to"
+    ],
+    "minorSenseReview": [
+      "abide"
+    ],
+    "languageAcceptableWithDesignWarning": [
+      "ad_abbreviation"
+    ]
+  },
+  "entries": [
+    {
+      "id": "abbreviation",
+      "word": "abbreviation",
+      "verdict": "revise",
+      "summary": "三条英文语境均不足以排除其他名词，至少第二、三句有明显第二正确答案。",
+      "contexts": [
+        {
+          "number": 1,
+          "cloze": "The ____ for this word is short and easy.",
+          "filled": "The abbreviation for this word is short and easy.",
+          "translation": "这个词的缩写简短又好记。",
+          "grammar": "语法可成立；short and easy信息弱，易于记忆未在easy后明确。",
+          "translationAssessment": "“好记”比英文单独的easy更具体，可明确写easy to remember或改译。",
+          "distractors": [
+            {
+              "option": "method",
+              "filled": "The method for this word is short and easy.",
+              "verdict": "context-sensitive",
+              "detail": "method for this word需要额外的记忆法语境，不是最自然替代，但未被题面完全排除。"
+            },
+            {
+              "option": "decision",
+              "filled": "The decision for this word is short and easy.",
+              "verdict": "not-natural",
+              "detail": "decision与short and easy及for this word的组合缺少自然指代。"
+            },
+            {
+              "option": "subject",
+              "filled": "The subject for this word is short and easy.",
+              "verdict": "not-natural",
+              "detail": "subject for this word在当前句中缺少通常成立的语义关系。"
+            },
+            {
+              "option": "sentence",
+              "filled": "The sentence for this word is short and easy.",
+              "verdict": "valid-alternative",
+              "detail": "The sentence for this word is short and easy.可指使用该词造出的句子，语法语义成立。"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "cloze": "Many students find this ____ hard to remember.",
+          "filled": "Many students find this abbreviation hard to remember.",
+          "translation": "许多学生觉得这个缩写很难记住。",
+          "grammar": "目标词填入后语法成立。",
+          "translationAssessment": "对应自然。",
+          "distractors": [
+            {
+              "option": "method",
+              "filled": "Many students find this method hard to remember.",
+              "verdict": "valid-alternative",
+              "detail": "Many students find this method hard to remember.完全自然。"
+            },
+            {
+              "option": "decision",
+              "filled": "Many students find this decision hard to remember.",
+              "verdict": "valid-alternative",
+              "detail": "Many students find this decision hard to remember.可以指记不住先前作出的决定。"
+            },
+            {
+              "option": "subject",
+              "filled": "Many students find this subject hard to remember.",
+              "verdict": "context-sensitive",
+              "detail": "可指不易记住的科目或主题名称，通常不如method/sentence自然。"
+            },
+            {
+              "option": "sentence",
+              "filled": "Many students find this sentence hard to remember.",
+              "verdict": "valid-alternative",
+              "detail": "Many students find this sentence hard to remember.完全自然。"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "cloze": "The teacher explained every ____ in the reading passage.",
+          "filled": "The teacher explained every abbreviation in the reading passage.",
+          "translation": "老师讲解了阅读文章里的每一个缩写。",
+          "grammar": "目标词填入后语法成立。",
+          "translationAssessment": "对应自然。",
+          "distractors": [
+            {
+              "option": "method",
+              "filled": "The teacher explained every method in the reading passage.",
+              "verdict": "valid-alternative",
+              "detail": "教师讲解文章中描述的每种方法，语义成立。"
+            },
+            {
+              "option": "decision",
+              "filled": "The teacher explained every decision in the reading passage.",
+              "verdict": "valid-alternative",
+              "detail": "教师讲解叙事或案例文章中每项决定，语义成立。"
+            },
+            {
+              "option": "subject",
+              "filled": "The teacher explained every subject in the reading passage.",
+              "verdict": "valid-alternative",
+              "detail": "subject可指文中主题，也可指句法主语，教师逐项讲解可以成立。"
+            },
+            {
+              "option": "sentence",
+              "filled": "The teacher explained every sentence in the reading passage.",
+              "verdict": "valid-alternative",
+              "detail": "The teacher explained every sentence in the reading passage.完全自然。"
+            }
+          ]
+        }
+      ],
+      "recommendations": [
+        "重写为具有明确缩写结构线索的语境，例如The ____ \"kg\" stands for \"kilogram\" on this label.，再逐一回填四个干扰项。",
+        "不能用“学生/老师/文章”等通用框架替代义项限定。"
+      ]
+    },
+    {
+      "id": "abide",
+      "word": "abide",
+      "verdict": "minor-review",
+      "summary": "三句均明确保留by，遵守或接受约束的搭配清楚，未发现常规读法下的第二正确答案。",
+      "contexts": [
+        {
+          "number": 1,
+          "cloze": "Every member must ____ by the rules of the club.",
+          "filled": "Every member must abide by the rules of the club.",
+          "translation": "每位成员都必须遵守俱乐部的规定。",
+          "grammar": "must abide by the rules结构正确。",
+          "translationAssessment": "对应自然。",
+          "distractors": [
+            {
+              "option": "escape",
+              "filled": "Every member must escape by the rules of the club.",
+              "verdict": "not-natural",
+              "detail": "escape通常不以by the rules表达遵守，句内没有借助规则逃脱的明确关系。"
+            },
+            {
+              "option": "ignore",
+              "filled": "Every member must ignore by the rules of the club.",
+              "verdict": "not-natural",
+              "detail": "ignore是及物动词，不能以ignore by the rules表达忽视规则。"
+            },
+            {
+              "option": "refuse",
+              "filled": "Every member must refuse by the rules of the club.",
+              "verdict": "not-natural",
+              "detail": "refuse by the rules缺少正常宾语或不定式补语。"
+            },
+            {
+              "option": "replace",
+              "filled": "Every member must replace by the rules of the club.",
+              "verdict": "not-natural",
+              "detail": "replace by the rules缺少被替换的宾语。"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "cloze": "If you want to work here, you should ____ by the safety rules.",
+          "filled": "If you want to work here, you should abide by the safety rules.",
+          "translation": "如果你想在这里工作，就应该遵守安全规定。",
+          "grammar": "should abide by the safety rules结构正确。",
+          "translationAssessment": "对应自然。",
+          "distractors": [
+            {
+              "option": "escape",
+              "filled": "If you want to work here, you should escape by the safety rules.",
+              "verdict": "not-natural",
+              "detail": "escape by the safety rules不是通常表达。"
+            },
+            {
+              "option": "ignore",
+              "filled": "If you want to work here, you should ignore by the safety rules.",
+              "verdict": "not-natural",
+              "detail": "ignore by the safety rules不成立为忽视安全规则。"
+            },
+            {
+              "option": "refuse",
+              "filled": "If you want to work here, you should refuse by the safety rules.",
+              "verdict": "not-natural",
+              "detail": "refuse by the safety rules缺少补语。"
+            },
+            {
+              "option": "replace",
+              "filled": "If you want to work here, you should replace by the safety rules.",
+              "verdict": "not-natural",
+              "detail": "replace by the safety rules缺少宾语。"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "cloze": "We will ____ by the decision that the group makes today.",
+          "filled": "We will abide by the decision that the group makes today.",
+          "translation": "我们将遵守小组今天作出的决定。",
+          "grammar": "will abide by the decision结构正确，表示接受并遵从决定。",
+          "translationAssessment": "“遵从/接受小组今天作出的决定”比“遵守决定”更自然准确，属于润色建议。",
+          "distractors": [
+            {
+              "option": "escape",
+              "filled": "We will escape by the decision that the group makes today.",
+              "verdict": "not-natural",
+              "detail": "escape by the decision在当前无补充情境时不能自然表达目标关系。"
+            },
+            {
+              "option": "ignore",
+              "filled": "We will ignore by the decision that the group makes today.",
+              "verdict": "not-natural",
+              "detail": "ignore by the decision缺少宾语且介词不匹配。"
+            },
+            {
+              "option": "refuse",
+              "filled": "We will refuse by the decision that the group makes today.",
+              "verdict": "not-natural",
+              "detail": "refuse by the decision不是接受/拒绝决定的正常搭配。"
+            },
+            {
+              "option": "replace",
+              "filled": "We will replace by the decision that the group makes today.",
+              "verdict": "not-natural",
+              "detail": "replace by the decision缺少宾语。"
+            }
+          ]
+        }
+      ],
+      "recommendations": [
+        "将本义提示明确写作abide by，避免以后生成abide the rules。",
+        "forms同时列abode与abided可能把其他旧义的变化混入“遵守”义；本义教学优先abided，abode应另行确认并说明，不把它称为本义常规过去式。"
+      ]
+    },
+    {
+      "id": "abnormal",
+      "word": "abnormal",
+      "verdict": "revise",
+      "summary": "第二句有明确的典型/自然等替代答案；第一、三句语义约束也不足。",
+      "contexts": [
+        {
+          "number": 1,
+          "cloze": "The doctor found an ____ change in his blood test.",
+          "filled": "The doctor found an abnormal change in his blood test.",
+          "translation": "医生在他的血液检查中发现了一处异常的变化。",
+          "grammar": "an abnormal change语法正确，但in his blood test表述不如in his blood test results清楚；若不讨论前后变化，可改abnormal result。",
+          "translationAssessment": "“一处异常的变化”可改“一项异常变化/一个异常结果”，与改写后的英文一致。",
+          "distractors": [
+            {
+              "option": "ordinary",
+              "filled": "The doctor found an ordinary change in his blood test.",
+              "verdict": "valid-alternative",
+              "detail": "an ordinary change语法正确；当前未给异常证据，常规变化也可能被医生发现。"
+            },
+            {
+              "option": "typical",
+              "filled": "The doctor found an typical change in his blood test.",
+              "verdict": "invalid-grammar",
+              "detail": "an typical的冠词不合语法，应为a typical。"
+            },
+            {
+              "option": "regular",
+              "filled": "The doctor found an regular change in his blood test.",
+              "verdict": "invalid-grammar",
+              "detail": "an regular的冠词不合语法，应为a regular。"
+            },
+            {
+              "option": "natural",
+              "filled": "The doctor found an natural change in his blood test.",
+              "verdict": "invalid-grammar",
+              "detail": "an natural的冠词不合语法，应为a natural。"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "cloze": "Such cold weather is ____ for this season of the year.",
+          "filled": "Such cold weather is abnormal for this season of the year.",
+          "translation": "这样的寒冷天气在一年中的这个季节是不正常的。",
+          "grammar": "目标形容词填入后语法成立。",
+          "translationAssessment": "对应，但“一年中的这个季节”可简化为“这个季节”。",
+          "distractors": [
+            {
+              "option": "ordinary",
+              "filled": "Such cold weather is ordinary for this season of the year.",
+              "verdict": "valid-alternative",
+              "detail": "cold weather is ordinary for this season可表达本季的寻常寒冷，题面无反证。"
+            },
+            {
+              "option": "typical",
+              "filled": "Such cold weather is typical for this season of the year.",
+              "verdict": "valid-alternative",
+              "detail": "Such cold weather is typical for this season of the year.完全成立。"
+            },
+            {
+              "option": "regular",
+              "filled": "Such cold weather is regular for this season of the year.",
+              "verdict": "context-sensitive",
+              "detail": "regular for this season不如typical自然，不作为确定的第二答案。"
+            },
+            {
+              "option": "natural",
+              "filled": "Such cold weather is natural for this season of the year.",
+              "verdict": "valid-alternative",
+              "detail": "Such cold weather is natural for this season of the year.能自然表达季节性现象。"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "cloze": "If you notice any ____ noise from the engine, please turn it off at once.",
+          "filled": "If you notice any abnormal noise from the engine, please turn it off at once.",
+          "translation": "如果你注意到发动机发出任何异常的噪音，请立刻把它关掉。",
+          "grammar": "目标词填入后语法成立。",
+          "translationAssessment": "对应自然。",
+          "distractors": [
+            {
+              "option": "ordinary",
+              "filled": "If you notice any ordinary noise from the engine, please turn it off at once.",
+              "verdict": "context-sensitive",
+              "detail": "语法成立，但因正常声响即关机通常不符合常规发动机情境，不定为明确第二答案。"
+            },
+            {
+              "option": "typical",
+              "filled": "If you notice any typical noise from the engine, please turn it off at once.",
+              "verdict": "context-sensitive",
+              "detail": "语法成立，正常/典型声响为何关机缺少动机。"
+            },
+            {
+              "option": "regular",
+              "filled": "If you notice any regular noise from the engine, please turn it off at once.",
+              "verdict": "valid-alternative",
+              "detail": "regular noise可指有规律、周期性敲击声，这类发动机声响可以触发停机检查；regular不只表示正常。"
+            },
+            {
+              "option": "natural",
+              "filled": "If you notice any natural noise from the engine, please turn it off at once.",
+              "verdict": "context-sensitive",
+              "detail": "语法成立，但natural noise与立刻关机的常规因果关系弱。"
+            }
+          ]
+        }
+      ],
+      "recommendations": [
+        "增加偏离正常基线的具体事实，避免仅用normal/abnormal的相反结论都能填入。",
+        "不能只依赖an排除三个选项；ordinary仍可成立。"
+      ]
+    },
+    {
+      "id": "according_to",
+      "word": "according to",
+      "verdict": "revise",
+      "summary": "because of在至少第三句是自然的因果表达，前两句也存在可成立的因果读法。",
+      "contexts": [
+        {
+          "number": 1,
+          "cloze": "The train leaves at eight ____ the timetable.",
+          "filled": "The train leaves at eight according to the timetable.",
+          "translation": "根据时刻表，火车八点开。",
+          "grammar": "The train leaves at eight according to the timetable.语法与来源表达均成立。",
+          "translationAssessment": "对应自然。",
+          "distractors": [
+            {
+              "option": "because of",
+              "filled": "The train leaves at eight because of the timetable.",
+              "verdict": "valid-alternative",
+              "detail": "时刻表可以解释八点发车的安排原因；because of the timetable是可成立的因果读法。"
+            },
+            {
+              "option": "instead of",
+              "filled": "The train leaves at eight instead of the timetable.",
+              "verdict": "not-natural",
+              "detail": "发车事件与the timetable不是当前句中可替代的同类对象。"
+            },
+            {
+              "option": "except for",
+              "filled": "The train leaves at eight except for the timetable.",
+              "verdict": "not-natural",
+              "detail": "except for the timetable无法形成正常的发车时间例外。"
+            },
+            {
+              "option": "along with",
+              "filled": "The train leaves at eight along with the timetable.",
+              "verdict": "not-natural",
+              "detail": "时刻表不能自然地与火车一起离开。"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "cloze": "The meeting will be held next Monday ____ the notice.",
+          "filled": "The meeting will be held next Monday according to the notice.",
+          "translation": "根据通知，会议将于下周一举行。",
+          "grammar": "目标短语填入后语法成立。",
+          "translationAssessment": "对应自然。",
+          "distractors": [
+            {
+              "option": "because of",
+              "filled": "The meeting will be held next Monday because of the notice.",
+              "verdict": "valid-alternative",
+              "detail": "通知可导致会议改至下周一，because of the notice在补充情境下成立，当前没有排除因果。"
+            },
+            {
+              "option": "instead of",
+              "filled": "The meeting will be held next Monday instead of the notice.",
+              "verdict": "not-natural",
+              "detail": "meeting will be held...instead of the notice不是正常同类替代关系。"
+            },
+            {
+              "option": "except for",
+              "filled": "The meeting will be held next Monday except for the notice.",
+              "verdict": "not-natural",
+              "detail": "except for the notice不构成正常的会议举行例外。"
+            },
+            {
+              "option": "along with",
+              "filled": "The meeting will be held next Monday along with the notice.",
+              "verdict": "not-natural",
+              "detail": "notice与held a meeting的谓词关系不匹配。"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "cloze": "Students should hand in their homework on time ____ the rules.",
+          "filled": "Students should hand in their homework on time according to the rules.",
+          "translation": "根据规定，学生应该按时交作业。",
+          "grammar": "according to the rules表达依照规则，结构清楚。",
+          "translationAssessment": "对应自然。",
+          "distractors": [
+            {
+              "option": "because of",
+              "filled": "Students should hand in their homework on time because of the rules.",
+              "verdict": "valid-alternative",
+              "detail": "Students should hand in their homework on time because of the rules.可以自然表达规则是按时交作业的原因。"
+            },
+            {
+              "option": "instead of",
+              "filled": "Students should hand in their homework on time instead of the rules.",
+              "verdict": "not-natural",
+              "detail": "homework与the rules不是当前句中可自然替代的提交对象。"
+            },
+            {
+              "option": "except for",
+              "filled": "Students should hand in their homework on time except for the rules.",
+              "verdict": "not-natural",
+              "detail": "except for the rules无法自然说明按时交作业的例外。"
+            },
+            {
+              "option": "along with",
+              "filled": "Students should hand in their homework on time along with the rules.",
+              "verdict": "context-sensitive",
+              "detail": "若另需提交规则表，hand in homework along with the rules可理解，但当前缺少这种材料语境，不作主要确定问题。"
+            }
+          ]
+        }
+      ],
+      "recommendations": [
+        "重写语境或更换because of；每句同时检验信息来源、依照规范与原因三种关系。"
+      ]
+    },
+    {
+      "id": "ad_abbreviation",
+      "word": "AD",
+      "verdict": "language-acceptable-with-design-warning",
+      "summary": "三句年代用法自然可理解，AD置于年份后并非语法错误；干扰项功能不平行，主要靠句法排除。",
+      "contexts": [
+        {
+          "number": 1,
+          "cloze": "The ancient wall was completed in 120 ____.",
+          "filled": "The ancient wall was completed in 120 AD.",
+          "translation": "这堵古城墙于公元一百二十年完工。",
+          "grammar": "in 120 AD可接受。",
+          "translationAssessment": "“公元一百二十年”对应。",
+          "distractors": [
+            {
+              "option": "AM",
+              "filled": "The ancient wall was completed in 120 AM.",
+              "verdict": "not-natural",
+              "detail": "年代语境与in 120 AM的日内时间表达均不自然。"
+            },
+            {
+              "option": "PM",
+              "filled": "The ancient wall was completed in 120 PM.",
+              "verdict": "not-natural",
+              "detail": "年代语境与in 120 PM不匹配。"
+            },
+            {
+              "option": "etc.",
+              "filled": "The ancient wall was completed in 120 etc..",
+              "verdict": "not-natural",
+              "detail": "etc.缺少前面的列举序列。"
+            },
+            {
+              "option": "vs.",
+              "filled": "The ancient wall was completed in 120 vs..",
+              "verdict": "not-natural",
+              "detail": "vs.需要比较的另一方。"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "cloze": "Written records of this town begin in 450 ____.",
+          "filled": "Written records of this town begin in 450 AD.",
+          "translation": "这个镇的书面记载始于公元四百五十年。",
+          "grammar": "records begin in 450 AD可接受。",
+          "translationAssessment": "“始于公元四百五十年”对应。",
+          "distractors": [
+            {
+              "option": "AM",
+              "filled": "Written records of this town begin in 450 AM.",
+              "verdict": "not-natural",
+              "detail": "begin in 450 AM不是标准的日内时间介词和格式。"
+            },
+            {
+              "option": "PM",
+              "filled": "Written records of this town begin in 450 PM.",
+              "verdict": "not-natural",
+              "detail": "begin in 450 PM不构成标准时间或年代表达。"
+            },
+            {
+              "option": "etc.",
+              "filled": "Written records of this town begin in 450 etc..",
+              "verdict": "not-natural",
+              "detail": "不是完整列举，etc.没有自然落点。"
+            },
+            {
+              "option": "vs.",
+              "filled": "Written records of this town begin in 450 vs..",
+              "verdict": "not-natural",
+              "detail": "缺少比较另一方。"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "cloze": "The scholar dated the old coin to 900 ____.",
+          "filled": "The scholar dated the old coin to 900 AD.",
+          "translation": "这位学者把这枚古钱币的年代定在公元九百年。",
+          "grammar": "dated the coin to 900 AD是可成立的年代判定表达。",
+          "translationAssessment": "对应自然。",
+          "distractors": [
+            {
+              "option": "AM",
+              "filled": "The scholar dated the old coin to 900 AM.",
+              "verdict": "not-natural",
+              "detail": "给钱币判定年代不能用日内上午标记。"
+            },
+            {
+              "option": "PM",
+              "filled": "The scholar dated the old coin to 900 PM.",
+              "verdict": "not-natural",
+              "detail": "给钱币判定年代不能用日内下午标记。"
+            },
+            {
+              "option": "etc.",
+              "filled": "The scholar dated the old coin to 900 etc..",
+              "verdict": "not-natural",
+              "detail": "单个年份后无列举而接etc.不自然。"
+            },
+            {
+              "option": "vs.",
+              "filled": "The scholar dated the old coin to 900 vs..",
+              "verdict": "not-natural",
+              "detail": "缺少另一比较对象。"
+            }
+          ]
+        }
+      ],
+      "recommendations": [
+        "可统一采用AD 120或120 AD其中一种样式；不应把后置AD判为必改语法错。",
+        "AM/PM/etc./vs.虽同为缩写，语法功能不同，不能据此认为题目已检验公元年代知识；若加入BC/CE等真正年代项，必须同时设计可唯一判断时代的事实。",
+        "保留caseSensitive:true，并隔离小写ad“广告”。"
+      ]
+    }
+  ],
+  "scopeGenerationReview": {
+    "queueCounts": {
+      "sourceEntries": 13754,
+      "queued": 5369,
+      "needsSenseReview": 218,
+      "excluded": 0
+    },
+    "risks": [
+      {
+        "word": "AD",
+        "recommendation": "hold-or-bind-sense",
+        "detail": "原表*AD是公元缩写；全量queue却使用小写ad参考项，hint为广告、地址、模拟-数字，与pilot手工公元提示不同。必须隔离大小写词目与参考义项。",
+        "currentQueued": true,
+        "queueEvidence": {
+          "id": "ad",
+          "kind": "abbreviation",
+          "caseSensitive": true,
+          "hint": "n. 广告；[计] 地址, 模拟-数字",
+          "reference": {
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "pronunciation": {
+              "ipa": "æd",
+              "variety": "unspecified"
+            },
+            "forms": [
+              "ads"
+            ],
+            "referenceMeanings": [
+              "n. 广告",
+              "[计] 地址, 模拟-数字"
+            ]
+          }
+        },
+        "sourceEvidence": [
+          {
+            "scopeId": "hvet-english-2021",
+            "id": "hvet-english-2021:00036",
+            "raw": "*AD",
+            "page": 21,
+            "pdfPage": 23,
+            "grade": "foundation",
+            "homograph": null,
+            "related": []
+          }
+        ]
+      },
+      {
+        "word": "I",
+        "recommendation": "hold-or-correct-kind",
+        "detail": "原表I是人称代词。queue因大写正则把它标为abbreviation，参考提示又混入计算机电流/中断/指令。应明确pronoun而非缩写。",
+        "currentQueued": true,
+        "queueEvidence": {
+          "id": "i",
+          "kind": "abbreviation",
+          "caseSensitive": true,
+          "hint": "pron. 我；[计] 电流, 中断, 指令, 指示符",
+          "reference": {
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "pronunciation": {
+              "ipa": "ai",
+              "variety": "unspecified"
+            },
+            "forms": [],
+            "referenceMeanings": [
+              "pron. 我",
+              "[计] 电流, 中断, 指令, 指示符"
+            ]
+          }
+        },
+        "sourceEvidence": [
+          {
+            "scopeId": "cet4-2016",
+            "id": "cet-english-2016:02444",
+            "raw": "I",
+            "page": 74,
+            "pdfPage": 79,
+            "grade": "cet4",
+            "homograph": null,
+            "related": []
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "id": "cet-english-2016:02444",
+            "raw": "I",
+            "page": 74,
+            "pdfPage": 79,
+            "grade": "cet4",
+            "homograph": null,
+            "related": []
+          },
+          {
+            "scopeId": "hvet-english-2021",
+            "id": "hvet-english-2021:01337",
+            "raw": "I",
+            "page": 38,
+            "pdfPage": 40,
+            "grade": "entry",
+            "homograph": null,
+            "related": []
+          }
+        ]
+      },
+      {
+        "word": "be",
+        "recommendation": "needsSenseReview",
+        "detail": "原表be (am,is,are)已正确保留lemma be及相关屈折形式；queue参考提示夹杂后端/总线允许，forms只有was/is/been/being，缺am/are/were。必须选定系动词/存在等教学义并核全范式。",
+        "currentQueued": true,
+        "queueEvidence": {
+          "id": "be",
+          "kind": "word",
+          "hint": "v. 是, 表示, 在；[计] 后端, 总线允许",
+          "reference": {
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "pronunciation": {
+              "ipa": "bi:",
+              "variety": "unspecified"
+            },
+            "forms": [
+              "was",
+              "is",
+              "been",
+              "being"
+            ],
+            "referenceMeanings": [
+              "v. 是, 表示, 在",
+              "[计] 后端, 总线允许"
+            ]
+          }
+        },
+        "sourceEvidence": [
+          {
+            "scopeId": "cet4-2016",
+            "id": "cet-english-2016:00446",
+            "raw": "be",
+            "page": 26,
+            "pdfPage": 31,
+            "grade": "cet4",
+            "homograph": null,
+            "related": []
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "id": "cet-english-2016:00446",
+            "raw": "be",
+            "page": 26,
+            "pdfPage": 31,
+            "grade": "cet4",
+            "homograph": null,
+            "related": []
+          },
+          {
+            "scopeId": "hvet-english-2021",
+            "id": "hvet-english-2021:00248",
+            "raw": "*be (am, is, are)",
+            "page": 24,
+            "pdfPage": 26,
+            "grade": "foundation",
+            "homograph": null,
+            "related": [
+              {
+                "raw": "am",
+                "headword": "am",
+                "variants": [],
+                "relationship": "inflection"
+              },
+              {
+                "raw": "is",
+                "headword": "is",
+                "variants": [],
+                "relationship": "inflection"
+              },
+              {
+                "raw": "are",
+                "headword": "are",
+                "variants": [],
+                "relationship": "inflection"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "word": "resume",
+        "recommendation": "needsSenseReview",
+        "detail": "原表resume与résumé为两个不同词目。resume参考提示仍混有摘要/个人简历名词及动词，存在跨音标跨义项串入风险。",
+        "currentQueued": true,
+        "queueEvidence": {
+          "id": "resume",
+          "kind": "word",
+          "hint": "vt. 重新开始, 取回, 恢复；vi. 再开始；n. 摘要, 个人简历；[计] 继续执行",
+          "reference": {
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "pronunciation": {
+              "ipa": "ri'zju:m",
+              "variety": "unspecified"
+            },
+            "forms": [
+              "resumed",
+              "resuming",
+              "resumes"
+            ],
+            "referenceMeanings": [
+              "vt. 重新开始, 取回, 恢复",
+              "vi. 再开始",
+              "n. 摘要, 个人简历",
+              "[计] 继续执行"
+            ]
+          }
+        },
+        "sourceEvidence": [
+          {
+            "scopeId": "cet4-2016",
+            "id": "cet-english-2016:04027",
+            "raw": "resume",
+            "page": 111,
+            "pdfPage": 116,
+            "grade": "cet4",
+            "homograph": null,
+            "related": [
+              {
+                "raw": "resumption",
+                "headword": "resumption",
+                "variants": []
+              }
+            ]
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "id": "cet-english-2016:04027",
+            "raw": "resume",
+            "page": 111,
+            "pdfPage": 116,
+            "grade": "cet4",
+            "homograph": null,
+            "related": [
+              {
+                "raw": "resumption",
+                "headword": "resumption",
+                "variants": []
+              }
+            ]
+          },
+          {
+            "scopeId": "hvet-english-2021",
+            "id": "hvet-english-2021:02218",
+            "raw": "resume",
+            "page": 49,
+            "pdfPage": 51,
+            "grade": "entry",
+            "homograph": null,
+            "related": []
+          }
+        ]
+      },
+      {
+        "word": "résumé",
+        "recommendation": "needsSenseReview",
+        "detail": "独立重音符号名词词目进入队列但没有参考提示，不能让默认生成把它写成恢复动词。",
+        "currentQueued": true,
+        "queueEvidence": {
+          "id": "resume_e9f7b5b6",
+          "kind": "word",
+          "reference": null
+        },
+        "sourceEvidence": [
+          {
+            "scopeId": "cet4-2016",
+            "id": "cet-english-2016:04028",
+            "raw": "résumé",
+            "page": 111,
+            "pdfPage": 116,
+            "grade": "cet4",
+            "homograph": null,
+            "related": []
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "id": "cet-english-2016:04028",
+            "raw": "résumé",
+            "page": 111,
+            "pdfPage": 116,
+            "grade": "cet4",
+            "homograph": null,
+            "related": []
+          }
+        ]
+      },
+      {
+        "word": "lay",
+        "recommendation": "needsSenseReview",
+        "detail": "queue提示同时有独立lemma lay的放置/铺设和lie的过去式。目标原形判分的题不能把这两条屈折范式混为一个新lemma。",
+        "currentQueued": true,
+        "queueEvidence": {
+          "id": "lay",
+          "kind": "word",
+          "hint": "vt. 放置, 产, 铺设, 布置, 提出, 平息；vi. 下蛋, 打赌；n. 位置, 层, 隐藏处；a. 世俗的, 外行的；lie的过去式",
+          "reference": {
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "pronunciation": {
+              "ipa": "lei",
+              "variety": "unspecified"
+            },
+            "forms": [
+              "laid",
+              "laying",
+              "lays"
+            ],
+            "referenceMeanings": [
+              "vt. 放置, 产, 铺设, 布置, 提出, 平息",
+              "vi. 下蛋, 打赌",
+              "n. 位置, 层, 隐藏处",
+              "a. 世俗的, 外行的",
+              "lie的过去式"
+            ]
+          }
+        },
+        "sourceEvidence": [
+          {
+            "scopeId": "cet4-2016",
+            "id": "cet-english-2016:02772",
+            "raw": "lay",
+            "page": 81,
+            "pdfPage": 86,
+            "grade": "cet4",
+            "homograph": null,
+            "related": []
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "id": "cet-english-2016:02772",
+            "raw": "lay",
+            "page": 81,
+            "pdfPage": 86,
+            "grade": "cet4",
+            "homograph": null,
+            "related": []
+          },
+          {
+            "scopeId": "hvet-english-2021",
+            "id": "hvet-english-2021:01510",
+            "raw": "lay",
+            "page": 40,
+            "pdfPage": 42,
+            "grade": "entry",
+            "homograph": null,
+            "related": []
+          }
+        ]
+      },
+      {
+        "word": "abide",
+        "recommendation": "sense-hint-required",
+        "detail": "pilot显式限制abide by遵守，输出据此正确；全量queue却还包含停留、居留、忍受、屈从。需要保留搭配级sense hint，避免裸abide误配及abode混用。",
+        "currentQueued": true,
+        "queueEvidence": {
+          "id": "abide",
+          "kind": "word",
+          "hint": "vi. 停留, 遵守, 居留, 继续下去；vt. 忍受, 经受, 屈从于",
+          "reference": {
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "pronunciation": {
+              "ipa": "ә'baid",
+              "variety": "unspecified"
+            },
+            "forms": [
+              "abiding",
+              "abides",
+              "abided"
+            ],
+            "referenceMeanings": [
+              "vi. 停留, 遵守, 居留, 继续下去",
+              "vt. 忍受, 经受, 屈从于"
+            ]
+          }
+        },
+        "sourceEvidence": [
+          {
+            "scopeId": "cet6-full-2016",
+            "id": "cet-english-2016:00004",
+            "raw": "★abide",
+            "page": 16,
+            "pdfPage": 21,
+            "grade": "cet6",
+            "homograph": null,
+            "related": []
+          },
+          {
+            "scopeId": "cet6-increment-2016",
+            "id": "cet-english-2016:00004",
+            "raw": "★abide",
+            "page": 16,
+            "pdfPage": 21,
+            "grade": "cet6",
+            "homograph": null,
+            "related": []
+          }
+        ]
+      },
+      {
+        "word": "abnormal",
+        "recommendation": "sense-hint-required",
+        "detail": "pilot选常用形容词义清楚；全量提示还包含罕用名词及旧式措辞。应限制常用形容词义，不默认把所有参考释义并成教学义。",
+        "currentQueued": true,
+        "queueEvidence": {
+          "id": "abnormal",
+          "kind": "word",
+          "hint": "a. 反常的, 不规则的, 变态的, 畸形的；n. 畸形的人",
+          "reference": {
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "pronunciation": {
+              "ipa": "æb'nɒ:mәl",
+              "variety": "unspecified"
+            },
+            "forms": [
+              "abnormals"
+            ],
+            "referenceMeanings": [
+              "a. 反常的, 不规则的, 变态的, 畸形的",
+              "n. 畸形的人"
+            ]
+          }
+        },
+        "sourceEvidence": [
+          {
+            "scopeId": "cet6-full-2016",
+            "id": "cet-english-2016:00006",
+            "raw": "★abnormal",
+            "page": 16,
+            "pdfPage": 21,
+            "grade": "cet6",
+            "homograph": null,
+            "related": []
+          },
+          {
+            "scopeId": "cet6-increment-2016",
+            "id": "cet-english-2016:00006",
+            "raw": "★abnormal",
+            "page": 16,
+            "pdfPage": 21,
+            "grade": "cet6",
+            "homograph": null,
+            "related": []
+          },
+          {
+            "scopeId": "hvet-english-2021",
+            "id": "hvet-english-2021:00004",
+            "raw": "**abnormal",
+            "page": 21,
+            "pdfPage": 23,
+            "grade": "extension",
+            "homograph": null,
+            "related": []
+          }
+        ]
+      }
+    ],
+    "alreadyHeld": [
+      {
+        "word": "a",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "word": "actor",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "actor",
+          "actress"
+        ]
+      },
+      {
+        "word": "anybody",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "anybody",
+          "anyone"
+        ]
+      },
+      {
+        "word": "appropriate",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "appropriate"
+        ]
+      },
+      {
+        "word": "Celsius",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "celsius"
+        ]
+      },
+      {
+        "word": "converse",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "converse"
+        ]
+      },
+      {
+        "word": "invalid",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "invalid"
+        ]
+      },
+      {
+        "word": "lead",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "lead"
+        ]
+      },
+      {
+        "word": "lie",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "lie"
+        ]
+      },
+      {
+        "word": "mine",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "mine"
+        ]
+      },
+      {
+        "word": "staple",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "staple"
+        ]
+      },
+      {
+        "word": "sober",
+        "reason": "同形词存在多个原表编号、义项编号或词典匹配，需要人工建立义项映射",
+        "referenceIds": [
+          "sober"
+        ]
+      }
+    ],
+    "notes": [
+      "编号同形词和Celsius/sober源拼写异常已被现有needsSenseReview拦住，保持此行为。",
+      "a/an、actor/actress、anybody/anyone是原表并列形式，不能一概当成能在所有题中互换的同一词形；当前多参考匹配已暂停，需按语法或词义关系拆解。"
+    ]
+  }
+}

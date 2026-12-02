@@ -3,7 +3,8 @@
 // the result is the catalog object the app already expects. Later shards
 // (switching books, records synced from another device) are added to the same
 // object, so every module holding C sees them.
-import {mergeCatalog,currentBook,shardsFor,bookShards} from '../shared/catalog.mjs';
+import {mergeCatalog,currentBook,shardsFor,bookShards,wordShards} from '../shared/catalog.mjs';
+import {searchCatalog,buildSearchIndex} from '../shared/catalog-search.mjs';
 import {storageScope} from './storage.mjs';
 import {readLastSession} from './network.mjs';
 
@@ -19,7 +20,7 @@ export function createCatalogLoader({index,fetch,basePath=''}){
  const C=mergeCatalog(index);
  // Meanings of distractors taught only in shards this book does not load.
  Object.defineProperty(C,'meanings',{value:index.meanings||{},enumerable:false});
- const loaded=new Set(),pending=new Map();
+ const loaded=new Set(),pending=new Map(),downloads=[];let activeDownloads=0,searchIndex=null,searchPending=null;
  const url=id=>basePath+'/'+index.shards[id].path;
  async function download(id){
   const response=await fetch(url(id),{credentials:'same-origin'});
@@ -28,21 +29,52 @@ export function createCatalogLoader({index,fetch,basePath=''}){
   if(data?.id!==id||!data.words||typeof data.words!=='object')throw new Error('词库内容无效');
   return data;
  }
+ function scheduleDownload(id){
+  return new Promise((resolve,reject)=>{
+   downloads.push({id,resolve,reject});
+   function start(){
+    while(activeDownloads<6&&downloads.length){
+     const next=downloads.shift();activeDownloads++;
+     download(next.id).then(next.resolve,next.reject).finally(()=>{activeDownloads--;start();});
+    }
+   }
+   start();
+  });
+ }
  const missing=ids=>[...new Set(ids)].filter(id=>Object.hasOwn(index.shards,id)&&!loaded.has(id));
  function load(ids){
   return Promise.all(missing(ids).map(id=>{
-   if(!pending.has(id))pending.set(id,download(id).then(data=>{Object.assign(C.words,data.words);loaded.add(id);}).finally(()=>pending.delete(id)));
+   if(!pending.has(id))pending.set(id,scheduleDownload(id).then(data=>{Object.assign(C.words,data.words);loaded.add(id);}).finally(()=>pending.delete(id)));
    return pending.get(id);
   })).then(()=>C);
  }
+ async function loadSearch(){
+  if(searchIndex)return searchIndex;
+  if(!searchPending)searchPending=(async()=>{
+   if(!index.search){await load(Object.keys(index.shards));return buildSearchIndex(C);}
+   const response=await fetch(basePath+'/'+index.search.path,{credentials:'same-origin'});if(!response?.ok)throw new Error('检索索引下载失败');
+   const data=await response.json();
+   if(data?.id!=='search'||data.schema!==1||!Array.isArray(data.entries)||data.contentVersion!==index.contentVersion)throw new Error('检索索引内容无效');
+   return data;
+  })().then(data=>{searchIndex=data;return data;}).finally(()=>{searchPending=null;});
+  return searchPending;
+ }
+ const loadWords=ids=>load(wordShards(index,ids));
  return {C,index,loaded,load,url,
   has:ids=>!missing(ids).length,
   hasBook:id=>!missing(bookShards(index,id)).length,
   loadBook:id=>load(bookShards(index,id)),
+  loadWords,
+  async loadWord(id){
+   const target=index.aliases?.[id]||id,entry=target.split('~')[0];await loadWords(index.entrySenses?.[entry]||[target]);
+   return C.words[id]??C.words[target]??null;
+  },
+  loadSearch,
+  async search(query,options){return searchCatalog(await loadSearch(),query,options);},
   forRecords:values=>shardsFor(index,values),
   // Requested again once a service worker controls the page, so shards loaded
   // before it was installed are cached for offline use too.
-  warm:()=>Promise.allSettled([...loaded].map(id=>fetch(url(id),{credentials:'same-origin'}))),
+  warm:()=>Promise.allSettled([...loaded].map(url).concat(searchIndex&&index.search?[basePath+'/'+index.search.path]:[]).map(path=>fetch(path,{credentials:'same-origin'}))),
   async boot(storage){
    const session=storage?readLastSession(storage):{signedIn:false,userId:null},userId=session.signedIn?session.userId:null;
    await load(bookShards(index,currentBook(index,readRecords(storage,userId).events)));

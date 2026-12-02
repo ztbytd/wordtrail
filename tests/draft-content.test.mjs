@@ -18,7 +18,7 @@ const tmp=()=>fs.mkdtempSync(path.join(os.tmpdir(),'wordtrail-draft-'));
 
 test('word lists keep order, accept hints and skip comments and repeats',()=>{
  assert.deepEqual(parseWordList('# 四级补充\nAdjust\n\nadjust\nrequire|要求\n  well-being | 幸福 \n'),[{word:'adjust'},{word:'require',hint:'要求'},{word:'well-being',hint:'幸福'}]);
- assert.throws(()=>parseWordList('ok\nnot a word\n'),/第 2 行/);
+ assert.throws(()=>parseWordList('ok\nword123\n'),/第 2 行/);
 });
 
 test('model output may be fenced or wrapped in text but must hold one JSON object',()=>{
@@ -103,12 +103,13 @@ test('with a mocked endpoint the script writes checked drafts and refuses to ove
  const reply=content=>({ok:true,json:async()=>({choices:[{message:{content}}]})});
  const fetch=async(u,init)=>JSON.parse(init.body).messages[0].content===REVIEW_PROMPT?reply('{"issues":[]}'):reply('```json\n'+JSON.stringify(good())+'\n```');
  const env={WORDTRAIL_AI_KEY:'k',WORDTRAIL_AI_MODEL:'m'},lines=[];
- assert.equal(await main([list,'--out',out],env,{fetch,print:l=>lines.push(l)}),0);
+ const draftsDir=path.dirname(out);
+ assert.equal(await main([list,'--out',out],env,{fetch,print:l=>lines.push(l),draftsDir}),0);
  const written=JSON.parse(fs.readFileSync(out,'utf8'));
  assert.deepEqual(written.map(e=>[e.id,e.status]),[['adjust','draft']]);
  const summary=JSON.parse(lines.at(-1));assert.equal(summary.draft,'written');assert.equal(summary.review,true);assert.deepEqual(summary.skipped,['attend']);
- assert.equal(await main([list,'--out',out],env,{fetch,print:()=>{}}),1);
- assert.equal(await main([list,'--out',out,'--force'],env,{fetch,print:()=>{}}),0);
+ assert.equal(await main([list,'--out',out],env,{fetch,print:()=>{},draftsDir}),1);
+ assert.equal(await main([list,'--out',out,'--force'],env,{fetch,print:()=>{},draftsDir}),0);
  assert.equal(await main([],env,{print:()=>{}}),1);
 });
 

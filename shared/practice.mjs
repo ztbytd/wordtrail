@@ -21,7 +21,7 @@ export function nextPracticeStep(c,run,events){
  const sourceQueue=next.sourceQueue?[...next.sourceQueue]:null;
  if(needsRetry(row)){const retry=questionById(c,row.qid,next.id+':retry:'+queue.length);queue.push(retry);sourceQueue?.push(retry.id);}
  const updated={...next,queue,...sourceQueue&&{sourceQueue},index:next.index+1,preview:false};
- delete updated.input;delete updated.hinted;delete updated.played;delete updated.nearMiss;
+ delete updated.input;delete updated.inputSenseId;delete updated.hinted;delete updated.played;delete updated.nearMiss;
  return {run:updated,complete:updated.index>=queue.length};
 }
 

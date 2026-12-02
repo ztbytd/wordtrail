@@ -1,0 +1,22 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {parseCSV,importReference,stableEntryId,dictionaryForms} from '../scripts/import-dictionary.mjs';
+const sha256='a'.repeat(64);
+test('dictionary CSV retains commas, escaped quotes and multiline cells',()=>{
+ assert.deepEqual(parseCSV('\uFEFFword,translation\r\n"cancel","取消,撤销"\r\n"quote","say ""hello""\nand go"\r\n'),[{word:'cancel',translation:'取消,撤销'},{word:'quote',translation:'say "hello"\nand go'}]);
+ for(const csv of ['a,a\n1,2','a,b\n1','a\n"bad','a\n"a"b'])assert.throws(()=>parseCSV(csv));
+});
+test('scope import preserves reference provenance and reports gaps without publishing',()=>{
+ const scopes=[{id:'cet4',entries:[{id:'1',headword:'Cancel',variants:[]},{id:'2',headword:'absent',variants:[]}]},{id:'gd',entries:[{id:'3',headword:'cancel',variants:[]},{id:'4',headword:'in spite of',variants:[]}]}];
+ const r=importReference([{word:'cancel',phonetic:'x',translation:'v. 取消\\nn. 撤销',exchange:'p:cancelled/d:cancelled/i:cancelling',tag:'cet4 cet6'},{word:'in spite of',translation:'尽管'},{word:'outside',translation:'外面'}],scopes,{sha256});
+ assert.equal(r.entries.length,2);assert.deepEqual(r.report.missing,['absent']);assert.equal(r.report.requested,3);
+ const e=r.entries.find(e=>e.word==='cancel');assert.equal(e.status,'reference');assert.equal('senses' in e,false);assert.equal(e.scopeRefs.length,2);assert.deepEqual(e.referenceMeanings,['v. 取消','n. 撤销']);assert.deepEqual(e.pronunciation,{ipa:'x',variety:'unspecified'});
+ assert.equal(r.entries.find(e=>e.kind==='phrase').id,'in_spite_of');
+ assert.throws(()=>importReference([],scopes,{}),/SHA/);
+});
+test('reference forms exclude roots and keep only inflections; IDs separate display spaces',()=>{
+ assert.deepEqual(dictionaryForms('0:go/p:went/d:gone/i:going/3:goes/p:went','go'),['went','gone','going','goes']);
+ assert.equal(stableEntryId('according to'),'according_to');assert.equal(stableEntryId("Don't"),"don't");assert.equal(stableEntryId('AD'),'ad');
+ assert.match(stableEntryId('café'),/^cafe_[a-f0-9]{8}$/);assert.notEqual(stableEntryId('résumé'),stableEntryId('resume'));
+ assert.throws(()=>stableEntryId('中文'));
+});

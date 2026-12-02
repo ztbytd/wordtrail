@@ -3,22 +3,76 @@ export const SKILL_LABELS={meaning:'认义',context:'语境',spelling:'拼写',l
 const DAY=86400000;
 export const THEMES=['system','light','dark'];
 export function normalize(text){return String(text??'').normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');}
+const normalizeCase=text=>String(text??'').normalize('NFKC').trim().replace(/\s+/g,' ');
+export const LEGACY_DISTRACTOR_MEANINGS=Object.freeze({borrow:'借入；借用',invite:'邀请',independent:'独立的；自主的',careful:'小心的；仔细的',expensive:'昂贵的',resemble:'像；与……相似',omit:'省略；遗漏',restrict:'限制；约束',discard:'丢弃；抛弃'});
+// New distractors name a sense, independently of its displayed spelling. The
+// small legacy gloss table keeps the original trial's external choices valid.
+export function optionReference(c,id){
+ const target=Object.hasOwn(c.words,id)?id:Object.hasOwn(c.aliases||{},id)?c.aliases[id]:id,w=Object.hasOwn(c.words,target)?c.words[target]:null;
+ const gloss=c.optionGlosses?.[target];
+ return w?{id:target,word:w.word,meaning:w.meaning}:gloss?{id:target,word:gloss.word,meaning:gloss.meaning}:{id,word:id,...(c.meanings?.[id]??LEGACY_DISTRACTOR_MEANINGS[id])&&{meaning:c.meanings?.[id]??LEGACY_DISTRACTOR_MEANINGS[id]}};
+}
+// Selection tags are an in-memory UI protocol. Wire records keep the readable
+// spelling for older clients, with the explicit sense ID as additive evidence.
+export function choiceAnswer(c,q,answer,senseId){
+ const tagged=q.skill!=='spelling'&&typeof answer==='string'&&answer.startsWith('@sense:'),rawId=tagged?answer.slice(7):senseId;
+ if(rawId===undefined)return {answer};
+ if(q.skill==='spelling'||typeof rawId!=='string'||!rawId||rawId.length>100||/[\s|]/.test(rawId))throw new Error('选项义项无效');
+ const ref=optionReference(c,rawId);if(!Object.hasOwn(c.words,ref.id)&&!isText(ref.meaning))throw new Error('选项义项不存在');
+ if(senseId!==undefined&&optionReference(c,senseId).id!==ref.id)throw new Error('选项义项不一致');
+ if(!tagged&&normalizeCase(answer)!==normalizeCase(ref.word))throw new Error('选项文本与义项不一致');
+ return {answer:ref.word,answerSenseId:ref.id};
+}
 export function parseWords(text){const words={};for(const [index,line] of text.split(/\r?\n/).entries()){if(!line.trim()||line.startsWith('#'))continue;const p=line.split('|');if(p.length!==7)throw new Error('词条字段错误，行 '+(index+1));const [word,meaning,a,ta,b,tb,ds]=p;words[word]={id:word,word,meaning,senseId:word+':1',contexts:[{cloze:a,translation:ta},{cloze:b,translation:tb}],distractors:ds.split(',')};}return words;}
-export function validateCatalog(c){const errors=[];for(const b of c.books){if(!b.id||!b.name)errors.push('词书缺少名称或ID');if(b.access!==undefined&&!['free','premium'].includes(b.access))errors.push(b.id+' 词书权限只能是 free 或 premium');const seen=new Set();for(const u of b.units){if(u.words.length!==20)errors.push(b.id+'/'+u.id+'需20个目标词义');for(const id of u.words){if(seen.has(id))errors.push('词书重复词条 '+id);seen.add(id);if(!c.words[id])errors.push('缺少词条 '+id);else if(c.words[id].retired)errors.push('词书引用了已退役词条 '+id);}}}for(const w of Object.values(c.words)){if(w.contexts.length<2)errors.push(w.id+'缺少复习语境');for(const ctx of w.contexts)if((ctx.cloze.match(/____/g)||[]).length!==1||!ctx.translation)errors.push(w.id+'例句结构错误');if(w.distractors.length<3||new Set(w.distractors).size!==w.distractors.length||w.distractors.includes(w.word))errors.push(w.id+'选项结构错误');}return errors;}
+export function validateCatalog(c){
+ const errors=[];
+ for(const b of c.books){
+  if(!b.id||!b.name)errors.push('词书缺少名称或ID');
+  if(b.access!==undefined&&!['free','premium'].includes(b.access))errors.push(b.id+' 词书权限只能是 free 或 premium');
+  if(!Array.isArray(b.units)||!b.units.length){errors.push(b.id+' 词书缺少单元');continue;}
+  const seen=new Set(),sealed=new Set(Array.isArray(b.sealedPartialUnits)?b.sealedPartialUnits:[]);
+  if(b.sealedPartialUnits!==undefined&&(!Array.isArray(b.sealedPartialUnits)||sealed.size!==b.sealedPartialUnits.length||b.sealedPartialUnits.some(id=>typeof id!=='string'||!b.units.some(unit=>unit.id===id&&unit.words.length>=1&&unit.words.length<20))))errors.push(b.id+' 已冻结短单元列表无效');
+  for(const [index,u] of b.units.entries()){
+   if(!Array.isArray(u.words)||!u.words.length||u.words.length>20||(index<b.units.length-1&&u.words.length!==20&&!sealed.has(u.id)))errors.push(b.id+'/'+u.id+'需20个目标词义，末单元或已冻结短单元可为1至20个');
+   for(const id of u.words||[]){if(seen.has(id))errors.push('词书重复词条 '+id);seen.add(id);if(!c.words[id])errors.push('缺少词条 '+id);else if(c.words[id].retired)errors.push('词书引用了已退役词条 '+id);}
+  }
+ }
+ for(const w of Object.values(c.words)){
+  if(w.contexts.length<2)errors.push(w.id+'缺少复习语境');
+  for(const ctx of w.contexts)if((ctx.cloze.match(/____/g)||[]).length!==1||!ctx.translation)errors.push(w.id+'例句结构错误');
+  const refs=w.distractors.map(id=>optionReference(c,id)),accepted=new Set([w.word,...(w.variants||[])].map(normalize));
+  if(refs.length<3||new Set(refs.map(ref=>ref.id)).size!==refs.length||new Set(refs.map(ref=>normalize(ref.word))).size!==refs.length||refs.some(ref=>ref.id===w.id||accepted.has(normalize(ref.word))))errors.push(w.id+'选项结构错误');
+  for(const ref of refs)if(!isText(ref.meaning))errors.push(w.id+' 干扰项缺少义项或中文释义 '+ref.id);
+ }
+ return errors;
+}
 export function hash(s){let n=2166136261;for(const c of s)n=Math.imul(n^c.charCodeAt(0),16777619);return n>>>0;}
 export function shuffled(list,seed){return [...list].map((v,i)=>({v,n:hash(seed+':'+i+':'+String(v.id??v))})).sort((a,b)=>a.n-b.n).map(x=>x.v);}
-export function lessonsFor(book){return book.units.flatMap((u,ui)=>Array.from({length:6},(_,li)=>({id:book.id+'.'+u.id+'.'+li,bookId:book.id,unitIndex:ui,unitName:u.name,index:li,kind:li<4?'new':li===4?'unit-review':'checkpoint',title:li<4?['新词初识','词义与搭配','理解与回忆','词汇应用'][li]:li===4?'混合巩固':'阶段检测',words:li<4?u.words.slice(li*5,li*5+5):u.words,minutes:li<4?4:5})));}
+export function lessonsFor(book){return book.units.flatMap((u,ui)=>[...Array.from({length:Math.ceil(u.words.length/5)},(_,li)=>li),4,5].map(li=>{
+ const words=li<4?u.words.slice(li*5,li*5+5):u.words,questionCount=li<4?words.length*2:Math.min(10,words.length);
+ return {id:book.id+'.'+u.id+'.'+li,bookId:book.id,unitIndex:ui,unitName:u.name,index:li,kind:li<4?'new':li===4?'unit-review':'checkpoint',title:li<4?['新词初识','词义与搭配','理解与回忆','词汇应用'][li]:li===4?'混合巩固':'阶段检测',words,questionCount,minutes:li<4?Math.max(1,Math.ceil(words.length*.8)):Math.max(1,Math.ceil(questionCount*.5))};
+}));}
 // The variant picks a context. With two contexts this is the original 0/1 rule,
 // so recorded question IDs keep resolving to the same sentence. Senses with more
 // than three distractors show a seeded draw of three; with exactly three the
 // options are the same as before.
-export function question(c,wordId,skill,variant=0,seed=''){const w=c.words[wordId];if(!w||!SKILLS.includes(skill))throw new Error('未知题目');const v=variant%w.contexts.length,ctx=w.contexts[v];const ds=w.distractors.length>3?shuffled(w.distractors,seed+wordId+skill+':d').slice(0,3):w.distractors;return {id:wordId+'|'+skill+'|'+v,wordId,skill,variant:v,word:w.word,meaning:w.meaning,cloze:ctx.cloze,translation:ctx.translation,answer:w.word,...w.variants?.length&&{variants:[...w.variants]},options:shuffled([w.word,...ds],seed+wordId+skill)};}
+export function question(c,wordId,skill,variant=0,seed=''){
+ const w=c.words[wordId];if(!w||!SKILLS.includes(skill))throw new Error('未知题目');
+ const v=variant%w.contexts.length,ctx=w.contexts[v],ds=w.distractors.length>3?shuffled(w.distractors,seed+wordId+skill+':d').slice(0,3):w.distractors;
+ // Shuffle the legacy strings first so every previously published question
+ // keeps its seeded choice order. IDs and labels are additive parallel data.
+ const options=shuffled([{id:w.word,ref:{id:wordId,word:w.word,meaning:w.meaning}},...ds.map(id=>({id,ref:optionReference(c,id)}))],seed+wordId+skill),optionRefs=options.map(option=>option.ref);
+ const answerAliases=Object.entries(c.aliases||{}).filter(([from,to])=>to===wordId&&!Object.hasOwn(c.words,from)).map(([from])=>from);
+ return {id:wordId+'|'+skill+'|'+v,wordId,skill,variant:v,word:w.word,meaning:w.meaning,cloze:ctx.cloze,translation:ctx.translation,answer:w.word,answerId:wordId,answerValue:'@sense:'+wordId,...answerAliases.length&&{answerAliases},...w.kind&&{kind:w.kind},...w.caseSensitive!==undefined&&{caseSensitive:w.caseSensitive},...w.phonetic&&{phonetic:{...w.phonetic}},...w.variants?.length&&{variants:[...w.variants]},options:optionRefs.map(ref=>ref.word),optionRefs};
+}
 // A removed or renamed sense ID is looked up in c.aliases (old ID -> new ID), so
 // records made with the old ID resolve to the new sense and its question ID.
-export function questionById(c,id,seed=''){let [word,skill,v]=String(id).split('|');const aliased=!Object.hasOwn(c.words,word)&&Object.hasOwn(c.aliases||{},word);if(aliased)word=c.aliases[word];const w=Object.hasOwn(c.words,word)?c.words[word]:null;if(!w||!SKILLS.includes(skill)||!/^(0|[1-9]\d{0,2})$/.test(v??'')||(!aliased&&Number(v)>=w.contexts.length))return null;return question(c,word,skill,Number(v),seed);}
+export function questionById(c,id,seed=''){const parts=typeof id==='string'?id.split('|'):[];if(parts.length!==3)return null;let [word,skill,v]=parts;const aliased=!Object.hasOwn(c.words,word)&&Object.hasOwn(c.aliases||{},word);if(aliased)word=c.aliases[word];const w=Object.hasOwn(c.words,word)?c.words[word]:null;if(!w||!SKILLS.includes(skill)||!/^(0|[1-9]\d{0,2})$/.test(v??'')||(!aliased&&Number(v)>=w.contexts.length))return null;return question(c,word,skill,Number(v),seed);}
 export const CONTENT_STATUSES=['draft','reviewed','published'];
-const ENTRY_ID=/^[A-Za-z][A-Za-z'-]*$/;
+const ENTRY_ID=/^[A-Za-z][A-Za-z0-9_'-]{0,89}$/;
+const ENTRY_KINDS=new Set(['word','phrase','abbreviation']);
 const isText=value=>typeof value==='string'&&value.trim()!=='';
+const validPhonetic=value=>value&&typeof value==='object'&&!Array.isArray(value)&&Object.keys(value).length>0&&Object.entries(value).every(([key,text])=>['us','uk'].includes(key)&&isText(text));
 // JSON entries: one headword with one or more senses. The first sense ID equals
 // the headword and later ones are `headword~N`, so IDs recorded before this
 // format keep working. Returns error strings; an empty list means valid.
@@ -29,13 +83,16 @@ export function validateEntries(entries){
   const name=typeof e?.id==='string'?e.id:'(缺少ID)';
   if(!e||typeof e!=='object'||!ENTRY_ID.test(e.id??'')){errors.push(name+' 词条ID无效');continue;}
   if(entryIds.has(e.id))errors.push(name+' 词条重复');entryIds.add(e.id);
-  if(!isText(e.word))errors.push(name+' 缺少单词');
+  if(!isText(e.word)||e.word.length>150||/[\u0000-\u001f\u007f]/.test(e.word))errors.push(name+' 缺少单词或显示文本无效');
+  if(e.kind!==undefined&&!ENTRY_KINDS.has(e.kind))errors.push(name+' 词条类型无效');
+  if(e.caseSensitive!==undefined&&typeof e.caseSensitive!=='boolean')errors.push(name+' 大小写规则无效');
   if(!CONTENT_STATUSES.includes(e.status))errors.push(name+' 状态无效');
   if(e.version!==undefined&&!(Number.isInteger(e.version)&&e.version>0))errors.push(name+' 版本号无效');
   if(e.retired!==undefined&&typeof e.retired!=='boolean')errors.push(name+' 退役标记格式错误');
   if(e.forms!==undefined&&!(Array.isArray(e.forms)&&e.forms.every(isText)))errors.push(name+' 变形格式错误');
-  if(e.variants!==undefined&&!(Array.isArray(e.variants)&&e.variants.every(isText)&&new Set(e.variants.map(v=>v.toLowerCase())).size===e.variants.length&&!e.variants.some(v=>v.toLowerCase()===String(e.word).toLowerCase())))errors.push(name+' 变体拼写格式错误');
-  if(e.phonetic!==undefined&&!(e.phonetic&&typeof e.phonetic==='object'&&Object.entries(e.phonetic).every(([k,v])=>['us','uk'].includes(k)&&isText(v))))errors.push(name+' 音标格式错误');
+  const spellingKey=e.caseSensitive?normalizeCase:normalize;
+  if(e.variants!==undefined&&!(Array.isArray(e.variants)&&e.variants.every(isText)&&new Set(e.variants.map(spellingKey)).size===e.variants.length&&!e.variants.some(v=>spellingKey(v)===spellingKey(e.word))))errors.push(name+' 变体拼写格式错误');
+  if(e.phonetic!==undefined&&!validPhonetic(e.phonetic))errors.push(name+' 音标格式错误');
   if(!Array.isArray(e.senses)||!e.senses.length){errors.push(name+' 至少需要一个义项');continue;}
   for(const [index,s] of e.senses.entries()){
    const sid=typeof s?.id==='string'?s.id:name+'#'+(index+1);
@@ -43,9 +100,10 @@ export function validateEntries(entries){
    if(senseIds.has(sid))errors.push(sid+' 义项重复');senseIds.add(sid);
    if(!isText(s?.meaning))errors.push(sid+' 缺少释义');
    if(s?.pos!==undefined&&!isText(s.pos))errors.push(sid+' 词性格式错误');
+   if(s?.phonetic!==undefined&&!validPhonetic(s.phonetic))errors.push(sid+' 义项音标格式错误');
    if(!Array.isArray(s?.contexts)||s.contexts.length<2)errors.push(sid+' 至少需要2条语境');
    else for(const ctx of s.contexts)if(!isText(ctx?.cloze)||(ctx.cloze.match(/____/g)||[]).length!==1||!isText(ctx.translation)||(ctx.level!==undefined&&!(Number.isInteger(ctx.level)&&ctx.level>0)))errors.push(sid+' 例句结构错误');
-   if(!Array.isArray(s?.distractors)||s.distractors.length<3||!s.distractors.every(isText)||new Set(s.distractors.map(d=>d.toLowerCase())).size!==s.distractors.length||s.distractors.some(d=>d.toLowerCase()===String(e.word).toLowerCase()))errors.push(sid+' 干扰项需至少3个且互不相同、不含答案');
+   if(!Array.isArray(s?.distractors)||s.distractors.length<3||!s.distractors.every(isText)||new Set(s.distractors.map(normalize)).size!==s.distractors.length||s.distractors.some(d=>d===s.id||(e.id===e.word&&normalize(d)===normalize(e.word))))errors.push(sid+' 干扰项需至少3个且互不相同、不含答案');
    if(s?.collocations!==undefined&&!(Array.isArray(s.collocations)&&s.collocations.every(isText)))errors.push(sid+' 搭配格式错误');
   }
  }
@@ -60,7 +118,7 @@ export function entriesToWords(entries,{statuses=['published']}={}){
   for(const [index,s] of e.senses.entries())words[s.id]={id:s.id,word:e.word,meaning:s.meaning,senseId:e.id+':'+(index+1),
    contexts:s.contexts.map(ctx=>({cloze:ctx.cloze,translation:ctx.translation,...Number.isInteger(ctx.level)&&{level:ctx.level}})),
    distractors:[...s.distractors],
-   ...index>0&&{entryId:e.id},...s.pos&&{pos:s.pos},...e.phonetic&&{phonetic:{...e.phonetic}},...s.collocations?.length&&{collocations:[...s.collocations]},...e.forms?.length&&{forms:[...e.forms]},...e.variants?.length&&{variants:[...e.variants]},...e.retired===true&&{retired:true}};
+   ...index>0&&{entryId:e.id},...e.kind&&{kind:e.kind},...e.caseSensitive!==undefined&&{caseSensitive:e.caseSensitive},...s.pos&&{pos:s.pos},...(s.phonetic||e.phonetic)&&{phonetic:{...(s.phonetic||e.phonetic)}},...s.collocations?.length&&{collocations:[...s.collocations]},...e.forms?.length&&{forms:[...e.forms]},...e.variants?.length&&{variants:[...e.variants]},...e.retired===true&&{retired:true}};
  }
  return words;
 }
@@ -86,6 +144,9 @@ export function placementWords(book,seed){
  const slots=units.length>=12?Array.from({length:12},(_,k)=>Math.round(k*(units.length-1)/11)):Array.from({length:12},(_,k)=>k%units.length).sort((a,b)=>a-b);
  const used=new Set(),ids=[];
  for(const [k,unitIndex] of slots.entries()){const pick=shuffled(units[unitIndex].words,seed+':u'+unitIndex+':'+k).find(id=>!used.has(id));if(pick){used.add(pick);ids.push(pick);}}
+ // A short final unit may have fewer words than its sample slots. Fill the
+ // remaining places without replacing any of the original stratified draws.
+ for(const id of shuffled(units.flatMap(unit=>unit.words),seed+':fill')){if(ids.length>=12)break;if(!used.has(id)){used.add(id);ids.push(id);}}
  return ids;
 }
 // A passed placement recommends the first sampled unit with a miss (at least
@@ -130,7 +191,15 @@ export function makeQueue(c,{kind='lesson',bookId,lessonId,unitIndex=0,wordIds,d
  return shuffled(l.words,seed).slice(0,10).map((id,i)=>question(c,id,SKILLS[i%4],1,seed+i));
 }
 // Variant spellings (colour / color) listed on the entry are also correct.
-export function grade(q,answer){const a=normalize(answer);return a===normalize(q.answer)||(q.variants||[]).some(v=>normalize(v)===a);}
+export function grade(q,answer,answerSenseId){
+ if(!q)return false;
+ // Tagged choices cannot collide with a different sense's display text. Old
+ // event answers remain plain spellings, including on already saved queues.
+ if(q.skill!=='spelling'&&answerSenseId!==undefined)return answerSenseId===q.answerId||(q.answerAliases||[]).includes(answerSenseId);
+ if(q.skill!=='spelling'&&typeof answer==='string'&&answer.startsWith('@sense:'))return answer==='@sense:'+q.answerId||(q.answerAliases||[]).some(id=>answer==='@sense:'+id);
+ const key=q.caseSensitive?normalizeCase:normalize,a=key(answer);
+ return a===key(q.answer)||(q.variants||[]).some(v=>key(v)===a);
+}
 // Optimal string alignment distance: one wrong, missing or extra letter, or two
 // neighbouring letters swapped, each count as 1.
 export function editDistance(a,b){
@@ -145,7 +214,7 @@ export function editDistance(a,b){
 }
 // T17: a wrong spelling one edit away from the answer (or a variant) earns one
 // more try. Words shorter than three letters never do.
-export function isNearMiss(q,answer){const a=normalize(answer);if(!a||grade(q,a))return false;return [q.answer,...(q.variants||[])].some(t=>{t=normalize(t);return t.length>=3&&editDistance(a,t)===1;});}
+export function isNearMiss(q,answer){const key=q.caseSensitive?normalizeCase:normalize,a=key(answer);if(!a||grade(q,answer))return false;return [q.answer,...(q.variants||[])].some(t=>{t=key(t);return t.length>=3&&editDistance(a,t)===1;});}
 export function firstAttempts(rows){const first=new Map();for(const row of [...rows].sort((a,b)=>a.index-b.index))if(!first.has(row.qid))first.set(row.qid,row);return [...first.values()];}
 export function mergeEvents(...sets){const map=new Map();for(const events of sets)for(const e of events||[])if(e?.id&&!map.has(e.id))map.set(e.id,e);return [...map.values()].sort((a,b)=>a.at-b.at||(a.type==='attempt'&&b.type==='attempt'&&a.runId===b.runId?a.index-b.index:0)||a.id.localeCompare(b.id));}
 export function dayKey(at,timeZone='Asia/Shanghai'){return new Intl.DateTimeFormat('en-CA',{timeZone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(at));}
@@ -153,7 +222,7 @@ export function sanitizeEvent(e,c,now=Date.now()){
  if(!e||typeof e.id!=='string'||e.id.length>130||!/^[a-zA-Z0-9:_-]+$/.test(e.id))throw new Error('无效记录ID');
  const at=Number(e.at);if(!Number.isFinite(at)||at<946684800000||at>now+300000)throw new Error('记录时间无效');
  if(e.type==='settings'){const book=c.books.some(b=>b.id===e.book)?e.book:undefined;const goal=[5,10,15].includes(e.goal)?e.goal:undefined;const theme=THEMES.includes(e.theme)?e.theme:undefined;const reviewLimit=REVIEW_LIMITS.includes(e.reviewLimit)?e.reviewLimit:undefined;const newWords=NEW_WORD_GOALS.includes(e.newWords)?e.newWords:undefined;const examDate=e.examDate===''||isDay(e.examDate)?e.examDate:undefined;return {id:e.id,type:e.type,at,...book&&{book},...goal&&{goal},...theme&&{theme},...reviewLimit&&{reviewLimit},...newWords&&{newWords},...examDate!==undefined&&{examDate},onboarded:!!e.onboarded};}
- if(e.type==='attempt'){const q=questionById(c,e.qid);if(!q||typeof e.runId!=='string'||e.runId.length>90||!Number.isSafeInteger(e.index)||e.index<0)throw new Error('题目记录无效');if(e.id!==e.runId+':a'+e.index)throw new Error('作答标识无效');const answer=String(e.answer||'').slice(0,150);const skipped=!!e.skipped,nearMiss=typeof e.nearMiss==='string'?e.nearMiss.slice(0,150):'';return {id:e.id,type:e.type,at,runId:e.runId,index:e.index,qid:q.id,answer,hinted:!!e.hinted,played:!!e.played,skipped,...nearMiss&&{nearMiss},correct:!skipped&&!nearMiss&&grade(q,answer),durationMs:Math.max(0,Math.min(Number(e.durationMs)||0,90000))};}
+ if(e.type==='attempt'){const q=questionById(c,e.qid);if(!q||typeof e.runId!=='string'||e.runId.length>90||!Number.isSafeInteger(e.index)||e.index<0)throw new Error('题目记录无效');if(e.id!==e.runId+':a'+e.index)throw new Error('作答标识无效');const selected=choiceAnswer(c,q,String(e.answer||'').slice(0,150),e.answerSenseId);const skipped=!!e.skipped,nearMiss=typeof e.nearMiss==='string'?e.nearMiss.slice(0,150):'';return {id:e.id,type:e.type,at,runId:e.runId,index:e.index,qid:q.id,...selected,hinted:!!e.hinted,played:!!e.played,skipped,...nearMiss&&{nearMiss},correct:!skipped&&!nearMiss&&grade(q,selected.answer,selected.answerSenseId),durationMs:Math.max(0,Math.min(Number(e.durationMs)||0,90000))};}
  if(e.type==='run_complete'){if(!['lesson','review','placement','challenge'].includes(e.kind)||typeof e.runId!=='string'||e.runId.length>90||e.id!==e.runId+':complete')throw new Error('课次记录无效');const b=c.books.find(b=>b.id===e.bookId);if(!b)throw new Error('词书不存在');if(e.kind==='lesson'&&!lessonsFor(b).some(l=>l.id===e.lessonId))throw new Error('课程不存在');return {id:e.id,type:e.type,at,runId:e.runId,kind:e.kind,bookId:b.id,lessonId:typeof e.lessonId==='string'?e.lessonId:null,unitIndex:Number.isInteger(e.unitIndex)&&e.unitIndex>=0&&e.unitIndex<b.units.length?e.unitIndex:0,...e.practiceVersion===2?{practiceVersion:2}:{}};}
  // T16: a bookmark turns a word on or off; the latest record for a word wins.
  if(e.type==='bookmark'){let w=e.wordId;if(typeof w==='string'&&!Object.hasOwn(c.words,w)&&Object.hasOwn(c.aliases||{},w))w=c.aliases[w];if(typeof w!=='string'||!Object.hasOwn(c.words,w))throw new Error('收藏记录无效');return {id:e.id,type:e.type,at,wordId:w,on:e.on!==false};}
@@ -211,7 +280,7 @@ function applyEvents(c,data,events){
   if(e.type==='bookmark'){if(e.on)data.bookmarks[e.wordId]=e.at;else delete data.bookmarks[e.wordId];continue;}
   if(e.type==='attempt'){
    const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(data.seenAttempt.has(unique))continue;data.seenAttempt.add(unique);
-   const row={...e,qid:q.id,correct:!e.skipped&&!e.nearMiss&&grade(q,e.answer)};
+   const row={...e,qid:q.id,correct:!e.skipped&&!e.nearMiss&&grade(q,e.answer,e.answerSenseId)};
    let rows=data.runs[e.runId];
    if(rows==null){rows=data.runs[e.runId]=[];owned.add('r'+e.runId);}else if(!owned.has('r'+e.runId)){rows=data.runs[e.runId]=[...rows];owned.add('r'+e.runId);}
    rows.push(row);
@@ -232,8 +301,8 @@ function applyEvents(c,data,events){
   const b=c.books.find(b=>b.id===e.bookId);if(!b)continue;const attempts=data.runs[e.runId]||[];
   let required=2,allowed=b.units.flatMap(u=>u.words),l=null;
   if(e.kind==='review')allowed=Object.keys(c.words);
-  else if(e.kind==='lesson'){l=lessonsFor(b).find(x=>x.id===e.lessonId);if(!l)continue;allowed=l.words;required=10;}
-  else if(e.kind==='placement')required=12;else if(e.kind==='challenge'){required=10;allowed=b.units[Math.max(0,(e.unitIndex||0)-1)].words;}
+  else if(e.kind==='lesson'){l=lessonsFor(b).find(x=>x.id===e.lessonId);if(!l)continue;allowed=l.words;required=l.questionCount;}
+  else if(e.kind==='placement')required=Math.min(12,allowed.length);else if(e.kind==='challenge'){allowed=b.units[Math.max(0,(e.unitIndex||0)-1)].words;required=Math.min(10,allowed.length);}
   const first=firstAttempts(attempts),last=new Map();for(const a of [...attempts].sort((a,b)=>a.index-b.index))last.set(a.qid,a);
   if(first.length<required||attempts.some(a=>!allowed.includes(a.qid.split('|')[0])))continue;
   if(e.practiceVersion===2&&[...last.values()].some(a=>!a.skipped&&(!a.correct||a.hinted)))continue;
@@ -298,7 +367,7 @@ function unpackFold(c,p,prefix){
  for(const r of list(p.skills))f.skills[r.wordId+'|'+r.skill]={wordId:r.wordId,skill:r.skill,count:r.count,correct:r.correct,streak:r.streak,level:r.level,dropDay:r.dropDay,days:new Set(list(r.days)),lastAt:r.lastAt,dueAt:r.dueAt,status:r.status};
  for(const e of prefix)if(e.type==='attempt'){
   const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(f.seenAttempt.has(unique))continue;f.seenAttempt.add(unique);
-  (f.runs[e.runId]??=[]).push({...e,qid:q.id,correct:!e.skipped&&!e.nearMiss&&grade(q,e.answer)});
+  (f.runs[e.runId]??=[]).push({...e,qid:q.id,correct:!e.skipped&&!e.nearMiss&&grade(q,e.answer,e.answerSenseId)});
  }
  for(const [id,run] of list(p.runs))f.runs[id]={attempts:f.runs[id]||[],valid:run.valid,correct:run.correct,ratio:run.ratio,skipped:run.skipped,kind:run.kind,pass:run.pass,at:run.at,complete:run.complete,bookId:run.bookId,lessonId:run.lessonId};
  f.owned=null;return f;
@@ -321,4 +390,4 @@ export function deriveIncremental(c,events,now=Date.now(),snapshot=null,{algorit
 }
 export function derive(c,events,now=Date.now(),options){return deriveIncremental(c,events,now,null,options).state;}
 export function nextLesson(c,state,bookId){const b=c.books.find(b=>b.id===bookId);const ls=lessonsFor(b);const preferred=state.recommended[bookId]||0;return ls.find(l=>l.unitIndex>=preferred&&l.unitIndex<=(state.unlocked[bookId]||0)&&!state.completed[l.id])||ls.find(l=>!state.completed[l.id]&&l.unitIndex<=(state.unlocked[bookId]||0))||ls[ls.length-1];}
-export function runSummary(c,events,run){const rows=events.filter(e=>e.type==='attempt'&&e.runId===run.id).sort((a,b)=>a.index-b.index);const first=firstAttempts(rows),last=new Map();for(const row of rows)last.set(row.qid,row);const valid=first.filter(e=>!e.skipped&&!(e.qid.includes('|listening|')&&!e.played));const weak=valid.filter(e=>!grade(questionById(c,e.qid),e.answer)||e.hinted);return {total:first.length,valid:valid.length,correct:valid.filter(e=>grade(questionById(c,e.qid),e.answer)&&!e.hinted).length,weak:[...new Set([...last.values()].filter(e=>!e.skipped&&(!e.correct||e.hinted)).map(e=>questionById(c,e.qid)?.wordId??e.qid.split('|')[0]))],corrected:weak.filter(e=>{const a=last.get(e.qid);return a.correct&&!a.hinted;}).length,skipped:first.length-valid.length};}
+export function runSummary(c,events,run){const rows=events.filter(e=>e.type==='attempt'&&e.runId===run.id).sort((a,b)=>a.index-b.index);const first=firstAttempts(rows),last=new Map();for(const row of rows)last.set(row.qid,row);const valid=first.filter(e=>!e.skipped&&!(e.qid.includes('|listening|')&&!e.played));const weak=valid.filter(e=>!grade(questionById(c,e.qid),e.answer,e.answerSenseId)||e.hinted);return {total:first.length,valid:valid.length,correct:valid.filter(e=>grade(questionById(c,e.qid),e.answer,e.answerSenseId)&&!e.hinted).length,weak:[...new Set([...last.values()].filter(e=>!e.skipped&&(!e.correct||e.hinted)).map(e=>questionById(c,e.qid)?.wordId??e.qid.split('|')[0]))],corrected:weak.filter(e=>{const a=last.get(e.qid);return a.correct&&!a.hinted;}).length,skipped:first.length-valid.length};}

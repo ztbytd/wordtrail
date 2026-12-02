@@ -1,9 +1,8 @@
 // Catalog shards (T11). The build splits the catalog into an index (books,
 // aliases, versions, shard paths) and word files named by content hash; see
-// scripts/catalog-shards.mjs. Every word lives in exactly one shard: the shard
-// of the only book that teaches it, `shared` when several books teach it, or
-// `extra` when none does (retired senses kept so old records resolve). Editing
-// one word therefore changes exactly one shard.
+// scripts/catalog-shards.mjs. Current shards group words by the exact set of
+// books using them, then by stable word-ID buckets. The legacy owner helpers
+// remain available for old indexes (`shared`, one book ID, or `extra`).
 export const SHARED_SHARD='shared',EXTRA_SHARD='extra';
 
 const ownersCache=new WeakMap();
@@ -17,10 +16,36 @@ export function shardOwners(books){
 }
 export const shardOfWord=(books,id)=>shardOwners(books).get(id)??EXTRA_SHARD;
 
+// Owner-set groups exclude words shared only by other books. Length prefixes
+// make the group name unambiguous even when a book ID contains underscores.
+const groupsCache=new WeakMap();
+export function wordGroups(books){
+ if(groupsCache.has(books))return groupsCache.get(books);
+ const owners=new Map();
+ for(const book of books)for(const unit of book.units)for(const id of unit.words){if(!owners.has(id))owners.set(id,new Set());owners.get(id).add(book.id);}
+ const groups=new Map([...owners].map(([id,set])=>[id,'words-'+[...set].sort().map(book=>book.length+'_'+book).join('_')]));
+ groupsCache.set(books,groups);return groups;
+}
+export function shardBucket(id,count){let value=2166136261;for(const char of id)value=Math.imul(value^char.charCodeAt(0),16777619);return (value>>>0)%count;}
+export function wordShard(index,id){
+ if(typeof id!=='string')return null;
+ if(!wordGroups(index.books).has(id)&&Object.hasOwn(index.aliases||{},id))id=index.aliases[id];
+ let shard;
+ if(index.shardLayout?.algorithm==='owner-fnv1a-v1'){
+  const group=wordGroups(index.books).get(id)??EXTRA_SHARD,count=index.shardLayout.groups[group];
+  if(!count)return null;
+  shard=count===1?group:group+'-'+String(shardBucket(id,count)).padStart(2,'0');
+ }else shard=shardOfWord(index.books,id);
+ return Object.hasOwn(index.shards||{},shard)?shard:null;
+}
+export const wordShards=(index,ids)=>[...new Set(ids.map(id=>wordShard(index,id)).filter(Boolean))];
+
 // The structure the rest of the code expects: {version,notice,books,words,aliases,contentVersion}.
 export function mergeCatalog(index,shards=[]){
  const words={};for(const shard of shards)Object.assign(words,shard.words);
- return {version:index.version,notice:index.notice,books:index.books,words,aliases:index.aliases,contentVersion:index.contentVersion};
+ const result={version:index.version,notice:index.notice,books:index.books,words,aliases:index.aliases,contentVersion:index.contentVersion};
+ Object.defineProperty(result,'optionGlosses',{value:index.optionGlosses||{},enumerable:false});
+ return result;
 }
 
 export const bookShards=(index,bookId)=>(index.bookShards?.[bookId]||[]).filter(id=>Object.hasOwn(index.shards||{},id));
@@ -41,11 +66,10 @@ export function currentBook(index,events=[],now=Date.now()){
 }
 
 // Shards that stored or received records need so every record resolves: the
-// shards of each book named by settings, completions and practice snapshots,
-// and of the book teaching each answered word. A word no book teaches is a
-// retired sense (extra shard) or an old ID whose alias points into a book.
+// books named by settings, completions and practice snapshots, plus individual
+// answered/bookmarked/queued words (including retired senses and old aliases).
 export function shardsFor(index,{events=[],records=[],legacy=null}={}){
- const owners=shardOwners(index.books),known=new Set(index.books.map(book=>book.id));
+ const known=new Set(index.books.map(book=>book.id));
  const result=new Set(),words=new Set();
  const book=id=>{if(typeof id==='string'&&known.has(id))for(const shard of bookShards(index,id))result.add(shard);};
  const run=(bookId,raw)=>{book(bookId);for(const item of list(raw?.queue))words.add(wordOf(item));};
@@ -55,13 +79,9 @@ export function shardsFor(index,{events=[],records=[],legacy=null}={}){
  }
  for(const record of list(records))if(record&&typeof record==='object')run(record.bookId,record.run);
  if(legacy&&typeof legacy==='object'){if(Array.isArray(legacy.queue))run(legacy.bookId,legacy);else for(const [bookId,raw] of Object.entries(legacy))run(bookId,raw);}
- const ownerBook=word=>index.books.find(b=>b.units.some(u=>u.words.includes(word)))?.id;
  for(const word of words){
   if(typeof word!=='string'||!word)continue;
-  if(owners.has(word)){const shard=owners.get(word);if(!result.has(shard))book(ownerBook(word));continue;}
-  if(Object.hasOwn(index.shards||{},EXTRA_SHARD))result.add(EXTRA_SHARD);
-  const target=Object.hasOwn(index.aliases||{},word)?index.aliases[word]:null;
-  if(typeof target==='string'&&owners.has(target)&&!result.has(owners.get(target)))book(ownerBook(target));
+  const shard=wordShard(index,word);if(shard)result.add(shard);
  }
  return [...result];
 }

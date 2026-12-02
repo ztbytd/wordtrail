@@ -1,0 +1,55 @@
+{
+  "id": "cet-english-2016",
+  "title": "全国大学英语四、六级考试大纲（2016年修订版）",
+  "authority": "教育部教育考试院",
+  "version": "2016",
+  "url": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+  "landingUrl": "https://cet.neea.cn/xhtml1/folder/16113/1588-1.htm",
+  "sha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+  "declaredHeadwordCount": 5418,
+  "printedPages": [
+    16,
+    144
+  ],
+  "pdfPages": [
+    21,
+    149
+  ],
+  "retrievedAt": "2026-12-03",
+  "localPath": ".local/sources/cet-english-2016.pdf",
+  "pdfPageCount": 215,
+  "extraction": {
+    "script": "scripts/extract-vocabulary-scopes.py",
+    "engine": "PyMuPDF",
+    "engineVersion": "1.26.7"
+  },
+  "counts": {
+    "headwordRows": 5377,
+    "distinctHeadwords": 5296,
+    "variantForms": 115,
+    "relatedRows": 2520,
+    "byGrade": {
+      "cet4": 4114,
+      "cet6": 1263
+    }
+  },
+  "countDiscrepancy": -41,
+  "status": "extracted-count-review",
+  "countBasis": "Visible headword rows; slash alternatives and optional spellings remain variants in the same row; homographs remain separate; related-column forms are excluded.",
+  "scopeLimitations": [
+    "The source declares 5418 entries; 5377 visible headword rows were extracted. The 41-entry difference is unresolved and must not be filled with inferred words.",
+    "This is a spelling-level inventory. Dictionary meanings and homograph senses need separate review."
+  ],
+  "reviewedPdfPages": [
+    21,
+    63,
+    70,
+    94,
+    114,
+    149
+  ],
+  "independentAudit": {
+    "path": "content/sources/cet-english-2016.audit.json",
+    "sha256": "1def43c4b6f2c3924d57f4ee7781cecb57a5b5abfaa32edd54cc1eec671e5e92"
+  }
+}
