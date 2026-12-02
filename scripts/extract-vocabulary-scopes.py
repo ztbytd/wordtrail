@@ -46,6 +46,16 @@ def clean(text):
 def forms(text):
     """Expand printed optional letters and slash alternatives, not derivations."""
     text = clean(text)
+    # CET printed p15 / PDF p20 explicitly spells connection/connexion. The
+    # related-column shorthand on printed p41 / PDF p46 is connection/-xion:
+    # here -xion replaces -ction, not an equal-length ending. Do not guess a
+    # generic suffix rule from this verified, source-specific exception.
+    if text == 'connection/-xion':
+        return ['connection', 'connexion']
+    # On printed p97 / PDF p102 the related entry beside owe visibly has an
+    # interword space. The PDF text stream encodes no space character there.
+    if text == 'owingto':
+        return ['owing to']
     alternatives = text.split('/')
     expanded = []
     for alternative in alternatives:
@@ -140,7 +150,13 @@ def cet_rows(document):
             related = []
             for related_raw in raw_chunks[1:]:
                 candidates = forms(related_raw)
-                related.append({'raw': related_raw, 'headword': candidates[0], 'variants': candidates[1:]})
+                related_row = {'raw': related_raw, 'headword': candidates[0], 'variants': candidates[1:]}
+                if clean(related_raw) == 'instal(l)ation':
+                    # Printed p77 / PDF p82 really includes the optional (l).
+                    # Preserve the literal expansion; this is a source-spelling
+                    # review, not evidence for silently correcting the source.
+                    related_row['editorialCorrection'] = {'status': 'needs-review', 'sourceForm': 'instal(l)ation', 'issue': 'The printed optional-l notation expands to instalation and installation. Preserve the raw notation and both forms; validity of the l-less spelling requires editorial review.', 'evidence': {'page': 77, 'pdfPage': 82}}
+                related.append(related_row)
             item = entry('cet-english-2016', len(entries) + 1, ('★' if marker else '') + raw, 'cet6' if marker else 'cet4', pi - 4, pi + 1, homograph, related)
             if homograph:
                 item['raw'] += str(homograph)
@@ -287,7 +303,9 @@ def audit_hvet(path, entries):
 
 def write_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    # Source metadata hashes the audit file's exact bytes. Avoid Windows text
+    # newline translation, so worktree, Git archive and Linux share the binding.
+    path.write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
 
 
 def main():
@@ -311,6 +329,12 @@ def main():
         metadata['countBasis'] = 'Visible headword rows; slash alternatives and optional spellings remain variants in the same row; homographs remain separate; related-column forms are excluded.'
         metadata['scopeLimitations'] = ['The source declares 5418 entries; 5377 visible headword rows were extracted. The 41-entry difference is unresolved and must not be filled with inferred words.', 'This is a spelling-level inventory. Dictionary meanings and homograph senses need separate review.'] if source_id.startswith('cet') else ['The 2021 curriculum appendix is a complete baseline inventory, not confirmation of Guangdong 2027 examination requirements.']
         metadata['reviewedPdfPages'] = [21, 63, 70, 94, 114, 149] if source_id.startswith('cet') else [23, 24, 40, 61]
+        if source_id.startswith('cet'):
+            metadata['normalizationEvidence'] = [
+                {'raw': 'connection/Ｇxion', 'normalizedForms': ['connection', 'connexion'], 'page': 41, 'pdfPage': 46, 'evidencePage': 15, 'evidencePdfPage': 20, 'basis': 'The source instructions explicitly spell connection/connexion; equal-length suffix replacement would incorrectly construct connecxion.'},
+                {'raw': 'owingto', 'normalizedForms': ['owing to'], 'page': 97, 'pdfPage': 102, 'basis': 'The rendered related-column entry beside owe visibly separates owing and to, despite the missing PDF text-stream space.'},
+                {'raw': 'instal(l)ation', 'page': 77, 'pdfPage': 82, 'basis': 'The optional-l notation is visibly printed in the source. Its expanded spellings remain unchanged and are flagged for editorial review.'},
+            ]
         scopes = [('cet4-2016', 'cet4', [x for x in entries if x['grade'] == 'cet4']), ('cet6-increment-2016', 'cet6', [x for x in entries if x['grade'] == 'cet6']), ('cet6-full-2016', 'cet6', entries)] if source_id.startswith('cet') else [('hvet-english-2021', 'gd-upgrade', entries)]
         scope_hashes = {}
         for scope_id, book_id, rows in scopes:

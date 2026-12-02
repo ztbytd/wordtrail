@@ -18,10 +18,13 @@
 ```powershell
 python scripts/extract-vocabulary-scopes.py --audit
 node scripts/import-dictionary.mjs .local/sources/ecdict.csv --commit <固定提交号>
+node scripts/prepare-word-families.mjs
 node scripts/validate-coverage.mjs --output .local/vocabulary-coverage.json
 ```
 
 词典导入写入 `content/reference/`，状态为 reference，不进入课程。报告保留未匹配词形和重复记录。来源拼写异常保留原文，另列待处理意见，不静默改写。
+
+词典参考同时保留右列词族候选的父引用。`cet-word-families.json` 收录2520条候选关系，标记为待分类，不并入已审主词目覆盖分母。当前参考信息匹配8140条打印词形；另有12项缺词典匹配，见 `content/quality/reference-gaps.json`。能查到参考资料不代表已经有可练习课程。
 
 范围校验默认检查结构、来源引用与当前发布覆盖，允许制作过程中存在缺口。发布前另运行：
 

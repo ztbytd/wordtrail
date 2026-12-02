@@ -23,7 +23,7 @@ export function buildGenerationQueue({scopes=[],reference={entries:[]},existing=
  const taken=new Set([...existing,...drafts].map(entry=>entry.id)),byRef=new Map(),byWord=new Map(),groups=new Map(),needsSenseReview=[],excluded=[];
  for(const entry of reference.entries||[]){
   const key=normalizeHeadword(entry.word);if(!byWord.has(key))byWord.set(key,[]);byWord.get(key).push(entry);
-  for(const ref of entry.scopeRefs||[]){const key=refKey(ref);if(!byRef.has(key))byRef.set(key,[]);byRef.get(key).push(entry);}
+  for(const ref of entry.scopeRefs||[]){if(ref.relationship==='related-candidate')continue;const key=refKey(ref);if(!byRef.has(key))byRef.set(key,[]);byRef.get(key).push(entry);}
  }
  for(const scope of scopes){
   for(const entry of scope.entries||[]){

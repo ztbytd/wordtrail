@@ -4,3 +4,13 @@
 *.sql text eol=lf
 *.service text eol=lf
 *.timer text eol=lf
+# Provenance files use byte hashes; checkout must not rewrite their line endings.
+content/sources/*.json text eol=lf
+content/scopes/*.json text eol=lf
+content/reference/*.json text eol=lf
+content/quality/*.json text eol=lf
+content/drafts/*.json text eol=lf
+content/scopes/*.json linguist-generated=true
+content/reference/*.json linguist-generated=true
+content/sources/*.audit.json linguist-generated=true
+content/quality/*.json linguist-generated=true

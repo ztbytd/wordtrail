@@ -11072,7 +11072,7 @@
           "raw": "connection/Ｇxion",
           "headword": "connection",
           "variants": [
-            "connecxion"
+            "connexion"
           ]
         }
       ]
@@ -27421,7 +27421,16 @@
           "headword": "instalation",
           "variants": [
             "installation"
-          ]
+          ],
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "instal(l)ation",
+            "issue": "The printed optional-l notation expands to instalation and installation. Preserve the raw notation and both forms; validity of the l-less spelling requires editorial review.",
+            "evidence": {
+              "page": 77,
+              "pdfPage": 82
+            }
+          }
         }
       ]
     },
@@ -36736,7 +36745,7 @@
       "related": [
         {
           "raw": "owingto",
-          "headword": "owingto",
+          "headword": "owing to",
           "variants": []
         }
       ]

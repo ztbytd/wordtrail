@@ -15,6 +15,7 @@ test('independent audits bind their PDF checksum and each current scope using th
   const source=read('content/sources/'+sourceId+'.json');
   assert(source.independentAudit?.path,'missing independent audit for '+sourceId);
   const bytes=fs.readFileSync(new URL(source.independentAudit.path,root)),audit=JSON.parse(bytes.toString('utf8'));
+  assert.equal(bytes.includes(13),false,'audit byte binding must use LF on every platform');
   assert.equal(digest(bytes),source.independentAudit.sha256,'audit file byte binding');
   assert.equal(audit.sourceId,sourceId);assert.equal(audit.type,'extraction-audit');assert.equal(audit.sourceSha256,source.sha256,'original PDF binding');
   assert.equal(audit.allPagesAgree,true);assert.equal(audit.headwordRows,source.counts.headwordRows);

@@ -48,8 +48,37 @@
     114,
     149
   ],
+  "normalizationEvidence": [
+    {
+      "raw": "connection/Ｇxion",
+      "normalizedForms": [
+        "connection",
+        "connexion"
+      ],
+      "page": 41,
+      "pdfPage": 46,
+      "evidencePage": 15,
+      "evidencePdfPage": 20,
+      "basis": "The source instructions explicitly spell connection/connexion; equal-length suffix replacement would incorrectly construct connecxion."
+    },
+    {
+      "raw": "owingto",
+      "normalizedForms": [
+        "owing to"
+      ],
+      "page": 97,
+      "pdfPage": 102,
+      "basis": "The rendered related-column entry beside owe visibly separates owing and to, despite the missing PDF text-stream space."
+    },
+    {
+      "raw": "instal(l)ation",
+      "page": 77,
+      "pdfPage": 82,
+      "basis": "The optional-l notation is visibly printed in the source. Its expanded spellings remain unchanged and are flagged for editorial review."
+    }
+  ],
   "independentAudit": {
     "path": "content/sources/cet-english-2016.audit.json",
-    "sha256": "1def43c4b6f2c3924d57f4ee7781cecb57a5b5abfaa32edd54cc1eec671e5e92"
+    "sha256": "53330018cda13a7acd31668c80d66e7681848155b2165eed66dccb9b816f5e3a"
   }
 }

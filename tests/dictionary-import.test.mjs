@@ -18,5 +18,12 @@ test('reference forms exclude roots and keep only inflections; IDs separate disp
  assert.deepEqual(dictionaryForms('0:go/p:went/d:gone/i:going/3:goes/p:went','go'),['went','gone','going','goes']);
  assert.equal(stableEntryId('according to'),'according_to');assert.equal(stableEntryId("Don't"),"don't");assert.equal(stableEntryId('AD'),'ad');
  assert.match(stableEntryId('café'),/^cafe_[a-f0-9]{8}$/);assert.notEqual(stableEntryId('résumé'),stableEntryId('resume'));
+ assert.notEqual(stableEntryId('apt.'),stableEntryId('apt'));
  assert.throws(()=>stableEntryId('中文'));
+});
+test('word-family references retain their parent relationship without becoming headword matches',()=>{
+ const scopes=[{id:'cet4',entries:[{id:'able-row',headword:'able',variants:[],related:[{raw:'am',headword:'am',relationship:'inflection'},{raw:'ability',headword:'ability',variants:[]}]}]}];
+ const r=importReference([{word:'able',translation:'能够'},{word:'ability',translation:'能力'},{word:'am',translation:'是'}],scopes,{sha256});
+ assert.equal(r.report.requested,2);assert.deepEqual(r.entries.find(e=>e.word==='ability').scopeRefs,[{scopeId:'cet4',entryId:'able-row',relationship:'related-candidate',relatedIndex:1,parentHeadword:'able'}]);
+ assert.equal(r.entries.some(e=>e.word==='am'),false);
 });

@@ -13,7 +13,7 @@ export function stableEntryId(word){
  const latin=normal.normalize('NFD').replace(/\p{M}/gu,'');
  const stem=latin.replace(/[^a-z0-9'-]+/g,'_').replace(/^_+|_+$/g,'');
  if(!stem||!/[a-z]/.test(stem))throw new Error('无法建立词条 ID：'+word);
- return (/^[a-z]/.test(stem)?stem:'word_'+stem)+(latin!==normal?'_'+createHash('sha256').update(normal).digest('hex').slice(0,8):'');
+ return (/^[a-z]/.test(stem)?stem:'word_'+stem)+(latin!==normal||normal.includes('.')?'_'+createHash('sha256').update(normal).digest('hex').slice(0,8):'');
 }
 
 export function parseCSV(text){
@@ -51,8 +51,9 @@ export function importReference(rows,scopes,{sourceId='ecdict',sha256,commit}={}
  if(!/^[a-f0-9]{64}$/.test(sha256||''))throw new Error('词典来源缺少 SHA-256');
  const wanted=new Map();
  for(const scope of scopes)for(const e of scope.entries||[]){
-  const names=[e.headword,...e.variants||[]];
-  for(const name of names){const key=normalizeHeadword(name);if(!key)continue;if(!wanted.has(key))wanted.set(key,[]);wanted.get(key).push({scopeId:scope.id,entryId:e.id});}
+  const terms=[{names:[e.headword,...e.variants||[]],ref:{scopeId:scope.id,entryId:e.id}},
+   ...(e.related||[]).map((row,relatedIndex)=>({row,relatedIndex})).filter(({row})=>row&&typeof row==='object'&&row.relationship!=='inflection').map(({row,relatedIndex})=>({names:[row.headword,...row.variants||[]],ref:{scopeId:scope.id,entryId:e.id,relationship:'related-candidate',relatedIndex,parentHeadword:e.headword}}))];
+  for(const term of terms)for(const name of term.names){const key=normalizeHeadword(name);if(!key)continue;if(!wanted.has(key))wanted.set(key,[]);wanted.get(key).push(term.ref);}
  }
  const entries=[],found=new Set(),duplicates=[];
  for(const row of rows){
@@ -67,6 +68,7 @@ export function importReference(rows,scopes,{sourceId='ecdict',sha256,commit}={}
    referenceDefinition:row.definition||'',referencePos:row.pos||'',forms:dictionaryForms(row.exchange,row.word),
    tags:String(row.tag||'').split(/\s+/).filter(Boolean),frequency:{bnc:Number(row.bnc)||null,frq:Number(row.frq)||null}});
  }
+ const byId=new Map();for(const entry of entries){if(byId.has(entry.id))throw new Error('词典 ID 冲突：'+entry.id+'（'+byId.get(entry.id)+' / '+entry.word+'）');byId.set(entry.id,entry.word);}
  entries.sort((a,b)=>a.id.localeCompare(b.id));
  return {schema:1,sourceId,sha256,...commit&&{commit},entries,report:{requested:wanted.size,matched:found.size,
   missing:[...wanted.keys()].filter(key=>!found.has(key)).sort(),duplicates:duplicates.sort()}};
