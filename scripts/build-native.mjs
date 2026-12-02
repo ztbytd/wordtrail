@@ -3,6 +3,7 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {catalogStats} from './release-metadata.mjs';
 export function nativeBody(url,source,{base,previous,version}){
  let body=source.replaceAll(previous,version);
  if(url==='/'){
@@ -27,7 +28,8 @@ export function writeNativeAssets(){
   fs.mkdirSync(path.dirname(path.join(output,filename)),{recursive:true});fs.writeFileSync(path.join(output,filename),body);hashes.push(createHash('sha256').update(body).digest('hex')+'  '+filename);
  }
  const commit=process.env.WORDTRAIL_RELEASE||execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
- const release=JSON.stringify({commit,assetVersion:version,basePath:base,books:2,wordsPerBook:40,uniqueSenses:75,contexts:150,lessons:24});
+ const catalog=JSON.parse(fs.readFileSync(path.join(root,'content/catalog.json'),'utf8'));
+ const release=JSON.stringify({commit,assetVersion:version,basePath:base,...catalogStats(catalog)});
  fs.writeFileSync(path.join(output,'release.json'),release);hashes.push(createHash('sha256').update(release).digest('hex')+'  release.json');
  fs.writeFileSync(path.join(output,'SHA256SUMS'),hashes.sort().join('\n')+'\n');
  console.log(JSON.stringify({nativeBuild:'passed',basePath:base,assetVersion:version,files:hashes.length}));

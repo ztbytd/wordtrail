@@ -36,8 +36,9 @@ test('entitlements end at their expiry and a permanent one wins',()=>{
 
 // ---- T23 redeem codes -----------------------------------------------------
 function store(){
- let clock=1_800_000_000_000;const codes=new Map(),ents=[];
+ let clock=1_800_000_000_000;const codes=new Map(),ents=[],locks=new Map();
  const pool={async query(sql,args=[]){
+  if(sql==='SELECT id FROM wordtrail_users WHERE id=$1 FOR UPDATE')return {rows:[{id:args[0]}]};
   if(sql.startsWith('INSERT INTO redeem_codes')){if(codes.has(args[0]))throw Object.assign(new Error('dup'),{code:'23505'});codes.set(args[0],{book:args[1],days:args[2],max:args[3],used:0,exp:args[5]});return {rows:[]};}
   if(sql.startsWith('SELECT id FROM entitlements WHERE user_id=$1 AND code_hash=$2'))return {rows:ents.filter(e=>e.user_id===args[0]&&e.code_hash===args[1])};
   if(sql.startsWith('UPDATE redeem_codes SET used_count')){const c=codes.get(args[0]);if(c&&c.used<c.max&&(c.exp==null||c.exp>args[1])){c.used++;return {rows:[{book_id:c.book,days:c.days}]};}return {rows:[]};}
@@ -46,7 +47,17 @@ function store(){
   if(sql.startsWith('SELECT book_id,source,granted_at,expires_at FROM entitlements'))return {rows:ents.filter(e=>e.user_id===args[0]&&(e.expires_at==null||e.expires_at>args[1]))};
   throw new Error('Unexpected SQL: '+sql);
  }};
- const service=createEntitlements({pool,transaction:async(p,work)=>work(p),now:()=>clock,limiter:{take:()=>0},response:reply,HttpError,catalog:{books:[{id:'cet6'}]}});
+ const transaction=async(p,work)=>{
+  let unlock;
+  const client={async query(sql,args=[]){
+   if(sql==='SELECT id FROM wordtrail_users WHERE id=$1 FOR UPDATE'){
+    const previous=locks.get(args[0])||Promise.resolve(),next=Promise.withResolvers();locks.set(args[0],next.promise);await previous;unlock=next.resolve;
+   }
+   return p.query(sql,args);
+  }};
+  try{return await work(client);}finally{unlock?.();}
+ };
+ const service=createEntitlements({pool,transaction,now:()=>clock,limiter:{take:()=>0},response:reply,HttpError,catalog:{books:[{id:'cet6'}]}});
  return {pool,codes,ents,service,advance:ms=>{clock+=ms;},now:()=>clock};
 }
 const body=value=>Buffer.from(JSON.stringify(value));
@@ -91,6 +102,18 @@ test('two accounts racing for the last use of a code: exactly one wins; one acco
  const [multi]=await generateCodes(x.pool,{bookId:'cet6',maxUses:5,now:x.now()});
  const same=await Promise.allSettled([x.service.redeem({id:'u3'},body({code:multi})),x.service.redeem({id:'u3'},body({code:multi}))]);
  assert.equal(same.filter(r=>r.status==='fulfilled').length,1);assert.equal(x.ents.filter(e=>e.user_id==='u3').length,1);
+ assert.equal(x.codes.get(hashCode(multi)).used,1,'repeated requests consume only one use');
+});
+
+test('different time codes racing for one account add both durations, including the first grant',async()=>{
+ for(const existingDays of [0,10]){
+  const x=store();
+  if(existingDays)x.ents.push({id:'existing',user_id:'u1',book_id:'cet6',source:'admin',expires_at:x.now()+existingDays*DAY});
+  const codes=await generateCodes(x.pool,{bookId:'cet6',count:2,days:30,now:x.now()});
+  const results=await Promise.all(codes.map(code=>x.service.redeem({id:'u1'},body({code}))));
+  assert.deepEqual(results.map(r=>r.body.expiresAt).sort((a,b)=>a-b),[x.now()+(existingDays+30)*DAY,x.now()+(existingDays+60)*DAY]);
+  assert.deepEqual([...x.codes.values()].map(code=>code.used),[1,1]);
+ }
 });
 
 test('entitlement routes need sign-in and the right method',async()=>{
@@ -148,7 +171,7 @@ test('the metrics job picks the finished China-time days',()=>{
 const TOKEN='A'.repeat(43),digest=createHash('sha256').update(TOKEN).digest('hex');
 async function nativeHarness(role='admin'){
  const config=nativeConfig({APP_ORIGIN:'https://example.test'}),password=await hashPassword('correct horse battery');
- const client={async query(){return {rows:[],rowCount:0};},release(){}};
+ const client={async query(sql){if(sql==='SELECT password_hash FROM wordtrail_users WHERE id=$1 FOR UPDATE')return {rows:[{password_hash:password}]};return {rows:[],rowCount:0};},release(){}};
  const pool={connect:async()=>client,async query(sql,args=[]){
   if(sql.startsWith('SELECT u.id,u.email'))return {rows:args[0]===digest?[{id:'u1',email:'a@example.test',email_verified_at:null,role,last_seen_at:Date.now()}]:[]};
   if(sql.startsWith('SELECT book_id,source'))return {rows:[{book_id:'cet6',source:'code',granted_at:1,expires_at:null}]};

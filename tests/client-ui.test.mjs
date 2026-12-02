@@ -13,7 +13,7 @@ const c=catalog(),lesson=lessonsFor(c.books[0])[0],shards=catalogFiles(c),serveC
 
 // Exercise the real client routing and playback callbacks without replacing the
 // production navigation, audio, persistence, or learning modules.
-async function client(t,{config,request,location}={}){
+async function client(t,{config,request,location,storage:providedStorage}={}){
  let source=fs.readFileSync(new URL('../client/app.mjs',import.meta.url),'utf8');
  const bindings={};
  for(const match of source.matchAll(/^import\s+\{([^}]+)\}\s+from\s+['"]([^'"]+)['"];?\r?$/gm)){
@@ -22,7 +22,7 @@ async function client(t,{config,request,location}={}){
  }
  source=source.replace(/^import\s+\{([^}]+)\}\s+from\s+['"]([^'"]+)['"];?\r?\n?/gm,'');
  const values=new Map(),listeners=new Map(),documentListeners=new Map(),timers=new Map(),frames=[],events=[],focuses=[],utterances=[],requests=[],catalogRequests=[],registrations=[],connection={online:false};
- const storage={getItem:key=>values.get(key)??null,setItem:(key,value)=>values.set(key,String(value)),removeItem:key=>values.delete(key)};
+ const storage=providedStorage||{getItem:key=>values.get(key)??null,setItem:(key,value)=>values.set(key,String(value)),removeItem:key=>values.delete(key)};
  let app,timerId=0,position=1,cancelled=0;
  const entries=[null,null];
  const add=(map,type,fn)=>{if(!map.has(type))map.set(type,new Set());map.get(type).add(fn);};
@@ -65,7 +65,7 @@ async function client(t,{config,request,location}={}){
  }
  function start(){app.createRun({lessonId:lesson.id,unitIndex:lesson.unitIndex});assert.equal(app.s.view,'intro');button(app.intro(),'开始练习').props.onClick();assert.equal(app.s.view,'exercise');flushFrames();}
  function answer(){const q=app.s.run.queue[app.s.run.index];app.s.answer=q.answer;app.s.played=true;app.submit();app.advance();}
- return {app,start,answer,history,entries,flushHistory,flushFrames,focuses,utterances,connection,requests,catalogRequests,registrations,button,get cancelled(){return cancelled;},
+ return {app,storage,start,answer,history,entries,flushHistory,flushFrames,focuses,utterances,connection,requests,catalogRequests,registrations,button,get cancelled(){return cancelled;},
   hide(){document.hidden=true;emit(documentListeners,'visibilitychange');}};
 }
 
@@ -101,6 +101,39 @@ test('question advancement cancels old audio before accepting listening for the 
  const x=await client(t);x.start();x.app.say('example',.85,true);
  const ended=x.utterances.at(-1).onend;x.answer();ended();
  assert.equal(x.app.s.run.index,1);assert.equal(x.app.s.played,false);assert.equal(x.app.s.run.played,undefined);
+});
+
+test('near spelling survives a real exit, resume and page restart and still requires an independent retry',async t=>{
+ const first=await client(t);first.start();
+ while(first.app.s.run.queue[first.app.s.run.index].id!=='course|spelling|0')first.answer();
+ const runId=first.app.s.run.id,index=first.app.s.run.index;
+ const type=(device,value)=>vnodes(device.app.exercise()).find(node=>node.type==='Field'&&node.props.id==='spelling-answer').props['onUpdate:modelValue'](value);
+ const check=device=>device.button(device.app.exercise(),'检查答案').props.onClick();
+ type(first,'coursz');check(first);
+ assert.equal(first.app.s.checked,false);assert.equal(first.app.s.nearMiss,'coursz');assert.equal(first.app.s.run.nearMiss,'coursz');
+ assert.equal(first.app.s.run.hinted,true);assert(!first.app.s.events.some(e=>e.id===runId+':a'+index));
+ type(first,'coursx');first.app.openPopup('exit');first.app.exitRun();first.app.resume();
+ assert.equal(first.app.s.nearMiss,'coursz');assert.equal(first.app.s.answer,'coursx');
+ const refreshed=await client(t,{storage:first.storage});refreshed.app.resume();
+ assert.equal(refreshed.app.s.run.id,runId);assert.equal(refreshed.app.s.run.index,index);assert.equal(refreshed.app.s.nearMiss,'coursz');
+ assert.equal(refreshed.app.s.answer,'coursx');assert.equal(refreshed.app.s.hinted,true);
+ assert(vnodes(refreshed.app.exercise()).some(node=>node.props?.class==='near-miss-note'));
+ type(refreshed,'course');check(refreshed);
+ const attempt=refreshed.app.s.events.find(e=>e.id===runId+':a'+index);
+ assert.equal(attempt.answer,'course');assert.equal(attempt.nearMiss,'coursz');assert.equal(attempt.correct,false);assert.equal(attempt.hinted,true);
+ refreshed.button(refreshed.app.exercise(),'继续').props.onClick();
+ assert.equal(refreshed.app.s.nearMiss,'');assert.equal(refreshed.app.s.run.nearMiss,undefined);assert.equal(refreshed.app.s.run.queue.at(-1).id,'course|spelling|0');
+ while(refreshed.app.s.run&&refreshed.app.s.run.index<refreshed.app.s.run.baseCount)refreshed.answer();
+ assert.equal(refreshed.app.s.run.queue[refreshed.app.s.run.index].id,'course|spelling|0');assert.equal(refreshed.app.s.hinted,false);
+ refreshed.answer();assert.equal(refreshed.app.s.run,null);assert.equal(refreshed.app.s.summary.stats.correct,9);assert.equal(refreshed.app.s.summary.stats.corrected,1);
+});
+
+test('a remote near miss at the same question refreshes its feedback even when other answer state matches',async t=>{
+ const x=await client(t);x.start();while(x.app.s.run.queue[x.app.s.run.index].id!=='course|spelling|0')x.answer();
+ const run=x.app.s.run;run.input='coursz';x.app.s.answer='coursz';x.app.persistLocal();
+ x.app.acceptRemoteDrafts([draftRecordForRun({...run,nearMiss:'coursz'},'active',Date.now()+100)]);
+ assert.equal(x.app.s.run.index,3);assert.equal(x.app.s.nearMiss,'coursz');assert.equal(x.app.s.checked,false);
+ assert(vnodes(x.app.exercise()).some(node=>node.props?.class==='near-miss-note'));
 });
 
 test('ending a lesson retains its answers and old exercise history cannot revive it',async t=>{

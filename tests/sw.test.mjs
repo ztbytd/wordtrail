@@ -13,14 +13,18 @@ class MemoryCache{
  async put(input,response){this.entries.set(cacheKey(input),response.clone());}
  async match(input){return this.entries.get(cacheKey(input))?.clone();}
  async delete(input){return this.entries.delete(cacheKey(input));}
+ async keys(){return [...this.entries.keys()].map(url=>new Request(url));}
 }
 function cacheStorage(){
  const stores=new Map();return {stores,async keys(){return [...stores.keys()];},async open(name){if(!stores.has(name))stores.set(name,new MemoryCache());return stores.get(name);},async delete(name){return stores.delete(name);}};
 }
-function assetResponse(request){
+function shellPage(version='release-one',base=''){
+ return '<!doctype html><div id="wordtrail-app"><div id="app"></div></div>'+['vendor.css','style.css'].map(path=>'<link rel="stylesheet" href="'+base+'/'+path+'?v='+version+'">').join('')+['vendor.js','app.js'].map(path=>'<script src="'+base+'/'+path+'?v='+version+'"></script>').join('');
+}
+function assetResponse(request,version='release-one',base=''){
  const path=new URL(request.url).pathname;
  const assets={
-  '/':['text/html','<!doctype html><div id="wordtrail-app"><div id="app"></div></div>'],
+  '/':['text/html',shellPage(version,base)],
   '/app.js':['text/javascript','window.practiceApp = true;'],
   '/style.css':['text/css','body { margin: 0; }'],
   '/vendor.js':['text/javascript','window.components = true;'],
@@ -30,12 +34,12 @@ function assetResponse(request){
  };
  const [type,body]=assets[path]||['text/plain','not found'];return new Response(body,{status:assets[path]?200:404,headers:{'content-type':type}});
 }
-function harness({version='release-one',storage=cacheStorage(),fetchImpl=assetResponse,source=swSource}={}){
+function harness({version='release-one',storage=cacheStorage(),fetchImpl=request=>assetResponse(request,version),source=swSource,clients=[{url:ORIGIN+'/'}]}={}){
  const listeners=new Map(),timers=new Map(),calls=[];
  const state={skipped:0,claimed:0,aborted:0};let timerId=0;
  const context=vm.createContext({URL,Request,Response,AbortController,encodeURIComponent,Promise,Error,
   caches:storage,
-  self:{location:{origin:ORIGIN},addEventListener(type,handler){listeners.set(type,handler);},async skipWaiting(){state.skipped++;},clients:{async claim(){state.claimed++;}}},
+  self:{location:{origin:ORIGIN},addEventListener(type,handler){listeners.set(type,handler);},async skipWaiting(){state.skipped++;},clients:{async claim(){state.claimed++;},async matchAll(){if(clients instanceof Error)throw clients;return clients;}}},
   fetch(request,options){calls.push({request,options});options?.signal?.addEventListener('abort',()=>state.aborted++);return fetchImpl(request,options);},
   setTimeout(callback,milliseconds){const id=++timerId;timers.set(id,{callback,milliseconds});return id;},clearTimeout(id){timers.delete(id);}
  });
@@ -54,9 +58,9 @@ function harness({version='release-one',storage=cacheStorage(),fetchImpl=assetRe
  };
 }
 
-test('only exact shell GET routes and the current asset version are intercepted',()=>{
+test('only exact shell GET routes and versioned shell assets are intercepted',()=>{
  const h=harness();
- for(const path of ['/api/state','/api/sync','/signin-with-chatgpt?return_to=/','/signout','/missing','/app.js','/style.css?v=old','/?return_to=/']){
+ for(const path of ['/api/state','/api/sync','/signin-with-chatgpt?return_to=/','/signout','/missing','/app.js','/style.css?v=old&extra=1','/?return_to=/']){
   const request=h.request(path);assert.equal(request.intercepted,false,path);
  }
  assert.equal(h.request('/app.js?v=release-one',{method:'POST'}).intercepted,false);
@@ -68,7 +72,7 @@ test('the native subpath shell remains offline-capable without touching quiz rou
  const source=nativeBody('/sw.js',swSource,{base:'/wordtrail',previous:'__ASSET_VERSION__',version:'native-release'}),storage=cacheStorage();
  await storage.open('quiz-shell-production');let online=true;
  const h=harness({source,storage,fetchImpl:request=>{
-  if(!online)throw new Error('offline');const url=new URL(request.url);url.pathname=url.pathname.slice('/wordtrail'.length);return assetResponse(new Request(url));
+  if(!online)throw new Error('offline');const url=new URL(request.url);url.pathname=url.pathname.slice('/wordtrail'.length);return assetResponse(new Request(url),'native-release','/wordtrail');
  }});
  assert(h.assets.every(path=>path.startsWith('/wordtrail/')));await h.lifecycle('install');await h.lifecycle('activate');
  assert(storage.stores.has('quiz-shell-production'));
@@ -116,11 +120,11 @@ test('a partial cache-write failure removes the new release and preserves the ol
  assert.match(await(await old.match('/')).text(),/wordtrail-app/);assert.equal(h.state.skipped,0);
 });
 
-test('only a complete ready cache may activate and remove old app caches',async()=>{
- const storage=cacheStorage();await storage.open('wordtrail-shell-old');await storage.open('other-app-cache');
- const h=harness({storage});await h.lifecycle('install');
- assert(storage.stores.has('wordtrail-shell-old'));await h.lifecycle('activate');
- assert(!storage.stores.has('wordtrail-shell-old'));assert(storage.stores.has('other-app-cache'));assert(storage.stores.has(h.cacheName));assert.equal(h.state.claimed,1);
+test('only a complete ready cache may activate; closed-app upgrades reclaim old snapshots',async()=>{
+ const storage=cacheStorage(),old=harness({storage,version:'old'});await old.lifecycle('install');await storage.open('other-app-cache');
+ const h=harness({storage,clients:[]});await h.lifecycle('install');
+ assert(storage.stores.has(old.cacheName));await h.lifecycle('activate');
+ assert(!storage.stores.has(old.cacheName));assert(storage.stores.has('other-app-cache'));assert(storage.stores.has(h.cacheName));assert.equal(h.state.claimed,1);
  const damaged=harness({storage,version:'damaged-release'});await damaged.lifecycle('install');
  await(await storage.open(damaged.cacheName)).delete('/style.css?v=damaged-release');
  await assert.rejects(damaged.lifecycle('activate'),/incomplete/);assert(storage.stores.has(h.cacheName));assert.equal(damaged.state.claimed,0);
@@ -161,10 +165,54 @@ test('the download deadline also covers a root response whose body never finishe
  assert.match(await(await request.response).text(),/wordtrail-app/);await request.finish();assert.equal(bodyStalled.state.aborted,1);
 });
 
-test('network success remains usable if background cache persistence fails',async()=>{
+test('committed shell assets remain immutable when network and cache writes change',async()=>{
  const storage=cacheStorage(),h=harness({storage});await h.lifecycle('install');
  const cache=await storage.open(h.cacheName);cache.put=async()=>{throw new Error('quota');};
- const request=h.request('/app.js?v=release-one');assert.match(await(await request.response).text(),/practiceApp/);await request.finish();
+ const changed=harness({storage,fetchImpl:()=>new Response('changed release code',{headers:{'content-type':'text/javascript'}})});
+ const request=changed.request('/app.js?v=release-one');assert.match(await(await request.response).text(),/practiceApp/);await request.finish();assert.equal(changed.calls.length,0);
+});
+
+test('a script 503 aborts the upgrade and the old worker keeps its matching HTML offline',async()=>{
+ for(const base of ['', '/wordtrail']){
+  const storage=cacheStorage();let online=true,release='release-one';
+  const source=version=>base?nativeBody('/sw.js',swSource,{base,previous:'__ASSET_VERSION__',version}):swSource;
+  const serve=request=>{
+   if(!online)throw new Error('offline');
+   const url=new URL(request.url),path=url.pathname.slice(base.length)||'/';
+   if(release==='release-two'&&path==='/app.js')return new Response('unavailable',{status:503,headers:{'content-type':'text/javascript'}});
+   url.pathname=path;return assetResponse(new Request(url),release,base);
+  };
+  const old=harness({storage,source:source('release-one'),fetchImpl:serve});await old.lifecycle('install');await old.lifecycle('activate');
+  release='release-two';
+  const navigation=old.request(base+'/');const html=await(await navigation.response).text();await navigation.finish();
+  assert.match(html,/v=release-one/);assert.doesNotMatch(html,/v=release-two/);
+  const next=harness({version:'release-two',storage,source:source('release-two'),fetchImpl:serve});
+  await assert.rejects(next.lifecycle('install'),/Invalid shell response/);assert.equal(next.state.skipped,0);assert(!storage.stores.has(next.cacheName));
+  online=false;
+  const page=old.request(base+'/');assert.equal(await(await page.response).text(),html);await page.finish();
+  for(const path of ['app.js','vendor.js','style.css','vendor.css']){
+   const asset=old.request(base+'/'+path+'?v=release-one');assert.equal((await asset.response).status,200);await asset.finish();
+  }
+ }
+});
+
+test('an activated worker preserves old page resources while a window is open or client inspection fails',async()=>{
+ for(const clients of [[{url:ORIGIN+'/'}],new Error('client lookup failed')]){
+  const storage=cacheStorage(),old=harness({storage,version:'release-one'});await old.lifecycle('install');
+  const next=harness({version:'release-two',storage,clients});await next.lifecycle('install');await next.lifecycle('activate');
+  assert(storage.stores.has(old.cacheName));
+  const offline=harness({version:'release-two',storage,fetchImpl:()=>{throw new Error('offline');}});
+  const oldAsset=offline.request('/app.js?v=release-one');assert.equal((await oldAsset.response).status,200);await oldAsset.finish();
+ }
+});
+
+test('closed-app cleanup retains snapshots and shards belonging to another base path',async()=>{
+ const storage=cacheStorage(),root=harness({storage});await root.lifecycle('install');
+ const base='/wordtrail',version='native-release',source=nativeBody('/sw.js',swSource,{base,previous:'__ASSET_VERSION__',version});
+ const native=harness({version,source,storage,clients:[],fetchImpl:request=>{const url=new URL(request.url);url.pathname=url.pathname.slice(base.length);return assetResponse(new Request(url),version,base);}});
+ const content=await storage.open('wordtrail-catalog'),rootShard='/catalog/book.0123456789abcdef.json';await content.put(rootShard,new Response('{"id":"book","words":{}}',{headers:{'content-type':'application/json'}}));
+ await native.lifecycle('install');await native.lifecycle('activate');
+ assert(storage.stores.has(root.cacheName));assert(await content.match(rootShard));
 });
 
 test('worker revalidates mutable assets and only gives the current hashed vendor long caching',async()=>{

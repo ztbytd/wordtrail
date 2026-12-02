@@ -16,7 +16,7 @@ export function deviceLabel(ua){
  return [os,browser].filter(Boolean).join(' · ')||'其他设备';
 }
 
-export function createAccounts({pool,config,now,limiter,mailer,transaction,expensive,hashPassword,verifyPassword,issueSession,response,sessionCookie,HttpError}){
+export function createAccounts({pool,config,now,limiter,mailer,transaction,expensive,hashPassword,verifyPassword,issueSession,retirePreviousSession,response,sessionCookie,HttpError}){
  const link=(kind,token)=>config.origin+config.basePath+'/#'+kind+'='+token;
  const fresh=()=>randomBytes(32).toString('base64url');
  function limit(key,count,windowMs){if(limiter.take(key,count,windowMs))throw new HttpError(429,'尝试次数较多，请稍后重试');}
@@ -43,11 +43,16 @@ export function createAccounts({pool,config,now,limiter,mailer,transaction,expen
   const user=(await pool.query('SELECT id,email FROM wordtrail_users WHERE email=$1',[address])).rows[0];
   if(user){
    const token=fresh(),time=now();
-   await pool.query('DELETE FROM password_resets WHERE user_id=$1 AND expires_at<=$2',[user.id,time]);
-   // A new link replaces any older one that has not been used.
-   await pool.query('UPDATE password_resets SET used_at=$1 WHERE user_id=$2 AND used_at IS NULL',[time,user.id]);
-   await pool.query('INSERT INTO password_resets (token_hash,user_id,created_at,expires_at) VALUES ($1,$2,$3,$4)',[hashOf(token),user.id,time,time+RESET_MS]);
-   deliver({to:user.email,...resetMail(link('reset',token))});
+   const created=await transaction(pool,async client=>{
+    // Match reset's account-before-link order, including the INSERT foreign key.
+    if(!(await client.query('SELECT id FROM wordtrail_users WHERE id=$1 FOR UPDATE',[user.id])).rows.length)return false;
+    await client.query('DELETE FROM password_resets WHERE user_id=$1 AND expires_at<=$2',[user.id,time]);
+    // A new link replaces any older one that has not been used.
+    await client.query('UPDATE password_resets SET used_at=$1 WHERE user_id=$2 AND used_at IS NULL',[time,user.id]);
+    await client.query('INSERT INTO password_resets (token_hash,user_id,created_at,expires_at) VALUES ($1,$2,$3,$4)',[hashOf(token),user.id,time,time+RESET_MS]);
+    return true;
+   });
+   if(created)deliver({to:user.email,...resetMail(link('reset',token))});
   }
   return response({ok:true});
  }
@@ -57,9 +62,12 @@ export function createAccounts({pool,config,now,limiter,mailer,transaction,expen
   if(!validToken(data.token))throw invalid();
   const next=password(data.password),digest=hashOf(data.token);
   // Check the link before spending a password hash on it.
-  if(!(await pool.query('SELECT user_id FROM password_resets WHERE token_hash=$1 AND used_at IS NULL AND expires_at>$2',[digest,now()])).rows.length)throw invalid();
+  const candidate=(await pool.query('SELECT user_id FROM password_resets WHERE token_hash=$1 AND used_at IS NULL AND expires_at>$2',[digest,now()])).rows[0];
+  if(!candidate)throw invalid();
   const passwordHash=await expensive(()=>hashPassword(next)),time=now();
   const result=await transaction(pool,async client=>{
+   // Every credential writer locks the account before reset/session rows.
+   if(!(await client.query('SELECT id FROM wordtrail_users WHERE id=$1 FOR UPDATE',[candidate.user_id])).rows.length)return null;
    // Marking the link used and reading its account is one statement, so a link works once.
    const row=(await client.query('UPDATE password_resets SET used_at=$1 WHERE token_hash=$2 AND used_at IS NULL AND expires_at>$1 RETURNING user_id',[time,digest])).rows[0];
    if(!row)return null;
@@ -69,6 +77,7 @@ export function createAccounts({pool,config,now,limiter,mailer,transaction,expen
    return {user,token:await issueSession(client,user.id,headers)};
   });
   if(!result)throw invalid();
+  await retirePreviousSession?.(headers,result.user.id);
   return response({signedIn:true,userId:result.user.id,email:result.user.email},200,{'set-cookie':sessionCookie(result.token,config.basePath)});
  }
 
@@ -103,7 +112,10 @@ export function createAccounts({pool,config,now,limiter,mailer,transaction,expen
    const passwordHash=await expensive(()=>hashPassword(next));
    // This device stays signed in; every other one must sign in again.
    const signedOut=await transaction(pool,async client=>{
-    await client.query('UPDATE wordtrail_users SET password_hash=$1 WHERE id=$2',[passwordHash,user.id]);
+    // PostgreSQL locks the account and rechecks this condition after any
+    // concurrent writer commits. Stale verification cannot overwrite a reset.
+    const updated=await client.query('UPDATE wordtrail_users SET password_hash=$1 WHERE id=$2 AND password_hash=$3 RETURNING id',[passwordHash,user.id,saved.password_hash]);
+    if(!updated.rows.length)throw new HttpError(400,'当前密码不正确');
     return (await client.query('DELETE FROM wordtrail_sessions WHERE user_id=$1 AND token_hash<>$2',[user.id,user.tokenHash])).rowCount;
    });
    return response({ok:true,signedOut});

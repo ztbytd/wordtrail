@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {catalog} from '../scripts/validate-content.mjs';
 import {makeQueue,lessonsFor,questionById} from '../shared/core.mjs';
 import {sanitizeDraftRecord,draftRecordForRun,draftRecordKey,mergeDraftRecords,draftsFromRecords} from '../shared/drafts.mjs';
+import {aliasDraftFixture} from './draft-alias-fixture.mjs';
 
 const c=catalog(),NOW=Date.now(),START=NOW-120000,lessonId=lessonsFor(c.books[0])[0].id;
 function run(overrides={}){
@@ -67,4 +68,38 @@ test('draft extraction filters closed and completed-event runs without mutating 
  assert.equal(record.run.index,2);assert.notEqual(record.run.queue[0].options[0],'changed');
  assert.deepEqual(draftsFromRecords([record],[{type:'run_complete',runId:record.runId}]),{});
  assert.deepEqual(draftsFromRecords([draftRecordForRun(run(),'stopped',START+1000)],[]),{});
+});
+
+test('near-miss snapshots keep the first spelling through sanitization, merging and extraction',()=>{
+ const queue=run().queue,index=queue.findIndex(q=>q.skill==='spelling');
+ const plain=active({queue,index,input:'coursz'}),near=active({queue,index,input:'course',nearMiss:'coursz'});
+ assert.equal(near.run.nearMiss,'coursz');assert.notEqual(draftRecordKey(plain),draftRecordKey(near));
+ assert.deepEqual(mergeDraftRecords([plain,near]),mergeDraftRecords([near,plain]));
+ const extracted=draftsFromRecords([near]);assert.equal(extracted.cet4.nearMiss,'coursz');
+ for(const value of [123,'x'.repeat(151)])assert.throws(()=>active({queue,index,nearMiss:value}));
+ assert.throws(()=>active({queue,index:0,nearMiss:'coursz'}));
+});
+
+test('aliases normalize while preserving original positions, merged senses and correction provenance',()=>{
+ const {content,run:old,at}=aliasDraftFixture(),raw=draftRecordForRun(old,'active',at+1000);
+ const clean=sanitizeDraftRecord(raw,content);
+ assert.deepEqual(clean.run.queue.map(q=>q.id),['course|spelling|0','attend|meaning|0','course|spelling|0','course|spelling|0','course|spelling|0']);
+ assert.deepEqual(clean.run.sourceQueue,old.queue);assert.equal(clean.run.index,3);assert.equal(clean.run.baseCount,3);
+ assert.deepEqual(sanitizeDraftRecord(clean,content),clean);
+ const extracted=draftsFromRecords([clean]).cet4;extracted.sourceQueue[0]='changed';assert.equal(clean.run.sourceQueue[0],old.queue[0]);
+ assert.equal(Object.hasOwn(active().run,'sourceQueue'),false);
+});
+
+test('aliases retain strict qid syntax, source correspondence, original uniqueness and word boundaries',()=>{
+ const {content,run:old,at}=aliasDraftFixture(),raw=draftRecordForRun(old,'active',at+1000);
+ for(const qid of ['oldcourse|spelling|2|extra','oldcourse|spelling|02','oldcourse|spelling|-1','oldcourse|spelling|1000','fakecourse|spelling|0','course|spelling|2','oldforeign|spelling|0']){
+  assert.throws(()=>sanitizeDraftRecord({...raw,run:{...raw.run,queue:[qid],index:0,baseCount:1}},content),qid);
+ }
+ assert.throws(()=>sanitizeDraftRecord({...raw,run:{...raw.run,queue:['oldcourse|spelling|2','oldcourse|spelling|2'],index:0,baseCount:2}},content));
+ assert.throws(()=>sanitizeDraftRecord({...raw,run:{...raw.run,queue:['oldcourse|spelling|2','attend|meaning|0'],index:0,baseCount:1}},content));
+ const clean=sanitizeDraftRecord(raw,content);
+ for(const sourceQueue of [[],['oldcourse|spelling|2'],[...old.queue.slice(0,-1),'oldcourse|spelling|0|extra'],['attend|meaning|0',...old.queue.slice(1)]])assert.throws(()=>sanitizeDraftRecord({...clean,run:{...clean.run,sourceQueue}},content));
+ const challenge={...raw,run:{...raw.run,kind:'challenge',unitIndex:1,lessonId:null}};
+ assert.doesNotThrow(()=>sanitizeDraftRecord(challenge,content));
+ assert.throws(()=>sanitizeDraftRecord({...challenge,run:{...challenge.run,queue:['oldforeign|spelling|0'],index:0,baseCount:1}},content));
 });

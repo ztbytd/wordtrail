@@ -71,7 +71,7 @@ function go(view,options={}){if(['exercise','intro'].includes(s.view)&&s.run)per
 function openPopup(kind){navigation.openPopup(kind,routeContext());}
 function closePopup(){navigation.closePopup();}
 function scheduleSync(){clearTimeout(syncTimer);syncTimer=setTimeout(()=>void sync(),650);}
-function runFingerprint(run){return JSON.stringify([run.id,run.index,run.preview||false,run.input||'',!!run.hinted,!!run.played,run.queue.map(q=>q.id)]);}
+function runFingerprint(run){return JSON.stringify([run.id,run.index,run.preview||false,run.input||'',!!run.hinted,!!run.played,run.nearMiss||'',run.queue.map(q=>q.id),run.sourceQueue||[]]);}
 function normalizeClosedRecords(){s.draftRecords=s.draftRecords.map(record=>{
  const complete=s.events.find(e=>e.type==='run_complete'&&e.runId===record.runId);
  return complete&&record.status==='active'?draftRecordForRun(record.run,'completed',Math.max(record.changedAt,complete.at)):record;
@@ -434,7 +434,7 @@ function createRun({kind='lesson',lessonId,unitIndex=0,wordIds}={}){
  const id='r_'+uid();const queue=makeQueue(C,{kind,bookId:book.value.id,lessonId,unitIndex,wordIds,dueSkills:state.value.due,seed:id});if(!queue.length){flash('先完成一小课，再来复习。');return;}
  s.run={id,kind,lessonId,unitIndex,bookId:book.value.id,queue,baseCount:queue.length,practiceVersion:2,index:0,startedAt:Math.max(Date.now(),(s.draftRecords.find(record=>record.bookId===book.value.id)?.startedAt||0)+1),preview:kind==='lesson'&&lessons.value.find(l=>l.id===lessonId)?.kind==='new'};s.summary=null;resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');
 }
-function resetQuestion(){speech.stop();s.answer=s.run?.input||'';s.checked=false;s.nearMiss='';s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answer;s.checked=true;s.hinted=existing.hinted;s.played=existing.played;}}
+function resetQuestion(){speech.stop();s.answer=s.run?.input||'';s.checked=false;s.nearMiss=s.run?.nearMiss||'';s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answer;s.checked=true;s.nearMiss=existing.nearMiss||'';s.hinted=existing.hinted;s.played=existing.played;}}
 function startLesson(l){if(unitLocked(l.bookId,l.unitIndex)){flash('这本词书的后续单元需要兑换码解锁。');go('courses');return;}if(!canStart(l)){flash('先完成前面的课程，也可以在单元页挑战进入。');go('courses');return;}createRun({lessonId:l.id,unitIndex:l.unitIndex});}
 function resume(){s.run=s.drafts[book.value.id]||s.run;if(!s.run)return;s.run=preparePractice(C,s.run,s.events);resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');}
 function startPlacement(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,newWords:s.goalChoice,goal:goalForNewWords(s.goalChoice)});createRun({kind:'placement'});});}
@@ -449,7 +449,7 @@ function startFocus(ids){if(ids.length)createRun({kind:'review',wordIds:ids});}
 function say(text,rate=.85,questionAudio=false){speech.speak(text,{rate,questionAudio,context:{runId:s.run?.id,index:s.run?.index}});}
 function submit(skip=false){const q=currentQ.value;if(!q||s.checked)return;if(q.skill==='listening'&&!s.played&&!skip){flash('先播放音频，或暂时跳过听辨。');return;}if(!s.answer&&!skip)return;
  // T17: one letter off earns one more try; the attempt still counts as wrong (and as hinted for older versions).
- if(!skip&&q.skill==='spelling'&&!s.nearMiss&&isNearMiss(q,s.answer)){s.nearMiss=s.answer;return;}
+ if(!skip&&q.skill==='spelling'&&!s.nearMiss&&isNearMiss(q,s.answer)){s.nearMiss=s.answer;s.run.nearMiss=s.answer;s.run.input=s.answer;s.hinted=true;s.run.hinted=true;persistLocal();return;}
  const near=!skip&&q.skill==='spelling'?s.nearMiss:'';
  addEvent({type:'attempt',id:s.run.id+':a'+s.run.index,runId:s.run.id,index:s.run.index,qid:q.id,answer:s.answer,hinted:s.hinted||!!near,...near&&{nearMiss:near},played:s.played,skipped:skip,durationMs:Date.now()-s.questionStart});s.checked=true;persistLocal();requestAnimationFrame(()=>document.querySelector('.practice-submit')?.focus({preventScroll:true}));}
 function advance(){
@@ -493,7 +493,7 @@ function popup(){
  ]);
  else if(mode==='word'&&s.wordId)body=wordSheet(s.wordId);
  else if(mode==='feedback')body=h('div',{class:'feedback-form'},[h('label',{for:'feedback-text',class:'sr-only'},'反馈内容'),h(Field,{id:'feedback-text',modelValue:s.feedbackText,'onUpdate:modelValue':v=>s.feedbackText=v,type:'textarea',rows:4,maxlength:1000,placeholder:'描述题目问题',class:'feedback-input','aria-label':'反馈内容'}),primary('提交反馈',()=>void sendFeedback(),!s.feedbackText.trim()),h('p',{role:'status'},s.feedbackMessage)]);
- else body=h('div',{class:'about-copy'},[h('p','当前提供四级、六级课程，各 40 词；后续继续扩充。'),h('p','学习进度自动保存。登录后可在其他设备继续学习。'),h('p','听力朗读使用设备英语语音。')]);
+ else body=h('div',{class:'about-copy'},[h('p','当前提供'+C.books.map(book=>book.name+' '+new Set(book.units.flatMap(unit=>unit.words)).size+' 词').join('、')+'；后续继续扩充。'),h('p','学习进度自动保存。登录后可在其他设备继续学习。'),h('p','听力朗读使用设备英语语音。')]);
  return h(Popup,{show:!!s.popup,'onUpdate:show':v=>{if(!v)closePopup();},position:'bottom',round:true,duration:.18,role:'dialog',tabindex:0,'aria-modal':true,class:'app-popup',
  onOpened:()=>{if(s.popup)document.querySelector('.app-popup .w2-sheet-head button')?.focus({preventScroll:true});},
  onClosed:()=>{if(s.popup)return;const previous=popupReturnFocus;popupReturnFocus=null;if(previous?.view===s.view&&previous.runId===s.run?.id&&previous.index===s.run?.index&&previous.element?.isConnected&&previous.element.getClientRects().length)previous.element.focus({preventScroll:true});else if(s.view==='exercise')focusQuestion();},

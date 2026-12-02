@@ -102,11 +102,19 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
   return {id:row.id,email:row.email,emailVerified:row.email_verified_at!=null,role:row.role||'user',tokenHash:digest};
  }
  async function issueSession(client,userId,headers){
-  const old=readToken(headers);if(old)await client.query('DELETE FROM wordtrail_sessions WHERE token_hash=$1',[tokenHash(old)]);
+  // Callers hold this account's row lock. Keep all session writes under it
+  // scoped to the same account, including rotation and expired-session cleanup.
+  const old=readToken(headers);if(old)await client.query('DELETE FROM wordtrail_sessions WHERE token_hash=$1 AND user_id=$2',[tokenHash(old),userId]);
   const token=randomBytes(32).toString('base64url'),time=now(),userAgent=String(headers.get('user-agent')||'').slice(0,300);
-  await client.query('DELETE FROM wordtrail_sessions WHERE expires_at<=$1',[time]);
+  await client.query('DELETE FROM wordtrail_sessions WHERE expires_at<=$1 AND user_id=$2',[time,userId]);
   await client.query('INSERT INTO wordtrail_sessions (token_hash,user_id,created_at,expires_at,user_agent,last_seen_at) VALUES ($1,$2,$3,$4,$5,$3)',[tokenHash(token),userId,time,time+SESSION_SECONDS*1000,userAgent]);
   return token;
+ }
+ async function retirePreviousSession(headers,userId){
+  // Switching accounts still revokes the supplied old token, after releasing
+  // the new account lock. Failure cannot undo an already committed sign-in.
+  const old=readToken(headers);
+  if(old)try{await pool.query('DELETE FROM wordtrail_sessions WHERE token_hash=$1 AND user_id<>$2',[tokenHash(old),userId]);}catch{}
  }
  // T21: logs identify a user only by this truncated digest, never the raw account id.
  const userIdHash=id=>createHash('sha256').update('uid:'+id).digest('hex').slice(0,16);
@@ -120,7 +128,7 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
   }
   return response({ok:true});
  }
- const accounts=createAccounts({pool,config,now,limiter,mailer,transaction,expensive,hashPassword,verifyPassword,issueSession,response,sessionCookie,HttpError});
+ const accounts=createAccounts({pool,config,now,limiter,mailer,transaction,expensive,hashPassword,verifyPassword,issueSession,retirePreviousSession,response,sessionCookie,HttpError});
  const entitlements=createEntitlements({pool,transaction,now,limiter,response,HttpError,catalog}),metricsApi=createMetricsApi({pool,response,now});
  // T24: a native client asks for the session token in the reply body instead of a cookie.
  async function withBearerToken(result){
@@ -170,15 +178,16 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
       return response({signedIn:false,userId:null},200,{'set-cookie':sessionCookie('',base,true)});
      }
      const authRetry=limiter.take('auth:'+address,40,15*60000);if(authRetry)return response({error:'尝试次数较多，请稍后重试'},429,{'retry-after':String(authRetry)});
-     if(path==='/api/auth/forgot')return accounts.forgot(body);
-     if(path==='/api/auth/reset')return accounts.reset(body,headers);
-     if(path==='/api/auth/verify')return accounts.verify(body);
+     if(path==='/api/auth/forgot')return await accounts.forgot(body);
+     if(path==='/api/auth/reset')return await accounts.reset(body,headers);
+     if(path==='/api/auth/verify')return await accounts.verify(body);
      const {email,password}=credentials(body),emailRetry=limiter.take('email:'+tokenHash(email),10,15*60000);
      if(emailRetry)return response({error:'尝试次数较多，请稍后重试'},429,{'retry-after':String(emailRetry)});
      if(path==='/api/auth/register'){
       const passwordHash=await expensive(()=>hashPassword(password)),userId=randomUUID();let token;
       try{token=await transaction(pool,async client=>{await client.query('INSERT INTO wordtrail_users (id,email,password_hash,created_at) VALUES ($1,$2,$3,$4)',[userId,email,passwordHash,now()]);return issueSession(client,userId,headers);});}
       catch(error){if(error.code==='23505')return response({error:'此邮箱已注册，请登录'},409);throw error;}
+      await retirePreviousSession(headers,userId);
       // Verification never blocks sign-up or learning.
       await accounts.sendVerification({id:userId,email}).catch(()=>{});
       return response({signedIn:true,userId,email},201,{'set-cookie':sessionCookie(token,base)});
@@ -186,7 +195,15 @@ export function createNativeApp({pool,catalog,assets={},config=nativeConfig(),no
      const user=(await pool.query('SELECT id,email,password_hash FROM wordtrail_users WHERE email=$1',[email])).rows[0];
      const valid=await expensive(()=>verifyPassword(password,user?.password_hash));
      if(!user||!valid)return response({error:'邮箱或密码不正确'},401);
-     const token=await transaction(pool,client=>issueSession(client,user.id,headers));
+     // Scrypt runs without a lock. Recheck the verified hash while holding the
+     // account lock shared with password changes/resets, through session issue.
+     const token=await transaction(pool,async client=>{
+      const current=(await client.query('SELECT password_hash FROM wordtrail_users WHERE id=$1 FOR UPDATE',[user.id])).rows[0];
+      if(current?.password_hash!==user.password_hash)return null;
+      return issueSession(client,user.id,headers);
+     });
+     if(!token)return response({error:'邮箱或密码不正确'},401);
+     await retirePreviousSession(headers,user.id);
      return response({signedIn:true,userId:user.id,email:user.email},200,{'set-cookie':sessionCookie(token,base)});
     }
     const user=await account(headers);

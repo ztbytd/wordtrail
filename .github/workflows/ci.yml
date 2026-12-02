@@ -29,6 +29,6 @@ jobs:
         env:
           WORDTRAIL_TEST_DATABASE_URL: postgres://wordtrail_test:local-ci-only-password@127.0.0.1:5432/wordtrail_test
       - run: npm run build
-      - run: node --test tests/native-postgres.integration.mjs tests/t22-t24.postgres.integration.mjs
+      - run: node --test tests/native-postgres.integration.mjs tests/t22-t24.postgres.integration.mjs tests/auth-entitlements-races.postgres.integration.mjs
         env:
           WORDTRAIL_TEST_DATABASE_URL: postgres://wordtrail_test:local-ci-only-password@127.0.0.1:5432/wordtrail_test
