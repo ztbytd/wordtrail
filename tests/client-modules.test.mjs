@@ -63,7 +63,8 @@ test('page modules receive every app-level name they mention',()=>{
   for(const m of source.matchAll(/^import\s+\{([^}]+)\}/gm))for(const n of m[1].split(','))have.add(n.trim().split(/\s+as\s+/).pop());
   for(const n of source.match(/^const \{([^}]+)\}=ctx;/m)?.[1].split(',')||[])have.add(n.trim());
   for(const m of source.matchAll(/^(?:async\s+)?function\s+([\w$]+)/gm))have.add(m[1]);
-  for(const m of source.matchAll(/^const\s+([\w$]+)\s*=/gm))have.add(m[1]);
+  // Local helpers may declare several bindings on one line at any depth.
+  for(const m of source.matchAll(/\b(?:const|let|var)\s+([^;\n]+)/g))for(const d of code(m[1]).matchAll(/(?:^|,)\s*([\w$]+)\s*=(?![>=])/g))have.add(d[1]);
   for(const n of source.match(/^return \{([^}]+)\};/m)?.[1].split(',')||[])have.add(n.trim());
   const missing=[...new Set(code(source).match(/[A-Za-z_$][\w$]*/g))].filter(n=>appLevel.has(n)&&!have.has(n));
   assert.deepEqual(missing,[],file+' uses names it does not receive');

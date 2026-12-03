@@ -1,7 +1,7 @@
 // Today's plan (T15): new words left for today, words due for review, an
 // estimated time, the day the current book would be finished at the chosen
 // pace, and the days left until the exam. Pure; everything comes from state.
-import {dayKey,isDay} from './core.mjs';
+import {dayKey,isDay,isValidNewWordGoal,DEFAULT_NEW_WORD_GOAL} from './core.mjs';
 
 const DAY=86400000;
 // A new-word lesson takes about 4 minutes for 5 words; a review of 5 words with
@@ -15,7 +15,7 @@ export function addDays(day,n){return new Date(Date.parse(day+'T00:00:00Z')+n*DA
 export function dailyPlan(book,state,now=Date.now()){
  const today=dayKey(now),words=[...new Set(book.units.flatMap(u=>u.words))];
  const left=words.filter(id=>!state.learned.has(id)).length;
- const perDay=state.newWords,newWords=Math.min(Math.max(0,perDay-(state.newToday||0)),left);
+ const perDay=isValidNewWordGoal(state.newWords)?state.newWords:DEFAULT_NEW_WORD_GOAL,newWords=Math.min(Math.max(0,perDay-(state.newToday||0)),left);
  const review=state.dueWords.length;
  const minutes=Math.ceil(newWords*MINUTES_PER_NEW_WORD+review*MINUTES_PER_REVIEW_WORD);
  // Words still to learn after today's share, at the daily pace from tomorrow.

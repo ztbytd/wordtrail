@@ -9,7 +9,7 @@ function review(){
  return [dashboardHeader('复习'),
   h('div',{class:'review-scope',role:'group','aria-label':'复习范围'},[['all','全部词书'],['current','当前词书']].map(([key,label])=>button(label,()=>s.reviewScope=key,{class:['review-scope-button app-button',s.reviewScope===key?'is-selected':''],'aria-pressed':s.reviewScope===key}))),
   h('section',{class:'review-focus-card'},[
-   h('div',{class:'review-focus-heading'},[h('div',[h('span',{class:'dashboard-eyebrow'},'待复习单词'),h('p',{class:'review-total'},[h('strong',String(due.length)),h('span',' 个')])]),h('span',{class:'review-focus-symbol'},icon('review',34))]),
+   h('div',{class:'review-focus-heading'},[h('div',[h('span',{class:'dashboard-eyebrow'},'待复习单词'),h('p',{class:'review-total'},[h('strong',String(due.length)),h('span',' 个')])]),h('span',{class:'review-focus-symbol','aria-hidden':'true'},icon('review',22))]),
    h('div',{class:'review-counts'},[h('span',['已练习 ',h('strong',String(learned.length)),' 词']),h('span',['待巩固 ',h('strong',String(weak.size)),' 词']),h('span',['收藏 ',h('strong',String(marked.length)),' 词'])]),
    primary(draft?(draft.kind==='review'?'继续复习':'继续上次练习'):due.length?'开始复习':learned.length?'巩固已学单词':'去学第一课',()=>draft?resume():learned.length?startReview():go('home')),
    draft&&draft.kind!=='review'?h('p',{class:'review-pending-note'},'完成上次练习后，再开始复习。'):null
@@ -24,7 +24,7 @@ function review(){
    button(h('span',{class:'review-word-copy'},[h('span',{class:'review-word-title'},[h('strong',C.words[id].word),weak.has(id)?h('span',{class:'weak-word-label'},'待巩固'):null]),h('span',{class:'review-word-meaning'},C.words[id].meaning)]),()=>{s.wordId=id;openPopup('word');},{class:'review-word-detail app-button','aria-label':'查看'+C.words[id].word}),
    bookmarkButton(id,19),
    button(icon('audio',19),()=>say(C.words[id].word),{class:'word-audio-button app-button','aria-label':'朗读'+C.words[id].word})
-  ]))):h('div',{class:'review-empty'},[h('span',{class:'review-empty-symbol'},icon(learned.length?'search':'book',30)),h('p',learned.length?'没有符合条件的单词':'完成一课后，在这里温习。'),learned.length?textButton('查看全部',()=>{s.reviewQuery='';s.reviewFilter='all';}):null]),
+  ]))):h('div',{class:'review-empty'},[h('span',{class:'review-empty-symbol','aria-hidden':'true'},icon(learned.length?'search':'book',22)),h('p',learned.length?'没有符合条件的单词':'完成一课后，在这里温习。'),learned.length?textButton('查看全部',()=>{s.reviewQuery='';s.reviewFilter='all';}):null]),
   s.audioError?h('p',{class:'inline-warning'},s.audioError):null
  ];
 }

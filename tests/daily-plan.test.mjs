@@ -21,8 +21,9 @@ test('old 5 / 10 / 15 minute goals become 10 / 20 / 30 new words a day',()=>{
  assert.deepEqual(NEW_WORD_GOALS.map(goalForNewWords),[5,10,15,15]);
 });
 
-test('settings keep only listed word counts and real calendar days',()=>{
- assert.equal(settings({newWords:30}).newWords,30);assert.equal('newWords' in settings({newWords:25}),false);
+test('settings keep custom integer word counts and real calendar days',()=>{
+ assert.equal(settings({newWords:30}).newWords,30);assert.equal(settings({newWords:25}).newWords,25);
+ for(const newWords of [0,-1,1.5,201,NaN,Infinity,'25'])assert.equal('newWords' in settings({newWords}),false);
  assert.equal(settings({examDate:'2026-06-13'}).examDate,'2026-06-13');assert.equal(settings({examDate:''}).examDate,'');
  for(const bad of ['2026-02-30','2026-6-13','tomorrow',20260613,null])assert.equal('examDate' in settings({examDate:bad}),false);
  assert.ok(isDay('2028-02-29'));assert.ok(!isDay('2027-02-29'));

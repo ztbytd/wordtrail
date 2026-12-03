@@ -43,7 +43,7 @@ async function client(t,{config,request,location,storage:providedStorage,catalog
    return null;
   },querySelectorAll:()=>[],getElementById:()=>null};
  const ui={reactive:value=>value,computed:get=>({get value(){return get();}}),h:(type,props,children)=>({type,props,children}),onMounted:()=>{},nextTick:fn=>Promise.resolve().then(fn),createApp:()=>({mount(){}})};
- for(const name of ['Button','Popup','Search','Progress','Tabbar','TabbarItem','ConfigProvider','Icon','Field'])ui[name]=name;
+ for(const name of ['Button','Popup','Search','Progress','Tabbar','TabbarItem','ConfigProvider','Icon','Field','Calendar','Stepper'])ui[name]=name;
  const window={location,WORDTRAIL_CATALOG_INDEX:catalogData.index,WORDTRAIL_CONFIG:config,WTUi:ui,history,speechSynthesis:synth,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},
   addEventListener:(type,fn)=>add(listeners,type,fn),removeEventListener:(type,fn)=>listeners.get(type)?.delete(fn),scrollTo(){}};
  const catalogResponse=catalogResponder(catalogData.files);

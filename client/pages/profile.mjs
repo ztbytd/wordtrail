@@ -1,8 +1,39 @@
 // Profile page. Moved verbatim from app.mjs; dependencies arrive through ctx.
 import {formatMinutes,learningActivity} from '../../shared/activity.mjs';
-import {NEW_WORD_GOALS,REVIEW_LIMITS,goalForNewWords,dayKey,isDay} from '../../shared/core.mjs';
+import {NEW_WORD_GOALS,REVIEW_LIMITS,NEW_WORD_GOAL_MIN,NEW_WORD_GOAL_MAX,REVIEW_LIMIT_MIN,REVIEW_LIMIT_MAX,isValidNewWordGoal,isValidReviewLimit,goalForNewWords,dayKey,isDay} from '../../shared/core.mjs';
+export function calendarDateValue(date){
+ if(!date||typeof date.getFullYear!=='function'||Number.isNaN(date.getTime()))return '';
+ const value=[date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+ return isDay(value)?value:'';
+}
+function localDate(value){if(!isDay(value))return null;const [year,month,day]=value.split('-').map(Number);return new Date(year,month-1,day);}
 export function createProfilePage(ctx){
-const {C,book,button,h,icon,localAuth,logout,openAuth,openDevices,openMetrics,openPasswordForm,openPopup,openRedeem,resendVerification,s,sectionTitle,setPreferences,state,textButton,weekStrip}=ctx;
+const {C,Calendar,Stepper,book,button,closePopup,h,icon,localAuth,logout,openAuth,openDevices,openMetrics,openPasswordForm,openPopup,openRedeem,primary,resendVerification,s,sectionTitle,setPreferences,state,textButton,weekStrip}=ctx;
+Object.assign(s,{countSettingType:'newWords',countSettingValue:20,countSettingError:'',examDateChoice:null,examDateMin:null,examDateMax:null});
+function openCountSetting(kind){
+ s.countSettingType=kind;s.countSettingValue=state.value[kind];s.countSettingError='';openPopup('study-goal');
+}
+function countSettingTitle(){return s.countSettingType==='reviewLimit'?'每日复习上限':'每日新词';}
+function studyGoalSheet(){
+ const reviewing=s.countSettingType==='reviewLimit',options=reviewing?REVIEW_LIMITS:NEW_WORD_GOALS,min=reviewing?REVIEW_LIMIT_MIN:NEW_WORD_GOAL_MIN,max=reviewing?REVIEW_LIMIT_MAX:NEW_WORD_GOAL_MAX;
+ const choose=value=>{s.countSettingValue=value;s.countSettingError='';};
+ const save=()=>{const raw=s.countSettingValue,value=typeof raw==='string'&&!raw.trim()?NaN:Number(raw);if(!(reviewing?isValidReviewLimit(value):isValidNewWordGoal(value))){s.countSettingError='请输入'+min+'–'+max+'之间的整数';return;}setPreferences(reviewing?{reviewLimit:value}:{newWords:value,goal:goalForNewWords(value)});closePopup();};
+ return h('div',{class:'study-goal-sheet'},[
+  h('div',{class:'study-goal-presets',style:{gridTemplateColumns:'repeat('+options.length+',minmax(0,1fr))'},role:'group','aria-label':'快捷选择'},options.map(value=>button(value+' 个',()=>choose(value),{class:['study-preset app-button',Number(s.countSettingValue)===value?'is-selected':''],'aria-pressed':Number(s.countSettingValue)===value}))),
+  h('div',{class:'study-custom-row'},[h('label',{id:'study-count-label'},'自定义'),h(Stepper,{modelValue:s.countSettingValue,'onUpdate:modelValue':choose,min,max,step:1,integer:true,allowEmpty:true,disableInput:false,inputWidth:'64px',buttonSize:'36px',name:'study-count','aria-labelledby':'study-count-label','aria-label':countSettingTitle(),class:'study-count-stepper'})]),
+  h('p',{class:'setting-note'},min+'–'+max+' 个／天'),
+  s.countSettingError?h('p',{class:'study-setting-error',role:'alert'},s.countSettingError):null,
+  primary('保存',save)
+ ]);
+}
+function openExamDate(){
+ const today=localDate(dayKey(s.now)),max=new Date(Math.min(today.getFullYear()+10,2099),11,31),current=localDate(state.value.examDate)||today;
+ s.examDateMin=today;s.examDateMax=max;s.examDateChoice=current<today?today:current>max?max:current;openPopup('exam-date');
+}
+function examDateSheet(){
+ return h('div',{class:'exam-calendar-sheet'},[h(Calendar,{poppable:false,showTitle:false,showSubtitle:true,switchMode:'year-month',type:'single',defaultDate:s.examDateChoice,minDate:s.examDateMin,maxDate:s.examDateMax,showConfirm:true,confirmText:'保存日期',rowHeight:44,showMark:false,onConfirm:date=>{const value=calendarDateValue(date);if(value){setPreferences({examDate:value});closePopup();}},class:'exam-calendar'})]);
+}
+function settingRow(label,value,onClick,extra={}){return button(h('span',{class:'study-setting-row-content'},[h('span',label),h('span',{class:'study-setting-value'},[h('span',value),icon('next',15)])]),onClick,{block:true,class:'study-setting-row app-button','aria-label':label+'，'+value,...extra});}
 // T23/T24: unlocked books with their end date, the redeem entry, and (for administrators) the data page.
 function entitlementCard(){
  if(!localAuth||!s.identity?.signedIn)return null;
@@ -32,9 +63,8 @@ function profile(){
   h('section',{class:'learner-identity'},[h('span',{class:'learner-avatar'},icon('user',30)),h('div',[h('h2','学习者'),h('p',localAuth&&s.identity?.email?s.identity.email:s.identity?.signedIn?book.value.name:'登录后可在其他设备同步进度')]),!s.identity?.signedIn?(localAuth?button('登录',()=>openAuth(),{class:'learner-login app-button'}):h('a',{href:'/signin-with-chatgpt?return_to=/',target:'_top',class:'learner-login'},'登录')):null]),
   h('section',{class:'learner-stat-grid'},[[state.value.learned.size,'已练习单词'],[completed,'完成课程'],[state.value.streak,'连续天数']].map(([value,label])=>h('div',[h('strong',String(value)),h('span',label)]))),
   h('section',{class:'activity-card'},[sectionTitle('近7天',h('span',{class:'activity-total'},[h('strong',formatMinutes(activity.totalMinutes)),h('span',' 分钟')])),weekStrip(activity)]),
-  h('section',{class:'goal-setting-card'},[sectionTitle('每日新词'),h('div',{class:'goal-options'},NEW_WORD_GOALS.map(n=>button(n+' 个',()=>setPreferences({newWords:n,goal:goalForNewWords(n)}),{class:['goal-button app-button',state.value.newWords===n?'is-selected':''],'aria-pressed':state.value.newWords===n}))) ]),
-  h('section',{class:'goal-setting-card review-limit-card'},[sectionTitle('每日复习上限'),h('div',{class:'goal-options'},REVIEW_LIMITS.map(n=>button(String(n),()=>setPreferences({reviewLimit:n}),{class:['goal-button app-button',state.value.reviewLimit===n?'is-selected':''],'aria-pressed':state.value.reviewLimit===n,'aria-label':'每天最多复习 '+n+' 个单词'}))),h('p',{class:'setting-note'},'超出上限的到期单词顺延到之后几天，逾期最久的先复习。')]),
-  h('section',{class:'goal-setting-card exam-date-card'},[sectionTitle('考试日期'),h('div',{class:'exam-date-row'},[h('label',{for:'exam-date',class:'sr-only'},'考试日期'),h('input',{id:'exam-date',type:'date',class:'exam-date-input',value:state.value.examDate,min:dayKey(s.now),onChange:event=>{const v=event?.target?.value??'';if(v===''||isDay(v))setPreferences({examDate:v});}}),state.value.examDate?textButton('清除',()=>setPreferences({examDate:''})):null]),h('p',{class:'setting-note'},state.value.examDate?'首页会显示距考试的天数。':'设置后首页会显示倒计时。')]),
+  h('section',{class:'goal-setting-card study-plan-card'},[sectionTitle('学习计划'),settingRow('每日新词',state.value.newWords+' 个',()=>openCountSetting('newWords')),settingRow('每日复习上限',state.value.reviewLimit+' 个',()=>openCountSetting('reviewLimit')),h('p',{class:'setting-note'},'超出复习上限的单词会顺延。')]),
+  h('section',{class:'goal-setting-card exam-date-card'},[sectionTitle('考试日期'),h('div',{class:'exam-date-row'},[button(h('span',{class:'exam-date-content'},[h('span',{class:'exam-date-value'},[icon('calendar',18),h('span',state.value.examDate?state.value.examDate.replace(/-/g,'／'):'选择日期')]),icon('next',15)]),openExamDate,{block:true,class:'study-setting-row exam-date-picker app-button','aria-label':'考试日期，'+(state.value.examDate||'选择日期')}),state.value.examDate?textButton('清除',()=>setPreferences({examDate:''})):null]),h('p',{class:'setting-note'},'首页显示考试倒计时。')]),
   h('section',{class:'goal-setting-card theme-setting-card'},[sectionTitle('外观'),h('div',{class:'goal-options'},[['system','跟随系统'],['light','浅色'],['dark','深色']].map(([value,label])=>button(label,()=>setPreferences({theme:value}),{class:['goal-button app-button',state.value.theme===value?'is-selected':''],'aria-pressed':state.value.theme===value})))]),
   accountCard(),
   entitlementCard(),
@@ -44,5 +74,5 @@ function profile(){
   s.syncError&&s.identity?.signedIn?h('p',{class:'inline-warning',role:'status'},s.localError?'云端暂未连接，离线保存也暂不可用。':'进度已暂存，联网后自动保存。'):null
  ];
 }
-return {profile};
+return {profile,studyGoalSheet,countSettingTitle,examDateSheet};
 }

@@ -224,7 +224,7 @@ export function dayKey(at,timeZone='Asia/Shanghai'){return new Intl.DateTimeForm
 export function sanitizeEvent(e,c,now=Date.now()){
  if(!e||typeof e.id!=='string'||e.id.length>130||!/^[a-zA-Z0-9:_-]+$/.test(e.id))throw new Error('无效记录ID');
  const at=Number(e.at);if(!Number.isFinite(at)||at<946684800000||at>now+300000)throw new Error('记录时间无效');
- if(e.type==='settings'){const book=c.books.some(b=>b.id===e.book)?e.book:undefined;const goal=[5,10,15].includes(e.goal)?e.goal:undefined;const theme=THEMES.includes(e.theme)?e.theme:undefined;const reviewLimit=REVIEW_LIMITS.includes(e.reviewLimit)?e.reviewLimit:undefined;const newWords=NEW_WORD_GOALS.includes(e.newWords)?e.newWords:undefined;const examDate=e.examDate===''||isDay(e.examDate)?e.examDate:undefined;return {id:e.id,type:e.type,at,...book&&{book},...goal&&{goal},...theme&&{theme},...reviewLimit&&{reviewLimit},...newWords&&{newWords},...examDate!==undefined&&{examDate},onboarded:!!e.onboarded};}
+ if(e.type==='settings'){const book=c.books.some(b=>b.id===e.book)?e.book:undefined;const goal=[5,10,15].includes(e.goal)?e.goal:undefined;const theme=THEMES.includes(e.theme)?e.theme:undefined;const reviewLimit=isValidReviewLimit(e.reviewLimit)?e.reviewLimit:undefined;const newWords=isValidNewWordGoal(e.newWords)?e.newWords:undefined;const examDate=e.examDate===''||isDay(e.examDate)?e.examDate:undefined;return {id:e.id,type:e.type,at,...book&&{book},...goal&&{goal},...theme&&{theme},...reviewLimit&&{reviewLimit},...newWords&&{newWords},...examDate!==undefined&&{examDate},onboarded:!!e.onboarded};}
  if(e.type==='attempt'){const q=questionById(c,e.qid);if(!q||typeof e.runId!=='string'||e.runId.length>90||!Number.isSafeInteger(e.index)||e.index<0)throw new Error('题目记录无效');if(e.id!==e.runId+':a'+e.index)throw new Error('作答标识无效');const selected=choiceAnswer(c,q,String(e.answer||'').slice(0,150),e.answerSenseId);const skipped=!!e.skipped,nearMiss=typeof e.nearMiss==='string'?e.nearMiss.slice(0,150):'';return {id:e.id,type:e.type,at,runId:e.runId,index:e.index,qid:q.id,...selected,hinted:!!e.hinted,played:!!e.played,skipped,...nearMiss&&{nearMiss},correct:!skipped&&!nearMiss&&grade(q,selected.answer,selected.answerSenseId),durationMs:Math.max(0,Math.min(Number(e.durationMs)||0,90000))};}
  if(e.type==='run_complete'){if(!['lesson','review','placement','challenge'].includes(e.kind)||typeof e.runId!=='string'||e.runId.length>90||e.id!==e.runId+':complete')throw new Error('课次记录无效');const b=c.books.find(b=>b.id===e.bookId);if(!b)throw new Error('词书不存在');if(e.kind==='lesson'&&!lessonsFor(b).some(l=>l.id===e.lessonId))throw new Error('课程不存在');return {id:e.id,type:e.type,at,runId:e.runId,kind:e.kind,bookId:b.id,lessonId:typeof e.lessonId==='string'?e.lessonId:null,unitIndex:Number.isInteger(e.unitIndex)&&e.unitIndex>=0&&e.unitIndex<b.units.length?e.unitIndex:0,...e.practiceVersion===2?{practiceVersion:2}:{}};}
  // T16: a bookmark turns a word on or off; the latest record for a word wins.
@@ -248,14 +248,20 @@ export const ALGORITHMS=[1,2];
 // counts twice; past the limit the least overdue words wait for the next day.
 export const REVIEW_LIMITS=[20,50,100,200,500];
 export const DEFAULT_REVIEW_LIMIT=100;
+export const REVIEW_LIMIT_MIN=1,REVIEW_LIMIT_MAX=1000;
+export function isValidReviewLimit(value){return Number.isInteger(value)&&value>=REVIEW_LIMIT_MIN&&value<=REVIEW_LIMIT_MAX;}
 // Daily new words (T15). Accounts that only ever chose a 5 / 10 / 15 minute goal
 // get 10 / 20 / 30 words; the minute goal is still written for older clients.
 export const NEW_WORD_GOALS=[10,20,30,50];
+export const NEW_WORD_GOAL_MIN=1,NEW_WORD_GOAL_MAX=200,DEFAULT_NEW_WORD_GOAL=20;
+export function isValidNewWordGoal(value){return Number.isInteger(value)&&value>=NEW_WORD_GOAL_MIN&&value<=NEW_WORD_GOAL_MAX;}
 const GOAL_NEW_WORDS={5:10,10:20,15:30};
-export function goalForNewWords(n){return n>=30?15:n>=20?10:5;}
+export function goalForNewWords(n){if(!isValidNewWordGoal(n))n=DEFAULT_NEW_WORD_GOAL;return n>=30?15:n>=20?10:5;}
 // An exam date is a calendar day (YYYY-MM-DD); an empty string clears it.
 export function isDay(v){if(typeof v!=='string'||!/^(20\d\d)-\d\d-\d\d$/.test(v))return false;const d=new Date(v+'T00:00:00Z');return !Number.isNaN(d.getTime())&&d.toISOString().slice(0,10)===v;}
-const SNAPSHOT_FORMAT=4;
+// Format 4 may have ignored settings that were not among the shortcut presets.
+// Rebuild that derived cache from its unchanged events under the wider ranges.
+const SNAPSHOT_FORMAT=5;
 const INTERVALS={1:[.25,1,3,7,14,30],2:[.25,1,3,7,14,30,60,120]};
 // ±10% of the interval, taken from the event ID so every device agrees.
 export function dueJitter(id){return 1+((hash(String(id)+':due')%2001)-1000)/10000;}
@@ -279,7 +285,7 @@ function forkFold(f){return {...f,reviewed:{day:f.reviewed.day,words:new Set(f.r
 function applyEvents(c,data,events){
  const owned=data.owned;
  for(const e of events){
-  if(e.type==='settings'){if(c.books.some(b=>b.id===e.book))data.book=e.book;if([5,10,15].includes(e.goal))data.goal=e.goal;if(e.onboarded)data.onboarded=true;if(THEMES.includes(e.theme))data.theme=e.theme;if(REVIEW_LIMITS.includes(e.reviewLimit))data.reviewLimit=e.reviewLimit;if(NEW_WORD_GOALS.includes(e.newWords))data.newWords=e.newWords;if(e.examDate===''||isDay(e.examDate))data.examDate=e.examDate;continue;}
+  if(e.type==='settings'){if(c.books.some(b=>b.id===e.book))data.book=e.book;if([5,10,15].includes(e.goal))data.goal=e.goal;if(e.onboarded)data.onboarded=true;if(THEMES.includes(e.theme))data.theme=e.theme;if(isValidReviewLimit(e.reviewLimit))data.reviewLimit=e.reviewLimit;if(isValidNewWordGoal(e.newWords))data.newWords=e.newWords;if(e.examDate===''||isDay(e.examDate))data.examDate=e.examDate;continue;}
   if(e.type==='bookmark'){if(e.on)data.bookmarks[e.wordId]=e.at;else delete data.bookmarks[e.wordId];continue;}
   if(e.type==='attempt'){
    const q=questionById(c,e.qid);if(!q)continue;const unique=e.runId+':'+e.index;if(data.seenAttempt.has(unique))continue;data.seenAttempt.add(unique);
@@ -325,7 +331,7 @@ function finishFold(c,f,now){
  // Finishing every lesson of a unit (checkpoint passed) opens the next unit.
  // Unlocks only ever take the larger value, so repeating this is harmless.
  for(const b of c.books){const ls=lessonsFor(b);for(let i=0;i<b.units.length-1;i++)if(ls.filter(l=>l.unitIndex===i).every(l=>f.completed[l.id]))f.unlocked[b.id]=Math.max(f.unlocked[b.id]||0,i+1);}
- const data={algorithm:f.algorithm,book:f.book,goal:f.goal,theme:f.theme,onboarded:f.onboarded,reviewLimit:f.reviewLimit,newWords:f.newWords||GOAL_NEW_WORDS[f.goal]||20,examDate:f.examDate,newToday:f.newDays[today]||0,bookmarks:Object.entries(f.bookmarks).filter(([id])=>c.words[id]&&!c.words[id].retired).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([id])=>id),skills:f.skills,runs:f.runs,completed:f.completed,unlocked:f.unlocked,recommended:f.recommended,learned:f.learned,activeDays:f.activeDays,todayDone:f.doneDays[today]||0,minutes:f.minutes,xp:f.xp};
+ const data={algorithm:f.algorithm,book:f.book,goal:f.goal,theme:f.theme,onboarded:f.onboarded,reviewLimit:f.reviewLimit,newWords:isValidNewWordGoal(f.newWords)?f.newWords:GOAL_NEW_WORDS[f.goal]||DEFAULT_NEW_WORD_GOAL,examDate:f.examDate,newToday:f.newDays[today]||0,bookmarks:Object.entries(f.bookmarks).filter(([id])=>c.words[id]&&!c.words[id].retired).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([id])=>id),skills:f.skills,runs:f.runs,completed:f.completed,unlocked:f.unlocked,recommended:f.recommended,learned:f.learned,activeDays:f.activeDays,todayDone:f.doneDays[today]||0,minutes:f.minutes,xp:f.xp};
  // The wrong-word list: words with any skill to consolidate, latest miss first.
  const weakAt={};for(const r of Object.values(f.skills))if(r.status==='weak'&&c.words[r.wordId]&&!c.words[r.wordId].retired)weakAt[r.wordId]=Math.max(weakAt[r.wordId]||0,r.lastAt);
  data.weakWords=Object.keys(weakAt).sort((a,b)=>weakAt[b]-weakAt[a]||a.localeCompare(b));
@@ -349,6 +355,8 @@ function resumeFold(c,snap,timeline,key){
  const count=snap.count;if(!Number.isSafeInteger(count)||count<0||count>timeline.length)return null;
  const digest=digestIds(timeline,0,count);if(digest!==snap.digest)return null;
  const fold=snap.packed?(hash(JSON.stringify(snap.fold))===snap.check?unpackFold(c,snap.fold,timeline.slice(0,count)):null):snap.fold;
+ // Zero is only the legacy sentinel for deriving words from the minute goal.
+ if(!fold||!isValidReviewLimit(fold.reviewLimit)||!(fold.newWords===0||isValidNewWordGoal(fold.newWords)))return null;
  return fold?{fold,count,digest}:null;
 }
 // Stored form of a snapshot (plain JSON, with a checksum). Attempt rows are not

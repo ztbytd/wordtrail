@@ -27,7 +27,7 @@ const C=catalogLoader.C;
 const contentReady=catalogLoader.boot((()=>{try{localStorage.getItem('wordtrail-check');return localStorage;}catch{return null;}})());
 const recordShards=userIds=>[...new Set(userIds)].flatMap(userId=>catalogLoader.forRecords(readRecords(storage,userId)));
 const apiRequest=(url,options={})=>requestJSON(fetch,url,{...options,basePath});
-const {createApp,h,reactive,computed,onMounted,Button,Popup,Search,Progress,Tabbar,TabbarItem,ConfigProvider,Icon,Field}=window.WTUi;
+const {createApp,h,reactive,computed,onMounted,Button,Popup,Search,Progress,Tabbar,TabbarItem,ConfigProvider,Icon,Field,Calendar,Stepper}=window.WTUi;
 const uid=()=>crypto.randomUUID();
 // T23: premium books open their first unit for everyone; later units need an entitlement.
 const unitLocked=(bookId,unitIndex)=>{const b=C.books.find(x=>x.id===bookId);return !!b&&!unitAccessible(b,unitIndex,s.identity?.entitlements||[],Date.now());};
@@ -496,15 +496,17 @@ const {intro,exercise,summary}=createPracticePages({C,Field,advance,book,button,
 function openHint(){s.hinted=true;s.run.hinted=true;persistLocal();openPopup('hint');}
 const {review}=createReviewPage({C,Search,book,bookmarkButton,button,dashboardHeader,go,h,icon,openPopup,primary,resume,s,say,sectionTitle,startFocus,startReview,state,textButton});
 const {wordSheet}=createWordPage({C,book,bookmarkButton,button,createRun,h,icon,primary,resume,s,say,sectionTitle,state});
-const {profile}=createProfilePage({C,book,button,h,icon,localAuth,logout,openAuth,openDevices,openMetrics,openPasswordForm,openPopup,openRedeem,resendVerification,s,sectionTitle,setPreferences,state,textButton,weekStrip});
+const {profile,studyGoalSheet,countSettingTitle,examDateSheet}=createProfilePage({C,Calendar,Stepper,book,button,closePopup,h,icon,localAuth,logout,openAuth,openDevices,openMetrics,openPasswordForm,openPopup,openRedeem,primary,resendVerification,s,sectionTitle,setPreferences,state,textButton,weekStrip});
 const {metrics}=createMetricsPage({dashboardHeader,go,h,s,sectionTitle});
 async function sendFeedback(){if(!s.feedbackText.trim())return;if(!s.identity?.signedIn||!s.identity.verified){s.feedbackMessage='请先联网并登录后提交，文字会留在当前页面。';return;}s.feedbackMessage='正在提交…';try{await apiRequest('/api/feedback',{method:'POST',expectedUserId:s.identity.userId,body:{id:uid(),qid:currentQ.value?.id||'',message:s.feedbackText}});s.feedbackMessage='反馈已保存。';s.feedbackText='';}catch(e){s.feedbackMessage=e.message+'；文字仍保留，可以重试。';}}
 function popup(){
  if(s.popup)lastPopup=s.popup;const mode=s.popup||lastPopup;
  const q=currentQ.value;
- const titles={word:'词汇详情',feedback:'题目反馈',hint:'提示',explanation:'解析',exit:'先休息一下？',about:'关于词途',auth:{register:'注册账户',forgot:'找回密码',reset:'设置新密码'}[s.authMode]||'登录',password:'修改密码',devices:'登录设备'};
+ const titles={word:'词汇详情',feedback:'题目反馈',hint:'提示',explanation:'解析',exit:'先休息一下？',about:'关于词途','study-goal':countSettingTitle(),'exam-date':'考试日期',auth:{register:'注册账户',forgot:'找回密码',reset:'设置新密码'}[s.authMode]||'登录',password:'修改密码',devices:'登录设备'};
  let body;
  if(mode==='auth')body=authForm();
+ else if(mode==='study-goal')body=studyGoalSheet();
+ else if(mode==='exam-date')body=examDateSheet();
  else if(mode==='password')body=passwordForm();
  else if(mode==='devices')body=deviceList();
  else if(mode==='redeem')body=redeemForm();

@@ -101,11 +101,12 @@ test('words reviewed today count toward the limit once and the limit resets the 
  assert.equal(s.reviewedToday,0);assert.equal(s.dueWords.length,20);assert.equal(s.dueWords[0],words[3]);
 });
 
-test('only listed review limits are kept from settings',()=>{
+test('review limit presets remain shortcuts and custom integer limits are kept',()=>{
  assert.deepEqual(REVIEW_LIMITS,[20,50,100,200,500]);
  assert.equal(settings({reviewLimit:50},T).reviewLimit,50);
- assert.equal('reviewLimit' in settings({reviewLimit:37},T),false);
- assert.equal(derive(c,[settings({reviewLimit:50},T),settings({reviewLimit:37},T+1000)],NOW).reviewLimit,50);
+ assert.equal(settings({reviewLimit:37},T).reviewLimit,37);
+ assert.equal(derive(c,[settings({reviewLimit:50},T),settings({reviewLimit:37},T+1000)],NOW).reviewLimit,37);
+ for(const reviewLimit of [0,-1,1.5,1001,NaN,Infinity,'37'])assert.equal('reviewLimit' in settings({reviewLimit},T),false);
 });
 
 test('snapshots of one version are never continued by the other',()=>{
