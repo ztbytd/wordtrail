@@ -43,12 +43,7 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           working-directory: android
-          script: ./gradlew --no-daemon connectedDebugAndroidTest
-      - name: Collect screenshots
-        if: always()
-        run: |
-          mkdir -p android/screenshots
-          adb pull /sdcard/Android/data/com.wordtrail.app/files/smoke/. android/screenshots/ || true
+          script: bash ci-smoke.sh
       - name: Upload APK and test evidence
         if: always()
         uses: actions/upload-artifact@v4

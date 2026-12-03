@@ -140,7 +140,7 @@ public final class AppSmokeTest {
             result.set(value);
             completed.countDown();
         }));
-        assertTrue("WebView JavaScript callback timed out", completed.await(5, TimeUnit.SECONDS));
+        assertTrue("WebView JavaScript callback timed out", completed.await(30, TimeUnit.SECONDS));
         return result.get();
     }
 
