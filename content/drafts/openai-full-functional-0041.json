@@ -1,0 +1,229 @@
+[
+  {
+    "id": "this",
+    "word": "this",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ðɪs/",
+      "uk": "/ðɪs/"
+    },
+    "forms": [
+      "these"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "this",
+        "pos": "det.",
+        "meaning": "这一个",
+        "contexts": [
+          {
+            "cloze": "____ cup here in my hand is empty; that one over there is full.",
+            "translation": "我手里的这个杯子是空的；那边的那个是满的。",
+            "level": 1
+          },
+          {
+            "cloze": "Please take ____ key from my hand, not that one on the distant shelf.",
+            "translation": "请拿我手里的这把钥匙，不要拿远处架子上的那把。",
+            "level": 2
+          },
+          {
+            "cloze": "____ door right beside us is open; that distant door is locked.",
+            "translation": "我们身旁的这扇门开着；远处的那扇门锁着。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "eleven",
+          "fourteen",
+          "forty"
+        ],
+        "collocations": [
+          "this cup",
+          "this key",
+          "this door"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "those",
+    "word": "those",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ðəʊz/",
+      "us": "/ðoʊz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "those",
+        "pos": "det.",
+        "meaning": "那些",
+        "contexts": [
+          {
+            "cloze": "We own exactly three cups: this cup here and ____ cups on the far shelf.",
+            "translation": "我们总共只有三个杯子：这里的这个杯子，以及远处架子上的那些杯子。",
+            "level": 1
+          },
+          {
+            "cloze": "We have just four chairs: one beside me and ____ chairs across the hall.",
+            "translation": "我们只有四把椅子：一把在我身旁，其余那些在大厅另一头。",
+            "level": 2
+          },
+          {
+            "cloze": "The village has only five houses: this house here and ____ houses on the distant hill.",
+            "translation": "村里只有五栋房子：这里的这栋房子，以及远处山上的那些房子。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "eight",
+          "thirty",
+          "twenty"
+        ],
+        "collocations": [
+          "those books",
+          "those people",
+          "in those days"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "though",
+    "word": "though",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ðəʊ/",
+      "us": "/ðoʊ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "though",
+        "pos": "adv.",
+        "meaning": "然而",
+        "contexts": [
+          {
+            "cloze": "Four is always divisible by four; two never is, ____.",
+            "translation": "四总能被四整除；然而，二永远不能。",
+            "level": 1
+          },
+          {
+            "cloze": "Every positive number has a reciprocal; zero never does, ____.",
+            "translation": "每个正数都有倒数；然而，零永远没有倒数。",
+            "level": 2
+          },
+          {
+            "cloze": "Every square has four sides; no triangle ever does, ____.",
+            "translation": "每个正方形都有四条边；然而，任何三角形都不可能有四条边。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "first",
+          "already",
+          "partly"
+        ],
+        "collocations": []
+      }
+    ]
+  },
+  {
+    "id": "thousand",
+    "word": "thousand",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈθaʊzənd/",
+      "uk": "/ˈθaʊzənd/"
+    },
+    "forms": [
+      "thousands"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "thousand",
+        "pos": "num.",
+        "meaning": "千",
+        "contexts": [
+          {
+            "cloze": "One ____ meters equal one kilometer, the length of ten hundred-meter stretches.",
+            "translation": "一千米等于一公里，也就是十段一百米的总长度。",
+            "level": 1
+          },
+          {
+            "cloze": "One ____ grams equal one kilogram, matching ten portions of one hundred grams each.",
+            "translation": "一千克等于一公斤，相当于十份各一百克的总重量。",
+            "level": 2
+          },
+          {
+            "cloze": "A ____ dollars equals ten hundred-dollar bills, or five payments of two hundred dollars.",
+            "translation": "一千美元相当于十张百元美钞，或五笔各两百美元的付款。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "billion",
+          "forty",
+          "seventy"
+        ],
+        "collocations": [
+          "a thousand people",
+          "one thousand dollars",
+          "two thousand years"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "three",
+    "word": "three",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/θriː/",
+      "uk": "/θriː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "three",
+        "pos": "num.",
+        "meaning": "三",
+        "contexts": [
+          {
+            "cloze": "A triangle has ____ sides, one fewer than a square.",
+            "translation": "三角形有三条边，比正方形少一条。",
+            "level": 1
+          },
+          {
+            "cloze": "We bought ____ standard bicycles: six wheels altogether, and one bicycle for each triplet.",
+            "translation": "我们买了三辆普通自行车：总共六个轮子，三胞胎每人一辆。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ singers form a trio, splitting six songs equally into two songs each.",
+            "translation": "这三位歌手组成一个三重唱组合，平均分配六首歌，每人两首。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "four",
+          "five",
+          "fourteen"
+        ],
+        "collocations": [
+          "three days",
+          "three times",
+          "three people"
+        ]
+      }
+    ]
+  }
+]

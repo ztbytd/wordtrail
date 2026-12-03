@@ -1,0 +1,237 @@
+[
+  {
+    "id": "fatality",
+    "word": "fatality",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/fəˈtæl.ə.ti/",
+      "us": "/fəˈtæl.ə.t̬i/"
+    },
+    "forms": [
+      "fatalities"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "fatality",
+        "pos": "n.",
+        "meaning": "（事故或暴力事件中的）死亡",
+        "contexts": [
+          {
+            "cloze": "The crash caused one ____: one passenger died, while everyone else survived.",
+            "translation": "这次撞车事故造成一人死亡：一名乘客丧生，其余所有人都幸存了下来。",
+            "level": 1
+          },
+          {
+            "cloze": "Police recorded the shooting as a ____ because the victim died from the gunshot wound.",
+            "translation": "警方将这起枪击案记为一起死亡事件，因为受害者因枪伤死亡。",
+            "level": 2
+          },
+          {
+            "cloze": "One worker died in the explosion, making this the factory's first ____ in twenty years.",
+            "translation": "一名工人在爆炸中死亡，使这成为该工厂二十年来的首起死亡事件。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "category",
+          "identity",
+          "image"
+        ],
+        "collocations": [
+          "a road fatality",
+          "a workplace fatality",
+          "prevent a fatality"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fixture",
+    "word": "fixture",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈfɪks.tʃə(r)/",
+      "us": "/ˈfɪks.tʃɚ/"
+    },
+    "forms": [
+      "fixtures"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "fixture",
+        "pos": "n.",
+        "meaning": "固定装置",
+        "contexts": [
+          {
+            "cloze": "The electrician replaced the light ____, unscrewing its mounting plate and disconnecting its permanent wiring.",
+            "translation": "电工拧下灯具的安装板并断开其固定接线，更换了这个灯具。",
+            "level": 1
+          },
+          {
+            "cloze": "The bathroom ____ is bolted to the wall and connected directly to the building's water pipes.",
+            "translation": "这件浴室固定装置用螺栓固定在墙上，并直接连接到楼内的水管。",
+            "level": 2
+          },
+          {
+            "cloze": "This electrical ____ is recessed into the wall and supplies power through two sockets.",
+            "translation": "这个电气固定装置嵌在墙内，通过两个插座供电。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "sample",
+          "addition",
+          "campus"
+        ],
+        "collocations": [
+          "light fixture",
+          "bathroom fixture",
+          "electrical fixture"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marital",
+    "word": "marital",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈmær.ɪ.təl/",
+      "us": "/ˈmer.ɪ.t̬əl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "marital",
+        "pos": "adj.",
+        "meaning": "婚姻的",
+        "contexts": [
+          {
+            "cloze": "Please state your ____ status as single or married, not your age or occupation.",
+            "translation": "请填写您的婚姻状况，注明未婚或已婚，而不是年龄或职业。",
+            "level": 1
+          },
+          {
+            "cloze": "Here, ____ property means wealth acquired during marriage, excluding anything owned before the wedding.",
+            "translation": "在这里，婚姻财产指婚姻存续期间取得的财富，不包括婚前拥有的任何财产。",
+            "level": 2
+          },
+          {
+            "cloze": "The certificate records a ____ relationship: a legal union through marriage, not a blood tie.",
+            "translation": "这份证书记录的是婚姻关系，即通过结婚形成的合法结合，而非血缘关系。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "senior",
+          "stable",
+          "innocent"
+        ],
+        "collocations": [
+          "marital status",
+          "marital property",
+          "marital relationship"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "projector",
+    "word": "projector",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/prəˈdʒek.tə(r)/",
+      "us": "/prəˈdʒek.tɚ/"
+    },
+    "forms": [
+      "projectors"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "projector",
+        "pos": "n.",
+        "meaning": "投影仪",
+        "contexts": [
+          {
+            "cloze": "A ____ sends light through its lens to display slides on the classroom wall.",
+            "translation": "投影仪让光线穿过镜头，将幻灯片显示在教室的墙上。",
+            "level": 1
+          },
+          {
+            "cloze": "At the cinema, a ____ feeds film past a lamp and casts pictures onto the screen.",
+            "translation": "在电影院里，投影仪让胶片经过灯光，将画面投射到银幕上。",
+            "level": 2
+          },
+          {
+            "cloze": "We aimed a portable ____ at a white garden wall to display our holiday photos.",
+            "translation": "我们把一台便携式投影仪对准花园里的一面白墙，展示我们的度假照片。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hardware",
+          "sheet",
+          "concept"
+        ],
+        "collocations": [
+          "digital projector",
+          "portable projector",
+          "projector lens",
+          "turn on a projector"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regulatory",
+    "word": "regulatory",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌreɡ.jəˈleɪ.tər.i/",
+      "us": "/ˈreɡ.jə.lə.tɔːr.i/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "regulatory",
+        "pos": "adj.",
+        "meaning": "监管的",
+        "contexts": [
+          {
+            "cloze": "Routine and simple, this inspection is ____ in nature: it checks compliance and enforces food law.",
+            "translation": "这项例行检查简单易行，具有监管性质：它检查合规情况并执行食品法规。",
+            "level": 1
+          },
+          {
+            "cloze": "Entirely ____ in purpose, this standard, straightforward procedure verifies legal compliance before granting a drug licence.",
+            "translation": "这套标准而简便的程序完全出于监管目的，在颁发药品许可证之前核实是否符合法律要求。",
+            "level": 2
+          },
+          {
+            "cloze": "This routine, uncomplicated review is ____ in nature: it checks whether the bank obeys reporting laws.",
+            "translation": "这项常规审查并不复杂，具有监管性质：它检查该银行是否遵守有关报告义务的法律。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rare",
+          "complex",
+          "maximum"
+        ],
+        "collocations": [
+          "regulatory authority",
+          "regulatory approval",
+          "regulatory requirement"
+        ]
+      }
+    ]
+  }
+]

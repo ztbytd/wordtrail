@@ -1,0 +1,230 @@
+[
+  {
+    "id": "much",
+    "word": "much",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/mʌtʃ/",
+      "uk": "/mʌtʃ/"
+    },
+    "forms": [
+      "more",
+      "most"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "much",
+        "pos": "det.",
+        "meaning": "大量的",
+        "contexts": [
+          {
+            "cloze": "There is too ____ salt in this soup; it tastes unpleasantly salty.",
+            "translation": "这汤里的盐太多了，咸得让人难以下咽。",
+            "level": 1
+          },
+          {
+            "cloze": "So ____ rain fell overnight that the river overflowed its banks.",
+            "translation": "一夜之间下了那么多雨，以至于河水漫过了河岸。",
+            "level": 2
+          },
+          {
+            "cloze": "We used so ____ flour that the dough became dry and crumbly.",
+            "translation": "我们用了太多面粉，结果面团变得又干又散。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "both",
+          "two",
+          "sixteen"
+        ],
+        "collocations": [
+          "too much salt",
+          "so much rain",
+          "much information"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "my",
+    "word": "my",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/maɪ/",
+      "uk": "/maɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "my",
+        "pos": "det.",
+        "meaning": "我的",
+        "contexts": [
+          {
+            "cloze": "This is ____ own passport; the name and photograph identify me, not you.",
+            "translation": "这是我自己的护照；上面的姓名和照片表明持有人是我，不是你。",
+            "level": 1
+          },
+          {
+            "cloze": "I sign ____ own name, never the name of another person.",
+            "translation": "我签我自己的名字，绝不签别人的名字。",
+            "level": 2
+          },
+          {
+            "cloze": "I pay ____ own rent because nobody else pays it for me.",
+            "translation": "我自己付我的房租，因为没有别人替我付。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "some",
+          "these",
+          "two"
+        ],
+        "collocations": [
+          "my own name",
+          "my passport",
+          "my rent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "myself",
+    "word": "myself",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/maɪˈself/",
+      "us": "/maɪˈself/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "myself",
+        "pos": "pron.",
+        "meaning": "我自己",
+        "contexts": [
+          {
+            "cloze": "I ____ baked this bread from scratch; nobody helped me.",
+            "translation": "这面包是我自己从头做的，没有人帮忙。",
+            "level": 1
+          },
+          {
+            "cloze": "I repaired the broken lock ____; no locksmith did any work.",
+            "translation": "坏锁是我自己修好的，锁匠一点也没参与。",
+            "level": 2
+          },
+          {
+            "cloze": "I ____ wrote every line of this poem, without anyone else's help.",
+            "translation": "这首诗的每一行都是我自己写的，没有任何人帮忙。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "me",
+          "she",
+          "yours"
+        ],
+        "collocations": [
+          "I myself",
+          "do it myself",
+          "make it myself"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "namely",
+    "word": "namely",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈneɪmli/",
+      "uk": "/ˈneɪmli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "namely",
+        "pos": "adv.",
+        "meaning": "即",
+        "contexts": [
+          {
+            "cloze": "Only one even prime exists, ____ the number two.",
+            "translation": "偶质数只有一个，即数字二。",
+            "level": 1
+          },
+          {
+            "cloze": "We need exactly two ingredients, ____ flour and water, and nothing else.",
+            "translation": "我们只需要两种原料，即面粉和水，除此之外什么都不需要。",
+            "level": 2
+          },
+          {
+            "cloze": "The flag uses exactly three colors, ____ red, white, and blue.",
+            "translation": "这面旗帜恰好使用三种颜色，即红色、白色和蓝色。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "moreover",
+          "afterward",
+          "too"
+        ],
+        "collocations": [
+          "namely the following",
+          "namely these two"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neither",
+    "word": "neither",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈniːðər/",
+      "uk": "/ˈnaɪðə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "neither",
+        "pos": "det.",
+        "meaning": "两者都不",
+        "contexts": [
+          {
+            "cloze": "There are just two keys, and ____ key fits; both exceed the keyhole's width.",
+            "translation": "只有两把钥匙，但两把都插不进去；它们都比锁孔宽。",
+            "level": 1
+          },
+          {
+            "cloze": "Only two entrances exist, and ____ entrance is usable; both are permanently sealed.",
+            "translation": "只有两个入口，但两个都无法使用；它们都被永久封死了。",
+            "level": 2
+          },
+          {
+            "cloze": "There are only two possible answers, but ____ answer is correct; both contradict the data.",
+            "translation": "只有两个可能的答案，但两个都不正确；它们都与数据矛盾。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "any",
+          "both",
+          "fifth"
+        ],
+        "collocations": [
+          "neither answer",
+          "neither option",
+          "neither side"
+        ]
+      }
+    ]
+  }
+]

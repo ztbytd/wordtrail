@@ -1,0 +1,106 @@
+{
+  "id": "gd-upgrade-public-english-2027-update",
+  "kind": "agent-source-research",
+  "title": "广东2027普通专升本公共英语范围官方来源复核",
+  "authority": "广东省教育考试院；中华人民共和国教育部",
+  "examYear": 2027,
+  "checkedAt": "2026-12-03",
+  "status": "pending",
+  "provisional": true,
+  "humanReviewed": false,
+  "notScopeConfirmation": true,
+  "url": "https://eea.gd.gov.cn/ptgk/content/post_4986276.html",
+  "conclusions": {
+    "admissionsNoticePublished": true,
+    "admissionsNoticePublishedAt": "2026-11-27 18:21:05",
+    "publicEnglishSubjectRequirementsPublication": "not-confirmed-from-checked-public-official-pages",
+    "explicit2021HvetReferenceConfirmedFor2027English": false,
+    "explicit3000WordRequirementConfirmedFor2027English": false,
+    "scopeDecision": "Keep gd-upgrade-public-english-2027 pending. The complete 2021 curriculum inventory remains a provisional study baseline; this research does not confirm it as the 2027 examination vocabulary scope."
+  },
+  "officialEvidence": [
+    {
+      "title": "广东省招生委员会办公室关于印发《广东省2027年普通高等学校专升本招生工作规定》的通知",
+      "url": "https://eea.gd.gov.cn/ptgk/content/post_4986276.html",
+      "publisher": "广东省教育考试院",
+      "documentNumber": "粤招办普〔2026〕48号",
+      "publishedAt": "2026-11-27 18:21:05",
+      "retrieval": "official HTTPS GET, HTTP 200",
+      "sha256": "87db27452b009c0975209901b301a34d7a4b03fbd032cacce5e7f3de04a19afa",
+      "localPath": ".local/sources/gd-upgrade-recheck-20261203/notice2027.html",
+      "observations": [
+        "The notice establishes the 2027 admissions arrangements and identifies English as a public examination subject in the applicable subject groups.",
+        "Section 三（三） directs readers to the 专业目录及考试要求 for provincial examination subject requirements.",
+        "The inspected notice body does not enumerate an English vocabulary inventory, contain 3000, or cite the 2021 English curriculum standard.",
+        "The notice's occurrence of 2021 refers to 职业教育专业目录（2021年）, not to the English curriculum standard.",
+        "The public attachment link is an admissions-document attachment; it is not labelled as public English subject requirements. Its contents were not used to infer a vocabulary scope."
+      ],
+      "requirementsPointer": "《广东省2027年普通高等学校专升本招生专业目录及考试要求》",
+      "attachmentUrl": "https://eea.gd.gov.cn/attachment/0/631/631187/4986276.pdf"
+    },
+    {
+      "title": "广东省教育考试院普通高考栏目",
+      "url": "https://eea.gd.gov.cn/ptgk/index.html",
+      "retrieval": "official HTTPS GET, HTTP 200",
+      "sha256": "fd1e08a83ad31f73373f4a01b18fb6b77389abfc0df2bfe8a96cffd6d13efb27",
+      "localPath": ".local/sources/gd-upgrade-recheck-20261203/ptgk-index.html",
+      "observation": "The retrieved current listing includes the 2027 ordinary-upgrade admissions notice and related notices dated November 27/30, 2026. No separately titled 2027 public English requirements announcement was found in this listing. This is a limited listing check, not proof of nonpublication."
+    },
+    {
+      "title": "广东省教育考试院首页",
+      "url": "https://eea.gd.gov.cn/",
+      "retrieval": "official HTTPS GET, HTTP 200",
+      "sha256": "35c7e9a13ed448665836ae0a256ff4c4063141617710bc229e9be1aa9c79fcf8",
+      "localPath": ".local/sources/gd-upgrade-recheck-20261203/eea-index.html",
+      "observation": "The current homepage links to the 2027 admissions notices. No public English vocabulary requirement was identified in the inspected homepage links."
+    },
+    {
+      "title": "教育部办公厅关于印发高等职业教育专科英语、信息技术课程标准（2021年版）的通知",
+      "url": "https://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/t20210409_525482.html",
+      "publisher": "中华人民共和国教育部",
+      "documentNumber": "教职成厅函〔2021〕4号",
+      "publishedAt": "2021-04-09",
+      "retrieval": "official HTTPS GET, HTTP 200",
+      "sha256": "ee3c479dc8020d0977cac9d255e4910efdeb979b4bc30052970320a6ef8bf51f",
+      "localPath": ".local/sources/gd-upgrade-recheck-20261203/moe2021.html",
+      "englishStandardUrl": "https://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/W020210409562365459062.pdf",
+      "observation": "The official notice links the 2021 higher-vocational college English curriculum standard. It does not establish Guangdong's 2027 examination vocabulary scope."
+    }
+  ],
+  "existingBaseline": {
+    "sourceId": "hvet-english-2021",
+    "sourceMetadataPath": "content/sources/hvet-english-2021.json",
+    "referenceScopeId": "hvet-english-2021",
+    "pdfSha256": "727f1530c98a6076fa90122e7d4074651d0ecc1a1ce8cebe6bc21cc7a15d525d",
+    "headwordRows": 3000,
+    "distinctHeadwords": 2999,
+    "countEvidence": "Previously extracted and independently audited local source metadata; not a newly confirmed 2027 requirement.",
+    "duplicateExtractionPerformed": false
+  },
+  "searchChecks": [
+    {
+      "method": "official-domain web search",
+      "queries": [
+        "site:eea.gd.gov.cn 2027年 普通专升本",
+        "site:eea.gd.gov.cn 2027 英语 考试要求",
+        "site:eea.gd.gov.cn 普通专升本 2026 英语 2021年版"
+      ],
+      "result": "No usable 2027 subject-requirement original was returned. Unrelated adult-education examination results were excluded."
+    },
+    {
+      "method": "official on-site search endpoint linked from eea.gd.gov.cn",
+      "endpoint": "https://search.gd.gov.cn/search/local_msg/166",
+      "queries": [
+        "2027 普通专升本 考试要求",
+        "普通专升本 英语 2021 3000",
+        "2027 专升本 英语"
+      ],
+      "result": "All three requests returned HTTP 403. No conclusion about publication was drawn from these failed searches."
+    }
+  ],
+  "limitations": [
+    "Not locating an accessible subject-requirement original is not proof that no book, restricted document or other official publication exists.",
+    "The 2027 专业目录及考试要求 English section still needs to be obtained and checked for an explicit curriculum reference, vocabulary count, scope grades and any exclusions or additions.",
+    "No official scope, source audit, generation protocol, running state, ledger or published content was changed."
+  ]
+}

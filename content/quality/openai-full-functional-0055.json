@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "stage": "functional",
+  "chunk": "0055",
+  "manifestHash": "236f48c695415dda8efdeccb49a0a46340394118d99933a82dc4b43887019aef",
+  "stateHash": "2241f7bd911f38e3fb755298e550e0e9bd8e7c7a98c72226c4bd80d264ff46f3",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "unfortunately",
+      "entryHash": "c72aa73673be51cc1964c5d2b5425e473692471faa20f4501cc40d3393cd583f",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02806",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02806",
+          "raw": "unfortunately",
+          "headword": "unfortunately",
+          "page": 57,
+          "pdfPage": 59,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02806",
+            "raw": "unfortunately",
+            "headword": "unfortunately",
+            "page": 57,
+            "pdfPage": 59,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "yeah",
+      "entryHash": "3670a50aef22d6f2fc98e6fe2906589e104f9412847e6179910278d62605cb34",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02984",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02984",
+          "raw": "yeah",
+          "headword": "yeah",
+          "page": 59,
+          "pdfPage": 61,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02984",
+            "raw": "yeah",
+            "headword": "yeah",
+            "page": 59,
+            "pdfPage": 61,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "rarely",
+      "entryHash": "48222e7723e2fc218aaf66c54a3ecb2e198e676fb62b7df2c218151afb5f8029",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "entryId": "cet-english-2016:03875",
+          "relationship": "related-candidate",
+          "relatedIndex": 0,
+          "parentHeadword": "rare",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "entryId": "cet-english-2016:03875",
+          "relationship": "related-candidate",
+          "relatedIndex": 0,
+          "parentHeadword": "rare",
+          "sourceId": "cet-english-2016"
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

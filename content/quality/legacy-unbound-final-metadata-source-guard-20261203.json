@@ -1,0 +1,2020 @@
+{
+  "schema": 1,
+  "kind": "agent-final-exact-metadata-source-guard",
+  "frozen": true,
+  "createdAt": "2026-12-03T12:33:21.611Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "languageQaApproved": false,
+  "paidApiCalls": 0,
+  "canonicalEdited": false,
+  "oldReportEdited": false,
+  "comparison": "Metadata presence and recursive-key-sorted object values must match exactly; arrays remain ordered. Empty-versus-absent forms is reported but never used to pass an exact mismatch.",
+  "summary": {
+    "requested": 3,
+    "accepted": 3,
+    "rejected": 0,
+    "pending": 0,
+    "exactMetadataMatched": 3,
+    "lexicalExactMatched": 3,
+    "formsAbsentEmptyEquivalences": 0,
+    "parentAndNewInputFingerprintsVerified": 3
+  },
+  "stages": [
+    {
+      "stage": "legacy-unbound-remaining-nva-repair",
+      "input": {
+        "file": ".local/vocabulary-openai/legacy-unbound-remaining-3-20261203/nvaRepair.json",
+        "sha256": "5433aef4531b78d263134c7b0f67f02897a6f61d95c372720689c1b7b946d5fc"
+      },
+      "manifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-nva-repair/manifest.json",
+        "sha256": "3cba043806f82721b96f6730de4e36f51cbc99e4c99b7804e1aeb5726ed06de2"
+      },
+      "summary": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-nva-repair/summary.json",
+        "sha256": "39c599f904a8c29feb1ec3b31ac3f958d02060dd16f2ee8f8cb01c880b3f3cbc"
+      },
+      "state": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-nva-repair/0001/state.json",
+        "sha256": "5907de7e6e43585cadcc063be962f461806ea29d611f177bdfeccb47c21d702b"
+      },
+      "target": 1,
+      "accepted": 1,
+      "rejected": 0,
+      "pending": 0
+    },
+    {
+      "stage": "legacy-unbound-remaining-reference-repair",
+      "input": {
+        "file": ".local/vocabulary-openai/legacy-unbound-remaining-3-20261203/referenceRepair.json",
+        "sha256": "cdf6ca39cc83afff834da81dd96c87ac4a9f72494751a36f2e06d32f3f09e727"
+      },
+      "manifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/manifest.json",
+        "sha256": "cba2c0abecc43205f39d1afb0edba8e5ef08b186e89aa92118b2b22a135c1831"
+      },
+      "summary": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/summary.json",
+        "sha256": "e4b3d812cba6b4d61775334a5a7b055e7fc118a31d4bbc32c835b041b285404b"
+      },
+      "state": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/0001/state.json",
+        "sha256": "a4b6fa9e927d48a971ece0d78659ef26366a214c9c3fe058850810dc1f73d947"
+      },
+      "target": 2,
+      "accepted": 2,
+      "rejected": 0,
+      "pending": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "agenda",
+      "status": "machine-accepted",
+      "originalCanonicalEntryHash": "1b1af2a97bb115430283334677227f019e61a286b0314350378e2fd7b599d15b",
+      "repairParentEntryHash": "0f4e9f5d8c37f99db22d800fae9381b17039b12749fc54f27c32816af95d4023",
+      "entryHash": "f0a5b4879aaf0e7b0f2f8fdedb9d90c4ac003943db0db4f92da1f6eee846e7f6",
+      "parentKind": "saved-rejected-B-not-merged",
+      "predecessorSourceGuard": {
+        "file": "content/quality/legacy-unbound-metadata-source-guard-20261203.json",
+        "sha256": "20fda751eb105b91a6a523df9601ae63fc38146c1f076bf0958bccab2b8a906f",
+        "pointer": "/items/1",
+        "priorStatus": "machine-rejected",
+        "priorIssues": [
+          {
+            "entryId": "agenda",
+            "senseId": "agenda",
+            "context": 3,
+            "rowId": "c_c96f63b870737f146a34626c",
+            "chosen": [
+              "o_96277e9575e844b06df561f2",
+              "o_41d768aa4894b16816da9369"
+            ],
+            "type": "multiple-answers",
+            "detail": "Multiple exact substitutions were judged ordinary fits."
+          }
+        ],
+        "priorAlternateEvidence": [
+          {
+            "issueType": "multiple-answers",
+            "rowId": "c_c96f63b870737f146a34626c",
+            "context": 3,
+            "cloze": "Unlike minutes, which record decisions, the ____ lists topics for the meeting ahead.",
+            "choices": [
+              {
+                "id": "o_96277e9575e844b06df561f2",
+                "senseId": "agenda",
+                "word": "agenda"
+              },
+              {
+                "id": "o_cd1710a8d123657a32fbf50b",
+                "senseId": "delivery",
+                "word": "delivery"
+              },
+              {
+                "id": "o_d902ec73112d3d5fb46b6048",
+                "senseId": "trial",
+                "word": "trial"
+              },
+              {
+                "id": "o_41d768aa4894b16816da9369",
+                "senseId": "committee",
+                "word": "committee"
+              }
+            ],
+            "expectedChoiceId": "o_96277e9575e844b06df561f2",
+            "expectedWord": "agenda",
+            "chosen": [
+              {
+                "id": "o_96277e9575e844b06df561f2",
+                "senseId": "agenda",
+                "word": "agenda"
+              },
+              {
+                "id": "o_41d768aa4894b16816da9369",
+                "senseId": "committee",
+                "word": "committee"
+              }
+            ],
+            "judgement": {
+              "defect": "none",
+              "fits": [
+                true,
+                false,
+                false,
+                true
+              ],
+              "id": "c_c96f63b870737f146a34626c",
+              "reason": ""
+            },
+            "assessment": "Saved machine review evidence; not independently human-adjudicated."
+          }
+        ],
+        "priorDispatchUncertain": false
+      },
+      "parentFingerprintProof": {
+        "manifest": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-nva-repair/manifest.json",
+          "sha256": "72879c32db8e3e81467a59af0146dff0e9985c6546d9ca14d671e160c582cba5"
+        },
+        "state": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-nva-repair/0001/state.json",
+          "sha256": "237a51dcde4916b9146fa9042ec17c012bc417bd86a675398c6cbd95ccd5a07a"
+        },
+        "computedFingerprint": "0eff9c93b3bf64b0f4ba9caf5608480fbe7866260eee918b57824c83152797f0",
+        "savedFingerprint": "0eff9c93b3bf64b0f4ba9caf5608480fbe7866260eee918b57824c83152797f0",
+        "adapterHash": "269871ab99b00abc9b02fec66156148df847bb29ff2816e477db7dbac5f1b490",
+        "match": true
+      },
+      "newFingerprintProof": {
+        "manifest": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-nva-repair/manifest.json",
+          "sha256": "3cba043806f82721b96f6730de4e36f51cbc99e4c99b7804e1aeb5726ed06de2"
+        },
+        "state": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-nva-repair/0001/state.json",
+          "sha256": "5907de7e6e43585cadcc063be962f461806ea29d611f177bdfeccb47c21d702b"
+        },
+        "computedFingerprint": "3aa4c5a80709204faf5479b8e2e25092cc74f61c8e2b4eb97ebacfad40b9ff85",
+        "savedFingerprint": "3aa4c5a80709204faf5479b8e2e25092cc74f61c8e2b4eb97ebacfad40b9ff85",
+        "adapterHash": "269871ab99b00abc9b02fec66156148df847bb29ff2816e477db7dbac5f1b490",
+        "match": true
+      },
+      "sourceInput": {
+        "file": ".local/vocabulary-openai/legacy-unbound-remaining-3-20261203/nvaRepair.json",
+        "sha256": "5433aef4531b78d263134c7b0f67f02897a6f61d95c372720689c1b7b946d5fc",
+        "pointer": "/items/0"
+      },
+      "state": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-nva-repair/0001/state.json",
+        "sha256": "5907de7e6e43585cadcc063be962f461806ea29d611f177bdfeccb47c21d702b",
+        "recordId": "1",
+        "entryPointer": "/records/1/normalizedEntries/0"
+      },
+      "proposal": {
+        "file": "content/proposals/openai-full-legacy-unbound-remaining-nva-repair-0001.json",
+        "sha256": "c7e1a65ae08e33ba5fac3668a6e96a8a0d4ef81eb50904f5599bfd640aaac486",
+        "pointer": "/0",
+        "entryHash": "f0a5b4879aaf0e7b0f2f8fdedb9d90c4ac003943db0db4f92da1f6eee846e7f6"
+      },
+      "metadataChecks": [
+        {
+          "field": "phonetic",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": {
+            "uk": "/əˈdʒendə/",
+            "us": "/əˈdʒendə/"
+          },
+          "actual": {
+            "uk": "/əˈdʒendə/",
+            "us": "/əˈdʒendə/"
+          },
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "forms",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": [
+            "agendas"
+          ],
+          "actual": [
+            "agendas"
+          ],
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "kind",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": "word",
+          "actual": "word",
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "version",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": 1,
+          "actual": 1,
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "variants",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": [],
+          "actual": [],
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "caseSensitive",
+          "expectedPresent": false,
+          "actualPresent": false,
+          "expected": null,
+          "actual": null,
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        }
+      ],
+      "lexicalChecks": [
+        {
+          "field": "id",
+          "expected": "agenda",
+          "actual": "agenda",
+          "exactMatch": true
+        },
+        {
+          "field": "word",
+          "expected": "agenda",
+          "actual": "agenda",
+          "exactMatch": true
+        },
+        {
+          "field": "senseCount",
+          "expected": 1,
+          "actual": 1,
+          "exactMatch": true
+        },
+        {
+          "field": "sense.id",
+          "expected": "agenda",
+          "actual": "agenda",
+          "exactMatch": true
+        },
+        {
+          "field": "sense.pos",
+          "expected": "n.",
+          "actual": "n.",
+          "exactMatch": true
+        },
+        {
+          "field": "sense.meaning",
+          "expected": "议程；议事日程",
+          "actual": "议程；议事日程",
+          "exactMatch": true
+        }
+      ],
+      "metadataExact": true,
+      "lexicalExact": true,
+      "generationRawPresent": true,
+      "reviewRawPresent": true,
+      "generateRawSavedObjectSHA256": "3591a13d06692f20c9f2d25c9b6da54a5d280b0e7cfd3d581b61e2071bad50a9",
+      "reviewRawSavedObjectSHA256": "fbe85e5b0a373cbca7d20151051d7bc88e0da627b9de9be5a078a5406d11badc",
+      "phaseTransports": {
+        "generate": {
+          "profile": "xigong-us",
+          "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+          "model": "gpt-6.1-sol",
+          "referencePricing": {
+            "inputUsdPerMillion": 2.5,
+            "outputUsdPerMillion": 10,
+            "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+          },
+          "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+          "providerActualBill": false,
+          "providerActualPriceKnown": false,
+          "referenceIsProviderUpperBound": false,
+          "segmentId": "d532244a72ea39b162c2b1bd",
+          "dispatchedAt": 1796301051544
+        },
+        "review": {
+          "profile": "xigong-us",
+          "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+          "model": "gpt-6.1-sol",
+          "referencePricing": {
+            "inputUsdPerMillion": 2.5,
+            "outputUsdPerMillion": 10,
+            "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+          },
+          "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+          "providerActualBill": false,
+          "providerActualPriceKnown": false,
+          "referenceIsProviderUpperBound": false,
+          "segmentId": "d532244a72ea39b162c2b1bd",
+          "dispatchedAt": 1796301059590
+        }
+      },
+      "verdict": {
+        "ok": true,
+        "issues": [],
+        "judgements": [
+          {
+            "id": "c_c96f63b870737f146a34626c",
+            "entryId": "agenda",
+            "senseId": "agenda",
+            "context": 3,
+            "fits": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "chosen": [
+              "o_96277e9575e844b06df561f2"
+            ],
+            "defect": "none",
+            "reason": "",
+            "expectedChoiceId": "o_96277e9575e844b06df561f2",
+            "matches": true
+          },
+          {
+            "id": "c_e2cb91822f34405fbe1752cf",
+            "entryId": "agenda",
+            "senseId": "agenda",
+            "context": 1,
+            "fits": [
+              false,
+              false,
+              true,
+              false
+            ],
+            "chosen": [
+              "o_d584184fbfb44e90521c8530"
+            ],
+            "defect": "none",
+            "reason": "",
+            "expectedChoiceId": "o_d584184fbfb44e90521c8530",
+            "matches": true
+          },
+          {
+            "id": "c_a24a3d4ab032919fbc88f786",
+            "entryId": "agenda",
+            "senseId": "agenda",
+            "context": 2,
+            "fits": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "chosen": [
+              "o_003da0fb30dc8bbcc863dd0a"
+            ],
+            "defect": "none",
+            "reason": "",
+            "expectedChoiceId": "o_003da0fb30dc8bbcc863dd0a",
+            "matches": true
+          }
+        ],
+        "protocolHash": "269871ab99b00abc9b02fec66156148df847bb29ff2816e477db7dbac5f1b490",
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "originalCanonicalUnchanged": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "ago",
+      "status": "machine-accepted",
+      "originalCanonicalEntryHash": "4f5a0bd805ee7a388e1162792c5dc753a08107d77e885c9a10b8769618410448",
+      "repairParentEntryHash": "4f5a0bd805ee7a388e1162792c5dc753a08107d77e885c9a10b8769618410448",
+      "entryHash": "0f5c536893ba68ffd85ac4bcbd09b03cae65627712b02e152c90eed526da8325",
+      "parentKind": "original-canonical-after-no-response",
+      "predecessorSourceGuard": {
+        "file": "content/quality/legacy-unbound-metadata-source-guard-20261203.json",
+        "sha256": "20fda751eb105b91a6a523df9601ae63fc38146c1f076bf0958bccab2b8a906f",
+        "pointer": "/items/10",
+        "priorStatus": "pending",
+        "priorIssues": [],
+        "priorAlternateEvidence": [],
+        "priorDispatchUncertain": true
+      },
+      "parentFingerprintProof": {
+        "manifest": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-reference-repair/manifest.json",
+          "sha256": "9f57cef0010abc2ef45e65d7a771b2618a0827dd86b413e5a82a23305fbb650b"
+        },
+        "state": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-reference-repair/0002/state.json",
+          "sha256": "39c5992ab50adb95250a4c02964261d54666b19abba9323134332027c4fd93de"
+        },
+        "computedFingerprint": "95e8229cd231b90c0de231b6a57712ae310bf19a6c41bc6fda1d3852cfbdf022",
+        "savedFingerprint": "95e8229cd231b90c0de231b6a57712ae310bf19a6c41bc6fda1d3852cfbdf022",
+        "adapterHash": "7cb1bfb5abe8ad437857ab1a143d4d81e022cf678cd1ab9bf237a53473988cb3",
+        "match": true
+      },
+      "newFingerprintProof": {
+        "manifest": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/manifest.json",
+          "sha256": "cba2c0abecc43205f39d1afb0edba8e5ef08b186e89aa92118b2b22a135c1831"
+        },
+        "state": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/0001/state.json",
+          "sha256": "a4b6fa9e927d48a971ece0d78659ef26366a214c9c3fe058850810dc1f73d947"
+        },
+        "computedFingerprint": "97d6e7ba1cb727d37b8896d4b1d99168eed9a42285b4f87dfcc25d2c78d3b05a",
+        "savedFingerprint": "97d6e7ba1cb727d37b8896d4b1d99168eed9a42285b4f87dfcc25d2c78d3b05a",
+        "adapterHash": "10213825f6bc360e6af68f5f01bc1c6d4d27315c5bd519616ff9f45532a06dc1",
+        "match": true
+      },
+      "sourceInput": {
+        "file": ".local/vocabulary-openai/legacy-unbound-remaining-3-20261203/referenceRepair.json",
+        "sha256": "cdf6ca39cc83afff834da81dd96c87ac4a9f72494751a36f2e06d32f3f09e727",
+        "pointer": "/items/0"
+      },
+      "state": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/0001/state.json",
+        "sha256": "a4b6fa9e927d48a971ece0d78659ef26366a214c9c3fe058850810dc1f73d947",
+        "recordId": "1",
+        "entryPointer": "/records/1/normalizedEntries/0"
+      },
+      "proposal": {
+        "file": "content/proposals/openai-full-legacy-unbound-remaining-reference-repair-0001.json",
+        "sha256": "6b437278652542e5271c66bbdbb02c64972a8e303eb5baeec8f6190a358cd606",
+        "pointer": "/0",
+        "entryHash": "0f5c536893ba68ffd85ac4bcbd09b03cae65627712b02e152c90eed526da8325"
+      },
+      "metadataChecks": [
+        {
+          "field": "phonetic",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": {
+            "us": "/əˈɡoʊ/",
+            "uk": "/əˈɡəʊ/"
+          },
+          "actual": {
+            "uk": "/əˈɡəʊ/",
+            "us": "/əˈɡoʊ/"
+          },
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "forms",
+          "expectedPresent": false,
+          "actualPresent": false,
+          "expected": null,
+          "actual": null,
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "kind",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": "word",
+          "actual": "word",
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "version",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": 1,
+          "actual": 1,
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "variants",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": [],
+          "actual": [],
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "caseSensitive",
+          "expectedPresent": false,
+          "actualPresent": false,
+          "expected": null,
+          "actual": null,
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        }
+      ],
+      "lexicalChecks": [
+        {
+          "field": "id",
+          "expected": "ago",
+          "actual": "ago",
+          "exactMatch": true
+        },
+        {
+          "field": "word",
+          "expected": "ago",
+          "actual": "ago",
+          "exactMatch": true
+        },
+        {
+          "field": "senseCount",
+          "expected": 1,
+          "actual": 1,
+          "exactMatch": true
+        },
+        {
+          "field": "sense.id",
+          "expected": "ago",
+          "actual": "ago",
+          "exactMatch": true
+        },
+        {
+          "field": "sense.pos",
+          "expected": "adv.",
+          "actual": "adv.",
+          "exactMatch": true
+        },
+        {
+          "field": "sense.meaning",
+          "expected": "以前",
+          "actual": "以前",
+          "exactMatch": true
+        }
+      ],
+      "metadataExact": true,
+      "lexicalExact": true,
+      "generationRawPresent": true,
+      "reviewRawPresent": true,
+      "generateRawSavedObjectSHA256": "82148b80805a7853dcb5ef0b1445778ed061335eead57d9c221531e7cdd0b322",
+      "reviewRawSavedObjectSHA256": "ab658a5dec6f4a5179facf53431496f6b116d1ecb6272320a6f33c92e3b47d76",
+      "phaseTransports": {
+        "generate": {
+          "profile": "xigong-us",
+          "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+          "model": "gpt-6.1-sol",
+          "referencePricing": {
+            "inputUsdPerMillion": 2.5,
+            "outputUsdPerMillion": 10,
+            "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+          },
+          "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+          "providerActualBill": false,
+          "providerActualPriceKnown": false,
+          "referenceIsProviderUpperBound": false,
+          "segmentId": "fac0ac68872009c3342051ec",
+          "dispatchedAt": 1796301067069
+        },
+        "review": {
+          "profile": "xigong-us",
+          "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+          "model": "gpt-6.1-sol",
+          "referencePricing": {
+            "inputUsdPerMillion": 2.5,
+            "outputUsdPerMillion": 10,
+            "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+          },
+          "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+          "providerActualBill": false,
+          "providerActualPriceKnown": false,
+          "referenceIsProviderUpperBound": false,
+          "segmentId": "fac0ac68872009c3342051ec",
+          "dispatchedAt": 1796301078065
+        }
+      },
+      "verdict": {
+        "ok": true,
+        "issues": [],
+        "judgements": [
+          {
+            "id": "rc_d87fdb9d14573437b930e4ac",
+            "entryId": "ago",
+            "senseId": "ago",
+            "context": 1,
+            "fits": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "chosen": [
+              "ro_909f202d4e74dc092e1c8ba8"
+            ],
+            "defect": "none",
+            "reason": "",
+            "expectedChoiceId": "ro_909f202d4e74dc092e1c8ba8",
+            "matches": true
+          },
+          {
+            "id": "rc_0bb5f12504d47a570e060075",
+            "entryId": "ago",
+            "senseId": "ago",
+            "context": 2,
+            "fits": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "chosen": [
+              "ro_5e3475d2d95cdabd40ba78b7"
+            ],
+            "defect": "none",
+            "reason": "",
+            "expectedChoiceId": "ro_5e3475d2d95cdabd40ba78b7",
+            "matches": true
+          },
+          {
+            "id": "rc_52c58e3ad8f8594bfd5553c5",
+            "entryId": "ago",
+            "senseId": "ago",
+            "context": 3,
+            "fits": [
+              false,
+              false,
+              false,
+              true
+            ],
+            "chosen": [
+              "ro_e24d0f28cef8c3abb26b5aca"
+            ],
+            "defect": "none",
+            "reason": "",
+            "expectedChoiceId": "ro_e24d0f28cef8c3abb26b5aca",
+            "matches": true
+          }
+        ],
+        "protocolHash": "10213825f6bc360e6af68f5f01bc1c6d4d27315c5bd519616ff9f45532a06dc1",
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "qualityProtocolHash": "269871ab99b00abc9b02fec66156148df847bb29ff2816e477db7dbac5f1b490",
+        "referenceProtocolHash": "426a6d65a5298941b9c89343a8f822eb8ceb7043cf55e4788b5403d1fd6e0a83",
+        "referenceAdapterHash": "59ab4d3950d37ecaf0a1d235bb688fb8c5ba863cba95d8a2b859db871046de26",
+        "entryMetadata": [
+          {
+            "ok": true,
+            "entryId": "ago",
+            "entryHash": "0f5c536893ba68ffd85ac4bcbd09b03cae65627712b02e152c90eed526da8325",
+            "errors": [],
+            "warnings": [],
+            "candidateSources": [
+              {
+                "id": "often",
+                "word": "often",
+                "pos": "adv.",
+                "meaning": "经常",
+                "status": "reference",
+                "sourceRefs": [
+                  {
+                    "scopeId": "cet4-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:03313",
+                    "bookId": "cet4",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "often/oftentimes",
+                    "headword": "often",
+                    "variants": [
+                      "oftentimes"
+                    ],
+                    "homograph": null,
+                    "page": 94,
+                    "pdfPage": 99,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "cet6-full-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:03313",
+                    "bookId": "cet6",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "often/oftentimes",
+                    "headword": "often",
+                    "variants": [
+                      "oftentimes"
+                    ],
+                    "homograph": null,
+                    "page": 94,
+                    "pdfPage": 99,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "hvet-english-2021",
+                    "sourceId": "hvet-english-2021",
+                    "entryId": "hvet-english-2021:01814",
+                    "bookId": "gd-upgrade",
+                    "scopeStatus": "extracted",
+                    "raw": "often",
+                    "headword": "often",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 44,
+                    "pdfPage": 46,
+                    "grade": "entry"
+                  }
+                ],
+                "source": {
+                  "id": "ecdict",
+                  "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+                  "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+                }
+              },
+              {
+                "id": "invariably",
+                "word": "invariably",
+                "pos": "adv.",
+                "meaning": "不变化地",
+                "status": "reference",
+                "sourceRefs": [
+                  {
+                    "scopeId": "cet4-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:02627",
+                    "bookId": "cet4",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "invariably",
+                    "headword": "invariably",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 78,
+                    "pdfPage": 83,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "cet6-full-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:02627",
+                    "bookId": "cet6",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "invariably",
+                    "headword": "invariably",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 78,
+                    "pdfPage": 83,
+                    "grade": "cet4"
+                  }
+                ],
+                "source": {
+                  "id": "ecdict",
+                  "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+                  "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+                }
+              },
+              {
+                "id": "probably",
+                "word": "probably",
+                "pos": "adv.",
+                "meaning": "大概",
+                "status": "reference",
+                "sourceRefs": [
+                  {
+                    "scopeId": "hvet-english-2021",
+                    "sourceId": "hvet-english-2021",
+                    "entryId": "hvet-english-2021:02055",
+                    "bookId": "gd-upgrade",
+                    "scopeStatus": "extracted",
+                    "raw": "probably",
+                    "headword": "probably",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 47,
+                    "pdfPage": 49,
+                    "grade": "entry"
+                  }
+                ],
+                "source": {
+                  "id": "ecdict",
+                  "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+                  "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+                }
+              }
+            ],
+            "compatibility": [
+              {
+                "id": "often",
+                "targetPos": "adv.",
+                "candidatePos": "adv.",
+                "family": null
+              },
+              {
+                "id": "invariably",
+                "targetPos": "adv.",
+                "candidatePos": "adv.",
+                "family": null
+              },
+              {
+                "id": "probably",
+                "targetPos": "adv.",
+                "candidatePos": "adv.",
+                "family": null
+              }
+            ],
+            "dependenciesPending": [
+              {
+                "id": "often",
+                "reason": "complete-entry-missing",
+                "sourceRefs": [
+                  {
+                    "scopeId": "cet4-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:03313",
+                    "bookId": "cet4",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "often/oftentimes",
+                    "headword": "often",
+                    "variants": [
+                      "oftentimes"
+                    ],
+                    "homograph": null,
+                    "page": 94,
+                    "pdfPage": 99,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "cet6-full-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:03313",
+                    "bookId": "cet6",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "often/oftentimes",
+                    "headword": "often",
+                    "variants": [
+                      "oftentimes"
+                    ],
+                    "homograph": null,
+                    "page": 94,
+                    "pdfPage": 99,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "hvet-english-2021",
+                    "sourceId": "hvet-english-2021",
+                    "entryId": "hvet-english-2021:01814",
+                    "bookId": "gd-upgrade",
+                    "scopeStatus": "extracted",
+                    "raw": "often",
+                    "headword": "often",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 44,
+                    "pdfPage": 46,
+                    "grade": "entry"
+                  }
+                ]
+              },
+              {
+                "id": "invariably",
+                "reason": "complete-entry-missing",
+                "sourceRefs": [
+                  {
+                    "scopeId": "cet4-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:02627",
+                    "bookId": "cet4",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "invariably",
+                    "headword": "invariably",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 78,
+                    "pdfPage": 83,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "cet6-full-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:02627",
+                    "bookId": "cet6",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "invariably",
+                    "headword": "invariably",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 78,
+                    "pdfPage": 83,
+                    "grade": "cet4"
+                  }
+                ]
+              },
+              {
+                "id": "probably",
+                "reason": "complete-entry-missing",
+                "sourceRefs": [
+                  {
+                    "scopeId": "hvet-english-2021",
+                    "sourceId": "hvet-english-2021",
+                    "entryId": "hvet-english-2021:02055",
+                    "bookId": "gd-upgrade",
+                    "scopeStatus": "extracted",
+                    "raw": "probably",
+                    "headword": "probably",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 47,
+                    "pdfPage": 49,
+                    "grade": "entry"
+                  }
+                ]
+              }
+            ],
+            "directDependenciesPresent": false,
+            "dependenciesClosed": false,
+            "closureStatus": "not-checked",
+            "requiresClosure": true,
+            "requiresHumanReview": true,
+            "humanReviewed": false,
+            "publicationApproved": false
+          }
+        ],
+        "dependenciesPending": [
+          {
+            "id": "often",
+            "reason": "complete-entry-missing",
+            "sourceRefs": [
+              {
+                "scopeId": "cet4-2016",
+                "sourceId": "cet-english-2016",
+                "entryId": "cet-english-2016:03313",
+                "bookId": "cet4",
+                "scopeStatus": "extracted-count-review",
+                "raw": "often/oftentimes",
+                "headword": "often",
+                "variants": [
+                  "oftentimes"
+                ],
+                "homograph": null,
+                "page": 94,
+                "pdfPage": 99,
+                "grade": "cet4"
+              },
+              {
+                "scopeId": "cet6-full-2016",
+                "sourceId": "cet-english-2016",
+                "entryId": "cet-english-2016:03313",
+                "bookId": "cet6",
+                "scopeStatus": "extracted-count-review",
+                "raw": "often/oftentimes",
+                "headword": "often",
+                "variants": [
+                  "oftentimes"
+                ],
+                "homograph": null,
+                "page": 94,
+                "pdfPage": 99,
+                "grade": "cet4"
+              },
+              {
+                "scopeId": "hvet-english-2021",
+                "sourceId": "hvet-english-2021",
+                "entryId": "hvet-english-2021:01814",
+                "bookId": "gd-upgrade",
+                "scopeStatus": "extracted",
+                "raw": "often",
+                "headword": "often",
+                "variants": [],
+                "homograph": null,
+                "page": 44,
+                "pdfPage": 46,
+                "grade": "entry"
+              }
+            ]
+          },
+          {
+            "id": "invariably",
+            "reason": "complete-entry-missing",
+            "sourceRefs": [
+              {
+                "scopeId": "cet4-2016",
+                "sourceId": "cet-english-2016",
+                "entryId": "cet-english-2016:02627",
+                "bookId": "cet4",
+                "scopeStatus": "extracted-count-review",
+                "raw": "invariably",
+                "headword": "invariably",
+                "variants": [],
+                "homograph": null,
+                "page": 78,
+                "pdfPage": 83,
+                "grade": "cet4"
+              },
+              {
+                "scopeId": "cet6-full-2016",
+                "sourceId": "cet-english-2016",
+                "entryId": "cet-english-2016:02627",
+                "bookId": "cet6",
+                "scopeStatus": "extracted-count-review",
+                "raw": "invariably",
+                "headword": "invariably",
+                "variants": [],
+                "homograph": null,
+                "page": 78,
+                "pdfPage": 83,
+                "grade": "cet4"
+              }
+            ]
+          },
+          {
+            "id": "probably",
+            "reason": "complete-entry-missing",
+            "sourceRefs": [
+              {
+                "scopeId": "hvet-english-2021",
+                "sourceId": "hvet-english-2021",
+                "entryId": "hvet-english-2021:02055",
+                "bookId": "gd-upgrade",
+                "scopeStatus": "extracted",
+                "raw": "probably",
+                "headword": "probably",
+                "variants": [],
+                "homograph": null,
+                "page": 47,
+                "pdfPage": 49,
+                "grade": "entry"
+              }
+            ]
+          }
+        ],
+        "requiresClosure": true,
+        "requiresHumanReview": true
+      },
+      "originalCanonicalUnchanged": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "anew",
+      "status": "machine-accepted",
+      "originalCanonicalEntryHash": "b012f9278bd04a25052d1a50df90467f191eeccc6613ec5b08e7dd79dae3558c",
+      "repairParentEntryHash": "492b8040e7b40902babd7fda388be4d261f102e1292db26a55da5b3973b51d55",
+      "entryHash": "5b274d8fc89a07199e51e9cc3b08a21641a20fe955471806d54c7ecabd6985d2",
+      "parentKind": "saved-rejected-B-not-merged",
+      "predecessorSourceGuard": {
+        "file": "content/quality/legacy-unbound-metadata-source-guard-20261203.json",
+        "sha256": "20fda751eb105b91a6a523df9601ae63fc38146c1f076bf0958bccab2b8a906f",
+        "pointer": "/items/15",
+        "priorStatus": "machine-rejected",
+        "priorIssues": [
+          {
+            "entryId": "anew",
+            "senseId": "anew",
+            "context": 2,
+            "rowId": "rc_7d8bf10463fef5f23afd2e02",
+            "chosen": [
+              "ro_fe73d7c997ccaffdcd06edf7",
+              "ro_f0c9d8171d5e4736e21fbe76"
+            ],
+            "type": "multiple-answers",
+            "detail": "Multiple exact substitutions were judged ordinary fits."
+          }
+        ],
+        "priorAlternateEvidence": [
+          {
+            "issueType": "multiple-answers",
+            "rowId": "rc_7d8bf10463fef5f23afd2e02",
+            "context": 2,
+            "cloze": "Erase the entire drawing and draw it ____ from scratch now; only one replacement is allowed.",
+            "choices": [
+              {
+                "id": "ro_335a16a7290eeb8adbcd31cd",
+                "senseId": "however",
+                "word": "however"
+              },
+              {
+                "id": "ro_fe73d7c997ccaffdcd06edf7",
+                "senseId": "anew",
+                "word": "anew"
+              },
+              {
+                "id": "ro_8390dab046a4e9f4a63c977e",
+                "senseId": "sometimes",
+                "word": "sometimes"
+              },
+              {
+                "id": "ro_f0c9d8171d5e4736e21fbe76",
+                "senseId": "partly",
+                "word": "partly"
+              }
+            ],
+            "expectedChoiceId": "ro_fe73d7c997ccaffdcd06edf7",
+            "expectedWord": "anew",
+            "chosen": [
+              {
+                "id": "ro_fe73d7c997ccaffdcd06edf7",
+                "senseId": "anew",
+                "word": "anew"
+              },
+              {
+                "id": "ro_f0c9d8171d5e4736e21fbe76",
+                "senseId": "partly",
+                "word": "partly"
+              }
+            ],
+            "judgement": {
+              "defect": "none",
+              "fits": [
+                false,
+                true,
+                false,
+                true
+              ],
+              "id": "rc_7d8bf10463fef5f23afd2e02",
+              "reason": ""
+            },
+            "assessment": "Saved machine review evidence; not independently human-adjudicated."
+          }
+        ],
+        "priorDispatchUncertain": false
+      },
+      "parentFingerprintProof": {
+        "manifest": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-reference-repair/manifest.json",
+          "sha256": "9f57cef0010abc2ef45e65d7a771b2618a0827dd86b413e5a82a23305fbb650b"
+        },
+        "state": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-reference-repair/0003/state.json",
+          "sha256": "9f31ad4480520898e838b4ea38a1a62ffd16cc9cbb86b30d5ef56124b35c13a0"
+        },
+        "computedFingerprint": "f3db4c79e3f641b8f07d27139b5045536d68188812ab0e2a94957306d1cfcdae",
+        "savedFingerprint": "f3db4c79e3f641b8f07d27139b5045536d68188812ab0e2a94957306d1cfcdae",
+        "adapterHash": "df91f5a77409288493aded51906eb9101e9555e7f5843302389534a085b5e6bc",
+        "match": true
+      },
+      "newFingerprintProof": {
+        "manifest": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/manifest.json",
+          "sha256": "cba2c0abecc43205f39d1afb0edba8e5ef08b186e89aa92118b2b22a135c1831"
+        },
+        "state": {
+          "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/0001/state.json",
+          "sha256": "a4b6fa9e927d48a971ece0d78659ef26366a214c9c3fe058850810dc1f73d947"
+        },
+        "computedFingerprint": "97d6e7ba1cb727d37b8896d4b1d99168eed9a42285b4f87dfcc25d2c78d3b05a",
+        "savedFingerprint": "97d6e7ba1cb727d37b8896d4b1d99168eed9a42285b4f87dfcc25d2c78d3b05a",
+        "adapterHash": "10213825f6bc360e6af68f5f01bc1c6d4d27315c5bd519616ff9f45532a06dc1",
+        "match": true
+      },
+      "sourceInput": {
+        "file": ".local/vocabulary-openai/legacy-unbound-remaining-3-20261203/referenceRepair.json",
+        "sha256": "cdf6ca39cc83afff834da81dd96c87ac4a9f72494751a36f2e06d32f3f09e727",
+        "pointer": "/items/1"
+      },
+      "state": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/0001/state.json",
+        "sha256": "a4b6fa9e927d48a971ece0d78659ef26366a214c9c3fe058850810dc1f73d947",
+        "recordId": "2",
+        "entryPointer": "/records/2/normalizedEntries/0"
+      },
+      "proposal": {
+        "file": "content/proposals/openai-full-legacy-unbound-remaining-reference-repair-0001.json",
+        "sha256": "6b437278652542e5271c66bbdbb02c64972a8e303eb5baeec8f6190a358cd606",
+        "pointer": "/1",
+        "entryHash": "5b274d8fc89a07199e51e9cc3b08a21641a20fe955471806d54c7ecabd6985d2"
+      },
+      "metadataChecks": [
+        {
+          "field": "phonetic",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": {
+            "uk": "/əˈnjuː/",
+            "us": "/əˈnuː/"
+          },
+          "actual": {
+            "uk": "/əˈnjuː/",
+            "us": "/əˈnuː/"
+          },
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "forms",
+          "expectedPresent": false,
+          "actualPresent": false,
+          "expected": null,
+          "actual": null,
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "kind",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": "word",
+          "actual": "word",
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "version",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": 1,
+          "actual": 1,
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "variants",
+          "expectedPresent": true,
+          "actualPresent": true,
+          "expected": [],
+          "actual": [],
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        },
+        {
+          "field": "caseSensitive",
+          "expectedPresent": false,
+          "actualPresent": false,
+          "expected": null,
+          "actual": null,
+          "exactMatch": true,
+          "formsAbsentEmptyEquivalent": false,
+          "semanticEquivalenceUsedToPass": false
+        }
+      ],
+      "lexicalChecks": [
+        {
+          "field": "id",
+          "expected": "anew",
+          "actual": "anew",
+          "exactMatch": true
+        },
+        {
+          "field": "word",
+          "expected": "anew",
+          "actual": "anew",
+          "exactMatch": true
+        },
+        {
+          "field": "senseCount",
+          "expected": 1,
+          "actual": 1,
+          "exactMatch": true
+        },
+        {
+          "field": "sense.id",
+          "expected": "anew",
+          "actual": "anew",
+          "exactMatch": true
+        },
+        {
+          "field": "sense.pos",
+          "expected": "adv.",
+          "actual": "adv.",
+          "exactMatch": true
+        },
+        {
+          "field": "sense.meaning",
+          "expected": "重新；再",
+          "actual": "重新；再",
+          "exactMatch": true
+        }
+      ],
+      "metadataExact": true,
+      "lexicalExact": true,
+      "generationRawPresent": true,
+      "reviewRawPresent": true,
+      "generateRawSavedObjectSHA256": "2bc97c487b31c697ad9fa033798c2c5d0efa93d6531f8b390b8b8b103382b8fd",
+      "reviewRawSavedObjectSHA256": "76f8b1cfe3da5b103b25fda11262af1ee2c85cae4ac59a9dd5a314823b8cd3bc",
+      "phaseTransports": {
+        "generate": {
+          "profile": "xigong-us",
+          "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+          "model": "gpt-6.1-sol",
+          "referencePricing": {
+            "inputUsdPerMillion": 2.5,
+            "outputUsdPerMillion": 10,
+            "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+          },
+          "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+          "providerActualBill": false,
+          "providerActualPriceKnown": false,
+          "referenceIsProviderUpperBound": false,
+          "segmentId": "fac0ac68872009c3342051ec",
+          "dispatchedAt": 1796301067076
+        },
+        "review": {
+          "profile": "xigong-us",
+          "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+          "model": "gpt-6.1-sol",
+          "referencePricing": {
+            "inputUsdPerMillion": 2.5,
+            "outputUsdPerMillion": 10,
+            "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+          },
+          "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+          "providerActualBill": false,
+          "providerActualPriceKnown": false,
+          "referenceIsProviderUpperBound": false,
+          "segmentId": "fac0ac68872009c3342051ec",
+          "dispatchedAt": 1796301092251
+        }
+      },
+      "verdict": {
+        "ok": true,
+        "issues": [],
+        "judgements": [
+          {
+            "id": "rc_dca46ee4004a5ca159d59a4c",
+            "entryId": "anew",
+            "senseId": "anew",
+            "context": 3,
+            "fits": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "chosen": [
+              "ro_6c05b0cf0c4c792aa1f39f70"
+            ],
+            "defect": "none",
+            "reason": "",
+            "expectedChoiceId": "ro_6c05b0cf0c4c792aa1f39f70",
+            "matches": true
+          },
+          {
+            "id": "rc_7d8bf10463fef5f23afd2e02",
+            "entryId": "anew",
+            "senseId": "anew",
+            "context": 2,
+            "fits": [
+              false,
+              true,
+              false,
+              false
+            ],
+            "chosen": [
+              "ro_fe73d7c997ccaffdcd06edf7"
+            ],
+            "defect": "none",
+            "reason": "",
+            "expectedChoiceId": "ro_fe73d7c997ccaffdcd06edf7",
+            "matches": true
+          },
+          {
+            "id": "rc_578a851ea87b257e4acc8b3a",
+            "entryId": "anew",
+            "senseId": "anew",
+            "context": 1,
+            "fits": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "chosen": [
+              "ro_d1691994f5dafb7156500e32"
+            ],
+            "defect": "none",
+            "reason": "",
+            "expectedChoiceId": "ro_d1691994f5dafb7156500e32",
+            "matches": true
+          }
+        ],
+        "protocolHash": "10213825f6bc360e6af68f5f01bc1c6d4d27315c5bd519616ff9f45532a06dc1",
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "qualityProtocolHash": "269871ab99b00abc9b02fec66156148df847bb29ff2816e477db7dbac5f1b490",
+        "referenceProtocolHash": "426a6d65a5298941b9c89343a8f822eb8ceb7043cf55e4788b5403d1fd6e0a83",
+        "referenceAdapterHash": "59ab4d3950d37ecaf0a1d235bb688fb8c5ba863cba95d8a2b859db871046de26",
+        "entryMetadata": [
+          {
+            "ok": true,
+            "entryId": "anew",
+            "entryHash": "5b274d8fc89a07199e51e9cc3b08a21641a20fe955471806d54c7ecabd6985d2",
+            "errors": [],
+            "warnings": [],
+            "candidateSources": [
+              {
+                "id": "sometimes",
+                "word": "sometimes",
+                "pos": "adv.",
+                "meaning": "有时",
+                "status": "reference",
+                "sourceRefs": [
+                  {
+                    "scopeId": "cet4-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:04430",
+                    "bookId": "cet4",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "sometimes",
+                    "headword": "sometimes",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 121,
+                    "pdfPage": 126,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "cet6-full-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:04430",
+                    "bookId": "cet6",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "sometimes",
+                    "headword": "sometimes",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 121,
+                    "pdfPage": 126,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "hvet-english-2021",
+                    "sourceId": "hvet-english-2021",
+                    "entryId": "hvet-english-2021:02456",
+                    "bookId": "gd-upgrade",
+                    "scopeStatus": "extracted",
+                    "raw": "sometimes",
+                    "headword": "sometimes",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 52,
+                    "pdfPage": 54,
+                    "grade": "entry"
+                  }
+                ],
+                "source": {
+                  "id": "ecdict",
+                  "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+                  "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+                }
+              },
+              {
+                "id": "as",
+                "word": "as",
+                "pos": "adv.",
+                "meaning": "同样地",
+                "status": "reference",
+                "sourceRefs": [
+                  {
+                    "scopeId": "cet4-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:00288",
+                    "bookId": "cet4",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "as",
+                    "headword": "as",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 22,
+                    "pdfPage": 27,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "cet6-full-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:00288",
+                    "bookId": "cet6",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "as",
+                    "headword": "as",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 22,
+                    "pdfPage": 27,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "hvet-english-2021",
+                    "sourceId": "hvet-english-2021",
+                    "entryId": "hvet-english-2021:00161",
+                    "bookId": "gd-upgrade",
+                    "scopeStatus": "extracted",
+                    "raw": "as",
+                    "headword": "as",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 23,
+                    "pdfPage": 25,
+                    "grade": "entry"
+                  }
+                ],
+                "source": {
+                  "id": "ecdict",
+                  "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+                  "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+                }
+              },
+              {
+                "id": "very",
+                "word": "very",
+                "pos": "adv.",
+                "meaning": "非常",
+                "status": "reference",
+                "sourceRefs": [
+                  {
+                    "scopeId": "cet4-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:05144",
+                    "bookId": "cet4",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "very",
+                    "headword": "very",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 138,
+                    "pdfPage": 143,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "cet6-full-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:05144",
+                    "bookId": "cet6",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "very",
+                    "headword": "very",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 138,
+                    "pdfPage": 143,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "hvet-english-2021",
+                    "sourceId": "hvet-english-2021",
+                    "entryId": "hvet-english-2021:02846",
+                    "bookId": "gd-upgrade",
+                    "scopeStatus": "extracted",
+                    "raw": "very",
+                    "headword": "very",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 57,
+                    "pdfPage": 59,
+                    "grade": "entry"
+                  }
+                ],
+                "source": {
+                  "id": "ecdict",
+                  "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+                  "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+                }
+              }
+            ],
+            "compatibility": [
+              {
+                "id": "sometimes",
+                "targetPos": "adv.",
+                "candidatePos": "adv.",
+                "family": null
+              },
+              {
+                "id": "as",
+                "targetPos": "adv.",
+                "candidatePos": "adv.",
+                "family": null
+              },
+              {
+                "id": "very",
+                "targetPos": "adv.",
+                "candidatePos": "adv.",
+                "family": null
+              }
+            ],
+            "dependenciesPending": [
+              {
+                "id": "sometimes",
+                "reason": "complete-entry-missing",
+                "sourceRefs": [
+                  {
+                    "scopeId": "cet4-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:04430",
+                    "bookId": "cet4",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "sometimes",
+                    "headword": "sometimes",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 121,
+                    "pdfPage": 126,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "cet6-full-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:04430",
+                    "bookId": "cet6",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "sometimes",
+                    "headword": "sometimes",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 121,
+                    "pdfPage": 126,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "hvet-english-2021",
+                    "sourceId": "hvet-english-2021",
+                    "entryId": "hvet-english-2021:02456",
+                    "bookId": "gd-upgrade",
+                    "scopeStatus": "extracted",
+                    "raw": "sometimes",
+                    "headword": "sometimes",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 52,
+                    "pdfPage": 54,
+                    "grade": "entry"
+                  }
+                ]
+              },
+              {
+                "id": "as",
+                "reason": "complete-entry-missing",
+                "sourceRefs": [
+                  {
+                    "scopeId": "cet4-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:00288",
+                    "bookId": "cet4",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "as",
+                    "headword": "as",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 22,
+                    "pdfPage": 27,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "cet6-full-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:00288",
+                    "bookId": "cet6",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "as",
+                    "headword": "as",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 22,
+                    "pdfPage": 27,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "hvet-english-2021",
+                    "sourceId": "hvet-english-2021",
+                    "entryId": "hvet-english-2021:00161",
+                    "bookId": "gd-upgrade",
+                    "scopeStatus": "extracted",
+                    "raw": "as",
+                    "headword": "as",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 23,
+                    "pdfPage": 25,
+                    "grade": "entry"
+                  }
+                ]
+              },
+              {
+                "id": "very",
+                "reason": "complete-entry-missing",
+                "sourceRefs": [
+                  {
+                    "scopeId": "cet4-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:05144",
+                    "bookId": "cet4",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "very",
+                    "headword": "very",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 138,
+                    "pdfPage": 143,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "cet6-full-2016",
+                    "sourceId": "cet-english-2016",
+                    "entryId": "cet-english-2016:05144",
+                    "bookId": "cet6",
+                    "scopeStatus": "extracted-count-review",
+                    "raw": "very",
+                    "headword": "very",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 138,
+                    "pdfPage": 143,
+                    "grade": "cet4"
+                  },
+                  {
+                    "scopeId": "hvet-english-2021",
+                    "sourceId": "hvet-english-2021",
+                    "entryId": "hvet-english-2021:02846",
+                    "bookId": "gd-upgrade",
+                    "scopeStatus": "extracted",
+                    "raw": "very",
+                    "headword": "very",
+                    "variants": [],
+                    "homograph": null,
+                    "page": 57,
+                    "pdfPage": 59,
+                    "grade": "entry"
+                  }
+                ]
+              }
+            ],
+            "directDependenciesPresent": false,
+            "dependenciesClosed": false,
+            "closureStatus": "not-checked",
+            "requiresClosure": true,
+            "requiresHumanReview": true,
+            "humanReviewed": false,
+            "publicationApproved": false
+          }
+        ],
+        "dependenciesPending": [
+          {
+            "id": "sometimes",
+            "reason": "complete-entry-missing",
+            "sourceRefs": [
+              {
+                "scopeId": "cet4-2016",
+                "sourceId": "cet-english-2016",
+                "entryId": "cet-english-2016:04430",
+                "bookId": "cet4",
+                "scopeStatus": "extracted-count-review",
+                "raw": "sometimes",
+                "headword": "sometimes",
+                "variants": [],
+                "homograph": null,
+                "page": 121,
+                "pdfPage": 126,
+                "grade": "cet4"
+              },
+              {
+                "scopeId": "cet6-full-2016",
+                "sourceId": "cet-english-2016",
+                "entryId": "cet-english-2016:04430",
+                "bookId": "cet6",
+                "scopeStatus": "extracted-count-review",
+                "raw": "sometimes",
+                "headword": "sometimes",
+                "variants": [],
+                "homograph": null,
+                "page": 121,
+                "pdfPage": 126,
+                "grade": "cet4"
+              },
+              {
+                "scopeId": "hvet-english-2021",
+                "sourceId": "hvet-english-2021",
+                "entryId": "hvet-english-2021:02456",
+                "bookId": "gd-upgrade",
+                "scopeStatus": "extracted",
+                "raw": "sometimes",
+                "headword": "sometimes",
+                "variants": [],
+                "homograph": null,
+                "page": 52,
+                "pdfPage": 54,
+                "grade": "entry"
+              }
+            ]
+          },
+          {
+            "id": "as",
+            "reason": "complete-entry-missing",
+            "sourceRefs": [
+              {
+                "scopeId": "cet4-2016",
+                "sourceId": "cet-english-2016",
+                "entryId": "cet-english-2016:00288",
+                "bookId": "cet4",
+                "scopeStatus": "extracted-count-review",
+                "raw": "as",
+                "headword": "as",
+                "variants": [],
+                "homograph": null,
+                "page": 22,
+                "pdfPage": 27,
+                "grade": "cet4"
+              },
+              {
+                "scopeId": "cet6-full-2016",
+                "sourceId": "cet-english-2016",
+                "entryId": "cet-english-2016:00288",
+                "bookId": "cet6",
+                "scopeStatus": "extracted-count-review",
+                "raw": "as",
+                "headword": "as",
+                "variants": [],
+                "homograph": null,
+                "page": 22,
+                "pdfPage": 27,
+                "grade": "cet4"
+              },
+              {
+                "scopeId": "hvet-english-2021",
+                "sourceId": "hvet-english-2021",
+                "entryId": "hvet-english-2021:00161",
+                "bookId": "gd-upgrade",
+                "scopeStatus": "extracted",
+                "raw": "as",
+                "headword": "as",
+                "variants": [],
+                "homograph": null,
+                "page": 23,
+                "pdfPage": 25,
+                "grade": "entry"
+              }
+            ]
+          },
+          {
+            "id": "very",
+            "reason": "complete-entry-missing",
+            "sourceRefs": [
+              {
+                "scopeId": "cet4-2016",
+                "sourceId": "cet-english-2016",
+                "entryId": "cet-english-2016:05144",
+                "bookId": "cet4",
+                "scopeStatus": "extracted-count-review",
+                "raw": "very",
+                "headword": "very",
+                "variants": [],
+                "homograph": null,
+                "page": 138,
+                "pdfPage": 143,
+                "grade": "cet4"
+              },
+              {
+                "scopeId": "cet6-full-2016",
+                "sourceId": "cet-english-2016",
+                "entryId": "cet-english-2016:05144",
+                "bookId": "cet6",
+                "scopeStatus": "extracted-count-review",
+                "raw": "very",
+                "headword": "very",
+                "variants": [],
+                "homograph": null,
+                "page": 138,
+                "pdfPage": 143,
+                "grade": "cet4"
+              },
+              {
+                "scopeId": "hvet-english-2021",
+                "sourceId": "hvet-english-2021",
+                "entryId": "hvet-english-2021:02846",
+                "bookId": "gd-upgrade",
+                "scopeStatus": "extracted",
+                "raw": "very",
+                "headword": "very",
+                "variants": [],
+                "homograph": null,
+                "page": 57,
+                "pdfPage": 59,
+                "grade": "entry"
+              }
+            ]
+          }
+        ],
+        "requiresClosure": true,
+        "requiresHumanReview": true
+      },
+      "originalCanonicalUnchanged": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "file": "content/quality/legacy-unbound-metadata-source-guard-20261203.json",
+      "sha256": "20fda751eb105b91a6a523df9601ae63fc38146c1f076bf0958bccab2b8a906f"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/published-bank.json",
+      "sha256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c"
+    },
+    {
+      "file": ".local/vocabulary-openai/legacy-unbound-remaining-3-20261203/nvaRepair.json",
+      "sha256": "5433aef4531b78d263134c7b0f67f02897a6f61d95c372720689c1b7b946d5fc"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-nva-repair/summary.json",
+      "sha256": "39c599f904a8c29feb1ec3b31ac3f958d02060dd16f2ee8f8cb01c880b3f3cbc"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-nva-repair/manifest.json",
+      "sha256": "3cba043806f82721b96f6730de4e36f51cbc99e4c99b7804e1aeb5726ed06de2"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-nva-repair/0001/state.json",
+      "sha256": "5907de7e6e43585cadcc063be962f461806ea29d611f177bdfeccb47c21d702b"
+    },
+    {
+      "file": "content/proposals/openai-full-legacy-unbound-remaining-nva-repair-0001.json",
+      "sha256": "c7e1a65ae08e33ba5fac3668a6e96a8a0d4ef81eb50904f5599bfd640aaac486"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-nva-repair/manifest.json",
+      "sha256": "72879c32db8e3e81467a59af0146dff0e9985c6546d9ca14d671e160c582cba5"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-nva-repair/0001/state.json",
+      "sha256": "237a51dcde4916b9146fa9042ec17c012bc417bd86a675398c6cbd95ccd5a07a"
+    },
+    {
+      "file": "content/drafts/generated-6e45d3f639db-00001.json",
+      "sha256": "ee8023db8f7a66a8dbf5d27a43203fbd67a97f91523f08a21bfe6a12f10abbda"
+    },
+    {
+      "file": ".local/vocabulary-openai/legacy-unbound-remaining-3-20261203/referenceRepair.json",
+      "sha256": "cdf6ca39cc83afff834da81dd96c87ac4a9f72494751a36f2e06d32f3f09e727"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/summary.json",
+      "sha256": "e4b3d812cba6b4d61775334a5a7b055e7fc118a31d4bbc32c835b041b285404b"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/manifest.json",
+      "sha256": "cba2c0abecc43205f39d1afb0edba8e5ef08b186e89aa92118b2b22a135c1831"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-remaining-reference-repair/0001/state.json",
+      "sha256": "a4b6fa9e927d48a971ece0d78659ef26366a214c9c3fe058850810dc1f73d947"
+    },
+    {
+      "file": "content/proposals/openai-full-legacy-unbound-remaining-reference-repair-0001.json",
+      "sha256": "6b437278652542e5271c66bbdbb02c64972a8e303eb5baeec8f6190a358cd606"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-reference-repair/manifest.json",
+      "sha256": "9f57cef0010abc2ef45e65d7a771b2618a0827dd86b413e5a82a23305fbb650b"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-reference-repair/0002/state.json",
+      "sha256": "39c5992ab50adb95250a4c02964261d54666b19abba9323134332027c4fd93de"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/legacy-unbound-reference-repair/0003/state.json",
+      "sha256": "9f31ad4480520898e838b4ea38a1a62ffd16cc9cbb86b30d5ef56124b35c13a0"
+    },
+    {
+      "file": "content/drafts/generated-c39854707bba-00001.json",
+      "sha256": "9807e2d89d0d5b402ec1a3ffc406186fea78f59777182830362370af2e317b2a"
+    }
+  ],
+  "limits": [
+    "The sourceguard binds old rejected B/no-response A to new saved outcomes without claiming either proposal was already merged.",
+    "An accepted machine result and exact metadata retention are distinct from human approval, final actual dependency closure and publication.",
+    "Old uncertain dispatch fees remain in their historical state/ledger. This report does not alter accounting.",
+    "Post-apply canonical verification of ten multi-sense holds and two usage holds is a separate pending step."
+  ]
+}

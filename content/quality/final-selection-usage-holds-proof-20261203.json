@@ -1,0 +1,335 @@
+{
+  "schema": 1,
+  "kind": "agent-final-selection-usage-holds-proof",
+  "frozen": true,
+  "createdAt": "2026-12-03T12:24:56.428Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "paidApiCalls": 0,
+  "canonicalChanged": false,
+  "sourceReportEdited": false,
+  "sourceEvidence": [
+    {
+      "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+      "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+    },
+    {
+      "file": ".local/planned-final-common-bindings-20261203/entries.json",
+      "sha256": "be170a45324da46101c3aee9dc627532fe321f89a8bf56357e949f180868c4f4"
+    },
+    {
+      "file": ".local/planned-final-common-bindings-20261203/bindings.json",
+      "sha256": "c00bb2a093ac59e761849370f1979e47d02a1268248baf10b88fa1a31effd5a5"
+    },
+    {
+      "file": ".local/vocabulary-openai/draft-revision-final-20261203-r3/selected-proposals.json",
+      "sha256": "cb5c47b66e02aea82b12b151e0cf07211e26ecd8f4000623df79b81e60657d35"
+    },
+    {
+      "file": "content/drafts/openai-full-primary-0174.json",
+      "sha256": "43656abf368aa47e7d1bb878316aa6a0c3c6a81d776369af66ffac58849072b6"
+    },
+    {
+      "file": "content/drafts/openai-full-primary-0172.json",
+      "sha256": "3832a62600741c43e7bc6d97fb199b9a578d6673f6fc800563e3ec1f1a98aeeb"
+    }
+  ],
+  "summary": {
+    "usageHolds": 2,
+    "accordingSelectedReplacement": true,
+    "retardedSameAsActual": true,
+    "automaticallyReleasedHolds": 0
+  },
+  "hashClarification": "The already-frozen source report used a full-object JSON hash in canonicalSnapshot.entryHash. This proof records that exact algorithm and independently supplies the project entryHash. No prior bytes are rewritten and no mismatch is silently treated as a version change.",
+  "items": [
+    {
+      "id": "according",
+      "disposition": "explicit-usage-editorial-hold",
+      "canonical": {
+        "file": "content/drafts/openai-full-primary-0174.json",
+        "fileSHA256": "43656abf368aa47e7d1bb878316aa6a0c3c6a81d776369af66ffac58849072b6",
+        "pointer": "/3",
+        "entryHash": "61b9abbe66db5a5bb6b6520697d2c7b6f968d8a01c539dc8a43d3fc4601c04bd",
+        "rawObjectJSONHash": "350247056d33d242e67d53507d26bc6f14f76faaee73e198fa6a91e39f777316",
+        "entry": {
+          "id": "according",
+          "word": "according",
+          "status": "draft",
+          "version": 1,
+          "phonetic": {
+            "us": "/əˈkɔːrdɪŋ/",
+            "uk": "/əˈkɔːdɪŋ/"
+          },
+          "kind": "word",
+          "senses": [
+            {
+              "id": "according",
+              "pos": "adj.",
+              "meaning": "相符的",
+              "contexts": [
+                {
+                  "cloze": "The old chronicle calls their accounts ____, meaning mutually consistent and containing no contradictory details.",
+                  "translation": "这部古老的编年史称他们的叙述是相符的，意思是彼此一致，没有相互矛盾的细节。",
+                  "level": 1
+                },
+                {
+                  "cloze": "In the archaic phrase ____ voices, the voices agree harmoniously rather than express conflicting opinions.",
+                  "translation": "在相符的声音这一古旧表达中，这些声音和谐一致，而不是表达相互冲突的意见。",
+                  "level": 2
+                },
+                {
+                  "cloze": "The poet describes their minds as ____, united in judgment and free from disagreement.",
+                  "translation": "诗人形容他们的思想是相符的，判断一致，没有分歧。",
+                  "level": 3
+                }
+              ],
+              "distractors": [
+                "dramatic",
+                "commercial",
+                "relevant"
+              ],
+              "collocations": [
+                "according voices",
+                "according minds",
+                "according accounts"
+              ]
+            }
+          ]
+        }
+      },
+      "plannedFinalSelection": {
+        "file": ".local/planned-final-common-bindings-20261203/entries.json",
+        "fileSHA256": "be170a45324da46101c3aee9dc627532fe321f89a8bf56357e949f180868c4f4",
+        "pointer": "/7183",
+        "entryHash": "c9c2cb711f241b37f5f9e8ced8b247ec41c72a43ce6dc4d26c4e029f5c70dbfb",
+        "entry": {
+          "id": "according",
+          "word": "according",
+          "status": "draft",
+          "version": 1,
+          "phonetic": {
+            "uk": "/əˈkɔːdɪŋ/",
+            "us": "/əˈkɔːrdɪŋ/"
+          },
+          "kind": "word",
+          "senses": [
+            {
+              "id": "according",
+              "pos": "adj.",
+              "meaning": "相符的",
+              "contexts": [
+                {
+                  "cloze": "The old chronicle calls the account ____, meaning consistent with the testimony and free from contradiction.",
+                  "translation": "这部古老的编年史称这段叙述是相符的，意思是它与证词一致，没有矛盾。",
+                  "level": 1
+                },
+                {
+                  "cloze": "In archaic usage, an ____ voice is harmonious in agreement, not merely real or possible.",
+                  "translation": "在古旧用法中，相符的声音表示和谐一致，而不只是确实存在或可能出现的声音。",
+                  "level": 2
+                },
+                {
+                  "cloze": "The poet uses ____ in its old adjectival sense: agreeing in judgment and showing no discord.",
+                  "translation": "诗人采用相符的这一古旧形容词义：判断一致，毫无分歧。",
+                  "level": 3
+                }
+              ],
+              "distractors": [
+                "actual",
+                "potential",
+                "appropriate"
+              ],
+              "collocations": [
+                "according voices",
+                "according minds",
+                "according accounts"
+              ]
+            }
+          ]
+        }
+      },
+      "selectedProposal": {
+        "file": ".local/vocabulary-openai/draft-revision-final-20261203-r3/selected-proposals.json",
+        "fileSHA256": "cb5c47b66e02aea82b12b151e0cf07211e26ecd8f4000623df79b81e60657d35",
+        "pointer": "/16",
+        "entryHash": "c9c2cb711f241b37f5f9e8ced8b247ec41c72a43ce6dc4d26c4e029f5c70dbfb"
+      },
+      "plannedEqualsActual": false,
+      "frozenSourceReport": {
+        "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+        "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0",
+        "pointer": "/usageHolds/0",
+        "reportedCanonicalEntryHash": "350247056d33d242e67d53507d26bc6f14f76faaee73e198fa6a91e39f777316",
+        "reportedCanonicalHashAlgorithm": "sha256(JSON.stringify(full entry including status, original property order))",
+        "officialCanonicalEntryHash": "61b9abbe66db5a5bb6b6520697d2c7b6f968d8a01c539dc8a43d3fc4601c04bd",
+        "officialEntryHashAlgorithm": "scripts/content-workbench.mjs entryHash: recursive-key-sorted canonical JSON excluding top-level status"
+      },
+      "selectedContextEvidence": [
+        {
+          "senseId": "according",
+          "context": 1,
+          "cloze": "The old chronicle calls the account ____, meaning consistent with the testimony and free from contradiction.",
+          "translation": "这部古老的编年史称这段叙述是相符的，意思是它与证词一致，没有矛盾。"
+        },
+        {
+          "senseId": "according",
+          "context": 2,
+          "cloze": "In archaic usage, an ____ voice is harmonious in agreement, not merely real or possible.",
+          "translation": "在古旧用法中，相符的声音表示和谐一致，而不只是确实存在或可能出现的声音。"
+        },
+        {
+          "senseId": "according",
+          "context": 3,
+          "cloze": "The poet uses ____ in its old adjectival sense: agreeing in judgment and showing no discord.",
+          "translation": "诗人采用相符的这一古旧形容词义：判断一致，毫无分歧。"
+        }
+      ],
+      "holdStillApplies": true,
+      "reason": "The selected B still explicitly teaches standalone old adjective use with chronicle, archaic usage and old adjectival framing. Dictionary support for according to or accord participle does not authorize an identity/POS substitution.",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "canonicalReplacementApproved": false
+    },
+    {
+      "id": "retarded",
+      "disposition": "explicit-usage-editorial-hold",
+      "canonical": {
+        "file": "content/drafts/openai-full-primary-0172.json",
+        "fileSHA256": "3832a62600741c43e7bc6d97fb199b9a578d6673f6fc800563e3ec1f1a98aeeb",
+        "pointer": "/12",
+        "entryHash": "db009780aedc42728a49eb0d60b9db5922fec7625d1f366fe87d056ab2a21df2",
+        "rawObjectJSONHash": "f6facf318a02655a8cf1e53e99d6ef6013733344ff0a2547ee21a22e26b40f7b",
+        "entry": {
+          "id": "retarded",
+          "word": "retarded",
+          "status": "draft",
+          "version": 1,
+          "phonetic": {
+            "us": "/rɪˈtɑːrdɪd/",
+            "uk": "/rɪˈtɑːdɪd/"
+          },
+          "kind": "word",
+          "senses": [
+            {
+              "id": "retarded",
+              "pos": "adj.",
+              "meaning": "智力上迟钝的（过时且具冒犯性的说法，不宜用于称呼他人）",
+              "contexts": [
+                {
+                  "cloze": "Old records called children with intellectual disabilities 'mentally ____,' a label now considered offensive.",
+                  "translation": "旧档案把有智力障碍的儿童称为“智力迟钝的”，这一标签如今被认为具有冒犯性。",
+                  "level": 1
+                },
+                {
+                  "cloze": "The dictionary marks ____ as offensive when it describes someone with an intellectual disability.",
+                  "translation": "词典将“智力迟钝的”这一形容智力障碍人士的用语标为冒犯性用语。",
+                  "level": 2
+                },
+                {
+                  "cloze": "Today's clinician says 'intellectual disability,' not 'mentally ____,' when discussing limitations in reasoning and learning.",
+                  "translation": "如今的临床医生讨论推理和学习能力的局限时，会说“智力障碍”，而不说“智力迟钝的”。",
+                  "level": 3
+                }
+              ],
+              "distractors": [
+                "financial",
+                "legal",
+                "manual"
+              ],
+              "collocations": [
+                "mentally retarded（过时且冒犯）",
+                "intellectually retarded（过时且冒犯）"
+              ]
+            }
+          ]
+        }
+      },
+      "plannedFinalSelection": {
+        "file": ".local/planned-final-common-bindings-20261203/entries.json",
+        "fileSHA256": "be170a45324da46101c3aee9dc627532fe321f89a8bf56357e949f180868c4f4",
+        "pointer": "/7142",
+        "entryHash": "db009780aedc42728a49eb0d60b9db5922fec7625d1f366fe87d056ab2a21df2",
+        "entry": {
+          "id": "retarded",
+          "word": "retarded",
+          "status": "draft",
+          "version": 1,
+          "phonetic": {
+            "us": "/rɪˈtɑːrdɪd/",
+            "uk": "/rɪˈtɑːdɪd/"
+          },
+          "kind": "word",
+          "senses": [
+            {
+              "id": "retarded",
+              "pos": "adj.",
+              "meaning": "智力上迟钝的（过时且具冒犯性的说法，不宜用于称呼他人）",
+              "contexts": [
+                {
+                  "cloze": "Old records called children with intellectual disabilities 'mentally ____,' a label now considered offensive.",
+                  "translation": "旧档案把有智力障碍的儿童称为“智力迟钝的”，这一标签如今被认为具有冒犯性。",
+                  "level": 1
+                },
+                {
+                  "cloze": "The dictionary marks ____ as offensive when it describes someone with an intellectual disability.",
+                  "translation": "词典将“智力迟钝的”这一形容智力障碍人士的用语标为冒犯性用语。",
+                  "level": 2
+                },
+                {
+                  "cloze": "Today's clinician says 'intellectual disability,' not 'mentally ____,' when discussing limitations in reasoning and learning.",
+                  "translation": "如今的临床医生讨论推理和学习能力的局限时，会说“智力障碍”，而不说“智力迟钝的”。",
+                  "level": 3
+                }
+              ],
+              "distractors": [
+                "financial",
+                "legal",
+                "manual"
+              ],
+              "collocations": [
+                "mentally retarded（过时且冒犯）",
+                "intellectually retarded（过时且冒犯）"
+              ]
+            }
+          ]
+        }
+      },
+      "selectedProposal": null,
+      "plannedEqualsActual": true,
+      "frozenSourceReport": {
+        "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+        "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0",
+        "pointer": "/usageHolds/1",
+        "reportedCanonicalEntryHash": "f6facf318a02655a8cf1e53e99d6ef6013733344ff0a2547ee21a22e26b40f7b",
+        "reportedCanonicalHashAlgorithm": "sha256(JSON.stringify(full entry including status, original property order))",
+        "officialCanonicalEntryHash": "db009780aedc42728a49eb0d60b9db5922fec7625d1f366fe87d056ab2a21df2",
+        "officialEntryHashAlgorithm": "scripts/content-workbench.mjs entryHash: recursive-key-sorted canonical JSON excluding top-level status"
+      },
+      "selectedContextEvidence": [
+        {
+          "senseId": "retarded",
+          "context": 1,
+          "cloze": "Old records called children with intellectual disabilities 'mentally ____,' a label now considered offensive.",
+          "translation": "旧档案把有智力障碍的儿童称为“智力迟钝的”，这一标签如今被认为具有冒犯性。"
+        },
+        {
+          "senseId": "retarded",
+          "context": 2,
+          "cloze": "The dictionary marks ____ as offensive when it describes someone with an intellectual disability.",
+          "translation": "词典将“智力迟钝的”这一形容智力障碍人士的用语标为冒犯性用语。"
+        },
+        {
+          "senseId": "retarded",
+          "context": 3,
+          "cloze": "Today's clinician says 'intellectual disability,' not 'mentally ____,' when discussing limitations in reasoning and learning.",
+          "translation": "如今的临床医生讨论推理和学习能力的局限时，会说“智力障碍”，而不说“智力迟钝的”。"
+        }
+      ],
+      "holdStillApplies": true,
+      "reason": "The selected entry is exactly the actual canonical entry and all three contexts explain old offensive human labels; no neutral ordinary replacement has been approved.",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "canonicalReplacementApproved": false
+    }
+  ]
+}

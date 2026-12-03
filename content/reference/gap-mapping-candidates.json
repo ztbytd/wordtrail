@@ -1,0 +1,1110 @@
+{
+  "schema": 1,
+  "kind": "reference-gap-mapping-candidates",
+  "status": "candidate-editorial-mapping",
+  "notPublished": true,
+  "humanReviewed": false,
+  "createdAt": "2026-12-03",
+  "gapReport": {
+    "path": "content/quality/reference-gaps-20261203-before-corrections.json",
+    "sha256": "f270117248f2bb53fedd304638079085d76058e55fc5c64a17b4f628313b7b46",
+    "missingCount": 12,
+    "note": "This candidate set preserves the original 12-item gap report snapshot. Two PDF-verified extraction boundaries were subsequently annotated in sourceRefs; it is not a claim that all original missing forms remain standalone gaps.",
+    "originalPath": "content/quality/reference-gaps.json"
+  },
+  "dictionarySource": {
+    "id": "ecdict",
+    "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+    "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+    "url": "https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+    "rawDataUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv"
+  },
+  "scopeHashes": {
+    "cet4-2016": "7aba14054a5781191ba3b66dfafde71cd8e02c89cd025bf2608a0fb59eb17225",
+    "cet6-full-2016": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+    "cet6-increment-2016": "0455bbee40b236a31201d5379e80fe087e5e58f0fab5874b91611c22040383ce",
+    "hvet-english-2021": "e3bb1ca0f04e675858fc4a9d67a0120624a153c45cd32066c45ecc5e963c0551"
+  },
+  "notice": "Reference pointers and sense restrictions for editorial consideration only. No official scope, published content, review status, pronunciation or lexical sense is automatically changed. Null candidateReferenceId means unresolved, not an invented reference.",
+  "counts": {
+    "items": 12,
+    "proposedReferencePointers": 10,
+    "unresolved": 2,
+    "sourceSpellingsNeedingReview": 4,
+    "candidatesNotYetImported": 4
+  },
+  "entries": [
+    {
+      "id": "gap-babyboomer",
+      "requestedForm": "babyboomer",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "proposed",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:00376",
+          "parentHeadword": "baby boom",
+          "parentRaw": "baby boom",
+          "relatedIndex": 0,
+          "raw": "babyboomer",
+          "headword": "baby boomer",
+          "variants": [],
+          "page": 24,
+          "pdfPage": 29,
+          "grade": "cet4"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:00376",
+          "parentHeadword": "baby boom",
+          "parentRaw": "baby boom",
+          "relatedIndex": 0,
+          "raw": "babyboomer",
+          "headword": "baby boomer",
+          "variants": [],
+          "page": 24,
+          "pdfPage": 29,
+          "grade": "cet4"
+        }
+      ],
+      "candidateReferenceId": "baby_boomer",
+      "candidateReferenceWord": "baby boomer",
+      "candidatePresentInCurrentReference": false,
+      "relationship": "word-boundary-variant-candidate",
+      "meaningHint": "n. 婴儿潮时期出生的人。",
+      "constraints": {
+        "allowedPartsOfSpeech": [
+          "n."
+        ],
+        "doNotImportBirthYearRanges": true
+      },
+      "evidence": [
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 61453,
+          "physicalLineEnd": 61453,
+          "word": "baby boomer",
+          "phonetic": "ˈbeibi ˈbu:mə",
+          "translation": "n. A person born during a baby boom, esp. one born in the U.S. between 1946 and 1965。; 婴儿潮时期出生的人",
+          "definition": "",
+          "exchange": ""
+        },
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 61497,
+          "physicalLineEnd": 61497,
+          "word": "baby-boomer",
+          "phonetic": "ˈbeɪbi:ˌbu:mə",
+          "translation": "n. （尤指英国和美国）生育高峰期(1945-52)出生的人",
+          "definition": "",
+          "exchange": "s:baby-boomers"
+        },
+        {
+          "kind": "official-pdf-layout",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf#page=29",
+          "page": 24,
+          "pdfPage": 29,
+          "visibleText": "baby boom    baby boomer",
+          "detail": "The related entry visibly contains a space; the extracted related raw string joined the two words. Preserve the current scope and propose this reference boundary only."
+        }
+      ],
+      "notes": [
+        "The two ECDICT records give different birth-year ranges. No year range is adopted here."
+      ],
+      "alternativeReferenceIds": [
+        "baby-boomer"
+      ],
+      "extractionNormalization": {
+        "status": "verified-in-extractor",
+        "normalizedHeadword": "baby boomer",
+        "rawPreserved": "babyboomer",
+        "page": 24,
+        "pdfPage": 29
+      }
+    },
+    {
+      "id": "gap-cafe_850f7dc4",
+      "requestedForm": "café",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "proposed",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "sourceSha256": "727f1530c98a6076fa90122e7d4074651d0ecc1a1ce8cebe6bc21cc7a15d525d",
+          "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/W020210409562365459062.pdf",
+          "entryId": "hvet-english-2021:00386",
+          "parentHeadword": "café",
+          "parentRaw": "café",
+          "relatedIndex": null,
+          "raw": "café",
+          "headword": "café",
+          "variants": [],
+          "page": 26,
+          "pdfPage": 28,
+          "grade": "entry"
+        }
+      ],
+      "candidateReferenceId": "cafe",
+      "candidateReferenceWord": "cafe",
+      "candidatePresentInCurrentReference": true,
+      "relationship": "accent-spelling-candidate",
+      "meaningHint": "n. 咖啡馆；供应饮料和小吃的小餐馆。",
+      "constraints": {
+        "allowedPartsOfSpeech": [
+          "n."
+        ],
+        "excludeMeanings": [
+          "不据此自动教授酒店/住宿义或大写缩写CAFE"
+        ]
+      },
+      "evidence": [
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 108001,
+          "physicalLineEnd": 108001,
+          "word": "cafe",
+          "phonetic": "kɑ:'fei",
+          "translation": "n. 咖啡馆, 酒店",
+          "definition": "n. a small restaurant where drinks and snacks are sold",
+          "exchange": "s:cafes"
+        }
+      ],
+      "notes": [
+        "The raw cafe definition supports the venue sense. The accented source spelling remains a distinct source form until editorial mapping is accepted."
+      ]
+    },
+    {
+      "id": "gap-celcius",
+      "requestedForm": "celcius",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "needs-review",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:00798",
+          "parentHeadword": "Celsius",
+          "parentRaw": "Celsius/Ｇcius",
+          "relatedIndex": null,
+          "raw": "Celsius/Ｇcius",
+          "headword": "Celsius",
+          "variants": [
+            "Celcius"
+          ],
+          "page": 34,
+          "pdfPage": 39,
+          "grade": "cet4",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "Celsius/-cius",
+            "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:00798",
+          "parentHeadword": "Celsius",
+          "parentRaw": "Celsius/Ｇcius",
+          "relatedIndex": null,
+          "raw": "Celsius/Ｇcius",
+          "headword": "Celsius",
+          "variants": [
+            "Celcius"
+          ],
+          "page": 34,
+          "pdfPage": 39,
+          "grade": "cet4",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "Celsius/-cius",
+            "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+          }
+        }
+      ],
+      "candidateReferenceId": "celsius",
+      "candidateReferenceWord": "celsius",
+      "candidatePresentInCurrentReference": true,
+      "relationship": "source-printed-spelling-needs-review",
+      "meaningHint": "若编辑确认指摄氏温标，仅参考a. 摄氏的；不合并人名义。",
+      "constraints": {
+        "allowedPartsOfSpeech": [
+          "adj."
+        ],
+        "doNotCopyDefinition": true,
+        "excludeMeanings": [
+          "Swedish astronomer proper-name definition"
+        ]
+      },
+      "editorialCorrection": {
+        "status": "needs-review",
+        "sourceForm": "Celsius/-cius",
+        "detail": "The source really prints the -cius alternative. No exact celcius row exists in the checked CSV. This is a proposed reference pointer, not approval or silent correction of the printed form."
+      },
+      "evidence": [
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 122376,
+          "physicalLineEnd": 122376,
+          "word": "celsius",
+          "phonetic": "'selsiәs",
+          "translation": "a. 摄氏的",
+          "definition": "n. Swedish astronomer who devised the centigrade thermometer (1701-1744)",
+          "exchange": ""
+        },
+        {
+          "kind": "official-pdf-layout",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf#page=39",
+          "page": 34,
+          "pdfPage": 39,
+          "visibleText": "Celsius/-cius",
+          "detail": "The printed suffix is retained. The celsius CSV Chinese adjective meaning and English personal-name definition must not be merged indiscriminately."
+        }
+      ]
+    },
+    {
+      "id": "gap-cliche_d1cf773c",
+      "requestedForm": "cliché",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "proposed",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:00914",
+          "parentHeadword": "cliché",
+          "parentRaw": "★cliché",
+          "relatedIndex": null,
+          "raw": "★cliché",
+          "headword": "cliché",
+          "variants": [],
+          "page": 37,
+          "pdfPage": 42,
+          "grade": "cet6"
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:00914",
+          "parentHeadword": "cliché",
+          "parentRaw": "★cliché",
+          "relatedIndex": null,
+          "raw": "★cliché",
+          "headword": "cliché",
+          "variants": [],
+          "page": 37,
+          "pdfPage": 42,
+          "grade": "cet6"
+        }
+      ],
+      "candidateReferenceId": "cliche",
+      "candidateReferenceWord": "cliche",
+      "candidatePresentInCurrentReference": false,
+      "relationship": "accent-spelling-candidate",
+      "meaningHint": "n. 陈词滥调；陈腐的说法。",
+      "constraints": {
+        "allowedPartsOfSpeech": [
+          "n."
+        ],
+        "excludeMeanings": [
+          "printing plate 凸印版",
+          "adjective 陈腐的"
+        ]
+      },
+      "evidence": [
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 140258,
+          "physicalLineEnd": 140258,
+          "word": "cliche",
+          "phonetic": "'kli:ʃei",
+          "translation": "n. 陈腔滥调, 凸印版\\na. 陈腐的",
+          "definition": "n a trite or obvious remark",
+          "exchange": "s:cliches"
+        }
+      ],
+      "notes": [
+        "Use only the remark sense backed by the English definition a trite or obvious remark; the source is not being rewritten."
+      ]
+    },
+    {
+      "id": "gap-d'etat_67674bad",
+      "requestedForm": "d'état",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "proposed",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:01186",
+          "parentHeadword": "coup",
+          "parentRaw": "★coup",
+          "relatedIndex": 0,
+          "raw": "(d􀆳état)",
+          "headword": "d'état",
+          "variants": [],
+          "page": 44,
+          "pdfPage": 49,
+          "grade": "cet6",
+          "relationship": "parenthetical-complement",
+          "composedHeadword": "coup d'état",
+          "includeAsStandalone": false,
+          "compositionEvidence": {
+            "page": 44,
+            "pdfPage": 49,
+            "visibleText": "★coup (d’état)",
+            "basis": "The parenthesized completion follows coup on the same main headword line."
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:01186",
+          "parentHeadword": "coup",
+          "parentRaw": "★coup",
+          "relatedIndex": 0,
+          "raw": "(d􀆳état)",
+          "headword": "d'état",
+          "variants": [],
+          "page": 44,
+          "pdfPage": 49,
+          "grade": "cet6",
+          "relationship": "parenthetical-complement",
+          "composedHeadword": "coup d'état",
+          "includeAsStandalone": false,
+          "compositionEvidence": {
+            "page": 44,
+            "pdfPage": 49,
+            "visibleText": "★coup (d’état)",
+            "basis": "The parenthesized completion follows coup on the same main headword line."
+          }
+        }
+      ],
+      "candidateReferenceId": "coup_d'etat",
+      "candidateReferenceWord": "coup d'etat",
+      "candidatePresentInCurrentReference": false,
+      "relationship": "parenthetical-phrase-completion",
+      "meaningHint": "完整名词短语coup d’état：政变；不把d’état单独生成为词条。",
+      "constraints": {
+        "doNotGenerateStandalone": true,
+        "requiredParentHeadword": "coup",
+        "suggestedSurfaceForm": "coup d'état",
+        "allowedPartsOfSpeech": [
+          "n."
+        ]
+      },
+      "evidence": [
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 167684,
+          "physicalLineEnd": 167684,
+          "word": "coup d'etat",
+          "phonetic": "ku: dei'tɑ:",
+          "translation": "n. 政变, 武力夺取政权",
+          "definition": "",
+          "exchange": ""
+        },
+        {
+          "kind": "official-pdf-layout",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf#page=49",
+          "page": 44,
+          "pdfPage": 49,
+          "visibleText": "★coup (d’état)",
+          "detail": "The parentheses sit immediately after coup on the same main headword line. The current related record (d’état) is a phrase-completion fragment, not evidence for an independent English lemma."
+        }
+      ],
+      "notes": [
+        "This proposal joins the verified parent and parenthetical completion and then uses the unaccented ECDICT full phrase. It does not modify the official scope or authorize a standalone d’état lesson."
+      ],
+      "accentPolicy": {
+        "sourceComposedHeadword": "coup d'état",
+        "candidateDictionaryHeadword": "coup d'etat",
+        "requiresExplicitEditorialAcceptance": true
+      }
+    },
+    {
+      "id": "gap-e-hailing",
+      "requestedForm": "e-hailing",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "unresolved",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "sourceSha256": "727f1530c98a6076fa90122e7d4074651d0ecc1a1ce8cebe6bc21cc7a15d525d",
+          "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/W020210409562365459062.pdf",
+          "entryId": "hvet-english-2021:00883",
+          "parentHeadword": "E-hailing",
+          "parentRaw": "E-hailing",
+          "relatedIndex": null,
+          "raw": "E-hailing",
+          "headword": "E-hailing",
+          "variants": [],
+          "page": 32,
+          "pdfPage": 34,
+          "grade": "entry"
+        }
+      ],
+      "candidateReferenceId": null,
+      "candidateReferenceWord": null,
+      "candidatePresentInCurrentReference": false,
+      "relationship": "unresolved-lexical-reference",
+      "meaningHint": null,
+      "constraints": {
+        "doNotInferDefinitionFromComponents": true
+      },
+      "evidence": [
+        {
+          "kind": "local-ecdict-exact-search",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "searchedForms": [
+            "e-hailing",
+            "e hailing",
+            "ehailing",
+            "ride-hailing",
+            "ride hailing"
+          ],
+          "matchedForms": [],
+          "detail": "No exact rows for these candidate spellings were found in the checked local CSV. Absence here does not establish that the printed term is incorrect."
+        }
+      ],
+      "notes": [
+        "The official HVET source supplies the form but no definition. Obtain another attributable reference before proposing a lexical meaning; do not silently map to hail."
+      ]
+    },
+    {
+      "id": "gap-honourary",
+      "requestedForm": "honourary",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "needs-review",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:02388",
+          "parentHeadword": "honor",
+          "parentRaw": "hono(u)r",
+          "relatedIndex": 1,
+          "raw": "hono(u)rary",
+          "headword": "honorary",
+          "variants": [
+            "honourary"
+          ],
+          "page": 72,
+          "pdfPage": 77,
+          "grade": "cet4"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:02388",
+          "parentHeadword": "honor",
+          "parentRaw": "hono(u)r",
+          "relatedIndex": 1,
+          "raw": "hono(u)rary",
+          "headword": "honorary",
+          "variants": [
+            "honourary"
+          ],
+          "page": 72,
+          "pdfPage": 77,
+          "grade": "cet4"
+        }
+      ],
+      "candidateReferenceId": "honorary",
+      "candidateReferenceWord": "honorary",
+      "candidatePresentInCurrentReference": true,
+      "relationship": "source-optional-letter-spelling-needs-review",
+      "meaningHint": "a. 名誉的；荣誉的，须与honourable/honorable值得尊敬的区分。",
+      "constraints": {
+        "allowedPartsOfSpeech": [
+          "adj."
+        ],
+        "excludeReferenceIds": [
+          "honourable",
+          "honorable"
+        ]
+      },
+      "editorialCorrection": {
+        "status": "needs-review",
+        "sourceForm": "hono(u)rary",
+        "detail": "The related-column optional-u notation visibly expands to honorary/honourary. No exact honourary CSV row was found. Keep the source raw and require spelling review before accepting the mapping."
+      },
+      "evidence": [
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 330399,
+          "physicalLineEnd": 330399,
+          "word": "honorary",
+          "phonetic": "'ɒnәrәri",
+          "translation": "a. 荣誉的, 无报酬的, 道义上的\\n[法] 名誉的, 荣誉的",
+          "definition": "s. given as an honor without the normal duties",
+          "exchange": ""
+        },
+        {
+          "kind": "official-pdf-layout",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf#page=77",
+          "page": 72,
+          "pdfPage": 77,
+          "visibleText": "hono(u)r    hono(u)rable    hono(u)rary",
+          "detail": "The parent, first related form and second related form have different lexical meanings. The candidate is honorary, not honorable/honourable."
+        }
+      ]
+    },
+    {
+      "id": "gap-instalation",
+      "requestedForm": "instalation",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "needs-review",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:02571",
+          "parentHeadword": "instal",
+          "parentRaw": "instal(l)",
+          "relatedIndex": 0,
+          "raw": "instal(l)ation",
+          "headword": "instalation",
+          "variants": [
+            "installation"
+          ],
+          "page": 77,
+          "pdfPage": 82,
+          "grade": "cet4",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "instal(l)ation",
+            "issue": "The printed optional-l notation expands to instalation and installation. Preserve the raw notation and both forms; validity of the l-less spelling requires editorial review.",
+            "evidence": {
+              "page": 77,
+              "pdfPage": 82
+            }
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:02571",
+          "parentHeadword": "instal",
+          "parentRaw": "instal(l)",
+          "relatedIndex": 0,
+          "raw": "instal(l)ation",
+          "headword": "instalation",
+          "variants": [
+            "installation"
+          ],
+          "page": 77,
+          "pdfPage": 82,
+          "grade": "cet4",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "instal(l)ation",
+            "issue": "The printed optional-l notation expands to instalation and installation. Preserve the raw notation and both forms; validity of the l-less spelling requires editorial review.",
+            "evidence": {
+              "page": 77,
+              "pdfPage": 82
+            }
+          }
+        }
+      ],
+      "candidateReferenceId": "installation",
+      "candidateReferenceWord": "installation",
+      "candidatePresentInCurrentReference": true,
+      "relationship": "source-optional-letter-spelling-needs-review",
+      "meaningHint": "n. 安装；装置。",
+      "constraints": {
+        "allowedPartsOfSpeech": [
+          "n."
+        ],
+        "preserveOriginalOptionalLetterNotation": true
+      },
+      "editorialCorrection": {
+        "status": "needs-review",
+        "sourceForm": "instal(l)ation",
+        "detail": "The source really prints the optional-l notation. Installation is an explicitly available expansion backed by the CSV; the l-less expansion is not silently approved or removed."
+      },
+      "evidence": [
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 355644,
+          "physicalLineEnd": 355644,
+          "word": "installation",
+          "phonetic": ".instә'leiʃәn",
+          "translation": "n. 安装, 装置, 就职\\n[医] 结构, 装置, 设立",
+          "definition": "n. the act of installing something (as equipment)",
+          "exchange": "s:installations"
+        },
+        {
+          "kind": "official-pdf-layout",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf#page=82",
+          "page": 77,
+          "pdfPage": 82,
+          "visibleText": "instal(l)    instal(l)ation",
+          "detail": "Retain instal(l)ation and the existing source-review marker; this proposal only points to the verified installation reference."
+        }
+      ]
+    },
+    {
+      "id": "gap-internet_of_things",
+      "requestedForm": "internet of things",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "proposed",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "sourceSha256": "727f1530c98a6076fa90122e7d4074651d0ecc1a1ce8cebe6bc21cc7a15d525d",
+          "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/W020210409562365459062.pdf",
+          "entryId": "hvet-english-2021:01427",
+          "parentHeadword": "IOT",
+          "parentRaw": "*IOT/Internet of things",
+          "relatedIndex": null,
+          "raw": "*IOT/Internet of things",
+          "headword": "IOT",
+          "variants": [
+            "Internet of things"
+          ],
+          "page": 39,
+          "pdfPage": 41,
+          "grade": "foundation"
+        }
+      ],
+      "candidateReferenceId": "iot",
+      "candidateReferenceWord": "iot",
+      "candidatePresentInCurrentReference": true,
+      "relationship": "abbreviation-expansion",
+      "meaningHint": "名词短语：物联网；对应IOT的展开形式。",
+      "constraints": {
+        "preserveFullPhrase": true,
+        "sourceAbbreviation": "IOT",
+        "doNotCopyAbbreviationPronunciationToPhrase": true
+      },
+      "evidence": [
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 363836,
+          "physicalLineEnd": 363836,
+          "word": "iot",
+          "phonetic": "",
+          "translation": "abbr. 物联网（Internet of Things）",
+          "definition": "",
+          "exchange": ""
+        }
+      ],
+      "notes": [
+        "The exact CSV translation explicitly spells 物联网（Internet of Things） and the HVET source prints IOT/Internet of things. This maps the expansion sense only, without treating the acronym and phrase as identical pronunciation exercises."
+      ]
+    },
+    {
+      "id": "gap-microwavable",
+      "requestedForm": "microwavable",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "proposed",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:03044",
+          "parentHeadword": "microwave",
+          "parentRaw": "microwave",
+          "relatedIndex": 0,
+          "raw": "microwavable",
+          "headword": "microwavable",
+          "variants": [],
+          "page": 88,
+          "pdfPage": 93,
+          "grade": "cet4"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:03044",
+          "parentHeadword": "microwave",
+          "parentRaw": "microwave",
+          "relatedIndex": 0,
+          "raw": "microwavable",
+          "headword": "microwavable",
+          "variants": [],
+          "page": 88,
+          "pdfPage": 93,
+          "grade": "cet4"
+        }
+      ],
+      "candidateReferenceId": "microwaveable",
+      "candidateReferenceWord": "microwaveable",
+      "candidatePresentInCurrentReference": false,
+      "relationship": "orthographic-variant-candidate",
+      "meaningHint": "adj. 适合于微波炉烧煮的。",
+      "constraints": {
+        "allowedPartsOfSpeech": [
+          "adj."
+        ],
+        "requiresVariantAcceptance": true
+      },
+      "evidence": [
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 440899,
+          "physicalLineEnd": 440899,
+          "word": "microwaveable",
+          "phonetic": "ˌmaikrəuweivˈeibl",
+          "translation": "a. 适合于微波炉烧煮的",
+          "definition": "",
+          "exchange": ""
+        },
+        {
+          "kind": "official-pdf-layout",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf#page=93",
+          "page": 88,
+          "pdfPage": 93,
+          "visibleText": "microwave    microwavable",
+          "detail": "The printed related adjective belongs to the microwave parent. The CSV supports the alternative-e adjective microwaveable with the corresponding microwave-cooking meaning."
+        }
+      ],
+      "notes": [
+        "This is a spelling/sense mapping candidate only. The source itself does not explicitly print both variants, so editorial acceptance remains required."
+      ]
+    },
+    {
+      "id": "gap-resume_e9f7b5b6",
+      "requestedForm": "résumé",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "proposed",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:04028",
+          "parentHeadword": "résumé",
+          "parentRaw": "résumé",
+          "relatedIndex": null,
+          "raw": "résumé",
+          "headword": "résumé",
+          "variants": [],
+          "page": 111,
+          "pdfPage": 116,
+          "grade": "cet4"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:04028",
+          "parentHeadword": "résumé",
+          "parentRaw": "résumé",
+          "relatedIndex": null,
+          "raw": "résumé",
+          "headword": "résumé",
+          "variants": [],
+          "page": 111,
+          "pdfPage": 116,
+          "grade": "cet4"
+        }
+      ],
+      "candidateReferenceId": "resume",
+      "candidateReferenceWord": "resume",
+      "candidatePresentInCurrentReference": true,
+      "relationship": "accent-spelling-noun-only",
+      "meaningHint": "n. 个人简历；摘要。禁止采用恢复、重新开始等动词义。",
+      "constraints": {
+        "allowedPartsOfSpeech": [
+          "n."
+        ],
+        "senseSelector": {
+          "referenceMeaningPrefix": "n.",
+          "mustContainAny": [
+            "摘要",
+            "个人简历"
+          ]
+        },
+        "excludedPartsOfSpeech": [
+          "v.",
+          "vt.",
+          "vi."
+        ],
+        "doNotCopyFields": [
+          "pronunciation",
+          "forms",
+          "referenceDefinition"
+        ],
+        "requiresSenseSpecificPronunciation": true
+      },
+      "evidence": [
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 593050,
+          "physicalLineEnd": 593050,
+          "word": "resume",
+          "phonetic": "ri'zju:m",
+          "translation": "vt. 重新开始, 取回, 恢复\\nvi. 再开始\\nn. 摘要, 个人简历\\n[计] 继续执行",
+          "definition": "v. take up or begin anew\\nv. return to a previous location or condition\\nv. assume anew",
+          "exchange": "p:resumed/d:resumed/i:resuming/3:resumes/s:resumes"
+        }
+      ],
+      "notes": [
+        "The CSV translation includes n. 摘要, 个人简历, but its phonetic ri'zju:m, English definitions and resumed/resuming exchange are verbal. Only the explicit Chinese noun sense is a usable reference candidate; copying the whole mixed entry would be incorrect."
+      ]
+    },
+    {
+      "id": "gap-sobre",
+      "requestedForm": "sobre",
+      "status": "candidate-editorial-mapping",
+      "notPublished": true,
+      "humanReviewed": false,
+      "resolution": "needs-review-unresolved",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:04400",
+          "parentHeadword": "sober",
+          "parentRaw": "★sober/Ｇre",
+          "relatedIndex": null,
+          "raw": "★sober/Ｇre",
+          "headword": "sober",
+          "variants": [
+            "sobre"
+          ],
+          "page": 120,
+          "pdfPage": 125,
+          "grade": "cet6",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "sober/-re",
+            "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+          "entryId": "cet-english-2016:04400",
+          "parentHeadword": "sober",
+          "parentRaw": "★sober/Ｇre",
+          "relatedIndex": null,
+          "raw": "★sober/Ｇre",
+          "headword": "sober",
+          "variants": [
+            "sobre"
+          ],
+          "page": 120,
+          "pdfPage": 125,
+          "grade": "cet6",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "sober/-re",
+            "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+          }
+        }
+      ],
+      "candidateReferenceId": null,
+      "candidateReferenceWord": null,
+      "candidatePresentInCurrentReference": false,
+      "relationship": "unresolved-source-spelling",
+      "meaningHint": null,
+      "editorialCorrection": {
+        "status": "needs-review",
+        "sourceForm": "sober/-re",
+        "detail": "The printed base is sober and the suffix expansion yields sobre. The checked CSV has no sobre entry. There is no source evidence establishing that sober, somber or sombre is the intended replacement for this missing alternative."
+      },
+      "possibleReferenceIds": [
+        "sober"
+      ],
+      "rejectedAutomaticMappings": [
+        {
+          "candidateReferenceId": "somber",
+          "reason": "Contains an m absent from the printed source and has a different dark/gloomy sense."
+        },
+        {
+          "candidateReferenceId": "sombre",
+          "reason": "Contains an m absent from the printed source; similarity does not establish intended equivalence."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 644419,
+          "physicalLineEnd": 644419,
+          "word": "sober",
+          "phonetic": "'sәubә",
+          "translation": "a. 未醉的, 稳重的, 节制的, 严肃的, 不夸大的, 合理的, 朴素的\\nvt. 使醒酒, 使严肃\\nvi. 从醉里醒来, 变严肃",
+          "definition": "v. cause to become sober\\na. not affected by a chemical substance (especially alcohol)",
+          "exchange": "p:sobered/3:sobers/d:sobered/i:sobering"
+        },
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 647279,
+          "physicalLineEnd": 647279,
+          "word": "somber",
+          "phonetic": "'sɒmbә",
+          "translation": "a. 昏暗的, 阴天的, 严峻的, 忧郁的",
+          "definition": "s. grave or even gloomy in character",
+          "exchange": ""
+        },
+        {
+          "kind": "local-ecdict-record",
+          "sourceId": "ecdict",
+          "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "sourceCommit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "sourcePath": ".local/sources/ecdict.csv",
+          "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+          "csvRecordNumber": 647282,
+          "physicalLineEnd": 647282,
+          "word": "sombre",
+          "phonetic": "'sɔmbә(r)",
+          "translation": "a. 昏暗的, 阴沉的, 阴暗的, 忧郁的, 暗淡的, 浅黑的",
+          "definition": "s lacking brightness or color; dull\\ns grave or even gloomy in character",
+          "exchange": ""
+        },
+        {
+          "kind": "official-pdf-layout",
+          "sourceId": "cet-english-2016",
+          "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+          "sourceUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf#page=125",
+          "page": 120,
+          "pdfPage": 125,
+          "visibleText": "★sober/-re",
+          "detail": "The source really prints sober/-re. No spelling correction or intended alternate sense is confirmed here."
+        }
+      ]
+    }
+  ]
+}

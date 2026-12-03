@@ -1,0 +1,141 @@
+[
+  {
+    "id": "according_to",
+    "word": "according to",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈkɔːdɪŋ tuː/",
+      "us": "/əˈkɔːrdɪŋ tu/"
+    },
+    "kind": "phrase",
+    "senses": [
+      {
+        "id": "according_to",
+        "pos": "prep.",
+        "meaning": "根据；按照",
+        "contexts": [
+          {
+            "cloze": "The manual states this plainly: ____ the manual, this button stops the motor.",
+            "translation": "手册对此写得很清楚：根据手册的说明，这个按钮会使电机停止。",
+            "level": 1
+          },
+          {
+            "cloze": "This table copies the report: ____ the report, the total is forty.",
+            "translation": "这张表格照着报告抄录：根据报告，总数是四十。",
+            "level": 2
+          },
+          {
+            "cloze": "The timetable gives the only departure time: ____ the timetable, the train leaves at six.",
+            "translation": "时刻表标明了唯一的发车时间：根据时刻表，火车六点出发。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "amongst",
+          "during",
+          "of"
+        ],
+        "collocations": [
+          "according to the plan",
+          "according to the rules",
+          "according to the report",
+          "according to the schedule"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aloud",
+    "word": "aloud",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈlaʊd/",
+      "us": "/əˈlaʊd/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "aloud",
+        "pos": "adv.",
+        "meaning": "出声地；大声地",
+        "contexts": [
+          {
+            "cloze": "Read the new words ____ rather than silently so I can hear your pronunciation.",
+            "translation": "把这些生词读出声来，不要默读，这样我才能听到你的发音。",
+            "level": 1
+          },
+          {
+            "cloze": "Please read each sentence ____ instead of silently, making every word audible to your listeners.",
+            "translation": "请把每个句子读出声来，不要默读，让听众听清每一个词。",
+            "level": 2
+          },
+          {
+            "cloze": "To read ____ is to speak written words audibly, not keep them inside your head.",
+            "translation": "出声朗读就是把文字念出声音，而不是只在脑海里默读。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "elsewhere",
+          "afterwards",
+          "now"
+        ],
+        "collocations": [
+          "read aloud",
+          "think aloud",
+          "say aloud",
+          "repeat aloud"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "badly",
+    "word": "badly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈbædli/",
+      "us": "/ˈbædli/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "badly",
+        "pos": "adv.",
+        "meaning": "严重地；厉害地",
+        "contexts": [
+          {
+            "cloze": "The driver was too ____ hurt to walk and needed immediate hospital treatment.",
+            "translation": "司机伤得太重，无法行走，需要立即送医治疗。",
+            "level": 1
+          },
+          {
+            "cloze": "The children missed their mother too ____ to concentrate during her long hospital stay.",
+            "translation": "母亲长期住院期间，孩子们想念她想得太厉害，无法集中注意力。",
+            "level": 2
+          },
+          {
+            "cloze": "The old wooden bridge was too ____ damaged by the flood to remain open.",
+            "translation": "那座旧木桥被洪水损坏得太严重，无法继续通行。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "precisely",
+          "absolutely",
+          "unfortunately"
+        ],
+        "collocations": [
+          "be badly hurt",
+          "be badly damaged",
+          "miss sb badly"
+        ]
+      }
+    ]
+  }
+]

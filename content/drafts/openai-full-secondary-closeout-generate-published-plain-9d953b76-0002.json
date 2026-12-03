@@ -1,0 +1,140 @@
+[
+  {
+    "id": "disgust",
+    "word": "disgust",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/dɪsˈɡʌst/",
+      "us": "/dɪsˈɡʌst/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "disgust",
+        "pos": "n.",
+        "meaning": "厌恶",
+        "contexts": [
+          {
+            "cloze": "____ is a feeling of strong revulsion, not fear or sadness.",
+            "translation": "厌恶是一种强烈的反感，而不是恐惧或悲伤。",
+            "level": 1
+          },
+          {
+            "cloze": "Wrinkling his nose at the putrid meat, he felt ____ rather than hunger.",
+            "translation": "面对腐臭的肉，他皱起鼻子，感到的是厌恶而不是饥饿。",
+            "level": 2
+          },
+          {
+            "cloze": "The sight of maggots filled her with ____, an intense urge to turn away.",
+            "translation": "看到蛆虫，她心中充满厌恶，强烈地想要转过身去。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "foundation",
+          "source",
+          "drama"
+        ],
+        "collocations": [
+          "feel disgust",
+          "deep disgust",
+          "in disgust"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fever",
+    "word": "fever",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈfiːvə/",
+      "us": "/ˈfiːvɚ/"
+    },
+    "forms": [
+      "fevers"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "fever",
+        "pos": "n.",
+        "meaning": "发烧",
+        "contexts": [
+          {
+            "cloze": "The nurse confirmed a ____: his body temperature was thirty nine degrees Celsius.",
+            "translation": "护士确认他发烧了：他的体温是三十九摄氏度。",
+            "level": 1
+          },
+          {
+            "cloze": "Doctors call an abnormally high body temperature a ____, especially when infection causes it.",
+            "translation": "医生把体温异常升高称为发烧，尤其是在感染引起这种情况时。",
+            "level": 2
+          },
+          {
+            "cloze": "The medicine reduced her ____, bringing her abnormally high body temperature back to normal.",
+            "translation": "这种药缓解了她的发烧，使她异常升高的体温恢复正常。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "source",
+          "drama",
+          "panel"
+        ],
+        "collocations": [
+          "have a fever",
+          "a high fever",
+          "reduce a fever"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fiction",
+    "word": "fiction",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈfɪkʃən/",
+      "us": "/ˈfɪkʃən/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "fiction",
+        "pos": "n.",
+        "meaning": "小说",
+        "contexts": [
+          {
+            "cloze": "Unlike biography or stage drama, ____ tells invented stories in novels and short stories.",
+            "translation": "与传记或舞台戏剧不同，小说通过长篇和短篇作品讲述虚构的故事。",
+            "level": 1
+          },
+          {
+            "cloze": "She writes prose ____, inventing characters for novels rather than recording facts or composing plays.",
+            "translation": "她创作散文体小说，为长篇作品虚构人物，而不是记录事实或编写剧本。",
+            "level": 2
+          },
+          {
+            "cloze": "The library labels invented novels as ____, separating them from factual histories and play scripts.",
+            "translation": "图书馆将虚构的长篇作品标为小说，把它们与记述事实的历史著作和剧本分开。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "archive",
+          "source",
+          "drama"
+        ],
+        "collocations": [
+          "read fiction",
+          "write fiction",
+          "a work of fiction"
+        ]
+      }
+    ]
+  }
+]

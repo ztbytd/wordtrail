@@ -1,0 +1,227 @@
+[
+  {
+    "id": "initially",
+    "word": "initially",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɪˈnɪʃəli/",
+      "us": "/ɪˈnɪʃəli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "initially",
+        "pos": "adv.",
+        "meaning": "最初",
+        "contexts": [
+          {
+            "cloze": "The tank was completely full only ____, falling below capacity immediately after the experiment began.",
+            "translation": "水箱只有最初是完全装满的，实验一开始，水量就降到了容量以下。",
+            "level": 1
+          },
+          {
+            "cloze": "The switch stayed completely off only ____, turning on permanently one second after startup.",
+            "translation": "开关只有最初处于完全关闭状态，启动一秒后就打开了，此后一直保持开启。",
+            "level": 2
+          },
+          {
+            "cloze": "The screen was entirely black only ____, displaying white continuously after the first second.",
+            "translation": "屏幕只有最初是全黑的，第一秒过后就一直显示白色。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "partly",
+          "henceforth",
+          "indeed"
+        ],
+        "collocations": [
+          "initially planned",
+          "initially reluctant",
+          "initially successful"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ironically",
+    "word": "ironically",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/aɪˈrɒnɪkli/",
+      "us": "/aɪˈrɑːnɪkli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ironically",
+        "pos": "adv.",
+        "meaning": "冷嘲地",
+        "contexts": [
+          {
+            "cloze": "They praise the disaster so ____ that their apparent compliments sound like insults.",
+            "translation": "他们冷嘲地赞扬这场灾难，以至于表面上的赞美听起来像是侮辱。",
+            "level": 1
+          },
+          {
+            "cloze": "They say 'Brilliant' so ____ that nobody mistakes their mockery of the foolish plan for praise.",
+            "translation": "他们冷嘲地说“真高明”，因此谁都听得出这是在嘲弄那个愚蠢的计划，而不是赞美。",
+            "level": 2
+          },
+          {
+            "cloze": "We thank the latecomer so ____ that our words convey reproach rather than gratitude.",
+            "translation": "我们冷嘲地向迟到者道谢，以至于话里传达的是责备，而非感激。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "probably",
+          "likewise",
+          "otherwise"
+        ],
+        "collocations": [
+          "speak ironically",
+          "remark ironically",
+          "smile ironically"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "largely",
+    "word": "largely",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈlɑːdʒli/",
+      "us": "/ˈlɑːrdʒli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "largely",
+        "pos": "adv.",
+        "meaning": "主要地；大部分地",
+        "contexts": [
+          {
+            "cloze": "We examined a ____ wooden bridge; timber accounted for ninety percent of its structural material.",
+            "translation": "我们检查了一座主要由木材建成的桥；木材占其结构材料的百分之九十。",
+            "level": 1
+          },
+          {
+            "cloze": "They tested a ____ cotton fabric, containing ninety percent cotton and only ten percent polyester.",
+            "translation": "他们测试了一种主要成分为棉的织物，其中棉占百分之九十，聚酯纤维仅占百分之十。",
+            "level": 2
+          },
+          {
+            "cloze": "We surveyed a ____ forested island, with trees covering ninety percent and grass the remaining tenth.",
+            "translation": "我们勘测了一座大部分被森林覆盖的岛屿，树木覆盖了百分之九十的面积，草地覆盖了剩余的十分之一。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "always",
+          "ultimately",
+          "afterward"
+        ],
+        "collocations": [
+          "largely wooden",
+          "largely cotton",
+          "largely forested"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lastly",
+    "word": "lastly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈlɑːstli/",
+      "us": "/ˈlæstli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "lastly",
+        "pos": "adv.",
+        "meaning": "最后",
+        "contexts": [
+          {
+            "cloze": "First read the form; next complete every box; ____, sign once as the required final step.",
+            "translation": "先阅读表格，再填写每一栏，最后按要求签一次名，完成最后一步。",
+            "level": 1
+          },
+          {
+            "cloze": "First mix batter; next bake; ____, serve the cake as the recipe's required third and final step.",
+            "translation": "先调好面糊，再烘烤，最后端上蛋糕，这是食谱规定的第三步，也是最后一步。",
+            "level": 2
+          },
+          {
+            "cloze": "First select a password; next confirm it; ____, click the confirmation button as the required final action.",
+            "translation": "先选择密码，再确认密码，最后按要求点击确认按钮，完成最后一个操作。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "quite",
+          "already",
+          "rarely"
+        ],
+        "collocations": [
+          "and lastly",
+          "lastly, remember",
+          "lastly, consider"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "later",
+    "word": "later",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈleɪtə/",
+      "us": "/ˈleɪtər/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "later",
+        "pos": "adv.",
+        "meaning": "以后",
+        "contexts": [
+          {
+            "cloze": "The train left at noon; two hours ____, it arrived at its destination.",
+            "translation": "火车中午出发，两小时以后到达了目的地。",
+            "level": 1
+          },
+          {
+            "cloze": "Save your draft now; you can revise it two days ____ before Friday's deadline.",
+            "translation": "现在先保存草稿；你可以在两天以后修改，赶在星期五的截止日期之前完成。",
+            "level": 2
+          },
+          {
+            "cloze": "The seeds were planted on Monday; three days ____, the first shoots appeared.",
+            "translation": "种子是星期一种下的，三天以后冒出了第一批嫩芽。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "always",
+          "invariably",
+          "anymore"
+        ],
+        "collocations": [
+          "two hours later",
+          "later that day",
+          "see you later"
+        ]
+      }
+    ]
+  }
+]

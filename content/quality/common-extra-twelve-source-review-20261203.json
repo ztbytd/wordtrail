@@ -1,0 +1,879 @@
+{
+  "schema": 1,
+  "kind": "agent-primary-dictionary-common-sense-review",
+  "frozen": true,
+  "createdAt": "2026-12-03T12:17:39.590Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "published": false,
+  "paidModelApiCalls": 0,
+  "canonicalReplacementApproved": false,
+  "sourceFilesEdited": false,
+  "sourceEvidence": [
+    {
+      "file": ".local/vocabulary-openai/metalinguistic-broad-scan-20261203.json",
+      "sha256": "88557347b787561ed34a71ed73d00a26ae076a846dad76b00899cefd5ecb7b50",
+      "scope": "Read-only scan of a proposed merged view; its hashes are not substituted for current canonical hashes."
+    },
+    {
+      "file": ".local/vocabulary-openai/metalinguistic-expanded-scan-20261203.json",
+      "sha256": "2a56e7611d702286d73df6074b54f3adf11fc8c580deb1042f42ef6c3f5edc53",
+      "scope": "Read-only scan of a proposed merged view; its hashes are not substituted for current canonical hashes."
+    }
+  ],
+  "scope": "Twelve explicit modern sense/POS corrections plus two separate usage/editorial holds. This source report does not bind future target JSON or authorize publication. All original dictionaries/sourceRefs, identities, previous frozen source reports, current drafts and saved model states remain unchanged.",
+  "summary": {
+    "reviewedTargets": 14,
+    "explicitCorrections": 12,
+    "usageHolds": 2,
+    "automaticallyPublishable": 0
+  },
+  "fullCoverage": {
+    "sourceReviewTargets": 14,
+    "explicitCorrectionIds": [
+      "installment",
+      "electrician",
+      "fatality",
+      "fixture",
+      "marital",
+      "projector",
+      "regulatory",
+      "metabolic",
+      "gather",
+      "geographically",
+      "despite",
+      "mock"
+    ],
+    "usageHoldIds": [
+      "according",
+      "retarded"
+    ],
+    "interpretation": "Coverage of this bounded source review is separate from ordinary-course content readiness."
+  },
+  "items": [
+    {
+      "id": "installment",
+      "word": "installment",
+      "pos": "n.",
+      "meaning": "分期付款",
+      "phonetic": {
+        "uk": "/ɪnˈstɔːl.mənt/",
+        "us": "/ɪnˈstɑːl.mənt/"
+      },
+      "forms": [
+        "installments"
+      ],
+      "englishSourceSummary": "One payment in a series used to pay a total amount over time.",
+      "hint": "n. 分期付款；只教分期付款中的一期款项；不教就职仪式，也不混入连载的一集。",
+      "metadataRecheckInstructions": "Recheck second-syllable stress and noun plural installments. Preserve existing identity/variants; instalment is a British spelling, not a new sense or permission to change variants. Do not copy install verb forms.",
+      "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/installment",
+          "excerpt": "one of a number of payments",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-broad-scan-20261203.json",
+          "id": "installment",
+          "word": "installment",
+          "entryHash": "191558223e56da636f681f7ef4f74ecf15f090a2fe9af5b2879a06bf45e36f9a",
+          "file": ".local/vocabulary-openai/draft-revision-final-20261203-r3/selected-proposals.json",
+          "field": "meaning",
+          "pos": "n.",
+          "text": "就职；就职仪式（此义现已罕用）"
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-editorial-nva-0004.json",
+          "fileSHA256": "c726f541681e893578109b15bfa74051f9e369da227af687fb631d6e94e61198",
+          "entryHash": "515b81119a42688a735ffa3518c5ba9c68f1dd076c948779e3dc4acda580bc08",
+          "pos": "n.",
+          "meaning": "就职"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "electrician",
+      "word": "electrician",
+      "pos": "n.",
+      "meaning": "电工",
+      "phonetic": {
+        "uk": "/ˌel.ɪkˈtrɪʃ.ən/",
+        "us": "/ɪˌlekˈtrɪʃ.ən/"
+      },
+      "forms": [
+        "electricians"
+      ],
+      "englishSourceSummary": "A worker who installs, checks or repairs electrical wiring and equipment.",
+      "hint": "n. 电工；只教安装、检查或维修电线和电气设备的职业；不教电学研究者的旧义。",
+      "metadataRecheckInstructions": "Recheck occupational noun meaning, stress on -trish-, and regular plural electricians. Do not copy electric/electrical meanings or invent a physicist sense.",
+      "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/electrician",
+          "excerpt": "a person who puts in, checks, and repairs electrical wires and electrical equipment",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-broad-scan-20261203.json",
+          "id": "electrician",
+          "word": "electrician",
+          "entryHash": "82a643324cc7a4ce6315db69bb4693d6c8a997f7bd48b0ec46d9caad31ccf594",
+          "file": "content\\drafts\\openai-full-family-nva-0021.json",
+          "field": "meaning",
+          "pos": "n.",
+          "text": "电学家（旧义，指研究电学的专家）"
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-family-nva-0021.json",
+          "fileSHA256": "8b7606112b4c25b698176a528ccc82c95acdf4afac35c7746c06f47a8d39f605",
+          "entryHash": "14c7082a58acd51493c10708724ee0fae2d56b369bb8020ed1fe906ed0e68872",
+          "pos": "n.",
+          "meaning": "电学家（旧义，指研究电学的专家）"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "fatality",
+      "word": "fatality",
+      "pos": "n.",
+      "meaning": "（事故或暴力事件中的）死亡",
+      "phonetic": {
+        "uk": "/fəˈtæl.ə.ti/",
+        "us": "/fəˈtæl.ə.t̬i/"
+      },
+      "forms": [
+        "fatalities"
+      ],
+      "englishSourceSummary": "A death caused by an accident or violence.",
+      "hint": "n. （事故或暴力事件中的）死亡；只教死亡这一可数事件义；须有死亡事实，不把普通不幸、受伤或非致命事故当成fatality。",
+      "metadataRecheckInstructions": "Recheck count noun and y-to-ies plural fatalities. Use the Cambridge Advanced Learner IPA shown here; Oxford/American sources also record a US first-vowel variant /feɪ-/, so do not declare it an error. Do not use fatal adjective forms.",
+      "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/fatality",
+          "excerpt": "a death caused by an accident or by violence",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/fatality",
+          "excerpt": "plural fatalities",
+          "supports": "Death count noun and irregular written plural.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-broad-scan-20261203.json",
+          "id": "fatality",
+          "word": "fatality",
+          "entryHash": "14abc2e60f439076d493cae61f9c2029c7748e13a32bee2a1180d450eee1c3a5",
+          "file": "content\\drafts\\openai-full-family-nva-0025.json",
+          "field": "meaning",
+          "pos": "n.",
+          "text": "不幸（文学性旧用，并非现代常用义）"
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-family-nva-0025.json",
+          "fileSHA256": "6f1e93498265806f04a4dfafe1023134aeff06b7882976a30e942a5baa3e65d7",
+          "entryHash": "b78d6fb7c552379ed71a0f3124b74a1f9c12b931d9cb86ea6100558c22600552",
+          "pos": "n.",
+          "meaning": "不幸（文学性旧用，并非现代常用义）"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "fixture",
+      "word": "fixture",
+      "pos": "n.",
+      "meaning": "固定装置",
+      "phonetic": {
+        "uk": "/ˈfɪks.tʃə(r)/",
+        "us": "/ˈfɪks.tʃɚ/"
+      },
+      "forms": [
+        "fixtures"
+      ],
+      "englishSourceSummary": "A piece of equipment or furniture permanently attached to a building.",
+      "hint": "n. 固定装置；只教建筑物中固定安装的装置，如灯具、浴室设备；不教固定这一行为、赛程或常驻人物的比喻义。",
+      "metadataRecheckInstructions": "Recheck fixed-object count noun and regular plural fixtures. Forms must not be fix/fixed/fixing. UK optional linking r is represented as (r).",
+      "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/fixture",
+          "excerpt": "a piece of equipment that stays attached to a house or other building",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-broad-scan-20261203.json",
+          "id": "fixture",
+          "word": "fixture",
+          "entryHash": "4f68139c26c79a0aa3b3b4381565f385bdf4a0fd5c849129aed87f4703ea95b2",
+          "file": "content\\drafts\\openai-full-family-nva-0026.json",
+          "field": "meaning",
+          "pos": "n.",
+          "text": "固定（指固定的行为或状态，旧用）"
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-family-nva-0026.json",
+          "fileSHA256": "b97cc7c014c01ce4221e3c85f204b3748b12bcfe138bd9503927fb6d7fedd192",
+          "entryHash": "0fad7bff576270be79add2b146d710e370ae4b5e9ad3fc7da838af81cd63f626",
+          "pos": "n.",
+          "meaning": "固定（指固定的行为或状态，旧用）"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "marital",
+      "word": "marital",
+      "pos": "adj.",
+      "meaning": "婚姻的",
+      "phonetic": {
+        "uk": "/ˈmær.ɪ.təl/",
+        "us": "/ˈmer.ɪ.t̬əl/"
+      },
+      "forms": [],
+      "englishSourceSummary": "Connected with marriage.",
+      "hint": "adj. 婚姻的；只教与婚姻有关，如婚姻状况、婚姻问题；不限定为丈夫的。",
+      "metadataRecheckInstructions": "Recheck adjective IPA and stress. forms=[] for this relational adjective; do not copy marry/married/marriages or add more/most phrases as inflections.",
+      "formsEvidence": "Empty forms is a selected-sense editorial choice for a relational adjective, adverb or preposition; not a claim that related words do not exist.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/marital",
+          "excerpt": "connected with marriage",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-broad-scan-20261203.json",
+          "id": "marital",
+          "word": "marital",
+          "entryHash": "25b8a9d23dd4980c5ed1f9ead005c872500e3e3674d048078961f5871f019426",
+          "file": "content\\drafts\\openai-full-family-nva-0038.json",
+          "field": "meaning",
+          "pos": "adj.",
+          "text": "丈夫的（旧用，限此义）"
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-family-nva-0038.json",
+          "fileSHA256": "c9d39994b1613fa4e0719d28bfa0eb55f579568e8e43db2b877d5410b80ef944",
+          "entryHash": "5b4728a79ed17adde3d00acfee293e32e21375e430d1365f1f4d01068dfe7351",
+          "pos": "adj.",
+          "meaning": "丈夫的（旧用，限此义）"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "projector",
+      "word": "projector",
+      "pos": "n.",
+      "meaning": "投影仪",
+      "phonetic": {
+        "uk": "/prəˈdʒek.tə(r)/",
+        "us": "/prəˈdʒek.tɚ/"
+      },
+      "forms": [
+        "projectors"
+      ],
+      "englishSourceSummary": "A device that displays images or films on a screen or another surface.",
+      "hint": "n. 投影仪；只教把图像投射到幕布或表面的设备；不教计划人、提出计划者。",
+      "metadataRecheckInstructions": "Recheck second-syllable stress and count noun plural projectors. Do not copy project verb forms or apply noun project first-syllable stress.",
+      "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/projector",
+          "excerpt": "a device for showing films or images on a screen or other surface",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-broad-scan-20261203.json",
+          "id": "projector",
+          "word": "projector",
+          "entryHash": "ad0f1f42e4478a7d15a598b2660761ae78cdf193b96e622283f13bf76ff5080c",
+          "file": ".local/vocabulary-openai/draft-revision-final-20261203-r3/selected-proposals.json",
+          "field": "meaning",
+          "pos": "n.",
+          "text": "计划人（较旧用法，指拟定方案的人）"
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-family-nva-0050.json",
+          "fileSHA256": "5ed663cebcdf518222075bd1ffa96f240e2ff3c891a423660613e23ab4cccb18",
+          "entryHash": "5809a7915c53b5100b8a2fec386b81a8a9b9aa81ee653e1942b82f7e9d5f31a8",
+          "pos": "n.",
+          "meaning": "计划人（较旧用法，指拟定方案的人）"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "regulatory",
+      "word": "regulatory",
+      "pos": "adj.",
+      "meaning": "监管的",
+      "phonetic": {
+        "uk": "/ˌreɡ.jəˈleɪ.tər.i/",
+        "us": "/ˈreɡ.jə.lə.tɔːr.i/"
+      },
+      "forms": [],
+      "englishSourceSummary": "Relating to official rules or the activity of controlling and checking compliance with them.",
+      "hint": "adj. 监管的；只教监管或法规相关，如监管机构、监管标准；不是被控制的，不写供给释义错误或拒绝造句的说明。",
+      "metadataRecheckInstructions": "Recheck adjective meaning and UK/US IPA separately: Cambridge Advanced Learner gives UK /ˌreɡ.jəˈleɪ.tər.i/ and US /ˈreɡ.jə.lə.tɔːr.i/. Cambridge Business also records another UK pronunciation; these recommendations are not exclusive accent rules. forms=[]; do not copy regulate verb forms.",
+      "formsEvidence": "Empty forms is a selected-sense editorial choice for a relational adjective, adverb or preposition; not a claim that related words do not exist.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/regulatory",
+          "excerpt": "controlling",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/regulatory",
+          "excerpt": "",
+          "supports": "UK and US pronunciation; UK Advanced Learner and Business transcriptions differ.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-broad-scan-20261203.json",
+          "id": "regulatory",
+          "word": "regulatory",
+          "entryHash": "20a3fd917a039c4d147ab271f87df2c4c66227b9036c5812e0471b07fa78633b",
+          "file": ".local/vocabulary-openai/draft-revision-final-20261203-r3/selected-proposals.json",
+          "field": "meaning",
+          "pos": "adj.",
+          "text": "所给释义“受控制的”与该词的常见英语用法不符，无法据此编写准确的例句；该词通常表示“监管的；管理的”。此处保留用法纠错说明，不将其误教为“受控制的”。"
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-family-nva-0053.json",
+          "fileSHA256": "cc827a62681177c7f45d99eed156fe3bd5af57332bdd84b97a2be6442b045738",
+          "entryHash": "faefd25fa082e55aec3e40b191f2cb299511577032a16d6880ea3a517c3cdb51",
+          "pos": "adj.",
+          "meaning": "所给释义“受控制的”与该词的常见英语用法不符，无法据此编写准确的例句；该词通常表示“监管的；管理的”。此处例句说明这一限制，不将其误教为“受控制的”。"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "metabolic",
+      "word": "metabolic",
+      "pos": "adj.",
+      "meaning": "新陈代谢的",
+      "phonetic": {
+        "uk": "/met.əˈbɒl.ɪk/",
+        "us": "/met̬.əˈbɑː.lɪk/"
+      },
+      "forms": [],
+      "englishSourceSummary": "Relating to the chemical processes within living bodies needed for life.",
+      "hint": "adj. 新陈代谢的；只教新陈代谢相关，如代谢速率或代谢过程；不是任何一般变化，也不写参考释义需限定的元语言句。",
+      "metadataRecheckInstructions": "Recheck stress on -bol- and British /ɒ/ versus American /ɑː/. forms=[] for the non-gradable biology/medical adjective; do not copy metabolize verb inflections or metabolism noun plural.",
+      "formsEvidence": "Empty forms is a selected-sense editorial choice for a relational adjective, adverb or preposition; not a claim that related words do not exist.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/metabolic",
+          "excerpt": "relating to metabolism",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-broad-scan-20261203.json",
+          "id": "metabolic",
+          "word": "metabolic",
+          "entryHash": "b5184971b413b8aecbb00e59257a2df5998b791e126bce13e736756e20b03414",
+          "file": "content\\drafts\\openai-full-family-nva-0080.json",
+          "field": "meaning",
+          "pos": "adj.",
+          "text": "变化的（该参考释义需限定为生物体内的新陈代谢变化；不能泛指一般变化）"
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-family-nva-0080.json",
+          "fileSHA256": "645418030b7b4aec6776248fdfab070b412e4a4a48bac2a4386ec8f253ca9a78",
+          "entryHash": "328fd2d3d3d2ca92e550999beada0ce089eae2a0c778779e630567f23edf7b36",
+          "pos": "adj.",
+          "meaning": "变化的（该参考释义需限定为生物体内的新陈代谢变化；不能泛指一般变化）"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "gather",
+      "word": "gather",
+      "pos": "v.",
+      "meaning": "聚集",
+      "phonetic": {
+        "uk": "/ˈɡæð.ə(r)/",
+        "us": "/ˈɡæð.ɚ/"
+      },
+      "forms": [
+        "gathers",
+        "gathered",
+        "gathering"
+      ],
+      "englishSourceSummary": "To come together, or bring people together, in one place as a group.",
+      "hint": "v. 聚集；只教人或动物聚集到一起，可用不及物或使人聚集的及物结构；不教罕见集合名词、布褶、推断或资料收集义。",
+      "metadataRecheckInstructions": "Recheck the verb rather than noun identity of the teaching sense. Regular forms gathers, gathered (past and participle, one surface form), gathering. Keep voiced /ð/ and first-syllable stress.",
+      "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/gather",
+          "excerpt": "they come together in a group",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/gather",
+          "excerpt": "gathers",
+          "supports": "Modern come/bring-together verb sense and full verb forms gathered/gathering.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-broad-scan-20261203.json",
+          "id": "gather",
+          "word": "gather",
+          "entryHash": "c436d418a2a4d7326fdbe0e50baea7d60fbf1026f4c168d9d247e78a36bb00ac",
+          "file": ".local/vocabulary-openai/draft-revision-final-20261203-r3/selected-proposals.json",
+          "field": "meaning",
+          "pos": "n.",
+          "text": "集合（此名词用法罕见，主要用于羊群的归拢；无法在保留指定词性和义项的同时改为常用名词用法。所给干扰项库也缺少同类集合活动名词。）"
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-primary-0029.json",
+          "fileSHA256": "8911605fa606708f04c35198e8f7c708edcc090164d25ad3e5d1a073ae014b3b",
+          "entryHash": "d3c26b36a70e466873f87a4aadb78f2a8d212bc0c385f2565afe1da19c1315d1",
+          "pos": "n.",
+          "meaning": "集合"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "geographically",
+      "word": "geographically",
+      "pos": "adv.",
+      "meaning": "从地理上",
+      "phonetic": {
+        "uk": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/",
+        "us": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/"
+      },
+      "forms": [],
+      "englishSourceSummary": "In a way relating to the position and physical features of places.",
+      "hint": "adv. 从地理上；只教地理位置或地域特征方面；自通地不是可用中文义，不教未核实的计算机释义。",
+      "metadataRecheckInstructions": "Recheck adverb spelling and primary stress on graph. forms=[]; do not add geographic/geographical as inflections and do not add more/most phrases. IPA normalizes the Cambridge optional schwa display to an explicit schwa.",
+      "formsEvidence": "Empty forms is a selected-sense editorial choice for a relational adjective, adverb or preposition; not a claim that related words do not exist.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/geographically",
+          "excerpt": "in a way that relates to geography",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/geographically",
+          "excerpt": "",
+          "supports": "UK/US adverb pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-expanded-scan-20261203.json",
+          "id": "geographically",
+          "pos": "adv.",
+          "meaning": "自通地",
+          "cloze": "The usual meaning of \"____\" concerns geography; the supplied computing gloss remains unverified."
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-family-reference-0007.json",
+          "fileSHA256": "815aca73f7a7f719d62e70c420f8824554f39cfd074109fcf045e689aa1faacd",
+          "entryHash": "1cf2ed7c905a69141f477f359c940320e4b2ba30b9647405c71a476901e9a56e",
+          "pos": "adv.",
+          "meaning": "自通地"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "despite",
+      "word": "despite",
+      "pos": "prep.",
+      "meaning": "尽管",
+      "phonetic": {
+        "uk": "/dɪˈspaɪt/",
+        "us": "/dɪˈspaɪt/"
+      },
+      "forms": [],
+      "englishSourceSummary": "In spite of something that might have prevented an outcome.",
+      "hint": "prep. 尽管；只教现代介词尽管；后接名词、代词或动名词，可用despite the fact that，不直接接完整限定从句，不加of。",
+      "metadataRecheckInstructions": "Recheck change from obsolete noun to modern preposition. forms=[]; no despites/despited/despiting for the selected sense. Keep two syllables and second-syllable stress.",
+      "formsEvidence": "Empty forms is a selected-sense editorial choice for a relational adjective, adverb or preposition; not a claim that related words do not exist.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/despite",
+          "excerpt": "not prevented by",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/despite",
+          "excerpt": "preposition",
+          "supports": "Modern POS and noun/gerund complement; etymology separately explains old contempt noun.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-expanded-scan-20261203.json",
+          "id": "despite",
+          "pos": "n.",
+          "meaning": "轻视（古旧名词义，非现代常用用法）"
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-primary-0019.json",
+          "fileSHA256": "cd2c5ffc9e1cdf1450808df66628d933a12bbf9059e11343f73445d08e6e5d53",
+          "entryHash": "d31b3b2b791f3535173e9a01dc987e1939e328d59c45eab86b22f76ada6af784",
+          "pos": "n.",
+          "meaning": "轻视（古旧用法）"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "mock",
+      "word": "mock",
+      "pos": "v.",
+      "meaning": "嘲笑",
+      "phonetic": {
+        "uk": "/mɒk/",
+        "us": "/mɑːk/"
+      },
+      "forms": [
+        "mocks",
+        "mocked",
+        "mocking"
+      ],
+      "englishSourceSummary": "To laugh at someone in an unkind way, sometimes by imitating them.",
+      "hint": "v. 嘲笑；只教不友善地嘲笑人的动词义；不混入模拟的形容词或模拟考试名词。",
+      "metadataRecheckInstructions": "Recheck modern verb POS, UK/US vowel and forms mocks, mocked, mocking (no doubled k). Do not keep rare noun POS merely because the old Chinese gloss said ridicule.",
+      "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/mock?q=mock_2",
+          "excerpt": "to laugh at someone",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/mock_1",
+          "excerpt": "mocked",
+          "supports": "Modern ridicule verb and full verb forms mocks/mocked/mocking.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "scan": ".local/vocabulary-openai/metalinguistic-expanded-scan-20261203.json",
+          "id": "mock",
+          "pos": "n.",
+          "meaning": "嘲笑（名词用法较古旧）"
+        }
+      ],
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-primary-0102.json",
+          "fileSHA256": "60e09acd190c5e1761cfbeefef8b3c3de0ec4abe185733ce98bbc0cd71e13b59",
+          "entryHash": "ebd32e7db4256612220ab43921c5fb43c1d65544beff18b56e31509abbafc044",
+          "pos": "n.",
+          "meaning": "嘲笑"
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "usageHolds": [
+    {
+      "id": "according",
+      "word": "according",
+      "disposition": "explicit-usage-editorial-hold",
+      "proposedReplacement": null,
+      "reason": "The canonical and proposed three contexts teach an old standalone adjective using explicit archaic/poet/chronicle framing. Cambridge lists according as the present participle of accord; Collins also records adjective uses, with modern British senses requiring to/as. Bare according must not be silently relabelled prep. or merged into according_to. Hold until an explicit identity-preserving usage decision; dictionary attestation alone does not make the current standalone adjective a suitable ordinary default.",
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-primary-0174.json",
+          "fileSHA256": "43656abf368aa47e7d1bb878316aa6a0c3c6a81d776369af66ffac58849072b6",
+          "entryHash": "350247056d33d242e67d53507d26bc6f14f76faaee73e198fa6a91e39f777316",
+          "id": "according",
+          "word": "according",
+          "pos": "adj.",
+          "meaning": "相符的",
+          "phonetic": {
+            "us": "/əˈkɔːrdɪŋ/",
+            "uk": "/əˈkɔːdɪŋ/"
+          },
+          "forms": null,
+          "contexts": [
+            {
+              "cloze": "The old chronicle calls their accounts ____, meaning mutually consistent and containing no contradictory details.",
+              "translation": "这部古老的编年史称他们的叙述是相符的，意思是彼此一致，没有相互矛盾的细节。",
+              "level": 1
+            },
+            {
+              "cloze": "In the archaic phrase ____ voices, the voices agree harmoniously rather than express conflicting opinions.",
+              "translation": "在相符的声音这一古旧表达中，这些声音和谐一致，而不是表达相互冲突的意见。",
+              "level": 2
+            },
+            {
+              "cloze": "The poet describes their minds as ____, united in judgment and free from disagreement.",
+              "translation": "诗人形容他们的思想是相符的，判断一致，没有分歧。",
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "proposedMergedSnapshot": [
+        {
+          "file": ".local/vocabulary-openai/draft-revision-final-20261203-r3/selected-proposals.json",
+          "fileSHA256": "cb5c47b66e02aea82b12b151e0cf07211e26ecd8f4000623df79b81e60657d35",
+          "entryHash": "43cee58c65a0faeca01b3bd6729c71e95798291922b420811aa478942e0c3c00",
+          "pos": "adj.",
+          "meaning": "相符的",
+          "contexts": [
+            {
+              "cloze": "The old chronicle calls the account ____, meaning consistent with the testimony and free from contradiction.",
+              "translation": "这部古老的编年史称这段叙述是相符的，意思是它与证词一致，没有矛盾。",
+              "level": 1
+            },
+            {
+              "cloze": "In archaic usage, an ____ voice is harmonious in agreement, not merely real or possible.",
+              "translation": "在古旧用法中，相符的声音表示和谐一致，而不只是确实存在或可能出现的声音。",
+              "level": 2
+            },
+            {
+              "cloze": "The poet uses ____ in its old adjectival sense: agreeing in judgment and showing no discord.",
+              "translation": "诗人采用相符的这一古旧形容词义：判断一致，毫无分歧。",
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/according",
+          "excerpt": "present participle of accord",
+          "supports": "Modern Cambridge headword treatment.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/according",
+          "excerpt": "(foll by to)",
+          "supports": "British adjective senses require to/as; American agreeing adjective is recorded, so the form is attested, not invented.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/according",
+          "excerpt": "According to means",
+          "supports": "The ordinary source/reporting and agreement expression includes to; it is not proof that bare according is a preposition.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "automaticGenerationApproved": false
+    },
+    {
+      "id": "retarded",
+      "word": "retarded",
+      "disposition": "explicit-usage-editorial-hold",
+      "proposedReplacement": null,
+      "reason": "All three current contexts explain historical offensive labels for people rather than teach an ordinary neutral use. Cambridge marks the adjective offensive/old-fashioned; Merriam-Webster marks dated/now offensive. Collins also records non-human retarded growth, but this does not justify silently substituting a lower-frequency technical default or pretending the existing examples already teach it. Preserve actual content and hold for explicit usage/editorial treatment; do not generate insults or false claims that all technical verbal uses are impossible.",
+      "canonicalSnapshot": [
+        {
+          "file": "content/drafts/openai-full-primary-0172.json",
+          "fileSHA256": "3832a62600741c43e7bc6d97fb199b9a578d6673f6fc800563e3ec1f1a98aeeb",
+          "entryHash": "f6facf318a02655a8cf1e53e99d6ef6013733344ff0a2547ee21a22e26b40f7b",
+          "id": "retarded",
+          "word": "retarded",
+          "pos": "adj.",
+          "meaning": "智力上迟钝的（过时且具冒犯性的说法，不宜用于称呼他人）",
+          "phonetic": {
+            "us": "/rɪˈtɑːrdɪd/",
+            "uk": "/rɪˈtɑːdɪd/"
+          },
+          "forms": null,
+          "contexts": [
+            {
+              "cloze": "Old records called children with intellectual disabilities 'mentally ____,' a label now considered offensive.",
+              "translation": "旧档案把有智力障碍的儿童称为“智力迟钝的”，这一标签如今被认为具有冒犯性。",
+              "level": 1
+            },
+            {
+              "cloze": "The dictionary marks ____ as offensive when it describes someone with an intellectual disability.",
+              "translation": "词典将“智力迟钝的”这一形容智力障碍人士的用语标为冒犯性用语。",
+              "level": 2
+            },
+            {
+              "cloze": "Today's clinician says 'intellectual disability,' not 'mentally ____,' when discussing limitations in reasoning and learning.",
+              "translation": "如今的临床医生讨论推理和学习能力的局限时，会说“智力障碍”，而不说“智力迟钝的”。",
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "proposedMergedSnapshot": [],
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/retarded",
+          "excerpt": "offensive old-fashioned",
+          "supports": "Modern learner adjective usage labels and UK/US IPA.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/retarded",
+          "excerpt": "dated, now offensive",
+          "supports": "Modern human-descriptive adjective usage; also separately identifies past tense/participle of retard.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/retarded",
+          "excerpt": "retarded growth",
+          "supports": "Attested non-human development example; distinct from a claim that it is the common teaching default.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "automaticGenerationApproved": false
+    }
+  ],
+  "limitations": [
+    "Primary dictionary excerpts were read through the web tool; HTML raw bytes were not archived or assigned fabricated SHA values.",
+    "IPA strings normalize Cambridge optional-schwa typography; listed variants are not claims of exclusive pronunciations.",
+    "Morphology is selected-sense editorial guidance. Existing identity fields and accepted spelling variants must be preserved by the separate revision workflow.",
+    "Current canonical snapshots and proposed merged snapshots are explicitly separate. No hold is counted as a completed content correction."
+  ]
+}

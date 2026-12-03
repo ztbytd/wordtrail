@@ -1,0 +1,231 @@
+[
+  {
+    "id": "sometimes",
+    "word": "sometimes",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsʌmtaɪmz/",
+      "uk": "/ˈsʌmtaɪmz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "sometimes",
+        "pos": "adv.",
+        "meaning": "有时",
+        "contexts": [
+          {
+            "cloze": "During 1990, I walked home ____—very rarely, just twice in the entire year.",
+            "translation": "一九九〇年，我有时步行回家——次数很少，全年只有两次。",
+            "level": 1
+          },
+          {
+            "cloze": "In childhood, I missed school ____—rarely, just twice throughout six years of classes.",
+            "translation": "小时候，我有时缺课——次数很少，六年上学期间总共只有两次。",
+            "level": 2
+          },
+          {
+            "cloze": "During 1980, rain fell here ____—very rarely, on just two days all year.",
+            "translation": "一九八〇年，这里有时下雨——非常少，全年只有两天下过雨。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "often",
+          "once",
+          "lately"
+        ],
+        "collocations": [
+          "only sometimes",
+          "sometimes happen",
+          "sometimes feel tired"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "somewhere",
+    "word": "somewhere",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsʌmwer/",
+      "uk": "/ˈsʌmweə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "somewhere",
+        "pos": "adv.",
+        "meaning": "到某处",
+        "contexts": [
+          {
+            "cloze": "Let's go ____ quieter than this noisy station so we can hear each other.",
+            "translation": "我们去个比这个嘈杂车站更安静的地方吧，这样就能听清彼此说话了。",
+            "level": 1
+          },
+          {
+            "cloze": "We must move ____ higher than this flooded valley to escape the rising water.",
+            "translation": "我们必须转移到比这片被淹山谷地势更高的地方，躲避不断上涨的洪水。",
+            "level": 2
+          },
+          {
+            "cloze": "Please take the ice cream ____ colder than this hot kitchen before it melts.",
+            "translation": "请在冰激凌融化前，把它拿到比这个炎热厨房更冷的地方去。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "there",
+          "forth",
+          "backward"
+        ],
+        "collocations": [
+          "go somewhere quiet",
+          "move somewhere safer",
+          "take someone somewhere"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "soon",
+    "word": "soon",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/suːn/",
+      "us": "/suːn/"
+    },
+    "forms": [
+      "sooner",
+      "soonest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "soon",
+        "pos": "adv.",
+        "meaning": "不久",
+        "contexts": [
+          {
+            "cloze": "With only ten seconds left on the countdown, the rocket will launch very ____.",
+            "translation": "倒计时只剩十秒，火箭很快就要发射了。",
+            "level": 1
+          },
+          {
+            "cloze": "The ice cube will disappear very ____; only a tiny sliver remains in the warm water.",
+            "translation": "冰块很快就会完全融化；温水里只剩下薄薄的一小片冰了。",
+            "level": 2
+          },
+          {
+            "cloze": "Our train will arrive very ____; the display says it is just one minute away.",
+            "translation": "我们的列车很快就要到了；显示屏上写着距离到站仅剩一分钟。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "eventually",
+          "indeed",
+          "extremely"
+        ],
+        "collocations": [
+          "very soon",
+          "soon after",
+          "see you soon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ten",
+    "word": "ten",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ten/",
+      "uk": "/ten/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ten",
+        "pos": "num.",
+        "meaning": "十",
+        "contexts": [
+          {
+            "cloze": "Six plus four equals ____, which is also twelve minus two.",
+            "translation": "六加四等于十，十二减二也等于十。",
+            "level": 1
+          },
+          {
+            "cloze": "The box holds ____ eggs: six brown and four white, filling two rows of five.",
+            "translation": "盒子里装着十个鸡蛋：六个棕色的和四个白色的，正好排满两行，每行五个。",
+            "level": 2
+          },
+          {
+            "cloze": "These ____ dollars equal one thousand cents, exactly enough for two five-dollar tickets.",
+            "translation": "这十美元等于一千美分，恰好够买两张五美元的票。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "eleven",
+          "eight",
+          "five"
+        ],
+        "collocations": [
+          "ten years",
+          "ten minutes",
+          "ten percent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "than",
+    "word": "than",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ðæn/",
+      "uk": "/ðæn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "than",
+        "pos": "conj.",
+        "meaning": "比",
+        "contexts": [
+          {
+            "cloze": "At 90 centimeters, this desk is 15 centimeters taller ____ our 75-centimeter table is.",
+            "translation": "这张书桌高90厘米，比我们那张75厘米高的桌子高15厘米。",
+            "level": 1
+          },
+          {
+            "cloze": "Weighing 12 kilograms, this suitcase is three kilograms heavier ____ my nine-kilogram backpack is.",
+            "translation": "这个行李箱重12公斤，比我那个9公斤重的背包重3公斤。",
+            "level": 2
+          },
+          {
+            "cloze": "Priced at twenty dollars, this book costs five dollars more ____ that fifteen-dollar dictionary does.",
+            "translation": "这本书售价20美元，比那本15美元的词典贵5美元。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "lest",
+          "unless",
+          "nor"
+        ],
+        "collocations": [
+          "taller than",
+          "heavier than",
+          "more than"
+        ]
+      }
+    ]
+  }
+]

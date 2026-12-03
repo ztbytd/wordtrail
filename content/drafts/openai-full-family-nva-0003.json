@@ -1,0 +1,926 @@
+[
+  {
+    "id": "advisor",
+    "word": "advisor",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ədˈvaɪzə/",
+      "us": "/ədˈvaɪzər/"
+    },
+    "forms": [
+      "advisors"
+    ],
+    "kind": "word",
+    "variants": [
+      "adviser"
+    ],
+    "senses": [
+      {
+        "id": "advisor",
+        "pos": "n.",
+        "meaning": "顾问",
+        "contexts": [
+          {
+            "cloze": "My financial ____ is an individual who recommends investments, not a crime investigator or an organization.",
+            "translation": "我的财务顾问是提供投资建议的个人，不是刑事调查人员，也不是机构。",
+            "level": 1
+          },
+          {
+            "cloze": "Our academic ____ personally suggests courses; this person provides guidance, not criminal investigations or secret intelligence.",
+            "translation": "我们的学业顾问亲自推荐课程；这个人提供指导，而不进行刑事调查或提供秘密情报。",
+            "level": 2
+          },
+          {
+            "cloze": "An ____ gives professional recommendations as an individual, rather than investigating crimes or representing an agency.",
+            "translation": "顾问以个人身份提供专业建议，而不是调查犯罪或代表代理机构。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "detective",
+          "agency",
+          "intelligence"
+        ],
+        "collocations": [
+          "financial advisor",
+          "academic advisor",
+          "consult an advisor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advisory",
+    "word": "advisory",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ədˈvaɪzəri/",
+      "us": "/ədˈvaɪzəri/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "advisory",
+        "pos": "adj.",
+        "meaning": "顾问的",
+        "contexts": [
+          {
+            "cloze": "Her current role is ____ only: she actively recommends changes but never makes the final decision.",
+            "translation": "她目前的角色仅是顾问性质的：她积极提出修改建议，但从不作最终决定。",
+            "level": 1
+          },
+          {
+            "cloze": "The working committee is strictly ____: it currently offers guidance, while another body makes final decisions.",
+            "translation": "这个正在运作的委员会严格限于顾问性质：它目前提供指导，而最终决定由另一个机构作出。",
+            "level": 2
+          },
+          {
+            "cloze": "His present position is purely ____: he regularly suggests solutions but leaves every final decision to management.",
+            "translation": "他目前的职位纯粹是顾问性质的：他定期提出解决方案，但把每项最终决定都留给管理层。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ultimate",
+          "potential",
+          "prior"
+        ],
+        "collocations": [
+          "advisory role",
+          "advisory committee",
+          "advisory capacity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advisable",
+    "word": "advisable",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ədˈvaɪzəbl/",
+      "us": "/ədˈvaɪzəbl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "advisable",
+        "pos": "adj.",
+        "meaning": "适当的",
+        "contexts": [
+          {
+            "cloze": "It is ____ to clean this wound promptly: doing so safely prevents infection, without affecting any costs.",
+            "translation": "及时清洁这处伤口是适当的：这样做能安全地预防感染，而且不影响任何费用。",
+            "level": 1
+          },
+          {
+            "cloze": "It is ____ to rest this injured ankle: rest safely aids recovery and has no financial consequences.",
+            "translation": "让这只受伤的脚踝休息是适当的：休息能安全地帮助康复，而且没有经济方面的影响。",
+            "level": 2
+          },
+          {
+            "cloze": "It is ____ to check this medicine's expiry date: this harmless precaution protects health, not company profits.",
+            "translation": "检查这种药品的有效期是适当的：这项无害的预防措施保护的是健康，而不是公司利润。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "horrible",
+          "economic",
+          "potential"
+        ],
+        "collocations": [
+          "highly advisable",
+          "advisable precautions",
+          "advisable to check"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advocacy",
+    "word": "advocacy",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈædvəkəsi/",
+      "us": "/ˈædvəkəsi/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "advocacy",
+        "pos": "n.",
+        "meaning": "拥护",
+        "contexts": [
+          {
+            "cloze": "Her ____ of equal rights means active public support, not a speech, performance, or secret information.",
+            "translation": "她对平等权利的拥护意味着积极的公开支持，而不是演讲、表演或秘密情报。",
+            "level": 1
+          },
+          {
+            "cloze": "By ____, we mean publicly supporting a cause, not delivering a talk, acting, or gathering intelligence.",
+            "translation": "我们所说的拥护，是指公开支持一项事业，而不是发表演讲、表演或搜集情报。",
+            "level": 2
+          },
+          {
+            "cloze": "Their ____ involves campaigning for equal rights, not staging plays, giving presentations, or collecting secret information.",
+            "translation": "他们的拥护行动包括为平等权利开展活动，而不是上演戏剧、作报告或收集秘密情报。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "presentation",
+          "drama",
+          "intelligence"
+        ],
+        "collocations": [
+          "advocacy of equal rights",
+          "public advocacy",
+          "strong advocacy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "affectionate",
+    "word": "affectionate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈfekʃənət/",
+      "us": "/əˈfekʃənət/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "affectionate",
+        "pos": "adj.",
+        "meaning": "深情的",
+        "contexts": [
+          {
+            "cloze": "Calling a smile ____ means it shows tender love, not that its owner is unidentified.",
+            "translation": "说一个微笑是深情的，意思是它流露温柔的爱，而不是微笑者身份不明。",
+            "level": 1
+          },
+          {
+            "cloze": "Here, ____ describes a loving manner, not an unknown identity or an impressively elaborate style.",
+            "translation": "这里，深情的描述充满爱意的举止，而不是未知的身份或令人赞叹的华丽风格。",
+            "level": 2
+          },
+          {
+            "cloze": "An ____ tone is tender and loving; the word describes warmth, not anonymity or grandeur.",
+            "translation": "深情的语气温柔而充满爱意；这个词描述的是温情，而不是匿名或宏伟。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "unknown",
+          "anonymous",
+          "grand"
+        ],
+        "collocations": [
+          "affectionate smile",
+          "affectionate greeting",
+          "affectionate embrace"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aggression",
+    "word": "aggression",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈɡreʃən/",
+      "us": "/əˈɡreʃən/"
+    },
+    "forms": [
+      "aggressions"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "aggression",
+        "pos": "n.",
+        "meaning": "侵犯",
+        "contexts": [
+          {
+            "cloze": "Under international law, ____ can mean an unprovoked invasion, not mere damage or border maintenance.",
+            "translation": "在国际法中，侵犯可以指无端的入侵，而非单纯的损害或边境维护。",
+            "level": 1
+          },
+          {
+            "cloze": "Classify this armed attack as ____ against a sovereign country, not routine maintenance or accidental damage.",
+            "translation": "将这次武装袭击归为对主权国家的侵犯，而不是例行维护或意外损害。",
+            "level": 2
+          },
+          {
+            "cloze": "Use ____ for the unlawful invasion itself, not the resulting damage or a diplomatic link.",
+            "translation": "用侵犯来指非法入侵本身，而不是由此造成的损害或外交联系。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "damage",
+          "maintenance",
+          "link"
+        ],
+        "collocations": [
+          "an act of aggression",
+          "military aggression",
+          "aggression against a country"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agreement",
+    "word": "agreement",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈɡriːmənt/",
+      "us": "/əˈɡriːmənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "agreement",
+        "pos": "n.",
+        "meaning": "同意",
+        "contexts": [
+          {
+            "cloze": "Nod in ____ to show that you accept the proposal, not that you oppose it.",
+            "translation": "点头表示同意，表明你接受这项提议，而不是反对它。",
+            "level": 1
+          },
+          {
+            "cloze": "Say yes to express ____; give consent rather than merely acknowledge the request.",
+            "translation": "说是来表达同意；要表示许可，而不只是表示收到了请求。",
+            "level": 2
+          },
+          {
+            "cloze": "To signal ____ with this opinion, say that you share the view rather than reject it.",
+            "translation": "要表示同意这个观点，就说你持相同看法，而不是拒绝这个观点。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "format",
+          "maintenance",
+          "damage"
+        ],
+        "collocations": [
+          "nod in agreement",
+          "express agreement",
+          "be in agreement"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agreeable",
+    "word": "agreeable",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈɡriːəbəl/",
+      "us": "/əˈɡriːəbəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "agreeable",
+        "pos": "adj.",
+        "meaning": "令人愉快的",
+        "contexts": [
+          {
+            "cloze": "Describe the scent as ____ to mean pleasant, not necessary, ordinary, or uncommon.",
+            "translation": "把这种气味描述为令人愉快的，意思是好闻，而不是必不可少、普通或罕见。",
+            "level": 1
+          },
+          {
+            "cloze": "By ____, I mean pleasant weather, not necessary, typical, or unusual weather.",
+            "translation": "我说令人愉快的，是指舒适宜人的天气，而不是必不可少、典型或异常的天气。",
+            "level": 2
+          },
+          {
+            "cloze": "Use ____ for an enjoyable afternoon, to describe pleasure rather than necessity, rarity, or typicality.",
+            "translation": "用令人愉快的来形容一个让人享受的下午，描述的是愉悦，而非必要性、稀有性或典型性。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "essential",
+          "average",
+          "rare"
+        ],
+        "collocations": [
+          "agreeable weather",
+          "an agreeable scent",
+          "an agreeable experience"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agricultural",
+    "word": "agricultural",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌæɡrɪˈkʌltʃərəl/",
+      "us": "/ˌæɡrɪˈkʌltʃərəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "agricultural",
+        "pos": "adj.",
+        "meaning": "农业的",
+        "contexts": [
+          {
+            "cloze": "Use ____ for soil science and crop cultivation, not trade, banking, or shared ownership.",
+            "translation": "用农业的来描述土壤科学和作物栽培，而不是贸易、银行业务或共同所有权。",
+            "level": 1
+          },
+          {
+            "cloze": "Here, ____ means related to farming and food production, not commerce, finance, or joint ownership.",
+            "translation": "这里，农业的意为与耕作和食物生产有关，而不是与商业、金融或共同所有权有关。",
+            "level": 2
+          },
+          {
+            "cloze": "Label research ____ for its focus on livestock farming and crop production, not commerce, finance, or ownership.",
+            "translation": "因研究聚焦畜牧养殖和作物生产，而非商业、金融或所有权，将其标为农业的研究。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "joint",
+          "commercial",
+          "financial"
+        ],
+        "collocations": [
+          "agricultural land",
+          "agricultural machinery",
+          "agricultural research"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "air-conditioner",
+    "word": "air-conditioner",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈeə kənˌdɪʃənə/",
+      "us": "/ˈer kənˌdɪʃənər/"
+    },
+    "forms": [
+      "air-conditioners"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "air-conditioner",
+        "pos": "n.",
+        "meaning": "空调器",
+        "contexts": [
+          {
+            "cloze": "Switch on the ____ to cool this room; its thermostat can regulate indoor temperature.",
+            "translation": "打开空调器给这个房间降温；它的恒温器可以调节室内温度。",
+            "level": 1
+          },
+          {
+            "cloze": "Mount the ____ on this wall; it must remove indoor heat through a refrigerant circuit.",
+            "translation": "把空调器安装在这面墙上；它必须通过制冷剂回路将室内热量排走。",
+            "level": 2
+          },
+          {
+            "cloze": "Use the ____ for room cooling and dehumidification, not for propulsion or ventilation alone.",
+            "translation": "使用空调器为房间降温和除湿，而不是用来提供推进力或仅仅通风。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "engine",
+          "exit",
+          "link"
+        ],
+        "collocations": [
+          "switch on the air-conditioner",
+          "a wall-mounted air-conditioner",
+          "install an air-conditioner"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alcoholic",
+    "word": "alcoholic",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌæl.kəˈhɒl.ɪk/",
+      "us": "/ˌæl.kəˈhɑː.lɪk/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "alcoholic",
+        "pos": "adj.",
+        "meaning": "含酒精的",
+        "contexts": [
+          {
+            "cloze": "In beverage classification, ____ means containing ethanol, not simply having a strong flavor.",
+            "translation": "在饮料分类中，“含酒精的”表示含有乙醇，而不只是味道浓烈。",
+            "level": 1
+          },
+          {
+            "cloze": "The label ____ identifies ethanol content in medicine, not its strength or effectiveness.",
+            "translation": "药品上“含酒精”的标注表明其中含有乙醇，而不是说明药效强弱。",
+            "level": 2
+          },
+          {
+            "cloze": "Classify this drink as ____ because it contains ethanol; the classification concerns composition, not quality.",
+            "translation": "把这种饮料归为含酒精饮料，因为它含有乙醇；这种分类依据的是成分，而不是品质。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "accurate",
+          "independent",
+          "desperate"
+        ],
+        "collocations": [
+          "alcoholic drink",
+          "alcoholic beverage",
+          "alcoholic content"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "allegation",
+    "word": "allegation",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌæl.əˈɡeɪ.ʃən/",
+      "us": "/ˌæl.əˈɡeɪ.ʃən/"
+    },
+    "forms": [
+      "allegations"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "allegation",
+        "pos": "n.",
+        "meaning": "断言",
+        "contexts": [
+          {
+            "cloze": "Treat 'this method always works' as an ____: a claim without supporting evidence.",
+            "translation": "把“这种方法总是有效”视为一个断言，即没有证据支持的说法。",
+            "level": 1
+          },
+          {
+            "cloze": "The editor calls the unsupported assertion an ____, not a verified conclusion.",
+            "translation": "编辑把这个缺乏依据的说法称为断言，而不是经过核实的结论。",
+            "level": 2
+          },
+          {
+            "cloze": "An ____ states something as true, although the statement still requires proof.",
+            "translation": "断言把某件事说成事实，尽管这一说法仍需证据证明。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "effect",
+          "advance",
+          "agency"
+        ],
+        "collocations": [
+          "unsupported allegation",
+          "support an allegation",
+          "substantiate an allegation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alleged",
+    "word": "alleged",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈledʒd/",
+      "us": "/əˈledʒd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "alleged",
+        "pos": "adj.",
+        "meaning": "所谓的",
+        "contexts": [
+          {
+            "cloze": "In this report, ____ means claimed to exist but not yet proved real.",
+            "translation": "在这份报告中，所谓的表示声称存在但尚未证实为真。",
+            "level": 1
+          },
+          {
+            "cloze": "Use ____ before 'cure' to signal an unverified claim, not proven medical success.",
+            "translation": "在“疗法”前使用“所谓的”，表示这是一种未经核实的说法，而不是已经证实的医疗成果。",
+            "level": 2
+          },
+          {
+            "cloze": "Calling it an ____ miracle expresses doubt about its reality, rather than confirming it happened.",
+            "translation": "把这个奇迹称为所谓的奇迹，是在质疑其真实性，而不是确认它发生过。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "accurate",
+          "significant",
+          "superior"
+        ],
+        "collocations": [
+          "alleged miracle",
+          "alleged cure",
+          "alleged benefit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alliance",
+    "word": "alliance",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈlaɪ.əns/",
+      "us": "/əˈlaɪ.əns/"
+    },
+    "forms": [
+      "alliances"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "alliance",
+        "pos": "n.",
+        "meaning": "联盟",
+        "contexts": [
+          {
+            "cloze": "An ____ is a partnership for mutual support, not an office that provides services.",
+            "translation": "联盟是相互支持的伙伴关系，而不是提供服务的办事机构。",
+            "level": 1
+          },
+          {
+            "cloze": "Their defense treaty establishes an ____, meaning a pact to protect one another against attack.",
+            "translation": "他们的防御条约建立了一个联盟，即彼此保护对方免受攻击的协定。",
+            "level": 2
+          },
+          {
+            "cloze": "The party leader proposes an ____: cooperation between separate parties, rather than their merger.",
+            "translation": "该党领袖提议建立一个联盟，即不同政党之间的合作，而不是将它们合并。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "agency",
+          "base",
+          "rental"
+        ],
+        "collocations": [
+          "form an alliance",
+          "military alliance",
+          "strategic alliance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alphabetic",
+    "word": "alphabetic",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌæl.fəˈbet.ɪk/",
+      "us": "/ˌæl.fəˈbet.ɪk/"
+    },
+    "kind": "word",
+    "variants": [
+      "alphabetical"
+    ],
+    "senses": [
+      {
+        "id": "alphabetic",
+        "pos": "adj.",
+        "meaning": "按字母次序的",
+        "contexts": [
+          {
+            "cloze": "For dictionary entries, ____ describes ordering by letter sequence rather than by meaning.",
+            "translation": "对于词典词条，按字母次序的指依照字母顺序排列，而不是按词义排列。",
+            "level": 1
+          },
+          {
+            "cloze": "Call the filing method ____ when surnames determine letter order, not arrival dates.",
+            "translation": "当归档方法依据姓氏的字母顺序而不是到达日期时，就称其为按字母次序的。",
+            "level": 2
+          },
+          {
+            "cloze": "The sorting instruction ____ means apple precedes banana because of letter sequence, not price.",
+            "translation": "按字母次序的这一排序指令表示苹果排在香蕉之前，依据的是英文名称的字母顺序，而不是价格。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "desperate",
+          "independent",
+          "unknown"
+        ],
+        "collocations": [
+          "alphabetic order",
+          "alphabetic sequence",
+          "alphabetic sorting"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alteration",
+    "word": "alteration",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌɔːltəˈreɪʃən/",
+      "us": "/ˌɑːltəˈreɪʃən/"
+    },
+    "forms": [
+      "alterations"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "alteration",
+        "pos": "n.",
+        "meaning": "变更",
+        "contexts": [
+          {
+            "cloze": "Please make an ____ to the date, changing Monday to Tuesday without rewriting the entire notice.",
+            "translation": "请变更日期，把星期一改为星期二，不必重写整份通知。",
+            "level": 1
+          },
+          {
+            "cloze": "We need an ____ to the plan: move the entrance, but keep everything else unchanged.",
+            "translation": "我们需要对方案作一处变更：移动入口，但其他一切保持不变。",
+            "level": 2
+          },
+          {
+            "cloze": "An ____ of the schedule should move our meeting from Monday to Tuesday, not cancel it.",
+            "translation": "日程的变更应当把我们的会议从星期一移到星期二，而不是取消会议。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "definition",
+          "location",
+          "core"
+        ],
+        "collocations": [
+          "a minor alteration",
+          "make an alteration",
+          "an alteration to the plan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amazement",
+    "word": "amazement",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈmeɪzmənt/",
+      "us": "/əˈmeɪzmənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "amazement",
+        "pos": "n.",
+        "meaning": "惊愕",
+        "contexts": [
+          {
+            "cloze": "To my ____, I recognize my own face in the ancient portrait; I can hardly believe it.",
+            "translation": "令我惊愕的是，我在那幅古老的肖像中认出了自己的脸，简直难以置信。",
+            "level": 1
+          },
+          {
+            "cloze": "We stare in ____ as the magician appears to float; none of us can explain the trick.",
+            "translation": "我们惊愕地盯着魔术师，看他仿佛飘浮起来；我们谁也解释不了这个戏法。",
+            "level": 2
+          },
+          {
+            "cloze": "Imagine my ____ when I open an ordinary envelope and discover a diamond instead of a letter!",
+            "translation": "想象一下，我打开一个普通信封，却发现里面不是信而是一颗钻石时，会有多么惊愕！",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "definition",
+          "literature",
+          "core"
+        ],
+        "collocations": [
+          "to my amazement",
+          "in amazement",
+          "express amazement"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ambitious",
+    "word": "ambitious",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/æmˈbɪʃəs/",
+      "us": "/æmˈbɪʃəs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ambitious",
+        "pos": "adj.",
+        "meaning": "有野心的",
+        "contexts": [
+          {
+            "cloze": "I am ____ to become president; I seek power rather than a quiet life.",
+            "translation": "我有野心成为总统；我追求权力，而不是平静的生活。",
+            "level": 1
+          },
+          {
+            "cloze": "I am ____ for political power; I aim to lead the country myself.",
+            "translation": "我对政治权力怀有野心；我的目标是亲自领导这个国家。",
+            "level": 2
+          },
+          {
+            "cloze": "I am ____ to reach the top, not satisfied with a modest career.",
+            "translation": "我有野心登上顶峰，并不满足于一份平凡的事业。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "brilliant",
+          "senior",
+          "sensitive"
+        ],
+        "collocations": [
+          "an ambitious politician",
+          "ambitious for power",
+          "ambitious to succeed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amusing",
+    "word": "amusing",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈmjuːzɪŋ/",
+      "us": "/əˈmjuːzɪŋ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "amusing",
+        "pos": "adj.",
+        "meaning": "有趣的",
+        "contexts": [
+          {
+            "cloze": "Call a joke ____ when you mean funny, rather than strange, useful, or important.",
+            "translation": "如果想表达一个笑话有趣，而不是奇怪、实用或重要，就用有趣的来形容它。",
+            "level": 1
+          },
+          {
+            "cloze": "Here, an ____ cartoon means one that provokes laughter through humor, not puzzlement through strangeness.",
+            "translation": "这里，有趣的漫画指的是凭借幽默引人发笑的漫画，而不是因古怪而令人困惑的漫画。",
+            "level": 2
+          },
+          {
+            "cloze": "Describe a story as ____ to emphasize its comic entertainment, not its importance or practical value.",
+            "translation": "用有趣的描述一个故事，是为了强调它的滑稽趣味，而不是其重要性或实用价值。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "significant",
+          "curious",
+          "practical"
+        ],
+        "collocations": [
+          "an amusing story",
+          "find something amusing",
+          "highly amusing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amusement",
+    "word": "amusement",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈmjuːzmənt/",
+      "us": "/əˈmjuːzmənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "amusement",
+        "pos": "n.",
+        "meaning": "兴味",
+        "contexts": [
+          {
+            "cloze": "I watch with ____ as the puppy chases its own tail, and I cannot help smiling.",
+            "translation": "我兴味盎然地看着小狗追逐自己的尾巴，忍不住微笑起来。",
+            "level": 1
+          },
+          {
+            "cloze": "To our ____, the parrot can imitate our teacher perfectly; we laugh whenever we hear it.",
+            "translation": "令我们感到有趣的是，这只鹦鹉能把我们老师模仿得惟妙惟肖；我们每次听到都会笑。",
+            "level": 2
+          },
+          {
+            "cloze": "We chuckle with ____ at the comedian's silly imitation, enjoying every ridiculous gesture.",
+            "translation": "我们兴味盎然地看着喜剧演员滑稽的模仿，轻声发笑，欣赏每一个可笑的动作。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "literature",
+          "definition",
+          "sector"
+        ],
+        "collocations": [
+          "with amusement",
+          "to my amusement",
+          "a smile of amusement"
+        ]
+      }
+    ]
+  }
+]

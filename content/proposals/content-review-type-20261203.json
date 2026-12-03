@@ -1,0 +1,50 @@
+[
+  {
+    "id": "type",
+    "word": "type",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/taɪp/",
+      "uk": "/taɪp/"
+    },
+    "forms": [
+      "types"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "type",
+        "pos": "n.",
+        "meaning": "类型",
+        "contexts": [
+          {
+            "cloze": "Cotton is a ____ of natural fiber used to make cloth.",
+            "translation": "棉花是一种用于制作布料的天然纤维。",
+            "level": 1
+          },
+          {
+            "cloze": "Granite is a ____ of rock formed when molten material cools.",
+            "translation": "花岗岩是熔融物质冷却后形成的一种岩石类型。",
+            "level": 2
+          },
+          {
+            "cloze": "Diabetes is a ____ of disease that affects blood sugar control.",
+            "translation": "糖尿病是一种影响血糖调节的疾病类型。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "format",
+          "edition",
+          "image"
+        ],
+        "collocations": [
+          "a type of",
+          "a common type",
+          "a different type"
+        ]
+      }
+    ]
+  }
+]

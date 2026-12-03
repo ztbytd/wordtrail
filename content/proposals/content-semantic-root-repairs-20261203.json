@@ -1,0 +1,462 @@
+[
+  {
+    "id": "supportive",
+    "word": "supportive",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/səˈpɔːtɪv/",
+      "us": "/səˈpɔːrtɪv/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "supportive",
+        "pos": "adj.",
+        "meaning": "起支撑作用的",
+        "contexts": [
+          {
+            "cloze": "This plain, permanently fitted cushion is ____: it bears body weight rather than affecting thoughts.",
+            "translation": "这个朴素且永久固定的坐垫具有支撑作用：它承受身体重量，而不是影响思想。",
+            "level": 1
+          },
+          {
+            "cloze": "A ____ mattress physically holds the spine straight; the benefit is mechanical, not psychological or theatrical.",
+            "translation": "具有支撑作用的床垫能从物理上使脊柱保持挺直；这种益处来自力学作用，而非心理或戏剧效果。",
+            "level": 2
+          },
+          {
+            "cloze": "This plain shoe is ____ because its firm sole holds the arch up, not the mind.",
+            "translation": "这只朴素的鞋具有支撑作用，因为它坚实的鞋底托住的是足弓，而不是心灵。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "mental",
+          "annual",
+          "dramatic"
+        ],
+        "collocations": [
+          "a supportive mattress",
+          "supportive footwear",
+          "a supportive cushion"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "supposedly",
+    "word": "supposedly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/səˈpəʊzɪdli/",
+      "us": "/səˈpoʊzɪdli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "supposedly",
+        "pos": "adv.",
+        "meaning": "据称；据信",
+        "contexts": [
+          {
+            "cloze": "She is ____ a fully qualified doctor, but nobody has verified her claim.",
+            "translation": "据称她是一名资质齐全的医生，但还没人核实过她的说法。",
+            "level": 1
+          },
+          {
+            "cloze": "The device is ____ entirely waterproof, according to an advertisement nobody has checked.",
+            "translation": "一则无人核实过的广告称，这台设备完全防水。",
+            "level": 2
+          },
+          {
+            "cloze": "The box is ____ completely empty, but nobody has checked whether it contains anything.",
+            "translation": "据称这个箱子完全是空的，但还没人检查过里面是否有东西。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "once",
+          "partly",
+          "lately"
+        ],
+        "collocations": [
+          "supposedly even",
+          "supposedly square",
+          "supposedly positive"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "supposition",
+    "word": "supposition",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌsʌpəˈzɪʃən/",
+      "us": "/ˌsʌpəˈzɪʃən/"
+    },
+    "forms": [
+      "suppositions"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "supposition",
+        "pos": "n.",
+        "meaning": "推测；假定",
+        "contexts": [
+          {
+            "cloze": "A ____ is an imagined possibility accepted without proof, not an argument, basis, or boundary.",
+            "translation": "假定是在没有证据的情况下接受的一种可能性，而不是争论、基础或界限。",
+            "level": 1
+          },
+          {
+            "cloze": "With no evidence, the detective offers only ____ about what might have happened, not an established fact.",
+            "translation": "在没有证据的情况下，侦探对可能发生的事情提出的只是推测，而非已确认的事实。",
+            "level": 2
+          },
+          {
+            "cloze": "The claim rests on pure ____, an imagined explanation with no evidence to establish its truth.",
+            "translation": "这一说法仅仅基于推测，也就是没有证据能证实其真实性的一种设想出来的解释。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "debate",
+          "foundation",
+          "limit"
+        ],
+        "collocations": [
+          "pure supposition",
+          "mere supposition",
+          "on the supposition that"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tempt",
+    "word": "tempt",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/tempt/",
+      "uk": "/tempt/"
+    },
+    "forms": [
+      "tempts",
+      "tempted",
+      "tempting"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "tempt",
+        "pos": "v.",
+        "meaning": "诱惑",
+        "contexts": [
+          {
+            "cloze": "The smell of fresh bread could ____ me to eat, even though I am not hungry.",
+            "translation": "新鲜面包的香味可能会诱使我吃东西，尽管我并不饿。",
+            "level": 1
+          },
+          {
+            "cloze": "A half-price ticket might ____ me to travel, despite my plan to stay home.",
+            "translation": "半价票可能会诱使我去旅行，尽管我原本打算待在家里。",
+            "level": 2
+          },
+          {
+            "cloze": "The visible answer sheet could ____ students to cheat, despite their promise to work honestly.",
+            "translation": "看得见的答案纸可能会诱使学生作弊，尽管他们承诺过要诚实作答。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hire",
+          "admit",
+          "reserve"
+        ],
+        "collocations": [
+          "tempt someone to buy",
+          "tempt someone into cheating",
+          "tempt customers with discounts"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thereby",
+    "word": "thereby",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌðeəˈbaɪ/",
+      "us": "/ˌðerˈbaɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "thereby",
+        "pos": "adv.",
+        "meaning": "借此；通过这种方式",
+        "contexts": [
+          {
+            "cloze": "We must turn both keys simultaneously; only ____ can we release this double lock.",
+            "translation": "我们必须同时转动两把钥匙；只有这样才能打开这把双重锁。",
+            "level": 1
+          },
+          {
+            "cloze": "Only ____ can we decrypt this file: by entering its sole valid password.",
+            "translation": "只有输入唯一有效的密码，我们才能解密这个文件。",
+            "level": 2
+          },
+          {
+            "cloze": "We must remove every oxygen molecule; only ____ can we guarantee an oxygen-free chamber.",
+            "translation": "我们必须清除每一个氧分子；只有这样才能确保舱内完全无氧。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "however",
+          "likewise",
+          "somehow"
+        ],
+        "collocations": [
+          "thereby enabling",
+          "thereby ensuring",
+          "thereby reducing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "too",
+    "word": "too",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/tuː/",
+      "uk": "/tuː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "too",
+        "pos": "adv.",
+        "meaning": "也",
+        "contexts": [
+          {
+            "cloze": "Mia will attend tomorrow's meeting, and I will be there ____.",
+            "translation": "米娅会参加明天的会议，我也会到场。",
+            "level": 1
+          },
+          {
+            "cloze": "Tomorrow, Ava will receive a certificate, and Ben will receive one ____.",
+            "translation": "明天，艾娃会获得一张证书，本也会获得一张。",
+            "level": 2
+          },
+          {
+            "cloze": "I will order soup tonight, and my brother will order soup ____.",
+            "translation": "今晚我会点汤，我的兄弟也会点汤。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "as",
+          "ever",
+          "lately"
+        ],
+        "collocations": [
+          "me too",
+          "you too",
+          "come too"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "transit",
+    "word": "transit",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈtræn.zɪt/",
+      "uk": "/ˈtræn.zɪt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "transit",
+        "pos": "n.",
+        "meaning": "运输；过境",
+        "contexts": [
+          {
+            "cloze": "The parcel remained in ____ between dispatch and delivery, moving through three countries.",
+            "translation": "包裹从寄出到送达一直处于运送途中，经过了三个国家。",
+            "level": 1
+          },
+          {
+            "cloze": "The passenger remained in ____ at the airport, changing planes without entering the country.",
+            "translation": "这名乘客在机场过境转机，没有入境。",
+            "level": 2
+          },
+          {
+            "cloze": "The vase broke during ____ from the factory, despite being intact when the journey began.",
+            "translation": "花瓶从工厂运出的途中破碎了，尽管启运时还是完好的。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "event",
+          "construction",
+          "resistance"
+        ],
+        "collocations": [
+          "in transit",
+          "during transit",
+          "transit through a country"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "weekday",
+    "word": "weekday",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈwiːk.deɪ/",
+      "uk": "/ˈwiːk.deɪ/"
+    },
+    "forms": [
+      "weekdays"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "weekday",
+        "pos": "n.",
+        "meaning": "工作日（周一至周五）",
+        "contexts": [
+          {
+            "cloze": "A ____ is any day from Monday through Friday, excluding Saturday and Sunday.",
+            "translation": "工作日指星期一至星期五中的任何一天，不包括星期六和星期日。",
+            "level": 1
+          },
+          {
+            "cloze": "Our shop defines a ____ as Monday through Friday, never Saturday or Sunday.",
+            "translation": "本店所说的工作日是星期一至星期五，不包括星期六或星期日。",
+            "level": 2
+          },
+          {
+            "cloze": "For delivery scheduling, a ____ means Monday through Friday; Saturday and Sunday do not count.",
+            "translation": "安排配送时，工作日指星期一至星期五，星期六和星期日不算在内。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "clinic",
+          "vision",
+          "fate"
+        ],
+        "collocations": [
+          "every weekday",
+          "weekday mornings",
+          "weekday traffic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whichever",
+    "word": "whichever",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/wɪtʃˈevə/",
+      "us": "/wɪtʃˈevɚ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "whichever",
+        "pos": "pron.",
+        "meaning": "无论哪一个",
+        "contexts": [
+          {
+            "cloze": "Choose ____ of these two seats you prefer; both are available.",
+            "translation": "这两个座位都空着，你喜欢哪一个就选哪一个。",
+            "level": 1
+          },
+          {
+            "cloze": "Borrow ____ of these three umbrellas you like; all are spare.",
+            "translation": "这三把伞都是备用的，你喜欢哪一把就借哪一把。",
+            "level": 2
+          },
+          {
+            "cloze": "Take ____ of the two paths suits you; both lead to the lake.",
+            "translation": "这两条路都通向湖边，哪条适合你就走哪条。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "what",
+          "yours",
+          "theirs"
+        ],
+        "collocations": [
+          "whichever of the two",
+          "whichever you prefer",
+          "whichever suits you"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yours",
+    "word": "yours",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/jʊrz/",
+      "uk": "/jɔːz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "yours",
+        "pos": "pron.",
+        "meaning": "你的(东西)",
+        "contexts": [
+          {
+            "cloze": "This umbrella is ____, not mine; your name is printed on its handle.",
+            "translation": "这把伞是你的，不是我的；伞柄上印着你的名字。",
+            "level": 1
+          },
+          {
+            "cloze": "This suitcase is ____, not your sister's; you alone own it.",
+            "translation": "这个行李箱是你的，不是你姐妹的；它只属于你一个人。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike my numbered ticket, ____ has your name and grants admission only to you.",
+            "translation": "我的票上印着编号，而你的票上写着你的名字，只限你本人入场。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "her",
+          "herself",
+          "them"
+        ],
+        "collocations": [
+          "a book of yours",
+          "yours to keep"
+        ]
+      }
+    ]
+  }
+]

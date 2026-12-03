@@ -1,0 +1,227 @@
+[
+  {
+    "id": "these",
+    "word": "these",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ðiːz/",
+      "uk": "/ðiːz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "these",
+        "pos": "det.",
+        "meaning": "这些",
+        "contexts": [
+          {
+            "cloze": "____ cups here beside me form a pair, with exactly two in total.",
+            "translation": "我身旁的这些杯子正好是一对，总共两个。",
+            "level": 1
+          },
+          {
+            "cloze": "____ shoes here at my feet make one pair, one left and one right.",
+            "translation": "我脚边的这些鞋正好是一双，一只左脚鞋，一只右脚鞋。",
+            "level": 2
+          },
+          {
+            "cloze": "____ wheels beside me number exactly four, enough for one standard passenger car.",
+            "translation": "我身旁的这些车轮正好有四个，够一辆标准乘用车使用。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "this",
+          "each",
+          "thirteen"
+        ],
+        "collocations": [
+          "these books",
+          "these two chairs",
+          "all these people"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "they",
+    "word": "they",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ðeɪ/",
+      "uk": "/ðeɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "they",
+        "pos": "pron.",
+        "meaning": "他们；她们；它们",
+        "contexts": [
+          {
+            "cloze": "Both girls are my sisters, and ____ are waiting outside together.",
+            "translation": "这两个女孩都是我的姐妹，她们正在外面一起等候。",
+            "level": 1
+          },
+          {
+            "cloze": "My two dogs are outside, and ____ are both barking loudly.",
+            "translation": "我的两只狗在外面，它们都在大声叫。",
+            "level": 2
+          },
+          {
+            "cloze": "The two windows face north, and ____ are both open.",
+            "translation": "这两扇窗户朝北，它们都开着。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "anyone",
+          "everything",
+          "it"
+        ],
+        "collocations": [
+          "they are",
+          "they both",
+          "they have"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "third",
+    "word": "third",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/θɝːd/",
+      "uk": "/θɜːd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "third",
+        "pos": "num.",
+        "meaning": "第三",
+        "contexts": [
+          {
+            "cloze": "March is the ____ month, coming immediately after February and immediately before April.",
+            "translation": "三月是一年中的第三个月，紧接二月，后面紧接着四月。",
+            "level": 1
+          },
+          {
+            "cloze": "He claimed ____ place, finishing behind exactly two runners but ahead of the remaining seven.",
+            "translation": "他获得了第三名，恰好落后于两名选手，但领先于其余七名。",
+            "level": 2
+          },
+          {
+            "cloze": "Choose the ____ box: it comes immediately after the second and immediately before the fourth.",
+            "translation": "选第三个盒子：它紧挨着第二个盒子之后、第四个盒子之前。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ninth",
+          "seven",
+          "eight"
+        ],
+        "collocations": [
+          "third place",
+          "the third floor",
+          "the third time"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thirteen",
+    "word": "thirteen",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌθɝːˈtiːn/",
+      "uk": "/ˌθɜːˈtiːn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "thirteen",
+        "pos": "num.",
+        "meaning": "十三",
+        "contexts": [
+          {
+            "cloze": "Exactly ____ eggs remained: one more than twelve and one fewer than fourteen.",
+            "translation": "正好剩下十三个鸡蛋：比十二个多一个，比十四个少一个。",
+            "level": 1
+          },
+          {
+            "cloze": "She counted ____ coins, matching ten plus three and fifteen minus two.",
+            "translation": "她数出了十三枚硬币，数量既等于十加三，也等于十五减二。",
+            "level": 2
+          },
+          {
+            "cloze": "Write ____: it equals twenty minus seven and is the next integer after twelve.",
+            "translation": "写下十三：它等于二十减七，也是十二之后的下一个整数。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "fourteen",
+          "eight",
+          "ten"
+        ],
+        "collocations": [
+          "thirteen years old",
+          "thirteen students",
+          "thirteen dollars"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thirty",
+    "word": "thirty",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈθɝːti/",
+      "uk": "/ˈθɜːti/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "thirty",
+        "pos": "num.",
+        "meaning": "三十",
+        "contexts": [
+          {
+            "cloze": "Half of sixty is ____, which also equals three times ten.",
+            "translation": "六十的一半是三十，也等于三乘以十。",
+            "level": 1
+          },
+          {
+            "cloze": "Exactly ____ minutes make half an hour and equal eighteen hundred seconds.",
+            "translation": "整整三十分钟是半小时，也等于一千八百秒。",
+            "level": 2
+          },
+          {
+            "cloze": "The box contains ____ eggs: three dozen minus six, or two dozen plus six.",
+            "translation": "盒子里有三十个鸡蛋：三打减六个，或者两打加六个。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "sixteen",
+          "eighteen",
+          "sixty"
+        ],
+        "collocations": [
+          "thirty minutes",
+          "thirty days",
+          "thirty people"
+        ]
+      }
+    ]
+  }
+]

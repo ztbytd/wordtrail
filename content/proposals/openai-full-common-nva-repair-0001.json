@@ -1,0 +1,1167 @@
+[
+  {
+    "id": "modern",
+    "word": "modern",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈmɒdən/",
+      "us": "/ˈmɑːdərn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "modern",
+        "pos": "adj.",
+        "meaning": "现代的",
+        "contexts": [
+          {
+            "cloze": "In this timeline, '____' means belonging to the present, not the ancient past.",
+            "translation": "在这条时间轴上，“现代的”指属于当今的，而非古代的。",
+            "level": 1
+          },
+          {
+            "cloze": "By historical period, this hospital is ____, not ancient; it opened in the twenty-first century.",
+            "translation": "按历史时期划分，这家医院是现代的，而非古代的；它于二十一世纪开业。",
+            "level": 2
+          },
+          {
+            "cloze": "The exhibition contrasts ancient farming with ____ farming, defined here as farming in the present.",
+            "translation": "展览将古代农业与现代农业作对比，这里的现代农业指当今的农业。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "temporary",
+          "principal",
+          "constant"
+        ],
+        "collocations": [
+          "modern society",
+          "modern medicine",
+          "modern technology"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "due",
+    "word": "due",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/djuː/",
+      "us": "/duː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "due",
+        "pos": "adj.",
+        "meaning": "到期的",
+        "contexts": [
+          {
+            "cloze": "The rent falls ____ today; the lease requires payment before midnight.",
+            "translation": "租金今天到期；租约要求在午夜前付款。",
+            "level": 1
+          },
+          {
+            "cloze": "The bill is ____ for payment on Friday, exactly thirty days after issue.",
+            "translation": "这笔账款于星期五到期应付，正好是账单开出后三十天。",
+            "level": 2
+          },
+          {
+            "cloze": "Under this contract, '____' means payable now because the specified payment date has arrived.",
+            "translation": "在这份合同中，“到期的”指由于规定的付款日期已到而现在应付的。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "actual",
+          "temporary",
+          "decent"
+        ],
+        "collocations": [
+          "payment due",
+          "the amount due",
+          "due for payment"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "automatic",
+    "word": "automatic",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌɔːtəˈmætɪk/",
+      "us": "/ˌɑːtəˈmætɪk/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "automatic",
+        "pos": "adj.",
+        "meaning": "自动的",
+        "contexts": [
+          {
+            "cloze": "The manual calls this operation '____': a sensor starts it, and no operator controls it.",
+            "translation": "手册将这种运行方式称为“自动的”：它由传感器启动，无需操作员控制。",
+            "level": 1
+          },
+          {
+            "cloze": "Here, '____' means self-operating: the machine completes each cycle without step-by-step human control.",
+            "translation": "这里，“自动的”指自行运行的：机器无需人工逐步控制就能完成每个循环。",
+            "level": 2
+          },
+          {
+            "cloze": "This door is classified as ____ rather than manual; its sensor controls opening without human help.",
+            "translation": "这扇门被归为自动门而非手动门；其传感器无需人工协助就能控制开门。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "constant",
+          "temporary",
+          "decent"
+        ],
+        "collocations": [
+          "automatic door",
+          "automatic control",
+          "automatic operation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stale",
+    "word": "stale",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/steɪl/",
+      "us": "/steɪl/"
+    },
+    "forms": [
+      "staler",
+      "stalest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "stale",
+        "pos": "adj.",
+        "meaning": "不新鲜的",
+        "contexts": [
+          {
+            "cloze": "The bread has gone ____ after a week uncovered; it is dry but still pleasant to eat.",
+            "translation": "面包没盖着放了一周，已经不新鲜了；它虽然干了，但吃起来仍然可口。",
+            "level": 1
+          },
+          {
+            "cloze": "On this freshness scale, '____' means no longer fresh after storage, not disgusting.",
+            "translation": "在这个新鲜度量表上，“不新鲜的”指存放后失去新鲜度的，而非令人作呕的。",
+            "level": 2
+          },
+          {
+            "cloze": "The loaf is described as '____', meaning hardened by storage rather than freshly baked.",
+            "translation": "这条面包被描述为“不新鲜的”，意思是因存放而变硬，并非刚烤好的。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "decent",
+          "horrible",
+          "temporary"
+        ],
+        "collocations": [
+          "stale bread",
+          "stale biscuit",
+          "go stale"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tidy",
+    "word": "tidy",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈtaɪdi/",
+      "us": "/ˈtaɪdi/"
+    },
+    "forms": [
+      "tidier",
+      "tidiest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "tidy",
+        "pos": "adj.",
+        "meaning": "整齐的",
+        "contexts": [
+          {
+            "cloze": "In this description, '____' means neatly arranged, with nothing scattered or out of place.",
+            "translation": "在这段描述中，“整齐的”指摆放有序的，没有东西散落或放错位置。",
+            "level": 1
+          },
+          {
+            "cloze": "The room is ____ in the sense of orderly: everything is in its proper place.",
+            "translation": "这个房间很整齐，说的是井然有序：每样东西都放在适当的位置。",
+            "level": 2
+          },
+          {
+            "cloze": "Calling this cupboard '____' describes its neat arrangement, not its quality; nothing is jumbled inside.",
+            "translation": "称这个橱柜“整齐”是在描述其内部摆放有序，而非质量好坏；里面没有东西杂乱堆放。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "decent",
+          "horrible",
+          "constant"
+        ],
+        "collocations": [
+          "tidy room",
+          "tidy desk",
+          "keep tidy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "earnest",
+    "word": "earnest",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈɜːnɪst/",
+      "us": "/ˈɝːnɪst/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "earnest",
+        "pos": "adj.",
+        "meaning": "认真的",
+        "contexts": [
+          {
+            "cloze": "Be ____ about your promise: mean every word, and do not joke.",
+            "translation": "认真对待你的承诺：每个字都要出自真心，不要开玩笑。",
+            "level": 1
+          },
+          {
+            "cloze": "You sound ____ about learning pottery, not playful; you genuinely intend to master the craft.",
+            "translation": "听起来你对学习陶艺是认真的，不是在闹着玩；你确实打算掌握这门手艺。",
+            "level": 2
+          },
+          {
+            "cloze": "Are you ____ about this proposal, or joking without any intention of following through?",
+            "translation": "你对这个提议是认真的，还是只在开玩笑，根本不打算付诸行动？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "likely",
+          "effective",
+          "significant"
+        ],
+        "collocations": [
+          "an earnest attitude",
+          "an earnest promise",
+          "earnest about your work"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "medical",
+    "word": "medical",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈmedɪkəl/",
+      "us": "/ˈmedɪkəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "medical",
+        "pos": "adj.",
+        "meaning": "医学的",
+        "contexts": [
+          {
+            "cloze": "Here, ____ terminology means vocabulary about disease and treatment, not language about money or importance.",
+            "translation": "这里，医学术语指有关疾病和治疗的词汇，而不是有关金钱或重要性的用语。",
+            "level": 1
+          },
+          {
+            "cloze": "By ____ history, we mean a record of illness and treatment, not a country's financial past.",
+            "translation": "我们所说的病史，是指患病和治疗的记录，而不是一个国家过去的财政情况。",
+            "level": 2
+          },
+          {
+            "cloze": "Call the research ____ only if it concerns medicine, rather than its cost or its impact.",
+            "translation": "只有研究涉及医学时才称其为医学研究，这一称呼并非依据其成本或影响。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "economic",
+          "effective",
+          "significant"
+        ],
+        "collocations": [
+          "medical terminology",
+          "medical history",
+          "medical research"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mere",
+    "word": "mere",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/mɪə/",
+      "us": "/mɪr/"
+    },
+    "forms": [
+      "merest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "mere",
+        "pos": "adj.",
+        "meaning": "仅仅的",
+        "contexts": [
+          {
+            "cloze": "The walk takes a ____ minute, not an hour; sixty seconds is enough.",
+            "translation": "这段路走完仅需一分钟，而不是一小时；六十秒就够了。",
+            "level": 1
+          },
+          {
+            "cloze": "A ____ teaspoon is enough, not a bowlful; use only that small amount.",
+            "translation": "仅仅一茶匙就够了，不用一整碗；只用那么一点就行。",
+            "level": 2
+          },
+          {
+            "cloze": "The ticket costs a ____ dollar, not a fortune; there is no additional fee.",
+            "translation": "这张票仅售一美元，并不贵；没有额外费用。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "minimum",
+          "giant",
+          "ultimate"
+        ],
+        "collocations": [
+          "a mere minute",
+          "a mere teaspoon",
+          "a mere dollar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "general",
+    "word": "general",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdʒenərəl/",
+      "us": "/ˈdʒenərəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "general",
+        "pos": "adj.",
+        "meaning": "一般的",
+        "contexts": [
+          {
+            "cloze": "Give a ____ description, not a detailed one; outline the topic without naming any individual case.",
+            "translation": "作一个概括性的描述，而非详细描述；概述这个主题，不要提及任何个别案例。",
+            "level": 1
+          },
+          {
+            "cloze": "Keep the advice ____ rather than case-specific; make it applicable to any ordinary situation.",
+            "translation": "建议要具有一般性，不要针对个别案例；使其适用于任何普通情况。",
+            "level": 2
+          },
+          {
+            "cloze": "Use ____ language, meaning broad rather than specific; avoid reference to any particular person.",
+            "translation": "使用一般性的措辞，也就是宽泛而非具体的措辞；避免提及任何特定的人。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "economic",
+          "minor",
+          "effective"
+        ],
+        "collocations": [
+          "a general description",
+          "general advice",
+          "general language"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "full",
+    "word": "full",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/fʊl/",
+      "us": "/fʊl/"
+    },
+    "forms": [
+      "fuller",
+      "fullest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "full",
+        "pos": "adj.",
+        "meaning": "充满的",
+        "contexts": [
+          {
+            "cloze": "This cup must be ____ to the brim; one extra drop will overflow.",
+            "translation": "这个杯子一定已经满到杯口了；再多一滴就会溢出来。",
+            "level": 1
+          },
+          {
+            "cloze": "Leave the tank ____ of fuel, with no empty space below the cap.",
+            "translation": "让油箱装满燃料，箱盖下方不要留有空隙。",
+            "level": 2
+          },
+          {
+            "cloze": "Keep the jar ____ to the top; leave no room for another bean.",
+            "translation": "让罐子一直满到顶端，连再放一颗豆子的空间都不要留。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "giant",
+          "minimum",
+          "effective"
+        ],
+        "collocations": [
+          "full to the brim",
+          "full of fuel",
+          "a full jar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ill",
+    "word": "ill",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɪl/",
+      "us": "/ɪl/"
+    },
+    "forms": [
+      "worse",
+      "worst"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ill",
+        "pos": "adj.",
+        "meaning": "生病的",
+        "contexts": [
+          {
+            "cloze": "He is ____ with influenza, not healthy, and needs medical treatment for his fever.",
+            "translation": "他得了流感，身体并不健康，发烧需要接受治疗。",
+            "level": 1
+          },
+          {
+            "cloze": "Feeling ____ rather than well, I have a fever and must rest in bed.",
+            "translation": "我感觉身体不适，而不是状态良好，正在发烧，必须卧床休息。",
+            "level": 2
+          },
+          {
+            "cloze": "She became ____ with measles; the infection caused a rash and required medical care.",
+            "translation": "她患上了麻疹，这种感染引起了皮疹，需要接受医疗护理。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "unknown",
+          "dramatic",
+          "secure"
+        ],
+        "collocations": [
+          "feel ill",
+          "become ill",
+          "seriously ill"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "indispensable",
+    "word": "indispensable",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌɪn.dɪˈspen.sə.bəl/",
+      "us": "/ˌɪn.dɪˈspen.sə.bəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "indispensable",
+        "pos": "adj.",
+        "meaning": "不可缺少的",
+        "contexts": [
+          {
+            "cloze": "Oxygen is ____ to human survival: without it, the body cannot stay alive.",
+            "translation": "氧气对人类生存不可或缺，没有氧气，身体就无法存活。",
+            "level": 1
+          },
+          {
+            "cloze": "Yeast is ____ to this bread recipe; without it, the dough cannot rise.",
+            "translation": "酵母在这个面包配方中不可或缺，没有酵母，面团就无法发起来。",
+            "level": 2
+          },
+          {
+            "cloze": "A rope is ____ to completing this climb; without one, reaching the summit is impossible.",
+            "translation": "要完成这次攀登，绳索不可或缺，没有绳索就不可能登顶。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "economic",
+          "secure",
+          "ultimate"
+        ],
+        "collocations": [
+          "indispensable to survival",
+          "an indispensable tool",
+          "absolutely indispensable"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "infinite",
+    "word": "infinite",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈɪn.fɪ.nət/",
+      "us": "/ˈɪn.fə.nət/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "infinite",
+        "pos": "adj.",
+        "meaning": "无限的",
+        "contexts": [
+          {
+            "cloze": "By definition, an ____ sequence never ends and has no final term.",
+            "translation": "根据定义，无限序列永不结束，也没有最后一项。",
+            "level": 1
+          },
+          {
+            "cloze": "This line is ____ in length: it extends forever, with no endpoint.",
+            "translation": "这条直线的长度是无限的，它永远延伸，没有端点。",
+            "level": 2
+          },
+          {
+            "cloze": "There is an ____ number of integers: counting never ends, and no integer is the largest.",
+            "translation": "整数的数量是无限的，永远数不完，也不存在最大的整数。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "unknown",
+          "annual",
+          "ultimate"
+        ],
+        "collocations": [
+          "an infinite sequence",
+          "infinite space",
+          "an infinite number"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "initiate",
+    "word": "initiate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɪˈnɪʃ.i.eɪt/",
+      "us": "/ɪˈnɪʃ.i.eɪt/"
+    },
+    "forms": [
+      "initiated",
+      "initiating",
+      "initiates"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "initiate",
+        "pos": "v.",
+        "meaning": "开始",
+        "contexts": [
+          {
+            "cloze": "Press this button to ____ the washing cycle; the machine will begin, not stop or wait.",
+            "translation": "按这个按钮启动洗涤程序，机器就会开始运行，而不是停止或等待。",
+            "level": 1
+          },
+          {
+            "cloze": "To ____ the discussion, ask the opening question and get the conversation started.",
+            "translation": "要开始讨论，就提出开场问题，让交谈开始。",
+            "level": 2
+          },
+          {
+            "cloze": "To ____ a chain reaction, trigger its first event rather than wait for it to happen.",
+            "translation": "要启动连锁反应，就触发它的第一个环节，而不是等待它自行发生。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "determine",
+          "quit",
+          "delay"
+        ],
+        "collocations": [
+          "initiate a discussion",
+          "initiate a process",
+          "initiate a chain reaction"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate",
+    "word": "intermediate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌɪn.təˈmiː.di.ət/",
+      "us": "/ˌɪn.t̬ɚˈmiː.di.ət/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "intermediate",
+        "pos": "adj.",
+        "meaning": "中级的",
+        "contexts": [
+          {
+            "cloze": "This course is ____ in difficulty: above beginner level but below advanced level.",
+            "translation": "这门课程的难度属于中级，高于初级，但低于高级。",
+            "level": 1
+          },
+          {
+            "cloze": "Choose the ____ level, meaning neither beginner nor advanced, but the stage between them.",
+            "translation": "选择中级水平，也就是既不是初级也不是高级，而是介于两者之间的阶段。",
+            "level": 2
+          },
+          {
+            "cloze": "An ____ learner has moved beyond basic study but is not yet at an advanced level.",
+            "translation": "中级学习者已经超越基础学习阶段，但尚未达到高级水平。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "dramatic",
+          "annual",
+          "ultimate"
+        ],
+        "collocations": [
+          "intermediate level",
+          "an intermediate course",
+          "an intermediate learner"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "irregular",
+    "word": "irregular",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɪˈreɡjələ/",
+      "us": "/ɪˈreɡjələr/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "irregular",
+        "pos": "adj.",
+        "meaning": "不规则的",
+        "contexts": [
+          {
+            "cloze": "The tile's outline is ____, neither symmetrical nor based on any repeating geometric pattern.",
+            "translation": "这块瓷砖的轮廓是不规则的，既不对称，也不基于任何重复的几何图案。",
+            "level": 1
+          },
+          {
+            "cloze": "Along this coast, the shoreline is ____: its curve varies without symmetry or a repeating pattern.",
+            "translation": "沿着这段海岸，海岸线是不规则的：曲线变化既不对称，也没有重复的模式。",
+            "level": 2
+          },
+          {
+            "cloze": "The spacing is ____, with no fixed interval and no repeating arrangement along the row.",
+            "translation": "这一排的间距是不规则的，既没有固定的间隔，也没有重复的排列模式。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "upper",
+          "minimum",
+          "maximum"
+        ],
+        "collocations": [
+          "irregular shape",
+          "irregular outline",
+          "irregular spacing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "main",
+    "word": "main",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/meɪn/",
+      "us": "/meɪn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "main",
+        "pos": "adj.",
+        "meaning": "主要的",
+        "contexts": [
+          {
+            "cloze": "The ____ reason means the most important explanation, not a minor contributing factor.",
+            "translation": "主要原因指最重要的解释，而不是次要的促成因素。",
+            "level": 1
+          },
+          {
+            "cloze": "Our ____ concern means our central worry, not something of secondary importance.",
+            "translation": "我们主要的担忧指我们最核心的忧虑，而不是次要的事情。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ task is the central assignment; every other duty is secondary to it.",
+            "translation": "主要任务是核心工作，其他每项职责都次于它。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "minimum",
+          "maximum",
+          "senior"
+        ],
+        "collocations": [
+          "main reason",
+          "main concern",
+          "main task"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "old",
+    "word": "old",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əʊld/",
+      "us": "/oʊld/"
+    },
+    "forms": [
+      "older",
+      "oldest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "old",
+        "pos": "adj.",
+        "meaning": "老的",
+        "contexts": [
+          {
+            "cloze": "Today I turn ninety years ____, exactly nine decades after my birth.",
+            "translation": "今天我满九十岁了，距离我出生正好九十年。",
+            "level": 1
+          },
+          {
+            "cloze": "I am eighty years ____; my birth certificate records a birth eight decades ago.",
+            "translation": "我八十岁了；我的出生证明记载的出生时间是八十年前。",
+            "level": 2
+          },
+          {
+            "cloze": "At our school reunion, I am seventy years ____, born seven decades ago.",
+            "translation": "在我们的同学聚会上，我七十岁了，出生于七十年前。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "odd",
+          "tough",
+          "senior"
+        ],
+        "collocations": [
+          "an old person",
+          "an old friend",
+          "grow old"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pale",
+    "word": "pale",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/peɪl/",
+      "us": "/peɪl/"
+    },
+    "forms": [
+      "paler",
+      "palest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "pale",
+        "pos": "adj.",
+        "meaning": "苍白的",
+        "contexts": [
+          {
+            "cloze": "Her face is ____ in color, almost white instead of its usual healthy pink.",
+            "translation": "她的脸色苍白，几乎是白色，而不是平时健康的粉红色。",
+            "level": 1
+          },
+          {
+            "cloze": "His complexion looks ____ rather than rosy, with almost no pink visible in his skin.",
+            "translation": "他的面色看起来苍白而非红润，皮肤上几乎看不到粉红色。",
+            "level": 2
+          },
+          {
+            "cloze": "My skin looks ____ in the mirror, unusually white and without its normal rosy color.",
+            "translation": "镜子里我的皮肤显得苍白，白得不寻常，没有平时红润的颜色。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tough",
+          "senior",
+          "current"
+        ],
+        "collocations": [
+          "a pale face",
+          "pale skin",
+          "look pale"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "primary",
+    "word": "primary",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈpraɪməri/",
+      "us": "/ˈpraɪmeri/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "primary",
+        "pos": "adj.",
+        "meaning": "主要的；首要的",
+        "contexts": [
+          {
+            "cloze": "Our ____ concern means our foremost concern, not a matter of secondary importance.",
+            "translation": "我们首要的关切指我们最重要的关切，而不是次要的事情。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ purpose is, by definition, the most important aim, not a secondary benefit.",
+            "translation": "首要目的按定义就是最重要的目标，而不是次要的益处。",
+            "level": 2
+          },
+          {
+            "cloze": "A ____ responsibility means a duty that ranks first in importance, ahead of any secondary obligation.",
+            "translation": "首要责任指在重要性上排名第一、优先于任何次要义务的职责。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "upper",
+          "minimum",
+          "tough"
+        ],
+        "collocations": [
+          "primary concern",
+          "primary purpose",
+          "primary responsibility"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "proficient",
+    "word": "proficient",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/prəˈfɪʃənt/",
+      "us": "/prəˈfɪʃənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "proficient",
+        "pos": "adj.",
+        "meaning": "熟练的",
+        "contexts": [
+          {
+            "cloze": "After years of training, she is ____ at chess and can analyse a position expertly.",
+            "translation": "经过多年的训练，她下棋已很熟练，能娴熟地分析棋局。",
+            "level": 1
+          },
+          {
+            "cloze": "He is ____ in violin technique, showing complete mastery rather than a beginner's uncertainty.",
+            "translation": "他的小提琴演奏技法很熟练，展现出完全掌握技巧的水平，而非初学者的生疏。",
+            "level": 2
+          },
+          {
+            "cloze": "The course requires someone ____ at welding, able to produce a flawless joint without guidance.",
+            "translation": "这门课程要求参加者焊接熟练，能够在没有指导的情况下焊出完美的接头。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "central",
+          "emotional",
+          "raw"
+        ],
+        "collocations": [
+          "proficient at chess",
+          "proficient in English",
+          "proficient at welding"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ready",
+    "word": "ready",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈredi/",
+      "us": "/ˈredi/"
+    },
+    "forms": [
+      "readier",
+      "readiest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ready",
+        "pos": "adj.",
+        "meaning": "准备好的",
+        "contexts": [
+          {
+            "cloze": "With every bag packed, I am ____ to leave; no preparation remains.",
+            "translation": "每个包都装好了，我已准备好出发，无须再做准备。",
+            "level": 1
+          },
+          {
+            "cloze": "The soup is fully cooked and ____ to serve; no further preparation is necessary.",
+            "translation": "汤已完全煮好，可以上桌了，无须再做任何准备。",
+            "level": 2
+          },
+          {
+            "cloze": "Having completed every rehearsal, the orchestra is ____ to begin as soon as you signal.",
+            "translation": "管弦乐团已完成所有排练，准备就绪，只要你发出信号就能开始。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "instant",
+          "raw",
+          "decent"
+        ],
+        "collocations": [
+          "ready to leave",
+          "ready for action",
+          "get ready"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "royal",
+    "word": "royal",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈrɔɪəl/",
+      "us": "/ˈrɔɪəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "royal",
+        "pos": "adj.",
+        "meaning": "皇家的",
+        "contexts": [
+          {
+            "cloze": "The family is ____ by descent: its head inherits the crown.",
+            "translation": "这个家族因血统而属于王室，家族首领继承王位。",
+            "level": 1
+          },
+          {
+            "cloze": "Only the monarch can grant ____ assent, the formal approval of a law.",
+            "translation": "只有君主才能给予御准，即对法律的正式批准。",
+            "level": 2
+          },
+          {
+            "cloze": "The seal is ____ rather than governmental: it identifies the monarch personally.",
+            "translation": "这枚印章属于皇家而非政府，标明的是君主本人的身份。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "central",
+          "prime",
+          "decent"
+        ],
+        "collocations": [
+          "royal family",
+          "royal palace",
+          "royal assent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shy",
+    "word": "shy",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ʃaɪ/",
+      "us": "/ʃaɪ/"
+    },
+    "forms": [
+      "shyer",
+      "shyest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "shy",
+        "pos": "adj.",
+        "meaning": "羞怯的",
+        "contexts": [
+          {
+            "cloze": "By ____, I mean nervous about meeting someone, not upset or inexperienced.",
+            "translation": "我说的羞怯，是指见人时紧张，而不是心情难过或缺乏经验。",
+            "level": 1
+          },
+          {
+            "cloze": "Though calm and experienced, he is too socially ____ to introduce himself to a stranger.",
+            "translation": "尽管他沉着且有经验，却在社交上太羞怯，不敢向陌生人介绍自己。",
+            "level": 2
+          },
+          {
+            "cloze": "She describes herself as ____: not easily upset, just nervous about talking to someone unfamiliar.",
+            "translation": "她形容自己很羞怯，并不是容易情绪激动，只是和不熟悉的人说话时会紧张。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "emotional",
+          "decent",
+          "raw"
+        ],
+        "collocations": [
+          "a shy person",
+          "shy around strangers",
+          "too shy to speak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "specific",
+    "word": "specific",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/spəˈsɪfɪk/",
+      "us": "/spəˈsɪfɪk/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "specific",
+        "pos": "adj.",
+        "meaning": "具体的",
+        "contexts": [
+          {
+            "cloze": "The instruction is ____ about quantity, naming exactly one gram rather than merely saying 'some'.",
+            "translation": "这条说明对用量写得很具体，明确写出一克，而不只是说一些。",
+            "level": 1
+          },
+          {
+            "cloze": "Please be ____ about the location: give a street address, not just a city.",
+            "translation": "请把地点说具体，给出街道地址，而不只是城市名称。",
+            "level": 2
+          },
+          {
+            "cloze": "Her description is ____ about timing: it gives the exact minute, not merely 'later'.",
+            "translation": "她的描述把时间说得很具体，给出了确切的分钟数，而不只是说稍后。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "central",
+          "prime",
+          "multiple"
+        ],
+        "collocations": [
+          "specific information",
+          "a specific instruction",
+          "be specific about"
+        ]
+      }
+    ]
+  }
+]

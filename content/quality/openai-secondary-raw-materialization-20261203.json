@@ -1,0 +1,881 @@
+{
+  "schema": 1,
+  "kind": "draft-revision-merge",
+  "dryRun": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "manifestSHA": "4329c80883f86b2b2284e40d5049c42a628920146d18625ca89af657c6b1dcdf",
+  "changes": [
+    {
+      "id": "affluence",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "99c2d4fc4be3d40a256b7dc92560148fc59584b189c911b0f79700300a5855f8",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/0/entry",
+        "entryHash": "99c2d4fc4be3d40a256b7dc92560148fc59584b189c911b0f79700300a5855f8"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "affordability",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "2a05ef2cddd7dd8e79093e9b5f571be330c866a58a68d923a7cc393dada4f256",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/1/entry",
+        "entryHash": "2a05ef2cddd7dd8e79093e9b5f571be330c866a58a68d923a7cc393dada4f256"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "affordable",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "1d0dd9a2eb7b62768585a91da4cc711c526be9e01b96afbf9194dcb6efbb2bcb",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/2/entry",
+        "entryHash": "1d0dd9a2eb7b62768585a91da4cc711c526be9e01b96afbf9194dcb6efbb2bcb"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "aged",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "7cdd66480cd7b6bd703672724900790ba49164817ccb88822e239f0f62870429",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/3/entry",
+        "entryHash": "7cdd66480cd7b6bd703672724900790ba49164817ccb88822e239f0f62870429"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "aging",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "56d998c6675f9bea94e2a493e09b2ae2a854267857e8fd2d723efe49c31c89ee",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/4/entry",
+        "entryHash": "56d998c6675f9bea94e2a493e09b2ae2a854267857e8fd2d723efe49c31c89ee"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "criticise",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "e18f9d5adbe11eda1aa6c6431e71ebb29a82695f13b10f266b5d432aae0b8850",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/5/entry",
+        "entryHash": "e18f9d5adbe11eda1aa6c6431e71ebb29a82695f13b10f266b5d432aae0b8850"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "dad",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "88dff4ed31f9040e717c45f84b60c21103962622d997a3448b85118c83a0cfb4",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/6/entry",
+        "entryHash": "88dff4ed31f9040e717c45f84b60c21103962622d997a3448b85118c83a0cfb4"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "daddy",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "7c379ea6304466a394579e892b4ca60bc7a5b1a6079055ae6feac25568503d93",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/7/entry",
+        "entryHash": "7c379ea6304466a394579e892b4ca60bc7a5b1a6079055ae6feac25568503d93"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "dialog",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "ae4ea1747e0761417da59fdd0082843685a8902bdda278ad2ed3c710017747a7",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/8/entry",
+        "entryHash": "ae4ea1747e0761417da59fdd0082843685a8902bdda278ad2ed3c710017747a7"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "disk",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "ee82cf448e7dd592c1115d0e997e08e84cdaa188d6d34f4bf788c0bf56379c75",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/9/entry",
+        "entryHash": "ee82cf448e7dd592c1115d0e997e08e84cdaa188d6d34f4bf788c0bf56379c75"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "education",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "41427309e8158e4c9bef143bfeab539d1353b4fcac02a198f5e59cf78ad27e27",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/10/entry",
+        "entryHash": "41427309e8158e4c9bef143bfeab539d1353b4fcac02a198f5e59cf78ad27e27"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "educational",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "e22d0d2c068f35c2d9c1c4f336b820acf7944f0187a8ea53371193906dbb9aaa",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/11/entry",
+        "entryHash": "e22d0d2c068f35c2d9c1c4f336b820acf7944f0187a8ea53371193906dbb9aaa"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "educator",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "697a1872abd0e11f8ebd287350e0395356c579e568cdc775e2204e4880e85245",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/12/entry",
+        "entryHash": "697a1872abd0e11f8ebd287350e0395356c579e568cdc775e2204e4880e85245"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "efficiency",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "73264cec34b54f87f21192e310f9d24e6fd96ac95463e1a46a258ca99ba75559",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/13/entry",
+        "entryHash": "73264cec34b54f87f21192e310f9d24e6fd96ac95463e1a46a258ca99ba75559"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "elderly",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "5c987aebe3a3b57cfbfaef1fd1aa45847dcb4ff2d6b8e8e6b6c84ce56de343f3",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/14/entry",
+        "entryHash": "5c987aebe3a3b57cfbfaef1fd1aa45847dcb4ff2d6b8e8e6b6c84ce56de343f3"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "infection",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "0560af3e0c596c96e040752a885e241e509463ce56c9de5769a03cf20363afa5",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/15/entry",
+        "entryHash": "0560af3e0c596c96e040752a885e241e509463ce56c9de5769a03cf20363afa5"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "infectious",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "96ca705f9d80fb36ef4f253d7a8ab302b0835938d8e5c655633941d3191cd313",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/16/entry",
+        "entryHash": "96ca705f9d80fb36ef4f253d7a8ab302b0835938d8e5c655633941d3191cd313"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "inference",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "6f3191f53d7b50b339205458aefa434c394feb8360aa8ef598b4d29bc9fbfca6",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/17/entry",
+        "entryHash": "6f3191f53d7b50b339205458aefa434c394feb8360aa8ef598b4d29bc9fbfca6"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "inferiority",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "e292e8dbc78b34e7bdd6774a99723a5cb18987c231bea230032c6f935eca8585",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/18/entry",
+        "entryHash": "e292e8dbc78b34e7bdd6774a99723a5cb18987c231bea230032c6f935eca8585"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "infinity",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "4d36c95ec9c9d06be70696274e35108592bd5d29b6a5fdd3fe33a17b4ea27fff",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/19/entry",
+        "entryHash": "4d36c95ec9c9d06be70696274e35108592bd5d29b6a5fdd3fe33a17b4ea27fff"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "magnificence",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "2aab96babbc82a47199edcabc83d00b2fb60e0a929865fe3dc6a9928374f3e82",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/20/entry",
+        "entryHash": "2aab96babbc82a47199edcabc83d00b2fb60e0a929865fe3dc6a9928374f3e82"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "manager",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "4d63bacc10d2eaa74199b0240406021518f54f96603adfbafba88cc4e326b4b6",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/21/entry",
+        "entryHash": "4d63bacc10d2eaa74199b0240406021518f54f96603adfbafba88cc4e326b4b6"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "managerial",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "181d0cc97b0e33fae563435c983fd5168d203008a846137937b7f16886e1bcd1",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/22/entry",
+        "entryHash": "181d0cc97b0e33fae563435c983fd5168d203008a846137937b7f16886e1bcd1"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "manhood",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "85fd8f72a2e22e119d68cc981fc267f882bd4481bfb05eab857fe89998aee6f4",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/23/entry",
+        "entryHash": "85fd8f72a2e22e119d68cc981fc267f882bd4481bfb05eab857fe89998aee6f4"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "manly",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "a7137fc538964c475dee84d6a1eec8664766b5edfb66647eb5905b39607b7565",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/24/entry",
+        "entryHash": "a7137fc538964c475dee84d6a1eec8664766b5edfb66647eb5905b39607b7565"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "pharmaceutical",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "dfd1961a531061bfa9781fbe47a53f67ebdd34aeda66c4b361b7aee418747eac",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/25/entry",
+        "entryHash": "dfd1961a531061bfa9781fbe47a53f67ebdd34aeda66c4b361b7aee418747eac"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "pilgrimage",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "bd5d7bbdc5fe6911a3d84f537f293b5efccdc5e66a81a57df26fe04054b9338c",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/26/entry",
+        "entryHash": "bd5d7bbdc5fe6911a3d84f537f293b5efccdc5e66a81a57df26fe04054b9338c"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "poised",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "ecbb3831845795297c80aa948a4cab7a969dcc9da5e6b603e38d397389cf277c",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/27/entry",
+        "entryHash": "ecbb3831845795297c80aa948a4cab7a969dcc9da5e6b603e38d397389cf277c"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "portrait",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "8539bbf011aceeff2aca160d0147395eadadbad6c4ca9fffb2f9cc249ec45383",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/28/entry",
+        "entryHash": "8539bbf011aceeff2aca160d0147395eadadbad6c4ca9fffb2f9cc249ec45383"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "portrayal",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "09a680a6d814406948567a53da88ca004696dd6a90bdc812d9d6f4143db8f339",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/29/entry",
+        "entryHash": "09a680a6d814406948567a53da88ca004696dd6a90bdc812d9d6f4143db8f339"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "precedent",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "0b611352ae9b890a29850428dacaf64f5d1419dfee3fbbe28c5ae9a82936be8a",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/30/entry",
+        "entryHash": "0b611352ae9b890a29850428dacaf64f5d1419dfee3fbbe28c5ae9a82936be8a"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "preceding",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "27526fdce636f1da697fc6d9c540af7edeef3244397e1e8881d412fd8f0b8cea",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/31/entry",
+        "entryHash": "27526fdce636f1da697fc6d9c540af7edeef3244397e1e8881d412fd8f0b8cea"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "predatory",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "b161e7b282e3b8840934da04121af23eb4b8957245108444b999ff9ae2f562de",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/32/entry",
+        "entryHash": "b161e7b282e3b8840934da04121af23eb4b8957245108444b999ff9ae2f562de"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "predominance",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "7b72dda94dea3ba4407c981d92543823691f977c589e0a095c7590039d18b339",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/33/entry",
+        "entryHash": "7b72dda94dea3ba4407c981d92543823691f977c589e0a095c7590039d18b339"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "predominant",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "97189cd47926539cc10bcdd145c34929523395fe3f8f0c9ce52d12658ff72fe0",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/34/entry",
+        "entryHash": "97189cd47926539cc10bcdd145c34929523395fe3f8f0c9ce52d12658ff72fe0"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "sarcastic",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "3de1057c0dbff795cab29d78e48fad413d49e9e0b13a3dbd07707c250a3d3562",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/35/entry",
+        "entryHash": "3de1057c0dbff795cab29d78e48fad413d49e9e0b13a3dbd07707c250a3d3562"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "satirical",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "8e64b4943af6157aad1e08c2a0395b331951e805e206f9ebc8cff08a8e960fdb",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/36/entry",
+        "entryHash": "8e64b4943af6157aad1e08c2a0395b331951e805e206f9ebc8cff08a8e960fdb"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "satirist",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "97da19f665d050eb3e8aa44de8cc9b2c83588a347a4a6866cca85a0d9ee8b3ac",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/37/entry",
+        "entryHash": "97da19f665d050eb3e8aa44de8cc9b2c83588a347a4a6866cca85a0d9ee8b3ac"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "saturation",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "acf0012ba07b913c6207d5719cd2cc70f86fe2c69954fa483d4aa479f57f4e85",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/38/entry",
+        "entryHash": "acf0012ba07b913c6207d5719cd2cc70f86fe2c69954fa483d4aa479f57f4e85"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "scornful",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "ea6dfd77b69a71f05c31cf993a6ed8c1e21b7da3ff14555cc2ac268e35f6314e",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/39/entry",
+        "entryHash": "ea6dfd77b69a71f05c31cf993a6ed8c1e21b7da3ff14555cc2ac268e35f6314e"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "speaker",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "83161c1827f1c4434fd0aec62551a353188c65bcee533abadd24b8ce456740b1",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/40/entry",
+        "entryHash": "83161c1827f1c4434fd0aec62551a353188c65bcee533abadd24b8ce456740b1"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "specialist",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "3c59c5bf39960470eedce1f3cd7fbdd442d4fc45092ecf2503c11d72a16d3ceb",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/41/entry",
+        "entryHash": "3c59c5bf39960470eedce1f3cd7fbdd442d4fc45092ecf2503c11d72a16d3ceb"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "specialization",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "31436cf823b8e6fd5b517a1c37b35a4348f4a3504ebb173c4127bb7cf92a7a4c",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/42/entry",
+        "entryHash": "31436cf823b8e6fd5b517a1c37b35a4348f4a3504ebb173c4127bb7cf92a7a4c"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "specialize",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "dfc87404d447524d15d87c1dd4bc3b6217cb374a91d93f4ed1da9cab0fd7c9d6",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/43/entry",
+        "entryHash": "dfc87404d447524d15d87c1dd4bc3b6217cb374a91d93f4ed1da9cab0fd7c9d6"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "specification",
+      "targetFile": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "proposalFile": ".local/vocabulary-openai/secondary-raw-materialization-20261203/proposals.json",
+      "proposalSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "originalEntryHash": null,
+      "newEntryHash": "0c04acf6210f8d27f142d99952854fabbccd4280b1b78dc8faa1b962b1c9cacf",
+      "expectedAbsent": true,
+      "sourceEvidence": {
+        "file": ".local/vocabulary-openai/secondary-raw-materialization-20261203/recovery-evidence.json",
+        "sha256": "f5579ce635c1d5aab524f1420674685765ac2797df8cde4b2b6e8ec2f67c423a",
+        "entryPointer": "/entries/44/entry",
+        "entryHash": "0c04acf6210f8d27f142d99952854fabbccd4280b1b78dc8faa1b962b1c9cacf"
+      },
+      "alreadyApplied": false,
+      "status": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "files": [
+    {
+      "file": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+      "originalFileSHA": null,
+      "newFileSHA": "ca52ce12d664d2e90c43703f1221006eee17809bc2a997ef4e251d6203f051de",
+      "changed": true
+    }
+  ],
+  "counts": {
+    "requested": 45,
+    "changed": 45,
+    "alreadyApplied": 0,
+    "filesChanged": 1
+  },
+  "applied": true,
+  "auditFile": "content/quality/openai-secondary-raw-materialization-20261203.json"
+}

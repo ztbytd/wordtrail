@@ -1,0 +1,1456 @@
+{
+  "schema": 1,
+  "kind": "fixed-seed-independent-agent-language-sample",
+  "createdAt": "2026-12-03T03:23:41.415Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "published": false,
+  "selection": {
+    "seed": "full-quality-20261203",
+    "entryCount": 10,
+    "contextCount": 30,
+    "source": "machine-accepted primary draft snapshots available at sample creation",
+    "statisticalPopulationErrorRate": false
+  },
+  "evidence": {
+    "input": {
+      "path": ".local/openai-full-blind-sample-input.json",
+      "sha256": "01fb1f51e846dd64fb0870d4992703fba2916947f0eb8a320db82adb8cee48af"
+    },
+    "manifest": {
+      "path": ".local/openai-full-blind-sample-manifest.json",
+      "sha256": "f9333afac709814d4e1ab818a46de4a1ef63cc9114c7ecb70c8aa942f584bcb8"
+    },
+    "firstAgent": {
+      "path": ".local/openai-full-blind-sample-review.json",
+      "sha256": "6a33e847bb168b701c69ad58fcb949233e1af816d9c682c0a2824b8f88b7c565"
+    },
+    "secondAgent": {
+      "path": ".local/openai-full-contested-adjudication.json",
+      "sha256": "53fd5a73f4017a689fd2c9faf5f9cbe9b43f356f6fb959c9a9b1ad1318781294"
+    },
+    "paidCachedReview": {
+      "path": ".local/vocabulary-openai/full-20261203/quality-reuse-30/state.json",
+      "sha256": "7d72a5b00e77462022b5ec68a0fa9b8bbb41b0ac6455eb7d7b3b7ebfbdb596d6",
+      "requests": 2,
+      "model": "gpt-6.1-sol",
+      "usage": [
+        {
+          "prompt_tokens": 2401,
+          "completion_tokens": 719,
+          "total_tokens": 3120,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 2398,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 189,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        {
+          "prompt_tokens": 2414,
+          "completion_tokens": 611,
+          "total_tokens": 3025,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 2411,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 77,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      ],
+      "estimatedUpperBoundUsd": 0.025338
+    }
+  },
+  "counts": {
+    "firstAgentMultipleRows": 7,
+    "secondAgentReviewedRows": 7,
+    "confirmedMultipleRows": 2,
+    "cachedModelAcceptedEntries": 10,
+    "cachedModelRejectedEntries": 0,
+    "confirmedRisksMissedByCachedModel": 2
+  },
+  "confirmedRisks": [
+    {
+      "rowId": "c_bdad8e43d288a46595c674a0",
+      "entryId": "decline",
+      "context": 3,
+      "chosen": [
+        "o_5c4c1801220f37e69012b73b",
+        "o_f305ba64789ba643176882e5"
+      ],
+      "reason": "Decline describes the rankings; alarm can also persist as the team falls from first to last."
+    },
+    {
+      "rowId": "c_31b488a278019ca02582b7f4",
+      "entryId": "bill",
+      "context": 3,
+      "chosen": [
+        "o_e987b938e08b43f05f485aad",
+        "o_43cd6940eab8bf674d2d96b0"
+      ],
+      "reason": "A bill is natural; a contract can also set out and request the payment owed for the specified repairs."
+    }
+  ],
+  "rows": [
+    {
+      "id": "c_53a0ed463cbb5c79a0bd1272",
+      "sentence": "A ____ in the software caused it to calculate every total incorrectly.",
+      "choices": [
+        {
+          "id": "o_0a03db25ca4730c787626b18",
+          "senseId": "bug",
+          "word": "bug"
+        },
+        {
+          "id": "o_11da7b4a0e13e33189fb5d40",
+          "senseId": "finance",
+          "word": "finance"
+        },
+        {
+          "id": "o_83fed2da8b6f4f39b019e206",
+          "senseId": "reality",
+          "word": "reality"
+        },
+        {
+          "id": "o_04f98bb7dfbc393e7d43a976",
+          "senseId": "context",
+          "word": "context"
+        }
+      ],
+      "entryId": "bug",
+      "senseId": "bug",
+      "context": 1,
+      "entryHash": "6938d3deab87a2ee4321117bf15d8ab8cdbf45c17cd80dab9d81998fe73c24d9",
+      "cloze": "A ____ in the software caused it to calculate every total incorrectly.",
+      "expectedChoiceId": "o_0a03db25ca4730c787626b18",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0006/state.json",
+      "sourceStateSha256": "60dab0603a053dd832da4aec1ddbc131318ec65b1b07673c2833ed7bd312cf54",
+      "sourceEntryHash": "6938d3deab87a2ee4321117bf15d8ab8cdbf45c17cd80dab9d81998fe73c24d9",
+      "firstAgent": {
+        "id": "c_53a0ed463cbb5c79a0bd1272",
+        "chosen": [
+          "o_0a03db25ca4730c787626b18"
+        ],
+        "reason": "Bug naturally describes the software fault causing incorrect totals."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_884cac6f445007647613a6ea",
+      "sentence": "The programmer fixed a ____ that made the app crash during login.",
+      "choices": [
+        {
+          "id": "o_385c86fa2cd26625d470a3f5",
+          "senseId": "context",
+          "word": "context"
+        },
+        {
+          "id": "o_fbffc959e9a327ee183f703a",
+          "senseId": "bug",
+          "word": "bug"
+        },
+        {
+          "id": "o_88bc373ef560dd348b98aaff",
+          "senseId": "finance",
+          "word": "finance"
+        },
+        {
+          "id": "o_7effd6e6a7070536a2ba6a20",
+          "senseId": "reality",
+          "word": "reality"
+        }
+      ],
+      "entryId": "bug",
+      "senseId": "bug",
+      "context": 2,
+      "entryHash": "6938d3deab87a2ee4321117bf15d8ab8cdbf45c17cd80dab9d81998fe73c24d9",
+      "cloze": "The programmer fixed a ____ that made the app crash during login.",
+      "expectedChoiceId": "o_fbffc959e9a327ee183f703a",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0006/state.json",
+      "sourceStateSha256": "60dab0603a053dd832da4aec1ddbc131318ec65b1b07673c2833ed7bd312cf54",
+      "sourceEntryHash": "6938d3deab87a2ee4321117bf15d8ab8cdbf45c17cd80dab9d81998fe73c24d9",
+      "firstAgent": {
+        "id": "c_884cac6f445007647613a6ea",
+        "chosen": [
+          "o_fbffc959e9a327ee183f703a"
+        ],
+        "reason": "Fixing a software bug that causes login crashes is ordinary usage."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_79fc24109f2fa53d18bb8f89",
+      "sentence": "Testing revealed a ____ that saved empty files instead of completed reports.",
+      "choices": [
+        {
+          "id": "o_ade861052e183a4e1141b7d2",
+          "senseId": "bug",
+          "word": "bug"
+        },
+        {
+          "id": "o_6074d4ecbbc7c56ae6bcab18",
+          "senseId": "reality",
+          "word": "reality"
+        },
+        {
+          "id": "o_132d7494805a8155708a29fd",
+          "senseId": "context",
+          "word": "context"
+        },
+        {
+          "id": "o_8ff6b36a43ce21e0e62755f4",
+          "senseId": "finance",
+          "word": "finance"
+        }
+      ],
+      "entryId": "bug",
+      "senseId": "bug",
+      "context": 3,
+      "entryHash": "6938d3deab87a2ee4321117bf15d8ab8cdbf45c17cd80dab9d81998fe73c24d9",
+      "cloze": "Testing revealed a ____ that saved empty files instead of completed reports.",
+      "expectedChoiceId": "o_ade861052e183a4e1141b7d2",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0006/state.json",
+      "sourceStateSha256": "60dab0603a053dd832da4aec1ddbc131318ec65b1b07673c2833ed7bd312cf54",
+      "sourceEntryHash": "6938d3deab87a2ee4321117bf15d8ab8cdbf45c17cd80dab9d81998fe73c24d9",
+      "firstAgent": {
+        "id": "c_79fc24109f2fa53d18bb8f89",
+        "chosen": [
+          "o_ade861052e183a4e1141b7d2"
+        ],
+        "reason": "A bug can cause empty files to be saved instead of completed reports."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_6afe23de6688e7f4bc5deea1",
+      "sentence": "She picked one grape from the ____ and left the others on their stems.",
+      "choices": [
+        {
+          "id": "o_423c9e749b53f54835f15d4b",
+          "senseId": "format",
+          "word": "format"
+        },
+        {
+          "id": "o_464b3d8f10ab007e21ae1b9f",
+          "senseId": "union",
+          "word": "union"
+        },
+        {
+          "id": "o_fc85002e79f5272ba0c76178",
+          "senseId": "bunch",
+          "word": "bunch"
+        },
+        {
+          "id": "o_8f99635861eb6b934e88d51c",
+          "senseId": "frame",
+          "word": "frame"
+        }
+      ],
+      "entryId": "bunch",
+      "senseId": "bunch",
+      "context": 1,
+      "entryHash": "e2e966c77fc08bc28622498bd1634ffe90a9061eb830bb83043a83e97e3a32ff",
+      "cloze": "She picked one grape from the ____ and left the others on their stems.",
+      "expectedChoiceId": "o_fc85002e79f5272ba0c76178",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0007/state.json",
+      "sourceStateSha256": "89c6517335ffb2c4afe18e042f1d313b6af873664a263f80aa5e88617dfd2b0e",
+      "sourceEntryHash": "e2e966c77fc08bc28622498bd1634ffe90a9061eb830bb83043a83e97e3a32ff",
+      "firstAgent": {
+        "id": "c_6afe23de6688e7f4bc5deea1",
+        "chosen": [
+          "o_fc85002e79f5272ba0c76178"
+        ],
+        "reason": "Grapes sharing stems form a bunch; the other nouns do not naturally name that grouping."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_4a79d55a117e4a622df4622e",
+      "sentence": "The caretaker carried a ____ of keys held together by one metal ring.",
+      "choices": [
+        {
+          "id": "o_1ab4d54c4771717018c3f58f",
+          "senseId": "union",
+          "word": "union"
+        },
+        {
+          "id": "o_ed372ba28c8bfb437a449328",
+          "senseId": "bunch",
+          "word": "bunch"
+        },
+        {
+          "id": "o_f02fe971ee92e991583e1b20",
+          "senseId": "format",
+          "word": "format"
+        },
+        {
+          "id": "o_aaf8f0bbf2bb8298477044dd",
+          "senseId": "frame",
+          "word": "frame"
+        }
+      ],
+      "entryId": "bunch",
+      "senseId": "bunch",
+      "context": 3,
+      "entryHash": "e2e966c77fc08bc28622498bd1634ffe90a9061eb830bb83043a83e97e3a32ff",
+      "cloze": "The caretaker carried a ____ of keys held together by one metal ring.",
+      "expectedChoiceId": "o_ed372ba28c8bfb437a449328",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0007/state.json",
+      "sourceStateSha256": "89c6517335ffb2c4afe18e042f1d313b6af873664a263f80aa5e88617dfd2b0e",
+      "sourceEntryHash": "e2e966c77fc08bc28622498bd1634ffe90a9061eb830bb83043a83e97e3a32ff",
+      "firstAgent": {
+        "id": "c_4a79d55a117e4a622df4622e",
+        "chosen": [
+          "o_ed372ba28c8bfb437a449328"
+        ],
+        "reason": "Keys joined by one ring are naturally described as a bunch of keys."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_a8414b41b5de380f5e6438e7",
+      "sentence": "The grocer weighed a ____ of bananas still joined at the top.",
+      "choices": [
+        {
+          "id": "o_59d372ce9f0290eebe80e827",
+          "senseId": "format",
+          "word": "format"
+        },
+        {
+          "id": "o_38c37dbb36b26f4a4c6ca091",
+          "senseId": "bunch",
+          "word": "bunch"
+        },
+        {
+          "id": "o_b849ad2151a491e13b362555",
+          "senseId": "union",
+          "word": "union"
+        },
+        {
+          "id": "o_1173d6b97ef93d3e509d6873",
+          "senseId": "frame",
+          "word": "frame"
+        }
+      ],
+      "entryId": "bunch",
+      "senseId": "bunch",
+      "context": 2,
+      "entryHash": "e2e966c77fc08bc28622498bd1634ffe90a9061eb830bb83043a83e97e3a32ff",
+      "cloze": "The grocer weighed a ____ of bananas still joined at the top.",
+      "expectedChoiceId": "o_38c37dbb36b26f4a4c6ca091",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0007/state.json",
+      "sourceStateSha256": "89c6517335ffb2c4afe18e042f1d313b6af873664a263f80aa5e88617dfd2b0e",
+      "sourceEntryHash": "e2e966c77fc08bc28622498bd1634ffe90a9061eb830bb83043a83e97e3a32ff",
+      "firstAgent": {
+        "id": "c_a8414b41b5de380f5e6438e7",
+        "chosen": [
+          "o_38c37dbb36b26f4a4c6ca091"
+        ],
+        "reason": "Bananas still joined at the top naturally form a bunch."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_9fd53b4b10895f4d97d002a2",
+      "sentence": "The industry entered a long ____ as factories closed and orders kept falling.",
+      "choices": [
+        {
+          "id": "o_58df5d9443b5d2a210f04541",
+          "senseId": "decline",
+          "word": "decline"
+        },
+        {
+          "id": "o_5dec0f196db904065d827d22",
+          "senseId": "alarm",
+          "word": "alarm"
+        },
+        {
+          "id": "o_f1162e6b7074a58e06b369ae",
+          "senseId": "fantasy",
+          "word": "fantasy"
+        },
+        {
+          "id": "o_c4551623a5394944a33a65c0",
+          "senseId": "grant",
+          "word": "grant"
+        }
+      ],
+      "entryId": "decline",
+      "senseId": "decline",
+      "context": 1,
+      "entryHash": "ea93caaa5938862bacbb163dbc4b75741cd9950ec2410d37d06854bed320a8fd",
+      "cloze": "The industry entered a long ____ as factories closed and orders kept falling.",
+      "expectedChoiceId": "o_58df5d9443b5d2a210f04541",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0018/state.json",
+      "sourceStateSha256": "819ceb32caa6ab32874c78ac8200c1714006c74c5e2c936759d6e791ea6d0f3a",
+      "sourceEntryHash": "ea93caaa5938862bacbb163dbc4b75741cd9950ec2410d37d06854bed320a8fd",
+      "firstAgent": {
+        "id": "c_9fd53b4b10895f4d97d002a2",
+        "chosen": [
+          "o_58df5d9443b5d2a210f04541"
+        ],
+        "reason": "Closing factories and falling orders describe an industrial decline."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_bdad8e43d288a46595c674a0",
+      "sentence": "The team's ____ continued: it fell from first place to last over three seasons.",
+      "choices": [
+        {
+          "id": "o_cd83a20a80f92ddd51846f7f",
+          "senseId": "grant",
+          "word": "grant"
+        },
+        {
+          "id": "o_5c4c1801220f37e69012b73b",
+          "senseId": "decline",
+          "word": "decline"
+        },
+        {
+          "id": "o_712893ac5ff7edb7605ce08a",
+          "senseId": "fantasy",
+          "word": "fantasy"
+        },
+        {
+          "id": "o_f305ba64789ba643176882e5",
+          "senseId": "alarm",
+          "word": "alarm"
+        }
+      ],
+      "entryId": "decline",
+      "senseId": "decline",
+      "context": 3,
+      "entryHash": "ea93caaa5938862bacbb163dbc4b75741cd9950ec2410d37d06854bed320a8fd",
+      "cloze": "The team's ____ continued: it fell from first place to last over three seasons.",
+      "expectedChoiceId": "o_5c4c1801220f37e69012b73b",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0018/state.json",
+      "sourceStateSha256": "819ceb32caa6ab32874c78ac8200c1714006c74c5e2c936759d6e791ea6d0f3a",
+      "sourceEntryHash": "ea93caaa5938862bacbb163dbc4b75741cd9950ec2410d37d06854bed320a8fd",
+      "firstAgent": {
+        "id": "c_bdad8e43d288a46595c674a0",
+        "chosen": [
+          "o_5c4c1801220f37e69012b73b",
+          "o_f305ba64789ba643176882e5"
+        ],
+        "reason": "Decline describes the falling rank; the team can also remain alarmed by that fall."
+      },
+      "secondAgent": {
+        "id": "c_bdad8e43d288a46595c674a0",
+        "chosen": [
+          "o_5c4c1801220f37e69012b73b",
+          "o_f305ba64789ba643176882e5"
+        ],
+        "reason": "Decline describes the rankings; alarm can also persist as the team falls from first to last."
+      }
+    },
+    {
+      "id": "c_bd2e93a266fe8dea85774b19",
+      "sentence": "After years of growth, the economy slipped into ____, with output falling each quarter.",
+      "choices": [
+        {
+          "id": "o_a4974dfcb1af956c5c3d9c56",
+          "senseId": "grant",
+          "word": "grant"
+        },
+        {
+          "id": "o_8e63c565792d17a72c32ba9f",
+          "senseId": "fantasy",
+          "word": "fantasy"
+        },
+        {
+          "id": "o_7be13cf05f5febafb7d870ef",
+          "senseId": "decline",
+          "word": "decline"
+        },
+        {
+          "id": "o_c8f66411975bd719b0ea31da",
+          "senseId": "alarm",
+          "word": "alarm"
+        }
+      ],
+      "entryId": "decline",
+      "senseId": "decline",
+      "context": 2,
+      "entryHash": "ea93caaa5938862bacbb163dbc4b75741cd9950ec2410d37d06854bed320a8fd",
+      "cloze": "After years of growth, the economy slipped into ____, with output falling each quarter.",
+      "expectedChoiceId": "o_7be13cf05f5febafb7d870ef",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0018/state.json",
+      "sourceStateSha256": "819ceb32caa6ab32874c78ac8200c1714006c74c5e2c936759d6e791ea6d0f3a",
+      "sourceEntryHash": "ea93caaa5938862bacbb163dbc4b75741cd9950ec2410d37d06854bed320a8fd",
+      "firstAgent": {
+        "id": "c_bd2e93a266fe8dea85774b19",
+        "chosen": [
+          "o_7be13cf05f5febafb7d870ef"
+        ],
+        "reason": "Falling economic output naturally describes an economy slipping into decline."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_cef4444739d690320d07741d",
+      "sentence": "The waiter brought our ____ listing everything we had eaten and its cost.",
+      "choices": [
+        {
+          "id": "o_92278e6cab06a667af997773",
+          "senseId": "grant",
+          "word": "grant"
+        },
+        {
+          "id": "o_389871e4feb7caac5fb37455",
+          "senseId": "archive",
+          "word": "archive"
+        },
+        {
+          "id": "o_8e6d4c6745579c3fa3a995de",
+          "senseId": "bill",
+          "word": "bill"
+        },
+        {
+          "id": "o_e8ca627dc1d2554646a4ee67",
+          "senseId": "contract",
+          "word": "contract"
+        }
+      ],
+      "entryId": "bill",
+      "senseId": "bill",
+      "context": 1,
+      "entryHash": "278678235eec278cdd2c6d972be9535dd55d72e343855a8fe5e82461e4914435",
+      "cloze": "The waiter brought our ____ listing everything we had eaten and its cost.",
+      "expectedChoiceId": "o_8e6d4c6745579c3fa3a995de",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0003/state.json",
+      "sourceStateSha256": "d9535e092a1ff075194a0b55ac596a7395b0df6f47ed0336db6effb949a97264",
+      "sourceEntryHash": "278678235eec278cdd2c6d972be9535dd55d72e343855a8fe5e82461e4914435",
+      "firstAgent": {
+        "id": "c_cef4444739d690320d07741d",
+        "chosen": [
+          "o_8e6d4c6745579c3fa3a995de"
+        ],
+        "reason": "A waiter normally brings an itemized bill for the meal."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_89684216827012abf4105634",
+      "sentence": "Our electricity ____ shows how much we owe for last month's usage.",
+      "choices": [
+        {
+          "id": "o_68766f27245aa0b24c25d8f7",
+          "senseId": "contract",
+          "word": "contract"
+        },
+        {
+          "id": "o_c4959fac1a8c9872537dd3ee",
+          "senseId": "bill",
+          "word": "bill"
+        },
+        {
+          "id": "o_58696c50fcb3f6000bb060d9",
+          "senseId": "archive",
+          "word": "archive"
+        },
+        {
+          "id": "o_e07bc8202a560635c122534f",
+          "senseId": "grant",
+          "word": "grant"
+        }
+      ],
+      "entryId": "bill",
+      "senseId": "bill",
+      "context": 2,
+      "entryHash": "278678235eec278cdd2c6d972be9535dd55d72e343855a8fe5e82461e4914435",
+      "cloze": "Our electricity ____ shows how much we owe for last month's usage.",
+      "expectedChoiceId": "o_c4959fac1a8c9872537dd3ee",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0003/state.json",
+      "sourceStateSha256": "d9535e092a1ff075194a0b55ac596a7395b0df6f47ed0336db6effb949a97264",
+      "sourceEntryHash": "278678235eec278cdd2c6d972be9535dd55d72e343855a8fe5e82461e4914435",
+      "firstAgent": {
+        "id": "c_89684216827012abf4105634",
+        "chosen": [
+          "o_68766f27245aa0b24c25d8f7",
+          "o_c4959fac1a8c9872537dd3ee",
+          "o_58696c50fcb3f6000bb060d9"
+        ],
+        "reason": "Bills and archived billing records can show dues; a contract can also state the payment owed."
+      },
+      "secondAgent": {
+        "id": "c_89684216827012abf4105634",
+        "chosen": [
+          "o_c4959fac1a8c9872537dd3ee"
+        ],
+        "reason": "Bill records last month's amount due; contract normally sets terms, and electricity archive is not idiomatic."
+      }
+    },
+    {
+      "id": "c_31b488a278019ca02582b7f4",
+      "sentence": "The plumber sent a ____ requesting payment for yesterday's pipe repairs.",
+      "choices": [
+        {
+          "id": "o_8e790831a0ed89c82be92f39",
+          "senseId": "archive",
+          "word": "archive"
+        },
+        {
+          "id": "o_001b4dc5704297d02f04c855",
+          "senseId": "grant",
+          "word": "grant"
+        },
+        {
+          "id": "o_e987b938e08b43f05f485aad",
+          "senseId": "bill",
+          "word": "bill"
+        },
+        {
+          "id": "o_43cd6940eab8bf674d2d96b0",
+          "senseId": "contract",
+          "word": "contract"
+        }
+      ],
+      "entryId": "bill",
+      "senseId": "bill",
+      "context": 3,
+      "entryHash": "278678235eec278cdd2c6d972be9535dd55d72e343855a8fe5e82461e4914435",
+      "cloze": "The plumber sent a ____ requesting payment for yesterday's pipe repairs.",
+      "expectedChoiceId": "o_e987b938e08b43f05f485aad",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0003/state.json",
+      "sourceStateSha256": "d9535e092a1ff075194a0b55ac596a7395b0df6f47ed0336db6effb949a97264",
+      "sourceEntryHash": "278678235eec278cdd2c6d972be9535dd55d72e343855a8fe5e82461e4914435",
+      "firstAgent": {
+        "id": "c_31b488a278019ca02582b7f4",
+        "chosen": [
+          "o_e987b938e08b43f05f485aad",
+          "o_43cd6940eab8bf674d2d96b0"
+        ],
+        "reason": "A bill requests payment; a contract can also demand payment for completed repairs."
+      },
+      "secondAgent": {
+        "id": "c_31b488a278019ca02582b7f4",
+        "chosen": [
+          "o_e987b938e08b43f05f485aad",
+          "o_43cd6940eab8bf674d2d96b0"
+        ],
+        "reason": "A bill is natural; a contract can also set out and request the payment owed for the specified repairs."
+      }
+    },
+    {
+      "id": "c_f0dded791878a84dc73a9d52",
+      "sentence": "The rose's fragrant ____ has soft petals surrounding a golden center.",
+      "choices": [
+        {
+          "id": "o_bbf2914a2fa1b61b8dadef19",
+          "senseId": "branch",
+          "word": "branch"
+        },
+        {
+          "id": "o_9927d60910900bb9063228c6",
+          "senseId": "sheet",
+          "word": "sheet"
+        },
+        {
+          "id": "o_9b252617ceb28b9ea48c2be9",
+          "senseId": "bloom",
+          "word": "bloom"
+        },
+        {
+          "id": "o_19431288fd4c69153cb0f24f",
+          "senseId": "frame",
+          "word": "frame"
+        }
+      ],
+      "entryId": "bloom",
+      "senseId": "bloom",
+      "context": 1,
+      "entryHash": "fc611c8cfc1fcdb0f1fafd0775db18b9d2e78931367610199158365fb6c47b25",
+      "cloze": "The rose's fragrant ____ has soft petals surrounding a golden center.",
+      "expectedChoiceId": "o_9b252617ceb28b9ea48c2be9",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0004/state.json",
+      "sourceStateSha256": "f258ff60cab28b323c28531bf8a935b816e3e19b37f929298e2591bed5bf3ff7",
+      "sourceEntryHash": "fc611c8cfc1fcdb0f1fafd0775db18b9d2e78931367610199158365fb6c47b25",
+      "firstAgent": {
+        "id": "c_f0dded791878a84dc73a9d52",
+        "chosen": [
+          "o_9b252617ceb28b9ea48c2be9"
+        ],
+        "reason": "The petal-covered floral structure surrounding the center is a bloom."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_4740adc71c435146386f8726",
+      "sentence": "Each lily ____ opened six petals as the morning sun rose.",
+      "choices": [
+        {
+          "id": "o_fb83b047f6abe36af65cc93e",
+          "senseId": "sheet",
+          "word": "sheet"
+        },
+        {
+          "id": "o_5f3719f80e6231eac3b03947",
+          "senseId": "branch",
+          "word": "branch"
+        },
+        {
+          "id": "o_b5953368e60f9b708f91df64",
+          "senseId": "bloom",
+          "word": "bloom"
+        },
+        {
+          "id": "o_63d1512396c317996b1cb383",
+          "senseId": "frame",
+          "word": "frame"
+        }
+      ],
+      "entryId": "bloom",
+      "senseId": "bloom",
+      "context": 3,
+      "entryHash": "fc611c8cfc1fcdb0f1fafd0775db18b9d2e78931367610199158365fb6c47b25",
+      "cloze": "Each lily ____ opened six petals as the morning sun rose.",
+      "expectedChoiceId": "o_b5953368e60f9b708f91df64",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0004/state.json",
+      "sourceStateSha256": "f258ff60cab28b323c28531bf8a935b816e3e19b37f929298e2591bed5bf3ff7",
+      "sourceEntryHash": "fc611c8cfc1fcdb0f1fafd0775db18b9d2e78931367610199158365fb6c47b25",
+      "firstAgent": {
+        "id": "c_4740adc71c435146386f8726",
+        "chosen": [
+          "o_b5953368e60f9b708f91df64"
+        ],
+        "reason": "A lily bloom opens its petals; the other nouns do not naturally describe the flower."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_8541049cf68e3c948a201ab8",
+      "sentence": "A bee entered the tulip's open ____ to collect its pollen.",
+      "choices": [
+        {
+          "id": "o_ce38762b35c3dea32c8fece5",
+          "senseId": "frame",
+          "word": "frame"
+        },
+        {
+          "id": "o_77484bc701ab18775b3f1762",
+          "senseId": "bloom",
+          "word": "bloom"
+        },
+        {
+          "id": "o_75ae595dc3adf74a78619420",
+          "senseId": "branch",
+          "word": "branch"
+        },
+        {
+          "id": "o_d5f50c5924662525acb06ff2",
+          "senseId": "sheet",
+          "word": "sheet"
+        }
+      ],
+      "entryId": "bloom",
+      "senseId": "bloom",
+      "context": 2,
+      "entryHash": "fc611c8cfc1fcdb0f1fafd0775db18b9d2e78931367610199158365fb6c47b25",
+      "cloze": "A bee entered the tulip's open ____ to collect its pollen.",
+      "expectedChoiceId": "o_77484bc701ab18775b3f1762",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0004/state.json",
+      "sourceStateSha256": "f258ff60cab28b323c28531bf8a935b816e3e19b37f929298e2591bed5bf3ff7",
+      "sourceEntryHash": "fc611c8cfc1fcdb0f1fafd0775db18b9d2e78931367610199158365fb6c47b25",
+      "firstAgent": {
+        "id": "c_8541049cf68e3c948a201ab8",
+        "chosen": [
+          "o_77484bc701ab18775b3f1762"
+        ],
+        "reason": "A bee enters an open bloom to collect pollen."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_d929c0c4accde7afb808b914",
+      "sentence": "The island became an independent ____ after gaining sovereignty from colonial rule.",
+      "choices": [
+        {
+          "id": "o_d80d25a7572e775a634a7248",
+          "senseId": "country",
+          "word": "country"
+        },
+        {
+          "id": "o_bb206bae985cd399f5746797",
+          "senseId": "aircraft",
+          "word": "aircraft"
+        },
+        {
+          "id": "o_f360f996fa24d82df2175639",
+          "senseId": "channel",
+          "word": "channel"
+        },
+        {
+          "id": "o_5fc02d5268121c0cfe35bdea",
+          "senseId": "category",
+          "word": "category"
+        }
+      ],
+      "entryId": "country",
+      "senseId": "country",
+      "context": 2,
+      "entryHash": "fb102afa8f4693a6c838caf98c40ead98bffc0f742493f3ab27867023b4fb38d",
+      "cloze": "The island became an independent ____ after gaining sovereignty from colonial rule.",
+      "expectedChoiceId": "o_d80d25a7572e775a634a7248",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0015/state.json",
+      "sourceStateSha256": "f5e15dc3fa58df69566f45bec7e15be70c2a31dfd221c6fc5919ef4ec163a189",
+      "sourceEntryHash": "fb102afa8f4693a6c838caf98c40ead98bffc0f742493f3ab27867023b4fb38d",
+      "firstAgent": {
+        "id": "c_d929c0c4accde7afb808b914",
+        "chosen": [
+          "o_d80d25a7572e775a634a7248"
+        ],
+        "reason": "Sovereignty and independence describe the island becoming a country."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_cdfeeedc0929d04098672164",
+      "sentence": "France is a ____ with its own government, borders, and national laws.",
+      "choices": [
+        {
+          "id": "o_1d1f6b8954e31d89a8f3eb93",
+          "senseId": "channel",
+          "word": "channel"
+        },
+        {
+          "id": "o_5d6993dacaa28bc6ef91c847",
+          "senseId": "aircraft",
+          "word": "aircraft"
+        },
+        {
+          "id": "o_a7721a7a79635cf545d534f2",
+          "senseId": "category",
+          "word": "category"
+        },
+        {
+          "id": "o_af42eef88e73616c5b6e73fc",
+          "senseId": "country",
+          "word": "country"
+        }
+      ],
+      "entryId": "country",
+      "senseId": "country",
+      "context": 3,
+      "entryHash": "fb102afa8f4693a6c838caf98c40ead98bffc0f742493f3ab27867023b4fb38d",
+      "cloze": "France is a ____ with its own government, borders, and national laws.",
+      "expectedChoiceId": "o_af42eef88e73616c5b6e73fc",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0015/state.json",
+      "sourceStateSha256": "f5e15dc3fa58df69566f45bec7e15be70c2a31dfd221c6fc5919ef4ec163a189",
+      "sourceEntryHash": "fb102afa8f4693a6c838caf98c40ead98bffc0f742493f3ab27867023b4fb38d",
+      "firstAgent": {
+        "id": "c_cdfeeedc0929d04098672164",
+        "chosen": [
+          "o_af42eef88e73616c5b6e73fc"
+        ],
+        "reason": "Government, borders and national laws identify France as a country."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_dcdd0c66a1b2030db80a8f1f",
+      "sentence": "Each independent ____ issues its own passports to citizens traveling abroad.",
+      "choices": [
+        {
+          "id": "o_8c5b0f34d94c48e8c50573be",
+          "senseId": "channel",
+          "word": "channel"
+        },
+        {
+          "id": "o_c6b8a3100a959e04cd808cea",
+          "senseId": "aircraft",
+          "word": "aircraft"
+        },
+        {
+          "id": "o_b6afd6918a726aefd47dbcbd",
+          "senseId": "category",
+          "word": "category"
+        },
+        {
+          "id": "o_07e48cf1e20fec0bec0382b9",
+          "senseId": "country",
+          "word": "country"
+        }
+      ],
+      "entryId": "country",
+      "senseId": "country",
+      "context": 1,
+      "entryHash": "fb102afa8f4693a6c838caf98c40ead98bffc0f742493f3ab27867023b4fb38d",
+      "cloze": "Each independent ____ issues its own passports to citizens traveling abroad.",
+      "expectedChoiceId": "o_07e48cf1e20fec0bec0382b9",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0015/state.json",
+      "sourceStateSha256": "f5e15dc3fa58df69566f45bec7e15be70c2a31dfd221c6fc5919ef4ec163a189",
+      "sourceEntryHash": "fb102afa8f4693a6c838caf98c40ead98bffc0f742493f3ab27867023b4fb38d",
+      "firstAgent": {
+        "id": "c_dcdd0c66a1b2030db80a8f1f",
+        "chosen": [
+          "o_07e48cf1e20fec0bec0382b9"
+        ],
+        "reason": "An independent country can issue passports to its citizens."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_543d5dd4029cf4b21fb101f6",
+      "sentence": "The monthly loan repayment became a heavy ____ on our limited household budget.",
+      "choices": [
+        {
+          "id": "o_3a6f760699a1b0d2ac403bab",
+          "senseId": "title",
+          "word": "title"
+        },
+        {
+          "id": "o_e26fd9445e880f899766cef6",
+          "senseId": "childhood",
+          "word": "childhood"
+        },
+        {
+          "id": "o_90942c93b95f428b606bb598",
+          "senseId": "rate",
+          "word": "rate"
+        },
+        {
+          "id": "o_67829a2b37594cd4760bcf63",
+          "senseId": "burden",
+          "word": "burden"
+        }
+      ],
+      "entryId": "burden",
+      "senseId": "burden",
+      "context": 1,
+      "entryHash": "e993b84083433beace76dd2fcbf9246b682dfdd3bcb0c1578738cb68c1de9e7f",
+      "cloze": "The monthly loan repayment became a heavy ____ on our limited household budget.",
+      "expectedChoiceId": "o_67829a2b37594cd4760bcf63",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0007/state.json",
+      "sourceStateSha256": "89c6517335ffb2c4afe18e042f1d313b6af873664a263f80aa5e88617dfd2b0e",
+      "sourceEntryHash": "e993b84083433beace76dd2fcbf9246b682dfdd3bcb0c1578738cb68c1de9e7f",
+      "firstAgent": {
+        "id": "c_543d5dd4029cf4b21fb101f6",
+        "chosen": [
+          "o_67829a2b37594cd4760bcf63"
+        ],
+        "reason": "A loan repayment can be a heavy burden on a limited budget."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_f3a2d542f4181a792c087af4",
+      "sentence": "Caring for three sick relatives alone placed an exhausting ____ on her.",
+      "choices": [
+        {
+          "id": "o_1a1a5057f0035e8f7a39c529",
+          "senseId": "burden",
+          "word": "burden"
+        },
+        {
+          "id": "o_05cfb03d1d6342ba802a27d4",
+          "senseId": "childhood",
+          "word": "childhood"
+        },
+        {
+          "id": "o_18fc8696b068b3231fce47aa",
+          "senseId": "rate",
+          "word": "rate"
+        },
+        {
+          "id": "o_46e701e46c3039d8830fc97a",
+          "senseId": "title",
+          "word": "title"
+        }
+      ],
+      "entryId": "burden",
+      "senseId": "burden",
+      "context": 2,
+      "entryHash": "e993b84083433beace76dd2fcbf9246b682dfdd3bcb0c1578738cb68c1de9e7f",
+      "cloze": "Caring for three sick relatives alone placed an exhausting ____ on her.",
+      "expectedChoiceId": "o_1a1a5057f0035e8f7a39c529",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0007/state.json",
+      "sourceStateSha256": "89c6517335ffb2c4afe18e042f1d313b6af873664a263f80aa5e88617dfd2b0e",
+      "sourceEntryHash": "e993b84083433beace76dd2fcbf9246b682dfdd3bcb0c1578738cb68c1de9e7f",
+      "firstAgent": {
+        "id": "c_f3a2d542f4181a792c087af4",
+        "chosen": [
+          "o_1a1a5057f0035e8f7a39c529"
+        ],
+        "reason": "Care responsibilities naturally place an exhausting burden on someone."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_acfd34362993ee773ac656be",
+      "sentence": "Sharing the cost will ease the financial ____ on each family.",
+      "choices": [
+        {
+          "id": "o_583502290627be18f4a2b2fc",
+          "senseId": "title",
+          "word": "title"
+        },
+        {
+          "id": "o_c27d5028a70eae0439ef1df0",
+          "senseId": "childhood",
+          "word": "childhood"
+        },
+        {
+          "id": "o_1dc32f4c22f5cd342fee2188",
+          "senseId": "rate",
+          "word": "rate"
+        },
+        {
+          "id": "o_3ea13c2cc8b1ef39ba9a0b97",
+          "senseId": "burden",
+          "word": "burden"
+        }
+      ],
+      "entryId": "burden",
+      "senseId": "burden",
+      "context": 3,
+      "entryHash": "e993b84083433beace76dd2fcbf9246b682dfdd3bcb0c1578738cb68c1de9e7f",
+      "cloze": "Sharing the cost will ease the financial ____ on each family.",
+      "expectedChoiceId": "o_3ea13c2cc8b1ef39ba9a0b97",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0007/state.json",
+      "sourceStateSha256": "89c6517335ffb2c4afe18e042f1d313b6af873664a263f80aa5e88617dfd2b0e",
+      "sourceEntryHash": "e993b84083433beace76dd2fcbf9246b682dfdd3bcb0c1578738cb68c1de9e7f",
+      "firstAgent": {
+        "id": "c_acfd34362993ee773ac656be",
+        "chosen": [
+          "o_3ea13c2cc8b1ef39ba9a0b97"
+        ],
+        "reason": "Sharing costs can ease the financial burden on each family."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_2c08498e4cf1c10ae333465c",
+      "sentence": "She cut a thick slice of ____ and spread butter on it.",
+      "choices": [
+        {
+          "id": "o_0edfccbbbc98e9cee0249b1c",
+          "senseId": "application",
+          "word": "application"
+        },
+        {
+          "id": "o_39d8f1180d297bee6e6a9d88",
+          "senseId": "section",
+          "word": "section"
+        },
+        {
+          "id": "o_1d695bcb352b6262907e3777",
+          "senseId": "bread",
+          "word": "bread"
+        },
+        {
+          "id": "o_f6a6e44fba8c75a1f7ea3057",
+          "senseId": "theory",
+          "word": "theory"
+        }
+      ],
+      "entryId": "bread",
+      "senseId": "bread",
+      "context": 1,
+      "entryHash": "50632981ad52358a723ba70ccf5fb892e6d329af9977344d462254a1a8abffeb",
+      "cloze": "She cut a thick slice of ____ and spread butter on it.",
+      "expectedChoiceId": "o_1d695bcb352b6262907e3777",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0005/state.json",
+      "sourceStateSha256": "15cca30604d0978a127abc2ac1936e1a54d0e534d20c8e172290dfbdf550cf5f",
+      "sourceEntryHash": "50632981ad52358a723ba70ccf5fb892e6d329af9977344d462254a1a8abffeb",
+      "firstAgent": {
+        "id": "c_2c08498e4cf1c10ae333465c",
+        "chosen": [
+          "o_1d695bcb352b6262907e3777"
+        ],
+        "reason": "Bread can be sliced and spread with butter; the other options do not fit this food description."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_538f693efdda0eb906f40d4c",
+      "sentence": "The baker kneaded the dough, then baked it into ____.",
+      "choices": [
+        {
+          "id": "o_aab19d17b33adca0bc587d47",
+          "senseId": "application",
+          "word": "application"
+        },
+        {
+          "id": "o_73f2872b02da80d33bb55764",
+          "senseId": "bread",
+          "word": "bread"
+        },
+        {
+          "id": "o_69072f975e074d17bfd74596",
+          "senseId": "theory",
+          "word": "theory"
+        },
+        {
+          "id": "o_5161f04de5129d1da8b93181",
+          "senseId": "section",
+          "word": "section"
+        }
+      ],
+      "entryId": "bread",
+      "senseId": "bread",
+      "context": 2,
+      "entryHash": "50632981ad52358a723ba70ccf5fb892e6d329af9977344d462254a1a8abffeb",
+      "cloze": "The baker kneaded the dough, then baked it into ____.",
+      "expectedChoiceId": "o_73f2872b02da80d33bb55764",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0005/state.json",
+      "sourceStateSha256": "15cca30604d0978a127abc2ac1936e1a54d0e534d20c8e172290dfbdf550cf5f",
+      "sourceEntryHash": "50632981ad52358a723ba70ccf5fb892e6d329af9977344d462254a1a8abffeb",
+      "firstAgent": {
+        "id": "c_538f693efdda0eb906f40d4c",
+        "chosen": [
+          "o_73f2872b02da80d33bb55764"
+        ],
+        "reason": "Kneaded dough is ordinarily baked into bread."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_3ccf6eae75db2a7e660e9018",
+      "sentence": "Toast the ____ until its soft surface turns golden and crisp.",
+      "choices": [
+        {
+          "id": "o_e0a46e7986949d1212d3d030",
+          "senseId": "bread",
+          "word": "bread"
+        },
+        {
+          "id": "o_01713ede52990c62d18c5dbc",
+          "senseId": "theory",
+          "word": "theory"
+        },
+        {
+          "id": "o_1eff210d79611cca7d8b3a6b",
+          "senseId": "section",
+          "word": "section"
+        },
+        {
+          "id": "o_11c60991fc61bf2d8f3f55ad",
+          "senseId": "application",
+          "word": "application"
+        }
+      ],
+      "entryId": "bread",
+      "senseId": "bread",
+      "context": 3,
+      "entryHash": "50632981ad52358a723ba70ccf5fb892e6d329af9977344d462254a1a8abffeb",
+      "cloze": "Toast the ____ until its soft surface turns golden and crisp.",
+      "expectedChoiceId": "o_e0a46e7986949d1212d3d030",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0005/state.json",
+      "sourceStateSha256": "15cca30604d0978a127abc2ac1936e1a54d0e534d20c8e172290dfbdf550cf5f",
+      "sourceEntryHash": "50632981ad52358a723ba70ccf5fb892e6d329af9977344d462254a1a8abffeb",
+      "firstAgent": {
+        "id": "c_3ccf6eae75db2a7e660e9018",
+        "chosen": [
+          "o_e0a46e7986949d1212d3d030",
+          "o_1eff210d79611cca7d8b3a6b"
+        ],
+        "reason": "Bread can be toasted; a section of food can also have a soft surface that becomes crisp."
+      },
+      "secondAgent": {
+        "id": "c_3ccf6eae75db2a7e660e9018",
+        "chosen": [
+          "o_e0a46e7986949d1212d3d030"
+        ],
+        "reason": "Bread is toasted; section has no independently identified food referent here."
+      }
+    },
+    {
+      "id": "c_f53a0897b42cbd6608c01978",
+      "sentence": "To cover its budget ____, the city borrowed money to pay its bills.",
+      "choices": [
+        {
+          "id": "o_f0870f6674ae796a2d915b19",
+          "senseId": "deficit",
+          "word": "deficit"
+        },
+        {
+          "id": "o_4735098c0d1d1acae8217aad",
+          "senseId": "request",
+          "word": "request"
+        },
+        {
+          "id": "o_4ccc35c6f05e6d998dc1d1f9",
+          "senseId": "function",
+          "word": "function"
+        },
+        {
+          "id": "o_70c32db1a9562fc9b9fecece",
+          "senseId": "access",
+          "word": "access"
+        }
+      ],
+      "entryId": "deficit",
+      "senseId": "deficit",
+      "context": 3,
+      "entryHash": "073c5c663d64183ff72b79698f793dde09a43757b71deb52b1158b1481168da1",
+      "cloze": "To cover its budget ____, the city borrowed money to pay its bills.",
+      "expectedChoiceId": "o_f0870f6674ae796a2d915b19",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0018/state.json",
+      "sourceStateSha256": "819ceb32caa6ab32874c78ac8200c1714006c74c5e2c936759d6e791ea6d0f3a",
+      "sourceEntryHash": "073c5c663d64183ff72b79698f793dde09a43757b71deb52b1158b1481168da1",
+      "firstAgent": {
+        "id": "c_f53a0897b42cbd6608c01978",
+        "chosen": [
+          "o_f0870f6674ae796a2d915b19",
+          "o_4735098c0d1d1acae8217aad"
+        ],
+        "reason": "Covering a budget deficit or funding a budget request can both require borrowing."
+      },
+      "secondAgent": {
+        "id": "c_f53a0897b42cbd6608c01978",
+        "chosen": [
+          "o_f0870f6674ae796a2d915b19"
+        ],
+        "reason": "Deficit fits covering a budget shortfall; request needs an unstated funding-request interpretation."
+      }
+    },
+    {
+      "id": "c_ada680fd4aa9c10fe02c2923",
+      "sentence": "The company reported a ____ because its expenses were higher than its income.",
+      "choices": [
+        {
+          "id": "o_9b793167bf69cb4bc232ef91",
+          "senseId": "function",
+          "word": "function"
+        },
+        {
+          "id": "o_4bd9dc4d052297f54ad9a874",
+          "senseId": "access",
+          "word": "access"
+        },
+        {
+          "id": "o_3c2d8f9e9f3d301c94ce0b61",
+          "senseId": "request",
+          "word": "request"
+        },
+        {
+          "id": "o_c8994d28c2e215f8688eb815",
+          "senseId": "deficit",
+          "word": "deficit"
+        }
+      ],
+      "entryId": "deficit",
+      "senseId": "deficit",
+      "context": 2,
+      "entryHash": "073c5c663d64183ff72b79698f793dde09a43757b71deb52b1158b1481168da1",
+      "cloze": "The company reported a ____ because its expenses were higher than its income.",
+      "expectedChoiceId": "o_c8994d28c2e215f8688eb815",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0018/state.json",
+      "sourceStateSha256": "819ceb32caa6ab32874c78ac8200c1714006c74c5e2c936759d6e791ea6d0f3a",
+      "sourceEntryHash": "073c5c663d64183ff72b79698f793dde09a43757b71deb52b1158b1481168da1",
+      "firstAgent": {
+        "id": "c_ada680fd4aa9c10fe02c2923",
+        "chosen": [
+          "o_3c2d8f9e9f3d301c94ce0b61",
+          "o_c8994d28c2e215f8688eb815"
+        ],
+        "reason": "Both a deficit and a reported request for funding can follow expenses exceeding income."
+      },
+      "secondAgent": {
+        "id": "c_ada680fd4aa9c10fe02c2923",
+        "chosen": [
+          "o_c8994d28c2e215f8688eb815"
+        ],
+        "reason": "Excess expenses explain a deficit. A bare request gives no ordinary account of the reported shortfall."
+      }
+    },
+    {
+      "id": "c_fc3fc7fedfe19fb26124c914",
+      "sentence": "Spending exceeded revenue, leaving the government with a large budget ____.",
+      "choices": [
+        {
+          "id": "o_417bd69fd62f626e47500ce1",
+          "senseId": "request",
+          "word": "request"
+        },
+        {
+          "id": "o_4f75dadc4fcb4cb074c68680",
+          "senseId": "function",
+          "word": "function"
+        },
+        {
+          "id": "o_a896be9309519858bd005969",
+          "senseId": "deficit",
+          "word": "deficit"
+        },
+        {
+          "id": "o_79f1c3c85e88caa78091c259",
+          "senseId": "access",
+          "word": "access"
+        }
+      ],
+      "entryId": "deficit",
+      "senseId": "deficit",
+      "context": 1,
+      "entryHash": "073c5c663d64183ff72b79698f793dde09a43757b71deb52b1158b1481168da1",
+      "cloze": "Spending exceeded revenue, leaving the government with a large budget ____.",
+      "expectedChoiceId": "o_a896be9309519858bd005969",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0018/state.json",
+      "sourceStateSha256": "819ceb32caa6ab32874c78ac8200c1714006c74c5e2c936759d6e791ea6d0f3a",
+      "sourceEntryHash": "073c5c663d64183ff72b79698f793dde09a43757b71deb52b1158b1481168da1",
+      "firstAgent": {
+        "id": "c_fc3fc7fedfe19fb26124c914",
+        "chosen": [
+          "o_417bd69fd62f626e47500ce1",
+          "o_a896be9309519858bd005969"
+        ],
+        "reason": "Excess spending can leave a deficit or prompt a large budget request."
+      },
+      "secondAgent": {
+        "id": "c_fc3fc7fedfe19fb26124c914",
+        "chosen": [
+          "o_a896be9309519858bd005969"
+        ],
+        "reason": "Excess spending leaves a budget deficit, not a request, function or access."
+      }
+    },
+    {
+      "id": "c_33baf1bfb3d1018646de9817",
+      "sentence": "We polished the ____ doorknob until its yellow metal surface shone again.",
+      "choices": [
+        {
+          "id": "o_dc4d3d08ff2db362e601d981",
+          "senseId": "rate",
+          "word": "rate"
+        },
+        {
+          "id": "o_9b406f499d93860d3d8d0c30",
+          "senseId": "brass",
+          "word": "brass"
+        },
+        {
+          "id": "o_6d30c814fdaae73287da4898",
+          "senseId": "rental",
+          "word": "rental"
+        },
+        {
+          "id": "o_3b5223894505029f428756db",
+          "senseId": "tip",
+          "word": "tip"
+        }
+      ],
+      "entryId": "brass",
+      "senseId": "brass",
+      "context": 3,
+      "entryHash": "8beeeb17429c5f5dcc06cb79462b45997b57608629d294638838bc411f0c80ac",
+      "cloze": "We polished the ____ doorknob until its yellow metal surface shone again.",
+      "expectedChoiceId": "o_9b406f499d93860d3d8d0c30",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0005/state.json",
+      "sourceStateSha256": "15cca30604d0978a127abc2ac1936e1a54d0e534d20c8e172290dfbdf550cf5f",
+      "sourceEntryHash": "8beeeb17429c5f5dcc06cb79462b45997b57608629d294638838bc411f0c80ac",
+      "firstAgent": {
+        "id": "c_33baf1bfb3d1018646de9817",
+        "chosen": [
+          "o_9b406f499d93860d3d8d0c30"
+        ],
+        "reason": "Brass fits the yellow metal fitting; the other modifiers are not ordinary here."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_663170073ccfc708f100304a",
+      "sentence": "The trumpet was made of ____, a yellow metal containing copper and zinc.",
+      "choices": [
+        {
+          "id": "o_c230c86d781d95e9c61d3e38",
+          "senseId": "tip",
+          "word": "tip"
+        },
+        {
+          "id": "o_25a3999c91bd2b50de04bcf6",
+          "senseId": "brass",
+          "word": "brass"
+        },
+        {
+          "id": "o_993d8b019546fd6ea8cb3b23",
+          "senseId": "rental",
+          "word": "rental"
+        },
+        {
+          "id": "o_e2ee31d9f35421c14093db53",
+          "senseId": "rate",
+          "word": "rate"
+        }
+      ],
+      "entryId": "brass",
+      "senseId": "brass",
+      "context": 2,
+      "entryHash": "8beeeb17429c5f5dcc06cb79462b45997b57608629d294638838bc411f0c80ac",
+      "cloze": "The trumpet was made of ____, a yellow metal containing copper and zinc.",
+      "expectedChoiceId": "o_25a3999c91bd2b50de04bcf6",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0005/state.json",
+      "sourceStateSha256": "15cca30604d0978a127abc2ac1936e1a54d0e534d20c8e172290dfbdf550cf5f",
+      "sourceEntryHash": "8beeeb17429c5f5dcc06cb79462b45997b57608629d294638838bc411f0c80ac",
+      "firstAgent": {
+        "id": "c_663170073ccfc708f100304a",
+        "chosen": [
+          "o_25a3999c91bd2b50de04bcf6"
+        ],
+        "reason": "Copper and zinc identify the yellow metal brass."
+      },
+      "secondAgent": null
+    },
+    {
+      "id": "c_291013676b32d6584da93f14",
+      "sentence": "An alloy of copper and zinc, ____ is often used for door handles.",
+      "choices": [
+        {
+          "id": "o_6ec36ff5964ef0f9c4073ca0",
+          "senseId": "tip",
+          "word": "tip"
+        },
+        {
+          "id": "o_bfd919b52247caec91150ebc",
+          "senseId": "brass",
+          "word": "brass"
+        },
+        {
+          "id": "o_bd37ab275bbbfba22ccabb9e",
+          "senseId": "rate",
+          "word": "rate"
+        },
+        {
+          "id": "o_34ec14643058f3f4ec15f034",
+          "senseId": "rental",
+          "word": "rental"
+        }
+      ],
+      "entryId": "brass",
+      "senseId": "brass",
+      "context": 1,
+      "entryHash": "8beeeb17429c5f5dcc06cb79462b45997b57608629d294638838bc411f0c80ac",
+      "cloze": "An alloy of copper and zinc, ____ is often used for door handles.",
+      "expectedChoiceId": "o_bfd919b52247caec91150ebc",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0005/state.json",
+      "sourceStateSha256": "15cca30604d0978a127abc2ac1936e1a54d0e534d20c8e172290dfbdf550cf5f",
+      "sourceEntryHash": "8beeeb17429c5f5dcc06cb79462b45997b57608629d294638838bc411f0c80ac",
+      "firstAgent": {
+        "id": "c_291013676b32d6584da93f14",
+        "chosen": [
+          "o_bfd919b52247caec91150ebc"
+        ],
+        "reason": "The copper-and-zinc alloy used for door handles is brass."
+      },
+      "secondAgent": null
+    }
+  ],
+  "repairProposal": "content/proposals/openai-full-blind-sample-repairs-20261203.json",
+  "repairAudit": "content/quality/openai-full-blind-sample-repairs-20261203.json",
+  "limitations": [
+    "Agent review is not human approval.",
+    "The seven initial flags were not all confirmed; five needed an unstated expansion or narrative.",
+    "Per-option fits formatting did not by itself eliminate semantic false negatives.",
+    "New generation adds two English constraints; all output remains draft and needs content review."
+  ]
+}

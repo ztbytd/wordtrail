@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "stage": "secondary-closeout-repair-ref-12c762ac9be5-metadata-89e40a56",
+  "chunk": "0001",
+  "manifestHash": "08ff3953d875e4b48e2ed77867b0edf6da312053ce49a9560433e78930906cbe",
+  "stateHash": "10c3e05c029e628562ea50728a7ccda918e0220100708f01acbd9054e0251cdd",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "virtually",
+      "entryHash": "74cc981a560502b602cd7b126420299c2652897f2d5571fb8835751f5ecb3451",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:05167",
+          "parentHeadword": "virtual",
+          "relatedIndex": 0,
+          "page": 139,
+          "pdfPage": 144,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:05167:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05167:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:05167:related:00",
+          "sourceHeadword": "virtually",
+          "raw": "virtually",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "virtually"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:05167",
+          "parentHeadword": "virtual",
+          "relatedIndex": 0,
+          "page": 139,
+          "pdfPage": 144,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:05167:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05167:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:05167:related:00",
+          "sourceHeadword": "virtually",
+          "raw": "virtually",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "virtually"
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "celsius",
+    "word": "Celsius",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsel.si.əs/",
+      "us": "/ˈsel.si.əs/"
+    },
+    "kind": "word",
+    "caseSensitive": true,
+    "variants": [],
+    "senses": [
+      {
+        "id": "celsius",
+        "pos": "adj.",
+        "meaning": "摄氏的",
+        "contexts": [
+          {
+            "cloze": "Pure water freezes at zero degrees ____ under standard atmospheric pressure.",
+            "translation": "在标准大气压下，纯水在零摄氏度结冰。",
+            "level": 1
+          },
+          {
+            "cloze": "A temperature of twenty degrees ____ equals sixty-eight degrees Fahrenheit, not twenty degrees Fahrenheit.",
+            "translation": "二十摄氏度等于六十八华氏度，而不是二十华氏度。",
+            "level": 2
+          },
+          {
+            "cloze": "A rise of one degree ____ equals a temperature increase of one kelvin.",
+            "translation": "升高一摄氏度相当于温度升高一开尔文。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "initial",
+          "exact",
+          "massive"
+        ],
+        "collocations": [
+          "the Celsius scale",
+          "degrees Celsius",
+          "a Celsius thermometer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sober",
+    "word": "sober",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsoʊ.bɚ/",
+      "uk": "/ˈsəʊ.bə/"
+    },
+    "forms": [
+      "soberer",
+      "soberest"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "sober",
+        "pos": "adj.",
+        "meaning": "未醉的；未受酒精影响的",
+        "contexts": [
+          {
+            "cloze": "Police confirmed the driver was ____, meaning alcohol had affected neither his coordination nor his judgment.",
+            "translation": "警方确认这名司机未醉，也就是说酒精既未影响他的协调能力，也未影响他的判断力。",
+            "level": 1
+          },
+          {
+            "cloze": "At the bar, “____” meant free from alcohol's effects, not merely able to stand.",
+            "translation": "在这家酒吧，“未醉”指的是不受酒精影响，而不只是还能站立。",
+            "level": 2
+          },
+          {
+            "cloze": "She called herself ____: she meant not intoxicated, rather than simply less drunk than her friends.",
+            "translation": "她说自己没醉，意思是没有醉酒，而不只是比朋友们醉得轻。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "likely",
+          "average",
+          "powerful"
+        ],
+        "collocations": [
+          "stay sober",
+          "completely sober",
+          "a sober driver"
+        ]
+      }
+    ]
+  }
+]

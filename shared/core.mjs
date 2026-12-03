@@ -154,7 +154,10 @@ export function placementWords(book,seed){
 export function placementUnit(book,first,pass){
  const last=book.units.length-1;if(!pass)return 0;
  const missed=first.filter(a=>a.skipped||!a.correct||a.hinted).map(a=>book.units.findIndex(u=>u.words.includes(a.qid.split('|')[0]))).filter(i=>i>=0);
- return Math.min(last,Math.max(1,missed.length?Math.min(...missed):last));
+ // A historic perfect placement only demonstrated the units it sampled. Later
+ // appended courses must not turn it into a pass for the new end of the book.
+ const sampled=first.map(a=>book.units.findIndex(u=>u.words.includes(a.qid.split('|')[0]))).filter(i=>i>=0);
+ return Math.min(last,Math.max(1,missed.length?Math.min(...missed):Math.max(0,...sampled)));
 }
 export function makeQueue(c,{kind='lesson',bookId,lessonId,unitIndex=0,wordIds,dueSkills=[],seed='run',variant=0}){
  const b=c.books.find(b=>b.id===bookId);if(!b)throw new Error('未知词书');

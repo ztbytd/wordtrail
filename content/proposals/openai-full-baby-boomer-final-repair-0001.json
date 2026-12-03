@@ -1,0 +1,47 @@
+[
+  {
+    "id": "baby_boomer",
+    "word": "baby boomer",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈbeɪbi ˌbuːmə/",
+      "us": "/ˈbeɪbi ˌbuːmər/"
+    },
+    "kind": "phrase",
+    "senses": [
+      {
+        "id": "baby_boomer",
+        "pos": "n.",
+        "meaning": "婴儿潮时期出生的人",
+        "contexts": [
+          {
+            "cloze": "A ____ is someone born during the birth surge following the Second World War.",
+            "translation": "婴儿潮时期出生的人是指在第二次世界大战后的出生高峰期出生的人。",
+            "level": 1
+          },
+          {
+            "cloze": "The interviewee is a ____, born during the postwar birth surge rather than before it.",
+            "translation": "受访者是婴儿潮时期出生的人，出生于战后的出生高峰期，而非此前。",
+            "level": 2
+          },
+          {
+            "cloze": "As a ____, this respondent belongs to the postwar generation defined by unusually high birth rates.",
+            "translation": "作为婴儿潮时期出生的人，这位受访者属于战后以出生率异常高为特征的一代。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "anniversary",
+          "castle",
+          "satellite"
+        ],
+        "collocations": [
+          "a baby boomer",
+          "baby boomer generation",
+          "baby boomer population"
+        ]
+      }
+    ]
+  }
+]

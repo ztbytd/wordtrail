@@ -5,7 +5,8 @@ import {gzipSync} from 'node:zlib';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {catalog} from './validate-content.mjs';
 import {shardCatalog} from './catalog-shards.mjs';
-import {bookShards,currentBook} from '../shared/catalog.mjs';
+import {bookShards,currentBook,lazyBook,wordShards,unitWords} from '../shared/catalog.mjs';
+import {lessonsFor} from '../shared/core.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));process.chdir(root);
 const esbuild=await import(process.env.WORDTRAIL_ESBUILD?pathToFileURL(process.env.WORDTRAIL_ESBUILD).href:'esbuild');
 const c=catalog();fs.mkdirSync('build',{recursive:true});fs.mkdirSync('dist/server',{recursive:true});fs.mkdirSync('dist/.openai',{recursive:true});
@@ -34,8 +35,9 @@ fs.writeFileSync('build/assets.json',JSON.stringify(assets));
 await esbuild.build({entryPoints:['server/worker.mjs'],outfile:'dist/server/index.js',bundle:true,format:'esm',platform:'browser',target:'es2022',minify:true,legalComments:'inline'});
 fs.copyFileSync('.openai/hosting.json','dist/.openai/hosting.json');
 const {writeNativeAssets}=await import('./build-native.mjs');writeNativeAssets();
-// First screen for a new learner: the shell plus the default book's shards.
-const firstScreen=['/','/app.js','/style.css','/vendor.js','/vendor.css',...bookShards(index,currentBook(index,[])).map(id=>'/'+index.shards[id].path)];
+// Match the initial unit loading used by the client for large books.
+const initialBook=currentBook(index,[]),initialShards=lazyBook(index,initialBook)?wordShards(index,unitWords(index,initialBook,0)):bookShards(index,initialBook);
+const firstScreen=['/','/app.js','/style.css','/vendor.js','/vendor.css',...initialShards.map(id=>'/'+index.shards[id].path)];
 const size=list=>list.reduce((n,url)=>n+Buffer.byteLength(assets[url].body),0),gzip=list=>list.reduce((n,url)=>n+gzipSync(assets[url].body).length,0);
-console.log(JSON.stringify({build:'passed',books:c.books.length,uniqueSenses:Object.keys(c.words).length,lessons:c.books.reduce((n,b)=>n+b.units.length*6,0),workerBytes:fs.statSync('dist/server/index.js').size,
+console.log(JSON.stringify({build:'passed',books:c.books.length,uniqueSenses:Object.keys(c.words).length,lessons:c.books.reduce((n,b)=>n+lessonsFor(b).length,0),workerBytes:fs.statSync('dist/server/index.js').size,
  shards:Object.fromEntries(Object.entries(index.shards).map(([id,shard])=>[id,shard.bytes])),indexBytes:Buffer.byteLength(indexBody),firstScreenBytes:size(firstScreen),firstScreenGzipBytes:gzip(firstScreen)}));

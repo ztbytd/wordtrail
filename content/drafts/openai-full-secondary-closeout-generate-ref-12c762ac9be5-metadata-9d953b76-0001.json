@@ -1,0 +1,47 @@
+[
+  {
+    "id": "incidentally",
+    "word": "incidentally",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌɪn.sɪˈden.təl.i/",
+      "us": "/ˌɪn.səˈden.t̬əl.i/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "incidentally",
+        "pos": "adv.",
+        "meaning": "伴随地",
+        "contexts": [
+          {
+            "cloze": "The fan circulates air; cooling its own casing happens purely ____, as a secondary effect.",
+            "translation": "风扇使空气流通；它自身外壳的冷却纯属伴随产生的次要效果。",
+            "level": 1
+          },
+          {
+            "cloze": "These exercises teach spelling; improved handwriting develops purely ____, alongside the main learning process.",
+            "translation": "这些练习教授拼写；书写的改善只是伴随主要学习过程出现的效果。",
+            "level": 2
+          },
+          {
+            "cloze": "The machine pumps water; its continuous hum arises purely ____, accompanying rather than serving its main function.",
+            "translation": "这台机器抽水；持续的嗡嗡声只是伴随产生的，并不服务于它的主要功能。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rarely",
+          "shortly",
+          "precisely"
+        ],
+        "collocations": [
+          "purely incidentally",
+          "arise incidentally",
+          "occur incidentally"
+        ]
+      }
+    ]
+  }
+]

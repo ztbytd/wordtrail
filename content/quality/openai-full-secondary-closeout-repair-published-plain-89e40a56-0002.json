@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "stage": "secondary-closeout-repair-published-plain-89e40a56",
+  "chunk": "0002",
+  "manifestHash": "dc8b2d4cafcfdd5b8c91b63fff6f0405f07e4baaf5125e3992ae7749e8c5b147",
+  "stateHash": "5dc2db8488f57ffb8e9b4a50be98bf3bd691bc8b5eb281467762f88986687b82",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "recruit",
+      "entryHash": "8b9060697f6b63ad2c640d3a9bb02be64a25575ef75f39dc05a81956f769c183",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:03917",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:03917",
+          "raw": "recruit",
+          "headword": "recruit",
+          "page": 109,
+          "pdfPage": 114,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:03917",
+            "raw": "recruit",
+            "headword": "recruit",
+            "page": 109,
+            "pdfPage": 114,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:03917",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:03917",
+          "raw": "recruit",
+          "headword": "recruit",
+          "page": 109,
+          "pdfPage": 114,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:03917",
+            "raw": "recruit",
+            "headword": "recruit",
+            "page": 109,
+            "pdfPage": 114,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "entryId": "medical",
+  "contentHash": "3eac5a9b312cd232bc7c9bd5d896d1ea3f4f942c9e0bd0e430df6ebd13d5c5bc",
+  "reviewer": "内容审核",
+  "reviewedAt": "2026-12-03T14:20:08.506Z",
+  "notes": "当前内容审核通过；依据本包语义复核、明确问题裁决、英文候选检查与完整发布快照。",
+  "kind": "content-review",
+  "humanReviewed": false,
+  "label": "内容审核",
+  "decision": "approved",
+  "result": "通过",
+  "authorization": {
+    "file": "content/review-evidence/content-release-20261203-authorization.json",
+    "sha256": "2a1680b8c5427e569d7f9e8515a9831eac30ec9f6bc1a412291ee2ace750afd8"
+  },
+  "evidence": {
+    "file": "content/review-evidence/content-release-20261203-evidence.json",
+    "sha256": "c255a79c00d1f3aabe3384f0085c524cd518021d8cf58b962a316a7216cf4d03"
+  },
+  "checksSnapshotHash": "49e435daeb97523d7f01bd36a36f13b8c616f00b4c61341e722ff5fa9615dbbd",
+  "evidenceEntryHash": "89ec0b02865ea6eed6333b4d3026d47649e9071528d9d5604b09002700bb867a"
+}

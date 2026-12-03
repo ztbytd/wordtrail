@@ -1,0 +1,22 @@
+{
+  "entryId": "conceive",
+  "contentHash": "71bafe8b3e82873bdf5277be8e23b6589065b54d18a5405333bd7a8cede75e4a",
+  "reviewer": "内容审核",
+  "reviewedAt": "2026-12-03T14:20:08.506Z",
+  "notes": "当前内容审核通过；依据本包语义复核、明确问题裁决、英文候选检查与完整发布快照。",
+  "kind": "content-review",
+  "humanReviewed": false,
+  "label": "内容审核",
+  "decision": "approved",
+  "result": "通过",
+  "authorization": {
+    "file": "content/review-evidence/content-release-20261203-authorization.json",
+    "sha256": "2a1680b8c5427e569d7f9e8515a9831eac30ec9f6bc1a412291ee2ace750afd8"
+  },
+  "evidence": {
+    "file": "content/review-evidence/content-release-20261203-evidence.json",
+    "sha256": "c255a79c00d1f3aabe3384f0085c524cd518021d8cf58b962a316a7216cf4d03"
+  },
+  "checksSnapshotHash": "49e435daeb97523d7f01bd36a36f13b8c616f00b4c61341e722ff5fa9615dbbd",
+  "evidenceEntryHash": "22c1ce5f106cf4e922bf83372960ff0438587367e678b1e32746db5e4b4c613c"
+}

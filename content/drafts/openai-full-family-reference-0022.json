@@ -1,0 +1,227 @@
+[
+  {
+    "id": "usually",
+    "word": "usually",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈjuːʒuəli/",
+      "us": "/ˈjuːʒuəli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "usually",
+        "pos": "adv.",
+        "meaning": "通常",
+        "contexts": [
+          {
+            "cloze": "Asked how often I cook, I answer '____': most evenings, though occasionally I eat out.",
+            "translation": "被问到多久做一次饭时，我回答“通常”：大多数晚上都做，不过偶尔也出去吃。",
+            "level": 1
+          },
+          {
+            "cloze": "The survey's '____' option means most weeks, allowing occasional gaps rather than expressing uncertainty.",
+            "translation": "问卷中的“通常”选项表示大多数星期如此，允许偶尔有例外，并不是表示不确定。",
+            "level": 2
+          },
+          {
+            "cloze": "Choose '____' for a regular habit with exceptions, not for something merely possible or previously experienced.",
+            "translation": "描述有例外的日常习惯时，应选择“通常”，而不是用它表示某事仅仅有可能发生或曾经发生过。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "probably",
+          "hence",
+          "ever"
+        ],
+        "collocations": [
+          "usually go to work",
+          "usually get up early",
+          "usually at home"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "utterly",
+    "word": "utterly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈʌt.ə.li/",
+      "us": "/ˈʌt̬.ɚ.li/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "utterly",
+        "pos": "adv.",
+        "meaning": "完全地",
+        "contexts": [
+          {
+            "cloze": "The container is ____ empty: measurements confirm zero contents, with no uncertainty remaining.",
+            "translation": "这个容器完全是空的：测量证实里面没有任何东西，已不存在任何不确定性。",
+            "level": 1
+          },
+          {
+            "cloze": "The claim is ____ false: every detail is disproven, with no uncertainty remaining.",
+            "translation": "这个说法完全不实：每个细节都已被证伪，已不存在任何不确定性。",
+            "level": 2
+          },
+          {
+            "cloze": "These requirements are ____ incompatible: no solution exists, as a conclusive mathematical proof establishes.",
+            "translation": "这些要求完全不相容：不存在任何解，这一点已有确凿的数学证明。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "almost",
+          "not",
+          "probably"
+        ],
+        "collocations": [
+          "utterly empty",
+          "utterly false",
+          "utterly incompatible"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "virtually",
+    "word": "virtually",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈvɜː.tʃu.ə.li/",
+      "us": "/ˈvɝː.tʃu.ə.li/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "virtually",
+        "pos": "adv.",
+        "meaning": "事实上",
+        "contexts": [
+          {
+            "cloze": "Permanently doing all managerial work without the title means being ____ the manager in practice.",
+            "translation": "长期承担经理的全部工作却没有经理头衔，就意味着事实上担任着经理的角色。",
+            "level": 1
+          },
+          {
+            "cloze": "Having only ceremonial duties and permanently lacking all decision-making power means being ____ a figurehead.",
+            "translation": "只有礼仪性职责而始终没有任何决策权，就意味着事实上只是个有名无实的首脑。",
+            "level": 2
+          },
+          {
+            "cloze": "By definition, a 'free' service requiring compulsory payment is ____ a paid service, whatever its label.",
+            "translation": "从定义上说，一项强制要求付款的“免费”服务，无论冠以什么名目，事实上都是收费服务。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hitherto",
+          "lately",
+          "soon"
+        ],
+        "collocations": [
+          "virtually the manager",
+          "virtually a figurehead",
+          "virtually a paid service"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whatever",
+    "word": "whatever",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/wɒtˈevə/",
+      "us": "/wʌtˈevɚ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "whatever",
+        "pos": "pron.",
+        "meaning": "无论什么",
+        "contexts": [
+          {
+            "cloze": "____ you choose, the price stays ten dollars; every option costs the same.",
+            "translation": "无论你选什么，价格都是十美元；所有选项的价格都一样。",
+            "level": 1
+          },
+          {
+            "cloze": "____ happens, this automatic recorder keeps running; even a power failure cannot stop it.",
+            "translation": "无论发生什么，这台自动记录仪都会持续运行；即使停电也不会停止。",
+            "level": 2
+          },
+          {
+            "cloze": "____ she says, my answer remains no; no argument can change my decision.",
+            "translation": "无论她说什么，我的回答仍然是不；任何理由都无法改变我的决定。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "something",
+          "them",
+          "itself"
+        ],
+        "collocations": [
+          "whatever you choose",
+          "whatever happens",
+          "whatever she says"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whenever",
+    "word": "whenever",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/wenˈevə/",
+      "us": "/wenˈevɚ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "whenever",
+        "pos": "conj.",
+        "meaning": "每当",
+        "contexts": [
+          {
+            "cloze": "Night after night, ____ the clock struck twelve, its bell rang twelve times.",
+            "translation": "一夜又一夜，每当时钟指向十二点，钟就敲响十二下。",
+            "level": 1
+          },
+          {
+            "cloze": "In all fifty tests, ____ the sensor detected motion, the lamp switched on automatically.",
+            "translation": "在全部五十次测试中，每当传感器检测到移动，灯就自动亮起。",
+            "level": 2
+          },
+          {
+            "cloze": "Throughout last winter, ____ she visited us, she brought fresh flowers, without exception.",
+            "translation": "去年整个冬天，每当她来看望我们，她都会带来鲜花，无一例外。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "lest",
+          "nor",
+          "but"
+        ],
+        "collocations": [
+          "whenever the clock strikes twelve",
+          "whenever the sensor detects motion",
+          "whenever she visits"
+        ]
+      }
+    ]
+  }
+]

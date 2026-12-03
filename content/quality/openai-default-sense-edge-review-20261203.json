@@ -1,0 +1,937 @@
+{
+  "schema": 1,
+  "kind": "agent-default-sense-edge-review",
+  "date": "2026-12-03",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "canonicalReplacementApproved": false,
+  "paidApiCalls": 0,
+  "reviewer": {
+    "kind": "agent-editorial-judgment"
+  },
+  "scope": {
+    "onlyTheseIds": [
+      "meet",
+      "sharp",
+      "integral",
+      "special",
+      "spare",
+      "stern",
+      "faint",
+      "daily"
+    ],
+    "requested": 8,
+    "inPrimaryManifest": 8,
+    "recommendRepair": 7,
+    "retainCurrent": 1,
+    "notApplicable": 0,
+    "notAnAllSensesAudit": true
+  },
+  "decisionStandard": "按CET通用英语单个默认首义的代表性、领域广度与表达生产性判断，不把名词语法能成立视为默认顺序足够，也不把词典n-first视为语料频率证据。两个普通义都保留；推荐一义不删除其他义。",
+  "sources": {
+    "manifest": {
+      "path": ".local/vocabulary-openai/full-20261203/primary-manifest.json",
+      "sha256": "5b95103847477a4abccac54e9a7327acc46db66d7d8ae49545e13904c26ab60d",
+      "count": 4370
+    },
+    "dictionary": {
+      "path": "content/reference/ecdict.json",
+      "fileSha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a",
+      "sourceId": "ecdict",
+      "originalSourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+      "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+    },
+    "webSourcesUsed": [],
+    "corpusFrequencyStudy": false
+  },
+  "rows": [
+    {
+      "id": "meet",
+      "word": "meet",
+      "inPrimaryManifest": true,
+      "currentPos": "n.",
+      "currentMeaning": "会",
+      "decision": "recommend-default-sense-repair",
+      "recommended": {
+        "pos": "v.",
+        "meaning": "遇见"
+      },
+      "reason": "运动会是成立的体育事件名词，不是泛指所有会或集会。遇见、相遇可用于日常交往、安排与叙事，作为CET通用默认首义更具代表性。",
+      "nounBoundary": "真实但体育领域较窄，当前中文会又过泛。",
+      "confidence": "high",
+      "otherCommonSensesRetained": [
+        "v. 满足",
+        "n. 运动会"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:03009",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:03009",
+          "raw": "meet",
+          "headword": "meet",
+          "page": 87,
+          "pdfPage": 92,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:03009",
+            "raw": "meet",
+            "headword": "meet",
+            "page": 87,
+            "pdfPage": 92,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:03009",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:03009",
+          "raw": "meet",
+          "headword": "meet",
+          "page": 87,
+          "pdfPage": 92,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:03009",
+            "raw": "meet",
+            "headword": "meet",
+            "page": 87,
+            "pdfPage": 92,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:01637",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:01637",
+          "raw": "meet",
+          "headword": "meet",
+          "page": 42,
+          "pdfPage": 44,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:01637",
+            "raw": "meet",
+            "headword": "meet",
+            "page": 42,
+            "pdfPage": 44,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "referenceEvidence": {
+        "source": {
+          "id": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+        },
+        "referenceId": "meet",
+        "referenceMeanings": [
+          "n. 会, 集会",
+          "a. 适宜的, 合适的",
+          "vt. 遇见, 引见, 认识, 满足, 对付",
+          "vi. 相遇, 接触"
+        ],
+        "referenceDefinition": "n. a meeting at which a number of athletic contests are held\\nv. come together\\nv. get together socially or for a specific purpose\\nv. fill or meet a want or need",
+        "selectedSupportLines": [
+          "vt. 遇见, 引见, 认识, 满足, 对付",
+          "vi. 相遇, 接触"
+        ],
+        "chineseGlossEditorialRendering": false,
+        "evidenceLimit": null
+      },
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "inRepairTargets": true
+    },
+    {
+      "id": "sharp",
+      "word": "sharp",
+      "inPrimaryManifest": true,
+      "currentPos": "n.",
+      "currentMeaning": "半升音调",
+      "decision": "recommend-default-sense-repair",
+      "recommended": {
+        "pos": "adj.",
+        "meaning": "锋利的"
+      },
+      "reason": "升号、升半音是音乐术语，教学默认义不应由它抢占。锋利的可直接描述刀刃、工具等一般对象，并为敏锐、急剧等常见扩展义提供基础。",
+      "nounBoundary": "真实规范音乐义，但学科限定明确；不是普通通用首义的最佳选择。",
+      "confidence": "high",
+      "otherCommonSensesRetained": [
+        "adj. 敏锐的",
+        "adj. 急剧的",
+        "n. 升号"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:04258",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04258",
+          "raw": "sharp",
+          "headword": "sharp",
+          "page": 117,
+          "pdfPage": 122,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04258",
+            "raw": "sharp",
+            "headword": "sharp",
+            "page": 117,
+            "pdfPage": 122,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:04258",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04258",
+          "raw": "sharp",
+          "headword": "sharp",
+          "page": 117,
+          "pdfPage": 122,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04258",
+            "raw": "sharp",
+            "headword": "sharp",
+            "page": 117,
+            "pdfPage": 122,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02358",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02358",
+          "raw": "sharp",
+          "headword": "sharp",
+          "page": 51,
+          "pdfPage": 53,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02358",
+            "raw": "sharp",
+            "headword": "sharp",
+            "page": 51,
+            "pdfPage": 53,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "referenceEvidence": {
+        "source": {
+          "id": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+        },
+        "referenceId": "sharp",
+        "referenceMeanings": [
+          "n. 半升音调, 利刃, 骗子",
+          "a. 锋利的, 明显的, 敏锐的, 急剧的, 尖刻的, 严厉的, 刺耳的, 精明的",
+          "adv. 锐利地, 急速地"
+        ],
+        "referenceDefinition": "n. a musical notation indicating one half step higher than the note named\\nn. a long thin sewing needle with a sharp point\\ns. harsh\\na. keenly and painfully felt; as if caused by a sharp edge or point",
+        "selectedSupportLines": [
+          "a. 锋利的, 明显的, 敏锐的, 急剧的, 尖刻的, 严厉的, 刺耳的, 精明的",
+          "n. 半升音调, 利刃, 骗子"
+        ],
+        "chineseGlossEditorialRendering": false,
+        "evidenceLimit": null
+      },
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "inRepairTargets": true
+    },
+    {
+      "id": "integral",
+      "word": "integral",
+      "inPrimaryManifest": true,
+      "currentPos": "n.",
+      "currentMeaning": "整体",
+      "decision": "recommend-default-sense-repair",
+      "recommended": {
+        "pos": "adj.",
+        "meaning": "不可或缺的"
+      },
+      "reason": "积分是明确数学术语；当前整体作为裸名词也不能代表通用integral。一般英语中表示构成整体所必需的形容词，适合CET通用阅读默认首义。",
+      "nounBoundary": "数学积分真实且重要，但不应自动成为通用英语的单义默认；原选整体还需区别名词whole。",
+      "confidence": "high-for-adjective-priority; editorial-Chinese-rendering-needs-independent-review",
+      "otherCommonSensesRetained": [
+        "adj. 整体的",
+        "n. 积分"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:02587",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:02587",
+          "raw": "★integral",
+          "headword": "integral",
+          "page": 77,
+          "pdfPage": 82,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:02587",
+            "raw": "★integral",
+            "headword": "integral",
+            "page": 77,
+            "pdfPage": 82,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:02587",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:02587",
+          "raw": "★integral",
+          "headword": "integral",
+          "page": 77,
+          "pdfPage": 82,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:02587",
+            "raw": "★integral",
+            "headword": "integral",
+            "page": 77,
+            "pdfPage": 82,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "referenceEvidence": {
+        "source": {
+          "id": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+        },
+        "referenceId": "integral",
+        "referenceMeanings": [
+          "n. 整体, 积分, 整数",
+          "a. 固有的, 整体的, 整数的, 积分的",
+          "[计] 积分"
+        ],
+        "referenceDefinition": "n. the result of a mathematical integration; F(x) is the integral of f(x) if dF/dx = f(x)\\ns. constituting the undiminished entirety; lacking nothing essential especially not damaged\\na. of or denoted by an integer",
+        "selectedSupportLines": [
+          "a. 固有的, 整体的, 整数的, 积分的"
+        ],
+        "chineseGlossEditorialRendering": true,
+        "evidenceLimit": "不可或缺的为agent现代中文译义，不是固定中文gloss逐字摘录。固定reference提供形容词固有的、整体的及完整整体英文释义，但未完整列出integral part的常见解释；整合前须独立复核译义，不将本建议冒充词典原文。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "inRepairTargets": true
+    },
+    {
+      "id": "special",
+      "word": "special",
+      "inPrimaryManifest": true,
+      "currentPos": "n.",
+      "currentMeaning": "专辑",
+      "decision": "recommend-default-sense-repair",
+      "recommended": {
+        "pos": "adj.",
+        "meaning": "特别的"
+      },
+      "reason": "特别节目、餐厅特餐、优惠品等名词用法都普通，但各需特定场景；形容词特别的可跨人物、场合、安排与用途，通用代表性更强。当前专辑还易误教为一般音乐album。",
+      "nounBoundary": "名词并非罕见或无效；这里是一般教学首义优先级判断，不是删除名词义。",
+      "confidence": "high",
+      "otherCommonSensesRetained": [
+        "n. 特别节目",
+        "n. 特餐"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:04464",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04464",
+          "raw": "special",
+          "headword": "special",
+          "page": 122,
+          "pdfPage": 127,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04464",
+            "raw": "special",
+            "headword": "special",
+            "page": 122,
+            "pdfPage": 127,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:04464",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04464",
+          "raw": "special",
+          "headword": "special",
+          "page": 122,
+          "pdfPage": 127,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04464",
+            "raw": "special",
+            "headword": "special",
+            "page": 122,
+            "pdfPage": 127,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02478",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02478",
+          "raw": "special",
+          "headword": "special",
+          "page": 53,
+          "pdfPage": 55,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02478",
+            "raw": "special",
+            "headword": "special",
+            "page": 53,
+            "pdfPage": 55,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "referenceEvidence": {
+        "source": {
+          "id": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+        },
+        "referenceId": "special",
+        "referenceMeanings": [
+          "n. 专辑, 专车, 号外, 特别的东西, 负有特别任务的人员",
+          "a. 特别的, 专门的, 特殊的, 额外的, 附加的, 特别亲密的"
+        ],
+        "referenceDefinition": "n. a special offering (usually temporary and at a reduced price) that is featured in advertising\\nn. a dish or meal given prominence in e.g. a restaurant\\nn. a television production that features a particular person or work or topic\\ns. for a special service or occasion",
+        "selectedSupportLines": [
+          "a. 特别的, 专门的, 特殊的, 额外的, 附加的, 特别亲密的"
+        ],
+        "chineseGlossEditorialRendering": false,
+        "evidenceLimit": null
+      },
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "inRepairTargets": true
+    },
+    {
+      "id": "spare",
+      "word": "spare",
+      "inPrimaryManifest": true,
+      "currentPos": "n.",
+      "currentMeaning": "剩余",
+      "decision": "recommend-default-sense-repair",
+      "recommended": {
+        "pos": "adj.",
+        "meaning": "备用的"
+      },
+      "reason": "备用品、备件是真实普通名词，但通常依赖已知物品类别或车辆设备场景。spare key、spare tyre等形容词搭配更有生产性，也能清楚建立备用概念；当前剩余作为名词过泛。",
+      "nounBoundary": "a spare并不错误或罕见；若未来专教备件名词可保留。但单个CET通用默认义建议优先形容词。",
+      "confidence": "high-for-current-gloss-repair; medium-high-for-adjective-over-noun-priority",
+      "otherCommonSensesRetained": [
+        "n. 备用品",
+        "adj. 空闲的",
+        "v. 饶恕"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:04459",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04459",
+          "raw": "spare",
+          "headword": "spare",
+          "page": 122,
+          "pdfPage": 127,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04459",
+            "raw": "spare",
+            "headword": "spare",
+            "page": 122,
+            "pdfPage": 127,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:04459",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04459",
+          "raw": "spare",
+          "headword": "spare",
+          "page": 122,
+          "pdfPage": 127,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04459",
+            "raw": "spare",
+            "headword": "spare",
+            "page": 122,
+            "pdfPage": 127,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02476",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02476",
+          "raw": "spare",
+          "headword": "spare",
+          "page": 53,
+          "pdfPage": 55,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02476",
+            "raw": "spare",
+            "headword": "spare",
+            "page": 53,
+            "pdfPage": 55,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "referenceEvidence": {
+        "source": {
+          "id": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+        },
+        "referenceId": "spare",
+        "referenceMeanings": [
+          "n. 剩余, 备用品, 备件, 备用零件, 备用轮胎",
+          "a. 多余的, 备用的, 空闲的, 节约的, 瘦的",
+          "vi. 节约, 省掉, 宽恕",
+          "vt. 节约, 省用, 剩下, 饶恕, 赦免"
+        ],
+        "referenceDefinition": "n. a score in tenpins; knocking down all ten after rolling two balls\\nv. refrain from harming\\nv. save or relieve from an experience or action\\nv. give up what is not strictly needed",
+        "selectedSupportLines": [
+          "a. 多余的, 备用的, 空闲的, 节约的, 瘦的",
+          "n. 剩余, 备用品, 备件, 备用零件, 备用轮胎"
+        ],
+        "chineseGlossEditorialRendering": false,
+        "evidenceLimit": null
+      },
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "inRepairTargets": true
+    },
+    {
+      "id": "stern",
+      "word": "stern",
+      "inPrimaryManifest": true,
+      "currentPos": "n.",
+      "currentMeaning": "尾部",
+      "decision": "recommend-default-sense-repair",
+      "recommended": {
+        "pos": "adj.",
+        "meaning": "严厉的"
+      },
+      "reason": "船尾是规范航海名词，但尾部不能不加限定地指任何物体尾端。严厉的可用于表情、告诫、要求和人物态度，作为CET通用英语首义更具代表性。",
+      "nounBoundary": "真实但航海领域限定；保留为后续名词义，不作当前通用默认。",
+      "confidence": "high",
+      "otherCommonSensesRetained": [
+        "n. 船尾"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:04564",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04564",
+          "raw": "★stern",
+          "headword": "stern",
+          "page": 124,
+          "pdfPage": 129,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04564",
+            "raw": "★stern",
+            "headword": "stern",
+            "page": 124,
+            "pdfPage": 129,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:04564",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04564",
+          "raw": "★stern",
+          "headword": "stern",
+          "page": 124,
+          "pdfPage": 129,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04564",
+            "raw": "★stern",
+            "headword": "stern",
+            "page": 124,
+            "pdfPage": 129,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "referenceEvidence": {
+        "source": {
+          "id": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+        },
+        "referenceId": "stern",
+        "referenceMeanings": [
+          "n. 尾部, 船尾, 臀",
+          "a. 严厉的, 严格的, 坚定的, 坚决的"
+        ],
+        "referenceDefinition": "n. the rear part of a ship\\nn. United States concert violinist (born in Russia in 1920)\\ns. severe and unremitting in making demands",
+        "selectedSupportLines": [
+          "a. 严厉的, 严格的, 坚定的, 坚决的",
+          "n. 尾部, 船尾, 臀"
+        ],
+        "chineseGlossEditorialRendering": false,
+        "evidenceLimit": null
+      },
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "inRepairTargets": true
+    },
+    {
+      "id": "faint",
+      "word": "faint",
+      "inPrimaryManifest": true,
+      "currentPos": "n.",
+      "currentMeaning": "昏厥",
+      "decision": "recommend-default-sense-repair",
+      "recommended": {
+        "pos": "adj.",
+        "meaning": "微弱的"
+      },
+      "reason": "昏厥名词在in a faint、a dead faint等表达中成立，但搭配较集中。微弱的可用于声音、光线、痕迹和气味，通用阅读覆盖更广。动词昏倒也常用；这里推荐形容词而不否定该动词。",
+      "nounBoundary": "不以名词语法不成立为由修改；默认顺序以通用语境代表性和搭配范围判断。",
+      "confidence": "medium-high-for-adjective-over-verb-priority; high-for-not-noun-first",
+      "otherCommonSensesRetained": [
+        "v. 昏倒",
+        "n. 昏厥"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:01877",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:01877",
+          "raw": "faint",
+          "headword": "faint",
+          "page": 60,
+          "pdfPage": 65,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:01877",
+            "raw": "faint",
+            "headword": "faint",
+            "page": 60,
+            "pdfPage": 65,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:01877",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:01877",
+          "raw": "faint",
+          "headword": "faint",
+          "page": 60,
+          "pdfPage": 65,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:01877",
+            "raw": "faint",
+            "headword": "faint",
+            "page": 60,
+            "pdfPage": 65,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "referenceEvidence": {
+        "source": {
+          "id": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+        },
+        "referenceId": "faint",
+        "referenceMeanings": [
+          "n. 昏厥, 昏倒",
+          "a. 模糊的, 微弱的, 无力的",
+          "vi. 昏倒, 变得微弱"
+        ],
+        "referenceDefinition": "n. a spontaneous loss of consciousness caused by insufficient blood to the brain\\nv. pass out from weakness, physical or emotional distress due to a loss of blood supply to the brain\\ns. deficient in magnitude; barely perceptible; lacking clarity or brightness or loudness etc\\ns. lacking strength or vigor",
+        "selectedSupportLines": [
+          "a. 模糊的, 微弱的, 无力的",
+          "vi. 昏倒, 变得微弱"
+        ],
+        "chineseGlossEditorialRendering": false,
+        "evidenceLimit": null
+      },
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "inRepairTargets": true
+    },
+    {
+      "id": "daily",
+      "word": "daily",
+      "inPrimaryManifest": true,
+      "currentPos": "adj.",
+      "currentMeaning": "每日的",
+      "decision": "retain-current-default-no-repair",
+      "recommended": {
+        "pos": "adj.",
+        "meaning": "每日的"
+      },
+      "reason": "固定主manifest实际已选adj.每日的，并非n.日报。每日的形容词和每日地副词均为普通高实用用法；当前形容词默认义具有代表性，无需修订。若选日报作单一通用默认则应重排，但这不是当前输入事实。",
+      "nounBoundary": "日报是正确媒体类别名词；可作为后续义项，不能据假定n-first给当前已正确的形容词再付费repair。",
+      "confidence": "high",
+      "otherCommonSensesRetained": [
+        "adv. 每日地",
+        "n. 日报"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:01283",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:01283",
+          "raw": "daily",
+          "headword": "daily",
+          "page": 46,
+          "pdfPage": 51,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:01283",
+            "raw": "daily",
+            "headword": "daily",
+            "page": 46,
+            "pdfPage": 51,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:01283",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:01283",
+          "raw": "daily",
+          "headword": "daily",
+          "page": 46,
+          "pdfPage": 51,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:01283",
+            "raw": "daily",
+            "headword": "daily",
+            "page": 46,
+            "pdfPage": 51,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:00697",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:00697",
+          "raw": "daily",
+          "headword": "daily",
+          "page": 30,
+          "pdfPage": 32,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:00697",
+            "raw": "daily",
+            "headword": "daily",
+            "page": 30,
+            "pdfPage": 32,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "referenceEvidence": {
+        "source": {
+          "id": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+        },
+        "referenceId": "daily",
+        "referenceMeanings": [
+          "a. 每日的, 日常的",
+          "adv. 每日地, 日常地",
+          "n. 日报"
+        ],
+        "referenceDefinition": "n. a newspaper that is published every day\\ns. of or belonging to or occurring every day\\nr. every day; without missing a day",
+        "selectedSupportLines": [
+          "a. 每日的, 日常的",
+          "adv. 每日地, 日常地",
+          "n. 日报"
+        ]
+      },
+      "metadataNote": "reference.forms中的dailies是名词复数，不能直接当作当前形容词义的变形。本轮未读取或修改已生成draft，不据此断言当前draft有该问题。",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "inRepairTargets": false
+    }
+  ],
+  "limits": [
+    "此为agent旁路教学顺序建议，不是human-reviewed或publication approval。",
+    "不读写冻结74项修订源，不改canonical、manifest、scope、原始state或草稿。",
+    "所有sourceRefs照抄真实主manifest；编号pending和来源绑定完全保持，未以本次常用义替代或解除。",
+    "integral的不可或缺的为agent现代译义建议，固定reference原文与支持边界逐字保留，整合前需独立复核。",
+    "需按新词性检查forms；sharps、integrals、specials、sterns等名词复数不能自动成为本形容词义的变形。faint的fainter/faintest与fainted/fainting/faints应分词性处理。",
+    "无existingEntry；由root在主生成结束后附真实原稿并独立整合repair输入。"
+  ],
+  "artifacts": {
+    "repairTargets": ".local/vocabulary-openai/common-sense-edge-targets.json",
+    "repairTargetsSha256": "951826623a0c013553ecdd172b134b9acc7e2bcf466a436203039c3b6efc2bb2"
+  }
+}

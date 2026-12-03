@@ -1,6 +1,9 @@
 {
   "schema": 1,
   "createdAt": "2026-12-03",
+  "kind": "pre-full-run-queue-snapshot",
+  "supersededBy": "content/quality/full-main-generation-20261203.json",
+  "note": "Counts describe the queue before the subsequent full-run attempt; consult supersededBy for accepted, failed and remaining entries.",
   "productionCallsPaused": true,
   "model": "deepseek-flash",
   "counts": {

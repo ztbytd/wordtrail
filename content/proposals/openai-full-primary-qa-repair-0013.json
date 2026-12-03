@@ -1,0 +1,569 @@
+[
+  {
+    "id": "waste",
+    "word": "waste",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/weɪst/",
+      "us": "/weɪst/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "waste",
+        "pos": "n.",
+        "meaning": "浪费",
+        "contexts": [
+          {
+            "cloze": "Leaving the tap running is a ____ of water; nobody is using it.",
+            "translation": "让水龙头一直开着是在浪费水，因为根本没有人在用水。",
+            "level": 1
+          },
+          {
+            "cloze": "Buying food you immediately throw away is a ____ of money.",
+            "translation": "买来食物马上就扔掉是在浪费钱。",
+            "level": 2
+          },
+          {
+            "cloze": "Repeating a finished task for no benefit is a ____ of time.",
+            "translation": "毫无益处地重复已经完成的任务是在浪费时间。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "employment",
+          "trace",
+          "property"
+        ],
+        "collocations": [
+          "a waste of time",
+          "a waste of money",
+          "avoid waste"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "weather",
+    "word": "weather",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈweðə/",
+      "us": "/ˈweðər/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "weather",
+        "pos": "n.",
+        "meaning": "天气",
+        "contexts": [
+          {
+            "cloze": "The ____ forecast predicts rain tomorrow and gives temperatures for the whole week.",
+            "translation": "天气预报预测明天有雨，并提供了一整周的气温。",
+            "level": 1
+          },
+          {
+            "cloze": "We record the ____ daily, noting rainfall, wind speed, and air temperature.",
+            "translation": "我们每天记录天气，记下降雨量、风速和气温。",
+            "level": 2
+          },
+          {
+            "cloze": "By ____, we mean outdoor conditions such as rain, wind, and temperature.",
+            "translation": "我们所说的天气，是指雨、风和气温等室外状况。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "property",
+          "movement",
+          "trace"
+        ],
+        "collocations": [
+          "weather forecast",
+          "cold weather",
+          "weather conditions"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "webcast",
+    "word": "webcast",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈwebkɑːst/",
+      "us": "/ˈwebkæst/"
+    },
+    "forms": [
+      "webcasts"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "webcast",
+        "pos": "n.",
+        "meaning": "网路广播",
+        "contexts": [
+          {
+            "cloze": "A ____ is a broadcast delivered over the internet rather than through traditional television channels.",
+            "translation": "网路广播是通过互联网而非传统电视频道传送的广播节目。",
+            "level": 1
+          },
+          {
+            "cloze": "The concert's ____ is a live internet broadcast, not a recording uploaded afterward.",
+            "translation": "这场音乐会的网路广播是互联网直播，而不是事后上传的录像。",
+            "level": 2
+          },
+          {
+            "cloze": "The museum's recorded ____ is an internet programme showing gallery tours, playable in a browser.",
+            "translation": "博物馆录制的网路广播是介绍展厅导览的互联网节目，可以在浏览器中播放。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "reporter",
+          "audience",
+          "movement"
+        ],
+        "collocations": [
+          "live webcast",
+          "video webcast",
+          "watch a webcast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "week",
+    "word": "week",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/wiːk/",
+      "us": "/wiːk/"
+    },
+    "forms": [
+      "weeks"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "week",
+        "pos": "n.",
+        "meaning": "星期",
+        "contexts": [
+          {
+            "cloze": "A ____ consists of seven consecutive days and is shorter than any calendar month.",
+            "translation": "一个星期由连续七天组成，比任何一个自然月都短。",
+            "level": 1
+          },
+          {
+            "cloze": "One ____ equals seven days, so two equal fourteen days.",
+            "translation": "一个星期等于七天，所以两个星期等于十四天。",
+            "level": 2
+          },
+          {
+            "cloze": "A ____ is a unit of time containing exactly seven days.",
+            "translation": "星期是一个时间单位，恰好包含七天。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "column",
+          "estate",
+          "possibility"
+        ],
+        "collocations": [
+          "every week",
+          "next week",
+          "a week later"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "welcome",
+    "word": "welcome",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈwelkəm/",
+      "us": "/ˈwelkəm/"
+    },
+    "forms": [
+      "welcomes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "welcome",
+        "pos": "n.",
+        "meaning": "欢迎",
+        "contexts": [
+          {
+            "cloze": "Their ____ was a cheerful greeting, with handshakes for every arriving guest.",
+            "translation": "他们以欢快的问候表示欢迎，与每一位到来的客人握手。",
+            "level": 1
+          },
+          {
+            "cloze": "The villagers shouted greetings and opened their arms in a warm ____.",
+            "translation": "村民们高声问候，张开双臂表示热烈欢迎。",
+            "level": 2
+          },
+          {
+            "cloze": "We gave the arriving guests a warm ____, greeting each person with smiles and handshakes.",
+            "translation": "我们热烈欢迎到来的客人，微笑着与每个人握手致意。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "victim",
+          "merchant",
+          "possibility"
+        ],
+        "collocations": [
+          "a warm welcome",
+          "a friendly welcome",
+          "give someone a welcome"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whisper",
+    "word": "whisper",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈwɪspə/",
+      "us": "/ˈwɪspɚ/"
+    },
+    "forms": [
+      "whispers"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "whisper",
+        "pos": "n.",
+        "meaning": "耳语",
+        "contexts": [
+          {
+            "cloze": "He spoke in a ____, forming quiet words without vibrating his vocal cords.",
+            "translation": "他用耳语说话，轻声吐字，声带不振动。",
+            "level": 1
+          },
+          {
+            "cloze": "Her voice barely rose above a ____, with words audible only to someone beside her.",
+            "translation": "她的声音几乎只是耳语，只有身旁的人才能听清话语。",
+            "level": 2
+          },
+          {
+            "cloze": "Speak in a ____, not a normal voice, using breath without vibrating your vocal cords.",
+            "translation": "请用耳语而不是正常声音说话，利用气流发声而不振动声带。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "column",
+          "data",
+          "possibility"
+        ],
+        "collocations": [
+          "in a whisper",
+          "a soft whisper",
+          "above a whisper"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wildlife",
+    "word": "wildlife",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈwaɪldlaɪf/",
+      "us": "/ˈwaɪldlaɪf/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "wildlife",
+        "pos": "n.",
+        "meaning": "野生动植物",
+        "contexts": [
+          {
+            "cloze": "The reserve protects native ____, including wild orchids and foxes living in their natural habitat.",
+            "translation": "保护区保护本地野生动植物，包括生活在自然栖息地中的野生兰花和狐狸。",
+            "level": 1
+          },
+          {
+            "cloze": "The oil spill harmed local ____, killing seabirds and poisoning uncultivated plants along the coast.",
+            "translation": "漏油危害了当地野生动植物，导致海鸟死亡，并毒害了沿海自然生长的植物。",
+            "level": 2
+          },
+          {
+            "cloze": "Surveyors recorded the island's ____, listing naturally occurring ferns alongside free roaming deer.",
+            "translation": "调查人员记录了岛上的野生动植物，将自然生长的蕨类植物和自由活动的鹿一并列出。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "branch",
+          "panel",
+          "administration"
+        ],
+        "collocations": [
+          "protect wildlife",
+          "native wildlife",
+          "wildlife conservation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "worry",
+    "word": "worry",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈwʌri/",
+      "us": "/ˈwɝːi/"
+    },
+    "forms": [
+      "worries"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "worry",
+        "pos": "n.",
+        "meaning": "担心",
+        "contexts": [
+          {
+            "cloze": "Her hands shook with ____ as she anxiously awaited her missing child's return.",
+            "translation": "她焦急地等待失踪的孩子归来，双手因担心而颤抖。",
+            "level": 1
+          },
+          {
+            "cloze": "Consumed by ____ about imagined dangers, she could not stop thinking that something terrible might happen.",
+            "translation": "她满心担心想象中的危险，不停地想着可能会发生可怕的事情。",
+            "level": 2
+          },
+          {
+            "cloze": "His sleeplessness came from ____ about tomorrow's surgery, not excitement about the future.",
+            "translation": "他失眠是因为担心明天的手术，而不是因为对未来感到兴奋。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "therapy",
+          "bond",
+          "session"
+        ],
+        "collocations": [
+          "constant worry",
+          "worry about the future",
+          "be sick with worry"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yoghurt",
+    "word": "yoghurt",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈjɒɡət/",
+      "us": "/ˈjoʊɡərt/"
+    },
+    "forms": [
+      "yoghurts"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "yoghurt",
+        "pos": "n.",
+        "meaning": "酸乳",
+        "contexts": [
+          {
+            "cloze": "Made by fermenting milk with live bacteria, ____ is a thick food with a tangy taste.",
+            "translation": "酸乳是用活菌发酵牛奶制成的浓稠食品，带有酸味。",
+            "level": 1
+          },
+          {
+            "cloze": "Unlike cheese, ____ is fermented milk that stays soft enough to eat with a spoon.",
+            "translation": "与奶酪不同，酸乳是发酵后的乳品，质地保持柔软，可以用勺子吃。",
+            "level": 2
+          },
+          {
+            "cloze": "The recipe uses ____, a tangy cultured milk food, instead of cream.",
+            "translation": "这份食谱使用酸乳来代替奶油，酸乳是一种带酸味的发酵乳食品。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "panel",
+          "counter",
+          "branch"
+        ],
+        "collocations": [
+          "plain yoghurt",
+          "natural yoghurt",
+          "a pot of yoghurt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agony",
+    "word": "agony",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈæɡəni/",
+      "us": "/ˈæɡəni/"
+    },
+    "forms": [
+      "agonies"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "agony",
+        "pos": "n.",
+        "meaning": "极大的痛苦",
+        "contexts": [
+          {
+            "cloze": "The broken bone caused such intense ____ that even a slight movement felt unbearable.",
+            "translation": "骨折造成了极大的痛苦，哪怕稍微动一下都让人难以忍受。",
+            "level": 1
+          },
+          {
+            "cloze": "She screamed in ____ as the burn caused unbearable pain across her hand.",
+            "translation": "烧伤让她整只手疼痛难忍，她痛苦地尖叫起来。",
+            "level": 2
+          },
+          {
+            "cloze": "The dentist relieved his ____ by numbing the nerve responsible for the excruciating pain.",
+            "translation": "牙医通过麻醉引起剧痛的神经，减轻了他的极大痛苦。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "phase",
+          "analysis",
+          "combination"
+        ],
+        "collocations": [
+          "in agony",
+          "unbearable agony",
+          "relieve the agony"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "annex",
+    "word": "annex",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈæneks/",
+      "us": "/ˈæneks/"
+    },
+    "forms": [
+      "annexes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "annex",
+        "pos": "n.",
+        "meaning": "附加物",
+        "contexts": [
+          {
+            "cloze": "The treaty's ____ is an appended supplement of additional clauses, not commentary or a source document.",
+            "translation": "该条约的附加物是附在后面的补充条款文件，而非评论或来源文件。",
+            "level": 1
+          },
+          {
+            "cloze": "Consult the ____: a separately numbered supplement after the report, not its analysis or revised edition.",
+            "translation": "请查阅附加物：报告后单独编号的补充文件，而非对报告的分析或修订版。",
+            "level": 2
+          },
+          {
+            "cloze": "The contract includes an ____: a supplementary document attached to clarify its technical requirements.",
+            "translation": "合同包含一份附加物，即用于明确技术要求的补充文件。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "edition",
+          "analysis",
+          "source"
+        ],
+        "collocations": [
+          "technical annex",
+          "supplementary annex",
+          "annex to a report"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arch",
+    "word": "arch",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɑːtʃ/",
+      "us": "/ɑːrtʃ/"
+    },
+    "forms": [
+      "arches"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "arch",
+        "pos": "n.",
+        "meaning": "拱门",
+        "contexts": [
+          {
+            "cloze": "An ____ forms a curved stone gateway through which visitors enter the castle.",
+            "translation": "一座拱门构成弧形的石砌入口，游客从这里进入城堡。",
+            "level": 1
+          },
+          {
+            "cloze": "The monastery entrance stands beneath an ____ held together by a central keystone.",
+            "translation": "修道院入口上方有一座由中央拱顶石固定的拱门。",
+            "level": 2
+          },
+          {
+            "cloze": "Wedge-shaped stones form an ____ above the doorway, creating a curved passage for visitors.",
+            "translation": "楔形石块在门口上方构成一座拱门，为游客形成一个弧形通道。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "target",
+          "source",
+          "combination"
+        ],
+        "collocations": [
+          "stone arch",
+          "pointed arch",
+          "walk through an arch"
+        ]
+      }
+    ]
+  }
+]

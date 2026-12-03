@@ -1,0 +1,51 @@
+[
+  {
+    "id": "agenda",
+    "word": "agenda",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈdʒendə/",
+      "us": "/əˈdʒendə/"
+    },
+    "forms": [
+      "agendas"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "agenda",
+        "pos": "n.",
+        "meaning": "议程；议事日程",
+        "contexts": [
+          {
+            "cloze": "Printed as a numbered list, the ____ sets the order of discussion topics.",
+            "translation": "议程以编号列表的形式印出，规定了各个议题的讨论顺序。",
+            "level": 1
+          },
+          {
+            "cloze": "We added another discussion topic to the ____, our meeting's list of business.",
+            "translation": "我们在议程，也就是会议的议事清单上，又增加了一个讨论议题。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike minutes recording past decisions, the ____ is a numbered list of upcoming discussion topics.",
+            "translation": "与记录以往决定的会议纪要不同，议程是列出即将讨论的议题的编号清单。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "trial",
+          "delivery",
+          "adventure"
+        ],
+        "collocations": [
+          "on the agenda",
+          "the agenda for the meeting",
+          "set the agenda"
+        ]
+      }
+    ]
+  }
+]

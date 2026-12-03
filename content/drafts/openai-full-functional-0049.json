@@ -1,0 +1,229 @@
+[
+  {
+    "id": "you",
+    "word": "you",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/juː/",
+      "us": "/juː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "you",
+        "pos": "pron.",
+        "meaning": "你；你们",
+        "contexts": [
+          {
+            "cloze": "Why are ____ calling yourself a beginner after winning the championship?",
+            "translation": "你赢得冠军后，为什么还称自己为初学者？",
+            "level": 1
+          },
+          {
+            "cloze": "Right now, ____ are looking at yourself in the mirror beside us.",
+            "translation": "此刻，你正对着我们旁边的镜子看自己。",
+            "level": 2
+          },
+          {
+            "cloze": "Have ____ introduced yourself to the other guests at tonight's dinner?",
+            "translation": "你在今晚的晚宴上向其他客人介绍过自己了吗？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "me",
+          "her",
+          "it"
+        ],
+        "collocations": [
+          "you are",
+          "thank you",
+          "you and I"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "your",
+    "word": "your",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/jʊr/",
+      "uk": "/jɔː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "your",
+        "pos": "det.",
+        "meaning": "你的；你们的",
+        "contexts": [
+          {
+            "cloze": "This is ____ coat: you alone own it, and you bought it for yourself.",
+            "translation": "这是你的外套：它只属于你，而且是你买给自己的。",
+            "level": 1
+          },
+          {
+            "cloze": "Sign ____ name here, not mine; this signature must identify you alone.",
+            "translation": "在这里签你的名字，不是我的；这个签名必须只代表你本人。",
+            "level": 2
+          },
+          {
+            "cloze": "These are ____ shoes: you bought them for yourself, and nobody else owns them.",
+            "translation": "这些是你的鞋：是你买给自己的，而且不属于其他任何人。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "our",
+          "its",
+          "an"
+        ],
+        "collocations": [
+          "your name",
+          "your coat",
+          "your shoes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yours",
+    "word": "yours",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/jʊrz/",
+      "uk": "/jɔːz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "yours",
+        "pos": "pron.",
+        "meaning": "你的(东西)",
+        "contexts": [
+          {
+            "cloze": "This umbrella is ____, not mine; your name is printed on its handle.",
+            "translation": "这把伞是你的，不是我的；伞柄上印着你的名字。",
+            "level": 1
+          },
+          {
+            "cloze": "This suitcase is ____, not your sister's; you alone own it.",
+            "translation": "这个行李箱是你的，不是你姐妹的；它只属于你一个人。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike my numbered ticket, ____ has your name and grants admission only to you.",
+            "translation": "我的票上印着编号，而你的票上写着你的名字，只限你本人入场。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "her",
+          "herself",
+          "them"
+        ],
+        "collocations": [
+          "a book of yours",
+          "yours to keep"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yourself",
+    "word": "yourself",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/jərˈself/",
+      "uk": "/jɔːˈself/"
+    },
+    "forms": [
+      "yourselves"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "yourself",
+        "pos": "pron.",
+        "meaning": "你自己",
+        "contexts": [
+          {
+            "cloze": "You see only ____ in this mirror; the single reflection shows your own face.",
+            "translation": "你在这面镜子里只看见你自己；唯一的镜像映出的是你自己的脸。",
+            "level": 1
+          },
+          {
+            "cloze": "You accidentally cut ____ while shaving your own chin; nobody else gets hurt.",
+            "translation": "你刮自己下巴上的胡须时不小心割伤了你自己；没有其他人受伤。",
+            "level": 2
+          },
+          {
+            "cloze": "You introduce ____ by stating your own name, not speaking on anyone else's behalf.",
+            "translation": "你说出自己的名字来介绍你自己，而不是代表其他人发言。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "us",
+          "itself",
+          "herself"
+        ],
+        "collocations": [
+          "by yourself",
+          "introduce yourself",
+          "look after yourself"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "abreast",
+    "word": "abreast",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈbrest/",
+      "uk": "/əˈbrest/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "abreast",
+        "pos": "adv.",
+        "meaning": "并肩地",
+        "contexts": [
+          {
+            "cloze": "The parade formation is four ____, meaning four marchers side by side in each row.",
+            "translation": "游行队伍采用四人并肩的队形，也就是每排四人并列。",
+            "level": 1
+          },
+          {
+            "cloze": "The cyclists ride three ____, their front wheels aligned across one lane rather than staggered.",
+            "translation": "骑行者三人并排骑行，前轮横向对齐，占据一条车道，而非前后错开。",
+            "level": 2
+          },
+          {
+            "cloze": "We walk two ____ through the corridor, shoulder to shoulder rather than in single file.",
+            "translation": "我们两人并肩走过走廊，而不是排成一列前行。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "apart",
+          "ashore",
+          "aloft"
+        ],
+        "collocations": [
+          "walk two abreast",
+          "march four abreast",
+          "ride three abreast"
+        ]
+      }
+    ]
+  }
+]

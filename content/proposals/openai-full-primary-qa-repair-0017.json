@@ -1,0 +1,714 @@
+[
+  {
+    "id": "pant",
+    "word": "pant",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pænt/",
+      "us": "/pænt/"
+    },
+    "forms": [
+      "pants"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "pant",
+        "pos": "n.",
+        "meaning": "喘息",
+        "contexts": [
+          {
+            "cloze": "After sprinting, he let out a ____, a short, audible breath rather than a spoken word.",
+            "translation": "冲刺之后，他发出一声喘息，那是短促而听得见的呼吸，并不是说话声。",
+            "level": 1
+          },
+          {
+            "cloze": "We heard a ____ from the overheated dog, a quick breath through its open mouth.",
+            "translation": "我们听到那只热得难受的狗发出一声喘息，是从张开的嘴里呼出的急促气息。",
+            "level": 2
+          },
+          {
+            "cloze": "One sharp ____ escaped her mouth after the climb, sounding like a short gasp for air.",
+            "translation": "攀爬之后，她嘴里发出一声急促的喘息，听起来像短暂地吸气。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "muscle",
+          "recovery",
+          "happiness"
+        ],
+        "collocations": [
+          "a short pant",
+          "a breathless pant",
+          "let out a pant"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "parameter",
+    "word": "parameter",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pəˈræmɪtə/",
+      "us": "/pəˈræmətər/"
+    },
+    "forms": [
+      "parameters"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "parameter",
+        "pos": "n.",
+        "meaning": "参变数",
+        "contexts": [
+          {
+            "cloze": "The ____ is an adjustable coefficient multiplying the input, not a base raised to a power.",
+            "translation": "这个参变数是与输入值相乘的可调系数，而不是进行乘方运算的底数。",
+            "level": 1
+          },
+          {
+            "cloze": "This distribution's ____ represents its adjustable mean, not a logarithmic base or a table column.",
+            "translation": "这个分布的参变数表示其可调的均值，而不是对数的底数或表格中的一列。",
+            "level": 2
+          },
+          {
+            "cloze": "Adjusting the ____ shifts this normal distribution's mean while leaving its variance unchanged.",
+            "translation": "调整这个参变数会改变这个正态分布的均值，同时保持其方差不变。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "column",
+          "base",
+          "guide"
+        ],
+        "collocations": [
+          "an adjustable parameter",
+          "a model parameter",
+          "set a parameter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "parish",
+    "word": "parish",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈpærɪʃ/",
+      "us": "/ˈpærɪʃ/"
+    },
+    "forms": [
+      "parishes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "parish",
+        "pos": "n.",
+        "meaning": "教区",
+        "contexts": [
+          {
+            "cloze": "In Anglican terminology, a ____ is a priest's local church district, smaller than a diocese.",
+            "translation": "在圣公会的术语中，教区是牧师负责的地方教会区域，比主教辖区小。",
+            "level": 1
+          },
+          {
+            "cloze": "The church designates each priest's district a ____, while a bishop oversees the encompassing diocese.",
+            "translation": "教会将每位牧师负责的区域称为教区，而主教则管理包含这些教区的主教辖区。",
+            "level": 2
+          },
+          {
+            "cloze": "Below the diocesan level, the ____ is the ecclesiastical unit centered on a local parish church.",
+            "translation": "在主教辖区之下，教区是以当地教区教堂为中心的教会单位。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "territory",
+          "empire",
+          "base"
+        ],
+        "collocations": [
+          "a local parish",
+          "a parish priest",
+          "parish boundaries"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "partisan",
+    "word": "partisan",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌpɑːtɪˈzæn/",
+      "us": "/ˈpɑːrtəzən/"
+    },
+    "forms": [
+      "partisans"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "partisan",
+        "pos": "n.",
+        "meaning": "党羽",
+        "contexts": [
+          {
+            "cloze": "A loyal ____ of the party, he defended its leaders even when they were clearly wrong.",
+            "translation": "作为该党的忠实党羽，即使领导人明显有错，他也为他们辩护。",
+            "level": 1
+          },
+          {
+            "cloze": "Unlike an independent voter, a ____ supports one party and excuses its leaders' mistakes.",
+            "translation": "与独立选民不同，党羽支持某一个政党，并为其领导人的错误开脱。",
+            "level": 2
+          },
+          {
+            "cloze": "The senator's devoted ____ praised every party policy and attacked anyone who questioned the leadership.",
+            "translation": "那位参议员的忠实党羽赞扬党的每一项政策，并攻击任何质疑领导层的人。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "threat",
+          "investment",
+          "input"
+        ],
+        "collocations": [
+          "a loyal partisan",
+          "a devoted partisan",
+          "a party partisan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peep",
+    "word": "peep",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/piːp/",
+      "us": "/piːp/"
+    },
+    "forms": [
+      "peeps"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "peep",
+        "pos": "n.",
+        "meaning": "一瞥",
+        "contexts": [
+          {
+            "cloze": "She took a quick ____ through the keyhole, looking briefly before stepping away.",
+            "translation": "她从钥匙孔匆匆瞥了一眼，随即走开了。",
+            "level": 1
+          },
+          {
+            "cloze": "He stole a ____ at the hidden gift, lifting the wrapping for just a second.",
+            "translation": "他掀起包装纸，仅用一秒钟偷瞥了一眼藏着的礼物。",
+            "level": 2
+          },
+          {
+            "cloze": "A ____ is a quick, often secret look, not a long, careful inspection.",
+            "translation": "一瞥是迅速地看一眼，而且往往是偷偷地看，并非长时间仔细查看。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "incident",
+          "journey",
+          "tip"
+        ],
+        "collocations": [
+          "a quick peep",
+          "take a peep",
+          "a peep through the keyhole"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "petition",
+    "word": "petition",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pəˈtɪʃən/",
+      "us": "/pəˈtɪʃən/"
+    },
+    "forms": [
+      "petitions"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "petition",
+        "pos": "n.",
+        "meaning": "请愿",
+        "contexts": [
+          {
+            "cloze": "Residents signed a ____ collecting supporters' names for a peaceful appeal, not an ultimatum.",
+            "translation": "居民们签署了一份请愿书，征集支持者的签名以和平呼吁，而非发出最后通牒。",
+            "level": 1
+          },
+          {
+            "cloze": "We circulated a ____ consisting of signatures beneath a polite written request to parliament.",
+            "translation": "我们传阅了一份请愿书，向议会提出的礼貌书面请求下方列着签名。",
+            "level": 2
+          },
+          {
+            "cloze": "The mayor received a ____: a formal public request endorsed by five thousand signatures.",
+            "translation": "市长收到了一份请愿书，即一份有五千人签名支持的正式公开请求。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "threat",
+          "schedule",
+          "input"
+        ],
+        "collocations": [
+          "sign a petition",
+          "launch a petition",
+          "submit a petition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plateau",
+    "word": "plateau",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈplætəʊ/",
+      "us": "/plæˈtoʊ/"
+    },
+    "forms": [
+      "plateaus",
+      "plateaux"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "plateau",
+        "pos": "n.",
+        "meaning": "高地",
+        "contexts": [
+          {
+            "cloze": "The ____ was a broad, flat landform rising steeply above the surrounding plains.",
+            "translation": "这片高地是一种宽阔平坦的地貌，陡然高出周围的平原。",
+            "level": 1
+          },
+          {
+            "cloze": "Cliffs bounded the ____, a naturally elevated expanse of nearly level land.",
+            "translation": "悬崖环绕着这片高地，它是一大片自然隆起、地势近乎平坦的土地。",
+            "level": 2
+          },
+          {
+            "cloze": "The map showed a ____, with extensive flat terrain two thousand meters above sea level.",
+            "translation": "地图上标出了一片高地，其大片平坦地形位于海拔两千米处。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "impact",
+          "presence",
+          "combination"
+        ],
+        "collocations": [
+          "a high plateau",
+          "a volcanic plateau",
+          "the edge of the plateau"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poke",
+    "word": "poke",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pəʊk/",
+      "us": "/poʊk/"
+    },
+    "forms": [
+      "pokes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "poke",
+        "pos": "n.",
+        "meaning": "刺",
+        "contexts": [
+          {
+            "cloze": "He gave my ribs a ____, using one fingertip for a quick, light jab.",
+            "translation": "他用一个指尖在我的肋部轻快地戳了一下。",
+            "level": 1
+          },
+          {
+            "cloze": "Instead of shaking me, he gave my arm a ____, jabbing lightly with one finger.",
+            "translation": "他没有摇晃我，而是用一根手指在我的手臂上轻戳了一下。",
+            "level": 2
+          },
+          {
+            "cloze": "She gave the dough a ____, pressing one fingertip briefly into its surface to test its softness.",
+            "translation": "她戳了一下面团，用一个指尖在表面短暂按入，试试它的软硬程度。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "behavior",
+          "edition",
+          "corporation"
+        ],
+        "collocations": [
+          "a gentle poke",
+          "a sharp poke",
+          "a poke in the ribs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pottery",
+    "word": "pottery",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈpɒtəri/",
+      "us": "/ˈpɑːtəri/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "pottery",
+        "pos": "n.",
+        "meaning": "陶器",
+        "contexts": [
+          {
+            "cloze": "The market's ____ consists of earthenware bowls and jugs shaped from clay and kiln-fired.",
+            "translation": "市场上的陶器包括用黏土塑形并入窑烧制的陶碗和陶罐。",
+            "level": 1
+          },
+          {
+            "cloze": "Unlike translucent porcelain, this ____ includes thick, opaque earthenware mugs with a reddish clay base.",
+            "translation": "与半透明的瓷器不同，这些陶器包括厚实不透光、底部呈红褐色黏土色的陶杯。",
+            "level": 2
+          },
+          {
+            "cloze": "The excavated ____ includes unglazed clay cooking pots, their surfaces still blackened by ancient fires.",
+            "translation": "出土的陶器包括没有上釉的陶制炊罐，表面仍留着古代炉火熏黑的痕迹。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "insurance",
+          "behavior",
+          "privacy"
+        ],
+        "collocations": [
+          "handmade pottery",
+          "glazed pottery",
+          "pottery fragments"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "propaganda",
+    "word": "propaganda",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌprɒpəˈɡændə/",
+      "us": "/ˌprɑːpəˈɡændə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "propaganda",
+        "pos": "n.",
+        "meaning": "宣传",
+        "contexts": [
+          {
+            "cloze": "The posters spread ____: biased political persuasion, not numerical data or a dictionary definition.",
+            "translation": "这些海报传播的是宣传：带有偏向的政治说服内容，而非数值数据或词典释义。",
+            "level": 1
+          },
+          {
+            "cloze": "Wartime ____ used slogans instead of evidence to manipulate public opinion in the government's favor.",
+            "translation": "战时宣传利用口号而非证据来操纵舆论，使其有利于政府。",
+            "level": 2
+          },
+          {
+            "cloze": "Disguised as independent reporting, the party's ____ sought political loyalty through biased messaging rather than balanced information.",
+            "translation": "该党的宣传伪装成独立报道，试图通过偏颇的信息而非客观全面的信息来争取政治忠诚。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "data",
+          "definition",
+          "relief"
+        ],
+        "collocations": [
+          "political propaganda",
+          "spread propaganda",
+          "a propaganda campaign"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prototype",
+    "word": "prototype",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈprəʊtətaɪp/",
+      "us": "/ˈproʊtətaɪp/"
+    },
+    "forms": [
+      "prototypes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "prototype",
+        "pos": "n.",
+        "meaning": "原型",
+        "contexts": [
+          {
+            "cloze": "The ____ was a complete working model of the proposed engine, built before mass production.",
+            "translation": "这个原型是拟生产发动机的完整可运行模型，制造于量产之前。",
+            "level": 1
+          },
+          {
+            "cloze": "Engineers plugged in a ____ of the toaster to test its heating elements before mass production.",
+            "translation": "工程师在量产之前给烤面包机的一个原型接通电源，以测试其加热元件。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike the production bicycle, this handmade ____ can be ridden but exists only for design testing.",
+            "translation": "与量产自行车不同，这个手工制作的原型虽然可以骑行，但仅用于设计测试。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "data",
+          "definition",
+          "description"
+        ],
+        "collocations": [
+          "a working prototype",
+          "build a prototype",
+          "test a prototype"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "psychiatry",
+    "word": "psychiatry",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/saɪˈkaɪətri/",
+      "us": "/saɪˈkaɪətri/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "psychiatry",
+        "pos": "n.",
+        "meaning": "精神病学",
+        "contexts": [
+          {
+            "cloze": "As a medical specialty, ____ focuses on diagnosing and treating mental illnesses such as schizophrenia.",
+            "translation": "作为一门医学专科，精神病学专注于诊断和治疗精神分裂症等精神疾病。",
+            "level": 1
+          },
+          {
+            "cloze": "Her residency in ____ trains her as a physician treating mental disorders, including prescribing medication.",
+            "translation": "她接受的精神病学住院医师培训使她成为治疗精神障碍的医生，培训内容包括开药。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike neurology, ____ primarily addresses mental disorders rather than diseases of nerves and muscles.",
+            "translation": "与神经病学不同，精神病学主要研究精神障碍，而非神经和肌肉疾病。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "definition",
+          "relief",
+          "resistance"
+        ],
+        "collocations": [
+          "clinical psychiatry",
+          "study psychiatry",
+          "a residency in psychiatry"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pudding",
+    "word": "pudding",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈpʊdɪŋ/",
+      "us": "/ˈpʊdɪŋ/"
+    },
+    "forms": [
+      "puddings"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "pudding",
+        "pos": "n.",
+        "meaning": "布丁",
+        "contexts": [
+          {
+            "cloze": "The chocolate ____ was thickened with cornstarch and served cold in small dessert bowls.",
+            "translation": "这款巧克力布丁用玉米淀粉增稠，冷却后盛在小甜点碗里端上桌。",
+            "level": 1
+          },
+          {
+            "cloze": "This vanilla ____ is a soft, sweet milk dessert that you eat with a spoon.",
+            "translation": "这款香草布丁是一种柔软香甜的牛奶甜点，要用勺子吃。",
+            "level": 2
+          },
+          {
+            "cloze": "Stir the milk and sugar until the ____ thickens, then chill this creamy dessert.",
+            "translation": "搅拌牛奶和糖，直到布丁变稠，再将这道口感绵滑的甜点冷藏。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "comfort",
+          "diamond",
+          "harm"
+        ],
+        "collocations": [
+          "chocolate pudding",
+          "vanilla pudding",
+          "a bowl of pudding"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ration",
+    "word": "ration",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈræʃən/",
+      "us": "/ˈræʃən/"
+    },
+    "forms": [
+      "rations"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ration",
+        "pos": "n.",
+        "meaning": "定额",
+        "contexts": [
+          {
+            "cloze": "A ____ is a fixed food allowance per person, rather than an unrestricted supply.",
+            "translation": "定额是每个人固定的食物配给量，而不是无限制的供应。",
+            "level": 1
+          },
+          {
+            "cloze": "Each soldier's daily bread ____ was officially limited to two slices, regardless of appetite.",
+            "translation": "每名士兵每天的面包定额被正式限定为两片，不论食量大小。",
+            "level": 2
+          },
+          {
+            "cloze": "Wartime rules set each household's sugar ____ at one kilogram monthly, with no extra purchases permitted.",
+            "translation": "战时规定将每户的食糖定额设为每月一公斤，不允许额外购买。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "majority",
+          "guarantee",
+          "comfort"
+        ],
+        "collocations": [
+          "a daily ration",
+          "a food ration",
+          "a sugar ration"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "recipe",
+    "word": "recipe",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈresɪpi/",
+      "us": "/ˈrɛsəpi/"
+    },
+    "forms": [
+      "recipes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "recipe",
+        "pos": "n.",
+        "meaning": "食谱",
+        "contexts": [
+          {
+            "cloze": "A ____ is a set of cooking instructions listing ingredient quantities and preparation steps.",
+            "translation": "食谱是一套烹饪说明，列明食材用量和制作步骤。",
+            "level": 1
+          },
+          {
+            "cloze": "Follow this pancake ____: mix the listed ingredients, then cook the batter as instructed.",
+            "translation": "按照这份煎饼食谱操作：混合列出的食材，再按说明煎熟面糊。",
+            "level": 2
+          },
+          {
+            "cloze": "A ____ provides cooking instructions, specifying both ingredient quantities and the order of preparation.",
+            "translation": "食谱提供烹饪指导，既说明食材用量，也说明制作顺序。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "angle",
+          "guarantee",
+          "majority"
+        ],
+        "collocations": [
+          "follow a recipe",
+          "a cake recipe",
+          "a recipe for soup"
+        ]
+      }
+    ]
+  }
+]

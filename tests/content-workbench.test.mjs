@@ -28,10 +28,10 @@ async function fixture(t,{maxBytes}={}){
 
 test('real HTTP browsing, preview, human approval and hash-bound invalidation never publish automatically',{timeout:10000},async t=>{
  const x=await fixture(t);assert.equal(x.server.address().address,'127.0.0.1');
- const home=await fetchDeadline(x.origin+'/');assert.equal(home.status,200);assert.match(home.headers.get('content-security-policy'),/frame-ancestors 'none'/);assert.match(await home.text(),/我已人工核对/);
+ const home=await fetchDeadline(x.origin+'/');assert.equal(home.status,200);assert.match(home.headers.get('content-security-policy'),/frame-ancestors 'none'/);assert.match(await home.text(),/我已核对/);
  const list=await(await fetchDeadline(x.origin+'/api/drafts')).json();assert.equal(list[0].count,1);
  const original=(await x.get('batch.json')).value;assert.equal(original.items[0].approved,false);assert.match(original.items[0].preview[0].filled,/must adjust the seat/);assert.deepEqual(original.items[0].validation.errors,[]);
- assert.throws(()=>x.store.publish({files:['batch.json']}),/缺少当前内容的人工审核/);
+ assert.throws(()=>x.store.publish({files:['batch.json']}),/缺少当前内容的有效审核/);
  const noHuman=await x.post('/api/review',{file:'batch.json',entryId:'adjust',contentHash:original.items[0].contentHash,reviewer:'张编辑',decision:'approve'});assert.equal(noHuman.response.status,400);
  assert.equal((await x.approve()).response.status,200);assert.equal((await x.get('batch.json')).value.items[0].approved,true);
  assert.deepEqual(fs.readdirSync(path.join(x.root,'content/words')),[]);
@@ -39,7 +39,7 @@ test('real HTTP browsing, preview, human approval and hash-bound invalidation ne
  assert.equal(proof.entryId,'adjust');assert.equal(proof.contentHash,entryHash(entry()));assert.equal(proof.reviewer,'张编辑');assert.equal(proof.reviewedAt,'2026-12-03T10:00:00.000Z');assert.equal(proof.kind,'human');
  const changed=structuredClone(original.entries);changed[0].senses[0].meaning='调整；适应';
  const saved=await x.post('/api/save',{file:'batch.json',entries:changed,expectedHash:original.fileHash});assert.equal(saved.response.status,200);assert.equal(saved.value.items[0].approved,false);
- assert.throws(()=>x.store.publish({files:['batch.json']}),/缺少当前内容的人工审核/);
+ assert.throws(()=>x.store.publish({files:['batch.json']}),/缺少当前内容的有效审核/);
  const stale=await x.post('/api/review',{file:'batch.json',entryId:'adjust',contentHash:original.items[0].contentHash,reviewer:'张编辑',decision:'approve',humanConfirmed:true});assert.equal(stale.response.status,409);
  assert.equal((await x.approve()).response.status,200);const result=x.store.publish({files:['batch.json']});assert.equal(result.count,1);
  const published=JSON.parse(fs.readFileSync(path.join(x.root,result.file)));assert.equal(published[0].status,'published');assert.deepEqual(published[0].senses[0].contexts,changed[0].senses[0].contexts);
@@ -79,7 +79,7 @@ test('a reviewed batch must pass whole-catalog checks before one atomic publicat
 test('missing Chinese choice labels block approval and publishing; dependencies in the same batch resolve by sense ID',{timeout:10000},async t=>{
  const x=await fixture(t),first=(await x.get('batch.json')).value,adjust=entry();adjust.senses[0].distractors=['helper','invite','borrow'];
  await x.post('/api/save',{file:'batch.json',entries:[adjust],expectedHash:first.fileHash});
- assert.equal((await x.approve()).response.status,422);assert.throws(()=>x.store.publish({files:['batch.json']}),/缺少当前内容的人工审核/);
+ assert.equal((await x.approve()).response.status,422);assert.throws(()=>x.store.publish({files:['batch.json']}),/缺少当前内容的有效审核/);
  const helper={...entry('helper'),word:'support helper',senses:[{id:'helper',meaning:'助手',contexts:[{cloze:'We asked a ____ to carry the heavy box.',translation:'我们请一位助手搬那个重箱子。'},{cloze:'The young ____ waited quietly beside the door.',translation:'那位年轻的助手安静地在门边等候。'}],distractors:['discard','invite','borrow']}]};
  const latest=(await x.get('batch.json')).value;const saved=await x.post('/api/save',{file:'batch.json',entries:[adjust,helper],expectedHash:latest.fileHash});assert.equal(saved.response.status,200);assert.deepEqual(saved.value.items[0].validation.errors,[]);
  assert.equal((await x.approve()).response.status,200);assert.equal((await x.approve('batch.json','helper')).response.status,200);assert.equal(x.store.publish({files:['batch.json']}).count,2);

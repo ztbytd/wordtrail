@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "stage": "common-extra-five-repair",
+  "chunk": "0001",
+  "manifestHash": "9f46cd063f94e27ec9cb5eace7c5ac9509fdc51ec2bc7851a06b67247baaaf05",
+  "stateHash": "1ca8b2732c66a0ab25f86ed4dc419ae31b6f86f077d2e8a8dcbd9876d19f38a9",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "affection",
+      "entryHash": "7fbb6704fb7f942c4f97d604e4deb4308226110c5515ba67cedab52e59c91f6f",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:00090",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:00090",
+          "raw": "affection",
+          "headword": "affection",
+          "page": 18,
+          "pdfPage": 23,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:00090",
+            "raw": "affection",
+            "headword": "affection",
+            "page": 18,
+            "pdfPage": 23,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:00090",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:00090",
+          "raw": "affection",
+          "headword": "affection",
+          "page": 18,
+          "pdfPage": 23,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:00090",
+            "raw": "affection",
+            "headword": "affection",
+            "page": 18,
+            "pdfPage": 23,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "spinal",
+      "entryHash": "c230aca339fbb29b8ff2b2e81880157391bbdea2b8246cdb0062eb41491f13b6",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:04483",
+          "parentHeadword": "spine",
+          "relatedIndex": 0,
+          "page": 122,
+          "pdfPage": 127,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:04483:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04483:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04483:related:00",
+          "sourceHeadword": "spinal",
+          "raw": "spinal",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "spinal"
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:04483",
+          "parentHeadword": "spine",
+          "relatedIndex": 0,
+          "page": 122,
+          "pdfPage": 127,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:04483:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04483:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04483:related:00",
+          "sourceHeadword": "spinal",
+          "raw": "spinal",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "spinal"
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "warranty",
+      "entryHash": "6278a81d22c4e3b703130e81b7a9489168baa9c5f3410c41735e3d946619c443",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:05216",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05216",
+          "raw": "★warranty",
+          "headword": "warranty",
+          "page": 140,
+          "pdfPage": 145,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05216",
+            "raw": "★warranty",
+            "headword": "warranty",
+            "page": 140,
+            "pdfPage": 145,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:05216",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05216",
+          "raw": "★warranty",
+          "headword": "warranty",
+          "page": 140,
+          "pdfPage": 145,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05216",
+            "raw": "★warranty",
+            "headword": "warranty",
+            "page": 140,
+            "pdfPage": 145,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "seniority",
+      "entryHash": "2eda77b9d1d753fdfcf8336ce35ef81f94338decfd0b69106aec72cf5dcd5bc2",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:04220",
+          "parentHeadword": "senior",
+          "relatedIndex": 0,
+          "page": 116,
+          "pdfPage": 121,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04220:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04220:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04220:related:00",
+          "sourceHeadword": "seniority",
+          "raw": "seniority",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "seniority"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:04220",
+          "parentHeadword": "senior",
+          "relatedIndex": 0,
+          "page": 116,
+          "pdfPage": 121,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04220:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04220:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04220:related:00",
+          "sourceHeadword": "seniority",
+          "raw": "seniority",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "seniority"
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

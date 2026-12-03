@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "kind": "agent-primary-source-common-meaning-equivalence-review",
+  "frozen": true,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "createdAt": "2026-12-03T12:18:56.828Z",
+  "paidApiCalls": 0,
+  "canonicalChanged": false,
+  "inputTargetDocuments": [
+    {
+      "file": ".local/vocabulary-openai/common-extra-six-targets-20261203.json",
+      "sha256": "e5c624671ee3ef8192b68e22abdddaafff8da083238844e171b23de88c2362dd"
+    },
+    {
+      "file": ".local/vocabulary-openai/common-extra-five-targets-20261203.json",
+      "sha256": "cf1a531f5b95128ca0c612a86574937a09a1827714c093c59d76f554fdcfb0e3"
+    }
+  ],
+  "evidenceMethod": "Official Cambridge/Oxford dictionary search-result content. Claims are paraphrased; no complete remote HTML byte hash or copied examples are asserted.",
+  "scope": "Five exact accepted content hashes only. This review grants no acceptance or priority and excludes rejected oversee and response-less stressful.",
+  "items": [
+    {
+      "id": "logo",
+      "word": "logo",
+      "targetHash": "c0c2bff688b5a5aedc434493e13599f828449c731f1e225882c5eb315b123fab",
+      "entryHash": "6de633be7d0861fef6337fcd78956537e70c71fea881f5cb3b0c9334e6400359",
+      "expected": {
+        "pos": "n.",
+        "meaning": "标志"
+      },
+      "actual": {
+        "pos": "n.",
+        "meaning": "标志（代表公司或组织的图形或符号）"
+      },
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-six-repair/0001/state.json",
+        "sha256": "62d956fd541111cf99c3e47829ab14a2ceca7104cf60266692d40e6bd6ce066f",
+        "recordId": "3"
+      },
+      "agentEditorialDecision": "same-selected-common-sense",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/logo"
+      ],
+      "reason": "The extra wording specifies the company/organization-symbol meaning already selected by 标志; it introduces no second lexical sense.",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "resourceful",
+      "word": "resourceful",
+      "targetHash": "2c5e6c5c0e38687f74cd0a585ecffa22f4483d4379dc6ad0bc11a56609513aaf",
+      "entryHash": "7ba03f1d45bebc514312b17f74ff8b538ecae2ddd30b1061e30ba9b85b2ab5c9",
+      "expected": {
+        "pos": "adj.",
+        "meaning": "足智多谋的"
+      },
+      "actual": {
+        "pos": "adj.",
+        "meaning": "足智多谋的；善于利用现有条件解决实际问题的"
+      },
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-six-repair/0001/state.json",
+        "sha256": "62d956fd541111cf99c3e47829ab14a2ceca7104cf60266692d40e6bd6ce066f",
+        "recordId": "2"
+      },
+      "agentEditorialDecision": "same-selected-common-sense",
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/resourceful"
+      ],
+      "reason": "The explanation elaborates practical ingenuity in solving problems. It does not restore the discarded meaning of being rich in resources.",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "terminate",
+      "word": "terminate",
+      "targetHash": "b3455153646082d77c655811654203d117601e2e669128577847a6d37554277d",
+      "entryHash": "38d10bb6fe5cb283009ca20246fc845bd86ddf98355e82701d9bb6d3f186e38d",
+      "expected": {
+        "pos": "v.",
+        "meaning": "终止"
+      },
+      "actual": {
+        "pos": "v.",
+        "meaning": "终止；使结束"
+      },
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-six-repair/0002/state.json",
+        "sha256": "c12513919ca000628be629ffd7ea253efe7c6bd955e7842a3169d030b7ed1bf8",
+        "recordId": "1"
+      },
+      "agentEditorialDecision": "same-selected-common-sense",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/terminate"
+      ],
+      "reason": "终止 and 使结束 express the same ordinary ending sense, including intransitive and transitive use; no new subject matter is introduced.",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "warranty",
+      "word": "warranty",
+      "targetHash": "76e9b1508aa7791f3288af6b59e01a9a567ede11c2d51c854242a040f328d340",
+      "entryHash": "6278a81d22c4e3b703130e81b7a9489168baa9c5f3410c41735e3d946619c443",
+      "expected": {
+        "pos": "n.",
+        "meaning": "保修保证"
+      },
+      "actual": {
+        "pos": "n.",
+        "meaning": "保修保证：在规定期限内免费维修或更换有缺陷产品的承诺"
+      },
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/0001/state.json",
+        "sha256": "f3738cffc955bc09a9865f1884f85d06bf91014eb9dcd6059ce9171b974f0b2a",
+        "recordId": "4"
+      },
+      "agentEditorialDecision": "same-selected-common-sense",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/warranty?q=warranty",
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/warranty"
+      ],
+      "reason": "The expanded wording spells out the product-repair/replacement promise within a stated period. Cambridge also supports free repairs under warranty; this remains the selected 保修保证 sense.",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "seniority",
+      "word": "seniority",
+      "targetHash": "c522365ef39554d8ceee3f7a9785630fdadb3dbeef3b81353193d9e5290cbc02",
+      "entryHash": "2eda77b9d1d753fdfcf8336ce35ef81f94338decfd0b69106aec72cf5dcd5bc2",
+      "expected": {
+        "pos": "n.",
+        "meaning": "资历"
+      },
+      "actual": {
+        "pos": "n.",
+        "meaning": "资历（由服务年限形成的资格或优先权）"
+      },
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/0001/state.json",
+        "sha256": "f3738cffc955bc09a9865f1884f85d06bf91014eb9dcd6059ce9171b974f0b2a",
+        "recordId": "5"
+      },
+      "agentEditorialDecision": "same-selected-common-sense",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/seniority",
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/seniority"
+      ],
+      "reason": "The parenthesis specifies employment-service length and its resulting standing or privileges, matching the selected 资历 sense rather than merely old age.",
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ]
+}

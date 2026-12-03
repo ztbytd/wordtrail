@@ -1,0 +1,4976 @@
+{
+  "schema": 1,
+  "kind": "bounded-agent-family-metadata-preflight",
+  "createdAt": "2026-12-03T07:16:41.863Z",
+  "frozen": true,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "canonicalReplacementApproved": false,
+  "paidApiCalls": 0,
+  "credentialsRead": false,
+  "source": {
+    "path": ".local/vocabulary-openai/family-targets.json",
+    "sha256": "f1a86fd337d488bcc54ea4e3edc88078e7020126e9f78335b17ee1a66c83f583",
+    "itemCount": 2282
+  },
+  "sourceRole": "family",
+  "includedInFormalDenominator": false,
+  "sourceCoverageResolved": false,
+  "method": {
+    "offline": "Screen all selected POS against explicit English definition prefix tags; normalize literal backslash-n and actual line breaks, accept a./s. as adjectives and r./adv. as adverbs. Detect selected-gloss register labels, actual source-member deviations and parent reference-form matches. Then inspect the selected suspicious records before deciding whether they are errors.",
+    "dictionaryLimit": 20,
+    "dictionaryTargetIds": [
+      "preoccupied",
+      "mounting",
+      "inclined",
+      "imposing",
+      "activist",
+      "animated",
+      "challenging",
+      "offering",
+      "trying",
+      "obsessive",
+      "granted",
+      "telling",
+      "saving",
+      "resultant",
+      "underlying",
+      "contemplative",
+      "hypothetical",
+      "muddy",
+      "installation",
+      "waitress"
+    ],
+    "selection": "Prioritize semantically misleading first Chinese glosses, selected-POS omissions and two explicit non-headword mappings. The 20 are purposive risk checks, not a random error-rate sample.",
+    "noAutomaticPosChange": "A missing POS in ECDICT English definitions is a screening signal only. Explicit Chinese reference labels and modern primary dictionary entries can confirm a valid noun/adjective/adverb absent from that field.",
+    "noAutomaticInflectionDeletion": "A family spelling also in parent forms can have a conventional independent noun, adjective, preposition or discourse use; parent-form equality alone is not a reason to delete it."
+  },
+  "counts": {
+    "targetsScreened": 2282,
+    "uniqueOfflineFlaggedTargets": 194,
+    "offlineFlags": {
+      "also-parent-inflection": 178,
+      "selected-pos-not-listed-in-fixed-definition": 21,
+      "explicit-non-headword-mapping": 2
+    },
+    "selectedGlossExplicitArchaicObsoleteRarePoeticLabels": 0,
+    "dictionaryTargetsChecked": 20,
+    "metadataRevisionProposals": 10,
+    "retainedDictionaryTargets": 10,
+    "posChangesProposed": 0,
+    "confirmedParentInflectionsWronglyMadeIndependent": 0,
+    "confirmedInvalidSourceSplits": 0,
+    "notComprehensivelyLanguageReviewed": 2262
+  },
+  "offlineScreen": {
+    "normalizedEvidence": {
+      "path": ".local/vocabulary-openai/family-metadata-preflight-normalized-screen.json",
+      "sha256": "3a0bca117f6126875736a920313dd1258e1ffef359a61266b75d98340cf9e8fc"
+    },
+    "flags": [
+      {
+        "id": "accounting",
+        "pos": "n.",
+        "meaning": "会计学",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "accustomed",
+        "pos": "adj.",
+        "meaning": "惯常的",
+        "definitionPosTags": [
+          "a",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "acting",
+        "pos": "n.",
+        "meaning": "演戏",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "activist",
+        "pos": "n.",
+        "meaning": "激进主义分子",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "advanced",
+        "pos": "adj.",
+        "meaning": "高级的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "advertising",
+        "pos": "n.",
+        "meaning": "广告业",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "aged",
+        "pos": "adj.",
+        "meaning": "年老的",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "alleged",
+        "pos": "adj.",
+        "meaning": "所谓的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "amusing",
+        "pos": "adj.",
+        "meaning": "有趣的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "appealing",
+        "pos": "adj.",
+        "meaning": "动人的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "banking",
+        "pos": "n.",
+        "meaning": "银行业务",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "bedding",
+        "pos": "n.",
+        "meaning": "被褥",
+        "definitionPosTags": [
+          "n",
+          "v"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "beginning",
+        "pos": "n.",
+        "meaning": "开始",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "blessing",
+        "pos": "n.",
+        "meaning": "祝福",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "boring",
+        "pos": "adj.",
+        "meaning": "无聊的",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "briefing",
+        "pos": "n.",
+        "meaning": "简报",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "building",
+        "pos": "n.",
+        "meaning": "建筑物",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "calculating",
+        "pos": "adj.",
+        "meaning": "专为自己打算的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "challenging",
+        "pos": "adj.",
+        "meaning": "挑战的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "charming",
+        "pos": "adj.",
+        "meaning": "迷人的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "classified",
+        "pos": "adj.",
+        "meaning": "被指定为机密的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "compelling",
+        "pos": "adj.",
+        "meaning": "激发兴趣的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "concerned",
+        "pos": "adj.",
+        "meaning": "担心的",
+        "definitionPosTags": [
+          "a",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "concerning",
+        "pos": "prep.",
+        "meaning": "关于",
+        "definitionPosTags": [
+          "v"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition",
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "considering",
+        "pos": "conj.",
+        "meaning": "考虑到",
+        "definitionPosTags": [
+          "v"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition",
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "contented",
+        "pos": "adj.",
+        "meaning": "满足的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "convincing",
+        "pos": "adj.",
+        "meaning": "使人信服的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "corresponding",
+        "pos": "adj.",
+        "meaning": "相当的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "crossing",
+        "pos": "n.",
+        "meaning": "横越",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "crowded",
+        "pos": "adj.",
+        "meaning": "拥挤的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "cycling",
+        "pos": "n.",
+        "meaning": "骑脚踏车兜风",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "daring",
+        "pos": "adj.",
+        "meaning": "大胆的",
+        "definitionPosTags": [
+          "n",
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "dealing",
+        "pos": "n.",
+        "meaning": "经营行为",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "demanding",
+        "pos": "adj.",
+        "meaning": "要求高的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "detailed",
+        "pos": "adj.",
+        "meaning": "详细的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "determined",
+        "pos": "adj.",
+        "meaning": "坚决的",
+        "definitionPosTags": [
+          "s",
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "dying",
+        "pos": "adj.",
+        "meaning": "垂死的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "disabled",
+        "pos": "adj.",
+        "meaning": "残疾的",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "disappointing",
+        "pos": "adj.",
+        "meaning": "使失望的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "disciplined",
+        "pos": "adj.",
+        "meaning": "遵守纪律的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "disgusting",
+        "pos": "adj.",
+        "meaning": "令人厌恶的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "drawing",
+        "pos": "n.",
+        "meaning": "图画",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "encouraging",
+        "pos": "adj.",
+        "meaning": "鼓励的",
+        "definitionPosTags": [
+          "a",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "ending",
+        "pos": "n.",
+        "meaning": "终止",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "engineering",
+        "pos": "n.",
+        "meaning": "工程学",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "enlightening",
+        "pos": "adj.",
+        "meaning": "有启发作用的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "entertaining",
+        "pos": "adj.",
+        "meaning": "使人愉快的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "exciting",
+        "pos": "adj.",
+        "meaning": "令人兴奋的",
+        "definitionPosTags": [
+          "a",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "existing",
+        "pos": "adj.",
+        "meaning": "存在的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "experienced",
+        "pos": "adj.",
+        "meaning": "富有经验的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "extended",
+        "pos": "adj.",
+        "meaning": "延续的",
+        "definitionPosTags": [
+          "a",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "farming",
+        "pos": "n.",
+        "meaning": "农业",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "fascinating",
+        "pos": "adj.",
+        "meaning": "迷人的",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "feeling",
+        "pos": "n.",
+        "meaning": "感觉",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "filling",
+        "pos": "n.",
+        "meaning": "充填物",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "finding",
+        "pos": "n.",
+        "meaning": "发现",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "fishing",
+        "pos": "n.",
+        "meaning": "钓鱼",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "fixed",
+        "pos": "adj.",
+        "meaning": "固定的",
+        "definitionPosTags": [
+          "s",
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "following",
+        "pos": "adj.",
+        "meaning": "下列的",
+        "definitionPosTags": [
+          "n",
+          "s",
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "forgiving",
+        "pos": "adj.",
+        "meaning": "宽大的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "founding",
+        "pos": "n.",
+        "meaning": "创立",
+        "definitionPosTags": [
+          "n",
+          "v"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "frustrating",
+        "pos": "adj.",
+        "meaning": "令人沮丧的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "funding",
+        "pos": "n.",
+        "meaning": "项目经费",
+        "definitionPosTags": [
+          "n",
+          "v"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "gardening",
+        "pos": "n.",
+        "meaning": "园艺",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "gathering",
+        "pos": "n.",
+        "meaning": "聚集",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "gifted",
+        "pos": "adj.",
+        "meaning": "有天才的",
+        "definitionPosTags": [
+          "v",
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "granted",
+        "pos": "adv.",
+        "meaning": "算是如此",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition",
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "greeting",
+        "pos": "n.",
+        "meaning": "问候",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "handicapped",
+        "pos": "adj.",
+        "meaning": "残疾的",
+        "definitionPosTags": [
+          "n",
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "hearing",
+        "pos": "n.",
+        "meaning": "听觉",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "heated",
+        "pos": "adj.",
+        "meaning": "激昂的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "heating",
+        "pos": "n.",
+        "meaning": "供热",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "hiding",
+        "pos": "n.",
+        "meaning": "隐匿",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "housing",
+        "pos": "n.",
+        "meaning": "房屋",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "hunting",
+        "pos": "n.",
+        "meaning": "狩猎",
+        "definitionPosTags": [
+          "n",
+          "v"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "imaging",
+        "pos": "n.",
+        "meaning": "医学成像",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "imposing",
+        "pos": "adj.",
+        "meaning": "令人难忘的",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "inclined",
+        "pos": "adj.",
+        "meaning": "可能的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "including",
+        "pos": "prep.",
+        "meaning": "包括",
+        "definitionPosTags": [
+          "v"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition",
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "installation",
+        "pos": "n.",
+        "meaning": "安装",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "explicit-non-headword-mapping"
+        ]
+      },
+      {
+        "id": "interesting",
+        "pos": "adj.",
+        "meaning": "有趣的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "interested",
+        "pos": "adj.",
+        "meaning": "感兴趣的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "inviting",
+        "pos": "adj.",
+        "meaning": "引人动心的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "involved",
+        "pos": "adj.",
+        "meaning": "复杂的",
+        "definitionPosTags": [
+          "a",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "landing",
+        "pos": "n.",
+        "meaning": "降落",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "later",
+        "pos": "adv.",
+        "meaning": "以后",
+        "definitionPosTags": [
+          "s",
+          "r"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "leading",
+        "pos": "adj.",
+        "meaning": "主要的",
+        "definitionPosTags": [
+          "s",
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "learned",
+        "pos": "adj.",
+        "meaning": "有学问的",
+        "definitionPosTags": [
+          "v",
+          "s",
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "learning",
+        "pos": "n.",
+        "meaning": "学问",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "leftist",
+        "pos": "n.",
+        "meaning": "左翼的人",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "lighting",
+        "pos": "n.",
+        "meaning": "照明",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "limited",
+        "pos": "adj.",
+        "meaning": "有限制的",
+        "definitionPosTags": [
+          "a",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "living",
+        "pos": "adj.",
+        "meaning": "活的",
+        "definitionPosTags": [
+          "n",
+          "a",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "lodging",
+        "pos": "n.",
+        "meaning": "寄宿处",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "lower",
+        "pos": "v.",
+        "meaning": "降低",
+        "definitionPosTags": [
+          "v"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "marketing",
+        "pos": "n.",
+        "meaning": "行销",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "meaning",
+        "pos": "n.",
+        "meaning": "意义",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "mechanics",
+        "pos": "n.",
+        "meaning": "力学",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "mining",
+        "pos": "n.",
+        "meaning": "采矿",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "misleading",
+        "pos": "adj.",
+        "meaning": "引入歧途的",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "mistaken",
+        "pos": "adj.",
+        "meaning": "犯错的",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "misunderstanding",
+        "pos": "n.",
+        "meaning": "误会",
+        "definitionPosTags": [
+          "n",
+          "v"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "mounting",
+        "pos": "n.",
+        "meaning": "装备",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "muddy",
+        "pos": "adj.",
+        "meaning": "泥泞的",
+        "definitionPosTags": [
+          "v"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "obliged",
+        "pos": "adj.",
+        "meaning": "感激的",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "offering",
+        "pos": "n.",
+        "meaning": "提供",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "olympics",
+        "pos": "n.",
+        "meaning": "奥林匹克运动会",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "opening",
+        "pos": "n.",
+        "meaning": "口子",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "ornamental",
+        "pos": "adj.",
+        "meaning": "装饰性的",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "outdoors",
+        "pos": "adv.",
+        "meaning": "在户外",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "overwhelming",
+        "pos": "adj.",
+        "meaning": "压倒性的",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "painting",
+        "pos": "n.",
+        "meaning": "画",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "parenting",
+        "pos": "n.",
+        "meaning": "父母对子女的养育",
+        "definitionPosTags": [
+          "v"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "parking",
+        "pos": "n.",
+        "meaning": "停车",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "planning",
+        "pos": "n.",
+        "meaning": "计划的制订",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "pleasing",
+        "pos": "adj.",
+        "meaning": "令人喜爱的",
+        "definitionPosTags": [
+          "n",
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "pressing",
+        "pos": "adj.",
+        "meaning": "紧迫的",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "printing",
+        "pos": "n.",
+        "meaning": "印刷",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "privileged",
+        "pos": "adj.",
+        "meaning": "有特权的",
+        "definitionPosTags": [
+          "a",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "promising",
+        "pos": "adj.",
+        "meaning": "有希望的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "ragged",
+        "pos": "adj.",
+        "meaning": "衣衫褴褛的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "raging",
+        "pos": "adj.",
+        "meaning": "愤怒的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "rating",
+        "pos": "n.",
+        "meaning": "等级",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "reading",
+        "pos": "n.",
+        "meaning": "阅读",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "recording",
+        "pos": "n.",
+        "meaning": "录音",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "rendering",
+        "pos": "n.",
+        "meaning": "翻译",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "reserved",
+        "pos": "adj.",
+        "meaning": "腼腆的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "resultant",
+        "pos": "adj.",
+        "meaning": "结果的",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "retired",
+        "pos": "adj.",
+        "meaning": "隐退的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "rewarding",
+        "pos": "adj.",
+        "meaning": "有益的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "ruling",
+        "pos": "n.",
+        "meaning": "裁定",
+        "definitionPosTags": [
+          "n",
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "running",
+        "pos": "n.",
+        "meaning": "赛跑",
+        "definitionPosTags": [
+          "n",
+          "a",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "sailing",
+        "pos": "n.",
+        "meaning": "航行",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "saving",
+        "pos": "n.",
+        "meaning": "节约",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition",
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "schooling",
+        "pos": "n.",
+        "meaning": "学校教育",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "seeming",
+        "pos": "adj.",
+        "meaning": "表面上的",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "serving",
+        "pos": "n.",
+        "meaning": "一份食物",
+        "definitionPosTags": [
+          "n",
+          "v"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "shipping",
+        "pos": "n.",
+        "meaning": "装运",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "shopping",
+        "pos": "n.",
+        "meaning": "买东西",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "shorts",
+        "pos": "n.",
+        "meaning": "短裤",
+        "definitionPosTags": [
+          "n",
+          "v"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "sitting",
+        "pos": "n.",
+        "meaning": "开庭",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "skating",
+        "pos": "n.",
+        "meaning": "溜冰",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "skiing",
+        "pos": "n.",
+        "meaning": "滑雪运动",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "speeding",
+        "pos": "n.",
+        "meaning": "超速行驶",
+        "definitionPosTags": [
+          "n",
+          "v"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "spelling",
+        "pos": "n.",
+        "meaning": "拼法",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "spending",
+        "pos": "n.",
+        "meaning": "经费",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "stranger",
+        "pos": "n.",
+        "meaning": "陌生人",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "striking",
+        "pos": "adj.",
+        "meaning": "醒目的",
+        "definitionPosTags": [
+          "n",
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "stuffing",
+        "pos": "n.",
+        "meaning": "填塞物",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "suffering",
+        "pos": "n.",
+        "meaning": "苦难",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "surfing",
+        "pos": "n.",
+        "meaning": "冲浪运动",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "swimming",
+        "pos": "n.",
+        "meaning": "游泳",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "teaching",
+        "pos": "n.",
+        "meaning": "教学",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "telling",
+        "pos": "adj.",
+        "meaning": "显著的",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition",
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "thinking",
+        "pos": "n.",
+        "meaning": "思考",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "timing",
+        "pos": "n.",
+        "meaning": "时间选择",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "tiring",
+        "pos": "adj.",
+        "meaning": "引起疲劳的",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "trafficking",
+        "pos": "n.",
+        "meaning": "非法交易",
+        "definitionPosTags": [
+          "v"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition",
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "training",
+        "pos": "n.",
+        "meaning": "训练",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "trying",
+        "pos": "adj.",
+        "meaning": "难受的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "twelfth",
+        "pos": "num.",
+        "meaning": "第十二",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "twentieth",
+        "pos": "num.",
+        "meaning": "第二十",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "understanding",
+        "pos": "n.",
+        "meaning": "理解",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "undertaking",
+        "pos": "n.",
+        "meaning": "事业",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "variant",
+        "pos": "n.",
+        "meaning": "变体",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "waitress",
+        "pos": "n.",
+        "meaning": "女服务员",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "explicit-non-headword-mapping"
+        ]
+      },
+      {
+        "id": "warning",
+        "pos": "n.",
+        "meaning": "警告",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "washing",
+        "pos": "n.",
+        "meaning": "洗涤物",
+        "definitionPosTags": [
+          "n",
+          "v"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "whatever",
+        "pos": "pron.",
+        "meaning": "无论什么",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "willing",
+        "pos": "adj.",
+        "meaning": "乐意的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "wording",
+        "pos": "n.",
+        "meaning": "用词",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "worried",
+        "pos": "adj.",
+        "meaning": "担心的",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "wrapping",
+        "pos": "n.",
+        "meaning": "用于包裹的材料",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "writing",
+        "pos": "n.",
+        "meaning": "书写",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "animated",
+        "pos": "adj.",
+        "meaning": "活生生的",
+        "definitionPosTags": [
+          "a",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "appalling",
+        "pos": "adj.",
+        "meaning": "骇人的",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "carving",
+        "pos": "n.",
+        "meaning": "雕刻品",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "contemplative",
+        "pos": "adj.",
+        "meaning": "沉思的",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "detached",
+        "pos": "adj.",
+        "meaning": "超然的",
+        "definitionPosTags": [
+          "s",
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "devastating",
+        "pos": "adj.",
+        "meaning": "毁灭性的",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "dwelling",
+        "pos": "n.",
+        "meaning": "住处",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "hypothetical",
+        "pos": "adj.",
+        "meaning": "假设的",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "irritating",
+        "pos": "adj.",
+        "meaning": "刺激的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "mourning",
+        "pos": "n.",
+        "meaning": "哀痛",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "obsessive",
+        "pos": "adj.",
+        "meaning": "着迷的",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "selected-pos-not-listed-in-fixed-definition"
+        ]
+      },
+      {
+        "id": "poised",
+        "pos": "adj.",
+        "meaning": "平衡的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "preceding",
+        "pos": "adj.",
+        "meaning": "在前的",
+        "definitionPosTags": [
+          "a"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "preoccupied",
+        "pos": "adj.",
+        "meaning": "被先占的",
+        "definitionPosTags": [
+          "v",
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "rejoicing",
+        "pos": "n.",
+        "meaning": "欣喜",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "smuggling",
+        "pos": "n.",
+        "meaning": "走私",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "stunning",
+        "pos": "adj.",
+        "meaning": "令人震惊的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "underlying",
+        "pos": "adj.",
+        "meaning": "在下面的",
+        "definitionPosTags": [
+          "s"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "wrestling",
+        "pos": "n.",
+        "meaning": "摔跤",
+        "definitionPosTags": [
+          "n"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      },
+      {
+        "id": "yearning",
+        "pos": "n.",
+        "meaning": "渴望",
+        "definitionPosTags": [
+          "n",
+          "v"
+        ],
+        "reasons": [
+          "also-parent-inflection"
+        ]
+      }
+    ],
+    "interpretation": "194 is the normalized screening count, not an error count. The preliminary strict dotted-prefix screen yielded 193; recognizing undotted and compound prefix formats changes only screening membership, not any target. None of these flags authorizes mutation.",
+    "registerNote": "No selected first-gloss explicit 古/旧/罕/诗/obsolete/archaic label was found by the bounded label screen. Words such as classical/poetic/rarity containing those Chinese characters were not treated as register labels. Unmarked stale or misleading glosses can still exist, as the checked findings show.",
+    "parentFormNote": "178 targets also occur in parent reference forms. Many have independently labelled noun/adjective meanings (accounting, building, crowded, etc.). This audit confirms no pure-inflection-only target that should be dropped; it does not certify every generated future use or pronunciation.",
+    "unselectedPosSignals": [
+      {
+        "id": "concerning",
+        "pos": "prep.",
+        "meaning": "关于",
+        "definitionPosTags": [
+          "v"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      },
+      {
+        "id": "considering",
+        "pos": "conj.",
+        "meaning": "考虑到",
+        "definitionPosTags": [
+          "v"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      },
+      {
+        "id": "including",
+        "pos": "prep.",
+        "meaning": "包括",
+        "definitionPosTags": [
+          "v"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      },
+      {
+        "id": "leftist",
+        "pos": "n.",
+        "meaning": "左翼的人",
+        "definitionPosTags": [
+          "s"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      },
+      {
+        "id": "ornamental",
+        "pos": "adj.",
+        "meaning": "装饰性的",
+        "definitionPosTags": [
+          "n"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      },
+      {
+        "id": "outdoors",
+        "pos": "adv.",
+        "meaning": "在户外",
+        "definitionPosTags": [
+          "n"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      },
+      {
+        "id": "parenting",
+        "pos": "n.",
+        "meaning": "父母对子女的养育",
+        "definitionPosTags": [
+          "v"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      },
+      {
+        "id": "trafficking",
+        "pos": "n.",
+        "meaning": "非法交易",
+        "definitionPosTags": [
+          "v"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      },
+      {
+        "id": "twelfth",
+        "pos": "num.",
+        "meaning": "第十二",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      },
+      {
+        "id": "twentieth",
+        "pos": "num.",
+        "meaning": "第二十",
+        "definitionPosTags": [
+          "n",
+          "s"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      },
+      {
+        "id": "variant",
+        "pos": "n.",
+        "meaning": "变体",
+        "definitionPosTags": [
+          "s"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      },
+      {
+        "id": "whatever",
+        "pos": "pron.",
+        "meaning": "无论什么",
+        "definitionPosTags": [
+          "s"
+        ],
+        "decision": "retain-input-no-automatic-change",
+        "basis": "固定中文参考显式词性与常规用法可成立；英文def缺标签本身不足以推翻。未占用本轮20词典项，不新增纠正。",
+        "externallyLookedUpInThisAudit": false
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "preoccupied",
+      "word": "preoccupied",
+      "originalTargetHash": "bee15d457c8859566cc23ad196d68c6e76d4a3be0332226b0260333ad01293de",
+      "currentPos": "adj.",
+      "currentMeaning": "被先占的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "被先占的",
+        "method": "morphology-guided-labelled-POS",
+        "raw": "a. 被先占的, 入神的, 一心一意的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 被先占的, 入神的, 一心一意的"
+        ],
+        "referenceDefinition": "v engage or engross the interest or attention of beforehand or occupy urgently or obsessively\\nv occupy or take possession of beforehand or before another or appropriate for use in advance\\ns deeply absorbed in thought\\ns having or showing excessive or compulsive concern with something",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "preoccupied"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "b234a38c2f9a25fc08aa89af67fd79ab4bca5fcc08517c54ad21da2db54931a9"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03711",
+          "parentHeadword": "preoccupy",
+          "relatedIndex": 0,
+          "page": 104,
+          "pdfPage": 109,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:03711:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03711:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03711:related:00",
+          "sourceHeadword": "preoccupied",
+          "raw": "preoccupied",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "preoccupied"
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03711",
+          "parentHeadword": "preoccupy",
+          "relatedIndex": 0,
+          "page": 104,
+          "pdfPage": 109,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:03711:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03711:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03711:related:00",
+          "sourceHeadword": "preoccupied",
+          "raw": "preoccupied",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "preoccupied"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:03711:related:0"
+        ],
+        "sourceHeadwords": [
+          "preoccupied"
+        ],
+        "raw": [
+          "preoccupied"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:03711"
+        ],
+        "parentHeadwords": [
+          "preoccupy"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "preoccupy",
+            "referenceId": "preoccupy",
+            "referenceForms": [
+              "preoccupied",
+              "preoccupying",
+              "preoccupies"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "revise",
+      "meaning": "心事重重的",
+      "reason": "原被先占的把父动词的先占/占位意义带入现代形容词默认义。现代学习词条描述过度思虑或担忧，以致无暇留意周围。保留形容词，只校正所教单义。",
+      "hint": "只教因思虑或担忧而心事重重、无暇顾及周围的现代形容词义；不教物理空间已先被占用。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/preoccupied?topic=continually-thinking-about",
+          "title": "Cambridge Dictionary: preoccupied",
+          "shortQuote": "thinking or worrying about something too much"
+        }
+      ],
+      "reviewer": "independent-PWA-agent",
+      "proposedPos": "adj.",
+      "proposedMeaning": "心事重重的",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "mounting",
+      "word": "mounting",
+      "originalTargetHash": "cf94ad6ee8212db62fe12284cf00210509927c3a5a19924656b433531b056299",
+      "currentPos": "n.",
+      "currentMeaning": "装备",
+      "referenceSelection": {
+        "pos": "n.",
+        "meaning": "装备",
+        "method": "curated-common-sense-from-labelled-reference",
+        "raw": "n. 装备, 衬托纸, 舞台效果, 上马",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "n. 装备, 衬托纸, 舞台效果, 上马",
+          "[化] 装配"
+        ],
+        "referenceDefinition": "n. framework used for support or display",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "mounting"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "086832f711a9bb5e922a76acbffc2665f8c1e3f30642076185b9a07e2602f8a9"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:03139",
+          "parentHeadword": "mount",
+          "relatedIndex": 0,
+          "page": 90,
+          "pdfPage": 95,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:03139:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03139:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03139:related:00",
+          "sourceHeadword": "mounting",
+          "raw": "mounting",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "mounting"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03139",
+          "parentHeadword": "mount",
+          "relatedIndex": 0,
+          "page": 90,
+          "pdfPage": 95,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:03139:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03139:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03139:related:00",
+          "sourceHeadword": "mounting",
+          "raw": "mounting",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "mounting"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:03139:related:0"
+        ],
+        "sourceHeadwords": [
+          "mounting"
+        ],
+        "raw": [
+          "mounting"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:03139"
+        ],
+        "parentHeadwords": [
+          "mount"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "mount",
+            "referenceId": "mount",
+            "referenceForms": [
+              "mounted",
+              "mounting",
+              "mounts"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "revise",
+      "meaning": "支架",
+      "reason": "装备过宽，可能让模型泛教equipment。固定英文参考明确为承托或展示用的framework；现代词典有独立noun SUPPORT义。不因另有常见日益增加的形容词义就换词性。",
+      "hint": "只教承托或固定另一物的支架、托座这一可数名词义；不泛教整套装备，不教日益增加的形容词义。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/mounting?topic=fastening-and-tying",
+          "title": "Cambridge Dictionary: mounting",
+          "shortQuote": "something that supports or holds another thing"
+        }
+      ],
+      "reviewer": "independent-PWA-agent",
+      "proposedPos": "n.",
+      "proposedMeaning": "支架",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "inclined",
+      "word": "inclined",
+      "originalTargetHash": "4dc56596a487fceca16ca0e58bd31f4b2662a41a491496b677dfbc2f4332f56c",
+      "currentPos": "adj.",
+      "currentMeaning": "可能的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "可能的",
+        "method": "morphology-guided-labelled-POS",
+        "raw": "a. 倾向于...的, 想要...的, 可能的, 趋向于...的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 倾向于...的, 想要...的, 可能的, 趋向于...的"
+        ],
+        "referenceDefinition": "a. (often followed by `to') having a preference, disposition, or tendency\\na. at an angle to the horizontal or vertical position",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "inclined"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "485f716a40e4b171bfb38cdf61ef6f18705e82137b3c97c50ca5b8c595cbc46c"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:02505",
+          "parentHeadword": "incline",
+          "relatedIndex": 0,
+          "page": 75,
+          "pdfPage": 80,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02505:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02505:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:02505:related:00",
+          "sourceHeadword": "inclined",
+          "raw": "inclined",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "inclined"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:02505",
+          "parentHeadword": "incline",
+          "relatedIndex": 0,
+          "page": 75,
+          "pdfPage": 80,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02505:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02505:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:02505:related:00",
+          "sourceHeadword": "inclined",
+          "raw": "inclined",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "inclined"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:02505:related:0"
+        ],
+        "sourceHeadwords": [
+          "inclined"
+        ],
+        "raw": [
+          "inclined"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:02505"
+        ],
+        "parentHeadwords": [
+          "incline"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "incline",
+            "referenceId": "incline",
+            "referenceForms": [
+              "inclined",
+              "inclining",
+              "inclines"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "revise",
+      "meaning": "倾向于……的",
+      "reason": "可能的有参考依据，但裸中文会误教普通possible。现代be inclined to强调个人倾向或想要做某事；原中文参考也明确已有倾向于...的。",
+      "hint": "只教be inclined to do中个人倾向于或愿意做某事的形容词义；不泛教普通possible，不教物体倾斜义。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/inclined",
+          "title": "Cambridge Dictionary: inclined",
+          "shortQuote": "likely or wanting to do something"
+        }
+      ],
+      "reviewer": "independent-PWA-agent",
+      "proposedPos": "adj.",
+      "proposedMeaning": "倾向于……的",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "imposing",
+      "word": "imposing",
+      "originalTargetHash": "30fcc20b86f3d0d4a81151982c617f10e09708f5b4411f1c736cc5e74a697920",
+      "currentPos": "adj.",
+      "currentMeaning": "令人难忘的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "令人难忘的",
+        "method": "only-explicit-Chinese-POS",
+        "raw": "a. 令人难忘的, 壮丽的, 威风的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 令人难忘的, 壮丽的, 威风的"
+        ],
+        "referenceDefinition": "v compel to behave in a certain way\\nv impose something unpleasant\\nv impose and collect\\ns impressive in appearance\\ns used of a person's appearance or behavior; befitting an eminent person",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "imposing"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "4f444251e91319a60caa28058947079be7ef4e5f916bdf9973f631257621dd1e"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:02491",
+          "parentHeadword": "impose",
+          "relatedIndex": 1,
+          "page": 75,
+          "pdfPage": 80,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02491:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02491:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:02491:related:01",
+          "sourceHeadword": "imposing",
+          "raw": "imposing",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "imposing"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:02491",
+          "parentHeadword": "impose",
+          "relatedIndex": 1,
+          "page": 75,
+          "pdfPage": 80,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02491:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02491:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:02491:related:01",
+          "sourceHeadword": "imposing",
+          "raw": "imposing",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "imposing"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:02491:related:1"
+        ],
+        "sourceHeadwords": [
+          "imposing"
+        ],
+        "raw": [
+          "imposing"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:02491"
+        ],
+        "parentHeadwords": [
+          "impose"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "impose",
+            "referenceId": "impose",
+            "referenceForms": [
+              "imposed",
+              "imposes",
+              "imposing"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "revise",
+      "meaning": "壮观的",
+      "reason": "令人难忘的过宽，不能把普通memorable/unforgettable的事物都称imposing。现代词条强调外观或体量显得重要、宏伟、令人敬畏；原参考已有壮丽的、威风的。",
+      "hint": "只教因外观或体量宏伟而令人敬畏的形容词义，可描述建筑或人物外观；不泛教普通令人难忘的经历。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/imposing",
+          "title": "Cambridge Dictionary: imposing",
+          "shortQuote": "having an appearance that looks important or causes admiration"
+        },
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/imposing",
+          "title": "Collins Dictionary: imposing",
+          "shortQuote": null,
+          "note": "The modern adjective concerns impressive appearance or manner."
+        }
+      ],
+      "reviewer": "independent-PWA-agent",
+      "proposedPos": "adj.",
+      "proposedMeaning": "壮观的",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "activist",
+      "word": "activist",
+      "originalTargetHash": "d4ff85f53beceeffbc37d9778135be760acee221a0cce6e65813aa7ef5f99aa6",
+      "currentPos": "n.",
+      "currentMeaning": "激进主义分子",
+      "referenceSelection": {
+        "pos": "n.",
+        "meaning": "激进主义分子",
+        "method": "morphology-guided-labelled-POS",
+        "raw": "n. 激进主义分子",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "n. 激进主义分子"
+        ],
+        "referenceDefinition": "s. advocating or engaged in activism",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "activist"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "8278e3122da87ffc81c0b5c702406c4089537bf77a7936afbe1b36daf33bd411"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00054",
+          "parentHeadword": "active",
+          "relatedIndex": 1,
+          "page": 17,
+          "pdfPage": 22,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00054:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00054:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:00054:related:01",
+          "sourceHeadword": "activist",
+          "raw": "activist",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "activist"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00054",
+          "parentHeadword": "active",
+          "relatedIndex": 1,
+          "page": 17,
+          "pdfPage": 22,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00054:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00054:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:00054:related:01",
+          "sourceHeadword": "activist",
+          "raw": "activist",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "activist"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:00054:related:1"
+        ],
+        "sourceHeadwords": [
+          "activist"
+        ],
+        "raw": [
+          "activist"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:00054"
+        ],
+        "parentHeadwords": [
+          "active"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": false,
+        "parentFormReferenceMatches": [],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "revise",
+      "meaning": "（社会或政治运动的）活动家",
+      "reason": "现代名词强调积极推动社会或政治变革，激进主义分子额外强加radical立场。固定英文def只有s.不是名词不成立的证据；保留n.与真实复数activists。",
+      "hint": "只教积极参与或推动社会、政治变革的活动家这一名词义；并不自动表示激进、极端或暴力；名词真实复数为activists。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/activist?q=activists",
+          "title": "Cambridge Dictionary: activist",
+          "shortQuote": null,
+          "note": "Noun [C], involving political or social change and public action."
+        },
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/activist",
+          "title": "Collins Dictionary: activist",
+          "shortQuote": null,
+          "note": "A person working to bring about political or social change."
+        }
+      ],
+      "reviewer": "independent-PWA-agent",
+      "proposedPos": "n.",
+      "proposedMeaning": "（社会或政治运动的）活动家",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "animated",
+      "word": "animated",
+      "originalTargetHash": "83c689ee8cc7f94261fd73c17d872f9dea10f97eb59a6448c3a8fdc37b9c8ee0",
+      "currentPos": "adj.",
+      "currentMeaning": "活生生的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "活生生的",
+        "method": "morphology-guided-labelled-POS",
+        "raw": "a. 活生生的, 能活动的, 活泼的, 欢快的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 活生生的, 能活动的, 活泼的, 欢快的"
+        ],
+        "referenceDefinition": "a. having life or vigor or spirit\\ns. made to appear to move as living creatures do",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "animated"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "e1abb8b582d29e6ce2efb8f26ca32ce9b8da27b57032502dec4d9ab69fd2ea2e"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00202",
+          "parentHeadword": "animate",
+          "relatedIndex": 0,
+          "page": 20,
+          "pdfPage": 25,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:00202:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00202:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00202:related:00",
+          "sourceHeadword": "animated",
+          "raw": "animated",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "animated"
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00202",
+          "parentHeadword": "animate",
+          "relatedIndex": 0,
+          "page": 20,
+          "pdfPage": 25,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:00202:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00202:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00202:related:00",
+          "sourceHeadword": "animated",
+          "raw": "animated",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "animated"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:00202:related:0"
+        ],
+        "sourceHeadwords": [
+          "animated"
+        ],
+        "raw": [
+          "animated"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:00202"
+        ],
+        "parentHeadwords": [
+          "animate"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "animate",
+            "referenceId": "animate",
+            "referenceForms": [
+              "animated",
+              "animates",
+              "animating"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "revise",
+      "meaning": "生气勃勃的",
+      "reason": "活生生的易把普通生物活着或逼真当作所教义。现代ENERGETIC形容词指有兴趣、有活力，适合人、表情和交谈；不是alive的通用同义词。",
+      "hint": "只教充满兴趣和活力、生气勃勃的形容词义，可描述人或热烈的交谈；不教生物仅仅活着，不教动画影片义。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/animated",
+          "title": "Cambridge Dictionary: animated",
+          "shortQuote": "full of interest and energy"
+        }
+      ],
+      "reviewer": "editor-agent-with-PWA-scope-concurrence",
+      "proposedPos": "adj.",
+      "proposedMeaning": "生气勃勃的",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "challenging",
+      "word": "challenging",
+      "originalTargetHash": "4da180ee17e8006aebb88882293a423a2c005d9b94b37b51285f44e825287419",
+      "currentPos": "adj.",
+      "currentMeaning": "挑战的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "挑战的",
+        "method": "curated-common-sense-from-labelled-reference",
+        "raw": "a. 挑战的, 引起争论的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 挑战的, 引起争论的"
+        ],
+        "referenceDefinition": "s. stimulating interest or thought\\ns. disturbingly provocative",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "challenging"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "7b55d6aed95dcdd602e2b8f1ad9a7a0101566353a62eaa0a2dd4fd8a9795c8ec"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00818",
+          "parentHeadword": "challenge",
+          "relatedIndex": 0,
+          "page": 35,
+          "pdfPage": 40,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00818:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00818:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00818:related:00",
+          "sourceHeadword": "challenging",
+          "raw": "challenging",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "challenging"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00818",
+          "parentHeadword": "challenge",
+          "relatedIndex": 0,
+          "page": 35,
+          "pdfPage": 40,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00818:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00818:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00818:related:00",
+          "sourceHeadword": "challenging",
+          "raw": "challenging",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "challenging"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:00818:related:0"
+        ],
+        "sourceHeadwords": [
+          "challenging"
+        ],
+        "raw": [
+          "challenging"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:00818"
+        ],
+        "parentHeadwords": [
+          "challenge"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "challenge",
+            "referenceId": "challenge",
+            "referenceForms": [
+              "challenges",
+              "challenged",
+              "challenging"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "revise",
+      "meaning": "有挑战性的",
+      "reason": "挑战的过于机械，易被当作主动发起挑战或质疑的分词。现代常规形容词表示事情有难度、考验能力或决心。",
+      "hint": "只教事情有难度、考验能力或决心的形容词义；不教某人正在发起挑战或质疑他人。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/challenging",
+          "title": "Cambridge Dictionary: challenging",
+          "shortQuote": "difficult, in a way that tests your ability or determination"
+        }
+      ],
+      "reviewer": "editor-agent-with-PWA-scope-concurrence",
+      "proposedPos": "adj.",
+      "proposedMeaning": "有挑战性的",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "offering",
+      "word": "offering",
+      "originalTargetHash": "1ea1da90974d51576996c50030b882042c5645c5129a42182c52a92c74967728",
+      "currentPos": "n.",
+      "currentMeaning": "提供",
+      "referenceSelection": {
+        "pos": "n.",
+        "meaning": "提供",
+        "method": "curated-common-sense-from-labelled-reference",
+        "raw": "n. 提供, 奉献物, 牲礼, 上市的股票(或证券等)",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "n. 提供, 奉献物, 牲礼, 上市的股票(或证券等)",
+          "[经] 出售物"
+        ],
+        "referenceDefinition": "n. money contributed to a religious organization",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "offering"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "fd8075d6a39d9ad595c8685b5ba784ec48155423cd259f041a0707a8fd4b7382"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:03307",
+          "parentHeadword": "offer",
+          "relatedIndex": 0,
+          "page": 94,
+          "pdfPage": 99,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:03307:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03307:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03307:related:00",
+          "sourceHeadword": "offering",
+          "raw": "offering",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "offering"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03307",
+          "parentHeadword": "offer",
+          "relatedIndex": 0,
+          "page": 94,
+          "pdfPage": 99,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:03307:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03307:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03307:related:00",
+          "sourceHeadword": "offering",
+          "raw": "offering",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "offering"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:03307:related:0"
+        ],
+        "sourceHeadwords": [
+          "offering"
+        ],
+        "raw": [
+          "offering"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:03307"
+        ],
+        "parentHeadwords": [
+          "offer"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "offer",
+            "referenceId": "offer",
+            "referenceForms": [
+              "offered",
+              "offers",
+              "offering"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "revise",
+      "meaning": "提供的产品或服务",
+      "reason": "原名词裸义提供容易落回offer的动作。选择现代词典明确的商业名词单义，指可供出售的产品或服务；固定中文参考[经]出售物也支持这一分支。此处是明确缩窄单义，不将祭品、股票发行和提供动作混教。",
+      "hint": "只教商业语境中所提供出售的产品或服务这一名词单义，例如商家推出的一项产品或服务；不教动词提供的动作，不教祭品、股票发行或所有offering义项的混合。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/offering",
+          "title": "Cambridge Dictionary: offering",
+          "shortQuote": "a product or service that is offered for sale",
+          "note": "Business English noun sense; the fixed reference also includes [经] 出售物."
+        }
+      ],
+      "reviewer": "editor-agent-with-PWA-scope-concurrence",
+      "proposedPos": "n.",
+      "proposedMeaning": "提供的产品或服务",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "trying",
+      "word": "trying",
+      "originalTargetHash": "4b15e536c0a06184ae24bcc2d48515ec9ce4b2aa549dedca0f86178b9a29934b",
+      "currentPos": "adj.",
+      "currentMeaning": "难受的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "难受的",
+        "method": "curated-common-sense-from-labelled-reference",
+        "raw": "a. 难受的, 难堪的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 难受的, 难堪的",
+          "[法] 裁决, 审判, 审理; 使人痛苦的, 难堪的, 难处的"
+        ],
+        "referenceDefinition": "s. hard to endure",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "trying"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "bde0922eada01011d531382a230073f0528128a750934c42bc59198f284c1928"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:05010",
+          "parentHeadword": "try",
+          "relatedIndex": 1,
+          "page": 135,
+          "pdfPage": 140,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:05010:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05010:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:05010:related:01",
+          "sourceHeadword": "trying",
+          "raw": "trying",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "trying"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:05010",
+          "parentHeadword": "try",
+          "relatedIndex": 1,
+          "page": 135,
+          "pdfPage": 140,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:05010:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05010:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:05010:related:01",
+          "sourceHeadword": "trying",
+          "raw": "trying",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "trying"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:05010:related:1"
+        ],
+        "sourceHeadwords": [
+          "trying"
+        ],
+        "raw": [
+          "trying"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:05010"
+        ],
+        "parentHeadwords": [
+          "try"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "try",
+            "referenceId": "try",
+            "referenceForms": [
+              "trying",
+              "tried",
+              "tries"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "revise",
+      "meaning": "令人烦恼且难以应付的",
+      "reason": "难受的未表达使人烦恼/难以忍受的致使方向，可能误造人自身感觉难受的形容词。现代独立形容词明确annoying and difficult；保留adj，不改为try的一般分词动作。",
+      "hint": "只教事情或人的行为令人烦恼、考验耐性、难以应付的形容词义；不是人自身感觉难受，也不教正在尝试的动词分词。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/trying",
+          "title": "Cambridge Dictionary: trying",
+          "shortQuote": "annoying and difficult"
+        }
+      ],
+      "reviewer": "editor-agent-with-PWA-scope-concurrence",
+      "proposedPos": "adj.",
+      "proposedMeaning": "令人烦恼且难以应付的",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "obsessive",
+      "word": "obsessive",
+      "originalTargetHash": "047e2a40f99d26fdf4a63290635a4841943f5f4b03e77148c0cb98f05f166ba3",
+      "currentPos": "adj.",
+      "currentMeaning": "着迷的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "着迷的",
+        "method": "morphology-guided-labelled-POS",
+        "raw": "a. 着迷的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 着迷的"
+        ],
+        "referenceDefinition": "n. a person who has obsessions",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "obsessive"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "3a9d8d1bc58bd9175988aa9993607d633219c7cbb837136e09cf8cc29de3ed5e"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03289",
+          "parentHeadword": "obsess",
+          "relatedIndex": 1,
+          "page": 94,
+          "pdfPage": 99,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:03289:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03289:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:03289:related:01",
+          "sourceHeadword": "obsessive",
+          "raw": "obsessive",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "obsessive"
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03289",
+          "parentHeadword": "obsess",
+          "relatedIndex": 1,
+          "page": 94,
+          "pdfPage": 99,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:03289:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03289:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:03289:related:01",
+          "sourceHeadword": "obsessive",
+          "raw": "obsessive",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "obsessive"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:03289:related:1"
+        ],
+        "sourceHeadwords": [
+          "obsessive"
+        ],
+        "raw": [
+          "obsessive"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:03289"
+        ],
+        "parentHeadwords": [
+          "obsess"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": false,
+        "parentFormReferenceMatches": [],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "revise",
+      "meaning": "过分着迷的",
+      "reason": "现代形容词包含过度、反复或难以摆脱的执着。裸着迷的可能误教普通正面兴趣；补过分保留关键程度，不能因固定英文def只有n.就否定或改掉adj.。",
+      "hint": "只教对某人或某事思虑过多、过分着迷或执着的形容词义；要有过度或难以放下的线索，不等同普通热衷，不据一个行为直接诊断临床疾病。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/obsessive",
+          "title": "Cambridge Dictionary: obsessive",
+          "shortQuote": "too much or all the time"
+        }
+      ],
+      "reviewer": "editor-agent-with-PWA-scope-concurrence",
+      "proposedPos": "adj.",
+      "proposedMeaning": "过分着迷的",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "granted",
+      "word": "granted",
+      "originalTargetHash": "8b1bf69ea33cc8e10449c769da504b773981677e2b6e3c3a9e1ad57ebd7b5a20",
+      "currentPos": "adv.",
+      "currentMeaning": "算是如此",
+      "referenceSelection": {
+        "pos": "adv.",
+        "meaning": "算是如此",
+        "method": "only-explicit-Chinese-POS",
+        "raw": "adv. 算是如此, 但是",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "adv. 算是如此, 但是"
+        ],
+        "referenceDefinition": "v let have\\nv give as judged due or on the basis of merit\\nv be willing to concede\\nv allow to have\\nv bestow, especially officially\\nv give over; surrender or relinquish to the physical control of another\\nv transfer by deed\\ns acknowledged as a supposition",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "granted"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "98dc93f0002f9a38b442016d5c4bd8e6c099851322ecd4205979faf51415c9ea"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:02207",
+          "parentHeadword": "grant",
+          "relatedIndex": 0,
+          "page": 68,
+          "pdfPage": 73,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02207:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02207:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:02207:related:00",
+          "sourceHeadword": "granted",
+          "raw": "granted",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "granted"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:02207",
+          "parentHeadword": "grant",
+          "relatedIndex": 0,
+          "page": 68,
+          "pdfPage": 73,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02207:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02207:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:02207:related:00",
+          "sourceHeadword": "granted",
+          "raw": "granted",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "granted"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:02207:related:0"
+        ],
+        "sourceHeadwords": [
+          "granted"
+        ],
+        "raw": [
+          "granted"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:02207"
+        ],
+        "parentHeadwords": [
+          "grant"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "grant",
+            "referenceId": "grant",
+            "referenceForms": [
+              "granted",
+              "grants",
+              "granting"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "retain",
+      "reason": "独立让步或承认事实的副词有现代词典支持，原算是如此不构成明确机械错义。后续生成需表达承认事实后转折的用法，不把grant父动词过去式当所教义。",
+      "evidence": [
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/granted_1",
+          "title": "Oxford Advanced American Dictionary: granted adverb",
+          "shortQuote": "used to show that you accept that something is true"
+        }
+      ],
+      "reviewer": "editor-agent",
+      "proposedPos": null,
+      "proposedMeaning": null,
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "telling",
+      "word": "telling",
+      "originalTargetHash": "3e4acac0533478d7015e341dcfafa7289ac0f768f2694f41e296b4188ccd699a",
+      "currentPos": "adj.",
+      "currentMeaning": "显著的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "显著的",
+        "method": "curated-common-sense-from-labelled-reference",
+        "raw": "a. 有效的, 显著的, 显露内心活动的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 有效的, 显著的, 显露内心活动的"
+        ],
+        "referenceDefinition": "n. informing by words",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "telling"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "cec87930af24fdc79c7ef26dcd8a7b5323d8e18ad2a2be01e24576b1f2310c65"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:04786",
+          "parentHeadword": "tell",
+          "relatedIndex": 0,
+          "page": 129,
+          "pdfPage": 134,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04786:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04786:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04786:related:00",
+          "sourceHeadword": "telling",
+          "raw": "telling",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "telling"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:04786",
+          "parentHeadword": "tell",
+          "relatedIndex": 0,
+          "page": 129,
+          "pdfPage": 134,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04786:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04786:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04786:related:00",
+          "sourceHeadword": "telling",
+          "raw": "telling",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "telling"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:04786:related:0"
+        ],
+        "sourceHeadwords": [
+          "telling"
+        ],
+        "raw": [
+          "telling"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:04786"
+        ],
+        "parentHeadwords": [
+          "tell"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "tell",
+            "referenceId": "tell",
+            "referenceForms": [
+              "told",
+              "telling",
+              "tells"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "retain",
+      "reason": "固定英文def只给名词informing，不能据此否定现代形容词。Collins明确有显著效果、有效或有力的形容词义，另有揭示实情义；原显著的不是已证实错义，不强制换成名词或另一义。",
+      "evidence": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/telling",
+          "title": "Collins Dictionary: telling",
+          "shortQuote": "having a marked effect or impact"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/telling",
+          "title": "Cambridge Dictionary: telling",
+          "shortQuote": null,
+          "note": "The modern learner entry independently confirms a revealing adjective sense."
+        }
+      ],
+      "reviewer": "editor-agent",
+      "proposedPos": null,
+      "proposedMeaning": null,
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "saving",
+      "word": "saving",
+      "originalTargetHash": "82c98b14fe7436c4ec97ea1b349839509693657839ee9bcca1309c70884fb22f",
+      "currentPos": "n.",
+      "currentMeaning": "节约",
+      "referenceSelection": {
+        "pos": "n.",
+        "meaning": "节约",
+        "method": "curated-common-sense-from-labelled-reference",
+        "raw": "n. 存款, 挽救, 节约",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "n. 存款, 挽救, 节约",
+          "a. 搭救的, 节约的, 保留的, 补偿的",
+          "prep. 除...之外"
+        ],
+        "referenceDefinition": "s. characterized by thriftiness",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "saving"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "247c999eb4c01fe77d0dbb57a741f5151c8b661a362090a6c9faf4bf3f30f7a0"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:04155",
+          "parentHeadword": "save",
+          "relatedIndex": 0,
+          "page": 114,
+          "pdfPage": 119,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04155:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04155:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04155:related:00",
+          "sourceHeadword": "saving",
+          "raw": "saving",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "saving"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:04155",
+          "parentHeadword": "save",
+          "relatedIndex": 0,
+          "page": 114,
+          "pdfPage": 119,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04155:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04155:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04155:related:00",
+          "sourceHeadword": "saving",
+          "raw": "saving",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "saving"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:04155:related:0"
+        ],
+        "sourceHeadwords": [
+          "saving"
+        ],
+        "raw": [
+          "saving"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:04155"
+        ],
+        "parentHeadwords": [
+          "save"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "save",
+            "referenceId": "save",
+            "referenceForms": [
+              "saved",
+              "saving",
+              "saves"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "retain",
+      "reason": "独立名词saving可指节省下来的钱或用量，固定英文只列s.并不排除此名词。保留n.节约；生成时需选节省金额/用量语境，不能把复数savings存款或父动词saving动作一并混教。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/saving",
+          "title": "Cambridge Dictionary: saving",
+          "shortQuote": "an amount of money that you do not need to spend"
+        }
+      ],
+      "reviewer": "editor-agent",
+      "proposedPos": null,
+      "proposedMeaning": null,
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "resultant",
+      "word": "resultant",
+      "originalTargetHash": "d850dd574043762e3e232d8b7fa1138dcdb9beef25bb2a3c72e459434b18eaf0",
+      "currentPos": "adj.",
+      "currentMeaning": "结果的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "结果的",
+        "method": "morphology-guided-labelled-POS",
+        "raw": "a. 结果的, 合成的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 结果的, 合成的",
+          "n. 结果, 合力, 生成物"
+        ],
+        "referenceDefinition": "n. the final point in a process",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "resultant"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "cbc2f41d5096370d1797cb078e3723bccab6b5fa9323ebb26da263841aac5e14"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:04026",
+          "parentHeadword": "result",
+          "relatedIndex": 0,
+          "page": 111,
+          "pdfPage": 116,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04026:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04026:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04026:related:00",
+          "sourceHeadword": "resultant",
+          "raw": "resultant",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "resultant"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:04026",
+          "parentHeadword": "result",
+          "relatedIndex": 0,
+          "page": 111,
+          "pdfPage": 116,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04026:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04026:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04026:related:00",
+          "sourceHeadword": "resultant",
+          "raw": "resultant",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "resultant"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:04026:related:0"
+        ],
+        "sourceHeadwords": [
+          "resultant"
+        ],
+        "raw": [
+          "resultant"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:04026"
+        ],
+        "parentHeadwords": [
+          "result"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": false,
+        "parentFormReferenceMatches": [],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "retain",
+      "reason": "现代学习词条明确列正式的前置形容词，表示前一事件导致的。原adj.结果的有依据；不因固定def只有n.就改为名词合力/结果。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/resultant",
+          "title": "Cambridge Dictionary: resultant",
+          "shortQuote": "caused by the event or situation that you have just mentioned"
+        }
+      ],
+      "reviewer": "editor-agent",
+      "proposedPos": null,
+      "proposedMeaning": null,
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "underlying",
+      "word": "underlying",
+      "originalTargetHash": "9798b9f0761ce3045ccfae0958a07f87554ff210100f7d5a847d6e03c1d4e351",
+      "currentPos": "adj.",
+      "currentMeaning": "在下面的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "在下面的",
+        "method": "curated-common-sense-from-labelled-reference",
+        "raw": "a. 在下面的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 在下面的",
+          "[经] 优先的, 基础的, 放在下面的"
+        ],
+        "referenceDefinition": "s. located beneath or below",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "underlying"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "70b9d9b75941ebfe468fe04eea5cb8c6582af852db1133df352e4764bfd8f2bf"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:05053",
+          "parentHeadword": "underlie",
+          "relatedIndex": 0,
+          "page": 136,
+          "pdfPage": 141,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:05053:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05053:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:05053:related:00",
+          "sourceHeadword": "underlying",
+          "raw": "underlying",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "underlying"
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:05053",
+          "parentHeadword": "underlie",
+          "relatedIndex": 0,
+          "page": 136,
+          "pdfPage": 141,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:05053:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05053:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:05053:related:00",
+          "sourceHeadword": "underlying",
+          "raw": "underlying",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "underlying"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:05053:related:0"
+        ],
+        "sourceHeadwords": [
+          "underlying"
+        ],
+        "raw": [
+          "underlying"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:05053"
+        ],
+        "parentHeadwords": [
+          "underlie"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": true,
+        "parentFormReferenceMatches": [
+          {
+            "parent": "underlie",
+            "referenceId": "underlie",
+            "referenceForms": [
+              "underlying",
+              "underlay",
+              "underlies"
+            ]
+          }
+        ],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "retain",
+      "reason": "现代词典不仅有潜在/根本义，也明确保留位于表层下方的UNDER形容词义。原在下面的并非古义或错误拆词；本轮不扩成全词首义排序工程，不强换成figurative义。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/underlying",
+          "title": "Cambridge Dictionary: underlying",
+          "shortQuote": "positioned under the surface of something",
+          "note": "Modern UNDER sense; underlying rocks is the supplied example."
+        }
+      ],
+      "reviewer": "editor-agent",
+      "proposedPos": null,
+      "proposedMeaning": null,
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "contemplative",
+      "word": "contemplative",
+      "originalTargetHash": "b71bee1a3d7344b38b8df87caa4494d57611c89e21f2c3e34ad4f803d1cb2ef3",
+      "currentPos": "adj.",
+      "currentMeaning": "沉思的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "沉思的",
+        "method": "morphology-guided-labelled-POS",
+        "raw": "a. 沉思的, 爱默想的, 冥想的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 沉思的, 爱默想的, 冥想的",
+          "[医] 沉思的"
+        ],
+        "referenceDefinition": "n. a person devoted to the contemplative life",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "contemplative"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "4b20faad0532072a76d27c5a3f0c5ee4edb23af7bb0edde916b12ed383d39132"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01106",
+          "parentHeadword": "contemplate",
+          "relatedIndex": 1,
+          "page": 42,
+          "pdfPage": 47,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:01106:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01106:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01106:related:01",
+          "sourceHeadword": "contemplative",
+          "raw": "contemplative",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "contemplative"
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01106",
+          "parentHeadword": "contemplate",
+          "relatedIndex": 1,
+          "page": 42,
+          "pdfPage": 47,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:01106:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01106:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01106:related:01",
+          "sourceHeadword": "contemplative",
+          "raw": "contemplative",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "contemplative"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:01106:related:1"
+        ],
+        "sourceHeadwords": [
+          "contemplative"
+        ],
+        "raw": [
+          "contemplative"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:01106"
+        ],
+        "parentHeadwords": [
+          "contemplate"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": false,
+        "parentFormReferenceMatches": [],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "retain",
+      "reason": "现代学习词条明确列安静而认真思考的形容词；沉思的与之相符。固定英文只列名词沉思生活的人，属于不完整而非否定证据。",
+      "evidence": [
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/contemplative",
+          "title": "Oxford Advanced Learner’s Dictionary: contemplative",
+          "shortQuote": "thinking quietly and seriously about something"
+        }
+      ],
+      "reviewer": "editor-agent",
+      "proposedPos": null,
+      "proposedMeaning": null,
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "hypothetical",
+      "word": "hypothetical",
+      "originalTargetHash": "257c11d800028999edc68e952477167cf43922e7917997a046e55ea95c1ac34d",
+      "currentPos": "adj.",
+      "currentMeaning": "假设的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "假设的",
+        "method": "morphology-guided-labelled-POS",
+        "raw": "a. 假设的, 有待证实的, 假定的, 有前提的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 假设的, 有待证实的, 假定的, 有前提的",
+          "[计] 理想的"
+        ],
+        "referenceDefinition": "n. a hypothetical possibility, circumstance, statement, proposal, situation, etc.",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "hypothetical"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "ad92b420a2833164b113fdb900e10cef24bb14a36a38c98d4d36c26724d7f473"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:02442",
+          "parentHeadword": "hypothesis",
+          "relatedIndex": 0,
+          "page": 74,
+          "pdfPage": 79,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:02442:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02442:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:02442:related:00",
+          "sourceHeadword": "hypothetical",
+          "raw": "hypothetical",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "hypothetical"
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:02442",
+          "parentHeadword": "hypothesis",
+          "relatedIndex": 0,
+          "page": 74,
+          "pdfPage": 79,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:02442:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02442:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:02442:related:00",
+          "sourceHeadword": "hypothetical",
+          "raw": "hypothetical",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "hypothetical"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:02442:related:0"
+        ],
+        "sourceHeadwords": [
+          "hypothetical"
+        ],
+        "raw": [
+          "hypothetical"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:02442"
+        ],
+        "parentHeadwords": [
+          "hypothesis"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": false,
+        "parentFormReferenceMatches": [],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "retain",
+      "reason": "现代形容词假设的明确有效，固定英文只有名词hypothetical possibility不代表所选形容词错误。保留原POS与gloss。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/hypothetical",
+          "title": "Cambridge Dictionary: hypothetical",
+          "shortQuote": "imagined or suggested but not necessarily real or true"
+        }
+      ],
+      "reviewer": "editor-agent",
+      "proposedPos": null,
+      "proposedMeaning": null,
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "muddy",
+      "word": "muddy",
+      "originalTargetHash": "c656a6fd28e4c60ec8d981b51b12d5c72c6902a195a253980a7f29f0f3b9fd6c",
+      "currentPos": "adj.",
+      "currentMeaning": "泥泞的",
+      "referenceSelection": {
+        "pos": "adj.",
+        "meaning": "泥泞的",
+        "method": "curated-common-sense-from-labelled-reference",
+        "raw": "a. 泥泞的, 浑浊的, 模糊的",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "a. 泥泞的, 浑浊的, 模糊的",
+          "vt. 使污浊, 使沾上泥污"
+        ],
+        "referenceDefinition": "v. dirty with mud\\nv. cause to become muddy\\nv. make turbid",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "muddy"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "6a8a9eb833900afbecd68fb87b34efc39e188117b6c02eab4e116ebf160b24c0"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:03149",
+          "parentHeadword": "mud",
+          "relatedIndex": 0,
+          "page": 90,
+          "pdfPage": 95,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:03149:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03149:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03149:related:00",
+          "sourceHeadword": "muddy",
+          "raw": "muddy",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "muddy"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03149",
+          "parentHeadword": "mud",
+          "relatedIndex": 0,
+          "page": 90,
+          "pdfPage": 95,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:03149:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03149:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03149:related:00",
+          "sourceHeadword": "muddy",
+          "raw": "muddy",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "muddy"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:03149:related:0"
+        ],
+        "sourceHeadwords": [
+          "muddy"
+        ],
+        "raw": [
+          "muddy"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:03149"
+        ],
+        "parentHeadwords": [
+          "mud"
+        ],
+        "sourceMember": "headword",
+        "sourceVariantCandidates": [],
+        "reason": null,
+        "alsoParentInflection": false,
+        "parentFormReferenceMatches": [],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "retain",
+      "reason": "泥泞的、含泥或沾泥的形容词是现代学习词典明列常用义。固定英文只列动词不能触发自动换POS。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/muddy",
+          "title": "Cambridge Dictionary: muddy",
+          "shortQuote": "covered by or containing mud"
+        }
+      ],
+      "reviewer": "editor-agent",
+      "proposedPos": null,
+      "proposedMeaning": null,
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "installation",
+      "word": "installation",
+      "originalTargetHash": "7e91f2298c1ff2877a95293cd0c5af5e9de1a86157d06499f51e0e990c85a7b1",
+      "currentPos": "n.",
+      "currentMeaning": "安装",
+      "referenceSelection": {
+        "pos": "n.",
+        "meaning": "安装",
+        "method": "standard-explicit-source-alternate-with-fixed-reference",
+        "raw": "n. 安装, 装置, 就职",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "n. 安装, 装置, 就职",
+          "[医] 结构, 装置, 设立"
+        ],
+        "referenceDefinition": "n. the act of installing something (as equipment)",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "installation"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "3fc6782a0e548a2c3945ff234a392193932a446bfcb1f752395ac7cc4726cbb2"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:02571",
+          "parentHeadword": "instal",
+          "relatedIndex": 0,
+          "page": 77,
+          "pdfPage": 82,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02571:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02571:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:02571:related:00",
+          "sourceHeadword": "instalation",
+          "raw": "instal(l)ation",
+          "includedInFormalDenominator": false,
+          "sourceMember": "explicit-source-variant",
+          "selectedSpelling": "installation"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:02571",
+          "parentHeadword": "instal",
+          "relatedIndex": 0,
+          "page": 77,
+          "pdfPage": 82,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02571:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02571:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:02571:related:00",
+          "sourceHeadword": "instalation",
+          "raw": "instal(l)ation",
+          "includedInFormalDenominator": false,
+          "sourceMember": "explicit-source-variant",
+          "selectedSpelling": "installation"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:02571:related:0"
+        ],
+        "sourceHeadwords": [
+          "instalation"
+        ],
+        "raw": [
+          "instal(l)ation"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:02571"
+        ],
+        "parentHeadwords": [
+          "instal"
+        ],
+        "sourceMember": "explicit-source-variant",
+        "sourceVariantCandidates": [
+          "installation"
+        ],
+        "reason": "Select the explicit printed optional-l alternative installation, supported by a real fixed dictionary record. Do not accept instalation as a variant or claim the source anomaly resolved.",
+        "alsoParentInflection": false,
+        "parentFormReferenceMatches": [],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "retain",
+      "reason": "installation为真实现代名词安装。来源instal(l)ation的显式加l方案已保留独立原始证据；不能把印刷抽取得到的instalation当默认可接受variant，也不能声称该源异常已正式勘误。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/installation",
+          "title": "Cambridge Dictionary: installation",
+          "shortQuote": null,
+          "note": "Noun act of putting equipment or software in position and making it ready to use."
+        }
+      ],
+      "reviewer": "editor-agent",
+      "proposedPos": null,
+      "proposedMeaning": null,
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "waitress",
+      "word": "waitress",
+      "originalTargetHash": "056f7b1c429a92a99d09b94dbac3c64e127d24673759dd3da70635c43950e8cd",
+      "currentPos": "n.",
+      "currentMeaning": "女服务员",
+      "referenceSelection": {
+        "pos": "n.",
+        "meaning": "女服务员",
+        "method": "explicit-source-gendered-pair-plus-fixed-dictionary",
+        "raw": "n. 女侍者, 女服务员",
+        "chineseGlossEditorialRendering": false,
+        "notMeasuredFrequencyRanking": true
+      },
+      "fixedReference": {
+        "referenceMeanings": [
+          "n. 女侍者, 女服务员"
+        ],
+        "referenceDefinition": "n. a woman waiter",
+        "provenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "waitress"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "bc41741f07bf9528265c37b00ecfc03b3b48124bddd94f95db40f51c61a08b93"
+        }
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:05199",
+          "parentHeadword": "wait",
+          "relatedIndex": 0,
+          "page": 139,
+          "pdfPage": 144,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:05199:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05199:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:05199:related:00",
+          "sourceHeadword": "waiter",
+          "raw": "waiter/waitress",
+          "includedInFormalDenominator": false,
+          "sourceMember": "gendered-derived-lexeme",
+          "selectedSpelling": "waitress"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:05199",
+          "parentHeadword": "wait",
+          "relatedIndex": 0,
+          "page": 139,
+          "pdfPage": 144,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:05199:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05199:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:05199:related:00",
+          "sourceHeadword": "waiter",
+          "raw": "waiter/waitress",
+          "includedInFormalDenominator": false,
+          "sourceMember": "gendered-derived-lexeme",
+          "selectedSpelling": "waitress"
+        }
+      ],
+      "familyProvenance": {
+        "physicalRelatedIds": [
+          "cet-english-2016:cet-english-2016:05199:related:0"
+        ],
+        "sourceHeadwords": [
+          "waiter"
+        ],
+        "raw": [
+          "waiter/waitress"
+        ],
+        "parentEntryIds": [
+          "cet-english-2016:05199"
+        ],
+        "parentHeadwords": [
+          "wait"
+        ],
+        "sourceMember": "gendered-derived-lexeme",
+        "sourceVariantCandidates": [
+          "waitress"
+        ],
+        "reason": "The explicitly printed waiter/waitress pair is not a universal spelling variant; the fixed dictionary defines waitress as a woman waiter.",
+        "alsoParentInflection": false,
+        "parentFormReferenceMatches": [],
+        "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
+        "sourcePdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+      },
+      "action": "retain",
+      "reason": "女服务员为真实独立名词，来自原印刷waiter/waitress性别并列，不是wait父动词屈折，也不是waiter可随意互换的拼写variant。保留单独词目与原source mapping。",
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/waitress",
+          "title": "Cambridge Dictionary: waitress",
+          "shortQuote": "a woman whose job is to bring the food to customers"
+        }
+      ],
+      "reviewer": "editor-agent",
+      "proposedPos": null,
+      "proposedMeaning": null,
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    }
+  ],
+  "overrides": {
+    "path": ".local/vocabulary-openai/family-metadata-reviewed-overrides.json",
+    "sha256": "29df7f940672e67d51cc75e49fe9d67d011c9ee3acdeef1fd765209826960555",
+    "itemCount": 10,
+    "hashAlgorithm": "SHA-256 of UTF-8 JSON.stringify(original complete target object), retaining parsed source property order; no sorted-key or field-exclusion transform."
+  },
+  "independentCollaboration": {
+    "reviewer": "/root/fix_pwa_dec03",
+    "directDictionaryTargets": [
+      "preoccupied",
+      "mounting",
+      "inclined",
+      "imposing",
+      "activist"
+    ],
+    "outcome": "All five retain original POS; refine misleading or overbroad Chinese glosses with modern dictionary evidence.",
+    "additionalScopeConcurrence": {
+      "ids": [
+        "animated",
+        "challenging",
+        "offering",
+        "trying",
+        "obsessive"
+      ],
+      "outcome": "No clear objection to the supplied evidence-supported single-sense refinements. Offering must retain its explicit product/service-for-sale scope.",
+      "newHeadwordsLookedUp": 0
+    },
+    "humanReviewed": false,
+    "publicationApproved": false
+  },
+  "dispatchRecommendation": "Root may decide whether to apply the 10 hash-bound metadata patches in a separate production target file before pinning family generation. Do not replace the frozen 2282 source input, resolve source ordinal bindings, merge family rows into the primary formal denominator, or treat this report as context/IPA/forms publication approval.",
+  "limitations": [
+    "Bounded metadata review, not all-senses editing or a comprehensive lexical audit of 2282 words.",
+    "Ten retained external checks and 2262 items outside the external-check set are not publication approvals.",
+    "No generated contexts were created or approved here. All pronunciation pairs, selected-sense forms and English option uniqueness still need the production quality process.",
+    "All new Chinese glosses are agent editorial renderings with traceable evidence; original ECDICT text remains immutable.",
+    "No forced POS switch was made where a noun and adjective are both legitimate, including mounting.",
+    "Original source physical row/parent/book references and unresolved ordinal or spelling anomalies remain visible."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "stage": "common-extra-marital-review",
+  "chunk": "0001",
+  "manifestHash": "5d77527698200ab6406258b5a6989dbad0b1d8fc4e7f54b4208e1e6234c7837c",
+  "stateHash": "2416616d67371d5ff778a8b7e294ce9316f6dd8cf76010cf600f4a568570b012",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "marital",
+      "entryHash": "15aa8b73c39a685eb856b7646f703bd8bd80a32937a6494e99a0e072ca8b7c6d",
+      "status": "needs-repair",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:02962",
+          "parentHeadword": "marry",
+          "relatedIndex": 1,
+          "page": 86,
+          "pdfPage": 91,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02962:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02962:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:02962:related:01",
+          "sourceHeadword": "marital",
+          "raw": "marital",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "marital"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:02962",
+          "parentHeadword": "marry",
+          "relatedIndex": 1,
+          "page": 86,
+          "pdfPage": 91,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02962:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02962:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:02962:related:01",
+          "sourceHeadword": "marital",
+          "raw": "marital",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "marital"
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

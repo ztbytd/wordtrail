@@ -1,0 +1,399 @@
+{
+  "schema": 1,
+  "label": "内容审核",
+  "reviewer": "内容审核",
+  "humanReviewed": false,
+  "frozen": true,
+  "reviewedAt": "2026-12-03T14:01:27.583Z",
+  "reviewed": 10,
+  "corrected": 10,
+  "rows": [
+    {
+      "id": "supportive",
+      "originalEntryHash": "a304b52396095677a24c7c9999e8010b0b88578cda3123761c539ff46611875e",
+      "newEntryHash": "17a12e10cef8ca4032d4ad55d354d719e12a4bc59e69eabfd50e0f5cd68632cc",
+      "decision": "修正后通过",
+      "findings": [
+        {
+          "context": 0,
+          "detail": "此处 supportive 是形容词，表示提供身体支撑的；释义“支撑”未体现所标形容词词性。三个例句中的物理支撑义本身成立。",
+          "field": "meaning",
+          "senseId": "supportive",
+          "suggestion": "将释义改为“起支撑作用的”。"
+        }
+      ],
+      "scope": "按当前英文和实际词性修正中文，不额外限定人物年龄或交通工具。supposedly另改为普通现实语境。",
+      "sources": [],
+      "changedContexts": [],
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0165.json",
+        "sha256": "1e55783126cc64f563948378c077004e5f1da01db40474f0545fc5088b452bee"
+      }
+    },
+    {
+      "id": "supposedly",
+      "originalEntryHash": "0b287b53167e6d94011eb7babf9821b8f32fef672f090eacfb0cfcfb338917c8",
+      "newEntryHash": "35be4e6d4913059edf0703bb0ffeb87d570024fd417c05a2c6efd9ddbab77eb1",
+      "decision": "修正后通过",
+      "findings": [
+        {
+          "context": 0,
+          "detail": "supposedly 表示据称、据推测或被认为如此，常暗示真实性存疑；不表示“想象上”。虚构背景并不使该词获得 imaginatively 的词义。",
+          "field": "meaning",
+          "senseId": "supposedly",
+          "suggestion": "将释义改为“据称；据信（但未必属实）”。"
+        },
+        {
+          "context": 1,
+          "detail": "“被想象为偶数”把 supposedly 所表达的据称或被认为如此改成了想象行为。",
+          "field": "translation",
+          "senseId": "supposedly",
+          "suggestion": "将“七被想象为偶数”改为“七据称是偶数”。"
+        },
+        {
+          "context": 2,
+          "detail": "“被设想为正方形”没有准确表达 supposedly 对该说法真实性的保留。",
+          "field": "translation",
+          "senseId": "supposedly",
+          "suggestion": "将“每个圆都被设想为正方形”改为“每个圆据称都是正方形”。"
+        },
+        {
+          "context": 3,
+          "detail": "“被设想为正数”将据称如此改成了设想如此。",
+          "field": "translation",
+          "senseId": "supposedly",
+          "suggestion": "将“零被设想为正数”改为“零据称是正数”。"
+        }
+      ],
+      "scope": "按当前英文和实际词性修正中文，不额外限定人物年龄或交通工具。supposedly另改为普通现实语境。",
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/supposedly?q=supposedly"
+      ],
+      "changedContexts": [
+        {
+          "senseId": "supposedly",
+          "context": 1,
+          "cloze": "She is ____ a fully qualified doctor, but nobody has verified her claim.",
+          "substitutions": [
+            {
+              "id": "supposedly",
+              "word": "supposedly",
+              "filled": "She is supposedly a fully qualified doctor, but nobody has verified her claim.",
+              "fits": true,
+              "reason": "据称而未核实的判断，符合原句明确的claim/advertisement与未检查条件。"
+            },
+            {
+              "id": "once",
+              "word": "once",
+              "filled": "She is once a fully qualified doctor, but nobody has verified her claim.",
+              "fits": false,
+              "reason": "is once用于这里的当前状态不构成普通自然的过去经历表达。"
+            },
+            {
+              "id": "partly",
+              "word": "partly",
+              "filled": "She is partly a fully qualified doctor, but nobody has verified her claim.",
+              "fits": false,
+              "reason": "fully/entirely/completely规定完整状态，与partly的部分程度相冲突。"
+            },
+            {
+              "id": "lately",
+              "word": "lately",
+              "filled": "She is lately a fully qualified doctor, but nobody has verified her claim.",
+              "fits": false,
+              "reason": "这里is加当前静态谓语不适用lately所要求的自然近期变化或持续时态表达。"
+            }
+          ]
+        },
+        {
+          "senseId": "supposedly",
+          "context": 2,
+          "cloze": "The device is ____ entirely waterproof, according to an advertisement nobody has checked.",
+          "substitutions": [
+            {
+              "id": "supposedly",
+              "word": "supposedly",
+              "filled": "The device is supposedly entirely waterproof, according to an advertisement nobody has checked.",
+              "fits": true,
+              "reason": "据称而未核实的判断，符合原句明确的claim/advertisement与未检查条件。"
+            },
+            {
+              "id": "once",
+              "word": "once",
+              "filled": "The device is once entirely waterproof, according to an advertisement nobody has checked.",
+              "fits": false,
+              "reason": "is once用于这里的当前状态不构成普通自然的过去经历表达。"
+            },
+            {
+              "id": "partly",
+              "word": "partly",
+              "filled": "The device is partly entirely waterproof, according to an advertisement nobody has checked.",
+              "fits": false,
+              "reason": "fully/entirely/completely规定完整状态，与partly的部分程度相冲突。"
+            },
+            {
+              "id": "lately",
+              "word": "lately",
+              "filled": "The device is lately entirely waterproof, according to an advertisement nobody has checked.",
+              "fits": false,
+              "reason": "这里is加当前静态谓语不适用lately所要求的自然近期变化或持续时态表达。"
+            }
+          ]
+        },
+        {
+          "senseId": "supposedly",
+          "context": 3,
+          "cloze": "The box is ____ completely empty, but nobody has checked whether it contains anything.",
+          "substitutions": [
+            {
+              "id": "supposedly",
+              "word": "supposedly",
+              "filled": "The box is supposedly completely empty, but nobody has checked whether it contains anything.",
+              "fits": true,
+              "reason": "据称而未核实的判断，符合原句明确的claim/advertisement与未检查条件。"
+            },
+            {
+              "id": "once",
+              "word": "once",
+              "filled": "The box is once completely empty, but nobody has checked whether it contains anything.",
+              "fits": false,
+              "reason": "is once用于这里的当前状态不构成普通自然的过去经历表达。"
+            },
+            {
+              "id": "partly",
+              "word": "partly",
+              "filled": "The box is partly completely empty, but nobody has checked whether it contains anything.",
+              "fits": false,
+              "reason": "fully/entirely/completely规定完整状态，与partly的部分程度相冲突。"
+            },
+            {
+              "id": "lately",
+              "word": "lately",
+              "filled": "The box is lately completely empty, but nobody has checked whether it contains anything.",
+              "fits": false,
+              "reason": "这里is加当前静态谓语不适用lately所要求的自然近期变化或持续时态表达。"
+            }
+          ]
+        }
+      ],
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0165.json",
+        "sha256": "1e55783126cc64f563948378c077004e5f1da01db40474f0545fc5088b452bee"
+      }
+    },
+    {
+      "id": "supposition",
+      "originalEntryHash": "82d344b7c255072e3161f47ce721bc40983eb36419b97346e6c9d5b4859548f2",
+      "newEntryHash": "ac7eb23df63077e3066ee5bac4c6978a89a24b6ce28e90013c882388fc10459a",
+      "decision": "修正后通过",
+      "findings": [
+        {
+          "context": 0,
+          "detail": "supposition 指未经证实的推测、假定或假设，不是泛指想像活动；例句也明确涉及接受某种可能性或提出未经证实的解释。",
+          "field": "meaning",
+          "senseId": "supposition",
+          "suggestion": "将释义改为“推测；假定”。"
+        },
+        {
+          "context": 1,
+          "detail": "定义中的 supposition 是未经证明而接受的假定，译为“想像”混淆了假定与想像。",
+          "field": "translation",
+          "senseId": "supposition",
+          "suggestion": "将句首“想像”改为“假定”。"
+        },
+        {
+          "context": 2,
+          "detail": "侦探提出的是无证据支持的推测；“想像”未准确体现 supposition 的判断性质。",
+          "field": "translation",
+          "senseId": "supposition",
+          "suggestion": "将“只是想像”改为“只是推测”。"
+        },
+        {
+          "context": 3,
+          "detail": "pure supposition 指纯属推测，而非单纯的想像活动。",
+          "field": "translation",
+          "senseId": "supposition",
+          "suggestion": "将“仅仅基于想像”改为“仅仅基于推测”。"
+        }
+      ],
+      "scope": "按当前英文和实际词性修正中文，不额外限定人物年龄或交通工具。supposedly另改为普通现实语境。",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/supposition"
+      ],
+      "changedContexts": [],
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0165.json",
+        "sha256": "1e55783126cc64f563948378c077004e5f1da01db40474f0545fc5088b452bee"
+      }
+    },
+    {
+      "id": "tempt",
+      "originalEntryHash": "3d1a742dc17c6e67ca2280123dbf829c6a3e90cca1b73f24e815ec05d45efe2a",
+      "newEntryHash": "06051e088cc6a833971855adeb1efe7ee9d20a4fa4f722812f363c83db065ea5",
+      "decision": "修正后通过",
+      "findings": [
+        {
+          "context": 2,
+          "detail": "英文 ticket 未指定交通工具，译为“机票”额外限定了乘飞机出行。",
+          "field": "translation",
+          "senseId": "tempt",
+          "suggestion": "将“半价机票”改为“半价票”。"
+        }
+      ],
+      "scope": "按当前英文和实际词性修正中文，不额外限定人物年龄或交通工具。supposedly另改为普通现实语境。",
+      "sources": [],
+      "changedContexts": [],
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0169.json",
+        "sha256": "3c208f67de918059254ca3af908bf2b4e2d475ff8e39562d643ec1b9bad358a9"
+      }
+    },
+    {
+      "id": "thereby",
+      "originalEntryHash": "a6de5ad85c109cfe087aefada6acd84a93b44fefd72f1c65bac5d6cca3d72767",
+      "newEntryHash": "2545b8d0be4c4eb1712ce3216a9ca317afcb650fceec20ca6eeb32ff940d14c1",
+      "decision": "修正后通过",
+      "findings": [
+        {
+          "context": 0,
+          "detail": "三个例句中的 thereby 均表示“通过这种方式／借此”，而非表推论结果的“因此”；现有释义未匹配实际教授的用法。",
+          "field": "meaning",
+          "senseId": "thereby",
+          "suggestion": "将释义改为“借此；通过这种方式”。"
+        }
+      ],
+      "scope": "按当前英文和实际词性修正中文，不额外限定人物年龄或交通工具。supposedly另改为普通现实语境。",
+      "sources": [],
+      "changedContexts": [],
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0170.json",
+        "sha256": "58b58a05de5947a35d283d311a69c45207d6115199694322bf9b566824bba4fa"
+      }
+    },
+    {
+      "id": "too",
+      "originalEntryHash": "469a0a0569124d1d4c582009fe9bf111eb9cd7a3541728708cfe798a85977975",
+      "newEntryHash": "6559c677f3e5741ed81a5d64adde1081afae6ff325a8e3ae56ed801cc18fdd77",
+      "decision": "修正后通过",
+      "findings": [
+        {
+          "context": 3,
+          "detail": "brother 未说明长幼，“哥哥”添加了比说话者年长的信息。",
+          "field": "translation",
+          "senseId": "too",
+          "suggestion": "将“我哥哥”改为“我的兄弟”，不限定长幼。"
+        }
+      ],
+      "scope": "按当前英文和实际词性修正中文，不额外限定人物年龄或交通工具。supposedly另改为普通现实语境。",
+      "sources": [],
+      "changedContexts": [],
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0172.json",
+        "sha256": "b06ac7e717f23d84727dedf2f1a5abc5266d4e636a88e6355bc134a2e7f4ad60"
+      }
+    },
+    {
+      "id": "transit",
+      "originalEntryHash": "c21d5b0f0917994c521c5192ea9588e7f45e911c8b5a7d7a4981c99c57386823",
+      "newEntryHash": "8c04e0aba5347534e6dabb782230de16f8926088e2953d9f5355997bd48b574e",
+      "decision": "修正后通过",
+      "findings": [
+        {
+          "context": 1,
+          "detail": "此处 in transit 表示货物正在运输途中，第3句也是运输义；释义“经过”未准确教出这些句子中的用法。",
+          "field": "meaning",
+          "senseId": "transit",
+          "suggestion": "释义补为“运输；过境”，涵盖货物运输和第2句的旅客过境用法。"
+        }
+      ],
+      "scope": "按当前英文和实际词性修正中文，不额外限定人物年龄或交通工具。supposedly另改为普通现实语境。",
+      "sources": [],
+      "changedContexts": [],
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0174.json",
+        "sha256": "cce1303e7ba933fa236a8bfe7b53f7b28cf73e3278313f47a2bdbe773798b4a1"
+      }
+    },
+    {
+      "id": "weekday",
+      "originalEntryHash": "b6762a32d2be86be8aa88f8fc00b6faf14589d14010dc8dea58fc374bd91c1ef",
+      "newEntryHash": "5b894ab65925688cd7a546c68bb8956600c8af0deb6662eda1480465e7879937",
+      "decision": "修正后通过",
+      "findings": [
+        {
+          "context": 0,
+          "detail": "释义“周日”通常指星期日，与三个语境明确教授的星期一至星期五相反；句子译文中的“工作日”正确。",
+          "field": "meaning",
+          "senseId": "weekday",
+          "suggestion": "将释义改为“工作日（星期一至星期五）”。"
+        }
+      ],
+      "scope": "按当前英文和实际词性修正中文，不额外限定人物年龄或交通工具。supposedly另改为普通现实语境。",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/weekday"
+      ],
+      "changedContexts": [],
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0183.json",
+        "sha256": "469b02aca424ea9cdd04b9eb3ea2881878982fff18c4e243a8776f1ddfa50bd5"
+      }
+    },
+    {
+      "id": "whichever",
+      "originalEntryHash": "4b7774964b3ef509e49a9a464e763f4eb5ea05c050b384a8649686f07848d918",
+      "newEntryHash": "3b36294372765e4a9e79f175407b7f1db6646960d9c200c7a9c65a073fd93c05",
+      "decision": "修正后通过",
+      "findings": [
+        {
+          "context": 0,
+          "detail": "释义中的“那一个”指特定的那个，不能表达 whichever 所表示的任意选择；此处“那”应为“哪”。",
+          "field": "meaning",
+          "senseId": "whichever",
+          "suggestion": "将“无论那一个”改为“无论哪一个”。"
+        }
+      ],
+      "scope": "按当前英文和实际词性修正中文，不额外限定人物年龄或交通工具。supposedly另改为普通现实语境。",
+      "sources": [],
+      "changedContexts": [],
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0184.json",
+        "sha256": "47b8c365dbf33fb8180d2aba478fca87243a677bb2b36d29929b58584241fd13"
+      }
+    },
+    {
+      "id": "yours",
+      "originalEntryHash": "7bdd2f6b4ce8168f575c3aa5f38806463c053867b9141067edd3b1e0d2bc8b73",
+      "newEntryHash": "f47c2bca4aa031f2122104f74e50eb69b90571508de2218e68a1ad2ff416e602",
+      "decision": "修正后通过",
+      "findings": [
+        {
+          "context": 2,
+          "detail": "sister 未说明年龄大小，译为“姐姐”增加了她比听话者年长的信息。",
+          "field": "translation",
+          "senseId": "yours",
+          "suggestion": "将“不是你姐姐的”改为“不是你姐姐或妹妹的”。"
+        }
+      ],
+      "scope": "按当前英文和实际词性修正中文，不额外限定人物年龄或交通工具。supposedly另改为普通现实语境。",
+      "sources": [],
+      "changedContexts": [],
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0187.json",
+        "sha256": "d6e5d66112cc681540b72e25611c17f30eef241bc16c8f5ffc35633c89d4dacc"
+      }
+    }
+  ],
+  "checks": {
+    "structure": 0,
+    "contentErrors": 0
+  },
+  "limits": [
+    "英文原句未改变的修订沿用已有逐选项检查；新英文3句另列12次精确替换。"
+  ],
+  "independentEnglishCheck": {
+    "entryId": "supposedly",
+    "scope": "当前3条新英文、12个原样替换，未检出普通第二答案；once/partly/lately的排除理由逐句核对。",
+    "proposalEntryHash": "35be4e6d4913059edf0703bb0ffeb87d570024fd417c05a2c6efd9ddbab77eb1",
+    "reviewedAt": "2026-12-03T14:05:40.950Z"
+  }
+}

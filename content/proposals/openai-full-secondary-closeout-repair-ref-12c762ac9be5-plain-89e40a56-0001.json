@@ -1,0 +1,173 @@
+[
+  {
+    "id": "everybody",
+    "word": "everybody",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈevribɒdi/",
+      "us": "/ˈevribɑːdi/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "everybody",
+        "pos": "pron.",
+        "meaning": "每个人",
+        "contexts": [
+          {
+            "cloze": "____ is required to register individually; this rule applies to all participants without exception.",
+            "translation": "每个人都必须单独登记；这项规定适用于所有参与者，无一例外。",
+            "level": 1
+          },
+          {
+            "cloze": "____ has an assigned seat; every guest's name appears on the seating chart.",
+            "translation": "每个人都有指定的座位；每位客人的名字都列在座位表上。",
+            "level": 2
+          },
+          {
+            "cloze": "____ is invited to the village feast; no villager is excluded, young or old.",
+            "translation": "每个人都受邀参加村里的宴席；无论老少，没有一个村民被排除在外。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "we",
+          "her",
+          "me"
+        ],
+        "collocations": [
+          "everybody else",
+          "everybody involved"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may",
+    "word": "may",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/meɪ/",
+      "us": "/meɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "may",
+        "pos": "aux.",
+        "meaning": "可能",
+        "contexts": [
+          {
+            "cloze": "Although neither expected nor likely, the volcano ____ have erupted yesterday; nobody knows whether it did.",
+            "translation": "虽然事先没有人预料到，而且可能性也不大，但这座火山昨天可能喷发过；没有人知道究竟是否发生过喷发。",
+            "level": 1
+          },
+          {
+            "cloze": "Despite being unexpected and improbable, the signal ____ have come from space yesterday; its origin remains unknown.",
+            "translation": "尽管出乎意料且可能性很小，昨天的信号仍可能来自太空；其来源尚不清楚。",
+            "level": 2
+          },
+          {
+            "cloze": "An unexpected frost ____ have occurred here last night, but it remains an unlikely, unverified possibility.",
+            "translation": "昨晚这里可能出现过一场意料之外的霜冻，但这仍只是一种可能性很小、未经证实的情况。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "can",
+          "ought_to",
+          "shall"
+        ],
+        "collocations": [
+          "may have happened",
+          "may be true",
+          "may occur"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "though",
+    "word": "though",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ðəʊ/",
+      "us": "/ðoʊ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "though",
+        "pos": "adv.",
+        "meaning": "然而",
+        "contexts": [
+          {
+            "cloze": "Four is always divisible by four; two never is, ____.",
+            "translation": "四总能被四整除；然而，二永远不能。",
+            "level": 1
+          },
+          {
+            "cloze": "Every positive number has a reciprocal; zero never does, ____.",
+            "translation": "每个正数都有倒数；然而，零永远没有倒数。",
+            "level": 2
+          },
+          {
+            "cloze": "Every square has four sides; no triangle ever does, ____.",
+            "translation": "每个正方形都有四条边；然而，任何三角形都不可能有四条边。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "first",
+          "already",
+          "partly"
+        ],
+        "collocations": []
+      }
+    ]
+  },
+  {
+    "id": "whereby",
+    "word": "whereby",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/weəˈbaɪ/",
+      "us": "/werˈbaɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "whereby",
+        "pos": "adv.",
+        "meaning": "靠什么",
+        "contexts": [
+          {
+            "cloze": "____ shall we cross the river: by boat or by bridge?",
+            "translation": "我们该靠什么过河：乘船还是走桥？",
+            "level": 1
+          },
+          {
+            "cloze": "____ shall we fasten the lid: with screws or with glue?",
+            "translation": "我们该靠什么固定盖子：用螺丝还是用胶水？",
+            "level": 2
+          },
+          {
+            "cloze": "____ can we power this pump without electricity: by hand or by steam?",
+            "translation": "没有电，我们能靠什么驱动这台水泵：靠人力还是靠蒸汽？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "perhaps",
+          "oftentimes",
+          "afterward"
+        ],
+        "collocations": []
+      }
+    ]
+  }
+]

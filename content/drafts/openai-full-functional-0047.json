@@ -1,0 +1,226 @@
+[
+  {
+    "id": "which",
+    "word": "which",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/wɪtʃ/",
+      "uk": "/wɪtʃ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "which",
+        "pos": "pron.",
+        "meaning": "哪一个",
+        "contexts": [
+          {
+            "cloze": "____ of these two keys do you use to unlock the garage?",
+            "translation": "这两把钥匙中，你用哪一把打开车库？",
+            "level": 1
+          },
+          {
+            "cloze": "____ of these three routes should we take to reach the airport?",
+            "translation": "这三条路线中，我们应该走哪一条去机场？",
+            "level": 2
+          },
+          {
+            "cloze": "____ of these four cups did you fill with hot tea?",
+            "translation": "这四个杯子中，你往哪一个里面倒满了热茶？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "who",
+          "it",
+          "something"
+        ],
+        "collocations": [
+          "which of them",
+          "which of the two"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "who",
+    "word": "who",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/huː/",
+      "us": "/huː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "who",
+        "pos": "pron.",
+        "meaning": "谁",
+        "contexts": [
+          {
+            "cloze": "____ do you think wrote this letter, given its unfamiliar handwriting?",
+            "translation": "这封信的笔迹很陌生，你觉得是谁写的？",
+            "level": 1
+          },
+          {
+            "cloze": "____ does the witness say drove the red car through the gate?",
+            "translation": "据目击者所说，是谁开着那辆红色汽车穿过了大门？",
+            "level": 2
+          },
+          {
+            "cloze": "____ did you say won the race by three seconds?",
+            "translation": "你刚才说是谁以三秒的优势赢得了比赛？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "you",
+          "everyone",
+          "anyone"
+        ],
+        "collocations": [
+          "who else",
+          "who exactly",
+          "who on earth"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whom",
+    "word": "whom",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/huːm/",
+      "uk": "/huːm/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "whom",
+        "pos": "pron.",
+        "meaning": "谁",
+        "contexts": [
+          {
+            "cloze": "Please specify to ____ I should send this invitation, including the recipient's full name.",
+            "translation": "请说明我应该把这份邀请函寄给谁，并提供收件人的全名。",
+            "level": 1
+          },
+          {
+            "cloze": "The officer asked with ____ I had traveled, requesting my companion's name.",
+            "translation": "那位警官问我曾与谁同行，并要求提供同伴的姓名。",
+            "level": 2
+          },
+          {
+            "cloze": "We must establish from ____ this anonymous letter came before we can identify its author.",
+            "translation": "我们必须先查明这封匿名信来自谁，才能确定写信人的身份。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "whose",
+          "her",
+          "herself"
+        ],
+        "collocations": [
+          "to whom",
+          "with whom",
+          "from whom"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whose",
+    "word": "whose",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/huːz/",
+      "uk": "/huːz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "whose",
+        "pos": "pron.",
+        "meaning": "谁的",
+        "contexts": [
+          {
+            "cloze": "Please tell me ____ this coat is; I need to return it to its owner.",
+            "translation": "请告诉我这件外套是谁的；我需要把它还给失主。",
+            "level": 1
+          },
+          {
+            "cloze": "We know what this bag contains, but ____ is it, and who owns it?",
+            "translation": "我们知道这个包里装着什么，但它是谁的，主人是谁？",
+            "level": 2
+          },
+          {
+            "cloze": "I know who made this violin, but ____ is it now, and who owns it?",
+            "translation": "我知道这把小提琴是谁制作的，但它现在是谁的，归谁所有？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "yours",
+          "them",
+          "himself"
+        ],
+        "collocations": [
+          "whose is this",
+          "whose are these",
+          "find out whose it is"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "why",
+    "word": "why",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/waɪ/",
+      "uk": "/waɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "why",
+        "pos": "adv.",
+        "meaning": "为什么",
+        "contexts": [
+          {
+            "cloze": "I wonder ____ ice floats when most solids sink in their own liquids.",
+            "translation": "大多数固体都会沉入自身熔化成的液体中，我想知道为什么冰却会浮起来。",
+            "level": 1
+          },
+          {
+            "cloze": "She asked ____ the alarm rang, not what time it rang.",
+            "translation": "她问的是警报为什么响了，而不是几点响的。",
+            "level": 2
+          },
+          {
+            "cloze": "The question is ____ salt melts ice, not whether it actually does.",
+            "translation": "问题在于盐为什么能使冰融化，而不是它究竟能不能使冰融化。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "afterwards",
+          "eventually",
+          "nonetheless"
+        ],
+        "collocations": [
+          "wonder why",
+          "ask why",
+          "explain why"
+        ]
+      }
+    ]
+  }
+]

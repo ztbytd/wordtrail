@@ -1,0 +1,229 @@
+[
+  {
+    "id": "pc",
+    "word": "PC",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌpiː ˈsiː/",
+      "uk": "/ˌpiː ˈsiː/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "pc",
+        "pos": "abbr.",
+        "meaning": "个人电脑",
+        "contexts": [
+          {
+            "cloze": "The abbreviation ____ stands for personal computer, a machine designed for one user's computing tasks.",
+            "translation": "这个缩写代表个人电脑，即为单个用户处理计算任务而设计的机器。",
+            "level": 1
+          },
+          {
+            "cloze": "Unlike a television, this ____ is a desktop computer with replaceable memory and a processor.",
+            "translation": "与电视不同，这台个人电脑是台式计算机，配有可更换的内存和处理器。",
+            "level": 2
+          },
+          {
+            "cloze": "Each employee received a ____, meaning a personal computer, to run spreadsheets and write reports.",
+            "translation": "每位员工都领到了一台个人电脑，用于运行电子表格软件和撰写报告。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tv",
+          "iot",
+          "apt_2259caae"
+        ],
+        "collocations": [
+          "desktop PC",
+          "laptop PC",
+          "PC software"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pe",
+    "word": "PE",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌpiː ˈiː/",
+      "uk": "/ˌpiː ˈiː/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "pe",
+        "pos": "abbr.",
+        "meaning": "体育",
+        "contexts": [
+          {
+            "cloze": "On our timetable, ____ abbreviates physical education, the subject devoted to exercise and sports.",
+            "translation": "在我们的课程表上，体育课用缩写表示，这门课专门进行身体锻炼和体育运动。",
+            "level": 1
+          },
+          {
+            "cloze": "____ stands for physical education, so these lessons develop fitness through exercise rather than computer programming.",
+            "translation": "这个缩写代表体育，因此这些课通过锻炼而非计算机编程来增强体能。",
+            "level": 2
+          },
+          {
+            "cloze": "In ____, short for physical education, pupils practise movement skills through running and team sports.",
+            "translation": "在简称为体育的身体教育课上，学生通过跑步和团队运动练习动作技能。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tv",
+          "ai",
+          "pc"
+        ],
+        "collocations": [
+          "PE lesson",
+          "PE teacher",
+          "PE kit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p_m_36e11c18",
+    "word": "p.m.",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌpiː ˈem/",
+      "us": "/ˌpiː ˈem/"
+    },
+    "kind": "abbreviation",
+    "senses": [
+      {
+        "id": "p_m_36e11c18",
+        "pos": "abbr.",
+        "meaning": "下午",
+        "contexts": [
+          {
+            "cloze": "The meeting starts at 3 ____ today, three hours after noon.",
+            "translation": "会议今天下午三点开始，也就是正午过后三小时。",
+            "level": 1
+          },
+          {
+            "cloze": "Our train leaves at 8 ____ tonight, four hours before midnight.",
+            "translation": "我们的火车今晚八点发车，也就是午夜前四小时。",
+            "level": 2
+          },
+          {
+            "cloze": "Lunch begins at 12:30 ____, thirty minutes after noon rather than midnight.",
+            "translation": "午餐十二点半开始，是正午过后三十分钟，而不是午夜过后。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "bc",
+          "mrs",
+          "ms"
+        ],
+        "collocations": [
+          "at 3 p.m.",
+          "by 5 p.m.",
+          "from 2 p.m. to 4 p.m."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aboard",
+    "word": "aboard",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈbɔrd/",
+      "uk": "/əˈbɔːd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "aboard",
+        "pos": "adv.",
+        "meaning": "在船上",
+        "contexts": [
+          {
+            "cloze": "All six passengers were ____ when the boat carried them away from shore.",
+            "translation": "船载着六名乘客离开岸边时，他们全都在船上。",
+            "level": 1
+          },
+          {
+            "cloze": "The sailors are ____ now, standing on the ship's deck rather than the pier.",
+            "translation": "水手们现在都在船上，站在甲板上，而不是码头上。",
+            "level": 2
+          },
+          {
+            "cloze": "Everyone remained ____ as the ferry crossed the river; nobody waited ashore.",
+            "translation": "渡船过河时，所有人都留在船上，没有人在岸上等候。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "invariably",
+          "hardly",
+          "quite"
+        ],
+        "collocations": [
+          "go aboard",
+          "come aboard",
+          "remain aboard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "above",
+    "word": "above",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈbʌv/",
+      "uk": "/əˈbʌv/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "above",
+        "pos": "prep.",
+        "meaning": "在上方",
+        "contexts": [
+          {
+            "cloze": "The lamp hangs two meters ____ the table, directly over its center.",
+            "translation": "灯悬挂在桌子上方两米处，正对着桌面中央。",
+            "level": 1
+          },
+          {
+            "cloze": "The drone hovered ten meters ____ the roof, with the roof directly underneath.",
+            "translation": "无人机在屋顶上方十米处悬停，屋顶就在它的正下方。",
+            "level": 2
+          },
+          {
+            "cloze": "Her bedroom is one floor ____ mine, directly overhead rather than beside it.",
+            "translation": "她的卧室比我的高一层，就在正上方，而不是旁边。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "by",
+          "at",
+          "in"
+        ],
+        "collocations": [
+          "above the table",
+          "above the roof",
+          "above my head"
+        ]
+      }
+    ]
+  }
+]

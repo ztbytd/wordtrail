@@ -1,0 +1,226 @@
+[
+  {
+    "id": "fifty",
+    "word": "fifty",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈfɪfti/",
+      "uk": "/ˈfɪfti/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "fifty",
+        "pos": "num.",
+        "meaning": "五十",
+        "contexts": [
+          {
+            "cloze": "Half of one hundred is ____, which also equals five times ten.",
+            "translation": "一百的一半是五十，也等于五乘以十。",
+            "level": 1
+          },
+          {
+            "cloze": "In US currency, ____ cents equal half a dollar, or five dimes.",
+            "translation": "在美国货币体系中，五十美分等于半美元，也就是五枚十美分硬币。",
+            "level": 2
+          },
+          {
+            "cloze": "Their ____ years of marriage equal five decades, or half a century.",
+            "translation": "他们五十年的婚姻时光相当于五个十年，也就是半个世纪。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "thirty",
+          "thirteen",
+          "twelve"
+        ],
+        "collocations": [
+          "fifty percent",
+          "fifty years",
+          "fifty dollars"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "first",
+    "word": "first",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/fɝːst/",
+      "uk": "/fɜːst/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "first",
+        "pos": "adv.",
+        "meaning": "首先",
+        "contexts": [
+          {
+            "cloze": "To make tea, ____ of all, boil water; only then add the leaves.",
+            "translation": "泡茶时，首先把水烧开，然后再放入茶叶。",
+            "level": 1
+          },
+          {
+            "cloze": "Before painting, ____ of all, clean the wall; apply primer as the second step.",
+            "translation": "刷漆前，首先清洁墙面；第二步是涂底漆。",
+            "level": 2
+          },
+          {
+            "cloze": "For safety, ____ and foremost, disconnect the power before touching any wires.",
+            "translation": "为了安全，首先也是最重要的是，在触碰任何电线之前切断电源。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ultimately",
+          "gradually",
+          "sometimes"
+        ],
+        "collocations": [
+          "first of all",
+          "first and foremost"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "five",
+    "word": "five",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/faɪv/",
+      "us": "/faɪv/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "five",
+        "pos": "num.",
+        "meaning": "五",
+        "contexts": [
+          {
+            "cloze": "Write ____: it equals two plus three and is halfway between four and six.",
+            "translation": "写下五：它等于二加三，也正好位于四和六的中间。",
+            "level": 1
+          },
+          {
+            "cloze": "A pentagon has ____ sides, and its interior angles total 540 degrees.",
+            "translation": "五边形有五条边，内角和为五百四十度。",
+            "level": 2
+          },
+          {
+            "cloze": "The office opens ____ days weekly, Monday through Friday, and closes on both weekend days.",
+            "translation": "办公室每周开放五天，从星期一到星期五，周末两天都不开放。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "three",
+          "seven",
+          "eight"
+        ],
+        "collocations": [
+          "five minutes",
+          "five people",
+          "five days"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "for",
+    "word": "for",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/fɔːr/",
+      "uk": "/fɔː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "for",
+        "pos": "prep.",
+        "meaning": "为",
+        "contexts": [
+          {
+            "cloze": "This present is ____ you alone; your name identifies its intended recipient.",
+            "translation": "这份礼物只送给你；上面的名字标明你就是收礼人。",
+            "level": 1
+          },
+          {
+            "cloze": "Please knit gloves ____ Dad to wear; give them to him on his birthday.",
+            "translation": "请为爸爸织手套，给他戴；在他生日那天送给他。",
+            "level": 2
+          },
+          {
+            "cloze": "This scholarship is ____ nurses only; applicants must hold a nursing qualification.",
+            "translation": "这项奖学金专为护士设立；申请者必须持有护理资格证书。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "besides",
+          "plus",
+          "without"
+        ],
+        "collocations": [
+          "a gift for you",
+          "knit gloves for Dad",
+          "a scholarship for nurses"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "forever",
+    "word": "forever",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/fərˈevər/",
+      "uk": "/fərˈevə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "forever",
+        "pos": "adv.",
+        "meaning": "永远",
+        "contexts": [
+          {
+            "cloze": "In this legend, the immortal king will live ____, never aging and never dying.",
+            "translation": "在这个传说中，长生不老的国王将永远活着，既不会衰老，也不会死去。",
+            "level": 1
+          },
+          {
+            "cloze": "This mathematical process continues ____, with infinitely many steps and no final step.",
+            "translation": "这个数学过程会永远继续下去，步骤有无穷多个，没有最后一步。",
+            "level": 2
+          },
+          {
+            "cloze": "The eternal curse will last ____, with no ending at any future time.",
+            "translation": "这个永恒的诅咒将永远持续下去，在未来任何时候都不会结束。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rarely",
+          "almost",
+          "over"
+        ],
+        "collocations": [
+          "live forever",
+          "last forever",
+          "continue forever"
+        ]
+      }
+    ]
+  }
+]

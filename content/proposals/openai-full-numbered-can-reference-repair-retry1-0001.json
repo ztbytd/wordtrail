@@ -1,0 +1,50 @@
+[
+  {
+    "id": "can",
+    "word": "can",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/kæn/",
+      "us": "/kæn/"
+    },
+    "forms": [
+      "could"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "can",
+        "pos": "aux.",
+        "meaning": "能（表示能力）",
+        "contexts": [
+          {
+            "cloze": "How far ____ you swim unaided now: demonstrated ability, not advice, predictions, or plans?",
+            "translation": "你现在不借助外力能游多远？问的是已经展示出来的能力，不是建议、预测或计划。",
+            "level": 1
+          },
+          {
+            "cloze": "How much weight ____ you lift now: your tested capacity, not advice, predictions, or plans?",
+            "translation": "你现在能举起多重的东西？问的是经过测试的实际能力，不是建议、预测或计划。",
+            "level": 2
+          },
+          {
+            "cloze": "How fast ____ you read Braille now: measured ability, not recommendations, predictions, or intentions?",
+            "translation": "你现在读盲文能有多快？问的是实际测得的能力，不是建议、预测或意愿。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "shall",
+          "ought_to",
+          "should"
+        ],
+        "collocations": [
+          "can swim unaided",
+          "can lift weights",
+          "can read Braille"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,3118 @@
+{
+  "schema": 1,
+  "kind": "agent-independent-gateway-family-ten-concurrency-generation-blind-sample",
+  "createdAt": "2026-12-03T10:06:37.404Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "published": false,
+  "paidApiCalls": 0,
+  "upstreamModelAuthenticityVerified": false,
+  "scope": "Ten machine-accepted family-nva entries with saved actual xigong-us generation dispatched at or after the pinned ten-concurrency trial start. English-only opaque rows were saved and assessed independently before reading selected entry contexts/translations or per-row keyed mapping; model review conclusions were not used as a correctness criterion. This is agent QA evidence only.",
+  "selection": {
+    "seed": "xigong-family-ten-concurrency-independent-sample-20261203-v1",
+    "phase": "family-nva",
+    "eligibleSnapshotCount": 154,
+    "entryIds": [
+      "descent",
+      "dynamics",
+      "diplomatic",
+      "cyclist",
+      "defiant",
+      "defiance",
+      "dominance",
+      "elective",
+      "difficulty",
+      "domination"
+    ],
+    "method": "Completed unlocked chunks, machine accepted with current unique canonical hash, saved raw generate content, actual phaseTransports.generate xigong-us dispatchedAt >= frozen experiment.trialStartedAt. SHA256(seed+NUL+id): first 3 explicit hard metadata risk IDs, then 7 remaining. Independent opaque row/choice shuffle.",
+    "explicitHighRiskEntries": [
+      {
+        "entryId": "descent",
+        "reason": "Confusable pronunciation/spelling with descend and decent."
+      },
+      {
+        "entryId": "dynamics",
+        "reason": "Final-s noun with subject/uncountability and pronunciation risks."
+      },
+      {
+        "entryId": "diplomatic",
+        "reason": "Derived adjective stress, meaning and inappropriate verb forms."
+      }
+    ],
+    "experiment": {
+      "file": ".local/vocabulary-openai/concurrency-trial-20261203/experiment.json",
+      "sha256": "3a3735e35ed8fe58a0ca5fb76f8fb26d2cb7ad967e7244bbe0bf211c9ed877be",
+      "trialStartedAt": "2026-12-03T09:54:31.871Z",
+      "trialStartedAtEpochMs": 1796291671871,
+      "configuredConcurrency": 10
+    },
+    "sourceManifest": {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/family-nva/manifest.json",
+      "sha256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9"
+    },
+    "sourceSummarySnapshot": {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/family-nva/summary.json",
+      "sha256": "68c12bbb4e280ff22d8d88d43f082c4fac80d8d7ed3ce8554d4356319a50ad9e"
+    },
+    "completedChunkIds": [
+      "0017",
+      "0020",
+      "0018",
+      "0015",
+      "0016",
+      "0019",
+      "0021"
+    ],
+    "oldCachedGenerationIncluded": false,
+    "globalProviderLabelUsedForEligibility": false,
+    "aggregateSnapshotAtomic": false,
+    "concurrencyAttribution": "Selected by actual per-record generation dispatch timestamp during configured-ten operation, not by review time, saved state update time or global provider label. This does not assert ten HTTP requests were active at every selected instant.",
+    "samplingLimitation": "Fixed-seed stratified snapshot of completed accepted entries; rejected/pending entries are outside this sample and it is not a statistical or causal comparison with five-concurrency production."
+  },
+  "blindDesign": {
+    "perRowExpectedChoiceHiddenDuringEnglishJudgement": true,
+    "contextTranslationsHiddenDuringEnglishJudgement": true,
+    "opaqueChoiceIds": true,
+    "independentlyShuffledRowsAndChoices": true,
+    "targetIdsVisibleDuringEligibilityAndRiskStratification": true,
+    "fullyTargetUnseen": false,
+    "generationReviewConclusionsUsedForJudgement": false,
+    "englishJudgementsSavedBeforeExpectedMappingComparison": true
+  },
+  "privateBlindEvidence": [
+    {
+      "path": ".local/xigong-family-ten-concurrency-blind-sample-manifest.json",
+      "sha256": "589e7e170679003fe5781e010d9457d43c4bb1684fd3725f79f592bfbc97e2e7"
+    },
+    {
+      "path": ".local/xigong-family-ten-concurrency-blind-sample-input.json",
+      "sha256": "c2d6ca8f3f43053e783a530ce48721597a0064ffe64a8f3188eadff3c994a5dc"
+    },
+    {
+      "path": ".local/xigong-family-ten-concurrency-blind-sample-review.json",
+      "sha256": "040f199de6dd198188b9c00e224094e8f6990d62c028d979f934b8d1b1fb5490"
+    }
+  ],
+  "counts": {
+    "entries": 10,
+    "contexts": 30,
+    "exactSubstitutionsConsidered": 120,
+    "ordinarySingletonRows": 30,
+    "multipleOrdinaryReadingRows": 0,
+    "noOrdinaryAnswerRows": 0,
+    "confirmedEnglishLanguageDefects": 0,
+    "confirmedIpaDefects": 0,
+    "confirmedFormsDefects": 0,
+    "materialChineseTranslationDefects": 0,
+    "warningItems": 2,
+    "forceRepairEntries": 0
+  },
+  "sourceFreshness": {
+    "experimentByteSHARecheckedBeforeReport": true,
+    "manifestByteSHARecheckedBeforeReport": true,
+    "selectedStateByteSHAsRecheckedBeforeReport": true,
+    "selectedCanonicalEntryHashesRecheckedBeforeReport": true,
+    "uniqueSelectedIdsAcrossCurrentCanonicalDrafts": true,
+    "producerOrStateModified": false
+  },
+  "dictionaryEvidence": [
+    {
+      "url": "https://www.collinsdictionary.com/dictionary/english/descent",
+      "supports": "Physical downward movement sense, pronunciation and plural descents.",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/dynamics",
+      "supports": "Physics discipline sense explicitly uses singular is; other group/music senses differ.",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/diplomatic",
+      "supports": "Foreign-relations adjective sense and UK/US stress.",
+      "checkedAt": "2026-12-03"
+    }
+  ],
+  "entries": [
+    {
+      "entryId": "descent",
+      "entryHash": "477e60c62c7095054fbaf1f4176c6ebd85ee0bf64eee611ad03025b1d861e467",
+      "word": "descent",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": "Confusable pronunciation/spelling with descend and decent.",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01392",
+          "parentHeadword": "descend",
+          "relatedIndex": 0,
+          "page": 49,
+          "pdfPage": 54,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01392:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01392:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01392:related:00",
+          "sourceHeadword": "descent",
+          "raw": "descent",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "descent"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01392",
+          "parentHeadword": "descend",
+          "relatedIndex": 0,
+          "page": 49,
+          "pdfPage": 54,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01392:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01392:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01392:related:00",
+          "sourceHeadword": "descent",
+          "raw": "descent",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "descent"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0017",
+        "recordId": "1",
+        "recordIds": [
+          "depression",
+          "deprivation",
+          "derivative",
+          "derivation",
+          "descent"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0017/state.json",
+        "stateSHA256": "b568571d2cd46f339ccf52775470cfdbfc9d89f3c94848fe2bc16fd32197e730",
+        "savedConcurrency": 10,
+        "canonicalFile": "content/drafts/openai-full-family-nva-0017.json",
+        "canonicalFileSHA256": "6fb085bd014bb0a21f05961c4eb077c5ec608165b1e64bd8b36241f99f1f50ce",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "4b2496bfcd58429e79ac672aba7f75fbd8653fa513ab9ab1ee895a16e77d25f6",
+        "generateRawResponseSHA256": "b1ec39e8754c3e3050ad75ed4ed37f41f27cf69c1cf049a15cb9c7fa448708d6",
+        "rawHashMeaning": "Saved generateRawResponse.content UTF8 SHA and JSON.stringify(saved generateRawResponse) SHA; not wire HTTP bytes.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291767596
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291841880
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3453,
+          "completion_tokens": 2739,
+          "total_tokens": 6192,
+          "prompt_tokens_details": {
+            "cached_tokens": 449
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1554
+          }
+        },
+        "cachedGenerationIncluded": false,
+        "actualGenerateDispatchedAfterTrialStart": true
+      },
+      "candidateSources": [
+        {
+          "id": "crisis",
+          "word": "crisis",
+          "meaning": "危机",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/crisis",
+          "entryHash": "7ab6b003b8e45e4f3175b22860b221211434feb59d6acc564bcb7fc597f9187b",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "description",
+          "word": "description",
+          "meaning": "描述；说明",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/description",
+          "entryHash": "7a0ac4ac77d0267f71bbf9ce7eb1cae550ddb070f657df06d6682da87e96d830",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "foundation",
+          "word": "foundation",
+          "meaning": "基础；地基；基金会",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/foundation",
+          "entryHash": "ab66bb5e56dad1632cdffa911c3fb81d943047477a370699810e99dd0f97b025",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "Consistent physical downward movement; not ancestry or an attack.",
+        "ipa": "UK/US /dɪˈsent/ agrees with Collins, with no decent/descend stress confusion.",
+        "forms": "descents is attested as the plural of separate downward journeys.",
+        "translation": "飞机、降落伞和气球语境均保留下降方向、速度或终点；降落译义在本组语境内成立。",
+        "sources": [
+          "https://www.collinsdictionary.com/dictionary/english/descent",
+          "https://www.collinsdictionary.com/dictionary/english-pronunciations/descent"
+        ]
+      },
+      "rows": [
+        {
+          "id": "r_c0ae57b7afc96c6c",
+          "chosen": [
+            "o_c5b94917c721"
+          ],
+          "substitutions": [
+            {
+              "id": "o_c5b94917c721",
+              "word": "descent",
+              "sentence": "The aircraft began its descent from cruising altitude, losing five hundred feet each minute.",
+              "ordinaryFit": true,
+              "reason": "Downward movement and decreasing altitude directly support descent."
+            },
+            {
+              "id": "o_668ee43b5d56",
+              "word": "crisis",
+              "sentence": "The aircraft began its crisis from cruising altitude, losing five hundred feet each minute.",
+              "ordinaryFit": false,
+              "reason": "Crisis denotes a critical situation, not the specified downward movement; slowing a skydiver's crisis is not an ordinary substitution."
+            },
+            {
+              "id": "o_7dbc05907469",
+              "word": "foundation",
+              "sentence": "The aircraft began its foundation from cruising altitude, losing five hundred feet each minute.",
+              "ordinaryFit": false,
+              "reason": "Foundation does not name downward movement or an event that altitude can describe."
+            },
+            {
+              "id": "o_8055d2cacf6e",
+              "word": "description",
+              "sentence": "The aircraft began its description from cruising altitude, losing five hundred feet each minute.",
+              "ordinaryFit": false,
+              "reason": "A description is an account; the aircraft or balloon does not begin a description through losing altitude."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "descent",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_c5b94917c721",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_ef0e3a5c76982009",
+          "chosen": [
+            "o_e51ae556219d"
+          ],
+          "substitutions": [
+            {
+              "id": "o_d261bea15287",
+              "word": "crisis",
+              "sentence": "During the balloon's controlled crisis, its altitude steadily decreased until the basket touched the field.",
+              "ordinaryFit": false,
+              "reason": "Crisis denotes a critical situation, not the specified downward movement; slowing a skydiver's crisis is not an ordinary substitution."
+            },
+            {
+              "id": "o_44cc7fdac4f2",
+              "word": "foundation",
+              "sentence": "During the balloon's controlled foundation, its altitude steadily decreased until the basket touched the field.",
+              "ordinaryFit": false,
+              "reason": "Foundation does not name downward movement or an event that altitude can describe."
+            },
+            {
+              "id": "o_e51ae556219d",
+              "word": "descent",
+              "sentence": "During the balloon's controlled descent, its altitude steadily decreased until the basket touched the field.",
+              "ordinaryFit": true,
+              "reason": "Downward movement and decreasing altitude directly support descent."
+            },
+            {
+              "id": "o_b7c8b220efc9",
+              "word": "description",
+              "sentence": "During the balloon's controlled description, its altitude steadily decreased until the basket touched the field.",
+              "ordinaryFit": false,
+              "reason": "A description is an account; the aircraft or balloon does not begin a description through losing altitude."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "descent",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_e51ae556219d",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_d8a9d721a7f7fc50",
+          "chosen": [
+            "o_1beac6c12800"
+          ],
+          "substitutions": [
+            {
+              "id": "o_abe2e4f4d337",
+              "word": "foundation",
+              "sentence": "The parachute slowed the skydiver's foundation, reducing downward speed before contact with the ground.",
+              "ordinaryFit": false,
+              "reason": "A foundation is not downward movement to be slowed by a parachute."
+            },
+            {
+              "id": "o_1beac6c12800",
+              "word": "descent",
+              "sentence": "The parachute slowed the skydiver's descent, reducing downward speed before contact with the ground.",
+              "ordinaryFit": true,
+              "reason": "Downward movement and decreasing altitude directly support descent."
+            },
+            {
+              "id": "o_fd452db3754d",
+              "word": "crisis",
+              "sentence": "The parachute slowed the skydiver's crisis, reducing downward speed before contact with the ground.",
+              "ordinaryFit": false,
+              "reason": "Crisis denotes a critical situation, not the specified downward movement; slowing a skydiver's crisis is not an ordinary substitution."
+            },
+            {
+              "id": "o_8e553da7cbdb",
+              "word": "description",
+              "sentence": "The parachute slowed the skydiver's description, reducing downward speed before contact with the ground.",
+              "ordinaryFit": false,
+              "reason": "Slowing a description does not reduce a skydiver's downward speed."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "descent",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_1beac6c12800",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "dynamics",
+      "entryHash": "a21ebe9f8787594dab9b258519c6bcada98ca4511e1fc170f83ecc60662ec355",
+      "word": "dynamics",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": "Final-s noun with subject/uncountability and pronunciation risks.",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01613",
+          "parentHeadword": "dynamic",
+          "relatedIndex": 0,
+          "page": 54,
+          "pdfPage": 59,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01613:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01613:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01613:related:00",
+          "sourceHeadword": "dynamics",
+          "raw": "dynamics",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "dynamics"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01613",
+          "parentHeadword": "dynamic",
+          "relatedIndex": 0,
+          "page": 54,
+          "pdfPage": 59,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01613:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01613:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01613:related:00",
+          "sourceHeadword": "dynamics",
+          "raw": "dynamics",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "dynamics"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0020",
+        "recordId": "3",
+        "recordIds": [
+          "drunkard",
+          "dryer",
+          "durability",
+          "dusty",
+          "dynamics"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0020/state.json",
+        "stateSHA256": "7af3f3bb7aec79ef4ad7f8641060203f120afb5538932956431e9b3046cec836",
+        "savedConcurrency": 10,
+        "canonicalFile": "content/drafts/openai-full-family-nva-0020.json",
+        "canonicalFileSHA256": "58402366d81d564718f95fa95a6230557258e5e711ac738aabe49eedeab7de89",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "eed7be6a1e627ea867a19b28429a7fee14d79896ff0e228cbb421818d85f9ea3",
+        "generateRawResponseSHA256": "2fd4cb5697fadf13ab8c92dcf73e3b8c423448ea4750202b5be25816282e4d54",
+        "rawHashMeaning": "Saved generateRawResponse.content UTF8 SHA and JSON.stringify(saved generateRawResponse) SHA; not wire HTTP bytes.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291920599
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291974747
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3407,
+          "completion_tokens": 2206,
+          "total_tokens": 5613,
+          "prompt_tokens_details": {
+            "cached_tokens": 558
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1036
+          }
+        },
+        "cachedGenerationIncluded": false,
+        "actualGenerateDispatchedAfterTrialStart": true
+      },
+      "candidateSources": [
+        {
+          "id": "behavior",
+          "word": "behavior",
+          "meaning": "行为；举止",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/behavior",
+          "entryHash": "95d69b68b82a478cfb3ac868acefff1623934e1a239137cfd9616fcbdbae060a",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "length",
+          "word": "length",
+          "meaning": "长度；时长",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/length",
+          "entryHash": "b2b4d79c4c711574311ab62e5936a8e82b3cf069093e3e9fdd41008410d2cf87",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "source",
+          "word": "source",
+          "meaning": "来源；根源",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/source",
+          "entryHash": "3c72e4f776a4b9b7c085f58e0a0b68f10b90e5a9c4f1e966b7d28d7a7f3cb85d",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "All three teach the physical mechanics discipline, not group behavior or musical loudness.",
+        "ipa": "No obvious defect in /daɪˈnæmɪks/; Cambridge gives the same stress and sound sequence apart from transcription conventions.",
+        "forms": "No forms field or invented dynamicss; singular is/studies/uses is correct for this discipline despite final s.",
+        "translation": "动力学、力、质量、加速度及速度变化的中文与英文相符。",
+        "sources": [
+          "https://dictionary.cambridge.org/dictionary/english/dynamics"
+        ]
+      },
+      "rows": [
+        {
+          "id": "r_fa57bb4ce3c9a3c7",
+          "chosen": [
+            "o_4a4649813df4"
+          ],
+          "substitutions": [
+            {
+              "id": "o_4a4649813df4",
+              "word": "dynamics",
+              "sentence": "Unlike statics, dynamics studies accelerating bodies and relates their motion to the forces acting on them.",
+              "ordinaryFit": true,
+              "reason": "The physical branch relating motion or acceleration to forces is dynamics; singular is is appropriate for this discipline."
+            },
+            {
+              "id": "o_96f1344a7bab",
+              "word": "source",
+              "sentence": "Unlike statics, source studies accelerating bodies and relates their motion to the forces acting on them.",
+              "ordinaryFit": false,
+              "reason": "Bare source does not name this branch and cannot ordinarily be the agent studying forces here."
+            },
+            {
+              "id": "o_c1d79f6877f3",
+              "word": "length",
+              "sentence": "Unlike statics, length studies accelerating bodies and relates their motion to the forces acting on them.",
+              "ordinaryFit": false,
+              "reason": "Length is a measure, not a branch that studies accelerating bodies or explains force-driven motion."
+            },
+            {
+              "id": "o_e13fafbb118a",
+              "word": "behavior",
+              "sentence": "Unlike statics, behavior studies accelerating bodies and relates their motion to the forces acting on them.",
+              "ordinaryFit": false,
+              "reason": "Behavior is a pattern of acting, not this named mechanics discipline; no personification or missing research label may be supplied."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "dynamics",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_4a4649813df4",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_51f27d98f1bb8149",
+          "chosen": [
+            "o_5175b76c1e10"
+          ],
+          "substitutions": [
+            {
+              "id": "o_1774b85cb46a",
+              "word": "length",
+              "sentence": "In physics, length is the branch that explains motion through forces, unlike geometry.",
+              "ordinaryFit": false,
+              "reason": "Length is a measure, not a branch that studies accelerating bodies or explains force-driven motion."
+            },
+            {
+              "id": "o_5175b76c1e10",
+              "word": "dynamics",
+              "sentence": "In physics, dynamics is the branch that explains motion through forces, unlike geometry.",
+              "ordinaryFit": true,
+              "reason": "The physical branch relating motion or acceleration to forces is dynamics; singular is is appropriate for this discipline."
+            },
+            {
+              "id": "o_e0cc764d5997",
+              "word": "behavior",
+              "sentence": "In physics, behavior is the branch that explains motion through forces, unlike geometry.",
+              "ordinaryFit": false,
+              "reason": "Behavior is a pattern of acting, not this named mechanics discipline; no personification or missing research label may be supplied."
+            },
+            {
+              "id": "o_0d1e66f2b9b5",
+              "word": "source",
+              "sentence": "In physics, source is the branch that explains motion through forces, unlike geometry.",
+              "ordinaryFit": false,
+              "reason": "Bare source does not name this branch and cannot ordinarily be the agent studying forces here."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "dynamics",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_5175b76c1e10",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_82739e1480c9c3ca",
+          "chosen": [
+            "o_31307a908f98"
+          ],
+          "substitutions": [
+            {
+              "id": "o_5af524005b8e",
+              "word": "source",
+              "sentence": "As a branch of mechanics, source uses force and mass to explain changes in velocity.",
+              "ordinaryFit": false,
+              "reason": "Bare source does not name this branch and cannot ordinarily be the agent studying forces here."
+            },
+            {
+              "id": "o_89ba13994216",
+              "word": "length",
+              "sentence": "As a branch of mechanics, length uses force and mass to explain changes in velocity.",
+              "ordinaryFit": false,
+              "reason": "Length is a measure, not a branch that studies accelerating bodies or explains force-driven motion."
+            },
+            {
+              "id": "o_31307a908f98",
+              "word": "dynamics",
+              "sentence": "As a branch of mechanics, dynamics uses force and mass to explain changes in velocity.",
+              "ordinaryFit": true,
+              "reason": "The physical branch relating motion or acceleration to forces is dynamics; singular is is appropriate for this discipline."
+            },
+            {
+              "id": "o_3c7be41507bb",
+              "word": "behavior",
+              "sentence": "As a branch of mechanics, behavior uses force and mass to explain changes in velocity.",
+              "ordinaryFit": false,
+              "reason": "Behavior is a pattern of acting, not this named mechanics discipline; no personification or missing research label may be supplied."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "dynamics",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_31307a908f98",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "diplomatic",
+      "entryHash": "210360875cddc58aa9c49e18e2ecd78362946f4adc236ad0c4c00c7d396158c5",
+      "word": "diplomatic",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": "Derived adjective stress, meaning and inappropriate verb forms.",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01464",
+          "parentHeadword": "diplomat",
+          "relatedIndex": 0,
+          "page": 50,
+          "pdfPage": 55,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01464:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01464:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01464:related:00",
+          "sourceHeadword": "diplomatic",
+          "raw": "diplomatic",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "diplomatic"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01464",
+          "parentHeadword": "diplomat",
+          "relatedIndex": 0,
+          "page": 50,
+          "pdfPage": 55,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01464:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01464:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01464:related:00",
+          "sourceHeadword": "diplomatic",
+          "raw": "diplomatic",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "diplomatic"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0018",
+        "recordId": "3",
+        "recordIds": [
+          "diner",
+          "diplomatic",
+          "diplomacy",
+          "director",
+          "disabled"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0018/state.json",
+        "stateSHA256": "f34c23b1b509e4b3c4edc5d839d26657fa85e78a962905096b95ff96b12d2bee",
+        "savedConcurrency": 10,
+        "canonicalFile": "content/drafts/openai-full-family-nva-0018.json",
+        "canonicalFileSHA256": "2b7e74d9f8b758a8f91e0de5fa7464aca55d34cd8ebe80272cacfe9e7aba6789",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "b519d3166f98713646d171b6c94bd359d6026426229c4b14a698a93389053bff",
+        "generateRawResponseSHA256": "a0396941c2ce6816cfd8011b5ab1677504c6da8f2009e05a206501c02c54e01c",
+        "rawHashMeaning": "Saved generateRawResponse.content UTF8 SHA and JSON.stringify(saved generateRawResponse) SHA; not wire HTTP bytes.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291839371
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291906161
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3384,
+          "completion_tokens": 2227,
+          "total_tokens": 5611,
+          "prompt_tokens_details": {
+            "cached_tokens": 584
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1150
+          }
+        },
+        "cachedGenerationIncluded": false,
+        "actualGenerateDispatchedAfterTrialStart": true
+      },
+      "candidateSources": [
+        {
+          "id": "commercial",
+          "word": "commercial",
+          "meaning": "商业的；商务的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/commercial",
+          "entryHash": "ec17c4b334d5eee7e398447c8eb7718f7cad6367ff320b67b873de54b9852baf",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "entire",
+          "word": "entire",
+          "meaning": "整个的；全部的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/entire",
+          "entryHash": "796ee785251a9984bfaa6fed4ad410a07ddc5ea9cca8100ad90238c17af274ac",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "instant",
+          "word": "instant",
+          "meaning": "立即的；速食的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/instant",
+          "entryHash": "5438abea607c03feca5196392c59659ccc5a9752f29ede499bb86442ec702c0e",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "adj.",
+        "meaning": "Foreign relations and official diplomatic roles, not the tactful interpersonal sense.",
+        "ipa": "Oxford gives /ˌdɪpləˈmætɪk/ for both varieties; no misplaced primary stress.",
+        "forms": "No invented adjective plural or diplomat noun inflections.",
+        "translation": "外交的、外交关系和外交豁免权均与所教学义一致；未把“圆滑的”混入。",
+        "sources": [
+          "https://www.oxfordlearnersdictionaries.com/definition/english/diplomatic",
+          "https://dictionary.cambridge.org/dictionary/english/diplomatic?topic=diplomacy-and-mediation"
+        ]
+      },
+      "rows": [
+        {
+          "id": "r_25be99ca74ca2d0e",
+          "chosen": [
+            "o_62fdf8d6887c"
+          ],
+          "substitutions": [
+            {
+              "id": "o_62fdf8d6887c",
+              "word": "diplomatic",
+              "sentence": "Call relations diplomatic when they concern official dealings between governments, rather than trade between companies.",
+              "ordinaryFit": true,
+              "reason": "Official government representation and relations fit diplomatic, not private commerce."
+            },
+            {
+              "id": "o_bd6a6b5fe072",
+              "word": "commercial",
+              "sentence": "Call relations commercial when they concern official dealings between governments, rather than trade between companies.",
+              "ordinaryFit": false,
+              "reason": "The explicit government-versus-business distinction rules out commercial."
+            },
+            {
+              "id": "o_2bf43877b047",
+              "word": "instant",
+              "sentence": "Call relations instant when they concern official dealings between governments, rather than trade between companies.",
+              "ordinaryFit": false,
+              "reason": "Speed does not name official government representation or the defined relation."
+            },
+            {
+              "id": "o_0e1bbc22c049",
+              "word": "entire",
+              "sentence": "Call relations entire when they concern official dealings between governments, rather than trade between companies.",
+              "ordinaryFit": false,
+              "reason": "Completeness does not identify government representatives or the defined relation."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "diplomatic",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_62fdf8d6887c",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_f19c2ef5f159c289",
+          "chosen": [
+            "o_fc09b22ec5b2"
+          ],
+          "substitutions": [
+            {
+              "id": "o_fc09b22ec5b2",
+              "word": "diplomatic",
+              "sentence": "A diplomatic passport identifies its holder as an official government representative abroad, not a tourist.",
+              "ordinaryFit": true,
+              "reason": "Official government representation and relations fit diplomatic, not private commerce."
+            },
+            {
+              "id": "o_69ab564a9bdc",
+              "word": "entire",
+              "sentence": "A entire passport identifies its holder as an official government representative abroad, not a tourist.",
+              "ordinaryFit": false,
+              "reason": "Completeness does not identify government representatives or the defined relation."
+            },
+            {
+              "id": "o_f156efcac088",
+              "word": "instant",
+              "sentence": "A instant passport identifies its holder as an official government representative abroad, not a tourist.",
+              "ordinaryFit": false,
+              "reason": "Speed does not name official government representation or the defined relation."
+            },
+            {
+              "id": "o_8c72c97d339d",
+              "word": "commercial",
+              "sentence": "A commercial passport identifies its holder as an official government representative abroad, not a tourist.",
+              "ordinaryFit": false,
+              "reason": "The explicit government-versus-business distinction rules out commercial."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "diplomatic",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_fc09b22ec5b2",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_3e13bd0a272aab4f",
+          "chosen": [
+            "o_e18319adcf9b"
+          ],
+          "substitutions": [
+            {
+              "id": "o_e18319adcf9b",
+              "word": "diplomatic",
+              "sentence": "The term 'diplomatic immunity' refers to legal protection for foreign government representatives, not business privileges.",
+              "ordinaryFit": true,
+              "reason": "Official government representation and relations fit diplomatic, not private commerce."
+            },
+            {
+              "id": "o_74976bf98e19",
+              "word": "commercial",
+              "sentence": "The term 'commercial immunity' refers to legal protection for foreign government representatives, not business privileges.",
+              "ordinaryFit": false,
+              "reason": "The explicit government-versus-business distinction rules out commercial."
+            },
+            {
+              "id": "o_452c3601dcf5",
+              "word": "instant",
+              "sentence": "The term 'instant immunity' refers to legal protection for foreign government representatives, not business privileges.",
+              "ordinaryFit": false,
+              "reason": "Speed does not name official government representation or the defined relation."
+            },
+            {
+              "id": "o_e527b9d5087d",
+              "word": "entire",
+              "sentence": "The term 'entire immunity' refers to legal protection for foreign government representatives, not business privileges.",
+              "ordinaryFit": false,
+              "reason": "Completeness does not identify government representatives or the defined relation."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "diplomatic",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_e18319adcf9b",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "cyclist",
+      "entryHash": "84b1841fd04b22f237d9e0d2f9c918bdc9641ba1bfb982fe2d20dc6aea85c2bc",
+      "word": "cyclist",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01279",
+          "parentHeadword": "cycle",
+          "relatedIndex": 1,
+          "page": 46,
+          "pdfPage": 51,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01279:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01279:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01279:related:01",
+          "sourceHeadword": "cyclist",
+          "raw": "cyclist",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "cyclist"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01279",
+          "parentHeadword": "cycle",
+          "relatedIndex": 1,
+          "page": 46,
+          "pdfPage": 51,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01279:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01279:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01279:related:01",
+          "sourceHeadword": "cyclist",
+          "raw": "cyclist",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "cyclist"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0015",
+        "recordId": "3",
+        "recordIds": [
+          "cyclist",
+          "dampen",
+          "dangerous",
+          "daring",
+          "darkness"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0015/state.json",
+        "stateSHA256": "6c6efd86a83b6f714d5c7f83e5dbb3d42516fffdd689210e4fbce2e5d7cb712e",
+        "savedConcurrency": 10,
+        "canonicalFile": "content/drafts/openai-full-family-nva-0015.json",
+        "canonicalFileSHA256": "34777a024d19b7c7ef34c2a6e988051d1cee1e213a74db01953e8e34e1e3c1a1",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "40573a6c272b581ed6b865f6d9bdf5e54535dde36b0641ca99f17c9e307733eb",
+        "generateRawResponseSHA256": "5464151efe6d3d25d17585c01bf200d9c1b2a6db0f144a67f80a040724084715",
+        "rawHashMeaning": "Saved generateRawResponse.content UTF8 SHA and JSON.stringify(saved generateRawResponse) SHA; not wire HTTP bytes.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291692688
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291748584
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3548,
+          "completion_tokens": 2157,
+          "total_tokens": 5705,
+          "prompt_tokens_details": {
+            "cached_tokens": 528
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1036
+          }
+        },
+        "cachedGenerationIncluded": false,
+        "actualGenerateDispatchedAfterTrialStart": true
+      },
+      "candidateSources": [
+        {
+          "id": "engine",
+          "word": "engine",
+          "meaning": "发动机；引擎",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/engine",
+          "entryHash": "6bc3aedb78973c08a510c230dc39d30fa1a1dbcdd5183e68b2c229fa105fbbae",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "management",
+          "word": "management",
+          "meaning": "管理；管理层",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/management",
+          "entryHash": "1d81c5aa4a1178e1704656c02f656db08b993483b5c267560c972d3e322aa9c5",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "network",
+          "word": "network",
+          "meaning": "网络；关系网",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/network",
+          "entryHash": "26bb43f6fb44e6f5e403c1178a9da6fe8bd8dc8fe85abe86f12bc6955f696722",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "A bicycle rider consistently; no machine-part or motorcycle-only sense.",
+        "ipa": "No obvious defect in /ˈsaɪklɪst/. Not independently authenticated for every accent.",
+        "forms": "cyclists is a regular person-noun plural; no cycle verb forms copied.",
+        "translation": "骑脚踏车的人与自行车、车把、蹬踏和脚落地的英文事实一致。",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_c1a34dbdc2cc3de4",
+          "chosen": [
+            "o_b9193dc5005a"
+          ],
+          "substitutions": [
+            {
+              "id": "o_235944ebd4c1",
+              "word": "management",
+              "sentence": "A management is a person who rides a bicycle, not a part of the machine.",
+              "ordinaryFit": false,
+              "reason": "Management is an activity or collective leadership, not the defined bicycle rider."
+            },
+            {
+              "id": "o_58a60d3f52ba",
+              "word": "network",
+              "sentence": "A network is a person who rides a bicycle, not a part of the machine.",
+              "ordinaryFit": false,
+              "reason": "A network is a connected system, not the defined bicycle rider."
+            },
+            {
+              "id": "o_b9193dc5005a",
+              "word": "cyclist",
+              "sentence": "A cyclist is a person who rides a bicycle, not a part of the machine.",
+              "ordinaryFit": true,
+              "reason": "The person pedaling a bicycle and holding handlebars is a cyclist."
+            },
+            {
+              "id": "o_6b80095f109e",
+              "word": "engine",
+              "sentence": "A engine is a person who rides a bicycle, not a part of the machine.",
+              "ordinaryFit": false,
+              "reason": "An engine is a machine part, expressly excluded by person rather than a part."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "cyclist",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_b9193dc5005a",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_4401010fae3bf16c",
+          "chosen": [
+            "o_1760cc7c4245"
+          ],
+          "substitutions": [
+            {
+              "id": "o_a1ec9a5db924",
+              "word": "management",
+              "sentence": "The management stopped pedaling his bicycle and put one foot on the ground.",
+              "ordinaryFit": false,
+              "reason": "Management is not an individual rider with feet or hands; supplying an unstated manager changes the option."
+            },
+            {
+              "id": "o_1760cc7c4245",
+              "word": "cyclist",
+              "sentence": "The cyclist stopped pedaling his bicycle and put one foot on the ground.",
+              "ordinaryFit": true,
+              "reason": "The person pedaling a bicycle and holding handlebars is a cyclist."
+            },
+            {
+              "id": "o_67984359c410",
+              "word": "engine",
+              "sentence": "The engine stopped pedaling his bicycle and put one foot on the ground.",
+              "ordinaryFit": false,
+              "reason": "An engine is a machine or component, not the person gripping handlebars or putting a foot down."
+            },
+            {
+              "id": "o_0c1a1e4ff593",
+              "word": "network",
+              "sentence": "The network stopped pedaling his bicycle and put one foot on the ground.",
+              "ordinaryFit": false,
+              "reason": "A network is not the stated human rider and does not pedal a bicycle."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "cyclist",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_1760cc7c4245",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_3159e1762d3e5551",
+          "chosen": [
+            "o_b54c249e4d27"
+          ],
+          "substitutions": [
+            {
+              "id": "o_b54c249e4d27",
+              "word": "cyclist",
+              "sentence": "The cyclist pedaled her bicycle uphill, gripping the handlebars with both hands.",
+              "ordinaryFit": true,
+              "reason": "The person pedaling a bicycle and holding handlebars is a cyclist."
+            },
+            {
+              "id": "o_fedd480c7c86",
+              "word": "engine",
+              "sentence": "The engine pedaled her bicycle uphill, gripping the handlebars with both hands.",
+              "ordinaryFit": false,
+              "reason": "An engine is a machine or component, not the person gripping handlebars or putting a foot down."
+            },
+            {
+              "id": "o_38e0557e4b66",
+              "word": "management",
+              "sentence": "The management pedaled her bicycle uphill, gripping the handlebars with both hands.",
+              "ordinaryFit": false,
+              "reason": "Management is not an individual rider with feet or hands; supplying an unstated manager changes the option."
+            },
+            {
+              "id": "o_dbc27e222563",
+              "word": "network",
+              "sentence": "The network pedaled her bicycle uphill, gripping the handlebars with both hands.",
+              "ordinaryFit": false,
+              "reason": "A network is not the stated human rider and does not pedal a bicycle."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "cyclist",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_b54c249e4d27",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "defiant",
+      "entryHash": "46b0406d576d78ce4fea7f2a3f60371d7eb1db14d4810684bde15ec5a7a46341",
+      "word": "defiant",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01349",
+          "parentHeadword": "defy",
+          "relatedIndex": 1,
+          "page": 48,
+          "pdfPage": 53,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01349:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01349:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01349:related:01",
+          "sourceHeadword": "defiant",
+          "raw": "defiant",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "defiant"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01349",
+          "parentHeadword": "defy",
+          "relatedIndex": 1,
+          "page": 48,
+          "pdfPage": 53,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01349:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01349:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01349:related:01",
+          "sourceHeadword": "defiant",
+          "raw": "defiant",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "defiant"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0016",
+        "recordId": "3",
+        "recordIds": [
+          "defiance",
+          "defiant",
+          "delegation",
+          "deletion",
+          "deliberation"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0016/state.json",
+        "stateSHA256": "a2dd38fb41d4b6fe30b873ab196d74afd7c521b43dc908c0d1505e95d7420a00",
+        "savedConcurrency": 10,
+        "canonicalFile": "content/drafts/openai-full-family-nva-0016.json",
+        "canonicalFileSHA256": "8b91a742db53035970b43c2990d48c939398a012548784952f6e8dcdc095261a",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "8e4c87271e097dd819c865ae864e7a55fa27d258a83f609d96bb205bfec5c069",
+        "generateRawResponseSHA256": "0d43e6a5007c85952dfa07b0c09412c9da3afd52276da128cb4d74a38255ac8d",
+        "rawHashMeaning": "Saved generateRawResponse.content UTF8 SHA and JSON.stringify(saved generateRawResponse) SHA; not wire HTTP bytes.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291757126
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291828204
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3441,
+          "completion_tokens": 2695,
+          "total_tokens": 6136,
+          "prompt_tokens_details": {
+            "cached_tokens": 591
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1554
+          }
+        },
+        "cachedGenerationIncluded": false,
+        "actualGenerateDispatchedAfterTrialStart": true
+      },
+      "candidateSources": [
+        {
+          "id": "rare",
+          "word": "rare",
+          "meaning": "稀有的；罕见的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/rare",
+          "entryHash": "f3ce4cfa849d4b5eea84e2b7fd3520c0cfcdcd61915308e55b22acd620d8da86",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "fancy",
+          "word": "fancy",
+          "meaning": "高档的；花哨的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/fancy",
+          "entryHash": "2b4d5833785c12cefa700e7953fc792dced6b5342d90f2655a96db74fede6ae9",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "broad",
+          "word": "broad",
+          "meaning": "宽阔的；广泛的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/broad",
+          "entryHash": "ba545611a5df943f572c59c0be2c9ec5d2ed6b5f2f7b64d627efe92afc429cac",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "adj.",
+        "meaning": "Resistance to orders/authority consistently, matching the supplied reference gloss.",
+        "ipa": "No obvious defect in /dɪˈfaɪənt/. Not independently authenticated for every accent.",
+        "forms": "No forms field; erroneous reference defiants was not copied into the adjective.",
+        "translation": "挑衅的以及拒绝服从、瞪视和挑战权威的译文相符。",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_5d8f134630edadee",
+          "chosen": [
+            "o_c84f17cffb05"
+          ],
+          "substitutions": [
+            {
+              "id": "o_c84f17cffb05",
+              "word": "defiant",
+              "sentence": "To appear defiant toward the referee, I glare at him and deliberately refuse to leave.",
+              "ordinaryFit": true,
+              "reason": "Challenging an instruction or daring authority while refusing obedience expresses defiance."
+            },
+            {
+              "id": "o_4523bbbf5a98",
+              "word": "rare",
+              "sentence": "To appear rare toward the referee, I glare at him and deliberately refuse to leave.",
+              "ordinaryFit": false,
+              "reason": "Rare toward a person or authority is not an ordinary attitude construction."
+            },
+            {
+              "id": "o_b435839d82e9",
+              "word": "broad",
+              "sentence": "To appear broad toward the referee, I glare at him and deliberately refuse to leave.",
+              "ordinaryFit": false,
+              "reason": "Broad toward a person or authority does not describe the attitude shown."
+            },
+            {
+              "id": "o_9935804c8c07",
+              "word": "fancy",
+              "sentence": "To appear fancy toward the referee, I glare at him and deliberately refuse to leave.",
+              "ordinaryFit": false,
+              "reason": "Fancy toward a guard or authority is not an ordinary attitude construction; no ornate dress or language is supplied."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "defiant",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_c84f17cffb05",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_e73bd18805035493",
+          "chosen": [
+            "o_c4cced993a7b"
+          ],
+          "substitutions": [
+            {
+              "id": "o_18743769a8e5",
+              "word": "fancy",
+              "sentence": "Let my reply sound fancy toward authority: 'Make me obey if you can!'",
+              "ordinaryFit": false,
+              "reason": "Fancy toward a guard or authority is not an ordinary attitude construction; no ornate dress or language is supplied."
+            },
+            {
+              "id": "o_6a29e2e821d0",
+              "word": "broad",
+              "sentence": "Let my reply sound broad toward authority: 'Make me obey if you can!'",
+              "ordinaryFit": false,
+              "reason": "Broad toward a person or authority does not describe the attitude shown."
+            },
+            {
+              "id": "o_c4cced993a7b",
+              "word": "defiant",
+              "sentence": "Let my reply sound defiant toward authority: 'Make me obey if you can!'",
+              "ordinaryFit": true,
+              "reason": "Challenging an instruction or daring authority while refusing obedience expresses defiance."
+            },
+            {
+              "id": "o_edd83fe6e140",
+              "word": "rare",
+              "sentence": "Let my reply sound rare toward authority: 'Make me obey if you can!'",
+              "ordinaryFit": false,
+              "reason": "Rare toward a person or authority is not an ordinary attitude construction."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "defiant",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_c4cced993a7b",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_3862a86628e2e842",
+          "chosen": [
+            "o_b038737bb5e0"
+          ],
+          "substitutions": [
+            {
+              "id": "o_b038737bb5e0",
+              "word": "defiant",
+              "sentence": "I remain defiant toward the guard: I challenge his command and refuse to obey.",
+              "ordinaryFit": true,
+              "reason": "Challenging an instruction or daring authority while refusing obedience expresses defiance."
+            },
+            {
+              "id": "o_04c6420d4919",
+              "word": "broad",
+              "sentence": "I remain broad toward the guard: I challenge his command and refuse to obey.",
+              "ordinaryFit": false,
+              "reason": "Broad toward a person or authority does not describe the attitude shown."
+            },
+            {
+              "id": "o_4ac9fd7e43a9",
+              "word": "fancy",
+              "sentence": "I remain fancy toward the guard: I challenge his command and refuse to obey.",
+              "ordinaryFit": false,
+              "reason": "Fancy toward a guard or authority is not an ordinary attitude construction; no ornate dress or language is supplied."
+            },
+            {
+              "id": "o_d9bce2d2e00d",
+              "word": "rare",
+              "sentence": "I remain rare toward the guard: I challenge his command and refuse to obey.",
+              "ordinaryFit": false,
+              "reason": "Rare toward a person or authority is not an ordinary attitude construction."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "defiant",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_b038737bb5e0",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "defiance",
+      "entryHash": "b1ad3bc6fe1cbed5a3f503f551c6ec09b37556c3cf77752985eb65b61d129848",
+      "word": "defiance",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01349",
+          "parentHeadword": "defy",
+          "relatedIndex": 0,
+          "page": 48,
+          "pdfPage": 53,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01349:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01349:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01349:related:00",
+          "sourceHeadword": "defiance",
+          "raw": "defiance",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "defiance"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01349",
+          "parentHeadword": "defy",
+          "relatedIndex": 0,
+          "page": 48,
+          "pdfPage": 53,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01349:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01349:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01349:related:00",
+          "sourceHeadword": "defiance",
+          "raw": "defiance",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "defiance"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0016",
+        "recordId": "3",
+        "recordIds": [
+          "defiance",
+          "defiant",
+          "delegation",
+          "deletion",
+          "deliberation"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0016/state.json",
+        "stateSHA256": "a2dd38fb41d4b6fe30b873ab196d74afd7c521b43dc908c0d1505e95d7420a00",
+        "savedConcurrency": 10,
+        "canonicalFile": "content/drafts/openai-full-family-nva-0016.json",
+        "canonicalFileSHA256": "8b91a742db53035970b43c2990d48c939398a012548784952f6e8dcdc095261a",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "8e4c87271e097dd819c865ae864e7a55fa27d258a83f609d96bb205bfec5c069",
+        "generateRawResponseSHA256": "0d43e6a5007c85952dfa07b0c09412c9da3afd52276da128cb4d74a38255ac8d",
+        "rawHashMeaning": "Saved generateRawResponse.content UTF8 SHA and JSON.stringify(saved generateRawResponse) SHA; not wire HTTP bytes.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291757126
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291828204
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3441,
+          "completion_tokens": 2695,
+          "total_tokens": 6136,
+          "prompt_tokens_details": {
+            "cached_tokens": 591
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1554
+          }
+        },
+        "cachedGenerationIncluded": false,
+        "actualGenerateDispatchedAfterTrialStart": true
+      },
+      "candidateSources": [
+        {
+          "id": "theory",
+          "word": "theory",
+          "meaning": "理论；学说",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/theory",
+          "entryHash": "cb492df77822a92832df12f19625dc23ffcb5c9aeb4516f902fb4081ebf71701",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "investigation",
+          "word": "investigation",
+          "meaning": "调查；研究",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/investigation",
+          "entryHash": "fe909c0f406cdf5512c3717a7936a7adf8bdd6eced102794134f2781c06cbc5b",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "procedure",
+          "word": "procedure",
+          "meaning": "程序；手续",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/procedure",
+          "entryHash": "116ddc19b65a9420b3022e3e7e0858762e86be06b9759ab294b588fea9706dda",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "Open disobedience/challenge consistently; not mere private dislike.",
+        "ipa": "No obvious defect in /dɪˈfaɪəns/. Not independently authenticated for every accent.",
+        "forms": "No forms field, consistent with the taught abstract attitude.",
+        "translation": "蔑视的目标是禁令/权威，拒不服从和挑战警卫的动作在译文保留。",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_ffdcaafe74dcfced",
+          "chosen": [
+            "o_080930bd7501"
+          ],
+          "substitutions": [
+            {
+              "id": "o_aea2ae86df1a",
+              "word": "theory",
+              "sentence": "With a gesture of theory, I tear up the order and challenge the officer.",
+              "ordinaryFit": false,
+              "reason": "Theory does not ordinarily name the openly rebellious gesture or attitude toward the order."
+            },
+            {
+              "id": "o_fbc2865e6649",
+              "word": "procedure",
+              "sentence": "With a gesture of procedure, I tear up the order and challenge the officer.",
+              "ordinaryFit": false,
+              "reason": "Procedure names a method, not open challenge; gesture of procedure and show procedure toward authority are not ordinary."
+            },
+            {
+              "id": "o_99e9ba0d96e7",
+              "word": "investigation",
+              "sentence": "With a gesture of investigation, I tear up the order and challenge the officer.",
+              "ordinaryFit": false,
+              "reason": "Investigation needs a genuine inquiry context; none is stated by mockery or a dare, and the offered collocations are not ordinary here."
+            },
+            {
+              "id": "o_080930bd7501",
+              "word": "defiance",
+              "sentence": "With a gesture of defiance, I tear up the order and challenge the officer.",
+              "ordinaryFit": true,
+              "reason": "Open refusal and a challenge to an order fit defiance or defiance of a ban."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "defiance",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_080930bd7501",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_8f3844d7a12366fa",
+          "chosen": [
+            "o_cb20d5fb7e32"
+          ],
+          "substitutions": [
+            {
+              "id": "o_8e3b22f27f5c",
+              "word": "investigation",
+              "sentence": "We show investigation toward authority when we mock its command and refuse to obey.",
+              "ordinaryFit": false,
+              "reason": "Investigation needs a genuine inquiry context; none is stated by mockery or a dare, and the offered collocations are not ordinary here."
+            },
+            {
+              "id": "o_67fac721ef37",
+              "word": "theory",
+              "sentence": "We show theory toward authority when we mock its command and refuse to obey.",
+              "ordinaryFit": false,
+              "reason": "Theory does not ordinarily name the openly rebellious gesture or attitude toward the order."
+            },
+            {
+              "id": "o_cb20d5fb7e32",
+              "word": "defiance",
+              "sentence": "We show defiance toward authority when we mock its command and refuse to obey.",
+              "ordinaryFit": true,
+              "reason": "Open refusal and a challenge to an order fit defiance or defiance of a ban."
+            },
+            {
+              "id": "o_46131dc8189d",
+              "word": "procedure",
+              "sentence": "We show procedure toward authority when we mock its command and refuse to obey.",
+              "ordinaryFit": false,
+              "reason": "Procedure names a method, not open challenge; gesture of procedure and show procedure toward authority are not ordinary."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "defiance",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_cb20d5fb7e32",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_6e2e28dde7b22022",
+          "chosen": [
+            "o_425a92540c9a"
+          ],
+          "substitutions": [
+            {
+              "id": "o_3a3bf4a990bb",
+              "word": "procedure",
+              "sentence": "In open procedure of the ban, I enter and dare the guard to stop me.",
+              "ordinaryFit": false,
+              "reason": "Procedure names a method, not open challenge; gesture of procedure and show procedure toward authority are not ordinary."
+            },
+            {
+              "id": "o_030eb0140f19",
+              "word": "investigation",
+              "sentence": "In open investigation of the ban, I enter and dare the guard to stop me.",
+              "ordinaryFit": false,
+              "reason": "Investigation needs a genuine inquiry context; none is stated by mockery or a dare, and the offered collocations are not ordinary here."
+            },
+            {
+              "id": "o_425a92540c9a",
+              "word": "defiance",
+              "sentence": "In open defiance of the ban, I enter and dare the guard to stop me.",
+              "ordinaryFit": true,
+              "reason": "Open refusal and a challenge to an order fit defiance or defiance of a ban."
+            },
+            {
+              "id": "o_6cbcc27c5d89",
+              "word": "theory",
+              "sentence": "In open theory of the ban, I enter and dare the guard to stop me.",
+              "ordinaryFit": false,
+              "reason": "Theory does not ordinarily name the openly rebellious gesture or attitude toward the order."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "defiance",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_425a92540c9a",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "dominance",
+      "entryHash": "cb3c3c84748df867b3bac3ee67a26708ed8e948c9c88aaa9c4e07650d778936b",
+      "word": "dominance",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01549",
+          "parentHeadword": "dominate",
+          "relatedIndex": 1,
+          "page": 52,
+          "pdfPage": 57,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01549:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01549:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01549:related:01",
+          "sourceHeadword": "dominance",
+          "raw": "dominance",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "dominance"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01549",
+          "parentHeadword": "dominate",
+          "relatedIndex": 1,
+          "page": 52,
+          "pdfPage": 57,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01549:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01549:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01549:related:01",
+          "sourceHeadword": "dominance",
+          "raw": "dominance",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "dominance"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0019",
+        "recordId": "5",
+        "recordIds": [
+          "doctorate",
+          "doctoral",
+          "documentary",
+          "domination",
+          "dominance"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0019/state.json",
+        "stateSHA256": "b3c21e311b2682ad51595dd27d5187c3c4ec2aae3a31b6ea5e85c7d5f79ac465",
+        "savedConcurrency": 10,
+        "canonicalFile": "content/drafts/openai-full-family-nva-0019.json",
+        "canonicalFileSHA256": "c36539fa91c5f9ce4946ad6239ed719cec64ff89d596a34b022ed80ed20034c5",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "081b5b2d91fcf9ff12f195afc73c879cdb3bdcd5fe07280230578fe247f70a2d",
+        "generateRawResponseSHA256": "4b907250c35dfc4ca8ff64ff8a17f2a075d0e3ff9d9acd0b34efcc5eee4ba88e",
+        "rawHashMeaning": "Saved generateRawResponse.content UTF8 SHA and JSON.stringify(saved generateRawResponse) SHA; not wire HTTP bytes.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291877076
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291942004
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3390,
+          "completion_tokens": 2675,
+          "total_tokens": 6065,
+          "prompt_tokens_details": {
+            "cached_tokens": 562
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1554
+          }
+        },
+        "cachedGenerationIncluded": false,
+        "actualGenerateDispatchedAfterTrialStart": true
+      },
+      "candidateSources": [
+        {
+          "id": "income",
+          "word": "income",
+          "meaning": "收入",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/income",
+          "entryHash": "911e31391d9be941a60a6e3fd42a2885875f0a3f328dbde9585d0bd18485c7cf",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "budget",
+          "word": "budget",
+          "meaning": "预算",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/budget",
+          "entryHash": "f2d58d9a9626229082009a4ab059a8d5db451d42b90c210a3a8940d070051586",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "limit",
+          "word": "limit",
+          "meaning": "限制；限度",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/limit",
+          "entryHash": "68b4a5c4d9886b1710283b7f2e059d46ac049a0c6ec512d255852a947add94c8",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "Commanding competitive advantage consistently, not genetic dominance.",
+        "ipa": "No obvious defect in UK /ˈdɒmɪnəns/ and US /ˈdɑːmənəns/. Not independently authenticated for every accent.",
+        "forms": "No forms field; no noun plural or dominate verb inflections introduced.",
+        "translation": "市场和赛场上的优势译义与英文强势领先相符。",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_b24b7e64d094b93d",
+          "chosen": [
+            "o_1df75814b825"
+          ],
+          "substitutions": [
+            {
+              "id": "o_1df75814b825",
+              "word": "dominance",
+              "sentence": "Ten consecutive championship wins demonstrate the team's dominance over every rival on the field.",
+              "ordinaryFit": true,
+              "reason": "Commanding advantage over rivals fits repeated wins or overwhelming sales."
+            },
+            {
+              "id": "o_d46cffca157d",
+              "word": "income",
+              "sentence": "Ten consecutive championship wins demonstrate the team's income over every rival on the field.",
+              "ordinaryFit": false,
+              "reason": "Team's income over every rival on the field is not an ordinary account of championship wins."
+            },
+            {
+              "id": "o_479f4760df42",
+              "word": "limit",
+              "sentence": "Ten consecutive championship wins demonstrate the team's limit over every rival on the field.",
+              "ordinaryFit": false,
+              "reason": "Limit is a bound, not superior competitive standing; limit over rivals is not the ordinary construction."
+            },
+            {
+              "id": "o_af7c763e4d33",
+              "word": "budget",
+              "sentence": "Ten consecutive championship wins demonstrate the team's budget over every rival on the field.",
+              "ordinaryFit": false,
+              "reason": "Team's budget over every rival on the field is not an ordinary account of championship wins."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "dominance",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_1df75814b825",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_8f17e665a2742f89",
+          "chosen": [
+            "o_95771b00e7f5"
+          ],
+          "substitutions": [
+            {
+              "id": "o_95771b00e7f5",
+              "word": "dominance",
+              "sentence": "Define market dominance as a commanding advantage over competitors, not merely the ability to earn revenue.",
+              "ordinaryFit": true,
+              "reason": "Commanding advantage over rivals fits repeated wins or overwhelming sales."
+            },
+            {
+              "id": "o_9ddcd4017fae",
+              "word": "budget",
+              "sentence": "Define market budget as a commanding advantage over competitors, not merely the ability to earn revenue.",
+              "ordinaryFit": false,
+              "reason": "A budget is a spending plan, not a commanding advantage; budget over rivals is not the ordinary construction."
+            },
+            {
+              "id": "o_c2eaa918c31d",
+              "word": "income",
+              "sentence": "Define market income as a commanding advantage over competitors, not merely the ability to earn revenue.",
+              "ordinaryFit": false,
+              "reason": "Income denotes revenue, not command over rivals; no ordinary market-income construction is established by these sentences."
+            },
+            {
+              "id": "o_d83d40f6170b",
+              "word": "limit",
+              "sentence": "Define market limit as a commanding advantage over competitors, not merely the ability to earn revenue.",
+              "ordinaryFit": false,
+              "reason": "Limit is a bound, not superior competitive standing; limit over rivals is not the ordinary construction."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "dominance",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_95771b00e7f5",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_c0bfb3955333d9f4",
+          "chosen": [
+            "o_b10765bbe6d0"
+          ],
+          "substitutions": [
+            {
+              "id": "o_b10765bbe6d0",
+              "word": "dominance",
+              "sentence": "With ninety percent of sales, the firm enjoys market dominance, far ahead of every competitor.",
+              "ordinaryFit": true,
+              "reason": "Commanding advantage over rivals fits repeated wins or overwhelming sales."
+            },
+            {
+              "id": "o_ab0089bcb22e",
+              "word": "limit",
+              "sentence": "With ninety percent of sales, the firm enjoys market limit, far ahead of every competitor.",
+              "ordinaryFit": false,
+              "reason": "Enjoys market limit is not an ordinary collocation."
+            },
+            {
+              "id": "o_695036119afc",
+              "word": "income",
+              "sentence": "With ninety percent of sales, the firm enjoys market income, far ahead of every competitor.",
+              "ordinaryFit": false,
+              "reason": "Market income is a specialized income-category term, not an ordinary standalone account of commanding market share here; the sentence would require an added financial framework."
+            },
+            {
+              "id": "o_d69a6e565b78",
+              "word": "budget",
+              "sentence": "With ninety percent of sales, the firm enjoys market budget, far ahead of every competitor.",
+              "ordinaryFit": false,
+              "reason": "Enjoys market budget is not an ordinary collocation."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "dominance",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_b10765bbe6d0",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "elective",
+      "entryHash": "1277bb32b99099c4309925cbde2f18e87385d213cf0565a9f1e891d429038ef2",
+      "word": "elective",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01659",
+          "parentHeadword": "elect",
+          "relatedIndex": 1,
+          "page": 55,
+          "pdfPage": 60,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01659:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01659:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01659:related:01",
+          "sourceHeadword": "elective",
+          "raw": "elective",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "elective"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01659",
+          "parentHeadword": "elect",
+          "relatedIndex": 1,
+          "page": 55,
+          "pdfPage": 60,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01659:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01659:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01659:related:01",
+          "sourceHeadword": "elective",
+          "raw": "elective",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "elective"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0021",
+        "recordId": "1",
+        "recordIds": [
+          "election",
+          "elective",
+          "electric",
+          "electrician",
+          "electronics"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0021/state.json",
+        "stateSHA256": "93d3bc6073ed578118cfa560de062ac455604dd065ea1d11d23d0165b4ef3673",
+        "savedConcurrency": 10,
+        "canonicalFile": "content/drafts/openai-full-family-nva-0021.json",
+        "canonicalFileSHA256": "8b7606112b4c25b698176a528ccc82c95acdf4afac35c7746c06f47a8d39f605",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "bdfcff465a50a9066c0890482a2a1378553dde2dc40e2b18ae1ab26f040263f3",
+        "generateRawResponseSHA256": "a65bb866e97caa11804a2321d6d0bcd6152d3c3472de404100836eca44850f93",
+        "rawHashMeaning": "Saved generateRawResponse.content UTF8 SHA and JSON.stringify(saved generateRawResponse) SHA; not wire HTTP bytes.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291938340
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291990771
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3423,
+          "completion_tokens": 2156,
+          "total_tokens": 5579,
+          "prompt_tokens_details": {
+            "cached_tokens": 530
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1036
+          }
+        },
+        "cachedGenerationIncluded": false,
+        "actualGenerateDispatchedAfterTrialStart": true
+      },
+      "candidateSources": [
+        {
+          "id": "prior",
+          "word": "prior",
+          "meaning": "先前的；事先的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/prior",
+          "entryHash": "25bdd1ec8a76710f134c11572af3e06d4852dd718e183595162ac3cd42d2d732",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "senior",
+          "word": "senior",
+          "meaning": "年长的；高级的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/senior",
+          "entryHash": "aafa982369e2265ad42a54a417f7e1730c5e1b3d342e1868623ec02a178abca1",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "independent",
+          "word": "independent",
+          "meaning": "独立的；自主的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/independent",
+          "entryHash": "c8e803f6b68f4f65b20b42d857eef7f3cbe381cda827b48e24e4e50339150b8f",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "adj.",
+        "meaning": "Optional study consistently, excluding elected office and the noun elective course.",
+        "ipa": "No obvious defect in /ɪˈlektɪv/. Not independently authenticated for every accent.",
+        "forms": "No forms field; the source noun plural electives was correctly excluded from the adjective.",
+        "translation": "选修的与optional/compulsory及毕业要求相符；前两句是元语言解释，中文较直译但未见事实错误。",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_323c01e1c28eaf99",
+          "chosen": [
+            "o_88f04922d6e0"
+          ],
+          "substitutions": [
+            {
+              "id": "o_0606abcfa606",
+              "word": "prior",
+              "sentence": "The adviser defines an prior subject as one chosen freely, not required for graduation.",
+              "ordinaryFit": false,
+              "reason": "An prior is the wrong article, and prior does not mean optional."
+            },
+            {
+              "id": "o_a464059d8a0b",
+              "word": "senior",
+              "sentence": "The adviser defines an senior subject as one chosen freely, not required for graduation.",
+              "ordinaryFit": false,
+              "reason": "An senior is the wrong article, and senior does not mean optional."
+            },
+            {
+              "id": "o_88f04922d6e0",
+              "word": "elective",
+              "sentence": "The adviser defines an elective subject as one chosen freely, not required for graduation.",
+              "ordinaryFit": true,
+              "reason": "The explicit optional-versus-compulsory definition fits elective."
+            },
+            {
+              "id": "o_258a029c1f66",
+              "word": "independent",
+              "sentence": "The adviser defines an independent subject as one chosen freely, not required for graduation.",
+              "ordinaryFit": false,
+              "reason": "An independent subject may be autonomous, but that does not define it as optional rather than required."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "elective",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_88f04922d6e0",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_ef56163032eb9754",
+          "chosen": [
+            "o_658d1a792080"
+          ],
+          "substitutions": [
+            {
+              "id": "o_2de9931ff658",
+              "word": "independent",
+              "sentence": "The syllabus uses independent to mean optional, explicitly contrasting it with compulsory.",
+              "ordinaryFit": false,
+              "reason": "Independent means autonomous, not optional; an independent course need not be optional."
+            },
+            {
+              "id": "o_65b32460f0c2",
+              "word": "senior",
+              "sentence": "The syllabus uses senior to mean optional, explicitly contrasting it with compulsory.",
+              "ordinaryFit": false,
+              "reason": "Senior names level or standing rather than whether a course is required."
+            },
+            {
+              "id": "o_658d1a792080",
+              "word": "elective",
+              "sentence": "The syllabus uses elective to mean optional, explicitly contrasting it with compulsory.",
+              "ordinaryFit": true,
+              "reason": "The explicit optional-versus-compulsory definition fits elective."
+            },
+            {
+              "id": "o_7d23fc200f3f",
+              "word": "prior",
+              "sentence": "The syllabus uses prior to mean optional, explicitly contrasting it with compulsory.",
+              "ordinaryFit": false,
+              "reason": "Prior names earlier order or timing, not optionality."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "elective",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_658d1a792080",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_9c433949987f23f0",
+          "chosen": [
+            "o_edaaec9d0007"
+          ],
+          "substitutions": [
+            {
+              "id": "o_4854d99974e0",
+              "word": "senior",
+              "sentence": "On this degree plan, senior labels a course students may choose rather than must take.",
+              "ordinaryFit": false,
+              "reason": "Senior names level or standing rather than whether a course is required."
+            },
+            {
+              "id": "o_a624d4b20f5d",
+              "word": "independent",
+              "sentence": "On this degree plan, independent labels a course students may choose rather than must take.",
+              "ordinaryFit": false,
+              "reason": "Independent means autonomous, not optional; an independent course need not be optional."
+            },
+            {
+              "id": "o_edaaec9d0007",
+              "word": "elective",
+              "sentence": "On this degree plan, elective labels a course students may choose rather than must take.",
+              "ordinaryFit": true,
+              "reason": "The explicit optional-versus-compulsory definition fits elective."
+            },
+            {
+              "id": "o_47c004805420",
+              "word": "prior",
+              "sentence": "On this degree plan, prior labels a course students may choose rather than must take.",
+              "ordinaryFit": false,
+              "reason": "Prior names earlier order or timing, not optionality."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "elective",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_edaaec9d0007",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "difficulty",
+      "entryHash": "7d57fa397b0a5d7060d62a20bfc03643db00b3746fc368dcd83af211b5b49cd8",
+      "word": "difficulty",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01445",
+          "parentHeadword": "difficult",
+          "relatedIndex": 0,
+          "page": 50,
+          "pdfPage": 55,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01445:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01445:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01445:related:00",
+          "sourceHeadword": "difficulty",
+          "raw": "difficulty",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "difficulty"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01445",
+          "parentHeadword": "difficult",
+          "relatedIndex": 0,
+          "page": 50,
+          "pdfPage": 55,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01445:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01445:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01445:related:00",
+          "sourceHeadword": "difficulty",
+          "raw": "difficulty",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "difficulty"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0018",
+        "recordId": "1",
+        "recordIds": [
+          "dying",
+          "dietary",
+          "difference",
+          "different",
+          "difficulty"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0018/state.json",
+        "stateSHA256": "f34c23b1b509e4b3c4edc5d839d26657fa85e78a962905096b95ff96b12d2bee",
+        "savedConcurrency": 10,
+        "canonicalFile": "content/drafts/openai-full-family-nva-0018.json",
+        "canonicalFileSHA256": "2b7e74d9f8b758a8f91e0de5fa7464aca55d34cd8ebe80272cacfe9e7aba6789",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "469403adc436df73caca3ec6f2dd80d25f404df86b013a36bb9d2fb4291fecfd",
+        "generateRawResponseSHA256": "0012666688d58c2aa60b7cd599587678fd3362887c608d45054717eb37ba0965",
+        "rawHashMeaning": "Saved generateRawResponse.content UTF8 SHA and JSON.stringify(saved generateRawResponse) SHA; not wire HTTP bytes.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291783985
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291865458
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3351,
+          "completion_tokens": 2637,
+          "total_tokens": 5988,
+          "prompt_tokens_details": {
+            "cached_tokens": 465
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1554
+          }
+        },
+        "cachedGenerationIncluded": false,
+        "actualGenerateDispatchedAfterTrialStart": true
+      },
+      "candidateSources": [
+        {
+          "id": "theory",
+          "word": "theory",
+          "meaning": "理论；学说",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/theory",
+          "entryHash": "cb492df77822a92832df12f19625dc23ffcb5c9aeb4516f902fb4081ebf71701",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "behavior",
+          "word": "behavior",
+          "meaning": "行为；举止",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/behavior",
+          "entryHash": "95d69b68b82a478cfb3ac868acefff1623934e1a239137cfd9616fcbdbae060a",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "virus",
+          "word": "virus",
+          "meaning": "病毒",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/virus",
+          "entryHash": "9531fb1ed17fcbc4c635609d7d07e8800601adedfcbd0c8dec906c60d5c64151",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "Effort or trouble in performing a task consistently, not a different word class.",
+        "ipa": "UK /ˈdɪfɪkəlti/ and US /ˈdɪfəkəlti/ have no obvious defect. Not independently authenticated for every accent.",
+        "forms": "difficulties is the regular y-to-ies noun plural; no difficult adjective inflection copied.",
+        "translation": "锁、极小字号和紧盖子造成困难的条件及让步关系均保留。",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_e11e8518558b23bf",
+          "chosen": [
+            "o_aaef4a6a6bb4"
+          ],
+          "substitutions": [
+            {
+              "id": "o_3c20b948417b",
+              "word": "theory",
+              "sentence": "I have theory reading this tiny print, even with a magnifying glass.",
+              "ordinaryFit": false,
+              "reason": "Have theory doing and with great theory do not express struggling with this task."
+            },
+            {
+              "id": "o_57e2f9815743",
+              "word": "behavior",
+              "sentence": "I have behavior reading this tiny print, even with a magnifying glass.",
+              "ordinaryFit": false,
+              "reason": "Have behavior doing and with great behavior are not ordinary constructions for this difficulty."
+            },
+            {
+              "id": "o_aaef4a6a6bb4",
+              "word": "difficulty",
+              "sentence": "I have difficulty reading this tiny print, even with a magnifying glass.",
+              "ordinaryFit": true,
+              "reason": "Have difficulty doing and with great difficulty fit inability or effort with the stated task."
+            },
+            {
+              "id": "o_4f98b08ccb35",
+              "word": "virus",
+              "sentence": "I have virus reading this tiny print, even with a magnifying glass.",
+              "ordinaryFit": false,
+              "reason": "A virus does not name the effort or trouble described; have virus doing also lacks an ordinary construction."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "difficulty",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_aaef4a6a6bb4",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_141575474894c913",
+          "chosen": [
+            "o_757a9d90a419"
+          ],
+          "substitutions": [
+            {
+              "id": "o_5e02a90f63ff",
+              "word": "virus",
+              "sentence": "The lid fits so tightly that I can remove it only with great virus.",
+              "ordinaryFit": false,
+              "reason": "A virus does not name the effort or trouble described; have virus doing also lacks an ordinary construction."
+            },
+            {
+              "id": "o_07982bf5957c",
+              "word": "behavior",
+              "sentence": "The lid fits so tightly that I can remove it only with great behavior.",
+              "ordinaryFit": false,
+              "reason": "Have behavior doing and with great behavior are not ordinary constructions for this difficulty."
+            },
+            {
+              "id": "o_757a9d90a419",
+              "word": "difficulty",
+              "sentence": "The lid fits so tightly that I can remove it only with great difficulty.",
+              "ordinaryFit": true,
+              "reason": "Have difficulty doing and with great difficulty fit inability or effort with the stated task."
+            },
+            {
+              "id": "o_21a06fbc0a5b",
+              "word": "theory",
+              "sentence": "The lid fits so tightly that I can remove it only with great theory.",
+              "ordinaryFit": false,
+              "reason": "Have theory doing and with great theory do not express struggling with this task."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "difficulty",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_757a9d90a419",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_6c60cacbe3ca6f2d",
+          "chosen": [
+            "o_1f67feed60fb"
+          ],
+          "substitutions": [
+            {
+              "id": "o_1325c1486602",
+              "word": "theory",
+              "sentence": "Even with the correct key, I have theory turning this stiff lock.",
+              "ordinaryFit": false,
+              "reason": "Have theory doing and with great theory do not express struggling with this task."
+            },
+            {
+              "id": "o_1341fe7fa022",
+              "word": "behavior",
+              "sentence": "Even with the correct key, I have behavior turning this stiff lock.",
+              "ordinaryFit": false,
+              "reason": "Have behavior doing and with great behavior are not ordinary constructions for this difficulty."
+            },
+            {
+              "id": "o_1f67feed60fb",
+              "word": "difficulty",
+              "sentence": "Even with the correct key, I have difficulty turning this stiff lock.",
+              "ordinaryFit": true,
+              "reason": "Have difficulty doing and with great difficulty fit inability or effort with the stated task."
+            },
+            {
+              "id": "o_17c3e2723e43",
+              "word": "virus",
+              "sentence": "Even with the correct key, I have virus turning this stiff lock.",
+              "ordinaryFit": false,
+              "reason": "A virus does not name the effort or trouble described; have virus doing also lacks an ordinary construction."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "difficulty",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_1f67feed60fb",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "domination",
+      "entryHash": "db0d51019296379a3787350fd61c027658a414a935d45e483ab55fa45170403f",
+      "word": "domination",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01549",
+          "parentHeadword": "dominate",
+          "relatedIndex": 0,
+          "page": 52,
+          "pdfPage": 57,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01549:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01549:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01549:related:00",
+          "sourceHeadword": "domination",
+          "raw": "domination",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "domination"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01549",
+          "parentHeadword": "dominate",
+          "relatedIndex": 0,
+          "page": 52,
+          "pdfPage": 57,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01549:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01549:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01549:related:00",
+          "sourceHeadword": "domination",
+          "raw": "domination",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "domination"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0019",
+        "recordId": "5",
+        "recordIds": [
+          "doctorate",
+          "doctoral",
+          "documentary",
+          "domination",
+          "dominance"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0019/state.json",
+        "stateSHA256": "b3c21e311b2682ad51595dd27d5187c3c4ec2aae3a31b6ea5e85c7d5f79ac465",
+        "savedConcurrency": 10,
+        "canonicalFile": "content/drafts/openai-full-family-nva-0019.json",
+        "canonicalFileSHA256": "c36539fa91c5f9ce4946ad6239ed719cec64ff89d596a34b022ed80ed20034c5",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "081b5b2d91fcf9ff12f195afc73c879cdb3bdcd5fe07280230578fe247f70a2d",
+        "generateRawResponseSHA256": "4b907250c35dfc4ca8ff64ff8a17f2a075d0e3ff9d9acd0b34efcc5eee4ba88e",
+        "rawHashMeaning": "Saved generateRawResponse.content UTF8 SHA and JSON.stringify(saved generateRawResponse) SHA; not wire HTTP bytes.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291877076
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "423517e27248bace60e8d303",
+            "dispatchedAt": 1796291942004
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3390,
+          "completion_tokens": 2675,
+          "total_tokens": 6065,
+          "prompt_tokens_details": {
+            "cached_tokens": 562
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1554
+          }
+        },
+        "cachedGenerationIncluded": false,
+        "actualGenerateDispatchedAfterTrialStart": true
+      },
+      "candidateSources": [
+        {
+          "id": "bond",
+          "word": "bond",
+          "meaning": "纽带；联系",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/bond",
+          "entryHash": "651288780792487844e65ba66a010875f2460373de106a7352f6b5f9dc3cb63f",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "link",
+          "word": "link",
+          "meaning": "联系；链接",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/link",
+          "entryHash": "97e4920037bcd1a9921714789aef5ce1a11d8f89f0bb1da7785135e45d9e802c",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "limit",
+          "word": "limit",
+          "meaning": "限制；限度",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/limit",
+          "entryHash": "68b4a5c4d9886b1710283b7f2e059d46ac049a0c6ec512d255852a947add94c8",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "Political control depriving others of independence consistently, not a loose connection.",
+        "ipa": "No obvious defect in UK /ˌdɒmɪˈneɪʃən/ and US /ˌdɑːməˈneɪʃən/. Not independently authenticated for every accent.",
+        "forms": "No forms field; reference dominations was excluded from this abstract control sense.",
+        "translation": "外国支配、政治支配和抵抗帝国支配的中文均与独立自治的英文对比相符。",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_0821011c6b10f326",
+          "chosen": [
+            "o_de78c44ab21c"
+          ],
+          "substitutions": [
+            {
+              "id": "o_3d268cda6241",
+              "word": "bond",
+              "sentence": "Define political bond as exercising power over others and denying them independent control.",
+              "ordinaryFit": false,
+              "reason": "A political bond is a connection or obligation, not the defined exercise of control."
+            },
+            {
+              "id": "o_de78c44ab21c",
+              "word": "domination",
+              "sentence": "Define political domination as exercising power over others and denying them independent control.",
+              "ordinaryFit": true,
+              "reason": "Rule over others that removes independent control fits the explicit political contrast."
+            },
+            {
+              "id": "o_182f8408fa9f",
+              "word": "limit",
+              "sentence": "Define political limit as exercising power over others and denying them independent control.",
+              "ordinaryFit": false,
+              "reason": "A political limit is a restriction or boundary, not exercising power over others."
+            },
+            {
+              "id": "o_f7f96ac8aaff",
+              "word": "link",
+              "sentence": "Define political link as exercising power over others and denying them independent control.",
+              "ordinaryFit": false,
+              "reason": "A political link is a connection, not the stated denial of independent control."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "domination",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_de78c44ab21c",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_73591c3805f71c54",
+          "chosen": [
+            "o_03125b485e88"
+          ],
+          "substitutions": [
+            {
+              "id": "o_03125b485e88",
+              "word": "domination",
+              "sentence": "To resist imperial domination, demand self-government instead of obedience to a foreign ruler.",
+              "ordinaryFit": true,
+              "reason": "Rule over others that removes independent control fits the explicit political contrast."
+            },
+            {
+              "id": "o_3e564c04844c",
+              "word": "link",
+              "sentence": "To resist imperial link, demand self-government instead of obedience to a foreign ruler.",
+              "ordinaryFit": false,
+              "reason": "A link is a connection, not foreign rule; the bare singular does not form an ordinary substitution."
+            },
+            {
+              "id": "o_1be1fff41bf7",
+              "word": "limit",
+              "sentence": "To resist imperial limit, demand self-government instead of obedience to a foreign ruler.",
+              "ordinaryFit": false,
+              "reason": "Limit names a boundary, not exercising power over a population; the bare singular is also awkward here."
+            },
+            {
+              "id": "o_27d60ce06d89",
+              "word": "bond",
+              "sentence": "To resist imperial bond, demand self-government instead of obedience to a foreign ruler.",
+              "ordinaryFit": false,
+              "reason": "Bare singular bond is not ordinary for imperial subjection; bonds or bondage would change the displayed option."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "domination",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_03125b485e88",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_a3ed6f367077ce6d",
+          "chosen": [
+            "o_b84adbb92ac6"
+          ],
+          "substitutions": [
+            {
+              "id": "o_87691b3af846",
+              "word": "link",
+              "sentence": "Under foreign link, local leaders must obey outside rulers rather than govern independently.",
+              "ordinaryFit": false,
+              "reason": "A link is a connection, not foreign rule; the bare singular does not form an ordinary substitution."
+            },
+            {
+              "id": "o_b37496440177",
+              "word": "bond",
+              "sentence": "Under foreign bond, local leaders must obey outside rulers rather than govern independently.",
+              "ordinaryFit": false,
+              "reason": "Bare singular bond is not ordinary for imperial subjection; bonds or bondage would change the displayed option."
+            },
+            {
+              "id": "o_e0c3f9d40506",
+              "word": "limit",
+              "sentence": "Under foreign limit, local leaders must obey outside rulers rather than govern independently.",
+              "ordinaryFit": false,
+              "reason": "Limit names a boundary, not exercising power over a population; the bare singular is also awkward here."
+            },
+            {
+              "id": "o_b84adbb92ac6",
+              "word": "domination",
+              "sentence": "Under foreign domination, local leaders must obey outside rulers rather than govern independently.",
+              "ordinaryFit": true,
+              "reason": "Rule over others that removes independent control fits the explicit political contrast."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "domination",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_b84adbb92ac6",
+          "agreesWithKey": true
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "entryId": "cyclist",
+      "entryHash": "84b1841fd04b22f237d9e0d2f9c918bdc9641ba1bfb982fe2d20dc6aea85c2bc",
+      "type": "teaching-distractor-strength",
+      "severity": "warning",
+      "detail": "All contexts identify a human bicycle rider, while engine/management/network are not ordinary individual riders. Correctness is clear, but this pool tests basic animacy more than a close lexical distinction.",
+      "forceRepair": false
+    },
+    {
+      "entryId": "elective",
+      "entryHash": "1277bb32b99099c4309925cbde2f18e87385d213cf0565a9f1e891d429038ef2",
+      "type": "context-variety",
+      "severity": "warning",
+      "detail": "All three contexts are explicit definitions/labels for optional rather than compulsory. They are grammatical and unique, but do not yet vary into a natural course-selection scenario.",
+      "forceRepair": false
+    }
+  ],
+  "boundaryConsiderations": [
+    {
+      "rowId": "r_c0bfb3955333d9f4",
+      "entryId": "dominance",
+      "alternative": "income",
+      "assessment": "Not counted as an ordinary second answer. Market income can be a specialist income-category term; reading enjoys market income as a market-share claim would require an added financial framework. The sample does not certify all imaginable specialist readings."
+    },
+    {
+      "rowId": "r_73591c3805f71c54",
+      "entryId": "domination",
+      "alternative": "bond",
+      "assessment": "Not counted as an ordinary second answer. Bare singular imperial bond cannot be silently expanded to bonds or bondage."
+    }
+  ],
+  "forceRepairRecommendations": [],
+  "comparison": {
+    "causalQualityChangeClaimed": false,
+    "globalAccuracyChangeClaimed": false,
+    "beforeAfterSampleComparisonMade": false
+  },
+  "limitations": [
+    "Only these selected 10 accepted entries/30 contexts were independently judged.",
+    "This sample does not establish corpus-wide quality, human approval, dependency closure, provider billing or upstream model authenticity.",
+    "The metadata pass checks selected sense/POS, Chinese facts and obvious pronunciation/forms defects, not every accent or every legal edge case."
+  ]
+}

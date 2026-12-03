@@ -1,0 +1,223 @@
+[
+  {
+    "id": "those",
+    "word": "those",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ðəʊz/",
+      "us": "/ðoʊz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "those",
+        "pos": "det.",
+        "meaning": "那些",
+        "contexts": [
+          {
+            "cloze": "We own exactly three cups: this cup here and ____ cups on the far shelf.",
+            "translation": "我们总共只有三个杯子：这里的这个杯子，以及远处架子上的那些杯子。",
+            "level": 1
+          },
+          {
+            "cloze": "We have just four chairs: one beside me and ____ chairs across the hall.",
+            "translation": "我们只有四把椅子：一把在我身旁，其余那些在大厅另一头。",
+            "level": 2
+          },
+          {
+            "cloze": "The village has only five houses: this house here and ____ houses on the distant hill.",
+            "translation": "村里只有五栋房子：这里的这栋房子，以及远处山上的那些房子。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "eight",
+          "thirty",
+          "twenty"
+        ],
+        "collocations": [
+          "those books",
+          "those people",
+          "in those days"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "though",
+    "word": "though",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ðəʊ/",
+      "us": "/ðoʊ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "though",
+        "pos": "adv.",
+        "meaning": "然而",
+        "contexts": [
+          {
+            "cloze": "Some even numbers are divisible by four; two is not, ____.",
+            "translation": "有些偶数能被四整除，然而二不能。",
+            "level": 1
+          },
+          {
+            "cloze": "Every positive number has a reciprocal; zero does not, ____.",
+            "translation": "每个正数都有倒数，然而零没有。",
+            "level": 2
+          },
+          {
+            "cloze": "Most months have at least thirty days; February never does, ____.",
+            "translation": "大多数月份至少有三十天，然而二月从来没有。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "already",
+          "partly",
+          "furthermore"
+        ],
+        "collocations": []
+      }
+    ]
+  },
+  {
+    "id": "thus",
+    "word": "thus",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ðʌs/",
+      "us": "/ðʌs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "thus",
+        "pos": "adv.",
+        "meaning": "如此",
+        "contexts": [
+          {
+            "cloze": "Keep both hands ____, palms upward as demonstrated, throughout this single uninterrupted hold.",
+            "translation": "在这一次不间断的保持动作中，双手始终保持如此，像示范的那样掌心向上。",
+            "level": 1
+          },
+          {
+            "cloze": "The tiles must stay ____, alternating black and white in one continuous row throughout the exhibition.",
+            "translation": "整个展览期间，瓷砖都必须保持如此，黑白相间地排成连续的一行。",
+            "level": 2
+          },
+          {
+            "cloze": "The symbol must remain ____, three parallel lines crossed by one vertical stroke, throughout the demonstration.",
+            "translation": "整个演示过程中，这个符号都必须保持如此，由一条竖线穿过三条平行线。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "namely",
+          "partly",
+          "twice"
+        ],
+        "collocations": [
+          "remain thus",
+          "stay thus",
+          "hold thus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "undoubtedly",
+    "word": "undoubtedly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ʌnˈdaʊtɪdli/",
+      "us": "/ʌnˈdaʊtɪdli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "undoubtedly",
+        "pos": "adv.",
+        "meaning": "无疑",
+        "contexts": [
+          {
+            "cloze": "The adverb '____' means 'without doubt' and expresses certainty, not contrast or literal interpretation.",
+            "translation": "副词“无疑”意为“毫无疑问”，表达的是确定性，而非转折或字面解释。",
+            "level": 1
+          },
+          {
+            "cloze": "In 'She is ____ right,' the missing adverb means 'certainly,' expressing certainty rather than degree or literalness.",
+            "translation": "在“她无疑是对的”这句话中，空缺的副词意为“肯定地”，表达确定性，而非程度或字面含义。",
+            "level": 2
+          },
+          {
+            "cloze": "Replace 'without any doubt' with '____' to preserve complete certainty without introducing contrast or literalness.",
+            "translation": "用“无疑”替换“毫无疑问”，以保留完全确定的含义，而不引入转折或字面意义。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "however",
+          "literally",
+          "extremely"
+        ],
+        "collocations": [
+          "undoubtedly true",
+          "undoubtedly correct",
+          "undoubtedly the best"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us",
+    "word": "us",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ʌs/",
+      "us": "/ʌs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "us",
+        "pos": "pron.",
+        "meaning": "我们",
+        "contexts": [
+          {
+            "cloze": "We were waiting together when Sarah handed ____ each a ticket.",
+            "translation": "我们正在一起等候，这时萨拉给我们每人递了一张票。",
+            "level": 1
+          },
+          {
+            "cloze": "We could not swim, so the lifeguard pulled ____ both ashore.",
+            "translation": "我们不会游泳，所以救生员把我们俩都拉上了岸。",
+            "level": 2
+          },
+          {
+            "cloze": "We stood side by side while the photographer asked ____ both to smile.",
+            "translation": "我们并肩站着，摄影师让我们两人都笑一笑。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "me",
+          "myself",
+          "ourselves"
+        ],
+        "collocations": [
+          "both of us",
+          "all of us",
+          "with us"
+        ]
+      }
+    ]
+  }
+]

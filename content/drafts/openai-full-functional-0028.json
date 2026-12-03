@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ninth",
+    "word": "ninth",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/naɪnθ/",
+      "uk": "/naɪnθ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ninth",
+        "pos": "num.",
+        "meaning": "第九",
+        "contexts": [
+          {
+            "cloze": "The ____ chapter comes immediately after chapter eight and before chapter ten.",
+            "translation": "第九章紧接在第八章之后、第十章之前。",
+            "level": 1
+          },
+          {
+            "cloze": "She finished ____ in the race, with exactly eight runners ahead of her.",
+            "translation": "她在比赛中获得第九名，恰好有八名选手排在她前面。",
+            "level": 2
+          },
+          {
+            "cloze": "His ____ birthday marks nine full years since the day he was born.",
+            "translation": "他过第九个生日时，距离他出生那天正好满九年。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "eight",
+          "nine",
+          "eighteen"
+        ],
+        "collocations": [
+          "the ninth chapter",
+          "finish ninth",
+          "ninth birthday"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "no",
+    "word": "no",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/noʊ/",
+      "uk": "/nəʊ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "no",
+        "pos": "interj.",
+        "meaning": "不（答语）",
+        "contexts": [
+          {
+            "cloze": "Asked whether she agreed, she answered ____—a refusal, not a greeting.",
+            "translation": "被问到是否同意时，她回答“不”——这是拒绝，不是问候。",
+            "level": 1
+          },
+          {
+            "cloze": "For 'Is seven even?' write ____ as the negative answer, since seven is odd.",
+            "translation": "对于“七是偶数吗？”这个问题，应写下否定回答“不”，因为七是奇数。",
+            "level": 2
+          },
+          {
+            "cloze": "He replied ____, explicitly denying the accusation rather than greeting or welcoming his questioner.",
+            "translation": "他回答“不”，明确否认了指控，而不是向提问者打招呼或表示欢迎。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "yes",
+          "hi",
+          "hello"
+        ],
+        "collocations": [
+          "say no",
+          "answer no",
+          "no, thank you"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "none",
+    "word": "none",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/nʌn/",
+      "uk": "/nʌn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "none",
+        "pos": "pron.",
+        "meaning": "一个也没有",
+        "contexts": [
+          {
+            "cloze": "All twelve lockers were empty; ____ of them contained a single bag.",
+            "translation": "十二个储物柜全是空的；没有一个柜子里放着包。",
+            "level": 1
+          },
+          {
+            "cloze": "Every applicant failed the examination, so ____ of the candidates received a passing grade.",
+            "translation": "所有申请人都没通过考试，所以没有一个考生获得及格成绩。",
+            "level": 2
+          },
+          {
+            "cloze": "I inspected all six eggs: ____ of them was unbroken; every shell was cracked.",
+            "translation": "我检查了全部六个鸡蛋：没有一个是完好的，每个蛋壳都裂了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "yours",
+          "them",
+          "everything"
+        ],
+        "collocations": [
+          "none of them",
+          "none at all"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nor",
+    "word": "nor",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/nɔːr/",
+      "uk": "/nɔː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "nor",
+        "pos": "conj.",
+        "meaning": "也不",
+        "contexts": [
+          {
+            "cloze": "Neither the red key ____ the blue key fits; both are too large.",
+            "translation": "红色钥匙和蓝色钥匙都插不进去；两把都太大了。",
+            "level": 1
+          },
+          {
+            "cloze": "Neither tea ____ coffee is available; we have only water.",
+            "translation": "茶和咖啡都没有；我们只有水。",
+            "level": 2
+          },
+          {
+            "cloze": "Neither Monday ____ Tuesday works for us; we are unavailable on both days.",
+            "translation": "周一和周二对我们来说都不行；这两天我们都没空。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "and",
+          "but",
+          "or"
+        ],
+        "collocations": [
+          "neither ... nor ...",
+          "nor do I",
+          "nor can I"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "not",
+    "word": "not",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/nɑːt/",
+      "uk": "/nɒt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "not",
+        "pos": "adv.",
+        "meaning": "不",
+        "contexts": [
+          {
+            "cloze": "A geometric square is ____ round; four straight sides meet at four sharp corners.",
+            "translation": "几何学中的正方形不是圆的；四条直边相交，形成四个尖角。",
+            "level": 1
+          },
+          {
+            "cloze": "This ice is ____ hot; its temperature is below freezing, and it feels cold.",
+            "translation": "这块冰不热；它的温度低于冰点，摸起来很冷。",
+            "level": 2
+          },
+          {
+            "cloze": "This box is ____ empty; books cover its bottom, and clothes fill its top.",
+            "translation": "这个箱子不是空的；底部铺着书，上部塞满了衣服。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rather",
+          "already",
+          "nonetheless"
+        ],
+        "collocations": [
+          "not at all",
+          "not yet",
+          "not really"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,955 @@
+[
+  {
+    "id": "abuse",
+    "word": "abuse",
+    "status": "draft",
+    "version": 1,
+    "forms": [
+      "abuses",
+      "abused",
+      "abusing"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "abuse",
+        "pos": "n.",
+        "meaning": "滥用；虐待",
+        "contexts": [
+          {
+            "cloze": "Using public money for private shopping is an ____ of power.",
+            "translation": "用公款购买私人物品属于滥用职权。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ involved hitting a child, leaving bruises on both arms.",
+            "translation": "这种虐待包括殴打儿童，导致其双臂留下瘀伤。",
+            "level": 2
+          },
+          {
+            "cloze": "The charity recorded repeated ____ of children, including beatings and deliberate starvation.",
+            "translation": "这家慈善机构记录了多次虐待儿童的事件，包括殴打和故意使其挨饿。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "income",
+          "apartment",
+          "engine",
+          "certificate"
+        ],
+        "collocations": [
+          "drug abuse",
+          "child abuse",
+          "abuse of power",
+          "prevent abuse"
+        ],
+        "phonetic": {
+          "us": "/əˈbjuːs/",
+          "uk": "/əˈbjuːs/"
+        }
+      },
+      {
+        "id": "abuse~2",
+        "pos": "v.",
+        "meaning": "滥用；虐待",
+        "contexts": [
+          {
+            "cloze": "Taking public money for private shopping means officials ____ their power.",
+            "translation": "用公款购买私人物品，意味着官员滥用职权。",
+            "level": 1
+          },
+          {
+            "cloze": "The worker was dismissed for trying to ____ animals by beating them.",
+            "translation": "那名工作人员因试图通过殴打虐待动物而被解雇。",
+            "level": 2
+          },
+          {
+            "cloze": "It is cruel to ____ a pet by withholding food for days.",
+            "translation": "连续几天不给宠物食物，以此虐待它，是残忍的。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "measure",
+          "identify",
+          "recommend",
+          "define"
+        ],
+        "collocations": [
+          "abuse power",
+          "abuse drugs",
+          "abuse animals",
+          "abuse trust"
+        ],
+        "phonetic": {
+          "us": "/əˈbjuːz/",
+          "uk": "/əˈbjuːz/"
+        }
+      }
+    ]
+  },
+  {
+    "id": "accommodate",
+    "word": "accommodate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈkɑːmədeɪt/",
+      "uk": "/əˈkɒmədeɪt/"
+    },
+    "forms": [
+      "accommodates",
+      "accommodated",
+      "accommodating"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "accommodate",
+        "pos": "v.",
+        "meaning": "容纳；为…提供住宿",
+        "contexts": [
+          {
+            "cloze": "With eighty beds, this hostel can ____ eighty guests overnight.",
+            "translation": "这家旅舍有八十张床，可以安排八十位客人过夜。",
+            "level": 1
+          },
+          {
+            "cloze": "The hall was built to ____ a seated audience of two hundred.",
+            "translation": "这座礼堂建成后可容纳两百名观众就座。",
+            "level": 2
+          },
+          {
+            "cloze": "The school will ____ visitors overnight by providing beds in the dormitory.",
+            "translation": "学校将在宿舍提供床位，安排来访者过夜。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "determine",
+          "define",
+          "recommend",
+          "measure"
+        ],
+        "collocations": [
+          "accommodate guests",
+          "accommodate a large audience",
+          "accommodate up to"
+        ]
+      },
+      {
+        "id": "accommodate~2",
+        "pos": "v.",
+        "meaning": "调整；使适应",
+        "contexts": [
+          {
+            "cloze": "We will ____ our timetable to the new bus service by changing the departure times.",
+            "translation": "我们将改变出发时间，调整时刻表以配合新的公交服务。",
+            "level": 1
+          },
+          {
+            "cloze": "We can ____ the teaching method to the new requirements by adding practical exercises.",
+            "translation": "我们可以增加实践练习，调整教学方法以适应新要求。",
+            "level": 2
+          },
+          {
+            "cloze": "They will ____ the work schedule to the earlier deadline by starting at dawn.",
+            "translation": "他们将从黎明开始工作，调整工作安排以适应提前的截止日期。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "contain",
+          "purchase",
+          "measure",
+          "identify"
+        ],
+        "collocations": [
+          "accommodate a timetable to new conditions",
+          "accommodate a method to new requirements",
+          "accommodate a schedule to a deadline"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "account",
+    "word": "account",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈkaʊnt/",
+      "uk": "/əˈkaʊnt/"
+    },
+    "forms": [
+      "accounts",
+      "accounted",
+      "accounting"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "account",
+        "pos": "n.",
+        "meaning": "账户；账目",
+        "contexts": [
+          {
+            "cloze": "I need to open a bank ____ before Friday.",
+            "translation": "周五之前我需要开一个银行账户。",
+            "level": 1
+          },
+          {
+            "cloze": "Please check your ____ balance before you pay the bill.",
+            "translation": "付款前请查看你的账户余额。",
+            "level": 2
+          },
+          {
+            "cloze": "The manager asked us to keep a clear ____ of every purchase.",
+            "translation": "经理要求我们清楚记录每一笔采购的账目。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "accent",
+          "agency",
+          "amount",
+          "answer"
+        ],
+        "collocations": [
+          "open an account",
+          "bank account",
+          "account balance"
+        ]
+      },
+      {
+        "id": "account~2",
+        "pos": "v.",
+        "meaning": "解释；说明",
+        "contexts": [
+          {
+            "cloze": "How do you ____ for the missing money?",
+            "translation": "你如何解释那笔丢失的钱？",
+            "level": 1
+          },
+          {
+            "cloze": "You should ____ for your absence at the meeting.",
+            "translation": "你应该解释一下你缺席会议的原因。",
+            "level": 2
+          },
+          {
+            "cloze": "Scientists must ____ for the sudden change in temperature.",
+            "translation": "科学家必须解释气温的突然变化。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "announce",
+          "apply",
+          "identify",
+          "admire"
+        ],
+        "collocations": [
+          "account for",
+          "account to sb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ache",
+    "word": "ache",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/eɪk/",
+      "uk": "/eɪk/"
+    },
+    "forms": [
+      "aches",
+      "ached",
+      "aching"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "ache",
+        "pos": "n.",
+        "meaning": "疼痛",
+        "contexts": [
+          {
+            "cloze": "I have a bad ____ in my back.",
+            "translation": "我的背部疼得厉害。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ in her leg kept her awake all night.",
+            "translation": "她腿上的疼痛让她整夜无法入睡。",
+            "level": 2
+          },
+          {
+            "cloze": "After the long walk, he felt a dull ____ in his knees.",
+            "translation": "走了很长的路后，他感到膝盖隐隐作痛。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "grace",
+          "pace",
+          "race",
+          "lace"
+        ],
+        "collocations": [
+          "a dull ache",
+          "have an ache",
+          "ache in one's back"
+        ]
+      },
+      {
+        "id": "ache~2",
+        "pos": "v.",
+        "meaning": "疼痛",
+        "contexts": [
+          {
+            "cloze": "My legs ____ after the long hike.",
+            "translation": "长途徒步之后我的腿很疼。",
+            "level": 1
+          },
+          {
+            "cloze": "Her feet ____ when she wears those old shoes.",
+            "translation": "她穿那双旧鞋时脚会疼。",
+            "level": 2
+          },
+          {
+            "cloze": "If your muscles ____, you should take a short rest.",
+            "translation": "如果你的肌肉疼，你应该短暂休息一下。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "purchase",
+          "gather",
+          "govern",
+          "deliver"
+        ],
+        "collocations": [
+          "ache all over",
+          "one's head aches",
+          "ache badly"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "act",
+    "word": "act",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ækt/",
+      "uk": "/ækt/"
+    },
+    "forms": [
+      "acts",
+      "acted",
+      "acting"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "act",
+        "pos": "v.",
+        "meaning": "行动；表现",
+        "contexts": [
+          {
+            "cloze": "Please ____ at once if you want to catch the last bus.",
+            "translation": "如果你想赶上末班车，请立刻行动。",
+            "level": 1
+          },
+          {
+            "cloze": "You should ____ now, not remain motionless, when you notice an approaching danger.",
+            "translation": "发现危险正在逼近时，你应该立即行动，而不是一动不动。",
+            "level": 2
+          },
+          {
+            "cloze": "We must ____ soon, or the chance will slip away forever.",
+            "translation": "我们必须尽快行动，否则机会将永远溜走。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "contain",
+          "purchase",
+          "define",
+          "freeze"
+        ],
+        "collocations": [
+          "act quickly",
+          "act as",
+          "act on"
+        ]
+      },
+      {
+        "id": "act~2",
+        "pos": "n.",
+        "meaning": "行为；行动",
+        "contexts": [
+          {
+            "cloze": "His brave ____ saved the boy from the deep water.",
+            "translation": "他勇敢的行为把男孩从深水中救了出来。",
+            "level": 1
+          },
+          {
+            "cloze": "A small ____ of kindness can make a big difference.",
+            "translation": "一个小小的善举能带来很大的不同。",
+            "level": 2
+          },
+          {
+            "cloze": "The teacher praised her for the ____ of helping a new classmate.",
+            "translation": "老师表扬了她帮助新同学的行为。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tone",
+          "song",
+          "table",
+          "tooth"
+        ],
+        "collocations": [
+          "a brave act",
+          "an act of kindness",
+          "the act of helping"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "address",
+    "word": "address",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈdres/",
+      "uk": "/əˈdres/"
+    },
+    "forms": [
+      "addresses",
+      "addressed",
+      "addressing"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "address",
+        "pos": "n.",
+        "meaning": "地址",
+        "contexts": [
+          {
+            "cloze": "Write your ____ on the envelope so the postman can deliver the letter to your home.",
+            "translation": "把你的地址写在信封上，以便邮递员把信送到你家。",
+            "level": 1
+          },
+          {
+            "cloze": "The form asks for your home ____ and your phone number.",
+            "translation": "这张表格要求填写你的家庭地址和电话号码。",
+            "level": 2
+          },
+          {
+            "cloze": "The postman could not find the house because the ____ was wrong.",
+            "translation": "邮递员找不到那所房子，因为地址写错了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hobby",
+          "opinion",
+          "dream",
+          "habit"
+        ],
+        "collocations": [
+          "home address",
+          "email address",
+          "write an address",
+          "change one's address"
+        ]
+      },
+      {
+        "id": "address~2",
+        "pos": "v.",
+        "meaning": "解决；处理",
+        "contexts": [
+          {
+            "cloze": "The city will ____ its housing shortage by building homes for families without accommodation.",
+            "translation": "该市将为没有住处的家庭建造住房，以解决住房短缺问题。",
+            "level": 1
+          },
+          {
+            "cloze": "We must ____ the accident's causes by removing hazards, not merely describe the damage.",
+            "translation": "我们必须通过消除隐患来解决导致事故的问题，而不只是描述损失。",
+            "level": 2
+          },
+          {
+            "cloze": "The committee will ____ residents' complaints by investigating them and arranging repairs.",
+            "translation": "委员会将通过调查和安排维修来处理居民的投诉。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "purchase",
+          "admire",
+          "enjoy",
+          "celebrate"
+        ],
+        "collocations": [
+          "address a problem",
+          "address an issue",
+          "address the concerns",
+          "address the needs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anchor",
+    "word": "anchor",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈæŋkər/",
+      "uk": "/ˈæŋkə/"
+    },
+    "forms": [
+      "anchors",
+      "anchored",
+      "anchoring"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "anchor",
+        "pos": "n.",
+        "meaning": "锚；固定物",
+        "contexts": [
+          {
+            "cloze": "The boat stayed in one place because its ____ was caught on the rocks below.",
+            "translation": "船停在原地，因为它的锚卡在了下面的岩石上。",
+            "level": 1
+          },
+          {
+            "cloze": "When the wind grew stronger, the captain raised the ____ and sailed for the harbor.",
+            "translation": "风越来越大时，船长起锚驶向港口。",
+            "level": 2
+          },
+          {
+            "cloze": "The crew dropped a heavy metal ____ into the sea to keep the ship from moving.",
+            "translation": "船员把沉重的金属锚抛入海中，防止船移动。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "boot",
+          "candle",
+          "certificate",
+          "pillow"
+        ],
+        "collocations": [
+          "drop anchor",
+          "raise anchor",
+          "weigh anchor"
+        ]
+      },
+      {
+        "id": "anchor~2",
+        "pos": "v.",
+        "meaning": "使固定；系住",
+        "contexts": [
+          {
+            "cloze": "Please ____ the bookshelf to the wall so it will not fall over in an earthquake.",
+            "translation": "请把书架固定到墙上，这样地震时它就不会倒下。",
+            "level": 1
+          },
+          {
+            "cloze": "You should ____ the tent to the ground with strong ropes before the storm arrives.",
+            "translation": "暴风雨来之前，你应该用结实的绳子把帐篷固定在地上。",
+            "level": 2
+          },
+          {
+            "cloze": "Workers will ____ the heavy machine to the floor with steel bolts tomorrow.",
+            "translation": "工人们明天会用钢螺栓把重型机器固定在地板上。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "define",
+          "purchase",
+          "count",
+          "borrow"
+        ],
+        "collocations": [
+          "anchor sth to sth",
+          "anchor the tent",
+          "anchor the boat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "award",
+    "word": "award",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈwɔːrd/",
+      "uk": "/əˈwɔːd/"
+    },
+    "forms": [
+      "awards",
+      "awarded",
+      "awarding"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "award",
+        "pos": "n.",
+        "meaning": "奖；奖品",
+        "contexts": [
+          {
+            "cloze": "The singer thanked her fans after she collected the ____ for best new artist.",
+            "translation": "这位歌手在领取最佳新人奖后感谢了她的歌迷。",
+            "level": 1
+          },
+          {
+            "cloze": "The film won the festival's top ____, a trophy honoring the best picture.",
+            "translation": "这部电影获得了电影节的最高奖项，即表彰最佳影片的奖杯。",
+            "level": 2
+          },
+          {
+            "cloze": "The trophy on the shelf is the highest ____ our department has ever won.",
+            "translation": "架子上的那座奖杯是我们部门赢得过的最高奖项。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "price",
+          "fee",
+          "bill",
+          "fare"
+        ],
+        "collocations": [
+          "win an award",
+          "receive an award",
+          "an award ceremony",
+          "the highest award"
+        ]
+      },
+      {
+        "id": "award~2",
+        "pos": "v.",
+        "meaning": "授予；给予",
+        "contexts": [
+          {
+            "cloze": "The school will ____ a scholarship to the top student this June.",
+            "translation": "学校将在今年六月授予那名最优秀的学生一笔奖学金。",
+            "level": 1
+          },
+          {
+            "cloze": "The committee decided to ____ the contract to the company with the best design.",
+            "translation": "委员会决定把合同授予设计最好的那家公司。",
+            "level": 2
+          },
+          {
+            "cloze": "The judge will ____ damages to the injured shop owner after hearing both sides.",
+            "translation": "法官将在听取双方陈述后判给受伤店主赔偿金。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "borrow",
+          "lend",
+          "hire",
+          "purchase"
+        ],
+        "collocations": [
+          "award a prize to sb",
+          "award damages",
+          "award a contract",
+          "be awarded a scholarship"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balance",
+    "word": "balance",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈbæləns/",
+      "uk": "/ˈbæləns/"
+    },
+    "forms": [
+      "balances",
+      "balanced",
+      "balancing"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "balance",
+        "pos": "n.",
+        "meaning": "平衡；差额",
+        "contexts": [
+          {
+            "cloze": "The dancer keeps her ____: her body stays steady without falling while standing on one foot.",
+            "translation": "那名舞者保持着平衡：她单脚站立时身体稳稳的，没有摔倒。",
+            "level": 1
+          },
+          {
+            "cloze": "Please check the ____ in your bank account before paying the rent.",
+            "translation": "付房租之前请核对一下你的银行账户余额。",
+            "level": 2
+          },
+          {
+            "cloze": "The manager asked us to find a ____ between speed and accuracy in the new project.",
+            "translation": "经理要我们在新项目中找到速度与准确性之间的平衡。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "engine",
+          "pressure",
+          "candle",
+          "pillow"
+        ],
+        "collocations": [
+          "keep one's balance",
+          "a balance between A and B",
+          "bank balance"
+        ]
+      },
+      {
+        "id": "balance~2",
+        "pos": "v.",
+        "meaning": "使平衡；权衡",
+        "contexts": [
+          {
+            "cloze": "To stay healthy, ____ work against rest, giving neither activity all of your time.",
+            "translation": "为了保持健康，要平衡工作与休息，不把全部时间都花在其中一项上。",
+            "level": 1
+          },
+          {
+            "cloze": "The company will ____ the cost against the expected profit before it decides.",
+            "translation": "公司在做决定前会权衡成本与预期利润。",
+            "level": 2
+          },
+          {
+            "cloze": "Workers will ____ the load by distributing its weight equally between the two ends.",
+            "translation": "工人们将把重量平均分配到两端，使负载保持平衡。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "borrow",
+          "identify",
+          "ignore",
+          "purchase"
+        ],
+        "collocations": [
+          "balance A against B",
+          "balance the budget",
+          "keep A in balance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blank",
+    "word": "blank",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/blæŋk/",
+      "uk": "/blæŋk/"
+    },
+    "forms": [
+      "blanks",
+      "blanked",
+      "blanking",
+      "blanker",
+      "blankest"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "blank",
+        "pos": "n.",
+        "meaning": "空白处；空格",
+        "contexts": [
+          {
+            "cloze": "Fill in the ____, a short underline within the sentence, with the missing verb.",
+            "translation": "在空格中填入缺失的动词，空格用句子中的一条短下划线表示。",
+            "level": 1
+          },
+          {
+            "cloze": "Write your chosen letter in the ____, the unfilled line immediately after the question number.",
+            "translation": "把你选定的字母写在空格里，也就是题号后紧接着的那条尚未填写的横线上。",
+            "level": 2
+          },
+          {
+            "cloze": "Each ____ interrupts a sentence with an empty gap for exactly one missing word.",
+            "translation": "每一个空格都在句子中留出一处空缺，恰好用于填写一个缺失的单词。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "page",
+          "corner",
+          "sentence",
+          "engine"
+        ],
+        "collocations": [
+          "fill in the blank",
+          "leave a blank",
+          "blank space"
+        ]
+      },
+      {
+        "id": "blank~2",
+        "pos": "adj.",
+        "meaning": "空白的",
+        "contexts": [
+          {
+            "cloze": "She wrote nothing, so her answer sheet remained ____ when she submitted it.",
+            "translation": "她什么也没写，所以交卷时答题纸仍是空白的。",
+            "level": 1
+          },
+          {
+            "cloze": "Nothing has been written in this space yet, so it is still ____.",
+            "translation": "这个地方还没有写上任何内容，所以仍然是空白的。",
+            "level": 2
+          },
+          {
+            "cloze": "The screen suddenly went ____, so he could not see the document he was editing.",
+            "translation": "屏幕突然一片空白，因此他看不到正在编辑的文档。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "loyal",
+          "rough",
+          "heavy",
+          "sharp"
+        ],
+        "collocations": [
+          "blank page",
+          "blank line",
+          "go blank"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "retarded",
+    "word": "retarded",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/rɪˈtɑːrdɪd/",
+      "uk": "/rɪˈtɑːdɪd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "retarded",
+        "pos": "adj.",
+        "meaning": "延后的（发动机点火用语）",
+        "contexts": [
+          {
+            "cloze": "The engine uses ____ ignition: the spark fires later in the cycle, reducing knocking.",
+            "translation": "发动机采用延后点火：火花在循环中更晚产生，从而减少爆震。",
+            "level": 1
+          },
+          {
+            "cloze": "With ____ timing, the spark occurs later than the standard setting, rather than earlier.",
+            "translation": "点火正时延后时，火花比标准设置更晚产生，而不是更早。",
+            "level": 2
+          },
+          {
+            "cloze": "The test recorded ____ ignition after adjustment: combustion began later, while engine speed stayed constant.",
+            "translation": "试验记录到调整后点火延后了：燃烧开始得更晚，而发动机转速保持不变。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "renewable",
+          "tropical",
+          "verbal",
+          "shallow"
+        ],
+        "collocations": [
+          "retarded ignition",
+          "retarded ignition timing",
+          "retarded spark timing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "according",
+    "word": "according",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈkɔːdɪŋ/",
+      "us": "/əˈkɔːrdɪŋ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "according",
+        "pos": "adj.",
+        "meaning": "按……而定的",
+        "contexts": [
+          {
+            "cloze": "Pay is ____ to experience: a worker with more experience receives a higher salary.",
+            "translation": "薪资按经验而定：经验更丰富的员工薪水更高。",
+            "level": 1
+          },
+          {
+            "cloze": "The admission charge is ____ to age, so younger children pay a lower amount.",
+            "translation": "入场费按年龄而定，所以年龄较小的儿童支付的费用更低。",
+            "level": 2
+          },
+          {
+            "cloze": "Our delivery fee will be ____ to parcel weight; heavier packages cost more to send.",
+            "translation": "我们的运费将按包裹重量而定，较重的包裹寄送费用更高。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "actual",
+          "potential",
+          "careful",
+          "economic"
+        ],
+        "collocations": [
+          "be according to age",
+          "be according to experience",
+          "charges according to weight"
+        ]
+      }
+    ]
+  }
+]

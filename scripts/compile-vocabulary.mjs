@@ -8,7 +8,7 @@ import {validateEntries,entriesToWords,validateCatalog,optionReference} from '..
 import {meaningChoices} from '../shared/presentation.mjs';
 import {checkContent} from './content-checks.mjs';
 import {normalizeHeadword,stableEntryId} from './import-dictionary.mjs';
-import {entryHash,humanReviewValid} from './content-workbench.mjs';
+import {entryHash,publicationReviewValid,createPublicationReviewVerifier} from './content-workbench.mjs';
 
 const ROOT=fileURLToPath(new URL('../',import.meta.url));
 const digest=value=>createHash('sha256').update(value).digest('hex');
@@ -19,7 +19,7 @@ const date=value=>typeof value==='string'&&Number.isFinite(Date.parse(value));
 const sha=value=>typeof value==='string'&&/^[a-f0-9]{64}$/.test(value);
 const list=value=>Array.isArray(value)?value:[];
 
-export function compileVocabulary({booksDocument,entries=[],scope,source,mapping=null,reviews=[],audit=null,auditSha256=null}={}){
+export function compileVocabulary({booksDocument,entries=[],scope,source,mapping=null,reviews=[],audit=null,auditSha256=null,reviewVerifier}={}){
  const issues=[],warnings=[],rows=[],add=(code,message,extra={})=>issues.push({code,message,...extra});
  if(!scope?.id||!Array.isArray(scope.entries)||!source?.id||!Array.isArray(booksDocument?.books))return {canApply:false,issues:[{code:'invalid-input',message:'缺少范围、来源或课程结构'}],warnings,rows};
  const binding=scopeHash(scope),bookId=mapping?.bookId||scope.bookId;
@@ -37,6 +37,7 @@ export function compileVocabulary({booksDocument,entries=[],scope,source,mapping
  const claims2027=Number(mapping?.examYear)===2027||Number(scope.examYear)===2027||/2027/.test(String(bookInfo.name||'')+' '+String(bookInfo.code||'')+' '+scope.id);
  if(claims2027&&!(confirmed&&confirmation.examYear===2027&&confirmation.kind==='exam-subject-requirements'&&confirmation.subject==='英语'&&sha(confirmation.evidenceSha256)&&/^https:\/\/eea\.gd\.gov\.cn\//.test(confirmation.evidenceUrl)))add('gd-2027-unconfirmed','广东2027公共课英语范围缺少绑定原件哈希的该年度官方单科依据，不能发行2027词书');
  const structure=validateEntries(entries);for(const message of structure)add('content-structure',message);
+ const reviewsById=new Map();for(const record of reviews){if(!reviewsById.has(record.entryId))reviewsById.set(record.entryId,[]);reviewsById.get(record.entryId).push(record);}
  const byId=new Map(),byName=new Map(),senseOwners=new Map();
  for(const entry of entries){
   if(byId.has(entry?.id))add('candidate-id-collision','候选词条 ID 重复：'+entry?.id,{entryId:entry?.id});
@@ -76,7 +77,7 @@ export function compileVocabulary({booksDocument,entries=[],scope,source,mapping
    for(const id of senseIds){if(senseOwners.get(id)!==entry)add('sense-owner','义项不属于指定词条：'+id,where);else desired.add(id);}
    for(const id of [...list(row.requiredSenseIds),...list(target.requiredSenseIds)])if(!senseIds.includes(id))add('required-sense-missing','缺少必需义项：'+id,where);
    if(entry.status!=='published')add('not-published','词条尚未发布：'+entry.id,{...where,status:entry.status});
-   if(!reviews.some(record=>humanReviewValid(entry,record)))add('human-review-missing','缺少当前内容哈希的人工审校证据',where);
+   if(!(reviewsById.get(entry.id)||[]).some(record=>publicationReviewValid(entry,record,{verifier:reviewVerifier})))add('human-review-missing','缺少当前内容哈希的发布审核证据',where);
    targets.push({entryId:entry.id,senseIds,contentHash:entryHash(entry),status:entry.status});
   }
   if(separate)for(const form of sourceForms)if(!targets.some(target=>normalizeHeadword(byId.get(target.entryId)?.word)===form))add('variant-target-coverage','来源形式缺少独立词条：'+form,base);
@@ -118,13 +119,17 @@ export function loadCompilation({root=ROOT,scopeId,mappingPath}={}){
  return {booksDocument:read(path.join(root,'content/books.json')).value,entries:readArrays(path.join(root,'content/words')),scope,source,mapping:mappingPath?read(path.resolve(root,mappingPath)).value:null,reviews:readArrays(path.join(root,'content/reviews')),audit,auditSha256};
 }
 export function applyCompilation({root=ROOT,scopeId,mappingPath}={}){
- const plan=compileVocabulary(loadCompilation({root,scopeId,mappingPath}));if(!plan.canApply){const error=new Error('课程编排被门禁阻止：'+plan.issues.map(issue=>issue.code).join(', '));error.plan=plan;throw error;}
+ const verifier=createPublicationReviewVerifier({root}),plan=compileVocabulary({...loadCompilation({root,scopeId,mappingPath}),reviewVerifier:verifier});if(!plan.canApply){const error=new Error('课程编排被门禁阻止：'+plan.issues.map(issue=>issue.code).join(', '));error.plan=plan;throw error;}
+ verifier.verifySources();
  const file=path.join(root,'content/books.json');if(scopeHash(read(file).value)!==plan.booksHash)throw new Error('课程文件已修改，需重新生成计划');
  const temporary=file+'.'+randomBytes(8).toString('hex')+'.tmp';try{fs.writeFileSync(temporary,JSON.stringify(plan.proposedBooks,null,2)+'\n',{flag:'wx'});fs.renameSync(temporary,file);}finally{if(fs.existsSync(temporary))fs.unlinkSync(temporary);}return plan;
+}
+export function previewCompilation({root=ROOT,scopeId,mappingPath}={}){
+ const verifier=createPublicationReviewVerifier({root}),plan=compileVocabulary({...loadCompilation({root,scopeId,mappingPath}),reviewVerifier:verifier});verifier.verifySources();return plan;
 }
 export function main(args=process.argv.slice(2)){
  let scopeId,mappingPath,output,apply=false;
  while(args.length){const arg=args.shift();if(arg==='--scope')scopeId=args.shift();else if(arg==='--mapping')mappingPath=args.shift();else if(arg==='--preview'){if(args[0]&&!args[0].startsWith('--'))output=args.shift();}else if(arg==='--apply')apply=true;else throw new Error('未知参数：'+arg);}
- const plan=apply?applyCompilation({scopeId,mappingPath}):compileVocabulary(loadCompilation({scopeId,mappingPath})),body=JSON.stringify(plan,null,2)+'\n';if(output)fs.writeFileSync(path.resolve(output),body);else console.log(body);return plan;
+ const plan=apply?applyCompilation({scopeId,mappingPath}):previewCompilation({scopeId,mappingPath}),body=JSON.stringify(plan,null,2)+'\n';if(output)fs.writeFileSync(path.resolve(output),body);else console.log(body);return plan;
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))try{main();}catch(error){console.error(error.message);if(error.plan)console.error(JSON.stringify(error.plan));process.exitCode=1;}

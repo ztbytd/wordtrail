@@ -1,0 +1,1328 @@
+{
+  "schema": 1,
+  "kind": "frozen-agent-editorial-proposal-audit",
+  "createdAt": "2026-12-03T06:50:33.285Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "frozen": true,
+  "paidAiCalls": 0,
+  "proposal": {
+    "path": "content/proposals/openai-final-primary-blind-repairs-20261203.json",
+    "sha256": "3b7caa515dbcd04e628f36738466f30c526f2095b7f7b27f1a3a3179afdaa1ac"
+  },
+  "sourceSample": {
+    "path": "content/quality/openai-final-primary-blind-sample-20261203.json",
+    "sha256": "101c79c83cfe2fda884456c15db3e5bbaddabddb78fe04b71dfc2ff15895f5e8"
+  },
+  "publishedBank": {
+    "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+    "sha256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+    "count": 575,
+    "candidates": [
+      {
+        "senseId": "contest",
+        "word": "contest",
+        "pos": "n.",
+        "meaning": "比赛；竞赛",
+        "status": "published",
+        "entryId": "contest",
+        "entryHash": "c5d565629339e4600884dbe25a176c315c2839da9bc2620d6aae4a3fe5ddc72b",
+        "sourceFile": "content/words/cet4-core19.json",
+        "sourceFileSha256": "8376ae2ae93a6ce7e2a6106fdab639cb2741874a6d96dd7dab368e8eafa18e13"
+      },
+      {
+        "senseId": "collection",
+        "word": "collection",
+        "pos": "n.",
+        "meaning": "收藏品；收集",
+        "status": "published",
+        "entryId": "collection",
+        "entryHash": "4c61ea991ab776d8d84f172502fb78ab15d8b442fa6afcf6124fa38669adf8e7",
+        "sourceFile": "content/words/cet4-core04.json",
+        "sourceFileSha256": "310bec8d88f8661752fab71a1dd18ee3dfba7e531d449966e99fe2406a425c8a"
+      },
+      {
+        "senseId": "finance",
+        "word": "finance",
+        "pos": "n.",
+        "meaning": "财政；金融",
+        "status": "published",
+        "entryId": "finance",
+        "entryHash": "0a7b32d005f0363fc896ab6f288ef34e95d8885b6e960355e5ad2c69b341269d",
+        "sourceFile": "content/words/cet4-core10.json",
+        "sourceFileSha256": "090039206164400035171c7b80fd09f3915bea1f32ca698b8d91ad942a45fe8f"
+      },
+      {
+        "senseId": "chef",
+        "word": "chef",
+        "pos": "n.",
+        "meaning": "厨师",
+        "status": "published",
+        "entryId": "chef",
+        "entryHash": "7eeef516c817c17d58c8d6487960ebeb4869cff08eddb787eeca21fc6e0a9a7d",
+        "sourceFile": "content/words/cet4-core19.json",
+        "sourceFileSha256": "8376ae2ae93a6ce7e2a6106fdab639cb2741874a6d96dd7dab368e8eafa18e13"
+      },
+      {
+        "senseId": "actor",
+        "word": "actor",
+        "pos": "n.",
+        "meaning": "演员",
+        "status": "published",
+        "entryId": "actor",
+        "entryHash": "b92bba27dc11fa73e6a4e247a4a212fff6c1df854d9e2a92e31c0615586335a9",
+        "sourceFile": "content/words/cet4-core18.json",
+        "sourceFileSha256": "d9ca1297b62024e60c8b218e51d93e5731c2590d15ba0dd94369def72f2eca00"
+      },
+      {
+        "senseId": "counter",
+        "word": "counter",
+        "pos": "n.",
+        "meaning": "柜台",
+        "status": "published",
+        "entryId": "counter",
+        "entryHash": "01507d656eae494683bad17f647b1d697a15c3a1b214e6022c0509d4b92ba678",
+        "sourceFile": "content/words/cet4-core17.json",
+        "sourceFileSha256": "c3c475b9ae1d2af6cc226b28b4a4054f06f7203954b74d876435868a7c9b2089"
+      },
+      {
+        "senseId": "survive",
+        "word": "survive",
+        "pos": "v.",
+        "meaning": "幸存；挺过",
+        "status": "published",
+        "entryId": "survive",
+        "entryHash": "ed4b64239f5e77de343f23c509b72068ce11b260fa65ef5663f86d398cb910ec",
+        "sourceFile": "content/words/cet4-core19.json",
+        "sourceFileSha256": "8376ae2ae93a6ce7e2a6106fdab639cb2741874a6d96dd7dab368e8eafa18e13"
+      },
+      {
+        "senseId": "suspect",
+        "word": "suspect",
+        "pos": "v.",
+        "meaning": "怀疑；猜想",
+        "status": "published",
+        "entryId": "suspect",
+        "entryHash": "70c764b5a7bdbe826096684a0b90f201b3582f8c70ae5dfab9409f642dfec093",
+        "sourceFile": "content/words/cet4-core14.json",
+        "sourceFileSha256": "d24954f2c9505e84f2f410545561f46f7a225c2f78e12fa1e188bba075fde34e"
+      },
+      {
+        "senseId": "shift",
+        "word": "shift",
+        "pos": "v.",
+        "meaning": "转移；改变",
+        "status": "published",
+        "entryId": "shift",
+        "entryHash": "efe5945707e38713765ec6b3b5aeb8f28431043e08245ffab98a5c6d5304f1cb",
+        "sourceFile": "content/words/cet4-core16.json",
+        "sourceFileSha256": "acb92fdcbff48170c01031c5cba6a670521046e8094c22418f0bf76772beae17"
+      },
+      {
+        "senseId": "ideal",
+        "word": "ideal",
+        "pos": "adj.",
+        "meaning": "理想的；完美的",
+        "status": "published",
+        "entryId": "ideal",
+        "entryHash": "d1f4f82bc5dbe61b0459997dacfba7027374fcaf12e93d6616fc8c3622661e98",
+        "sourceFile": "content/words/cet4-core22.json",
+        "sourceFileSha256": "a4c896ac29d4db024fb24a6fe7ea52ffa51e7fcd1831e86de683b9403cce245a"
+      },
+      {
+        "senseId": "romantic",
+        "word": "romantic",
+        "pos": "adj.",
+        "meaning": "浪漫的",
+        "status": "published",
+        "entryId": "romantic",
+        "entryHash": "8e0ede9d1b41e79633309bdb76a1ac40cf7815dec1a14d0654e9be9fbce60d3b",
+        "sourceFile": "content/words/cet4-core17.json",
+        "sourceFileSha256": "c3c475b9ae1d2af6cc226b28b4a4054f06f7203954b74d876435868a7c9b2089"
+      },
+      {
+        "senseId": "fancy",
+        "word": "fancy",
+        "pos": "adj.",
+        "meaning": "高档的；花哨的",
+        "status": "published",
+        "entryId": "fancy",
+        "entryHash": "badb5e2e79103ca8ecb82d5bd6fbb7f64e02e6f483acbb9d844c4fd4aaa3733d",
+        "sourceFile": "content/words/cet4-core21.json",
+        "sourceFileSha256": "f256adb98f1fe641562f4a1ee315dbcc3a54457a128d860905c173020f2607c1"
+      },
+      {
+        "senseId": "assume",
+        "word": "assume",
+        "pos": "v.",
+        "meaning": "假定；认为",
+        "status": "published",
+        "entryId": "assume",
+        "entryHash": "1a6d3e6bd796b3adc348a0f9dd3a79b721eeb1b74b4e282236ec9d8d133c9b3f",
+        "sourceFile": "content/words/cet4-core12.json",
+        "sourceFileSha256": "224d0d52ea6ba0daf136b61eb91162495a38e5172f818d780beea3fcbc94747a"
+      },
+      {
+        "senseId": "quote",
+        "word": "quote",
+        "pos": "v.",
+        "meaning": "引用；引述",
+        "status": "published",
+        "entryId": "quote",
+        "entryHash": "050014ec526cf124d3d0cbb506bd258f6fedd0d4c1e567e92865d59e9646517c",
+        "sourceFile": "content/words/cet4-core05.json",
+        "sourceFileSha256": "8059c78c6382326830e24b1309c2b0a99f1b01e84c870dba67661bbc66b531d2"
+      },
+      {
+        "senseId": "define",
+        "word": "define",
+        "pos": "v.",
+        "meaning": "给……下定义；明确",
+        "status": "published",
+        "entryId": "define",
+        "entryHash": "8e19ea37db0bb7cf044ffbb4ddb1c61a4a558d211e22ca65f6413773665e303d",
+        "sourceFile": "content/words/cet4-core25.json",
+        "sourceFileSha256": "34a2e57b34b5f3fa30e2eaaad6e1b188cb22bba9c2331633076d48d3b4ca3abc"
+      }
+    ]
+  },
+  "entries": [
+    {
+      "entryId": "wedding",
+      "originalEntryHash": "d7afe2d1a29108a8e5820cba8ad1678798fc424eff02d04b5f034c3c5b02945c",
+      "proposedEntryHash": "e7caee4a362fd19eef28241be6fdd59afb3037dcfcd165820b0f817a59cac996",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0122/state.json",
+      "sourceStateSha256": "d830c740ef154405c3cf77afc5a361e3e88b939272109cd7053154dcceec3335",
+      "sourceDraft": "content/drafts/openai-full-primary-0122.json",
+      "sourceDraftSha256": "1b9bc2547b97ac0aa881ed2cd7565d1128f37157be919ca9250ceba7178830a4",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02909",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02909",
+          "raw": "wedding",
+          "headword": "wedding",
+          "page": 58,
+          "pdfPage": 60,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02909",
+            "raw": "wedding",
+            "headword": "wedding",
+            "page": 58,
+            "pdfPage": 60,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "preservedFields": [
+        "id",
+        "word",
+        "version",
+        "status",
+        "kind",
+        "caseSensitive",
+        "variants",
+        "phonetic",
+        "forms",
+        "sense.id",
+        "sense.pos"
+      ]
+    },
+    {
+      "entryId": "vet",
+      "originalEntryHash": "62119f4e8089fe34170a03c60d660c3f4141192dd312a1348013ba840ff0affc",
+      "proposedEntryHash": "b1a9ce63a2571fd0b32fba4c65eb9b133ea786bd03b3b4d82a59e7190b8797e2",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0122/state.json",
+      "sourceStateSha256": "d830c740ef154405c3cf77afc5a361e3e88b939272109cd7053154dcceec3335",
+      "sourceDraft": "content/drafts/openai-full-primary-0122.json",
+      "sourceDraftSha256": "1b9bc2547b97ac0aa881ed2cd7565d1128f37157be919ca9250ceba7178830a4",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02847",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02847",
+          "raw": "**vet",
+          "headword": "vet",
+          "page": 57,
+          "pdfPage": 59,
+          "grade": "extension",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02847",
+            "raw": "**vet",
+            "headword": "vet",
+            "page": 57,
+            "pdfPage": 59,
+            "grade": "extension",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "preservedFields": [
+        "id",
+        "word",
+        "version",
+        "status",
+        "kind",
+        "caseSensitive",
+        "variants",
+        "phonetic",
+        "forms",
+        "sense.id",
+        "sense.pos"
+      ]
+    },
+    {
+      "entryId": "yearn",
+      "originalEntryHash": "9bf48e91bea67b007938110065a89ba71643b72b479542e01b507bc0e18211d1",
+      "proposedEntryHash": "535f188702c46f0ff29ced9599107e2111ace94df8781123e119d802e9962b34",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0151/state.json",
+      "sourceStateSha256": "fe138a5c8c1cf07ff2922d6fae3b2e9812a792ab530d5a4a40e40f989d7ca567",
+      "sourceDraft": "content/drafts/openai-full-primary-0151.json",
+      "sourceDraftSha256": "acc7801e4abb129d6613e5e99d3c1b6e87ab08de8137ab27fba93eac7ca26aac",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:05354",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05354",
+          "raw": "★yearn",
+          "headword": "yearn",
+          "page": 143,
+          "pdfPage": 148,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05354",
+            "raw": "★yearn",
+            "headword": "yearn",
+            "page": 143,
+            "pdfPage": 148,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:05354",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05354",
+          "raw": "★yearn",
+          "headword": "yearn",
+          "page": 143,
+          "pdfPage": 148,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05354",
+            "raw": "★yearn",
+            "headword": "yearn",
+            "page": 143,
+            "pdfPage": 148,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "preservedFields": [
+        "id",
+        "word",
+        "version",
+        "status",
+        "kind",
+        "caseSensitive",
+        "variants",
+        "phonetic",
+        "forms",
+        "sense.id",
+        "sense.pos"
+      ]
+    },
+    {
+      "entryId": "stark",
+      "originalEntryHash": "903e06a27c90a7b2aaea7967379ca0accb5f8701b8ff959d85d802431e8b7552",
+      "proposedEntryHash": "71ba0bf4107ff6240f73a811b98455fb7b785db506300236f08f2621ac013fcc",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0172/state.json",
+      "sourceStateSha256": "2b67f5ee4f05013867506b9db73788de59216747113985a948c001bac4478385",
+      "sourceDraft": "content/drafts/openai-full-primary-0172.json",
+      "sourceDraftSha256": "3832a62600741c43e7bc6d97fb199b9a578d6673f6fc800563e3ec1f1a98aeeb",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:04539",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04539",
+          "raw": "★stark",
+          "headword": "stark",
+          "page": 124,
+          "pdfPage": 129,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04539",
+            "raw": "★stark",
+            "headword": "stark",
+            "page": 124,
+            "pdfPage": 129,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:04539",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04539",
+          "raw": "★stark",
+          "headword": "stark",
+          "page": 124,
+          "pdfPage": 129,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04539",
+            "raw": "★stark",
+            "headword": "stark",
+            "page": 124,
+            "pdfPage": 129,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "preservedFields": [
+        "id",
+        "word",
+        "version",
+        "status",
+        "kind",
+        "caseSensitive",
+        "variants",
+        "phonetic",
+        "forms",
+        "sense.id",
+        "sense.pos"
+      ]
+    },
+    {
+      "entryId": "recognise",
+      "originalEntryHash": "300ef1c54922e9a55bdb5eea3cb5d5c7c25a6fb2d727681265a5d83fb7b690e7",
+      "proposedEntryHash": "12e42ecef5130824761d8170f4d7c97555c4309e5439deaa55ac1310ea9cb00d",
+      "sourceState": ".local/vocabulary-openai/full-20261203/primary-0151/state.json",
+      "sourceStateSha256": "fe138a5c8c1cf07ff2922d6fae3b2e9812a792ab530d5a4a40e40f989d7ca567",
+      "sourceDraft": "content/drafts/openai-full-primary-0151.json",
+      "sourceDraftSha256": "acc7801e4abb129d6613e5e99d3c1b6e87ab08de8137ab27fba93eac7ca26aac",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02152",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02152",
+          "raw": "*recognise",
+          "headword": "recognise",
+          "page": 48,
+          "pdfPage": 50,
+          "grade": "foundation",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02152",
+            "raw": "*recognise",
+            "headword": "recognise",
+            "page": 48,
+            "pdfPage": 50,
+            "grade": "foundation",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "preservedFields": [
+        "id",
+        "word",
+        "version",
+        "status",
+        "kind",
+        "caseSensitive",
+        "variants",
+        "phonetic",
+        "forms",
+        "sense.id",
+        "sense.pos"
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "entryId": "wedding",
+      "ready": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "dependencies": [],
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "strict": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "entryId": "vet",
+      "ready": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "dependencies": [],
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "strict": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "entryId": "yearn",
+      "ready": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "dependencies": [],
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "strict": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "entryId": "stark",
+      "ready": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "dependencies": [],
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "strict": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "entryId": "recognise",
+      "ready": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "dependencies": [],
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "strict": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ],
+  "starkEvidence": {
+    "purpose": "One modern common adjective sense, not all-senses expansion or source-ordinal adjudication.",
+    "selectedSense": "An unpleasant fact or reality that is clear and impossible to avoid.",
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/stark_1",
+        "title": "Oxford Advanced Learner’s Dictionary: stark adjective",
+        "shortQuote": "unpleasant; real, and impossible to avoid",
+        "note": "The selected modern sense is Oxford adjective sense 1; the page supplies stark reality/truth/fact examples. No archaic bodily-rigidity sense is used in this proposal."
+      },
+      {
+        "url": "https://dictionary.cambridge.org/dictionary/learner-english/stark",
+        "title": "Cambridge Learner’s Dictionary: stark",
+        "shortQuote": "unpleasantly clear and obvious",
+        "note": "Modern CLEAR adjective sense supports the unpleasant and unmistakable fact framing."
+      }
+    ],
+    "retrieval": "Primary dictionary search page text verified; direct opens of Cambridge/Oxford generic URLs returned inaccessible and are not treated as successful page fetches."
+  },
+  "originalDraftsChanged": false,
+  "originalStatesChanged": false,
+  "internalAgentReview": {
+    "humanReviewed": false,
+    "publicationApproved": false,
+    "method": "Each of the 15 proposed English contexts was filled verbatim with its target and all three real published distractor words. Ordinary alternative meanings were considered without using Chinese as an exclusion. No paid model used.",
+    "contexts": 15,
+    "exactSubstitutions": 60,
+    "uniqueExpectedAnswers": 15,
+    "rows": [
+      {
+        "entryId": "wedding",
+        "entryHash": "e7caee4a362fd19eef28241be6fdd59afb3037dcfcd165820b0f817a59cac996",
+        "senseId": "wedding",
+        "contextNumber": 1,
+        "cloze": "Their courthouse ____ included marriage vows and a legal declaration that they were now spouses.",
+        "translation": "他们在法院举行的婚礼包括宣读结婚誓言，以及宣布他们正式成为配偶的法律声明。",
+        "englishWordCount": 15,
+        "chosen": [
+          "wedding"
+        ],
+        "judgments": [
+          {
+            "senseId": "wedding",
+            "word": "wedding",
+            "filled": "Their courthouse wedding included marriage vows and a legal declaration that they were now spouses.",
+            "ordinaryNatural": true,
+            "reason": "The stated marriage vows, rings or legal marriage are ordinary wedding events."
+          },
+          {
+            "senseId": "contest",
+            "word": "contest",
+            "filled": "Their courthouse contest included marriage vows and a legal declaration that they were now spouses.",
+            "ordinaryNatural": false,
+            "reason": "An ordinary contest is a competition or dispute, not an event that itself performs vows and declares the participants spouses. A special marriage-contest story or evidential court dispute would add unstated circumstances."
+          },
+          {
+            "senseId": "collection",
+            "word": "collection",
+            "filled": "Their courthouse collection included marriage vows and a legal declaration that they were now spouses.",
+            "ordinaryNatural": false,
+            "reason": "Neither a group of collected objects nor the act of collecting ordinarily performs marriage vows and a legal spousal declaration."
+          },
+          {
+            "senseId": "finance",
+            "word": "finance",
+            "filled": "Their courthouse finance included marriage vows and a legal declaration that they were now spouses.",
+            "ordinaryNatural": false,
+            "reason": "Finance is money management or funding, not a ceremony containing spoken vows and a spousal declaration."
+          }
+        ]
+      },
+      {
+        "entryId": "wedding",
+        "entryHash": "e7caee4a362fd19eef28241be6fdd59afb3037dcfcd165820b0f817a59cac996",
+        "senseId": "wedding",
+        "contextNumber": 2,
+        "cloze": "At the beach ____, the couple exchanged rings before promising to be lifelong spouses.",
+        "translation": "在海滩婚礼上，这对新人先交换戒指，然后承诺终身相伴。",
+        "englishWordCount": 14,
+        "chosen": [
+          "wedding"
+        ],
+        "judgments": [
+          {
+            "senseId": "wedding",
+            "word": "wedding",
+            "filled": "At the beach wedding, the couple exchanged rings before promising to be lifelong spouses.",
+            "ordinaryNatural": true,
+            "reason": "The stated marriage vows, rings or legal marriage are ordinary wedding events."
+          },
+          {
+            "senseId": "contest",
+            "word": "contest",
+            "filled": "At the beach contest, the couple exchanged rings before promising to be lifelong spouses.",
+            "ordinaryNatural": false,
+            "reason": "Exchanging rings and undertaking lifelong spousal vows is not an ordinary beach competition. A wedding-themed contest would need an extra premise."
+          },
+          {
+            "senseId": "collection",
+            "word": "collection",
+            "filled": "At the beach collection, the couple exchanged rings before promising to be lifelong spouses.",
+            "ordinaryNatural": false,
+            "reason": "A collection of objects or people does not ordinarily constitute the event in which a couple exchanges rings and makes spousal promises."
+          },
+          {
+            "senseId": "finance",
+            "word": "finance",
+            "filled": "At the beach finance, the couple exchanged rings before promising to be lifelong spouses.",
+            "ordinaryNatural": false,
+            "reason": "Beach finance does not denote an event where the couple exchanges rings and promises lifelong marriage."
+          }
+        ]
+      },
+      {
+        "entryId": "wedding",
+        "entryHash": "e7caee4a362fd19eef28241be6fdd59afb3037dcfcd165820b0f817a59cac996",
+        "senseId": "wedding",
+        "contextNumber": 3,
+        "cloze": "The church ____ began with a bridal procession and ended with the couple legally married.",
+        "translation": "教堂婚礼以新娘入场仪式开始，结束时这对新人已依法结为夫妻。",
+        "englishWordCount": 15,
+        "chosen": [
+          "wedding"
+        ],
+        "judgments": [
+          {
+            "senseId": "wedding",
+            "word": "wedding",
+            "filled": "The church wedding began with a bridal procession and ended with the couple legally married.",
+            "ordinaryNatural": true,
+            "reason": "The stated marriage vows, rings or legal marriage are ordinary wedding events."
+          },
+          {
+            "senseId": "contest",
+            "word": "contest",
+            "filled": "The church contest began with a bridal procession and ended with the couple legally married.",
+            "ordinaryNatural": false,
+            "reason": "A competition beginning with bridal entry and resulting in legal marriage would need a special unstated contest format."
+          },
+          {
+            "senseId": "collection",
+            "word": "collection",
+            "filled": "The church collection began with a bridal procession and ended with the couple legally married.",
+            "ordinaryNatural": false,
+            "reason": "A church collection ordinarily gathers donations; a bridal procession ending in a legal marriage is not that activity."
+          },
+          {
+            "senseId": "finance",
+            "word": "finance",
+            "filled": "The church finance began with a bridal procession and ended with the couple legally married.",
+            "ordinaryNatural": false,
+            "reason": "Church finance is financial management, not an event starting with bridal entry and ending in legal marriage."
+          }
+        ]
+      },
+      {
+        "entryId": "vet",
+        "entryHash": "b1a9ce63a2571fd0b32fba4c65eb9b133ea786bd03b3b4d82a59e7190b8797e2",
+        "senseId": "vet",
+        "contextNumber": 1,
+        "cloze": "A ____ is a doctor who treats animals rather than human patients.",
+        "translation": "兽医是治疗动物而非人类患者的医生。",
+        "englishWordCount": 12,
+        "chosen": [
+          "vet"
+        ],
+        "judgments": [
+          {
+            "senseId": "vet",
+            "word": "vet",
+            "filled": "A vet is a doctor who treats animals rather than human patients.",
+            "ordinaryNatural": true,
+            "reason": "The sentence describes an animal doctor through its definition or clinical duties."
+          },
+          {
+            "senseId": "chef",
+            "word": "chef",
+            "filled": "A chef is a doctor who treats animals rather than human patients.",
+            "ordinaryNatural": false,
+            "reason": "A chef is a cook, not the defining name for an animal doctor. A second qualification is not part of the noun definition."
+          },
+          {
+            "senseId": "actor",
+            "word": "actor",
+            "filled": "A actor is a doctor who treats animals rather than human patients.",
+            "ordinaryNatural": false,
+            "reason": "An actor performs roles; an animal doctor is not its ordinary definition."
+          },
+          {
+            "senseId": "counter",
+            "word": "counter",
+            "filled": "A counter is a doctor who treats animals rather than human patients.",
+            "ordinaryNatural": false,
+            "reason": "A counter is normally a surface, counting device or person who counts; it is not an animal doctor by definition."
+          }
+        ]
+      },
+      {
+        "entryId": "vet",
+        "entryHash": "b1a9ce63a2571fd0b32fba4c65eb9b133ea786bd03b3b4d82a59e7190b8797e2",
+        "senseId": "vet",
+        "contextNumber": 2,
+        "cloze": "The ____ diagnosed our cat's kidney disease and prescribed medicine specifically for feline patients.",
+        "translation": "兽医诊断出我们家猫的肾病，并开了专门给猫用的药。",
+        "englishWordCount": 14,
+        "chosen": [
+          "vet"
+        ],
+        "judgments": [
+          {
+            "senseId": "vet",
+            "word": "vet",
+            "filled": "The vet diagnosed our cat's kidney disease and prescribed medicine specifically for feline patients.",
+            "ordinaryNatural": true,
+            "reason": "The sentence describes an animal doctor through its definition or clinical duties."
+          },
+          {
+            "senseId": "chef",
+            "word": "chef",
+            "filled": "The chef diagnosed our cat's kidney disease and prescribed medicine specifically for feline patients.",
+            "ordinaryNatural": false,
+            "reason": "Clinical diagnosis of feline kidney disease and prescribing specifically feline medicine are not ordinary chef duties. Making this occupational label relevant would require an unstated veterinary qualification or exceptional informal treatment story."
+          },
+          {
+            "senseId": "actor",
+            "word": "actor",
+            "filled": "The actor diagnosed our cat's kidney disease and prescribed medicine specifically for feline patients.",
+            "ordinaryNatural": false,
+            "reason": "An actor acting a fictional veterinarian would require an unstated performance premise; this is stated as an actual cat diagnosis and prescription."
+          },
+          {
+            "senseId": "counter",
+            "word": "counter",
+            "filled": "The counter diagnosed our cat's kidney disease and prescribed medicine specifically for feline patients.",
+            "ordinaryNatural": false,
+            "reason": "A counting device or service surface cannot diagnose and prescribe. A human counting-role reading would require an unstated additional medical role."
+          }
+        ]
+      },
+      {
+        "entryId": "vet",
+        "entryHash": "b1a9ce63a2571fd0b32fba4c65eb9b133ea786bd03b3b4d82a59e7190b8797e2",
+        "senseId": "vet",
+        "contextNumber": 3,
+        "cloze": "The ____ runs an animal clinic and performs surgery on sick pets.",
+        "translation": "这位兽医经营一家动物诊所，并为生病的宠物做手术。",
+        "englishWordCount": 12,
+        "chosen": [
+          "vet"
+        ],
+        "judgments": [
+          {
+            "senseId": "vet",
+            "word": "vet",
+            "filled": "The vet runs an animal clinic and performs surgery on sick pets.",
+            "ordinaryNatural": true,
+            "reason": "The sentence describes an animal doctor through its definition or clinical duties."
+          },
+          {
+            "senseId": "chef",
+            "word": "chef",
+            "filled": "The chef runs an animal clinic and performs surgery on sick pets.",
+            "ordinaryNatural": false,
+            "reason": "The stated clinic-running and veterinary-surgery duties do not ordinarily identify someone as a chef. An unstated dual career is required to make that label relevant."
+          },
+          {
+            "senseId": "actor",
+            "word": "actor",
+            "filled": "The actor runs an animal clinic and performs surgery on sick pets.",
+            "ordinaryNatural": false,
+            "reason": "An actor playing a clinic owner would require an unstated performance; no such frame is given for the actual clinic and surgery."
+          },
+          {
+            "senseId": "counter",
+            "word": "counter",
+            "filled": "The counter runs an animal clinic and performs surgery on sick pets.",
+            "ordinaryNatural": false,
+            "reason": "A counter does not ordinarily denote the professional running an animal clinic and performing veterinary surgery; a separate counting-and-veterinary-role premise is missing."
+          }
+        ]
+      },
+      {
+        "entryId": "yearn",
+        "entryHash": "535f188702c46f0ff29ced9599107e2111ace94df8781123e119d802e9962b34",
+        "senseId": "yearn",
+        "contextNumber": 1,
+        "cloze": "After years abroad, I ____ for home so intensely that familiar songs bring tears.",
+        "translation": "在国外多年后，我强烈地思念家乡，听到熟悉的歌曲都会落泪。",
+        "englishWordCount": 14,
+        "chosen": [
+          "yearn"
+        ],
+        "judgments": [
+          {
+            "senseId": "yearn",
+            "word": "yearn",
+            "filled": "After years abroad, I yearn for home so intensely that familiar songs bring tears.",
+            "ordinaryNatural": true,
+            "reason": "The sentence describes or directly defines intense longing, using ordinary yearn complements."
+          },
+          {
+            "senseId": "survive",
+            "word": "survive",
+            "filled": "After years abroad, I survive for home so intensely that familiar songs bring tears.",
+            "ordinaryNatural": false,
+            "reason": "Surviving for home so intensely is not an ordinary expression of the described emotional intensity. Survival does not conventionally take this intense-longing manner phrase."
+          },
+          {
+            "senseId": "suspect",
+            "word": "suspect",
+            "filled": "After years abroad, I suspect for home so intensely that familiar songs bring tears.",
+            "ordinaryNatural": false,
+            "reason": "Suspect does not take for home as its ordinary complement for having this emotion."
+          },
+          {
+            "senseId": "shift",
+            "word": "shift",
+            "filled": "After years abroad, I shift for home so intensely that familiar songs bring tears.",
+            "ordinaryNatural": false,
+            "reason": "Shift for home so intensely is not an ordinary construction for this emotional response to familiar songs."
+          }
+        ]
+      },
+      {
+        "entryId": "yearn",
+        "entryHash": "535f188702c46f0ff29ced9599107e2111ace94df8781123e119d802e9962b34",
+        "senseId": "yearn",
+        "contextNumber": 2,
+        "cloze": "To ____ is to long deeply for something, not simply to stay alive.",
+        "translation": "渴望意味着深切地盼望某种事物，而不只是活下去。",
+        "englishWordCount": 13,
+        "chosen": [
+          "yearn"
+        ],
+        "judgments": [
+          {
+            "senseId": "yearn",
+            "word": "yearn",
+            "filled": "To yearn is to long deeply for something, not simply to stay alive.",
+            "ordinaryNatural": true,
+            "reason": "The sentence describes or directly defines intense longing, using ordinary yearn complements."
+          },
+          {
+            "senseId": "survive",
+            "word": "survive",
+            "filled": "To survive is to long deeply for something, not simply to stay alive.",
+            "ordinaryNatural": false,
+            "reason": "This literal definition expressly contrasts the verb with staying alive. Survive means continuing to live, not longing deeply for something."
+          },
+          {
+            "senseId": "suspect",
+            "word": "suspect",
+            "filled": "To suspect is to long deeply for something, not simply to stay alive.",
+            "ordinaryNatural": false,
+            "reason": "Suspect means to think something may be true or someone responsible; it does not mean long deeply for something."
+          },
+          {
+            "senseId": "shift",
+            "word": "shift",
+            "filled": "To shift is to long deeply for something, not simply to stay alive.",
+            "ordinaryNatural": false,
+            "reason": "Shift means move or change, not long deeply for something."
+          }
+        ]
+      },
+      {
+        "entryId": "yearn",
+        "entryHash": "535f188702c46f0ff29ced9599107e2111ace94df8781123e119d802e9962b34",
+        "senseId": "yearn",
+        "contextNumber": 3,
+        "cloze": "Unable to afford lessons, I still ____ to play the violin with all my heart.",
+        "translation": "虽然付不起学费，我仍满心渴望拉小提琴。",
+        "englishWordCount": 15,
+        "chosen": [
+          "yearn"
+        ],
+        "judgments": [
+          {
+            "senseId": "yearn",
+            "word": "yearn",
+            "filled": "Unable to afford lessons, I still yearn to play the violin with all my heart.",
+            "ordinaryNatural": true,
+            "reason": "The sentence describes or directly defines intense longing, using ordinary yearn complements."
+          },
+          {
+            "senseId": "survive",
+            "word": "survive",
+            "filled": "Unable to afford lessons, I still survive to play the violin with all my heart.",
+            "ordinaryNatural": false,
+            "reason": "The inability to pay for music lessons supplies no survival event or threat. Survive to play would require an unstated survival or life-purpose narrative."
+          },
+          {
+            "senseId": "suspect",
+            "word": "suspect",
+            "filled": "Unable to afford lessons, I still suspect to play the violin with all my heart.",
+            "ordinaryNatural": false,
+            "reason": "Suspect does not ordinarily take a to-infinitive meaning a desired personal activity in this construction."
+          },
+          {
+            "senseId": "shift",
+            "word": "shift",
+            "filled": "Unable to afford lessons, I still shift to play the violin with all my heart.",
+            "ordinaryNatural": false,
+            "reason": "Shift does not naturally combine with to play the violin with all my heart to express an activity one cannot afford to learn. A different unstated movement or schedule frame would be needed."
+          }
+        ]
+      },
+      {
+        "entryId": "stark",
+        "entryHash": "71ba0bf4107ff6240f73a811b98455fb7b785db506300236f08f2621ac013fcc",
+        "senseId": "stark",
+        "contextNumber": 1,
+        "cloze": "The ____ reality is that these starving children will die without food, whatever we wish.",
+        "translation": "严酷的现实是，无论我们多么希望情况不同，这些饥饿的孩子没有食物就会死去。",
+        "englishWordCount": 15,
+        "chosen": [
+          "stark"
+        ],
+        "judgments": [
+          {
+            "senseId": "stark",
+            "word": "stark",
+            "filled": "The stark reality is that these starving children will die without food, whatever we wish.",
+            "ordinaryNatural": true,
+            "reason": "The sentence states an unpleasant, real consequence that the people cannot wish away; this is the verified modern stark-reality/fact/truth sense."
+          },
+          {
+            "senseId": "ideal",
+            "word": "ideal",
+            "filled": "The ideal reality is that these starving children will die without food, whatever we wish.",
+            "ordinaryNatural": false,
+            "reason": "Children dying from lack of food is not an ideal reality under an ordinary humane perspective. An unusual harmful wish would need an added premise."
+          },
+          {
+            "senseId": "romantic",
+            "word": "romantic",
+            "filled": "The romantic reality is that these starving children will die without food, whatever we wish.",
+            "ordinaryNatural": false,
+            "reason": "A literal warning of children dying from starvation has no ordinary romantic or idealized frame. A special poetic reinterpretation is not supplied."
+          },
+          {
+            "senseId": "fancy",
+            "word": "fancy",
+            "filled": "The fancy reality is that these starving children will die without food, whatever we wish.",
+            "ordinaryNatural": false,
+            "reason": "Fancy ordinarily concerns elaborate style, luxury or imagination; none describes this literal unavoidable survival fact."
+          }
+        ]
+      },
+      {
+        "entryId": "stark",
+        "entryHash": "71ba0bf4107ff6240f73a811b98455fb7b785db506300236f08f2621ac013fcc",
+        "senseId": "stark",
+        "contextNumber": 2,
+        "cloze": "The ____ fact was that bankruptcy would close the factory and leave every worker unemployed.",
+        "translation": "严酷的事实是，破产将使工厂关闭，让每一位工人都失业。",
+        "englishWordCount": 15,
+        "chosen": [
+          "stark"
+        ],
+        "judgments": [
+          {
+            "senseId": "stark",
+            "word": "stark",
+            "filled": "The stark fact was that bankruptcy would close the factory and leave every worker unemployed.",
+            "ordinaryNatural": true,
+            "reason": "The sentence states an unpleasant, real consequence that the people cannot wish away; this is the verified modern stark-reality/fact/truth sense."
+          },
+          {
+            "senseId": "ideal",
+            "word": "ideal",
+            "filled": "The ideal fact was that bankruptcy would close the factory and leave every worker unemployed.",
+            "ordinaryNatural": false,
+            "reason": "Bankruptcy, closure and every worker losing employment are not an ideal fact under the ordinary perspective supplied; no beneficiary or contrary objective is stated."
+          },
+          {
+            "senseId": "romantic",
+            "word": "romantic",
+            "filled": "The romantic fact was that bankruptcy would close the factory and leave every worker unemployed.",
+            "ordinaryNatural": false,
+            "reason": "The literal closure of a factory with all workers unemployed provides no ordinary romantic interpretation; an additional idealizing narrative would be needed."
+          },
+          {
+            "senseId": "fancy",
+            "word": "fancy",
+            "filled": "The fancy fact was that bankruptcy would close the factory and leave every worker unemployed.",
+            "ordinaryNatural": false,
+            "reason": "The straightforward adverse consequence of bankruptcy is not a decorative, luxurious or fanciful fact. An invented/ornamental narrative is not stated."
+          }
+        ]
+      },
+      {
+        "entryId": "stark",
+        "entryHash": "71ba0bf4107ff6240f73a811b98455fb7b785db506300236f08f2621ac013fcc",
+        "senseId": "stark",
+        "contextNumber": 3,
+        "cloze": "They confronted the ____ truth that no rescue could arrive before their oxygen ran out.",
+        "translation": "他们面对着这个严酷的事实：在氧气耗尽之前，不可能有救援到达。",
+        "englishWordCount": 15,
+        "chosen": [
+          "stark"
+        ],
+        "judgments": [
+          {
+            "senseId": "stark",
+            "word": "stark",
+            "filled": "They confronted the stark truth that no rescue could arrive before their oxygen ran out.",
+            "ordinaryNatural": true,
+            "reason": "The sentence states an unpleasant, real consequence that the people cannot wish away; this is the verified modern stark-reality/fact/truth sense."
+          },
+          {
+            "senseId": "ideal",
+            "word": "ideal",
+            "filled": "They confronted the ideal truth that no rescue could arrive before their oxygen ran out.",
+            "ordinaryNatural": false,
+            "reason": "A rescue necessarily arriving too late for oxygen supplies to last is not an ideal truth for the people confronting it."
+          },
+          {
+            "senseId": "romantic",
+            "word": "romantic",
+            "filled": "They confronted the romantic truth that no rescue could arrive before their oxygen ran out.",
+            "ordinaryNatural": false,
+            "reason": "The unavoidable fatal timing of rescue has no stated romance or idealization; reading it romantically would require an added literary perspective."
+          },
+          {
+            "senseId": "fancy",
+            "word": "fancy",
+            "filled": "They confronted the fancy truth that no rescue could arrive before their oxygen ran out.",
+            "ordinaryNatural": false,
+            "reason": "Fancy does not ordinarily characterize this direct adverse factual timing as a truth; an elaborate imaginary frame would have to be added."
+          }
+        ]
+      },
+      {
+        "entryId": "recognise",
+        "entryHash": "12e42ecef5130824761d8170f4d7c97555c4309e5439deaa55ac1310ea9cb00d",
+        "senseId": "recognise",
+        "contextNumber": 1,
+        "cloze": "I ____ her face from yesterday's meeting, although I cannot remember her name.",
+        "translation": "我认出她是昨天开会时见过的人，但想不起她的名字。",
+        "englishWordCount": 13,
+        "chosen": [
+          "recognise"
+        ],
+        "judgments": [
+          {
+            "senseId": "recognise",
+            "word": "recognise",
+            "filled": "I recognise her face from yesterday's meeting, although I cannot remember her name.",
+            "ordinaryNatural": true,
+            "reason": "The face or former acquaintance has been encountered before; appearance and memory details directly support recognizing."
+          },
+          {
+            "senseId": "assume",
+            "word": "assume",
+            "filled": "I assume her face from yesterday's meeting, although I cannot remember her name.",
+            "ordinaryNatural": false,
+            "reason": "Assume her face would suggest adopting an appearance or identity, not ordinarily identifying a face seen at a meeting; that different story is not supplied."
+          },
+          {
+            "senseId": "quote",
+            "word": "quote",
+            "filled": "I quote her face from yesterday's meeting, although I cannot remember her name.",
+            "ordinaryNatural": false,
+            "reason": "Quoting a face is not an ordinary verbal quotation construction for remembering a person; a special art-reference sense is not supplied."
+          },
+          {
+            "senseId": "define",
+            "word": "define",
+            "filled": "I define her face from yesterday's meeting, although I cannot remember her name.",
+            "ordinaryNatural": false,
+            "reason": "Define her face from a meeting is not an ordinary expression of recalling a person; a special drawing or technical definition task would be needed."
+          }
+        ]
+      },
+      {
+        "entryId": "recognise",
+        "entryHash": "12e42ecef5130824761d8170f4d7c97555c4309e5439deaa55ac1310ea9cb00d",
+        "senseId": "recognise",
+        "contextNumber": 2,
+        "cloze": "To ____ a face is to know you have seen that person before.",
+        "translation": "认得某人的面孔，就是知道自己以前见过这个人。",
+        "englishWordCount": 13,
+        "chosen": [
+          "recognise"
+        ],
+        "judgments": [
+          {
+            "senseId": "recognise",
+            "word": "recognise",
+            "filled": "To recognise a face is to know you have seen that person before.",
+            "ordinaryNatural": true,
+            "reason": "The face or former acquaintance has been encountered before; appearance and memory details directly support recognizing."
+          },
+          {
+            "senseId": "assume",
+            "word": "assume",
+            "filled": "To assume a face is to know you have seen that person before.",
+            "ordinaryNatural": false,
+            "reason": "To assume a face does not mean knowing one has seen its owner before; adopting an expression or disguise is a different action."
+          },
+          {
+            "senseId": "quote",
+            "word": "quote",
+            "filled": "To quote a face is to know you have seen that person before.",
+            "ordinaryNatural": false,
+            "reason": "Quoting a face does not mean recognizing its owner as previously encountered."
+          },
+          {
+            "senseId": "define",
+            "word": "define",
+            "filled": "To define a face is to know you have seen that person before.",
+            "ordinaryNatural": false,
+            "reason": "Defining a face is not equivalent to knowing one has seen the person before; a definition supplies meaning or boundaries."
+          }
+        ]
+      },
+      {
+        "entryId": "recognise",
+        "entryHash": "12e42ecef5130824761d8170f4d7c97555c4309e5439deaa55ac1310ea9cb00d",
+        "senseId": "recognise",
+        "contextNumber": 3,
+        "cloze": "Do you still ____ our former neighbour, despite his beard and much longer hair?",
+        "translation": "尽管我们以前那位邻居留了胡子，头发也长多了，你还认得出他吗？",
+        "englishWordCount": 14,
+        "chosen": [
+          "recognise"
+        ],
+        "judgments": [
+          {
+            "senseId": "recognise",
+            "word": "recognise",
+            "filled": "Do you still recognise our former neighbour, despite his beard and much longer hair?",
+            "ordinaryNatural": true,
+            "reason": "The face or former acquaintance has been encountered before; appearance and memory details directly support recognizing."
+          },
+          {
+            "senseId": "assume",
+            "word": "assume",
+            "filled": "Do you still assume our former neighbour, despite his beard and much longer hair?",
+            "ordinaryNatural": false,
+            "reason": "Assume does not ordinarily take the person object in this question as an act of identifying an old acquaintance."
+          },
+          {
+            "senseId": "quote",
+            "word": "quote",
+            "filled": "Do you still quote our former neighbour, despite his beard and much longer hair?",
+            "ordinaryNatural": false,
+            "reason": "Quoting a neighbour is possible in another setting, but a beard and changed hair do not conventionally obstruct quoting. A missing speech/quotation setting would be needed for the despite clause to be natural."
+          },
+          {
+            "senseId": "define",
+            "word": "define",
+            "filled": "Do you still define our former neighbour, despite his beard and much longer hair?",
+            "ordinaryNatural": false,
+            "reason": "Defining a neighbour is not an ordinary act that a beard and longer hair prevent; the question supplies a recognition obstacle, not a definition task."
+          }
+        ]
+      }
+    ],
+    "limitation": "This is the editor agent self-check. A separate independent agent must inspect this exact hash before freeze. Original low-discrimination distractors were retained where safe, to bound the edit rather than redesign whole entries."
+  },
+  "changesByEntry": {
+    "wedding": "Replace process with published contest; retain all three original contexts and translations.",
+    "vet": "Replace operator with published chef; retain all three original contexts and translations.",
+    "yearn": "Retain the published candidate pool and contexts 1/3; replace context 2 with a direct definition distinguishing intense longing from staying alive.",
+    "stark": "Replace only this sense’s marked bodily-rigidity gloss, contexts, candidate pool and collocations with one modern unpleasant/unavoidable-reality adjective sense. Preserve entry identity, version, IPA and absent forms.",
+    "recognise": "Retain all English contexts, candidates and collocations; sharpen the recognition gloss and three Chinese translations."
+  },
+  "sourceIntegrityAtFreeze": [
+    {
+      "entryId": "wedding",
+      "sourceStateStillMatches": true,
+      "sourceDraftStillMatches": true,
+      "entryIdentityVersionSpellingCaseVariantsPhoneticFormsPreserved": true
+    },
+    {
+      "entryId": "vet",
+      "sourceStateStillMatches": true,
+      "sourceDraftStillMatches": true,
+      "entryIdentityVersionSpellingCaseVariantsPhoneticFormsPreserved": true
+    },
+    {
+      "entryId": "yearn",
+      "sourceStateStillMatches": true,
+      "sourceDraftStillMatches": true,
+      "entryIdentityVersionSpellingCaseVariantsPhoneticFormsPreserved": true
+    },
+    {
+      "entryId": "stark",
+      "sourceStateStillMatches": true,
+      "sourceDraftStillMatches": true,
+      "entryIdentityVersionSpellingCaseVariantsPhoneticFormsPreserved": true
+    },
+    {
+      "entryId": "recognise",
+      "sourceStateStillMatches": true,
+      "sourceDraftStillMatches": true,
+      "entryIdentityVersionSpellingCaseVariantsPhoneticFormsPreserved": true
+    }
+  ],
+  "frozenAt": "2026-12-03T06:55:06.071Z",
+  "independentAgentReview": {
+    "reviewer": "/root/fix_pwa_dec03",
+    "recordedFrom": "Direct independent collaboration review response; reviewer did not edit the proposal or invoke a paid API.",
+    "reviewedProposalSha256": "3b7caa515dbcd04e628f36738466f30c526f2095b7f7b27f1a3a3179afdaa1ac",
+    "humanReviewed": false,
+    "publicationApproved": false,
+    "contextsReviewed": 15,
+    "exactSubstitutionsReviewed": 60,
+    "uniqueExpectedAnswers": 15,
+    "confirmedOrdinarySecondAnswers": 0,
+    "feedback": [
+      {
+        "entryId": "yearn",
+        "context": 3,
+        "comment": "Survive to play needs an unstated survival crisis or ordeal; inability to pay for lessons alone does not supply an ordinary independent reading."
+      },
+      {
+        "entryId": "wedding",
+        "contexts": [
+          1,
+          2,
+          3
+        ],
+        "comment": "Contest needs an added competition or litigation involving marriage. A document-collection reading for courthouse collection would require taking the vows/declaration as unstated records; it is not a natural independent reading here."
+      },
+      {
+        "entryId": "stark",
+        "contexts": [
+          1,
+          2,
+          3
+        ],
+        "comment": "The negative unavoidable facts exclude the ordinary senses of ideal, romantic and fancy. The reviewer directly opened Oxford adjective sense 1 and verified the unpleasant, real, impossible-to-avoid definition and reality/truth/fact examples.",
+        "source": "https://www.oxfordlearnersdictionaries.com/us/definition/english/stark_1"
+      },
+      {
+        "entryId": "recognise",
+        "contexts": [
+          1,
+          2,
+          3
+        ],
+        "comment": "The revised Chinese accurately expresses recognition."
+      },
+      {
+        "entryId": "vet",
+        "contexts": [
+          1,
+          2,
+          3
+        ],
+        "comment": "No ordinary second answer identified in the four-word exact substitutions."
+      }
+    ],
+    "scope": "Independent agent language review only, not human editorial approval or publication authorization."
+  },
+  "freezeDecision": "Freeze these five draft proposals and their evidence only. Do not replace canonical entries or original generated drafts/states as part of this artifact.",
+  "limitations": [
+    "Single-sense, bounded editorial proposal; the source scope, source ordinals, canonical ownership and prior 111-target input remain untouched.",
+    "Two agent checks are not human review or publication approval. No paid API or model re-review was used.",
+    "Unchanged original distractors were retained when they did not create an ordinary second answer; this is not a claim that every pool is equally difficult or maximally discriminating.",
+    "The internal editor matrix contains all 60 exact filled sentences. The separate reviewer independently checked the same exact proposal hash and reported its per-word findings above."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "stage": "common-extra-six-repair",
+  "chunk": "0002",
+  "manifestHash": "b47dbf5d2d9a2bc3a290ad0e4c4e100d5a3cf4fca7439d3f4dc0c279b0e90656",
+  "stateHash": "a914a7c833340159c28a9ea465bb72f4145fc7d06b8cb39cc3c3e0cf4da541ec",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "terminate",
+      "entryHash": "38d10bb6fe5cb283009ca20246fc845bd86ddf98355e82701d9bb6d3f186e38d",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:04808",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04808",
+          "raw": "★terminate",
+          "headword": "terminate",
+          "page": 130,
+          "pdfPage": 135,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04808",
+            "raw": "★terminate",
+            "headword": "terminate",
+            "page": 130,
+            "pdfPage": 135,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:04808",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04808",
+          "raw": "★terminate",
+          "headword": "terminate",
+          "page": 130,
+          "pdfPage": 135,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04808",
+            "raw": "★terminate",
+            "headword": "terminate",
+            "page": 130,
+            "pdfPage": 135,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

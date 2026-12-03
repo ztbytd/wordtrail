@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "stage": "common-extra-six-repair",
+  "chunk": "0001",
+  "manifestHash": "b47dbf5d2d9a2bc3a290ad0e4c4e100d5a3cf4fca7439d3f4dc0c279b0e90656",
+  "stateHash": "df8598819adab81bfd9473ccb4a7f0d52eb1f02d072c8ca4c9dec90909857251",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "bankruptcy",
+      "entryHash": "272aa3620a089f3023a2e033cb5fc8e6c6feea97a8c0f99fe34b4c6da3ec2e0c",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00411",
+          "parentHeadword": "bankrupt",
+          "relatedIndex": 0,
+          "page": 25,
+          "pdfPage": 30,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00411:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00411:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00411:related:00",
+          "sourceHeadword": "bankruptcy",
+          "raw": "bankruptcy",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "bankruptcy"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00411",
+          "parentHeadword": "bankrupt",
+          "relatedIndex": 0,
+          "page": 25,
+          "pdfPage": 30,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00411:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00411:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00411:related:00",
+          "sourceHeadword": "bankruptcy",
+          "raw": "bankruptcy",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "bankruptcy"
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "resourceful",
+      "entryHash": "7ba03f1d45bebc514312b17f74ff8b538ecae2ddd30b1061e30ba9b85b2ab5c9",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:04014",
+          "parentHeadword": "resource",
+          "relatedIndex": 0,
+          "page": 111,
+          "pdfPage": 116,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04014:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04014:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04014:related:00",
+          "sourceHeadword": "resourceful",
+          "raw": "resourceful",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "resourceful"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:04014",
+          "parentHeadword": "resource",
+          "relatedIndex": 0,
+          "page": 111,
+          "pdfPage": 116,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04014:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04014:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04014:related:00",
+          "sourceHeadword": "resourceful",
+          "raw": "resourceful",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "resourceful"
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "logo",
+      "entryHash": "6de633be7d0861fef6337fcd78956537e70c71fea881f5cb3b0c9334e6400359",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:02876",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:02876",
+          "raw": "logo",
+          "headword": "logo",
+          "page": 84,
+          "pdfPage": 89,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:02876",
+            "raw": "logo",
+            "headword": "logo",
+            "page": 84,
+            "pdfPage": 89,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:02876",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:02876",
+          "raw": "logo",
+          "headword": "logo",
+          "page": 84,
+          "pdfPage": 89,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:02876",
+            "raw": "logo",
+            "headword": "logo",
+            "page": 84,
+            "pdfPage": 89,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "lounge",
+      "entryHash": "bc6a19ad0aaf48fa8f3cc2329f7e286125a4cc9a8de46948d3fc1cc49a52af8d",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:02895",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:02895",
+          "raw": "★lounge",
+          "headword": "lounge",
+          "page": 84,
+          "pdfPage": 89,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:02895",
+            "raw": "★lounge",
+            "headword": "lounge",
+            "page": 84,
+            "pdfPage": 89,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:02895",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:02895",
+          "raw": "★lounge",
+          "headword": "lounge",
+          "page": 84,
+          "pdfPage": 89,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:02895",
+            "raw": "★lounge",
+            "headword": "lounge",
+            "page": 84,
+            "pdfPage": 89,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "oversee",
+      "entryHash": "574bad1465dded0708f4a73caea58c6d48e4b0e91840910d0e7ebe1c63adddcc",
+      "status": "needs-repair",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:03408",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:03408",
+          "raw": "oversee",
+          "headword": "oversee",
+          "page": 97,
+          "pdfPage": 102,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:03408",
+            "raw": "oversee",
+            "headword": "oversee",
+            "page": 97,
+            "pdfPage": 102,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:03408",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:03408",
+          "raw": "oversee",
+          "headword": "oversee",
+          "page": 97,
+          "pdfPage": 102,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:03408",
+            "raw": "oversee",
+            "headword": "oversee",
+            "page": 97,
+            "pdfPage": 102,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

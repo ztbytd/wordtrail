@@ -5,8 +5,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈbɑːlɪʃ/",
-      "uk": "/əˈbɒlɪʃ/"
+      "uk": "/əˈbɒlɪʃ/",
+      "us": "/əˈbɑːlɪʃ/"
     },
     "forms": [
       "abolishes",
@@ -19,32 +19,31 @@
       {
         "id": "abolish",
         "pos": "v.",
-        "meaning": "废除；取消",
+        "meaning": "废止",
         "contexts": [
           {
-            "cloze": "The government plans to ____ the old tax next year.",
-            "translation": "政府计划明年废除这项旧税。",
+            "cloze": "Parliament will ____ the tax permanently, ending the charge rather than replacing or revising it.",
+            "translation": "议会将永久废止这项税收，终止征收，而不是替换或修改它。",
             "level": 1
           },
           {
-            "cloze": "Many people believe we should ____ this unfair rule soon.",
-            "translation": "许多人认为我们应该尽快废除这条不公平的规定。",
+            "cloze": "They voted to ____ the unfair rule, removing it permanently from the legal code.",
+            "translation": "他们投票废止这条不公平的规定，将其永久从法典中删除。",
             "level": 2
           },
           {
-            "cloze": "The two sides agreed to ____ the outdated system after long talks.",
-            "translation": "经过长时间会谈，双方同意废除这一过时的制度。",
+            "cloze": "The government will ____ the law entirely, ending its legal force without introducing a replacement.",
+            "translation": "政府将彻底废止这部法律，终止其法律效力，也不另立法律替代。",
             "level": 3
           }
         ],
         "distractors": [
-          "admire",
-          "borrow",
-          "invite",
-          "forgive"
+          "charge",
+          "release",
+          "admit"
         ],
         "collocations": [
-          "abolish slavery",
+          "abolish a tax",
           "abolish a law",
           "abolish the system"
         ]
@@ -57,8 +56,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈbændən/",
-      "uk": "/əˈbændən/"
+      "uk": "/əˈbændən/",
+      "us": "/əˈbændən/"
     },
     "forms": [
       "abandons",
@@ -71,34 +70,33 @@
       {
         "id": "abandon",
         "pos": "v.",
-        "meaning": "放弃；抛弃",
+        "meaning": "放弃",
         "contexts": [
           {
-            "cloze": "Please ____ the search if the weather gets worse.",
-            "translation": "如果天气变糟，请放弃搜索。",
+            "cloze": "We must ____ our plan entirely, not revise it or substitute another.",
+            "translation": "我们必须彻底放弃计划，而不是修改它或另换一个。",
             "level": 1
           },
           {
-            "cloze": "They will ____ the sinking ship and swim to the shore.",
-            "translation": "他们将抛弃正在下沉的船，游向岸边。",
+            "cloze": "They decided to ____ the attempt completely, accepting defeat rather than trying again.",
+            "translation": "他们决定彻底放弃这次尝试，接受失败，不再重试。",
             "level": 2
           },
           {
-            "cloze": "You should ____ the habit of checking your phone every minute.",
-            "translation": "你应该戒掉每分钟都看手机的习惯。",
+            "cloze": "She chose to ____ her ambition forever, no longer seeking a career in medicine.",
+            "translation": "她选择永远放弃自己的志向，不再谋求从医。",
             "level": 3
           }
         ],
         "distractors": [
-          "admire",
-          "borrow",
-          "deliver",
-          "repair"
+          "survive",
+          "split",
+          "earn"
         ],
         "collocations": [
           "abandon a plan",
           "abandon hope",
-          "abandon a project"
+          "abandon an attempt"
         ]
       }
     ]
@@ -118,34 +116,33 @@
       {
         "id": "absent",
         "pos": "adj.",
-        "meaning": "缺席的；不在的",
+        "meaning": "缺席的",
         "contexts": [
           {
-            "cloze": "The monitor noted that two students were ____ from school today.",
-            "translation": "班长注意到今天有两名学生没来上学。",
+            "cloze": "The pupil was ____ from school today; the attendance register records that he never arrived.",
+            "translation": "这名学生今天缺课；考勤簿记载他一直没有到校。",
             "level": 1
           },
           {
-            "cloze": "She has been ____ from work for three days because of a cold.",
-            "translation": "她因为感冒已经三天没上班了。",
+            "cloze": "She was ____ from Monday's meeting, so her chair remained empty throughout.",
+            "translation": "她缺席了周一的会议，因此她的椅子始终空着。",
             "level": 2
           },
           {
-            "cloze": "Anyone who is ____ from the training must inform the office in advance.",
-            "translation": "任何不参加培训的人都必须提前通知办公室。",
+            "cloze": "He was marked ____ at roll call because he had not come to class.",
+            "translation": "点名时他被记为缺席，因为他没有来上课。",
             "level": 3
           }
         ],
         "distractors": [
-          "eager",
-          "familiar",
-          "guilty",
-          "ready"
+          "appropriate",
+          "remote",
+          "superior"
         ],
         "collocations": [
-          "be absent from",
-          "absent students",
-          "mark sb absent"
+          "absent from school",
+          "absent from work",
+          "mark someone absent"
         ]
       }
     ]
@@ -159,44 +156,39 @@
       "us": "/əˈbʌndənt/",
       "uk": "/əˈbʌndənt/"
     },
-    "forms": [
-      "more abundant",
-      "most abundant"
-    ],
     "kind": "word",
     "variants": [],
     "senses": [
       {
         "id": "abundant",
         "pos": "adj.",
-        "meaning": "丰富的；大量的",
+        "meaning": "丰富的",
         "contexts": [
           {
-            "cloze": "The region has ____ water and rich soil.",
-            "translation": "这个地区有丰富的水资源和肥沃的土壤。",
+            "cloze": "Clean drinking water is ____ here; every household receives far more than it needs.",
+            "translation": "这里饮用净水很充足，每户得到的水都远超所需。",
             "level": 1
           },
           {
-            "cloze": "We can find ____ evidence to support this idea.",
-            "translation": "我们能找到大量证据来支持这个观点。",
+            "cloze": "Rainfall is ____ throughout the year, with heavy showers almost every day.",
+            "translation": "这里全年雨量充沛，几乎每天都有大阵雨。",
             "level": 2
           },
           {
-            "cloze": "Cheap energy was once so ____ that few people worried about waste.",
-            "translation": "廉价能源曾经如此充足，以至于很少有人担心浪费。",
+            "cloze": "Sunlight is ____ in this desert, providing more than enough energy for solar power.",
+            "translation": "这片沙漠阳光充足，为太阳能发电提供了绰绰有余的能量。",
             "level": 3
           }
         ],
         "distractors": [
-          "absent",
-          "urgent",
-          "narrow",
-          "silent"
+          "broad",
+          "giant",
+          "historical"
         ],
         "collocations": [
-          "abundant evidence",
+          "abundant rainfall",
           "abundant natural resources",
-          "be abundant in"
+          "abundant evidence"
         ]
       }
     ]
@@ -207,7 +199,7 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈæbsəˌlut/",
+      "us": "/ˈæbsəluːt/",
       "uk": "/ˈæbsəluːt/"
     },
     "kind": "word",
@@ -216,35 +208,33 @@
       {
         "id": "absolute",
         "pos": "adj.",
-        "meaning": "完全的；绝对的",
+        "meaning": "绝对的",
         "contexts": [
           {
-            "cloze": "The team showed ____ confidence before the final match.",
-            "translation": "决赛前这支队伍表现出完全的信心。",
+            "cloze": "The king's power was ____, not merely greater than a rival's: no law could restrict it.",
+            "translation": "国王的权力是绝对的，不仅仅是超过对手：没有任何法律能限制它。",
             "level": 1
           },
           {
-            "cloze": "She has ____ control over every detail of the project.",
-            "translation": "她对项目的每个细节都有绝对的控制。",
+            "cloze": "I demand ____ secrecy: no exceptions, and not a single person outside this room may know.",
+            "translation": "我要求绝对保密：没有例外，这个房间以外的任何人都不得知情。",
             "level": 2
           },
           {
-            "cloze": "The king claimed ____ authority over all the lands in the region.",
-            "translation": "国王声称对该地区所有土地拥有绝对权威。",
+            "cloze": "Scientists call the lowest possible temperature ____ zero, exactly zero kelvin.",
+            "translation": "科学家把可能达到的最低温度称为绝对零度，恰好是零开尔文。",
             "level": 3
           }
         ],
         "distractors": [
-          "absent",
-          "abstract",
           "accurate",
-          "able"
+          "remote",
+          "superior"
         ],
         "collocations": [
-          "absolute confidence",
-          "absolute control",
-          "absolute authority",
-          "absolute power"
+          "absolute power",
+          "absolute secrecy",
+          "absolute zero"
         ]
       }
     ]
@@ -255,8 +245,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈbrɔd/",
-      "uk": "/əˈbrɔːd/"
+      "uk": "/əˈbrɔːd/",
+      "us": "/əˈbrɔd/"
     },
     "kind": "word",
     "variants": [],
@@ -267,26 +257,25 @@
         "meaning": "在国外；到国外",
         "contexts": [
           {
-            "cloze": "My cousin wants to study ____ after graduation.",
-            "translation": "我表弟毕业后想出国留学。",
+            "cloze": "Her home is ____, in Canada rather than her native Japan.",
+            "translation": "她的家在国外，在加拿大，而不是她的祖国日本。",
             "level": 1
           },
           {
-            "cloze": "She has never lived ____ before, so she feels a little nervous.",
-            "translation": "她以前从未在国外生活过，所以有点紧张。",
+            "cloze": "Letters from ____ need international postage because they come from outside our country.",
+            "translation": "从国外寄来的信件需要支付国际邮资，因为它们来自我国境外。",
             "level": 2
           },
           {
-            "cloze": "The company plans to expand its business ____ next year.",
-            "translation": "这家公司计划明年把业务扩展到国外。",
+            "cloze": "His year ____ was spent outside his native Japan, attending a university in Canada.",
+            "translation": "他在国外的那一年不在祖国日本，而是在加拿大的一所大学就读。",
             "level": 3
           }
         ],
         "distractors": [
-          "twice",
-          "seldom",
-          "hardly",
-          "yet"
+          "backwards",
+          "almost",
+          "never"
         ],
         "collocations": [
           "go abroad",
@@ -317,34 +306,33 @@
       {
         "id": "accelerate",
         "pos": "v.",
-        "meaning": "加速；促进",
+        "meaning": "加速",
         "contexts": [
           {
-            "cloze": "Please ____ the process so we can finish the project on time.",
-            "translation": "请加快进程，以便我们能按时完成项目。",
+            "cloze": "Press this pedal to ____, increasing the car's speed without changing gears.",
+            "translation": "踩下这个踏板，不换挡也能让汽车加速。",
             "level": 1
           },
           {
-            "cloze": "The new policy will ____ the growth of local business.",
-            "translation": "新政策将促进当地商业的增长。",
+            "cloze": "The train began to ____, gaining speed until it reached its cruising speed.",
+            "translation": "火车开始加速，不断提速，直到达到巡航速度。",
             "level": 2
           },
           {
-            "cloze": "They hope to ____ the pace of the whole plan this month.",
-            "translation": "他们希望这个月加快整个计划的节奏。",
+            "cloze": "Sprinters ____ out of the starting blocks, running faster with each successive stride.",
+            "translation": "短跑运动员蹬离起跑器后加速，每跨出一步都跑得更快。",
             "level": 3
           }
         ],
         "distractors": [
-          "publish",
-          "collect",
           "measure",
-          "describe"
+          "settle",
+          "capture"
         ],
         "collocations": [
-          "accelerate the process",
-          "accelerate growth",
-          "accelerate the pace"
+          "accelerate rapidly",
+          "accelerate smoothly",
+          "accelerate from a standstill"
         ]
       }
     ]
@@ -354,10 +342,6 @@
     "word": "abuse",
     "status": "draft",
     "version": 1,
-    "phonetic": {
-      "us": "/əˈbjuːs/",
-      "uk": "/əˈbjuːz/"
-    },
     "forms": [
       "abuses",
       "abused",
@@ -372,33 +356,37 @@
         "meaning": "滥用；虐待",
         "contexts": [
           {
-            "cloze": "The report calls for stricter laws to prevent the ____ of power.",
-            "translation": "该报告呼吁制定更严格的法律来防止权力滥用。",
+            "cloze": "Using public money for private shopping is an ____ of power.",
+            "translation": "用公款购买私人物品属于滥用职权。",
             "level": 1
           },
           {
-            "cloze": "Teachers should watch for signs of ____ at home.",
-            "translation": "老师应当留意孩子在家受到虐待的迹象。",
+            "cloze": "The ____ involved hitting a child, leaving bruises on both arms.",
+            "translation": "这种虐待包括殴打儿童，导致其双臂留下瘀伤。",
             "level": 2
           },
           {
-            "cloze": "Officials promised to investigate the ____ of public funds.",
-            "translation": "官员们承诺调查公共资金的滥用情况。",
+            "cloze": "The charity recorded repeated ____ of children, including beatings and deliberate starvation.",
+            "translation": "这家慈善机构记录了多次虐待儿童的事件，包括殴打和故意使其挨饿。",
             "level": 3
           }
         ],
         "distractors": [
-          "reward",
-          "lecture",
-          "shelter",
-          "puzzle"
+          "income",
+          "apartment",
+          "engine",
+          "certificate"
         ],
         "collocations": [
           "drug abuse",
           "child abuse",
           "abuse of power",
           "prevent abuse"
-        ]
+        ],
+        "phonetic": {
+          "us": "/əˈbjuːs/",
+          "uk": "/əˈbjuːs/"
+        }
       },
       {
         "id": "abuse~2",
@@ -406,33 +394,37 @@
         "meaning": "滥用；虐待",
         "contexts": [
           {
-            "cloze": "You must not ____ your position for personal gain.",
-            "translation": "你绝不能滥用职权谋取私利。",
+            "cloze": "Taking public money for private shopping means officials ____ their power.",
+            "translation": "用公款购买私人物品，意味着官员滥用职权。",
             "level": 1
           },
           {
-            "cloze": "We should never ____ animals in the name of science.",
-            "translation": "我们绝不应以科学的名义虐待动物。",
+            "cloze": "The worker was dismissed for trying to ____ animals by beating them.",
+            "translation": "那名工作人员因试图通过殴打虐待动物而被解雇。",
             "level": 2
           },
           {
-            "cloze": "Some officials ____ their power to help friends and relatives.",
-            "translation": "一些官员滥用权力帮助亲友。",
+            "cloze": "It is cruel to ____ a pet by withholding food for days.",
+            "translation": "连续几天不给宠物食物，以此虐待它，是残忍的。",
             "level": 3
           }
         ],
         "distractors": [
           "measure",
-          "invite",
-          "polish",
-          "delay"
+          "identify",
+          "recommend",
+          "define"
         ],
         "collocations": [
           "abuse power",
           "abuse drugs",
           "abuse animals",
           "abuse trust"
-        ]
+        ],
+        "phonetic": {
+          "us": "/əˈbjuːz/",
+          "uk": "/əˈbjuːz/"
+        }
       }
     ]
   },
@@ -442,14 +434,9 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈæbstrækt/",
-      "uk": "/ˈæbstrækt/"
+      "uk": "/ˈæbstrækt/",
+      "us": "/ˈæbstrækt/"
     },
-    "forms": [
-      "abstracts",
-      "abstracted",
-      "abstracting"
-    ],
     "kind": "word",
     "variants": [],
     "senses": [
@@ -459,31 +446,30 @@
         "meaning": "抽象的",
         "contexts": [
           {
-            "cloze": "The painting looks ____, so I cannot tell what it shows.",
-            "translation": "这幅画看起来很抽象，所以我看不出它画的是什么。",
+            "cloze": "Unlike a concrete noun, an ____ noun names an idea rather than a physical object.",
+            "translation": "与具体名词不同，抽象名词表示观念，而不是实物。",
             "level": 1
           },
           {
-            "cloze": "The teacher used a story to make the ____ rule easier to grasp.",
-            "translation": "老师用一个故事让这条抽象的规则更容易理解。",
+            "cloze": "Justice is an ____ concept: a general idea, not something you can physically touch.",
+            "translation": "正义是一个抽象的概念：它是一般性的观念，而不是可以用手触摸的东西。",
             "level": 2
           },
           {
-            "cloze": "Young children often struggle with ____ ideas such as justice and freedom.",
-            "translation": "幼儿往往难以理解正义和自由这类抽象概念。",
+            "cloze": "An ____ representation omits concrete particulars, expressing general relationships rather than depicting individual physical objects.",
+            "translation": "抽象的表述省略具体细节，表达一般关系，而不是描绘一个个具体的实物。",
             "level": 3
           }
         ],
         "distractors": [
-          "ancient",
-          "wooden",
-          "narrow",
-          "shallow"
+          "pure",
+          "universal",
+          "joint"
         ],
         "collocations": [
+          "abstract noun",
           "abstract concept",
-          "abstract idea",
-          "abstract theory"
+          "abstract representation"
         ]
       }
     ]
@@ -511,26 +497,26 @@
         "meaning": "容纳；为…提供住宿",
         "contexts": [
           {
-            "cloze": "This small hotel can ____ up to eighty guests.",
-            "translation": "这家小旅馆最多能容纳八十位客人。",
+            "cloze": "With eighty beds, this hostel can ____ eighty guests overnight.",
+            "translation": "这家旅舍有八十张床，可以安排八十位客人过夜。",
             "level": 1
           },
           {
-            "cloze": "We need a new hall that can ____ two hundred people.",
-            "translation": "我们需要一个能容纳两百人的新礼堂。",
+            "cloze": "The hall was built to ____ a seated audience of two hundred.",
+            "translation": "这座礼堂建成后可容纳两百名观众就座。",
             "level": 2
           },
           {
-            "cloze": "The school will ____ the visiting team in its own dormitory.",
-            "translation": "学校将安排来访的队伍住在自己的宿舍里。",
+            "cloze": "The school will ____ visitors overnight by providing beds in the dormitory.",
+            "translation": "学校将在宿舍提供床位，安排来访者过夜。",
             "level": 3
           }
         ],
         "distractors": [
-          "measure",
-          "polish",
-          "punish",
-          "repair"
+          "determine",
+          "define",
+          "recommend",
+          "measure"
         ],
         "collocations": [
           "accommodate guests",
@@ -541,34 +527,34 @@
       {
         "id": "accommodate~2",
         "pos": "v.",
-        "meaning": "适应；顺应",
+        "meaning": "调整；使适应",
         "contexts": [
           {
-            "cloze": "We can ____ the schedule to meet your needs.",
-            "translation": "我们可以调整日程来满足你的需要。",
+            "cloze": "We will ____ our timetable to the new bus service by changing the departure times.",
+            "translation": "我们将改变出发时间，调整时刻表以配合新的公交服务。",
             "level": 1
           },
           {
-            "cloze": "You must ____ your plan to the new rules.",
-            "translation": "你必须使自己的计划适应新规定。",
+            "cloze": "We can ____ the teaching method to the new requirements by adding practical exercises.",
+            "translation": "我们可以增加实践练习，调整教学方法以适应新要求。",
             "level": 2
           },
           {
-            "cloze": "They will ____ their teaching methods to different students.",
-            "translation": "他们将调整教学方法以适应不同的学生。",
+            "cloze": "They will ____ the work schedule to the earlier deadline by starting at dawn.",
+            "translation": "他们将从黎明开始工作，调整工作安排以适应提前的截止日期。",
             "level": 3
           }
         ],
         "distractors": [
-          "print",
-          "fold",
-          "hang",
-          "pack"
+          "contain",
+          "purchase",
+          "measure",
+          "identify"
         ],
         "collocations": [
-          "accommodate to",
-          "accommodate changes",
-          "accommodate the needs of"
+          "accommodate a timetable to new conditions",
+          "accommodate a method to new requirements",
+          "accommodate a schedule to a deadline"
         ]
       }
     ]
@@ -582,45 +568,39 @@
       "us": "/əˈkɔːrd/",
       "uk": "/əˈkɔːd/"
     },
-    "forms": [
-      "accords",
-      "accorded",
-      "according"
-    ],
     "kind": "word",
     "variants": [],
     "senses": [
       {
         "id": "accord",
         "pos": "n.",
-        "meaning": "一致；协议",
+        "meaning": "一致",
         "contexts": [
           {
-            "cloze": "The two sides finally reached an ____ after long talks.",
-            "translation": "双方经过长时间会谈后终于达成了一项协议。",
+            "cloze": "His account is in perfect ____ with hers; both describe exactly the same events.",
+            "translation": "他对事情的叙述与她完全一致；两人描述的事件完全相同。",
             "level": 1
           },
           {
-            "cloze": "His account of the event is in perfect ____ with hers.",
-            "translation": "他对这件事的叙述与她完全一致。",
+            "cloze": "The witnesses are in ____ about the time; both say the crash happened at noon.",
+            "translation": "目击者对时间的说法一致；两人都说撞车发生在中午。",
             "level": 2
           },
           {
-            "cloze": "The two countries signed a trade ____ last month.",
-            "translation": "两国上个月签署了一项贸易协定。",
+            "cloze": "Her vote was in ____ with her stated position: she supported the proposal both times.",
+            "translation": "她的投票与她表明的立场一致：两次她都支持这项提议。",
             "level": 3
           }
         ],
         "distractors": [
-          "attempt",
-          "award",
-          "amount",
-          "agency"
+          "comfort",
+          "fortune",
+          "delivery"
         ],
         "collocations": [
           "in accord with",
-          "reach an accord",
-          "of one's own accord"
+          "in complete accord",
+          "in perfect accord"
         ]
       }
     ]
@@ -631,8 +611,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈkɑːmplɪʃ/",
-      "uk": "/əˈkʌmplɪʃ/"
+      "us": "/əˈkɑːm.plɪʃ/",
+      "uk": "/əˈkʌm.plɪʃ/"
     },
     "forms": [
       "accomplishes",
@@ -645,35 +625,33 @@
       {
         "id": "accomplish",
         "pos": "v.",
-        "meaning": "完成；实现；达到",
+        "meaning": "完成",
         "contexts": [
           {
-            "cloze": "We can ____ the task before Friday if we work together.",
-            "translation": "如果我们齐心协力，就能在周五之前完成这项任务。",
+            "cloze": "We must ____ every assigned task before leaving, with nothing remaining unfinished.",
+            "translation": "我们必须在离开前完成每项分配的任务，不能留下任何未完成的工作。",
             "level": 1
           },
           {
-            "cloze": "You should ____ your goals step by step instead of waiting for luck.",
-            "translation": "你应该一步一步实现自己的目标，而不是等待运气。",
+            "cloze": "The rescue team must ____ its mission by bringing every trapped climber safely home.",
+            "translation": "救援队必须把每一位被困的登山者安全带回家，完成任务。",
             "level": 2
           },
           {
-            "cloze": "To ____ this project, the team must cooperate closely and share information.",
-            "translation": "为了完成这个项目，团队必须紧密合作并共享信息。",
+            "cloze": "To ____ everything on today's checklist, finish each item and leave no boxes unchecked.",
+            "translation": "要完成今天清单上的所有事项，就要逐项做完，不能留下任何未勾选的方框。",
             "level": 3
           }
         ],
         "distractors": [
-          "wander",
-          "hesitate",
-          "gather",
-          "blame"
+          "measure",
+          "delay",
+          "explore"
         ],
         "collocations": [
           "accomplish a task",
-          "accomplish a goal",
           "accomplish a mission",
-          "accomplish much"
+          "accomplish everything"
         ]
       }
     ]
@@ -752,7 +730,7 @@
         "distractors": [
           "announce",
           "apply",
-          "arrange",
+          "identify",
           "admire"
         ],
         "collocations": [
@@ -777,34 +755,33 @@
       {
         "id": "accountable",
         "pos": "adj.",
-        "meaning": "负有责任的；应作解释的",
+        "meaning": "负有责任的",
         "contexts": [
           {
-            "cloze": "Every manager is ____ for the safety of the staff.",
-            "translation": "每位经理都对员工的安全负有责任。",
+            "cloze": "Every manager is ____ for staff safety and must explain any preventable injuries.",
+            "translation": "每位经理都对员工安全负有责任，并且必须就任何本可避免的受伤事件作出解释。",
             "level": 1
           },
           {
-            "cloze": "You should be ____ for what you say in public.",
-            "translation": "你应当对自己在公开场合说的话负责。",
+            "cloze": "You are ____ for this spending and must justify every purchase to the board.",
+            "translation": "你对这笔开支负有责任，必须向董事会说明每项采购的理由。",
             "level": 2
           },
           {
-            "cloze": "The committee must be ____ to the public for every decision it makes.",
-            "translation": "委员会必须就其作出的每一项决定向公众负责。",
+            "cloze": "The committee is ____ to the public for every decision and must justify each vote.",
+            "translation": "委员会必须对每项决定向公众负责，并说明每次投票的理由。",
             "level": 3
           }
         ],
         "distractors": [
-          "anxious",
-          "eager",
-          "absent",
-          "awkward"
+          "superior",
+          "principal",
+          "technical"
         ],
         "collocations": [
           "be accountable for",
           "be accountable to",
-          "hold sb accountable"
+          "hold someone accountable"
         ]
       }
     ]
@@ -816,7 +793,7 @@
     "version": 1,
     "phonetic": {
       "us": "/əˈkjuːmjəleɪt/",
-      "uk": "/əˈkjuːmjʊleɪt/"
+      "uk": "/əˈkjuːmjəleɪt/"
     },
     "forms": [
       "accumulates",
@@ -829,29 +806,28 @@
       {
         "id": "accumulate",
         "pos": "v.",
-        "meaning": "积聚；堆积",
+        "meaning": "积聚",
         "contexts": [
           {
-            "cloze": "Dust can ____ quickly on the shelves in an empty room.",
-            "translation": "空房间里的架子上，灰尘会很快堆积起来。",
+            "cloze": "Dust can ____ on untouched shelves, forming a thicker layer each week.",
+            "translation": "灰尘会在无人碰过的架子上积聚，每周形成更厚的一层。",
             "level": 1
           },
           {
-            "cloze": "If you ____ these small savings over the years, you will have a large sum.",
-            "translation": "如果你把这些小额储蓄长年积累下来，你就会有一大笔钱。",
+            "cloze": "Interest can ____ in an untouched savings account, steadily adding to the original balance.",
+            "translation": "利息会在未被动用的储蓄账户中积聚，使原有余额持续增加。",
             "level": 2
           },
           {
-            "cloze": "Students should ____ enough experience before they apply for a challenging job.",
-            "translation": "学生在申请有挑战性的工作之前应积累足够的经验。",
+            "cloze": "Dead leaves can ____ beneath a tree, forming a deep pile unless someone removes them.",
+            "translation": "枯叶会在树下积聚，除非有人清理，否则就会堆得很厚。",
             "level": 3
           }
         ],
         "distractors": [
-          "consume",
-          "deliver",
-          "replace",
-          "prepare"
+          "earn",
+          "transfer",
+          "split"
         ],
         "collocations": [
           "accumulate wealth",
@@ -867,8 +843,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈkɔrdɪŋli/",
-      "uk": "/əˈkɔːdɪŋli/"
+      "uk": "/əˈkɔːdɪŋli/",
+      "us": "/əˈkɔrdɪŋli/"
     },
     "kind": "word",
     "variants": [],
@@ -879,26 +855,25 @@
         "meaning": "因此；相应地",
         "contexts": [
           {
-            "cloze": "The weather is getting worse, so we should plan ____.",
-            "translation": "天气越来越差，因此我们应该相应地做计划。",
+            "cloze": "As demand fluctuates, adjust prices ____ to reflect current demand, simultaneously rather than later.",
+            "translation": "随着需求波动，同步相应地调整价格以反映当前需求，而不是过后再调整。",
             "level": 1
           },
           {
-            "cloze": "The rules have changed, so you must act ____ from now on.",
-            "translation": "规则已经改变，因此你从现在起必须相应地行事。",
+            "cloze": "While each dancer moves, direct her spotlight ____ to track her position in real time, never later.",
+            "translation": "每位舞者移动时，相应地调整照向她的聚光灯，实时追踪她的位置，绝不滞后。",
             "level": 2
           },
           {
-            "cloze": "The report was full of errors, and ____ the manager asked for a rewrite.",
-            "translation": "报告错误百出，因此经理要求重写。",
+            "cloze": "As the load varies, adjust cable tension ____ to support it, simultaneously rather than later.",
+            "translation": "随着载荷变化，同步相应地调整缆绳张力以承受载荷，而不是过后再调整。",
             "level": 3
           }
         ],
         "distractors": [
-          "hardly",
-          "nearly",
-          "roughly",
-          "barely"
+          "afterwards",
+          "namely",
+          "moreover"
         ],
         "collocations": [
           "act accordingly",
@@ -914,8 +889,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈkɔːrdns/",
-      "uk": "/əˈkɔːdns/"
+      "us": "/əˈkɔːrdəns/",
+      "uk": "/əˈkɔːdəns/"
     },
     "kind": "word",
     "variants": [],
@@ -923,29 +898,28 @@
       {
         "id": "accordance",
         "pos": "n.",
-        "meaning": "一致；符合",
+        "meaning": "一致",
         "contexts": [
           {
-            "cloze": "His actions are in ____ with the rules of the school.",
-            "translation": "他的行为符合学校的规定。",
+            "cloze": "All staff must work in ____ with safety rules, including wearing helmets on site.",
+            "translation": "全体员工的工作必须与安全规定一致，包括在现场佩戴安全帽。",
             "level": 1
           },
           {
-            "cloze": "All staff must work in ____ with the safety rules.",
-            "translation": "全体员工必须依照安全规定工作。",
+            "cloze": "His actions are in ____ with school rules: he always arrives before the bell.",
+            "translation": "他的行为与校规一致：他总是在铃响之前到校。",
             "level": 2
           },
           {
-            "cloze": "The results of the study are in ____ with our earlier findings.",
-            "translation": "这项研究的结果与我们早先的发现一致。",
+            "cloze": "The study's results are in ____ with earlier findings; both show the same temperature increase.",
+            "translation": "这项研究的结果与先前的发现一致；两者显示的温度升幅相同。",
             "level": 3
           }
         ],
         "distractors": [
-          "absence",
-          "silence",
-          "distance",
-          "opinion"
+          "comfort",
+          "fortune",
+          "panel"
         ],
         "collocations": [
           "in accordance with",
@@ -975,34 +949,33 @@
       {
         "id": "acquaint",
         "pos": "v.",
-        "meaning": "使认识；使熟悉",
+        "meaning": "使认识",
         "contexts": [
           {
-            "cloze": "Please ____ the new students with our library rules.",
-            "translation": "请让新同学熟悉我们的图书馆规则。",
+            "cloze": "Let me ____ you with our new neighbor by introducing you to her.",
+            "translation": "让我把你介绍给我们的新邻居，使你认识她。",
             "level": 1
           },
           {
-            "cloze": "We should ____ ourselves with the safety rules before the trip.",
-            "translation": "旅行前我们应该熟悉安全规则。",
+            "cloze": "I will ____ the two strangers with each other through a brief introduction.",
+            "translation": "我会通过简短的介绍，让这两个陌生人互相认识。",
             "level": 2
           },
           {
-            "cloze": "You can ____ the new staff with their daily duties before Monday.",
-            "translation": "你可以在周一前让新员工熟悉他们的日常职责。",
+            "cloze": "Please ____ me with your colleague; we have never met and need an introduction.",
+            "translation": "请介绍我认识你的同事；我们从未见过，需要有人引见。",
             "level": 3
           }
         ],
         "distractors": [
-          "persuade",
-          "remind",
-          "convince",
-          "announce"
+          "identify",
+          "update",
+          "ignore"
         ],
         "collocations": [
-          "acquaint sb with sth",
-          "be acquainted with",
-          "acquaint oneself with"
+          "acquaint people with each other",
+          "acquaint someone with a colleague",
+          "be acquainted with someone"
         ]
       }
     ]
@@ -1013,8 +986,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əkˈnɑːlɪdʒ/",
-      "uk": "/əkˈnɒlɪdʒ/"
+      "uk": "/əkˈnɒlɪdʒ/",
+      "us": "/əkˈnɑːlɪdʒ/"
     },
     "forms": [
       "acknowledges",
@@ -1027,34 +1000,33 @@
       {
         "id": "acknowledge",
         "pos": "v.",
-        "meaning": "承认；认可",
+        "meaning": "承认",
         "contexts": [
           {
-            "cloze": "Please ____ the mistake before we discuss the next step.",
-            "translation": "在我们讨论下一步之前，请承认这个错误。",
+            "cloze": "I hereby ____ that I forged the signature; this statement is my confession.",
+            "translation": "我在此承认是我伪造了签名；这份声明就是我的认罪陈述。",
             "level": 1
           },
           {
-            "cloze": "We must ____ that the old system has some clear limits.",
-            "translation": "我们必须承认这套旧系统有一些明显的局限。",
+            "cloze": "I ____ that I was wrong; I am admitting a fact, not expressing uncertainty.",
+            "translation": "我承认自己错了；我是在承认事实，而不是表示不确定。",
             "level": 2
           },
           {
-            "cloze": "The manager will ____ his part in the failed project at the meeting.",
-            "translation": "经理将在会上承认自己在这个失败项目中所起的作用。",
+            "cloze": "We must ____ that our rivals won fairly, conceding their victory rather than questioning it.",
+            "translation": "我们必须承认对手赢得公平，认可他们的胜利，而不是质疑它。",
             "level": 3
           }
         ],
         "distractors": [
-          "admire",
-          "borrow",
-          "celebrate",
-          "collect"
+          "affect",
+          "commit",
+          "shift"
         ],
         "collocations": [
           "acknowledge a mistake",
-          "acknowledge the fact",
-          "widely acknowledged"
+          "acknowledge the truth",
+          "acknowledge that"
         ]
       }
     ]
@@ -1131,7 +1103,7 @@
           }
         ],
         "distractors": [
-          "glance",
+          "purchase",
           "gather",
           "govern",
           "deliver"
@@ -1163,34 +1135,33 @@
       {
         "id": "acute",
         "pos": "adj.",
-        "meaning": "严重的；急性的",
+        "meaning": "锐角的",
         "contexts": [
           {
-            "cloze": "The doctor said the patient had an ____ illness.",
-            "translation": "医生说这位病人患的是急性病。",
+            "cloze": "An angle measuring forty degrees is called ____ because its opening is less than a right angle.",
+            "translation": "四十度的角称为锐角，因为它的开口小于直角。",
             "level": 1
           },
           {
-            "cloze": "She felt ____ pain in her chest and called for help.",
-            "translation": "她感到胸口剧痛，于是呼救。",
+            "cloze": "The triangle's smallest angle measures thirty degrees, making it ____ rather than right or obtuse.",
+            "translation": "这个三角形最小的角是三十度，因此是锐角，而不是直角或钝角。",
             "level": 2
           },
           {
-            "cloze": "The city faces an ____ shortage of drinking water this summer.",
-            "translation": "今年夏天这座城市面临严重的饮用水短缺。",
+            "cloze": "These scissors form an ____ angle, meaning their blades meet at less than ninety degrees.",
+            "translation": "这把剪刀形成一个锐角，也就是说，两片刀刃相交的角度小于九十度。",
             "level": 3
           }
         ],
         "distractors": [
-          "eager",
-          "inner",
-          "oval",
-          "urban"
+          "brief",
+          "giant",
+          "additional"
         ],
         "collocations": [
-          "acute pain",
-          "acute shortage",
-          "acute disease"
+          "acute angle",
+          "form an acute angle",
+          "an acute corner"
         ]
       }
     ]
@@ -1204,44 +1175,39 @@
       "us": "/ˈæktɪv/",
       "uk": "/ˈæktɪv/"
     },
-    "forms": [
-      "more active",
-      "most active"
-    ],
     "kind": "word",
     "variants": [],
     "senses": [
       {
         "id": "active",
         "pos": "adj.",
-        "meaning": "积极的；活跃的",
+        "meaning": "活跃的",
         "contexts": [
           {
-            "cloze": "My grandfather is still ____ at the age of eighty and goes swimming every week.",
-            "translation": "我祖父八十岁了仍然很活跃，每周都去游泳。",
+            "cloze": "My grandfather remains physically ____ at eighty, swimming daily instead of sitting around.",
+            "translation": "我祖父八十岁了，身体依然很活跃，每天游泳，而不是整天坐着。",
             "level": 1
           },
           {
-            "cloze": "She plays an ____ part in class discussions and asks many questions.",
-            "translation": "她积极参加课堂讨论，会问很多问题。",
+            "cloze": "The children remain physically ____ during recess, running and climbing rather than sitting still.",
+            "translation": "孩子们课间身体活动很活跃，跑跑爬爬，而不是静静坐着。",
             "level": 2
           },
           {
-            "cloze": "Students should be ____ in their own learning instead of waiting to be told what to do.",
-            "translation": "学生应该主动学习，而不是等着别人吩咐。",
+            "cloze": "Despite retirement, he is physically ____, cycling daily rather than spending his days seated.",
+            "translation": "尽管退休了，他身体依然很活跃，每天骑车，而不是整天坐着。",
             "level": 3
           }
         ],
         "distractors": [
-          "cheap",
-          "wooden",
-          "sleepy",
-          "narrow"
+          "obvious",
+          "reasonable",
+          "relevant"
         ],
         "collocations": [
-          "take an active part in",
-          "be active in",
-          "active role"
+          "physically active",
+          "an active lifestyle",
+          "an active child"
         ]
       }
     ]
@@ -1261,34 +1227,33 @@
       {
         "id": "adequate",
         "pos": "adj.",
-        "meaning": "足够的；适当的",
+        "meaning": "适当的",
         "contexts": [
           {
-            "cloze": "We need to make sure there is ____ food for everyone.",
-            "translation": "我们需要确保每个人都有足够的食物。",
+            "cloze": "The room was judged ____ for two people because it met every minimum space requirement.",
+            "translation": "这个房间被认为适合两人居住，因为它满足了所有最低空间要求。",
             "level": 1
           },
           {
-            "cloze": "The old classroom is not ____ for such a large class.",
-            "translation": "这间旧教室容纳不下这么大的班级。",
+            "cloze": "His repair was ____ rather than excellent: it met safety standards but looked untidy.",
+            "translation": "他的修理还算合格，但谈不上出色：虽然符合安全标准，外观却不整洁。",
             "level": 2
           },
           {
-            "cloze": "Before you sign the contract, please make sure the payment is ____.",
-            "translation": "在签合同之前，请确认报酬是合适的。",
+            "cloze": "The exam answer was graded ____: it covered the essentials but lacked the detail needed for excellence.",
+            "translation": "这份试题答案被评为合格：它涵盖了要点，但缺少获得优秀评价所需的细节。",
             "level": 3
           }
         ],
         "distractors": [
-          "ancient",
-          "narrow",
-          "bitter",
-          "silent"
+          "pure",
+          "historical",
+          "academic"
         ],
         "collocations": [
-          "be adequate for",
-          "adequate supply",
-          "adequate time"
+          "adequate for the purpose",
+          "adequate preparation",
+          "adequate protection"
         ]
       }
     ]
@@ -1321,8 +1286,8 @@
             "level": 1
           },
           {
-            "cloze": "You should ____ bravely when you face a sudden danger.",
-            "translation": "当你面对突如其来的危险时，你应该勇敢行动。",
+            "cloze": "You should ____ now, not remain motionless, when you notice an approaching danger.",
+            "translation": "发现危险正在逼近时，你应该立即行动，而不是一动不动。",
             "level": 2
           },
           {
@@ -1332,9 +1297,9 @@
           }
         ],
         "distractors": [
-          "rain",
-          "snow",
-          "boil",
+          "contain",
+          "purchase",
+          "define",
           "freeze"
         ],
         "collocations": [
@@ -1398,34 +1363,33 @@
       {
         "id": "adjust",
         "pos": "v.",
-        "meaning": "调整；适应",
+        "meaning": "调整",
         "contexts": [
           {
-            "cloze": "You can ____ the chair to make it more comfortable.",
-            "translation": "你可以调整这把椅子，让它更舒服。",
+            "cloze": "Please ____ the thermostat to twenty degrees; its current setting is too warm.",
+            "translation": "请把恒温器调到二十度；目前的设定温度太高了。",
             "level": 1
           },
           {
-            "cloze": "We must ____ our plan to fit the new schedule.",
-            "translation": "我们必须调整计划以适应新的时间安排。",
+            "cloze": "Please ____ the font size from twelve to sixteen points so everyone can read it.",
+            "translation": "请把字号从十二磅调到十六磅，让每个人都能看清。",
             "level": 2
           },
           {
-            "cloze": "Please ____ the mirror before you start the car.",
-            "translation": "开车前请调整好后视镜。",
+            "cloze": "Turn the knob to ____ the microscope's focus until the blurred cells become clear.",
+            "translation": "转动旋钮调整显微镜的焦距，直到模糊的细胞变得清晰。",
             "level": 3
           }
         ],
         "distractors": [
-          "admire",
-          "announce",
-          "approve",
-          "attend"
+          "mount",
+          "grab",
+          "commit"
         ],
         "collocations": [
-          "adjust the plan",
           "adjust the temperature",
-          "adjust to a new life"
+          "adjust the focus",
+          "adjust the font size"
         ]
       }
     ]
@@ -1450,35 +1414,33 @@
       {
         "id": "admire",
         "pos": "v.",
-        "meaning": "钦佩；欣赏",
+        "meaning": "赞美",
         "contexts": [
           {
-            "cloze": "I ____ her courage in difficult times.",
-            "translation": "我钦佩她在困难时期的勇气。",
+            "cloze": "We ____ her courage, praising her decision to speak despite the threats.",
+            "translation": "我们赞美她的勇气，称赞她不顾威胁仍然决定发言。",
             "level": 1
           },
           {
-            "cloze": "All the students ____ the old scientist for his honesty.",
-            "translation": "所有学生都因这位老科学家的诚实而钦佩他。",
+            "cloze": "I ____ his honesty and describe his truthfulness as an excellent quality.",
+            "translation": "我赞美他的诚实，称他的坦诚是一种优秀品质。",
             "level": 2
           },
           {
-            "cloze": "You should ____ the patience she shows in her daily work.",
-            "translation": "你应该钦佩她在日常工作中表现出的耐心。",
-            "level": 2
+            "cloze": "They ____ her patience, calling her calm response to repeated questions remarkable.",
+            "translation": "他们赞美她的耐心，称她面对反复提问仍然平静作答的表现非同寻常。",
+            "level": 3
           }
         ],
         "distractors": [
-          "remind",
-          "arrange",
-          "deliver",
-          "persuade"
+          "commit",
+          "split",
+          "apply"
         ],
         "collocations": [
-          "admire sb for sth",
-          "admire the view",
-          "deeply admire",
-          "admire one's courage"
+          "admire her courage",
+          "admire his honesty",
+          "admire someone's patience"
         ]
       }
     ]
@@ -1506,8 +1468,8 @@
         "meaning": "地址",
         "contexts": [
           {
-            "cloze": "Please write your ____ on the envelope in capital letters.",
-            "translation": "请用大写字母把你的地址写在信封上。",
+            "cloze": "Write your ____ on the envelope so the postman can deliver the letter to your home.",
+            "translation": "把你的地址写在信封上，以便邮递员把信送到你家。",
             "level": 1
           },
           {
@@ -1540,23 +1502,23 @@
         "meaning": "解决；处理",
         "contexts": [
           {
-            "cloze": "The city plans to ____ the housing shortage next year.",
-            "translation": "该市计划明年解决住房短缺问题。",
+            "cloze": "The city will ____ its housing shortage by building homes for families without accommodation.",
+            "translation": "该市将为没有住处的家庭建造住房，以解决住房短缺问题。",
             "level": 1
           },
           {
-            "cloze": "Our team must ____ the causes of the accident, not just the results.",
-            "translation": "我们团队必须处理事故的原因，而不仅仅是结果。",
+            "cloze": "We must ____ the accident's causes by removing hazards, not merely describe the damage.",
+            "translation": "我们必须通过消除隐患来解决导致事故的问题，而不只是描述损失。",
             "level": 2
           },
           {
-            "cloze": "The committee will ____ the complaints from local residents at its next meeting.",
-            "translation": "委员会将在下次会议上处理当地居民的投诉。",
+            "cloze": "The committee will ____ residents' complaints by investigating them and arranging repairs.",
+            "translation": "委员会将通过调查和安排维修来处理居民的投诉。",
             "level": 3
           }
         ],
         "distractors": [
-          "praise",
+          "purchase",
           "admire",
           "enjoy",
           "celebrate"
@@ -1590,35 +1552,33 @@
       {
         "id": "adopt",
         "pos": "v.",
-        "meaning": "采用；采取",
+        "meaning": "采用",
         "contexts": [
           {
-            "cloze": "Our team will ____ a new plan to save time and money.",
-            "translation": "我们团队将采用一项新计划来节省时间和金钱。",
+            "cloze": "The council will ____ this proposal as official policy, replacing the previous rules.",
+            "translation": "委员会将采用这项提案作为正式政策，取代原有规定。",
             "level": 1
           },
           {
-            "cloze": "The leaders must ____ strict safety rules after the accident.",
-            "translation": "事故发生后，领导们必须采取严格的安全规定。",
+            "cloze": "Our school will ____ this teaching method as standard practice, replacing the old approach.",
+            "translation": "我们学校将采用这种教学方法作为标准做法，取代旧方法。",
             "level": 2
           },
           {
-            "cloze": "Many small firms can ____ this simple method to cut costs.",
-            "translation": "许多小公司可以采用这种简单的方法来削减成本。",
+            "cloze": "The company plans to ____ a new policy, making it official next month.",
+            "translation": "公司计划采用一项新政策，下个月正式确立。",
             "level": 3
           }
         ],
         "distractors": [
-          "blame",
-          "hide",
-          "delete",
-          "forget"
+          "commit",
+          "assist",
+          "split"
         ],
         "collocations": [
           "adopt a plan",
           "adopt a method",
-          "adopt a policy",
-          "adopt rules"
+          "adopt a policy"
         ]
       }
     ]
@@ -1633,9 +1593,7 @@
       "uk": "/ədˈvɑːntɪdʒ/"
     },
     "forms": [
-      "advantages",
-      "advantaged",
-      "advantaging"
+      "advantages"
     ],
     "kind": "word",
     "variants": [],
@@ -1643,34 +1601,33 @@
       {
         "id": "advantage",
         "pos": "n.",
-        "meaning": "优势；好处",
+        "meaning": "优点",
         "contexts": [
           {
-            "cloze": "Speaking two languages gives you a real ____ in the job market.",
-            "translation": "会说两种语言让你在就业市场上拥有真正的优势。",
+            "cloze": "An ____ is a favorable feature, the opposite of a disadvantage.",
+            "translation": "优点是有利的特点，与缺点相反。",
             "level": 1
           },
           {
-            "cloze": "The new system offers us a clear ____ over other teams.",
-            "translation": "这套新系统让我们比其他团队有明显优势。",
+            "cloze": "Its low cost is an ____, not a drawback, because it makes the plan affordable.",
+            "translation": "成本低是一个优点，而非缺点，因为这让该计划在经济上可行。",
             "level": 2
           },
           {
-            "cloze": "One major ____ of this plan is that it saves both time and money.",
-            "translation": "这个计划的一大好处是它既省时又省钱。",
+            "cloze": "Unlike its heavy weight, the laptop's long battery life is an ____ for travelers.",
+            "translation": "与重量大这一点不同，这台笔记本电脑的续航时间长，对旅行者来说是个优点。",
             "level": 3
           }
         ],
         "distractors": [
-          "mistake",
-          "danger",
-          "burden",
-          "excuse"
+          "growth",
+          "priority",
+          "entrance"
         ],
         "collocations": [
-          "take advantage of",
-          "have an advantage over",
-          "the advantages and disadvantages"
+          "a major advantage",
+          "an advantage of this method",
+          "advantages and disadvantages"
         ]
       }
     ]
@@ -1681,8 +1638,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ədˈvaɪs/",
-      "uk": "/ədˈvaɪs/"
+      "uk": "/ədˈvaɪs/",
+      "us": "/ədˈvaɪs/"
     },
     "kind": "word",
     "variants": [],
@@ -1690,34 +1647,33 @@
       {
         "id": "advice",
         "pos": "n.",
-        "meaning": "忠告；建议",
+        "meaning": "忠告",
         "contexts": [
           {
-            "cloze": "Please give me some ____ about learning English.",
-            "translation": "请给我一些关于学习英语的建议。",
+            "cloze": "She gave me some ____: 'Wear a helmet'; I followed her practical recommendation.",
+            "translation": "她给了我一些忠告：戴上头盔；我采纳了她的实用建议。",
             "level": 1
           },
           {
-            "cloze": "You should ask your teacher for ____ before choosing the course.",
-            "translation": "选课之前你应该向老师征求意见。",
+            "cloze": "For ____, ask someone what you should do, rather than what happened.",
+            "translation": "要寻求忠告，就问别人你应该怎么做，而不是发生了什么事。",
             "level": 2
           },
           {
-            "cloze": "The guide offered some useful ____ on how to travel safely.",
-            "translation": "导游就如何安全出行给出了一些有用的建议。",
+            "cloze": "The guide offered ____ on staying safe: 'Never walk onto the frozen lake.'",
+            "translation": "导游给出了保障安全的忠告：千万不要走到结冰的湖面上。",
             "level": 3
           }
         ],
         "distractors": [
-          "weather",
-          "luggage",
-          "furniture",
-          "equipment"
+          "guide",
+          "chapter",
+          "title"
         ],
         "collocations": [
           "give advice",
           "ask for advice",
-          "take one's advice",
+          "take someone's advice",
           "a piece of advice"
         ]
       }
@@ -1729,46 +1685,42 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈfekʃən/",
-      "uk": "/əˈfekʃn/"
+      "uk": "/əˈfek.ʃən/",
+      "us": "/əˈfek.ʃən/"
     },
-    "forms": [
-      "affections"
-    ],
     "kind": "word",
     "variants": [],
     "senses": [
       {
         "id": "affection",
         "pos": "n.",
-        "meaning": "喜爱；感情",
+        "meaning": "喜爱",
         "contexts": [
           {
-            "cloze": "She shows great ____ for her little brother.",
-            "translation": "她非常喜爱自己的小弟弟。",
+            "cloze": "She felt deep ____ for her friend and loved spending time with her.",
+            "translation": "她对朋友怀有深深的喜爱，也很喜欢和她共度时光。",
             "level": 1
           },
           {
-            "cloze": "His ____ for the old town grew stronger every year.",
-            "translation": "他对这座老城的感情逐年加深。",
+            "cloze": "He expressed his ____ for his daughter through loving hugs and tender kisses.",
+            "translation": "他通过充满爱意的拥抱和温柔的亲吻，表达对女儿的喜爱。",
             "level": 2
           },
           {
-            "cloze": "Children need to feel ____ from their parents.",
-            "translation": "孩子需要感受到父母的爱。",
+            "cloze": "Though they often disagreed, their ____ for each other remained warm and loving.",
+            "translation": "尽管他们经常意见不合，彼此之间的喜爱依然温暖而充满爱意。",
             "level": 3
           }
         ],
         "distractors": [
-          "wealth",
-          "silence",
-          "danger",
-          "weather"
+          "employment",
+          "application",
+          "contract"
         ],
         "collocations": [
-          "show affection for",
-          "deep affection",
-          "affection for"
+          "feel affection for someone",
+          "show affection",
+          "deep affection"
         ]
       }
     ]
@@ -1793,34 +1745,34 @@
       {
         "id": "afford",
         "pos": "v.",
-        "meaning": "买得起；负担得起",
+        "meaning": "买得起",
         "contexts": [
           {
-            "cloze": "We cannot ____ a new car this year.",
-            "translation": "我们今年买不起新车。",
+            "cloze": "With only ten dollars, I cannot ____ to buy that hundred-dollar coat.",
+            "translation": "我只有十美元，买不起那件一百美元的外套。",
             "level": 1
           },
           {
-            "cloze": "Can you ____ to pay for the trip?",
-            "translation": "你负担得起这次旅行的费用吗？",
-            "level": 1
+            "cloze": "We can ____ to buy this car because our savings exceed its full price.",
+            "translation": "我们买得起这辆车，因为我们的积蓄超过了它的全价。",
+            "level": 2
           },
           {
-            "cloze": "They cannot ____ such high rent in the city.",
-            "translation": "他们负担不起城里这么高的房租。",
-            "level": 1
+            "cloze": "Can you ____ to buy this laptop without borrowing money or missing essential payments?",
+            "translation": "你能在不借钱也不耽误必要开支的情况下买得起这台笔记本电脑吗？",
+            "level": 3
           }
         ],
         "distractors": [
-          "borrow",
-          "collect",
-          "supply",
-          "award"
+          "reserve",
+          "recommend",
+          "assume"
         ],
         "collocations": [
           "can afford",
           "cannot afford",
-          "afford to do sth"
+          "afford a car",
+          "afford to buy"
         ]
       }
     ]
@@ -1831,47 +1783,43 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈeriəl/",
-      "uk": "/ˈeəriəl/"
+      "uk": "/ˈeəriəl/",
+      "us": "/ˈeriəl/"
     },
-    "forms": [
-      "aerials"
-    ],
     "kind": "word",
     "variants": [],
     "senses": [
       {
         "id": "aerial",
-        "pos": "n.",
-        "meaning": "天线",
+        "pos": "adj.",
+        "meaning": "空中的",
         "contexts": [
           {
-            "cloze": "The old television needs a new ____ to receive signals.",
-            "translation": "那台旧电视需要一根新天线才能接收信号。",
+            "cloze": "The term ____ describes flight through the air, not movement along the ground.",
+            "translation": "空中的这个说法描述的是在空中飞行，而不是沿地面移动。",
             "level": 1
           },
           {
-            "cloze": "He climbed onto the roof to adjust the ____.",
-            "translation": "他爬上屋顶去调整天线。",
+            "cloze": "An ____ view means a view from above, such as one from an aircraft.",
+            "translation": "空中视图指从上方看到的景象，例如从飞机上看到的景象。",
             "level": 2
           },
           {
-            "cloze": "Without a proper ____, the radio can hardly pick up any station.",
-            "translation": "没有合适的天线，这台收音机几乎收不到任何电台。",
+            "cloze": "Here, ____ transport specifically means carrying goods by air rather than by road.",
+            "translation": "这里，空中运输专指通过航空而非公路运送货物。",
             "level": 3
           }
         ],
         "distractors": [
-          "towel",
-          "ladder",
-          "bucket",
-          "carpet"
+          "internal",
+          "brief",
+          "individual"
         ],
         "collocations": [
-          "television aerial",
-          "radio aerial",
-          "outdoor aerial",
-          "aerial signal"
+          "aerial view",
+          "aerial photography",
+          "aerial transport",
+          "aerial combat"
         ]
       }
     ]
@@ -1882,8 +1830,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈɡen/",
-      "uk": "/əˈɡen/"
+      "uk": "/əˈɡen/",
+      "us": "/əˈɡen/"
     },
     "kind": "word",
     "variants": [],
@@ -1894,26 +1842,25 @@
         "meaning": "再一次；又",
         "contexts": [
           {
-            "cloze": "Please say that ____ so everyone can hear you.",
-            "translation": "请再说一遍，好让大家都听得见。",
+            "cloze": "Please read it once ____; your first reading missed two important details.",
+            "translation": "请再读一遍；你第一次读时漏掉了两个重要细节。",
             "level": 1
           },
           {
-            "cloze": "I should read the letter ____ before I answer it.",
-            "translation": "在回复这封信之前，我应该再读一遍。",
+            "cloze": "Press the button once ____ to repeat the action you just performed.",
+            "translation": "请再按一次按钮，重复你刚才的操作。",
             "level": 2
           },
           {
-            "cloze": "We can try ____ after lunch if the first plan fails.",
-            "translation": "如果第一个计划失败，午饭后我们可以再试一次。",
+            "cloze": "Time and time ____, we repeat the same mistake instead of learning from it.",
+            "translation": "我们一次又一次地犯同样的错误，却不从中吸取教训。",
             "level": 3
           }
         ],
         "distractors": [
-          "already",
-          "still",
-          "yet",
-          "ever"
+          "anymore",
+          "hitherto",
+          "moreover"
         ],
         "collocations": [
           "once again",
@@ -1941,35 +1888,34 @@
       {
         "id": "agent",
         "pos": "n.",
-        "meaning": "代理人；经纪人",
+        "meaning": "代理商",
         "contexts": [
           {
-            "cloze": "The travel ____ helped us book a hotel near the beach.",
-            "translation": "这位旅行代理人帮我们在海滩附近订了一家酒店。",
+            "cloze": "The travel ____ sells holiday packages for several companies and earns commission on each booking.",
+            "translation": "这家旅游代理商为几家公司销售度假套餐，每笔预订都能赚取佣金。",
             "level": 1
           },
           {
-            "cloze": "You can ask the insurance ____ to explain these terms.",
-            "translation": "你可以请这位保险代理人解释一下这些条款。",
+            "cloze": "An insurance ____ sells policies on behalf of insurers and receives commission for each sale.",
+            "translation": "保险代理商代表保险公司销售保单，每卖出一份都能获得佣金。",
             "level": 2
           },
           {
-            "cloze": "Please contact our local ____ if you need further help.",
-            "translation": "如果你需要更多帮助，请联系我们当地的代理人。",
+            "cloze": "The manufacturer's local ____ represents the company and earns commission by selling its machines.",
+            "translation": "这家制造商的当地代理商代表该公司，通过销售其机器赚取佣金。",
             "level": 3
           }
         ],
         "distractors": [
-          "author",
-          "guest",
-          "model",
-          "poet"
+          "assistance",
+          "audience",
+          "expression"
         ],
         "collocations": [
           "travel agent",
           "insurance agent",
-          "real estate agent",
-          "contact an agent"
+          "sales agent",
+          "local agent"
         ]
       }
     ]
@@ -1980,8 +1926,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈɡoʊ/",
-      "uk": "/əˈɡəʊ/"
+      "uk": "/əˈɡəʊ/",
+      "us": "/əˈɡoʊ/"
     },
     "kind": "word",
     "variants": [],
@@ -1992,26 +1938,25 @@
         "meaning": "以前",
         "contexts": [
           {
-            "cloze": "I saw him two days ____.",
-            "translation": "我两天前见过他。",
+            "cloze": "I saw him two days ____, on Monday; today is Wednesday.",
+            "translation": "我两天前见过他，那天是星期一，今天是星期三。",
             "level": 1
           },
           {
-            "cloze": "We moved to this city a few years ____.",
-            "translation": "我们几年前搬到了这座城市。",
+            "cloze": "We moved to this city a few years ____, in 2022; now it is 2025.",
+            "translation": "我们几年前搬到了这座城市，那是2022年，现在是2025年。",
             "level": 2
           },
           {
-            "cloze": "She told me that she had finished the report long ____.",
-            "translation": "她告诉我她很久以前就完成了那份报告。",
+            "cloze": "She finished the report two hours ____, at noon; it is now two.",
+            "translation": "她两小时前就完成了那份报告，当时是中午十二点，现在是下午两点。",
             "level": 3
           }
         ],
         "distractors": [
-          "soon",
           "often",
-          "already",
-          "still"
+          "invariably",
+          "probably"
         ],
         "collocations": [
           "long ago",
@@ -2028,8 +1973,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈdʒendə/",
-      "uk": "/əˈdʒendə/"
+      "uk": "/əˈdʒendə/",
+      "us": "/əˈdʒendə/"
     },
     "forms": [
       "agendas"
@@ -2043,26 +1988,25 @@
         "meaning": "议程；议事日程",
         "contexts": [
           {
-            "cloze": "The first item on the ____ is the school budget.",
-            "translation": "议事日程上的第一项是学校预算。",
+            "cloze": "Printed as a numbered list, the ____ sets the order of discussion topics.",
+            "translation": "议程以编号列表的形式印出，规定了各个议题的讨论顺序。",
             "level": 1
           },
           {
-            "cloze": "We should add this problem to the meeting ____.",
-            "translation": "我们应该把这个问题加到会议议程上。",
+            "cloze": "We added another discussion topic to the ____, our meeting's list of business.",
+            "translation": "我们在议程，也就是会议的议事清单上，又增加了一个讨论议题。",
             "level": 2
           },
           {
-            "cloze": "Please read the ____ carefully before the morning discussion begins.",
-            "translation": "上午的讨论开始前，请仔细阅读议程。",
+            "cloze": "Unlike minutes recording past decisions, the ____ is a numbered list of upcoming discussion topics.",
+            "translation": "与记录以往决定的会议纪要不同，议程是列出即将讨论的议题的编号清单。",
             "level": 3
           }
         ],
         "distractors": [
-          "playground",
-          "furniture",
-          "weather",
-          "courage"
+          "trial",
+          "delivery",
+          "adventure"
         ],
         "collocations": [
           "on the agenda",
@@ -2081,46 +2025,40 @@
       "us": "/eɪd/",
       "uk": "/eɪd/"
     },
-    "forms": [
-      "aids",
-      "aided",
-      "aiding"
-    ],
     "kind": "word",
     "variants": [],
     "senses": [
       {
         "id": "aid",
         "pos": "n.",
-        "meaning": "帮助；援助物",
+        "meaning": "帮助",
         "contexts": [
           {
-            "cloze": "We should give him some ____ with his heavy bag.",
-            "translation": "我们应该帮他拿一下那个沉重的包。",
+            "cloze": "The village received food ____ after the flood, with supplies donated free by neighboring towns.",
+            "translation": "洪水过后，这个村庄收到了食品援助，物资由邻近城镇无偿捐赠。",
             "level": 1
           },
           {
-            "cloze": "The village received food ____ after the flood.",
-            "translation": "洪水过后，这个村庄收到了食品援助。",
+            "cloze": "Volunteer doctors provided medical ____ after the earthquake, treating injured residents free of charge.",
+            "translation": "地震后，志愿医生提供了医疗援助，免费救治受伤的居民。",
             "level": 2
           },
           {
-            "cloze": "Teachers can offer extra ____ to students who fall behind.",
-            "translation": "老师可以为落后的学生提供额外的帮助。",
+            "cloze": "Students receive financial ____ for tuition through grants that never need to be repaid.",
+            "translation": "学生通过无需偿还的助学金获得学费方面的经济援助。",
             "level": 3
           }
         ],
         "distractors": [
-          "price",
-          "choice",
-          "speed",
-          "color"
+          "fortune",
+          "flow",
+          "alarm"
         ],
         "collocations": [
-          "give aid",
-          "first aid",
-          "in aid of",
-          "foreign aid"
+          "food aid",
+          "medical aid",
+          "financial aid",
+          "give aid"
         ]
       }
     ]
@@ -2135,9 +2073,7 @@
       "uk": "/eɪm/"
     },
     "forms": [
-      "aims",
-      "aimed",
-      "aiming"
+      "aims"
     ],
     "kind": "word",
     "variants": [],
@@ -2145,29 +2081,28 @@
       {
         "id": "aim",
         "pos": "n.",
-        "meaning": "目标；目的",
+        "meaning": "目标",
         "contexts": [
           {
-            "cloze": "Our main ____ is to help students learn faster.",
-            "translation": "我们的主要目标是帮助学生学得更快。",
+            "cloze": "We achieved our ____ of halving water use, reaching the target set last year.",
+            "translation": "我们实现了用水量减半的目标，达到了去年设定的指标。",
             "level": 1
           },
           {
-            "cloze": "The ____ of the project is to save water.",
-            "translation": "这个项目的目标是节约用水。",
+            "cloze": "Her ____ is to win the race; finishing second would not meet that goal.",
+            "translation": "她的目标是赢得比赛，获得第二名并不能实现那个目标。",
             "level": 2
           },
           {
-            "cloze": "She has a clear ____ in mind for her future career.",
-            "translation": "她对自己未来的职业有一个明确的目标。",
+            "cloze": "The project's ____ is to save water, the result we measure its success against.",
+            "translation": "这个项目的目标是节约用水，我们以这一结果衡量项目是否成功。",
             "level": 3
           }
         ],
         "distractors": [
-          "price",
-          "weather",
-          "noise",
-          "shape"
+          "presentation",
+          "connection",
+          "variety"
         ],
         "collocations": [
           "main aim",
@@ -2184,13 +2119,8 @@
     "version": 1,
     "phonetic": {
       "us": "/er/",
-      "uk": "/eə(r)/"
+      "uk": "/eə/"
     },
-    "forms": [
-      "airs",
-      "aired",
-      "airing"
-    ],
     "kind": "word",
     "variants": [],
     "senses": [
@@ -2200,26 +2130,25 @@
         "meaning": "空气",
         "contexts": [
           {
-            "cloze": "We need clean ____ to breathe every day.",
-            "translation": "我们每天都需要清洁的空气来呼吸。",
+            "cloze": "The ____ we breathe contains nitrogen and oxygen, both invisible gases.",
+            "translation": "我们呼吸的空气含有氮气和氧气，这两种气体都看不见。",
             "level": 1
           },
           {
-            "cloze": "The ____ in the mountains is clean and cool.",
-            "translation": "山里的空气干净清凉。",
+            "cloze": "Open the window to let fresh ____ into this stuffy room.",
+            "translation": "打开窗户，让新鲜空气进入这个闷热的房间。",
             "level": 2
           },
           {
-            "cloze": "After the rain, the ____ in the garden smelled fresh.",
-            "translation": "雨后花园里的空气闻起来很清新。",
+            "cloze": "The pump forces ____ into the bicycle tire until it feels firm.",
+            "translation": "打气筒把空气压入自行车轮胎，直到轮胎摸起来坚实。",
             "level": 3
           }
         ],
         "distractors": [
-          "noise",
-          "music",
-          "paper",
-          "money"
+          "connection",
+          "direction",
+          "variety"
         ],
         "collocations": [
           "fresh air",
@@ -2248,29 +2177,28 @@
       {
         "id": "airport",
         "pos": "n.",
-        "meaning": "机场；航空站",
+        "meaning": "飞机场",
         "contexts": [
           {
-            "cloze": "Please take me to the ____ so I can catch my plane.",
-            "translation": "请送我去机场，我好赶飞机。",
+            "cloze": "Our plane landed at the ____, then taxied toward its passenger terminal.",
+            "translation": "我们的飞机在飞机场降落，随后滑行至客运航站楼。",
             "level": 1
           },
           {
-            "cloze": "The ____ handles thousands of passengers and flights every day.",
-            "translation": "这座机场每天要处理数千名乘客和航班。",
+            "cloze": "The ____ covers several square miles, with runways and terminals inside its boundary.",
+            "translation": "这座飞机场占地数平方英里，范围内设有跑道和航站楼。",
             "level": 2
           },
           {
-            "cloze": "Heavy snow closed the ____ and many flights were delayed.",
-            "translation": "大雪导致机场关闭，许多航班延误了。",
+            "cloze": "Heavy snow closed the ____, making its runways unsafe for planes to land.",
+            "translation": "大雪导致飞机场关闭，因为其跑道已不适合飞机安全降落。",
             "level": 3
           }
         ],
         "distractors": [
-          "harbor",
-          "garage",
-          "museum",
-          "library"
+          "connection",
+          "contract",
+          "expert"
         ],
         "collocations": [
           "at the airport",
@@ -2299,29 +2227,28 @@
       {
         "id": "aisle",
         "pos": "n.",
-        "meaning": "过道；通道",
+        "meaning": "走廊",
         "contexts": [
           {
-            "cloze": "Please keep your bag out of the ____ so others can pass.",
-            "translation": "请把你的包放在过道外面，好让别人通过。",
+            "cloze": "Please walk down the ____ between the seats, keeping the emergency exit clear.",
+            "translation": "请沿座位之间的走廊行走，保持紧急出口畅通。",
             "level": 1
           },
           {
-            "cloze": "She walked down the ____ to find her seat.",
-            "translation": "她沿着过道走过去找自己的座位。",
+            "cloze": "The ____ separates the supermarket's shelves and provides space for shoppers to walk.",
+            "translation": "这条走廊隔开超市的货架，为顾客提供行走空间。",
             "level": 2
           },
           {
-            "cloze": "The usher led us along a narrow ____ to the front row.",
-            "translation": "引座员带我们沿一条狭窄的过道走到前排。",
+            "cloze": "The usher led us along the narrow ____ between seat rows to the stage.",
+            "translation": "引座员带我们沿座位排之间狭窄的走廊走向舞台。",
             "level": 3
           }
         ],
         "distractors": [
-          "wall",
-          "shelf",
-          "corner",
-          "window"
+          "direction",
+          "connection",
+          "presentation"
         ],
         "collocations": [
           "down the aisle",
@@ -2350,35 +2277,33 @@
       {
         "id": "album",
         "pos": "n.",
-        "meaning": "专辑；相册",
+        "meaning": "粘贴簿",
         "contexts": [
           {
-            "cloze": "The band will release a new ____ this Friday.",
-            "translation": "这支乐队本周五将发行一张新专辑。",
+            "cloze": "This ____ has blank cardboard pages where we paste stamps, not printed entries to look up.",
+            "translation": "这本粘贴簿里是供我们粘贴邮票的空白硬纸页，而不是供查阅的印刷条目。",
             "level": 1
           },
           {
-            "cloze": "My sister bought a photo ____ to hold her holiday pictures.",
-            "translation": "我姐姐买了一本相册来放她的度假照片。",
+            "cloze": "We glue newspaper cuttings into this ____, whose blank pages are bound between sturdy covers.",
+            "translation": "我们把剪报粘进这本粘贴簿，它的空白书页装订在结实的封面和封底之间。",
             "level": 2
           },
           {
-            "cloze": "Their latest ____ sold over a million copies worldwide.",
-            "translation": "他们的最新专辑在全球卖出一百多万张。",
+            "cloze": "Each page of the ____ holds souvenirs pasted onto it, rather than written definitions or numbered references.",
+            "translation": "这本粘贴簿的每一页都贴着纪念物，而不是写着释义或编号参考条目。",
             "level": 3
           }
         ],
         "distractors": [
-          "essay",
-          "lecture",
-          "report",
-          "survey"
+          "certificate",
+          "index",
+          "description"
         ],
         "collocations": [
-          "photo album",
-          "release an album",
-          "a new album",
-          "an album of songs"
+          "stamp album",
+          "fill an album",
+          "paste photographs into an album"
         ]
       }
     ]
@@ -2398,35 +2323,34 @@
       {
         "id": "alive",
         "pos": "adj.",
-        "meaning": "活着的；有生命的",
+        "meaning": "活着的",
         "contexts": [
           {
-            "cloze": "The fish we caught this morning is still ____ in the bucket.",
-            "translation": "我们今早钓到的那条鱼在桶里仍然活着。",
+            "cloze": "Doctors pronounce a patient ____ rather than dead when breathing and a heartbeat continue.",
+            "translation": "当呼吸和心跳仍在持续时，医生会判定病人活着而非死亡。",
             "level": 1
           },
           {
-            "cloze": "Please keep the little bird ____ until its wing gets better.",
-            "translation": "请让这只小鸟活着，直到它的翅膀好起来。",
+            "cloze": "To check whether the seed is ____ rather than dead, we test for ongoing cellular respiration.",
+            "translation": "为了检查种子是活着还是已经死亡，我们检测它是否仍在进行细胞呼吸。",
             "level": 2
           },
           {
-            "cloze": "The workers hurried to keep the trapped miners ____ underground.",
-            "translation": "工人们赶紧想办法让被困井下的矿工活下来。",
+            "cloze": "Even without movement, a dormant insect counts as ____ if its cells still perform life processes.",
+            "translation": "即使一动不动，只要细胞仍在进行生命活动，休眠的昆虫就算活着。",
             "level": 3
           }
         ],
         "distractors": [
-          "silent",
-          "absent",
-          "wooden",
-          "empty"
+          "typical",
+          "familiar",
+          "significant"
         ],
         "collocations": [
           "be alive",
-          "keep sb alive",
           "stay alive",
-          "the happiest man alive"
+          "keep someone alive",
+          "find someone alive"
         ]
       }
     ]
@@ -2449,35 +2373,34 @@
       {
         "id": "allowance",
         "pos": "n.",
-        "meaning": "津贴；零用钱",
+        "meaning": "津贴",
         "contexts": [
           {
-            "cloze": "My parents give me a small ____ every month.",
-            "translation": "我父母每个月给我一小笔零用钱。",
+            "cloze": "The company pays a fixed monthly housing ____ to employees, even when it makes no profit.",
+            "translation": "即使公司没有盈利，也会每月向员工支付固定的住房津贴。",
             "level": 1
           },
           {
-            "cloze": "The company offers a housing ____ to every new employee.",
-            "translation": "公司给每位新员工提供住房津贴。",
+            "cloze": "Students receive a travel ____ of fifty dollars weekly to cover bus fares, regardless of actual spending.",
+            "translation": "学生每周领取五十美元的交通津贴来支付公交车费，不论实际花费多少。",
             "level": 2
           },
           {
-            "cloze": "Students on the exchange program can apply for a travel ____.",
-            "translation": "参加交换项目的学生可以申请一笔旅行津贴。",
+            "cloze": "Trainees receive a daily food ____: a fixed payment for meals, not wages or business earnings.",
+            "translation": "学员每天领取伙食津贴，即用于吃饭的固定款项，而不是工资或经营收益。",
             "level": 3
           }
         ],
         "distractors": [
-          "salary",
-          "bonus",
-          "fee",
-          "tax"
+          "profit",
+          "index",
+          "certificate"
         ],
         "collocations": [
           "monthly allowance",
           "housing allowance",
           "travel allowance",
-          "pocket allowance"
+          "receive an allowance"
         ]
       }
     ]
@@ -2488,8 +2411,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɔːl/",
-      "uk": "/ɔːl/"
+      "uk": "/ɔːl/",
+      "us": "/ɔːl/"
     },
     "kind": "word",
     "variants": [],
@@ -2500,32 +2423,31 @@
         "meaning": "所有的；全部的",
         "contexts": [
           {
-            "cloze": "The school provides ____ students with free lunch every day.",
-            "translation": "学校每天为所有学生提供免费午餐。",
+            "cloze": "She spent ____ her money on rent, leaving nothing for food.",
+            "translation": "她把所有的钱都花在房租上，没有剩下钱买食物。",
             "level": 1
           },
           {
-            "cloze": "She spent ____ her money on a new laptop.",
-            "translation": "她把所有的钱都花在了一台新笔记本电脑上。",
+            "cloze": "He ate ____ the bread, leaving not even a crumb on the plate.",
+            "translation": "他吃光了所有的面包，盘子里连一点面包屑都没留下。",
             "level": 2
           },
           {
-            "cloze": "We need to consider ____ the facts before making a decision.",
-            "translation": "在做决定之前，我们需要考虑全部事实。",
+            "cloze": "We searched ____ the house, leaving no room or cupboard unchecked.",
+            "translation": "我们搜遍了整栋房子，没有漏查任何房间或橱柜。",
             "level": 3
           }
         ],
         "distractors": [
-          "this",
-          "that",
-          "a",
-          "one"
+          "current",
+          "multiple",
+          "minor"
         ],
         "collocations": [
+          "all the money",
+          "all the bread",
           "all day",
-          "all the time",
-          "all kinds of",
-          "all over"
+          "all the time"
         ]
       }
     ]
@@ -2540,9 +2462,7 @@
       "uk": "/ˈælaɪ/"
     },
     "forms": [
-      "allies",
-      "allied",
-      "allying"
+      "allies"
     ],
     "kind": "word",
     "variants": [],
@@ -2550,35 +2470,33 @@
       {
         "id": "ally",
         "pos": "n.",
-        "meaning": "同盟者；盟友",
+        "meaning": "同盟者",
         "contexts": [
           {
-            "cloze": "The small country is a close ____ of the major power.",
-            "translation": "这个小国是那个大国紧密的盟友。",
+            "cloze": "Bound by a mutual defense treaty, our ____ must fight alongside us.",
+            "translation": "根据共同防御条约，我们的同盟者必须与我们并肩作战。",
             "level": 1
           },
           {
-            "cloze": "In the debate, she found a strong ____ among the older members.",
-            "translation": "在辩论中，她在年长成员中找到了一位强有力的盟友。",
+            "cloze": "The neighboring country became our military ____, promising troops if we were attacked.",
+            "translation": "邻国成为我们的军事同盟者，承诺在我们遭受攻击时出兵。",
             "level": 2
           },
           {
-            "cloze": "A reliable ____ can help you face pressure from competitors.",
-            "translation": "一个可靠的盟友能帮你应对来自竞争对手的压力。",
+            "cloze": "Our campaign gained an ____ who joined our side and fought for our shared goals.",
+            "translation": "我们的运动赢得了一位同盟者，加入我们这一方并为共同目标奋斗。",
             "level": 3
           }
         ],
         "distractors": [
-          "stranger",
-          "visitor",
-          "customer",
-          "passenger"
+          "witness",
+          "consumer",
+          "platform"
         ],
         "collocations": [
           "a close ally",
-          "a strong ally",
-          "a reliable ally",
-          "a natural ally"
+          "a military ally",
+          "a reliable ally"
         ]
       }
     ]
@@ -2589,44 +2507,42 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈloʊn/",
-      "uk": "/əˈləʊn/"
+      "uk": "/əˈləʊn/",
+      "us": "/əˈloʊn/"
     },
     "kind": "word",
     "variants": [],
     "senses": [
       {
         "id": "alone",
-        "pos": "adv.",
-        "meaning": "独自地；单独地",
+        "pos": "adj.",
+        "meaning": "孤独的",
         "contexts": [
           {
-            "cloze": "I don't like to walk ____ at night.",
-            "translation": "我不喜欢晚上独自走路。",
+            "cloze": "She felt ____, meaning lonely and without companionship, even among her classmates.",
+            "translation": "即使身处同学之中，她也感到孤独，也就是说，她感到寂寞，缺少陪伴。",
             "level": 1
           },
           {
-            "cloze": "She lives ____ in a small flat near the school.",
-            "translation": "她独自住在学校附近的一间小公寓里。",
+            "cloze": "By feeling ____, he meant lacking emotional companionship, not simply occupying a room by himself.",
+            "translation": "他说感到孤独，指的是缺少情感上的陪伴，而不只是独自待在房间里。",
             "level": 2
           },
           {
-            "cloze": "He sat ____ in the library and read for three hours.",
-            "translation": "他独自坐在图书馆里读了三个小时的书。",
+            "cloze": "Here, ____ describes someone who feels isolated and longs for companionship, rather than enjoying solitude.",
+            "translation": "这里，孤独的形容感到孤立、渴望陪伴而不是享受独处的人。",
             "level": 3
           }
         ],
         "distractors": [
-          "hardly",
-          "nearly",
-          "instead",
-          "yet"
+          "ideal",
+          "decent",
+          "typical"
         ],
         "collocations": [
-          "live alone",
-          "walk alone",
-          "leave someone alone",
-          "alone with"
+          "feel alone",
+          "painfully alone",
+          "less alone"
         ]
       }
     ]
@@ -2649,25 +2565,25 @@
         "meaning": "虽然；尽管",
         "contexts": [
           {
-            "cloze": "____ it is raining, we still go to school.",
-            "translation": "虽然正在下雨，我们还是去上学。",
+            "cloze": "____ the road was icy, we continued our journey without an accident.",
+            "translation": "虽然道路结冰，我们还是继续赶路，而且没有发生事故。",
             "level": 1
           },
           {
-            "cloze": "I like the book ____ it is a little long.",
-            "translation": "我喜欢这本书，尽管它有点长。",
+            "cloze": "____ her injured leg hurt, she managed to finish the race.",
+            "translation": "虽然受伤的腿很疼，她还是完成了比赛。",
             "level": 2
           },
           {
-            "cloze": "____ he studied hard, he did not pass the exam.",
-            "translation": "尽管他学习很努力，他却没有通过考试。",
+            "cloze": "____ the task seemed impossible, the team eventually completed it successfully.",
+            "translation": "虽然任务看似不可能完成，团队最终还是成功完成了。",
             "level": 3
           }
         ],
         "distractors": [
-          "because",
-          "unless",
-          "since"
+          "and",
+          "or",
+          "nor"
         ],
         "collocations": [
           "although it is true that",
@@ -2683,8 +2599,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈlɔːŋ/",
-      "uk": "/əˈlɒŋ/"
+      "uk": "/əˈlɒŋ/",
+      "us": "/əˈlɔːŋ/"
     },
     "kind": "word",
     "variants": [],
@@ -2695,26 +2611,25 @@
         "meaning": "沿着；顺着",
         "contexts": [
           {
-            "cloze": "We cycled ____ the river for about an hour.",
-            "translation": "我们沿着河边骑了大约一个小时的车。",
+            "cloze": "The path runs ____ the river, parallel to the water and entirely on its dry bank.",
+            "translation": "这条小路沿着河流延伸，与水面平行，全程位于干燥的河岸上。",
             "level": 1
           },
           {
-            "cloze": "You can find many small shops ____ this street.",
-            "translation": "沿着这条街你能找到许多小商店。",
+            "cloze": "The fence extends ____ the canal, parallel to the water on dry land, never getting closer.",
+            "translation": "围栏沿着运河在干燥的陆地上延伸，与水面平行，始终没有向水边靠近。",
             "level": 2
           },
           {
-            "cloze": "The children ran ____ the beach, laughing and shouting.",
-            "translation": "孩子们沿着海滩奔跑，又笑又喊。",
+            "cloze": "The cable lies ____ the coast, following its bends on land rather than heading towards the sea.",
+            "translation": "电缆沿着海岸铺设，在陆地上随着岸线弯曲，而不是朝大海延伸。",
             "level": 3
           }
         ],
         "distractors": [
-          "beneath",
-          "despite",
-          "including",
-          "regarding"
+          "towards",
+          "in",
+          "after"
         ],
         "collocations": [
           "along the river",
@@ -2731,7 +2646,7 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈæltɪtud/",
+      "us": "/ˈæltɪtuːd/",
       "uk": "/ˈæltɪtjuːd/"
     },
     "forms": [
@@ -2743,29 +2658,28 @@
       {
         "id": "altitude",
         "pos": "n.",
-        "meaning": "海拔；高度",
+        "meaning": "高度",
         "contexts": [
           {
-            "cloze": "The plane climbed to a higher ____ to avoid the storm clouds.",
-            "translation": "飞机爬升到更高的高度以避开雷暴云。",
+            "cloze": "The plane reached an ____ of ten thousand meters above sea level.",
+            "translation": "飞机达到了海平面以上一万米的高度。",
             "level": 1
           },
           {
-            "cloze": "The mountain village sits at an ____ of three thousand meters.",
-            "translation": "这个山村坐落在海拔三千米处。",
+            "cloze": "The mountain village sits at an ____ of three thousand meters above sea level.",
+            "translation": "这个山村坐落在海平面以上三千米的高度。",
             "level": 2
           },
           {
-            "cloze": "Climbers must adapt slowly to the high ____ before they reach the top.",
-            "translation": "登山者在登顶之前必须慢慢适应高海拔。",
+            "cloze": "Climbers must adapt to high ____, where thin air makes breathing harder.",
+            "translation": "登山者必须适应高海拔，那里空气稀薄，呼吸更加困难。",
             "level": 3
           }
         ],
         "distractors": [
-          "latitude",
-          "aptitude",
-          "attitude",
-          "gratitude"
+          "rate",
+          "flow",
+          "chart"
         ],
         "collocations": [
           "high altitude",
@@ -2782,7 +2696,7 @@
     "version": 1,
     "phonetic": {
       "us": "/ˈɔːltər/",
-      "uk": "/ˈɔːltə(r)/"
+      "uk": "/ˈɔːltə/"
     },
     "forms": [
       "alters",
@@ -2795,35 +2709,33 @@
       {
         "id": "alter",
         "pos": "v.",
-        "meaning": "改变；改动",
+        "meaning": "改变",
         "contexts": [
           {
-            "cloze": "The tailor said he would ____ the sleeves of my jacket.",
-            "translation": "裁缝说他会改动我夹克的袖子。",
+            "cloze": "Please ____ these sleeves from full length to three-quarter length without replacing the fabric.",
+            "translation": "请在不更换布料的情况下，把这些长袖改成七分袖。",
             "level": 1
           },
           {
-            "cloze": "You should ____ the password if you think someone knows it.",
-            "translation": "如果你认为有人知道密码，就应该改动它。",
+            "cloze": "You should ____ the password by replacing two letters, not by sharing it.",
+            "translation": "你应该通过替换两个字母来修改密码，而不是分享密码。",
             "level": 2
           },
           {
-            "cloze": "We must ____ our spending habits if we want to save money.",
-            "translation": "如果想存钱，我们必须改变花钱的习惯。",
+            "cloze": "We must ____ our spending habits, replacing impulse purchases with planned monthly shopping.",
+            "translation": "我们必须改变消费习惯，用有计划的每月购物取代冲动消费。",
             "level": 3
           }
         ],
         "distractors": [
-          "admire",
-          "borrow",
           "deliver",
-          "gather"
+          "delay",
+          "transfer"
         ],
         "collocations": [
           "alter the sleeves",
           "alter the password",
-          "alter spending habits",
-          "alter slightly"
+          "alter spending habits"
         ]
       }
     ]

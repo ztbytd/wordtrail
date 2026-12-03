@@ -1,0 +1,227 @@
+[
+  {
+    "id": "between",
+    "word": "between",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/bɪˈtwiːn/",
+      "us": "/bɪˈtwiːn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "between",
+        "pos": "prep.",
+        "meaning": "在两者之间",
+        "contexts": [
+          {
+            "cloze": "The marble rests ____ two bricks, in the gap and touching neither one.",
+            "translation": "弹珠停在两块砖之间的空隙里，两块砖都没碰到。",
+            "level": 1
+          },
+          {
+            "cloze": "The clock hangs ____ two windows, on a solid wall with one window on either side.",
+            "translation": "钟挂在两扇窗户之间的一面实墙上，左右各有一扇窗户。",
+            "level": 2
+          },
+          {
+            "cloze": "Park ____ the red car and blue van, leaving a vehicle on either side.",
+            "translation": "把车停在红色轿车和蓝色面包车之间，让左右两边各有一辆车。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "in",
+          "across",
+          "through"
+        ],
+        "collocations": [
+          "between two buildings",
+          "between the windows",
+          "between two cars"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "five",
+    "word": "five",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/faɪv/",
+      "us": "/faɪv/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "five",
+        "pos": "num.",
+        "meaning": "五",
+        "contexts": [
+          {
+            "cloze": "Write ____: it equals two plus three and is halfway between four and six.",
+            "translation": "写下五：它等于二加三，也正好位于四和六的中间。",
+            "level": 1
+          },
+          {
+            "cloze": "A pentagon has ____ sides, and its interior angles total 540 degrees.",
+            "translation": "五边形有五条边，内角和为五百四十度。",
+            "level": 2
+          },
+          {
+            "cloze": "The office opens ____ days weekly, Monday through Friday, and closes on both weekend days.",
+            "translation": "办公室每周开放五天，从星期一到星期五，周末两天都不开放。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "three",
+          "seven",
+          "eight"
+        ],
+        "collocations": [
+          "five minutes",
+          "five people",
+          "five days"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "he",
+    "word": "he",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/hiː/",
+      "us": "/hiː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "he",
+        "pos": "pron.",
+        "meaning": "他",
+        "contexts": [
+          {
+            "cloze": "My brother says ____ is the tallest boy in his class.",
+            "translation": "我哥哥说他是班上最高的男孩。",
+            "level": 1
+          },
+          {
+            "cloze": "According to my father, ____ has two sons and a daughter.",
+            "translation": "据我父亲说，他有两个儿子和一个女儿。",
+            "level": 2
+          },
+          {
+            "cloze": "Although my uncle works late, ____ does the cooking for his wife.",
+            "translation": "虽然我叔叔工作到很晚，但他还是为妻子做饭。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "me",
+          "herself",
+          "oneself"
+        ],
+        "collocations": [
+          "he is",
+          "he has",
+          "he does"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hence",
+    "word": "hence",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/hens/",
+      "us": "/hens/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hence",
+        "pos": "adv.",
+        "meaning": "因此",
+        "contexts": [
+          {
+            "cloze": "The bridge has completely collapsed, ____ the impossibility of driving across it.",
+            "translation": "这座桥已经完全坍塌，因此无法驾车通过。",
+            "level": 1
+          },
+          {
+            "cloze": "The triangle has three equal sides, ____ its classification as equilateral.",
+            "translation": "这个三角形的三条边等长，因此被归类为等边三角形。",
+            "level": 2
+          },
+          {
+            "cloze": "The freezer reached room temperature overnight, ____ the melted ice cream inside.",
+            "translation": "冷冻柜内的温度一夜之间升到了室温，因此里面的冰激凌融化了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "however",
+          "sometimes",
+          "probably"
+        ],
+        "collocations": [
+          "hence the need for",
+          "hence the importance of",
+          "hence the name"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "her",
+    "word": "her",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/hɜː/",
+      "us": "/hɚ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "her",
+        "pos": "pron.",
+        "meaning": "她的",
+        "contexts": [
+          {
+            "cloze": "Anna is the sole owner of this bicycle; it is ____ bicycle.",
+            "translation": "安娜是这辆自行车唯一的主人；这是她的自行车。",
+            "level": 1
+          },
+          {
+            "cloze": "The passport belongs to Julia; ____ photograph appears beside the personal details.",
+            "translation": "这本护照属于朱莉娅；她的照片就在个人资料旁边。",
+            "level": 2
+          },
+          {
+            "cloze": "Mia wrote this diary herself; every page contains ____ private memories.",
+            "translation": "米娅亲手写了这本日记；每一页都记录着她的私人回忆。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "theirs",
+          "yours",
+          "them"
+        ],
+        "collocations": [
+          "her bicycle",
+          "her photograph",
+          "her memories"
+        ]
+      }
+    ]
+  }
+]

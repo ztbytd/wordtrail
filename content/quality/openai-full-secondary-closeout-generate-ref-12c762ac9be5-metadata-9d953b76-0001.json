@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "stage": "secondary-closeout-generate-ref-12c762ac9be5-metadata-9d953b76",
+  "chunk": "0001",
+  "manifestHash": "c1c902116b9d720c89cf0c552fdab7368883a3ef2cd702e6498f7d22ac7eb78a",
+  "stateHash": "216b3c03a124ee49d2080652a0e4495cdc20f854fa99c46b66807d99917494a5",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "incidentally",
+      "entryHash": "ff9db5102fda576bbf1fb91defa84305748dfb03ce11db9ed15b35d2308eb724",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:02504",
+          "parentHeadword": "incident",
+          "relatedIndex": 1,
+          "page": 75,
+          "pdfPage": 80,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02504:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02504:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:02504:related:01",
+          "sourceHeadword": "incidentally",
+          "raw": "incidentally",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "incidentally"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:02504",
+          "parentHeadword": "incident",
+          "relatedIndex": 1,
+          "page": 75,
+          "pdfPage": 80,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02504:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02504:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:02504:related:01",
+          "sourceHeadword": "incidentally",
+          "raw": "incidentally",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "incidentally"
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

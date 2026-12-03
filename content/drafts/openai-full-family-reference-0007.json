@@ -1,0 +1,227 @@
+[
+  {
+    "id": "firstly",
+    "word": "firstly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈfɜːst.li/",
+      "us": "/ˈfɝːst.li/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "firstly",
+        "pos": "adv.",
+        "meaning": "第一",
+        "contexts": [
+          {
+            "cloze": "To number her arguments, she writes '____' before point one and 'secondly' before point two.",
+            "translation": "为了给论点编号，她在第一个论点前写上“第一”，在第二个论点前写上“第二”。",
+            "level": 1
+          },
+          {
+            "cloze": "The adverb '____' introduces the first item in a list, matching 'secondly' for the next.",
+            "translation": "副词“第一”引出列表中的第一项，与引出下一项的“第二”相对应。",
+            "level": 2
+          },
+          {
+            "cloze": "The speaker signals her first point with '____', then introduces her second point with 'secondly'.",
+            "translation": "演讲者用“第一”标示她的第一个要点，然后用“第二”引出她的第二个要点。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hitherto",
+          "indeed",
+          "somehow"
+        ],
+        "collocations": [
+          "firstly ... secondly ...",
+          "firstly ... secondly ... finally ..."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "genetically",
+    "word": "genetically",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/dʒəˈnetɪkli/",
+      "us": "/dʒəˈnetɪkli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "genetically",
+        "pos": "adv.",
+        "meaning": "在起源上",
+        "contexts": [
+          {
+            "cloze": "These languages are ____ related: both descend from one ancestral language, despite their different scripts.",
+            "translation": "这些语言在起源上有亲缘关系：虽然文字不同，但都源自同一种祖语。",
+            "level": 1
+          },
+          {
+            "cloze": "The two manuscripts are ____ connected, both copied from one original despite their different dates.",
+            "translation": "这两份手稿在起源上有关联，虽然年代不同，却都抄自同一原本。",
+            "level": 2
+          },
+          {
+            "cloze": "The myths are ____ related, deriving from one ancient narrative despite their contrasting modern settings.",
+            "translation": "这些神话在起源上有关联，虽然如今的故事背景截然不同，却都源自同一个古老叙事。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "not",
+          "backward",
+          "sideways"
+        ],
+        "collocations": [
+          "genetically related languages",
+          "genetically connected manuscripts",
+          "genetically related myths"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "generally",
+    "word": "generally",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdʒenərəli/",
+      "us": "/ˈdʒenɚəli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "generally",
+        "pos": "adv.",
+        "meaning": "通常",
+        "contexts": [
+          {
+            "cloze": "This ____ quiet village becomes noisy only during festivals; ordinary evenings remain peaceful.",
+            "translation": "这个村庄通常很安静，只有节日期间才会喧闹；平日的夜晚都很宁静。",
+            "level": 1
+          },
+          {
+            "cloze": "Our ____ punctual bus is late only during snowstorms; normal weather brings reliable arrivals.",
+            "translation": "我们乘坐的公交车通常很准时，只有在暴风雪时才会晚点；天气正常时都能准点到站。",
+            "level": 2
+          },
+          {
+            "cloze": "These ____ dry fields flood only after exceptional storms; rainfall is otherwise scarce.",
+            "translation": "这些田地通常很干燥，只有在罕见的暴风雨后才会被淹；其他时候降雨很少。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "anymore",
+          "yet",
+          "twice"
+        ],
+        "collocations": [
+          "generally quiet",
+          "generally punctual",
+          "generally dry"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geographically",
+    "word": "geographically",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/",
+      "us": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "geographically",
+        "pos": "adv.",
+        "meaning": "从地理上",
+        "contexts": [
+          {
+            "cloze": "____ speaking, Turkey spans Europe and Asia, although it is a single country.",
+            "translation": "从地理上说，土耳其横跨欧洲和亚洲，尽管它是一个国家。",
+            "level": 1
+          },
+          {
+            "cloze": "____ speaking, these villages are neighbours, only two kilometres apart despite belonging to different countries.",
+            "translation": "从地理上说，这些村庄彼此相邻，仅相距两公里，尽管它们分属不同国家。",
+            "level": 2
+          },
+          {
+            "cloze": "____ speaking, Greenland is part of North America, although it is politically linked to Denmark.",
+            "translation": "从地理上说，格陵兰岛属于北美洲，尽管它在政治上与丹麦相联系。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "sometimes",
+          "never",
+          "undoubtedly"
+        ],
+        "collocations": [
+          "geographically speaking",
+          "geographically close",
+          "geographically isolated"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geologically",
+    "word": "geologically",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌdʒiːəˈlɒdʒɪkəli/",
+      "us": "/ˌdʒiːəˈlɑːdʒɪkəli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "geologically",
+        "pos": "adv.",
+        "meaning": "从地质上来说",
+        "contexts": [
+          {
+            "cloze": "____ speaking, these mountains are young: their rocks show recent uplift rather than prolonged erosion.",
+            "translation": "从地质上来说，这些山脉很年轻：其岩石显示出近期隆起的迹象，而非长期侵蚀的痕迹。",
+            "level": 1
+          },
+          {
+            "cloze": "____ speaking, the islands belong together: matching rock layers reveal their origin as one landmass.",
+            "translation": "从地质上来说，这些岛屿属于同一整体：相互对应的岩层表明，它们原本是同一块陆地。",
+            "level": 2
+          },
+          {
+            "cloze": "____ speaking, this boundary is active: earthquakes accompany the ongoing collision of two tectonic plates.",
+            "translation": "从地质上来说，这条边界处于活跃状态：两个构造板块持续碰撞，并伴有地震发生。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "immediately",
+          "twice",
+          "rarely"
+        ],
+        "collocations": [
+          "geologically speaking",
+          "geologically young",
+          "geologically active",
+          "geologically stable"
+        ]
+      }
+    ]
+  }
+]

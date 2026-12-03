@@ -1,0 +1,147 @@
+[
+  {
+    "id": "field",
+    "word": "field",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/fiːld/",
+      "us": "/fiːld/"
+    },
+    "forms": [
+      "fields"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "field",
+        "pos": "n.",
+        "meaning": "领域",
+        "contexts": [
+          {
+            "cloze": "Astronomy is a ____ of science concerned with stars and planets.",
+            "translation": "天文学是研究恒星和行星的一个科学领域。",
+            "level": 1
+          },
+          {
+            "cloze": "My ____ of expertise is marine biology, especially the study of coral reefs.",
+            "translation": "我的专业领域是海洋生物学，尤其是对珊瑚礁的研究。",
+            "level": 2
+          },
+          {
+            "cloze": "Linguistics is the academic ____ devoted to studying language and its structure.",
+            "translation": "语言学是专门研究语言及其结构的学术领域。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "surgery",
+          "intelligence",
+          "procedure"
+        ],
+        "collocations": [
+          "field of study",
+          "field of research",
+          "field of expertise",
+          "in the field of medicine"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fight",
+    "word": "fight",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/faɪt/",
+      "us": "/faɪt/"
+    },
+    "forms": [
+      "fights"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "fight",
+        "pos": "n.",
+        "meaning": "打架",
+        "contexts": [
+          {
+            "cloze": "A ____ involves people hitting each other, not merely disagreeing in words.",
+            "translation": "打架涉及人们互相殴打，而不只是言语上的意见不合。",
+            "level": 1
+          },
+          {
+            "cloze": "The teacher broke up the ____ between two students who were kicking each other.",
+            "translation": "老师制止了两名互相踢打的学生之间的打架。",
+            "level": 2
+          },
+          {
+            "cloze": "She tried to pick a ____ with him by shoving him and raising her fists.",
+            "translation": "她推搡他并举起拳头，想挑衅他打架。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "incident",
+          "adventure",
+          "error"
+        ],
+        "collocations": [
+          "get into a fight",
+          "break up a fight",
+          "pick a fight"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "figure",
+    "word": "figure",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈfɪɡə/",
+      "us": "/ˈfɪɡjɚ/"
+    },
+    "forms": [
+      "figures"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "figure",
+        "pos": "n.",
+        "meaning": "数字",
+        "contexts": [
+          {
+            "cloze": "The last ____ in 582 is two, occupying the units place.",
+            "translation": "五百八十二的最后一个数字是二，位于个位。",
+            "level": 1
+          },
+          {
+            "cloze": "The attendance ____ counts 240 people, not an amount of money.",
+            "translation": "出席人数这个数字统计的是二百四十人，而不是一笔金额。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ 0.75 equals three quarters and lies between zero and one.",
+            "translation": "数字零点七五等于四分之三，介于零和一之间。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "format",
+          "stock",
+          "grant"
+        ],
+        "collocations": [
+          "an attendance figure",
+          "a sales figure",
+          "an official figure"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "everybody",
+    "word": "everybody",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈevribɒdi/",
+      "us": "/ˈevribɑːdi/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "everybody",
+        "pos": "pron.",
+        "meaning": "每个人",
+        "contexts": [
+          {
+            "cloze": "____ is required to register individually; this rule applies to all participants without exception.",
+            "translation": "每个人都必须单独登记；这项规定适用于所有参与者，无一例外。",
+            "level": 1
+          },
+          {
+            "cloze": "____ has an assigned seat; every guest's name appears on the seating chart.",
+            "translation": "每个人都有指定的座位；每位客人的名字都列在座位表上。",
+            "level": 2
+          },
+          {
+            "cloze": "____ is invited to the village feast; no villager is excluded, young or old.",
+            "translation": "每个人都受邀参加村里的宴席；无论老少，没有一个村民被排除在外。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "we",
+          "us",
+          "me"
+        ],
+        "collocations": [
+          "everybody else",
+          "everybody involved"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may",
+    "word": "may",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/meɪ/",
+      "us": "/meɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "may",
+        "pos": "aux.",
+        "meaning": "可能",
+        "contexts": [
+          {
+            "cloze": "Although extremely unlikely, the volcano ____ have erupted yesterday; scientists cannot yet exclude that possibility.",
+            "translation": "虽然可能性极低，但这座火山昨天可能喷发过；科学家目前还无法排除这种可能。",
+            "level": 1
+          },
+          {
+            "cloze": "The faint signal ____ have come from space last night, although that remains unlikely and unconfirmed.",
+            "translation": "昨晚那个微弱的信号可能来自太空，不过这种可能性不大，而且尚未得到证实。",
+            "level": 2
+          },
+          {
+            "cloze": "A brief frost ____ have occurred here last night, although meteorologists consider that unlikely and unproven.",
+            "translation": "昨晚这里可能短暂出现过霜冻，不过气象学家认为这种可能性不大，也尚无证据证实。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "can",
+          "should",
+          "shall"
+        ],
+        "collocations": [
+          "may have happened",
+          "may be true",
+          "may occur"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "until",
+    "word": "until",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ənˈtɪl/",
+      "us": "/ənˈtɪl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "until",
+        "pos": "prep.",
+        "meaning": "直到",
+        "contexts": [
+          {
+            "cloze": "The doors will not open ____ noon; visitors can first enter at exactly twelve.",
+            "translation": "大门直到中午才会打开；访客最早可在中午十二点整进入。",
+            "level": 1
+          },
+          {
+            "cloze": "No payments are due ____ Monday; the first payment falls due that morning.",
+            "translation": "直到星期一才有款项到期；第一笔款项于当天上午到期。",
+            "level": 2
+          },
+          {
+            "cloze": "The alarm must stay silent ____ midnight; it must first sound at exactly twelve.",
+            "translation": "警报器必须保持静默直到午夜；它必须在午夜十二点整首次鸣响。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "through",
+          "upon",
+          "on"
+        ],
+        "collocations": [
+          "until noon",
+          "until Monday",
+          "until midnight"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p_m_36e11c18",
+    "word": "p.m.",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌpiː ˈem/",
+      "us": "/ˌpiː ˈem/"
+    },
+    "kind": "abbreviation",
+    "senses": [
+      {
+        "id": "p_m_36e11c18",
+        "pos": "abbr.",
+        "meaning": "下午",
+        "contexts": [
+          {
+            "cloze": "The meeting starts at 3 ____ today, three hours after noon.",
+            "translation": "会议今天下午三点开始，也就是正午过后三小时。",
+            "level": 1
+          },
+          {
+            "cloze": "Our train leaves at 8 ____ tonight, four hours before midnight.",
+            "translation": "我们的火车今晚八点发车，也就是午夜前四小时。",
+            "level": 2
+          },
+          {
+            "cloze": "Lunch begins at 12:30 ____, thirty minutes after noon rather than midnight.",
+            "translation": "午餐十二点半开始，是正午过后三十分钟，而不是午夜过后。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "bc",
+          "mrs",
+          "ms"
+        ],
+        "collocations": [
+          "at 3 p.m.",
+          "by 5 p.m.",
+          "from 2 p.m. to 4 p.m."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "as",
+    "word": "as",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/æz/, /əz/",
+      "us": "/æz/, /əz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "as",
+        "pos": "adv.",
+        "meaning": "同样地",
+        "contexts": [
+          {
+            "cloze": "Both ropes measure exactly two meters; this one is every bit ____ long.",
+            "translation": "两根绳子都正好长两米；这根和另一根完全一样长。",
+            "level": 1
+          },
+          {
+            "cloze": "Both boxes weigh exactly five kilograms; this one is every bit ____ heavy.",
+            "translation": "两个箱子都正好重五千克；这个和另一个完全一样重。",
+            "level": 2
+          },
+          {
+            "cloze": "Mia and Zoe both measure 160 centimeters; Mia is every bit ____ tall.",
+            "translation": "米娅和佐伊的身高都是一百六十厘米；米娅和佐伊完全一样高。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "never",
+          "hardly",
+          "always"
+        ],
+        "collocations": [
+          "every bit as long",
+          "every bit as heavy",
+          "every bit as tall"
+        ]
+      }
+    ]
+  }
+]

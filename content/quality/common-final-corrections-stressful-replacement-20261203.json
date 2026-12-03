@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "kind": "agent-stressful-replacement-language-proof",
+  "frozen": true,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "languageQaApproved": false,
+  "paidApiCalls": 0,
+  "entryId": "stressful",
+  "oldEntryHash": "ce2f1df4d2b6750041f24b7dd73c105bb85c99ca007ec5fcffd1da6040c2cd00",
+  "newEntryHash": "06db53a9315a14ad02b4d1b206f0ba1ca9588c1763e6067143dae34a85fa22d2",
+  "source32": {
+    "file": ".local/vocabulary-openai/common-additional-thirtytwo-targets-20261203.json",
+    "sha256": "c0183ee71870df307c290fb1f56ceece00cecd83d30985a4e37ec37da63afc0d",
+    "targetHash": "44fee23ab13d3c6abfe84554be537409b226fd2ccd6e94e3677b3ca05e8c1dca"
+  },
+  "oldFrozenSample": {
+    "file": "content/quality/common-final-corrections-blind-sample-20261203.json",
+    "sha256": "bfc5f6db168f96a63e06784d8cd087787f6567da7fce817dd964c1f07f2bdf6d",
+    "unchanged": true,
+    "oldReviewNotTransferredToNewHash": true
+  },
+  "sourceEvidence": [
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-stressful-final-repair/0001/state.json",
+      "sha256": "440af7dbf6a96b18de48d3305a9e36346c840a1c6cb6f2e6a7019a17553c6f7b"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-stressful-final-repair/manifest.json",
+      "sha256": "682f1bdc2c03197c9713da520b1e85157d01af68b31ef1502d333ca58ce04e04"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-stressful-final-repair/summary.json",
+      "sha256": "37ab0bbb847b97ce1eab7fe593f69892f19d57ce6e844850d55d202830e12231"
+    },
+    {
+      "file": ".local/vocabulary-openai/common-extra-stressful-final-repair-20261203.json",
+      "sha256": "adeb3ca560d0d5dc38a41ad1f636b3b12875e52c10ade5099b0df5fd67d75848"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/published-bank.json",
+      "sha256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c"
+    },
+    {
+      "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-stressful-retry/0001/state.json",
+      "sha256": "fd77f1dac75b1c0e6a06145840871a01322a811307da64803788e0d675d9a544"
+    }
+  ],
+  "recordId": "1",
+  "recordOriginalHashes": [
+    {
+      "entryId": "stressful",
+      "entryHash": "ce2f1df4d2b6750041f24b7dd73c105bb85c99ca007ec5fcffd1da6040c2cd00"
+    }
+  ],
+  "guardChecks": {
+    "idWordVersionKindCaseVariantsPreserved": true,
+    "posAndExactMeaningMatchSource32": true,
+    "IPAUnchangedAndMatchesReviewedSource32": true,
+    "formsUnchangedAndMatchReviewedSource32": true,
+    "inputSourceRefsAndAllTargetFieldsMatchSource32": true,
+    "curiousAbsent": true,
+    "threeOriginalContextsPreserved": true,
+    "normalizedAndAcceptedHashesMatch": true
+  },
+  "counts": {
+    "words": 1,
+    "contexts": 3,
+    "exactSubstitutions": 12,
+    "confirmedOrdinarySecondAnswers": 0,
+    "obviousGrammarMeaningMetadataTranslationErrors": 0
+  },
+  "contexts": [
+    {
+      "context": 1,
+      "cloze": "What made the interview ____ was its relentless pressure and constant threat of failure.",
+      "translation": "这场面试之所以令人紧张，是因为持续不断的压力和随时可能失败的威胁。",
+      "substitutions": [
+        {
+          "id": "stressful",
+          "word": "stressful",
+          "filled": "What made the interview stressful was its relentless pressure and constant threat of failure.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Relentless pressure and failure threats make the interview stressful."
+        },
+        {
+          "id": "temporary",
+          "word": "temporary",
+          "filled": "What made the interview temporary was its relentless pressure and constant threat of failure.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Pressure and a failure threat do not themselves specify a limited duration for an interview. An early-ending story would have to be added."
+        },
+        {
+          "id": "remote",
+          "word": "remote",
+          "filled": "What made the interview remote was its relentless pressure and constant threat of failure.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "No physical distance or online-interview fact is stated; relentless pressure does not make an interview remote."
+        },
+        {
+          "id": "economic",
+          "word": "economic",
+          "filled": "What made the interview economic was its relentless pressure and constant threat of failure.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Pressure/failure here is not expressly financial or about the economy, and it does not make the interview cost-efficient."
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "translationAssessment": "Accurately translates the intended stressful reading; Chinese was not used to reject another English choice."
+    },
+    {
+      "context": 2,
+      "cloze": "The commute is ____ because constant near misses demand vigilance and leave no chance to relax.",
+      "translation": "这段通勤路程令人紧张，因为接连险些发生的事故让人必须保持警惕，丝毫不能放松。",
+      "substitutions": [
+        {
+          "id": "stressful",
+          "word": "stressful",
+          "filled": "The commute is stressful because constant near misses demand vigilance and leave no chance to relax.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Near misses requiring constant vigilance and preventing relaxation make the commute stressful."
+        },
+        {
+          "id": "temporary",
+          "word": "temporary",
+          "filled": "The commute is temporary because constant near misses demand vigilance and leave no chance to relax.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Repeated near misses explain vigilance, not that the commute is only a temporary arrangement."
+        },
+        {
+          "id": "remote",
+          "word": "remote",
+          "filled": "The commute is remote because constant near misses demand vigilance and leave no chance to relax.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Vigilance and near misses do not make the route distant or the work online."
+        },
+        {
+          "id": "economic",
+          "word": "economic",
+          "filled": "The commute is economic because constant near misses demand vigilance and leave no chance to relax.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Near misses and inability to relax provide no financial/cost-efficiency or economy-related explanation of the commute."
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "translationAssessment": "Accurately translates the intended stressful reading; Chinese was not used to reject another English choice."
+    },
+    {
+      "context": 3,
+      "cloze": "Deadlines make this job ____ by creating intense pressure and keeping workers constantly worried.",
+      "translation": "截止期限带来巨大压力，让员工一直忧心忡忡，使这份工作令人紧张。",
+      "substitutions": [
+        {
+          "id": "stressful",
+          "word": "stressful",
+          "filled": "Deadlines make this job stressful by creating intense pressure and keeping workers constantly worried.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Intense pressure and workers being constantly worried make the job stressful."
+        },
+        {
+          "id": "temporary",
+          "word": "temporary",
+          "filled": "Deadlines make this job temporary by creating intense pressure and keeping workers constantly worried.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Creating pressure and worry does not itself set the duration of a job; an unstated contract or quitting outcome would be required."
+        },
+        {
+          "id": "remote",
+          "word": "remote",
+          "filled": "Deadlines make this job remote by creating intense pressure and keeping workers constantly worried.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Deadline pressure does not make the work geographically distant or online."
+        },
+        {
+          "id": "economic",
+          "word": "economic",
+          "filled": "Deadlines make this job economic by creating intense pressure and keeping workers constantly worried.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Pressure and worry do not alone establish economic subject matter, profitability or cost-efficiency; the required financial/productivity facts are absent."
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "translationAssessment": "Accurately translates the intended stressful reading; Chinese was not used to reject another English choice."
+    }
+  ],
+  "verdict": "No ordinary second answer found in these 12 new literal substitutions. The old actionable curious reading is removed by the changed distractor pool.",
+  "limits": [
+    "This is a new independent agent check of this exact replacement hash, not a blanket quality or publication guarantee.",
+    "All approval flags remain false. Historical paid QA and source claims do not constitute human review.",
+    "No new sample words or contexts were added beyond this explicitly requested replacement check."
+  ]
+}

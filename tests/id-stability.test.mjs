@@ -35,7 +35,7 @@ test('review queues skip retired senses',()=>{
  const c=clone();c.words.attend.retired=true;
  const q=makeQueue(c,{kind:'review',bookId:'cet4',wordIds:['attend','course'],seed:'s'});
  assert.ok(q.length>0);assert.ok(q.every(x=>x.wordId==='course'));
- assert.throws(()=>makeQueue(c,{kind:'review',bookId:'cet4',wordIds:['missing'],seed:'s'}),/未知复习词条/);
+ assert.throws(()=>makeQueue(c,{kind:'review',bookId:'cet4',wordIds:['__missing_test_word__'],seed:'s'}),/未知复习词条/);
 });
 
 test('an alias resolves an old ID to the new sense in questions, events and derived state',()=>{
@@ -65,8 +65,8 @@ test('alias data is checked',()=>{
  assert.deepEqual(validateAliases({},words),[]);
  assert.deepEqual(validateAliases({coursework:'course'},words),[]);
  assert.match(validateAliases([],words).join('\n'),/必须是对象/);
- assert.match(validateAliases({old:'missing'},words).join('\n'),/指向不存在的词条/);
- assert.match(validateAliases({old:'attend'},words).join('\n'),/指向已退役词条/);
+ assert.match(validateAliases({legacy_fixture_alias:'__missing_test_word__'},words).join('\n'),/指向不存在的词条/);
+ assert.match(validateAliases({legacy_fixture_alias:'attend'},words).join('\n'),/指向已退役词条/);
  assert.match(validateAliases({'a|b':'course'},words).join('\n'),/别名ID无效/);
 });
 

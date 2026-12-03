@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "agriculture",
+    "word": "agriculture",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈæɡrɪˌkʌltʃər/",
+      "uk": "/ˈæɡrɪkʌltʃə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "agriculture",
+        "pos": "n.",
+        "meaning": "农业",
+        "contexts": [
+          {
+            "cloze": "Growing crops and raising livestock are the two main branches of ____.",
+            "translation": "种植农作物和饲养牲畜是农业的两大分支。",
+            "level": 1
+          },
+          {
+            "cloze": "Unlike manufacturing, ____ produces crops and livestock rather than factory goods.",
+            "translation": "与制造业不同，农业生产的是农作物和牲畜，而不是工厂制品。",
+            "level": 2
+          },
+          {
+            "cloze": "Farmers use irrigation in ____ to supply water to growing crops.",
+            "translation": "农民在农业中利用灌溉为生长中的作物供水。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "debt",
+          "cash",
+          "context"
+        ],
+        "collocations": [
+          "sustainable agriculture",
+          "modern agriculture",
+          "organic agriculture"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alcohol",
+    "word": "alcohol",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈælkəhɔːl/",
+      "uk": "/ˈælkəhɒl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "alcohol",
+        "pos": "n.",
+        "meaning": "酒精",
+        "contexts": [
+          {
+            "cloze": "The nurse used ____ to disinfect the skin before the injection.",
+            "translation": "护士在注射前用酒精给皮肤消毒。",
+            "level": 1
+          },
+          {
+            "cloze": "The laboratory burner uses ____ as fuel instead of gas.",
+            "translation": "实验室的燃烧器使用酒精而不是燃气作为燃料。",
+            "level": 2
+          },
+          {
+            "cloze": "Yeast produces ____ when it breaks down sugar during fermentation.",
+            "translation": "酵母在发酵过程中分解糖时会产生酒精。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "motor",
+          "cash",
+          "discount"
+        ],
+        "collocations": [
+          "pure alcohol",
+          "rubbing alcohol",
+          "alcohol content"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alley",
+    "word": "alley",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈæli/",
+      "uk": "/ˈæli/"
+    },
+    "forms": [
+      "alleys"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "alley",
+        "pos": "n.",
+        "meaning": "小路",
+        "contexts": [
+          {
+            "cloze": "They walked down the cobbled ____ between two rows of old houses.",
+            "translation": "他们沿着两排老房子之间铺着鹅卵石的小路走去。",
+            "level": 1
+          },
+          {
+            "cloze": "The delivery driver entered the narrow ____ behind the restaurant to unload boxes.",
+            "translation": "送货司机进入餐馆后面狭窄的小路卸箱子。",
+            "level": 2
+          },
+          {
+            "cloze": "A locked gate blocked the ____, so we returned to the main street.",
+            "translation": "一扇锁着的门挡住了小路，所以我们回到了大街上。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "motor",
+          "context",
+          "connection"
+        ],
+        "collocations": [
+          "a narrow alley",
+          "a cobbled alley",
+          "a dark alley"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ambulance",
+    "word": "ambulance",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈæmbjələns/",
+      "uk": "/ˈæmbjələns/"
+    },
+    "forms": [
+      "ambulances"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ambulance",
+        "pos": "n.",
+        "meaning": "救护车",
+        "contexts": [
+          {
+            "cloze": "The ____ carried the injured cyclist to hospital with its siren sounding.",
+            "translation": "救护车鸣着警笛，把受伤的骑车人送往医院。",
+            "level": 1
+          },
+          {
+            "cloze": "Drivers pulled aside to let the ____ pass with its emergency lights flashing.",
+            "translation": "司机们靠边让行，让闪着应急灯的救护车通过。",
+            "level": 2
+          },
+          {
+            "cloze": "Inside the ____, a paramedic checked the patient's breathing during the journey.",
+            "translation": "途中，一名急救人员在救护车内检查了病人的呼吸。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "reporter",
+          "motor",
+          "connection"
+        ],
+        "collocations": [
+          "call an ambulance",
+          "an ambulance crew",
+          "an ambulance siren"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amount",
+    "word": "amount",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈmaʊnt/",
+      "uk": "/əˈmaʊnt/"
+    },
+    "forms": [
+      "amounts"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "amount",
+        "pos": "n.",
+        "meaning": "总数",
+        "contexts": [
+          {
+            "cloze": "Add the ticket price and booking fee to find the total ____.",
+            "translation": "把票价和预订费相加，就能算出总金额。",
+            "level": 1
+          },
+          {
+            "cloze": "The total ____ collected from ten donors was exactly three hundred dollars.",
+            "translation": "从十位捐赠者那里筹集到的总金额正好是三百美元。",
+            "level": 2
+          },
+          {
+            "cloze": "The bank statement shows the total ____ deposited, not just the latest payment.",
+            "translation": "银行对账单显示的是存入的总金额，而不只是最近一笔款项。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "discount",
+          "desire",
+          "context"
+        ],
+        "collocations": [
+          "the total amount",
+          "the full amount",
+          "the final amount"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "antique",
+    "word": "antique",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ænˈtiːk/",
+      "uk": "/ænˈtiːk/"
+    },
+    "forms": [
+      "antiques"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "antique",
+        "pos": "n.",
+        "meaning": "古董",
+        "contexts": [
+          {
+            "cloze": "This ____ is a valuable wooden chest made more than two hundred years ago.",
+            "translation": "这件古董是一个两百多年前制作的珍贵木箱。",
+            "level": 1
+          },
+          {
+            "cloze": "The dealer dated this ____ to 1750 by examining the chair's carved legs.",
+            "translation": "古董商通过检查这把椅子的雕花椅腿，判定这件古董制作于一七五〇年。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ in the glass case is a valuable vase made three centuries ago.",
+            "translation": "玻璃柜里的这件古董是一个三个世纪前制作的珍贵花瓶。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "aircraft",
+          "literature",
+          "expression"
+        ],
+        "collocations": [
+          "a valuable antique",
+          "buy an antique",
+          "a genuine antique"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "appliance",
+    "word": "appliance",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈplaɪəns/",
+      "uk": "/əˈplaɪəns/"
+    },
+    "forms": [
+      "appliances"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "appliance",
+        "pos": "n.",
+        "meaning": "器械",
+        "contexts": [
+          {
+            "cloze": "This kitchen ____ uses electricity to toast two slices of bread at once.",
+            "translation": "这台厨房器械用电，一次能烤两片面包。",
+            "level": 1
+          },
+          {
+            "cloze": "Unplug the ____ before cleaning crumbs from its bread slots.",
+            "translation": "清理这台器械的面包插槽里的碎屑前，先拔掉电源插头。",
+            "level": 2
+          },
+          {
+            "cloze": "Our dishwasher is the only ____ connected to both water and electricity under this counter.",
+            "translation": "我们的洗碗机是这个台面下唯一既接水又接电的器械。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "aircraft",
+          "lane",
+          "error"
+        ],
+        "collocations": [
+          "a kitchen appliance",
+          "an electrical appliance",
+          "a household appliance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "architect",
+    "word": "architect",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈɑːrkɪtekt/",
+      "uk": "/ˈɑːkɪtekt/"
+    },
+    "forms": [
+      "architects"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "architect",
+        "pos": "n.",
+        "meaning": "建筑师",
+        "contexts": [
+          {
+            "cloze": "The ____ drew detailed floor plans for our new house before construction began.",
+            "translation": "建筑师在施工开始前为我们的新房绘制了详细的平面图。",
+            "level": 1
+          },
+          {
+            "cloze": "We hired an ____ to design a library with plenty of natural light.",
+            "translation": "我们聘请了一位建筑师，设计一座自然采光充足的图书馆。",
+            "level": 2
+          },
+          {
+            "cloze": "Ask the ____ whether moving this staircase would affect the building's design.",
+            "translation": "问问建筑师，移动这座楼梯是否会影响这栋建筑的设计。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "reputation",
+          "literature",
+          "expression"
+        ],
+        "collocations": [
+          "hire an architect",
+          "a qualified architect",
+          "a landscape architect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "area",
+    "word": "area",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈeriə/",
+      "uk": "/ˈeəriə/"
+    },
+    "forms": [
+      "areas"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "area",
+        "pos": "n.",
+        "meaning": "区域",
+        "contexts": [
+          {
+            "cloze": "This grassy ____ beside the lake is reserved for picnics.",
+            "translation": "湖边这片长满草的区域专供野餐使用。",
+            "level": 1
+          },
+          {
+            "cloze": "The flooded ____ covers three streets near the river.",
+            "translation": "被淹的区域涵盖了河边的三条街道。",
+            "level": 2
+          },
+          {
+            "cloze": "Police marked off the ____ where the old bridge had collapsed.",
+            "translation": "警方划出了旧桥坍塌的区域。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "nation",
+          "core",
+          "satellite"
+        ],
+        "collocations": [
+          "a residential area",
+          "the surrounding area",
+          "a picnic area"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arm",
+    "word": "arm",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɑːrm/",
+      "uk": "/ɑːm/"
+    },
+    "forms": [
+      "arms"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "arm",
+        "pos": "n.",
+        "meaning": "手臂",
+        "contexts": [
+          {
+            "cloze": "Her left ____ was broken between the elbow and shoulder.",
+            "translation": "她的左臂在肘部和肩部之间骨折了。",
+            "level": 1
+          },
+          {
+            "cloze": "He wore a watch on his ____ just above the wrist.",
+            "translation": "他把手表戴在手臂上紧挨手腕的位置。",
+            "level": 2
+          },
+          {
+            "cloze": "She bent her ____ at the elbow to lift the cup.",
+            "translation": "她屈肘弯起手臂，端起杯子。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "core",
+          "client",
+          "satellite"
+        ],
+        "collocations": [
+          "a broken arm",
+          "raise your arm",
+          "hold someone's arm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "art",
+    "word": "art",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɑːrt/",
+      "uk": "/ɑːt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "art",
+        "pos": "n.",
+        "meaning": "艺术",
+        "contexts": [
+          {
+            "cloze": "The gallery displays modern ____, including paintings and sculptures.",
+            "translation": "这家画廊展示现代艺术，包括绘画和雕塑。",
+            "level": 1
+          },
+          {
+            "cloze": "Students study ____ by drawing portraits and making clay sculptures.",
+            "translation": "学生通过画肖像和制作泥塑来学习艺术。",
+            "level": 2
+          },
+          {
+            "cloze": "Her love of ____ began with visits to painting exhibitions.",
+            "translation": "她对艺术的热爱始于参观画展。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "format",
+          "fee",
+          "salary"
+        ],
+        "collocations": [
+          "modern art",
+          "an art gallery",
+          "a work of art"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "article",
+    "word": "article",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈɑːrtɪkəl/",
+      "uk": "/ˈɑːtɪkəl/"
+    },
+    "forms": [
+      "articles"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "article",
+        "pos": "n.",
+        "meaning": "文章",
+        "contexts": [
+          {
+            "cloze": "I read an ____ about climate change in yesterday's newspaper.",
+            "translation": "我在昨天的报纸上读了一篇关于气候变化的文章。",
+            "level": 1
+          },
+          {
+            "cloze": "The journalist wrote an ____ explaining how local elections work.",
+            "translation": "这名记者写了一篇文章，解释地方选举如何运作。",
+            "level": 2
+          },
+          {
+            "cloze": "This newspaper ____ includes interviews with three witnesses to the accident.",
+            "translation": "报纸上的这篇文章包含对三名事故目击者的采访。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "format",
+          "core",
+          "client"
+        ],
+        "collocations": [
+          "a newspaper article",
+          "write an article",
+          "an article about health"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ash",
+    "word": "ash",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/æʃ/",
+      "uk": "/æʃ/"
+    },
+    "forms": [
+      "ashes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ash",
+        "pos": "n.",
+        "meaning": "灰",
+        "contexts": [
+          {
+            "cloze": "After the wood burned completely, only gray ____ remained.",
+            "translation": "木头完全烧尽后，只剩下灰色的灰。",
+            "level": 1
+          },
+          {
+            "cloze": "She swept the cold ____ from the bottom of the fireplace.",
+            "translation": "她把壁炉底部已经冷却的灰扫了出来。",
+            "level": 2
+          },
+          {
+            "cloze": "The burned paper turned into fine ____ that blew away.",
+            "translation": "烧过的纸变成了细灰，被风吹走了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "core",
+          "satellite",
+          "disaster"
+        ],
+        "collocations": [
+          "wood ash",
+          "volcanic ash",
+          "a layer of ash"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "badge",
+    "word": "badge",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bædʒ/",
+      "uk": "/bædʒ/"
+    },
+    "forms": [
+      "badges"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "badge",
+        "pos": "n.",
+        "meaning": "徽章",
+        "contexts": [
+          {
+            "cloze": "The officer pinned a metal ____ onto the uniform.",
+            "translation": "警员把一枚金属徽章别在制服上。",
+            "level": 1
+          },
+          {
+            "cloze": "Each scout wears a ____ showing the troop's symbol.",
+            "translation": "每位童子军成员都佩戴一枚印有小队标志的徽章。",
+            "level": 2
+          },
+          {
+            "cloze": "The club's eagle-shaped ____ fastens to your jacket with a pin.",
+            "translation": "俱乐部的鹰形徽章用别针固定在你的夹克上。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "bone",
+          "executive",
+          "contest"
+        ],
+        "collocations": [
+          "wear a badge",
+          "a metal badge",
+          "a police badge"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bail",
+    "word": "bail",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/beɪl/",
+      "uk": "/beɪl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "bail",
+        "pos": "n.",
+        "meaning": "保释",
+        "contexts": [
+          {
+            "cloze": "The judge granted ____, allowing the defendant home until the trial.",
+            "translation": "法官准予保释，允许被告回家等候审判。",
+            "level": 1
+          },
+          {
+            "cloze": "While out on ____, the defendant must report weekly to police.",
+            "translation": "在保释期间，被告必须每周向警方报到。",
+            "level": 2
+          },
+          {
+            "cloze": "The court refused ____, so the accused remained in custody awaiting trial.",
+            "translation": "法院拒绝准予保释，因此被告继续被羁押，等候审判。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "advance",
+          "fault",
+          "executive"
+        ],
+        "collocations": [
+          "grant bail",
+          "refuse bail",
+          "out on bail"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balcony",
+    "word": "balcony",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈbælkəni/",
+      "uk": "/ˈbælkəni/"
+    },
+    "forms": [
+      "balconies"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "balcony",
+        "pos": "n.",
+        "meaning": "阳台",
+        "contexts": [
+          {
+            "cloze": "The apartment's open-air ____ projects from the wall above the street.",
+            "translation": "这套公寓的露天阳台从墙面伸出，位于街道上方。",
+            "level": 1
+          },
+          {
+            "cloze": "From our bedroom, glass doors open onto a ____ with outdoor chairs.",
+            "translation": "从我们的卧室推开玻璃门，就能走到摆着户外椅子的阳台上。",
+            "level": 2
+          },
+          {
+            "cloze": "We leaned against the ____ railing and watched traffic three floors below.",
+            "translation": "我们倚着阳台栏杆，观看三层楼下的车流。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "bone",
+          "chamber",
+          "fault"
+        ],
+        "collocations": [
+          "a balcony railing",
+          "stand on the balcony",
+          "a private balcony"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ball",
+    "word": "ball",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bɔl/",
+      "uk": "/bɔːl/"
+    },
+    "forms": [
+      "balls"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ball",
+        "pos": "n.",
+        "meaning": "球",
+        "contexts": [
+          {
+            "cloze": "Players kick the round ____ into the goal to score.",
+            "translation": "球员把圆球踢进球门得分。",
+            "level": 1
+          },
+          {
+            "cloze": "Use a pump to inflate the ____ before the basketball game.",
+            "translation": "篮球比赛前，用打气筒给球充气。",
+            "level": 2
+          },
+          {
+            "cloze": "The tennis player hit the ____ over the net with a racket.",
+            "translation": "网球运动员用球拍把球击过球网。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "bone",
+          "chamber",
+          "contest"
+        ],
+        "collocations": [
+          "kick a ball",
+          "throw a ball",
+          "catch a ball"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balloon",
+    "word": "balloon",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bəˈluːn/",
+      "uk": "/bəˈluːn/"
+    },
+    "forms": [
+      "balloons"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "balloon",
+        "pos": "n.",
+        "meaning": "气球",
+        "contexts": [
+          {
+            "cloze": "She blew air into the ____ and tied its neck tightly.",
+            "translation": "她往气球里吹气，然后把气球口扎紧。",
+            "level": 1
+          },
+          {
+            "cloze": "The helium inside the ____ made it float above the party table.",
+            "translation": "气球里的氦气使它飘在派对餐桌上方。",
+            "level": 2
+          },
+          {
+            "cloze": "The sharp pin pierced the rubber ____, which burst with a loud bang.",
+            "translation": "尖针刺破了橡胶气球，气球砰的一声炸开了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "guarantee",
+          "index",
+          "payment"
+        ],
+        "collocations": [
+          "blow up a balloon",
+          "a helium balloon",
+          "pop a balloon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ban",
+    "word": "ban",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bæn/",
+      "uk": "/bæn/"
+    },
+    "forms": [
+      "bans"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ban",
+        "pos": "n.",
+        "meaning": "禁令",
+        "contexts": [
+          {
+            "cloze": "Under the smoking ____, nobody may legally smoke inside this restaurant.",
+            "translation": "根据这项吸烟禁令，任何人都不得在这家餐馆内吸烟。",
+            "level": 1
+          },
+          {
+            "cloze": "The court lifted the travel ____, so she could leave the country again.",
+            "translation": "法院解除了旅行禁令，因此她又可以出国了。",
+            "level": 2
+          },
+          {
+            "cloze": "The fishing ____ makes catching fish in this lake illegal.",
+            "translation": "这项捕鱼禁令使在这个湖里捕鱼成为违法行为。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "failure",
+          "demand",
+          "crisis"
+        ],
+        "collocations": [
+          "a smoking ban",
+          "impose a ban",
+          "lift a ban"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "band",
+    "word": "band",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bænd/",
+      "uk": "/bænd/"
+    },
+    "forms": [
+      "bands"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "band",
+        "pos": "n.",
+        "meaning": "带子",
+        "contexts": [
+          {
+            "cloze": "She stretched a rubber ____ around the rolled poster to keep it closed.",
+            "translation": "她把一条橡皮筋拉开，套在卷好的海报上，防止它散开。",
+            "level": 1
+          },
+          {
+            "cloze": "The leather ____ holds the watch securely around my wrist.",
+            "translation": "这条皮带把手表牢牢固定在我的手腕上。",
+            "level": 2
+          },
+          {
+            "cloze": "An elastic ____ sewn inside the waistband keeps these trousers from slipping down.",
+            "translation": "缝在裤腰里面的一条松紧带能防止这条裤子往下滑。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "guarantee",
+          "index",
+          "demand"
+        ],
+        "collocations": [
+          "a rubber band",
+          "an elastic band",
+          "a watch band"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "banknote",
+    "word": "banknote",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈbæŋknoʊt/",
+      "uk": "/ˈbæŋknəʊt/"
+    },
+    "forms": [
+      "banknotes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "banknote",
+        "pos": "n.",
+        "meaning": "钞票",
+        "contexts": [
+          {
+            "cloze": "This ten-dollar ____ is legal tender printed on paper, not a metal coin.",
+            "translation": "这张十美元钞票是印在纸上的法定货币，不是金属硬币。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ shows its fifty-pound value beside the portrait and security thread.",
+            "translation": "这张钞票在人像和安全线旁标有五十英镑的面额。",
+            "level": 2
+          },
+          {
+            "cloze": "The cashier checked the watermark on the ____ to detect counterfeit paper money.",
+            "translation": "收银员检查了这张钞票上的水印，以辨别假钞。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "payment",
+          "guarantee",
+          "presence"
+        ],
+        "collocations": [
+          "a ten-dollar banknote",
+          "a counterfeit banknote",
+          "issue a banknote"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "banner",
+    "word": "banner",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈbænər/",
+      "uk": "/ˈbænə/"
+    },
+    "forms": [
+      "banners"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "banner",
+        "pos": "n.",
+        "meaning": "旗帜",
+        "contexts": [
+          {
+            "cloze": "The marchers carried a cloth ____ displaying their union's name above their heads.",
+            "translation": "游行者将一面印有工会名称的布制旗帜举过头顶。",
+            "level": 1
+          },
+          {
+            "cloze": "A long red ____ stretched across the street, welcoming runners to the marathon.",
+            "translation": "一面红色长旗帜横跨街道，欢迎参加马拉松的跑者。",
+            "level": 2
+          },
+          {
+            "cloze": "Wind tore the fabric ____ bearing our team emblem from its pole.",
+            "translation": "风把印有我们队徽的布制旗帜从旗杆上扯了下来。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "index",
+          "payment",
+          "investigation"
+        ],
+        "collocations": [
+          "carry a banner",
+          "a team banner",
+          "unfurl a banner"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "banquet",
+    "word": "banquet",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈbæŋkwɪt/",
+      "uk": "/ˈbæŋkwɪt/"
+    },
+    "forms": [
+      "banquets"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "banquet",
+        "pos": "n.",
+        "meaning": "宴会",
+        "contexts": [
+          {
+            "cloze": "The royal ____ included twelve courses served to visiting ambassadors.",
+            "translation": "这场皇家宴会共有十二道菜，用来款待来访的大使。",
+            "level": 1
+          },
+          {
+            "cloze": "Two hundred guests attended the wedding ____ and enjoyed a formal dinner.",
+            "translation": "两百位宾客出席了婚礼宴会，享用了一顿正式晚餐。",
+            "level": 2
+          },
+          {
+            "cloze": "The charity ____ raised money through dinner tickets and speeches between courses.",
+            "translation": "这场慈善宴会通过出售餐券和在上菜间隙发表演讲来筹款。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "studio",
+          "midnight",
+          "mood"
+        ],
+        "collocations": [
+          "hold a banquet",
+          "a wedding banquet",
+          "a formal banquet"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bargain",
+    "word": "bargain",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈbɑːrɡən/",
+      "uk": "/ˈbɑːɡən/"
+    },
+    "forms": [
+      "bargains"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "bargain",
+        "pos": "n.",
+        "meaning": "交易",
+        "contexts": [
+          {
+            "cloze": "We struck a ____: I would cook, and she would wash the dishes.",
+            "translation": "我们达成了一项交易：我做饭，她洗碗。",
+            "level": 1
+          },
+          {
+            "cloze": "Under their ____, the farmer exchanged wheat for the carpenter's repairs.",
+            "translation": "根据他们的交易，农民用小麦换取木匠的修理服务。",
+            "level": 2
+          },
+          {
+            "cloze": "Our ____ required both signatures before either party could exchange goods.",
+            "translation": "我们的交易要求双方签字后才能交换货物。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "finance",
+          "basis",
+          "lack"
+        ],
+        "collocations": [
+          "strike a bargain",
+          "make a bargain",
+          "keep a bargain"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barrel",
+    "word": "barrel",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈbærəl/",
+      "uk": "/ˈbærəl/"
+    },
+    "forms": [
+      "barrels"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "barrel",
+        "pos": "n.",
+        "meaning": "桶",
+        "contexts": [
+          {
+            "cloze": "The cooper fitted curved wooden staves together to make a ____.",
+            "translation": "制桶匠把弯曲的木板拼合起来，做成一个桶。",
+            "level": 1
+          },
+          {
+            "cloze": "Wine leaked from the oak ____ when its metal hoops loosened.",
+            "translation": "橡木桶的金属箍松动后，葡萄酒漏了出来。",
+            "level": 2
+          },
+          {
+            "cloze": "They rolled the empty ____ on its curved side toward the cellar.",
+            "translation": "他们让空桶侧躺着，沿着弧形桶身向地窖滚去。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hardware",
+          "studio",
+          "highway"
+        ],
+        "collocations": [
+          "a wooden barrel",
+          "a barrel of oil",
+          "roll a barrel"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,344 @@
+{
+  "schema": 1,
+  "kind": "agent-primary-dictionary-source-review",
+  "frozen": true,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "createdAt": "2026-12-03T12:12:51.452Z",
+  "paidApiCalls": 0,
+  "canonicalChanged": false,
+  "sourceSnapshot": {
+    "file": ".local/vocabulary-openai/metalinguistic-broad-scan-20261203.json",
+    "sha256": "88557347b787561ed34a71ed73d00a26ae076a846dad76b00899cefd5ecb7b50"
+  },
+  "scope": "Nine explicit bad-default targets only. Dictionary facts support later draft repair; this is not language QA, full-scope sense certification, or a frozen complete target hash.",
+  "evidenceMethod": {
+    "access": "Official dictionary search-result content exposed by web search. Direct Cambridge base-page opens returned Internal Error; no complete HTML body or remote byte hash is claimed.",
+    "fullHtmlSHA256": null,
+    "examplesCopied": false,
+    "editorialChineseRendering": true,
+    "grammaticalInflectionInferencesExplicit": true
+  },
+  "items": [
+    {
+      "id": "gut",
+      "pos": "n.",
+      "meaning": "肠道",
+      "forms": [
+        "guts"
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/gut?topic=the-digestive-system",
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/gut_1"
+      ],
+      "claims": [
+        "The countable anatomical noun denotes the food-carrying intestinal tube.",
+        "The noun is not a word for a story plot."
+      ],
+      "formsEvidence": "Regular plural of the countable noun; Oxford also explicitly displays guts in anatomical plural use.",
+      "notes": "Teach the intestinal sense; do not mix courage, instinct, belly, verb gut, or story/plot senses.",
+      "word": "gut",
+      "phonetic": {
+        "uk": "/ɡʌt/",
+        "us": "/ɡʌt/"
+      },
+      "decision": "approved-for-draft-repair",
+      "sourceCoverageResolved": false,
+      "completeTargetHashBound": false,
+      "originalObservations": [
+        {
+          "entryHash": "4b1a2ff5adb96986a9a7083ce377bf309f816d55cf0d8b2976827edb6769ddf5",
+          "file": ".local/vocabulary-openai/draft-revision-final-20261203-r3/selected-proposals.json",
+          "field": "meaning",
+          "pos": "n."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "insight",
+      "pos": "n.",
+      "meaning": "洞察力",
+      "forms": [
+        "insights"
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/insight?a=american-english",
+        "https://dictionary.cambridge.org/pronunciation/english/insight"
+      ],
+      "claims": [
+        "A countable or uncountable noun for deep understanding or the ability to understand."
+      ],
+      "formsEvidence": "Regular countable plural, also visible as insights in the dictionary entry; the ability reading is uncountable.",
+      "notes": "Use deep understanding, not mere looking/checking. Do not force the uncountable ability reading into a plural noun slot.",
+      "word": "insight",
+      "phonetic": {
+        "uk": "/ˈɪn.saɪt/",
+        "us": "/ˈɪn.saɪt/"
+      },
+      "decision": "approved-for-draft-repair",
+      "sourceCoverageResolved": false,
+      "completeTargetHashBound": false,
+      "originalObservations": [
+        {
+          "entryHash": "2e78ba8855b31455bc2de41ce5cd31bd7377ae931b674fec6b5f1b6994e16e0d",
+          "file": "content\\drafts\\openai-full-primary-0037.json",
+          "field": "meaning",
+          "pos": "n."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "oversight",
+      "pos": "n.",
+      "meaning": "疏忽",
+      "forms": [
+        "oversights"
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/oversight",
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/oversight"
+      ],
+      "claims": [
+        "The everyday countable/uncountable mistake sense results from not noticing or remembering something.",
+        "Management/supervision is a separate ordinary sense, not the selected target here."
+      ],
+      "formsEvidence": "Regular plural of the countable mistake sense; Cambridge entry explicitly shows oversights.",
+      "notes": "Select 疏忽 consistently, not 监督 or an errata-list meaning. Use missed detail/forgotten action cues.",
+      "word": "oversight",
+      "phonetic": {
+        "uk": "/ˈəʊ.və.saɪt/",
+        "us": "/ˈoʊ.vɚ.saɪt/"
+      },
+      "decision": "approved-for-draft-repair",
+      "sourceCoverageResolved": false,
+      "completeTargetHashBound": false,
+      "originalObservations": [
+        {
+          "entryHash": "1bdf3e96bac2b76c36afd62d6c2c32329d02fffcbe003fa67e6bd8e76539491c",
+          "file": "content\\drafts\\openai-full-primary-0051.json",
+          "field": "meaning",
+          "pos": "n."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "coup",
+      "pos": "n.",
+      "meaning": "政变",
+      "forms": [
+        "coups"
+      ],
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/coup",
+        "https://dictionary.cambridge.org/dictionary/english/coup"
+      ],
+      "claims": [
+        "The government-power sense is a sudden illegal change, often involving force.",
+        "A successful achievement is another ordinary sense; do not mix it into this target."
+      ],
+      "formsEvidence": "Oxford explicitly gives plural coups pronounced /kuːz/.",
+      "notes": "Preserve the lemma coup; do not make the fragment d’état an independent alternative or replace the lemma with a composed phrase.",
+      "word": "coup",
+      "phonetic": {
+        "uk": "/kuː/",
+        "us": "/kuː/"
+      },
+      "decision": "approved-for-draft-repair",
+      "sourceCoverageResolved": false,
+      "completeTargetHashBound": false,
+      "originalObservations": [
+        {
+          "entryHash": "5d4159f0a9c8601684d7862332ca5e20f3890abe877896e2e6cac4d6ab714656",
+          "file": ".local/vocabulary-openai/draft-revision-final-20261203-r3/selected-proposals.json",
+          "field": "meaning",
+          "pos": "n."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "cope",
+      "pos": "v.",
+      "meaning": "应对",
+      "forms": [
+        "copes",
+        "coped",
+        "coping"
+      ],
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/cope_1",
+        "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/cope_1",
+        "https://dictionary.cambridge.org/dictionary/english/coped"
+      ],
+      "claims": [
+        "An intransitive verb for handling difficult situations with some success."
+      ],
+      "formsEvidence": "Oxford Verb Forms explicitly lists copes, coped (past and participle), coping.",
+      "notes": "Keep ordinary cope with + problem, or independent cope; do not write a direct object without with. Do not teach obsolete compete/fight readings.",
+      "word": "cope",
+      "phonetic": {
+        "uk": "/kəʊp/",
+        "us": "/koʊp/"
+      },
+      "decision": "approved-for-draft-repair",
+      "sourceCoverageResolved": false,
+      "completeTargetHashBound": false,
+      "originalObservations": [
+        {
+          "entryHash": "c03034725e747029e6d9c04c7180f47384c71dd5a60d3cb02239a4831206b291",
+          "file": ".local/vocabulary-openai/draft-revision-final-20261203-r3/selected-proposals.json",
+          "field": "meaning",
+          "pos": "v."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "seldom",
+      "pos": "adv.",
+      "meaning": "很少",
+      "forms": [],
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/seldom",
+        "https://dictionary.cambridge.org/pronunciation/english/seldom"
+      ],
+      "claims": [
+        "An adverb of low frequency, comparable to rarely."
+      ],
+      "formsEvidence": "Adverb target; no noun plural or verb inflections apply.",
+      "notes": "Use ordinary frequency adverb positions. Avoid adjective slots or teaching seldom as a property of a noun.",
+      "word": "seldom",
+      "phonetic": {
+        "uk": "/ˈsel.dəm/",
+        "us": "/ˈsel.dəm/"
+      },
+      "decision": "approved-for-draft-repair",
+      "sourceCoverageResolved": false,
+      "completeTargetHashBound": false,
+      "originalObservations": [
+        {
+          "entryHash": "34264d67bb7378f5f9f9b54b37268552e7094637a2f15b09d61aa1567ea5f87e",
+          "file": "content\\drafts\\openai-full-primary-0162.json",
+          "field": "meaning",
+          "pos": "adj."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "well-being",
+      "pos": "n.",
+      "meaning": "健康与幸福",
+      "forms": [],
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/definition/english/well-being",
+        "https://dictionary.cambridge.org/dictionary/english/well-being"
+      ],
+      "claims": [
+        "An uncountable noun encompassing general health and happiness."
+      ],
+      "formsEvidence": "Both selected dictionary entries label it uncountable; no plural is proposed.",
+      "notes": "This is a noun, not an adjective meaning calm. Keep source identity spelling/variants unchanged; this report does not create a wellbeing alias.",
+      "word": "well-being",
+      "phonetic": {
+        "uk": "/ˈwel biːɪŋ/",
+        "us": "/ˈwel biːɪŋ/"
+      },
+      "decision": "approved-for-draft-repair",
+      "sourceCoverageResolved": false,
+      "completeTargetHashBound": false,
+      "originalObservations": [
+        {
+          "entryHash": "3c1c06ff401ba7b47bfa94e27e6d8d6511f3ea4d3560a32f6374e008c3c6a6eb",
+          "file": "content\\drafts\\openai-full-primary-0165.json",
+          "field": "meaning",
+          "pos": "adj."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "hardy",
+      "pos": "adj.",
+      "meaning": "强健的",
+      "forms": [
+        "hardier",
+        "hardiest"
+      ],
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/hardy",
+        "https://dictionary.cambridge.org/pronunciation/english/hardy"
+      ],
+      "claims": [
+        "The general adjective describes robustness and survival in difficult conditions.",
+        "For plants, winter survival is a related narrower reading; difficult is not the intended meaning."
+      ],
+      "formsEvidence": "Oxford explicitly lists comparative hardier and superlative hardiest.",
+      "notes": "Use ability to withstand harsh weather/conditions as the English cues. The chosen general gloss is 强健的, rather than silently replacing it with hard/difficult.",
+      "word": "hardy",
+      "phonetic": {
+        "uk": "/ˈhɑːdi/",
+        "us": "/ˈhɑːrdi/"
+      },
+      "decision": "approved-for-draft-repair",
+      "sourceCoverageResolved": false,
+      "completeTargetHashBound": false,
+      "originalObservations": [
+        {
+          "entryHash": "0549f6078e180ac6a29c57f6f5868829459aef56134624361dc8843acc0109e0",
+          "file": ".local/vocabulary-openai/draft-revision-final-20261203-r3/selected-proposals.json",
+          "field": "meaning",
+          "pos": "adj."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "teen",
+      "pos": "n.",
+      "meaning": "青少年",
+      "forms": [
+        "teens"
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/teen",
+        "https://dictionary.cambridge.org/us/dictionary/english/teenager"
+      ],
+      "claims": [
+        "The countable noun is an informal form of teenager.",
+        "Teenager denotes a person aged thirteen through nineteen."
+      ],
+      "formsEvidence": "Regular plural of the countable person noun (editorial grammatical derivation), not the distinct plural-age-period expression in one’s teens.",
+      "notes": "Teach the person noun, not anger or attributive teen. Clarify thirteen-to-nineteen age range without adding an age-based distractor ambiguity.",
+      "word": "teen",
+      "phonetic": {
+        "uk": "/tiːn/",
+        "us": "/tiːn/"
+      },
+      "decision": "approved-for-draft-repair",
+      "sourceCoverageResolved": false,
+      "completeTargetHashBound": false,
+      "originalObservations": [
+        {
+          "entryHash": "8e8b791b9e7e3b6aa152c240f486d3725dcdf6633e2c0f09d4ee613e0270b2f8",
+          "file": "content\\drafts\\openai-full-primary-generation-gaps-0022.json",
+          "field": "meaning",
+          "pos": "n."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ]
+}

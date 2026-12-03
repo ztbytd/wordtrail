@@ -75,10 +75,28 @@
       "page": 77,
       "pdfPage": 82,
       "basis": "The optional-l notation is visibly printed in the source. Its expanded spellings remain unchanged and are flagged for editorial review."
+    },
+    {
+      "raw": "babyboomer",
+      "normalizedForms": [
+        "baby boomer"
+      ],
+      "page": 24,
+      "pdfPage": 29,
+      "basis": "The rendered related-column entry visibly separates baby and boomer; raw text-stream spelling remains preserved."
+    },
+    {
+      "raw": "(d􀆳état)",
+      "parentHeadword": "coup",
+      "composedHeadword": "coup d'état",
+      "includeAsStandalone": false,
+      "page": 44,
+      "pdfPage": 49,
+      "basis": "The source main line is coup (d’état). Preserve the physical related fragment while classifying it as a parenthetical complement, not an independent lemma or a main-scope variant."
     }
   ],
   "independentAudit": {
     "path": "content/sources/cet-english-2016.audit.json",
-    "sha256": "53330018cda13a7acd31668c80d66e7681848155b2165eed66dccb9b816f5e3a"
+    "sha256": "c505174b495667d4ecb16c63442a29c028ab9c1535950b8b0a59624b6d8880be"
   }
 }

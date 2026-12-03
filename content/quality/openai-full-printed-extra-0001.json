@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "stage": "printed-extra",
+  "chunk": "0001",
+  "manifestHash": "384e6364aeecbe21615602c9c0e67cbe43b197d2b3db6964006770db8f8459cd",
+  "stateHash": "5c40330826f6d2a76ba9afcd6fac1224914e8e3c17953984b9d9fb6ed07beccf",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "hostess",
+      "entryHash": "3db1d684bece97316302788851d4b1aec41d5c29884ba857380641fc1a812ed7",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01313",
+          "bookId": "gd-upgrade",
+          "scopeStatus": "extracted",
+          "raw": "host/hostess",
+          "headword": "host",
+          "variants": [
+            "hostess"
+          ],
+          "homograph": null,
+          "page": 38,
+          "pdfPage": 40,
+          "grade": "entry",
+          "matchedPrintedForm": "hostess",
+          "relationship": "independent-printed-alternative-lexeme"
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

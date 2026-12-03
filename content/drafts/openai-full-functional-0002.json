@@ -1,0 +1,226 @@
+[
+  {
+    "id": "amidst",
+    "word": "amidst",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈmɪdst/",
+      "uk": "/əˈmɪdst/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "amidst",
+        "pos": "prep.",
+        "meaning": "在...当中",
+        "contexts": [
+          {
+            "cloze": "The cabin stood ____ dense forest, completely enclosed by trees deep inside the woodland.",
+            "translation": "小屋坐落在茂密的森林深处，四周完全被树木包围。",
+            "level": 1
+          },
+          {
+            "cloze": "We sat ____ thick smoke, breathing it in because it filled the room around us.",
+            "translation": "我们坐在浓烟中，不断吸入烟雾，因为周围的房间里全是烟。",
+            "level": 2
+          },
+          {
+            "cloze": "The baby slept ____ continuous construction noise, surrounded by drilling sounds throughout her afternoon nap.",
+            "translation": "宝宝在持续不断的施工噪声中睡着，整个午睡期间，四周都是钻孔声。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "into",
+          "across",
+          "between"
+        ],
+        "collocations": [
+          "amidst dense forest",
+          "amidst thick smoke",
+          "amidst the chaos"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "among",
+    "word": "among",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈmʌŋ/",
+      "uk": "/əˈmʌŋ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "among",
+        "pos": "prep.",
+        "meaning": "在...之中",
+        "contexts": [
+          {
+            "cloze": "Only one ____ the twelve eggs was cracked; the other eleven had intact shells.",
+            "translation": "十二枚鸡蛋中只有一枚破裂，其余十一枚的蛋壳都完好无损。",
+            "level": 1
+          },
+          {
+            "cloze": "Maya ranked first ____ the eight finalists; the other seven finished behind her.",
+            "translation": "玛雅在八名决赛选手中排名第一，其余七人都排在她后面。",
+            "level": 2
+          },
+          {
+            "cloze": "A robin was ____ the five birds counted; the other four were sparrows.",
+            "translation": "清点的五只鸟中有一只知更鸟，其余四只都是麻雀。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "above",
+          "beside",
+          "through"
+        ],
+        "collocations": [
+          "among friends",
+          "among the crowd",
+          "among the trees"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amongst",
+    "word": "amongst",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈmʌŋst/",
+      "uk": "/əˈmʌŋst/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "amongst",
+        "pos": "prep.",
+        "meaning": "在...当中",
+        "contexts": [
+          {
+            "cloze": "The four heirs divided the estate equally ____ themselves, each receiving one quarter.",
+            "translation": "四位继承人在彼此之间平分了遗产，每人分得四分之一。",
+            "level": 1
+          },
+          {
+            "cloze": "Only one ____ these twelve identical boxes contains a key; the other eleven are empty.",
+            "translation": "这十二个一模一样的盒子当中，只有一个装着钥匙，其余十一个都是空的。",
+            "level": 2
+          },
+          {
+            "cloze": "Ranked third ____ twenty runners, Maya finished behind two competitors and ahead of seventeen.",
+            "translation": "玛雅在二十名跑步选手中排名第三，落后于两人，领先于十七人。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "upon",
+          "on",
+          "toward"
+        ],
+        "collocations": [
+          "amongst friends",
+          "amongst themselves",
+          "one amongst many"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anybody",
+    "word": "anybody",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈeniˌbɑːdi/",
+      "uk": "/ˈeniˌbɒdi/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "anybody",
+        "pos": "pron.",
+        "meaning": "任何人",
+        "contexts": [
+          {
+            "cloze": "____ is welcome to join; no person is excluded.",
+            "translation": "欢迎任何人加入；没有人被排除在外。",
+            "level": 1
+          },
+          {
+            "cloze": "____ is allowed to vote here; every person has that right.",
+            "translation": "在这里，任何人都可以投票；每个人都有这项权利。",
+            "level": 2
+          },
+          {
+            "cloze": "____ is entitled to use this public footpath; access is unrestricted.",
+            "translation": "任何人都有权使用这条公共步道；通行不受限制。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "him",
+          "themselves",
+          "i"
+        ],
+        "collocations": [
+          "anybody else",
+          "anybody at all"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anyone",
+    "word": "anyone",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈeniwʌn/",
+      "uk": "/ˈeniwʌn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "anyone",
+        "pos": "pron.",
+        "meaning": "任何人",
+        "contexts": [
+          {
+            "cloze": "This course welcomes ____ who wants to learn, with no restrictions on age or nationality.",
+            "translation": "这门课程欢迎任何想学习的人，不限年龄或国籍。",
+            "level": 1
+          },
+          {
+            "cloze": "The clinic treats ____ who needs medical care; every person is eligible.",
+            "translation": "这家诊所为任何需要医疗服务的人提供诊治，人人都可以就诊。",
+            "level": 2
+          },
+          {
+            "cloze": "Membership is open to ____ who can swim, regardless of age or nationality.",
+            "translation": "任何会游泳的人都可以加入，不限年龄或国籍。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "which",
+          "it",
+          "itself"
+        ],
+        "collocations": [
+          "anyone else",
+          "anyone at all",
+          "anyone who wants to join"
+        ]
+      }
+    ]
+  }
+]

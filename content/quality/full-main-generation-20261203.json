@@ -1,0 +1,960 @@
+{
+  "schema": 1,
+  "kind": "machine-draft-production",
+  "date": "2026-12-03",
+  "model": "deepseek-flash",
+  "reviewModel": "deepseek-flash",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "queueFingerprint": "e412cdbd412cdca7c8b4bef3f72f81e8d4152bc7c8a76f937a0aa82171727294",
+  "queueCounts": {
+    "sourceEntries": 13754,
+    "queued": 4821,
+    "needsSenseReview": 241,
+    "excluded": 525
+  },
+  "run": {
+    "started": 296,
+    "stopped": {
+      "kind": "provider-rejected",
+      "httpStatus": 402,
+      "reason": "insufficient_balance_error"
+    },
+    "counts": {
+      "accepted": 154,
+      "failed": 142,
+      "skipped": 0,
+      "pending": 4525
+    }
+  },
+  "draftBatches": [
+    {
+      "path": "content/drafts/generated-c39854707bba-00001.json",
+      "sha256": "9807e2d89d0d5b402ec1a3ffc406186fea78f59777182830362370af2e317b2a",
+      "entries": 100,
+      "senses": 103,
+      "contexts": 309
+    },
+    {
+      "path": "content/drafts/generated-c39854707bba-00002.json",
+      "sha256": "853a5e8987b8855743d546dd0cd717c9d955b89b88f2c34dfa41c0d16e17b63a",
+      "entries": 54,
+      "senses": 55,
+      "contexts": 165
+    }
+  ],
+  "usage": {
+    "requests": 1978,
+    "promptTokens": 1872114,
+    "completionTokens": 1084145,
+    "totalTokens": 2956259,
+    "unknownTokens": 73733,
+    "reservedTokens": 0
+  },
+  "cumulativeCostEstimate": {
+    "kind": "estimated-upper-bound-not-actual-bill",
+    "capCny": 100,
+    "estimatedUpperBoundCny": 13.155996,
+    "includesPriorBlindRetest": true,
+    "notProviderInvoice": true
+  },
+  "evidence": [
+    {
+      "path": ".local/vocabulary-generation/full-main-20261203/queue.json",
+      "sha256": "c19d239317ed11594a0f987215806fa3f859ae95918470d2bbf7c3bd19571a23"
+    },
+    {
+      "path": ".local/vocabulary-generation/full-main-20261203/manifest.json",
+      "sha256": "b95205a28306a6990cc12922436f1b0b0314fbc64c44c4c807cca3838620b285"
+    },
+    {
+      "path": ".local/vocabulary-generation/full-main-20261203/state.json",
+      "sha256": "f9bf4b9f881e9df78905fa7e785c8de669b35e2a6aa387a0eed67086e6563f7a"
+    },
+    {
+      "path": ".local/vocabulary-generation/full-main-20261203/candidates.jsonl",
+      "sha256": "b85ffd0c16daae24396be6f596fbc8d52fc20b276390143bb126f0532f702f27"
+    },
+    {
+      "path": ".local/vocabulary-generation/full-main-20261203/model-qa.jsonl",
+      "sha256": "e1f2e30b1a62926ad0268014f04f650da27dbd7d24037935117f66407dd53bac"
+    },
+    {
+      "path": ".local/vocabulary-generation/full-main-20261203/failures.json",
+      "sha256": "3af2a063b64f79b704401ffead3ebbd1e07520e4c1814d7ceea66a3b9aaee4ba"
+    }
+  ],
+  "unresolved": {
+    "failedEntries": [
+      {
+        "id": "able",
+        "errors": [
+          "able 语境2：干扰项也能填，ready 也能填：Because the key was lost, nobody was ready to open the locked door.；Natural: nobody was prepared/willing to open it, an ordinary reading.；able 语境2：干扰项也能填，eager 也能填：Because the key was lost, nobody was eager to open the locked door.；Natural: nobody was keen to open the door, an ordinary reading.；able 语境2：干扰项也能填，likely 也能填：Because the key was lost, nobody was likely to open the locked door.；Grammatical and meaningful: it was improbable that anyone would open the door.；abl"
+        ]
+      },
+      {
+        "id": "aboard",
+        "errors": [
+          "aboard 语境2：译文不对应，英文“gate”指登机口/闸口，“get aboard”意为登机/上车，译文“舱门”和“上去”不准确，且漏译了“get aboard”的具体含义；aboard 语境2：干扰项也能填，across 也能填：The gate will close in five minutes, so we had better get across now.；\"Get across\" can mean to cross to the other side, which fits a closing gate scenario."
+        ]
+      },
+      {
+        "id": "above",
+        "errors": [
+          "above 语境1：干扰项也能填，beside 也能填：The plane flew beside the thick clouds, so the passengers could see the sun.；Flying beside the clouds could leave a clear view of the sun, making the causal connection natural."
+        ]
+      },
+      {
+        "id": "absorb",
+        "errors": [
+          "absorb 语境2：义项不当，absorb every word of a lecture 搭配不地道，且此处意为“理解/领会”，与该义项常用义“吸收；使全神贯注”不符，建议改用 grasp/understand 等词；absorb 语境2：译文不对应，译文“认真领会”中的“认真”属增译，英文无对应成分；absorb 语境3：义项不当，absorb the key points 搭配不自然，此处“弄明白”属“理解”义，非“吸收；使全神贯注”常用义"
+        ]
+      },
+      {
+        "id": "accident",
+        "errors": [
+          "accident 语境3：义项不当，事故是导致撞车的结果，不能作为原因导致三车相撞；例句逻辑倒置，搭配不通；accident 语境3：空位需要变形，目标词填入后不自然：Because the driver was not paying attention, the accident caused three cars to crash.；Logically reversed: an accident does not cause the crash; the driver's inattention causes the accident that involves the cars."
+        ]
+      },
+      {
+        "id": "accompany",
+        "errors": [
+          "accompany 干扰项 abandon 的词性 v. 与答案 vt. 不一致；accompany 干扰项 deliver 的词性 v. 与答案 vt. 不一致；accompany 干扰项 replace 的词性 v. 与答案 vt. 不一致"
+        ]
+      },
+      {
+        "id": "acre",
+        "errors": [
+          "acre 语境2：译文不对应，英文说“大约四千平方米”，译文多译了“所以这块地很大”。；acre 语境3：译文不对应，“每一英亩土地”表达不自然，英文是“every acre of his land”，指大面积土地，不逐英亩列举。"
+        ]
+      },
+      {
+        "id": "across",
+        "errors": [
+          "across 语境2：干扰项也能填，beside 也能填：The new bridge goes beside the wide river and connects the two towns.；A bridge running beside/along the river is a possible spatial reading, though it would connect towns along the river rather than cross it.；across 语境1：干扰项也能填，through 也能填：The children must not run through the busy road without an adult.；'Run through the road' is a possible, if slightly less idiomatic, reading of crossing/running along the roadway; semantically understandable.；across 语境1：干扰项也能填，beside"
+        ]
+      },
+      {
+        "id": "addict",
+        "errors": [
+          "addict~2 语境2：空位需要变形，“can addict the mind to...”语法可通，但地道表达通常用“addict the mind to”较少见；更关键的是该句 filled 形式虽成立，但动词 addict 作及物动词时通常需要宾语为人，'addict the mind' 搭配不自然。不过按只报确定问题原则，此处更偏风格。确定问题：无。；addict~2 语境2：干扰项也能填，protect 也能填：Doctors warn that this painkiller can protect patients if they take it for months.；Grammatically and semantically natural: painkillers can protect patients over months of use.；addict~2 语境2：干扰项也能填，disturb 也能填：Doctors warn that this painkiller can disturb patients if they take it for mon"
+        ]
+      },
+      {
+        "id": "advise",
+        "errors": [
+          "advise 语境3：例句 19 个词，建议 6–18 个；advise 干扰项 command 的词性 n. 与答案 v. 不一致"
+        ]
+      },
+      {
+        "id": "affair",
+        "errors": [
+          "affair 语境2：空位需要变形，表示“日常事务”时常用复数 affairs，填原形 affair 不合语法，应为 daily affairs。；affair 语境3：干扰项也能填，accident 也能填：The minister refused to answer questions about the accident until the police report was published.；Police reports commonly cover accidents, and a minister declining questions about an accident until the report is published is a natural reading.；affair 语境2：空位需要变形，目标词填入后不自然：She handles the daily affair of the company and reports directly to the manager.；'The daily affair' is unnatural; 'affairs"
+        ]
+      },
+      {
+        "id": "after",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "afternoon",
+        "errors": [
+          "afternoon 语境2：干扰项也能填，weekend 也能填：The clock struck three after midday, and the weekend was still hot and quiet.；A weekend can naturally be described as hot and quiet, and the time clause can situate this within the weekend.；afternoon 语境2：干扰项也能填，holiday 也能填：The clock struck three after midday, and the holiday was still hot and quiet.；A holiday day can be described as hot and quiet, and three after midday fits within it.；afternoon 语境1：干扰项也能填，morning 也能填：We will meet at three in the morning to discu"
+        ]
+      },
+      {
+        "id": "age",
+        "errors": [
+          "age 语境1：译文不对应，“the box marked years old”意为“标有‘years old’字样的方框”，译文“标着‘岁’的方框”改动了标签内容，属错译/增译。；age 语境3：干扰项也能填，address 也能填：Please state the address of each child when you fill in this form.；Requesting an address for each child on a form is natural.；age 语境3：干扰项也能填，hobby 也能填：Please state the hobby of each child when you fill in this form.；Stating a hobby on a form is grammatically and semantically acceptable, though less standard than age.；age 语境3：干扰项也能填，height 也能填：Please state the height of each child"
+        ]
+      },
+      {
+        "id": "aggressive",
+        "errors": [
+          "aggressive 语境3：干扰项也能填，polite 也能填：If you want to succeed in the competitive market, you must be polite in seeking new customers.；Being polite while seeking customers is a natural, ordinary reading.；aggressive 语境3：干扰项也能填，friendly 也能填：If you want to succeed in the competitive market, you must be friendly in seeking new customers.；Being friendly while seeking customers is a natural, ordinary reading.；aggressive 语境2：干扰项也能填，silent 也能填：She is shy with strangers, so her friends were surprised when she b"
+        ]
+      },
+      {
+        "id": "agriculture",
+        "errors": [
+          "agriculture 语境3：义项不当，\"agriculture\"与同位语\"producing crops and cattle\"搭配尚可，但\"main industry\"与答案义项“农业”搭配把 agriculture 视为一种 industry，略显重复；不过更确定的问题是 forms 为空，词条无变形形式，而本词为规则名词，forms 应列出复数 agricultures（若词典收录）。；agriculture 语境1：干扰项也能填，trade 也能填：The village depends on trade for most of its income, growing rice and vegetables.；Trade can be an income source, and the participial phrase can describe the village's activity loosely.；agriculture 语境1：干扰项也能填，industry 也能填：The village depends on industry for most of it"
+        ]
+      },
+      {
+        "id": "aids",
+        "errors": [
+          "aids 语境2：译文不对应，英文缩写 AIDS 应译为“艾滋病”，译文“缩写词艾滋病代表……”把缩写词本身与中文病名混用，表述不通顺，宜译为“缩写 AIDS 代表……”；aids 语境3：干扰项也能填，cancer 也能填：The red ribbon is worn as a symbol of support for people living with cancer.；Red ribbons are also commonly worn to show support for people living with cancer, so this reading is natural."
+        ]
+      },
+      {
+        "id": "alcohol",
+        "errors": [
+          "alcohol 语境2：译文不对应，译文“购买含酒精饮料”中“含”为多余增译，英文 buy alcohol 指购买酒/酒精饮料，未限定“含”这一属性；且中英文单复数不对应。；alcohol 语境2：干扰项也能填，tobacco 也能填：Before you can buy tobacco legally in that country, you have to reach twenty-one.；Tobacco is commonly age-restricted to eighteen or twenty-one, so requiring age twenty-one is natural.；alcohol 语境1：干扰项也能填，sugar 也能填：The drink is served in a glass, but it contains no sugar at all.；A drink containing no sugar is a natural, common statement, especially for diet drinks."
+        ]
+      },
+      {
+        "id": "alike",
+        "errors": [
+          "alike：变形有误，adj. 义项缺不规则/常规变化形式：alike 作形容词通常表语用法，但若需列变形，应补比较级 more alike、最高级 most alike（本词条 forms 为空）。"
+        ]
+      },
+      {
+        "id": "allege",
+        "errors": [
+          "allege 语境2：空位需要变形，主语 Officials 为复数，原形 allege 填入后不合语法，需用 alleges；allege 语境2：干扰项也能填，deny 也能填：Officials deny that the fire began in the kitchen, though the cause is still unconfirmed.；'deny' takes a that-clause naturally; officials denying the origin is coherent with an unconfirmed cause."
+        ]
+      },
+      {
+        "id": "alley",
+        "errors": [
+          "alley 语境3：干扰项也能填，bridge 也能填：Since the bridge was barely wide enough for one person, we walked through it in single file.；A narrow bridge crossed in single file is a natural reading, though 'through' is slightly less typical than 'across'."
+        ]
+      },
+      {
+        "id": "almost",
+        "errors": [
+          "almost 语境2：义项不当，score almost every point 搭配不自然，几乎每分都拿到表述矛盾（得分是逐分累计，不存在‘几乎每一分都拿到’），建议改为 almost won every point 或 nearly scored every point 等更地道的表达；almost 语境3：干扰项也能填，never 也能填：The two sisters look so much alike that I never mistook one for the other.；'never mistook' is grammatical and meaningful, though it reverses the expected direction; still a natural sentence.；almost 语境3：干扰项也能填，seldom 也能填：The two sisters look so much alike that I seldom mistook one for the other.；'seldom mistook' is grammatica"
+        ]
+      },
+      {
+        "id": "amaze",
+        "errors": [
+          "amaze 语境1：义项不当，例句搭配有歧义/不地道：观众用表演让舞者惊叹，语义关系别扭，amaze 的常用结构是事物/人使他人吃惊，此处施事为观众、受事为舞者不合常理。；amaze 语境1：干扰项也能填，notice 也能填：The audience will notice the talented young dancer with a perfect performance.；Readable: the audience will notice the dancer by means of/through a perfect performance; grammatically and semantically acceptable."
+        ]
+      },
+      {
+        "id": "ambulance",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "amount",
+        "errors": [
+          "amount 语境3：干扰项也能填，size 也能填：The total size of the loan must be paid back within five years.；'Size of the loan' can idiomatically refer to the monetary magnitude of the loan.；amount 语境1：干扰项也能填，number 也能填：The number on the bill is much higher than we expected.；A bill can carry a printed number (e.g., account or bill number), and a number being higher than expected is ordinary."
+        ]
+      },
+      {
+        "id": "ancestor",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "angel",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "animal",
+        "errors": [
+          "animal 语境2：干扰项也能填，insect 也能填：Unlike a plant, an insect cannot make its own food and must hunt or graze.；Insects are animals that cannot make their own food, and some hunt or graze, so this reads naturally."
+        ]
+      },
+      {
+        "id": "ankle",
+        "errors": [
+          "ankle 语境3：译文不对应，“让脚踝休息”语义重复且不通顺，应为“让脚踝休息”改为“让脚踝得到休息”或“休息脚踝”，英文rest her ankle意为让脚踝休息，译文多译了“让”字导致病句。；ankle 语境2：干扰项也能填，wrist 也能填：The nurse wrapped a cold pack around the swelling in his wrist.；A wrist can swell, and a cold pack can be wrapped around it.；ankle 语境2：干扰项也能填，knee 也能填：The nurse wrapped a cold pack around the swelling in his knee.；A knee commonly swells and can have a cold pack wrapped around it.；ankle 语境2：干扰项也能填，shoulder 也能填：The nurse wrapped a cold pack around the swelling in his should"
+        ]
+      },
+      {
+        "id": "another",
+        "errors": [
+          "another 语境2：空位需要变形，another 作代词指代 museum 时不能单独作 visit 的宾语，需用 another one 或 another museum，原形填入后不合语法；another 语境3：空位需要变形，another 作代词指代 soup 时不能单独作 make 的宾语，需用 another one 或 another bowl，原形填入后不合语法；another 语境2：干扰项也能填，others 也能填：That museum is closed today, so we can visit others instead.；'others' can mean other museums/places, giving a natural reading."
+        ]
+      },
+      {
+        "id": "ant",
+        "errors": [
+          "ant 语境3：干扰项也能填，bee 也能填：The teacher explained that each bee in a colony has a narrow waist and bent antennae.；Bees form colonies and have a narrow waist; bees' antennae are bent/elbowed, so this reads naturally."
+        ]
+      },
+      {
+        "id": "anticipate",
+        "errors": [
+          "anticipate 语境1：干扰项也能填，avoid 也能填：We always avoid heavy traffic on the way to the airport, so we leave home early.；Avoiding heavy traffic naturally explains why they leave home early; idiomatic and grammatical."
+        ]
+      },
+      {
+        "id": "antique",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "anything",
+        "errors": [
+          "anything 语境2：空位需要变形，否定句中的宾语位置应使用anything，当前filled填入后语法错误；此处应填anything？原句nobody answered已含否定，但heard后直接接anything不符合英语否定结构，应改为heard nothing或didn't hear anything。；anything 语境3：译文不对应，英文refused to eat anything意为“拒绝吃任何东西”，译文“什么也没吃”程度过强，与refused语义不完全对应。；anything 语境3：干扰项也能填，everything 也能填：He refused to eat everything at the dinner because he was sick.；Natural: he refused to eat all of the food served because he was sick.；anything 语境3：干扰项也能填，something 也能填：He refused to eat something at the dinner because "
+        ]
+      },
+      {
+        "id": "anywhere",
+        "errors": [
+          "anywhere 语境3：译文不对应，英文是“村子里/在附近任何地方都买不到鲜奶”，译文“附近哪儿都买不到”漏译了“这个村子离城市太远”这一原因，且“买不到”的主语/范围与英文不完全对应；anywhere 语境2：干扰项也能填，elsewhere 也能填：The guard stopped me at the gate and said I could not go elsewhere without a pass.；Natural: 'elsewhere' means to another place; the guard says you cannot go to another place without a pass."
+        ]
+      },
+      {
+        "id": "apart",
+        "errors": [
+          "apart 语境1：译文不对应，“a bus is needed between them”应译为“两个村庄之间需要通公共汽车”，译文“它们之间需要坐公共汽车”把被动需要通车的客观情况译成乘客需乘车，语义有偏差。"
+        ]
+      },
+      {
+        "id": "apology",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "apparent",
+        "errors": [
+          "apparent 干扰项 absent 的词性 adj. 与答案 a. 不一致"
+        ]
+      },
+      {
+        "id": "appear",
+        "errors": [
+          "appear 语境2：译文不对应，英文是礼貌的祈使指令“请八点前到校门口”，译文“出现在校门口”不自然且更像描述，应译为“请明天早上八点前到校门口”；appear 语境3：译文不对应，“告诉法官他所看到的一切”中“一切”是增译，原文只是 what he saw，应译为“他所看到的”；appear 语境2：干扰项也能填，depart 也能填：Please depart at the school gate before eight o'clock tomorrow morning.；'Depart at the school gate' is an ordinary instruction meaning to leave from that location, which is coherent."
+        ]
+      },
+      {
+        "id": "applaud",
+        "errors": [
+          "applaud 语境2：义项不当，applaud the team for... 表示称赞团队时搭配不自然，通常用 praise/commend；applaud 作“称赞”多用于 applaud sb's decision/courage 等抽象事物，且“经理称赞团队提前完工”宜用 praise。"
+        ]
+      },
+      {
+        "id": "apple",
+        "errors": [
+          "apple 语境1：干扰项也能填，orange 也能填：The pie was filled with slices of orange and a little cinnamon.；Orange slices with cinnamon in a pie is a plausible ordinary filling.；apple 语境1：干扰项也能填，peach 也能填：The pie was filled with slices of peach and a little cinnamon.；Peach slices with cinnamon is a natural pie filling.；apple 语境1：干扰项也能填，banana 也能填：The pie was filled with slices of banana and a little cinnamon.；Banana slices with cinnamon in a pie is an acceptable ordinary filling."
+        ]
+      },
+      {
+        "id": "appliance",
+        "errors": [
+          "appliance 语境3：空位需要变形，every major kitchen appliance 为单数，与“from fridges to washing machines”列举多种电器的语境不符，需用复数 appliances。"
+        ]
+      },
+      {
+        "id": "appoint",
+        "errors": [
+          "appoint 语境3：干扰项也能填，dismiss 也能填：Under the old rules the king could dismiss anyone he wished to run the court.；Grammatically fine and semantically natural: the king could fire anyone he wanted to run the court.；appoint 语境3：干扰项也能填，remove 也能填：Under the old rules the king could remove anyone he wished to run the court.；Grammatical and natural: the king could remove anyone from running the court, i.e., dismiss them.；appoint 语境3：干扰项也能填，replace 也能填：Under the old rules the king could replace anyone he wi"
+        ]
+      },
+      {
+        "id": "approve",
+        "errors": [
+          "approve 语境3：干扰项也能填，oppose 也能填：Only the head office can oppose such a large payment, so the local branch must wait.；The sentence is grammatical and semantically natural: head office has the authority to oppose the payment, and the branch must wait for that decision.；approve 语境3：干扰项也能填，deny 也能填：Only the head office can deny such a large payment, so the local branch must wait.；Denying a large payment is a sensible action for head office, and the branch would wait for that decision.；approve 语境3：干扰项也"
+        ]
+      },
+      {
+        "id": "approximate",
+        "errors": [
+          "approximate 语境2：空位需要变形，an 后接 approximate 以元音音素开头，应使用 an approximate 语法上可以，但 cloze 已给出 an，filled 中 an approximate 语法正确，无问题。经检查未发现确定问题。"
+        ]
+      },
+      {
+        "id": "april",
+        "errors": [
+          "april 语境3：义项不当，英文说“Only April, June and September have thirty days”不准确，因为十一月也有30天，漏掉了November，属于事实错误/搭配不当。"
+        ]
+      },
+      {
+        "id": "architect",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "area",
+        "errors": [
+          "area 语境2：干扰项也能填，edge 也能填：The old factory is in the northern edge of the town, far from the shops.；'Northern edge of the town' is a natural, common way to describe a location at the town's boundary.；area 语境2：干扰项也能填，corner 也能填：The old factory is in the northern corner of the town, far from the shops.；'Northern corner of the town' is an acceptable, if slightly less common, way to describe a peripheral part of town.；area 语境3：干扰项也能填，corner 也能填：Passengers may wait only in the corner marked with blue s"
+        ]
+      },
+      {
+        "id": "arm",
+        "errors": [
+          "arm 语境1：空位需要变形，both 后需要复数形式 arms，原形 arm 不合语法。；arm 语境1：空位需要变形，目标词填入后不自然：The doctor told him to lift both arm above his head so she could check his shoulders.；\"both arm\" is ungrammatical; the plural \"arms\" is required."
+        ]
+      },
+      {
+        "id": "arouse",
+        "errors": [
+          "arouse 语境1：干扰项也能填，reduce 也能填：The children's eyes widened with wonder, so the science show did reduce their curiosity.；Grammatically fine; 'reduce their curiosity' is a natural collocation, though it conflicts with the 'eyes widened with wonder' clause, but 'so' can still connect a stated outcome loosely.；arouse 语境3：干扰项也能填，reduce 也能填：Since everybody trusted him completely, such an accusation could hardly reduce doubt among the managers.；'Reduce doubt' is a natural collocation and grammatically co"
+        ]
+      },
+      {
+        "id": "art",
+        "errors": [
+          "art 语境2：译文不对应，英文 modern art 指“现代艺术”，译文“现代艺术品”增加了“品”，与原文不完全对应。；art 语境1：干扰项也能填，music 也能填：She paints pictures and studies music at a famous college in the city.；Studying music at a college is natural, and it can be combined with painting pictures.；art 语境1：干扰项也能填，poetry 也能填：She paints pictures and studies poetry at a famous college in the city.；Studying poetry at a college is natural.；art 语境1：干扰项也能填，drama 也能填：She paints pictures and studies drama at a famous college in the city.；Studying drama at a "
+        ]
+      },
+      {
+        "id": "article",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "artificial",
+        "errors": [
+          "artificial 语境1：干扰项也能填，narrow 也能填：This narrow lake was dug by workers, so it has no natural water source.；Narrow naturally describes the shape of a lake and fits the sentence grammatically and semantically."
+        ]
+      },
+      {
+        "id": "as",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "ash",
+        "errors": [
+          "ash 语境1：例句 19 个词，建议 6–18 个"
+        ]
+      },
+      {
+        "id": "ashamed",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "ashore",
+        "errors": [
+          "ashore 语境2：译文不对应，英文“brought them ashore at the small port”意为“把他们送到小港口上岸”，译文“送到小港口上岸时”把“at the small port”理解为时间状语，与原文地点状语不符。；ashore 语境1：干扰项也能填，aside 也能填：The fishermen pulled their boat aside and tied it to a post on the beach.；\"Pulled their boat aside\" is a natural phrase meaning they moved it to one side before tying it up.；ashore 语境3：干扰项也能填，ahead 也能填：Because the coast was only a short distance away, the captain told the crew to row ahead.；\"Row ahead\" is a natural instruction to keep rowing forw"
+        ]
+      },
+      {
+        "id": "ask",
+        "errors": [
+          "ask 干扰项 answer 的词性 n. 与答案 v. 不一致"
+        ]
+      },
+      {
+        "id": "asleep",
+        "errors": [
+          "asleep 语境3：干扰项也能填，silent 也能填：The lecture was so boring that half the audience was silent by the end.；Grammatically fine and semantically natural: a bored audience could be silent by the end.；asleep 语境3：干扰项也能填，tired 也能填：The lecture was so boring that half the audience was tired by the end.；Natural and ordinary; boredom commonly makes an audience tired.；asleep 语境3：干扰项也能填，sleepy 也能填：The lecture was so boring that half the audience was sleepy by the end.；Common collocation: a boring lecture can make"
+        ]
+      },
+      {
+        "id": "aspect",
+        "errors": [
+          "aspect 语境3：空位需要变形，此处常用复数 aspects（the legal aspects of the deal），单数 aspect 不合语法习惯。"
+        ]
+      },
+      {
+        "id": "asset",
+        "errors": [
+          "asset 语境3：空位需要变形，these 后需要复数名词，filled 中为单数 asset，应作 assets；asset 语境3：译文不对应，英文为 these assets（复数），译文“这些资产”已对应，无问题——误报占位；asset 语境3：空位需要变形，目标词填入后不自然：Every company must record what it owns, and these asset include its offices and machines.；Singular 'asset' does not agree with plural 'these', making the sentence ungrammatical."
+        ]
+      },
+      {
+        "id": "astronomy",
+        "errors": [
+          "astronomy 语境2：空位需要变形，句首的 astronomy 未大写，作为句子开头不合语法。；astronomy 语境2：义项不当，月球绕地球运行属于天文学常识，但用“天文学是解释……的科学”定义天文学不准确，搭配不地道。；astronomy 语境3：义项不当，“a simple form of astronomy”意为一种简单的天文学形态，而观察夜空发展出的应是历法或天文知识，“发展出一种简单的天文学”搭配不地道。"
+        ]
+      },
+      {
+        "id": "athlete",
+        "errors": [
+          "athlete 语境3：干扰项也能填，coach 也能填：A serious knee injury kept the coach off the track for a whole year.；A coach can have a knee injury and be kept off the track for a year; grammatically and semantically natural.；athlete 语境3：干扰项也能填，volunteer 也能填：A serious knee injury kept the volunteer off the track for a whole year.；A volunteer can suffer a knee injury and be absent from the track; natural reading.；athlete 语境3：干扰项也能填，judge 也能填：A serious knee injury kept the judge off the track for a whole year.；A jud"
+        ]
+      },
+      {
+        "id": "atom",
+        "errors": [
+          "atom 语境3：义项不当，“the atom of carbon”搭配不自然，指碳原子通常说“a carbon atom”；且该句与第1、2个例句同属“原子”常用义，无独立义项价值。；atom 语境1：干扰项也能填，molecule 也能填：A single molecule of oxygen is needed for this chemical reaction to happen.；Molecule is the standard unit for oxygen in chemical reactions; one molecule of oxygen (O2) is a natural phrasing.；atom 语境1：干扰项也能填，particle 也能填：A single particle of oxygen is needed for this chemical reaction to happen.；Particle is a general term that can refer to an atom or molecule of oxygen; the se"
+        ]
+      },
+      {
+        "id": "atop",
+        "errors": [
+          "atop 语境1：译文不对应，译文“坐在平屋顶的顶上”重复冗余，应为“坐在平屋顶上”或“坐在屋顶顶部”，与英文 sat atop the flat roof 的简洁表述不对应；atop 语境2：译文不对应，英文 high above the street 意为“高高在街道上方”，译文“高高地俯视着街道”增添了“俯视”之意；atop 语境3：译文不对应，译文“站在最高峰的顶上”重复冗余，应为“站在最高峰上”；atop 语境2：干扰项也能填，inside 也能填：A golden statue stands inside the dome, high above the street.；A statue can naturally stand inside a dome; this is a grammatically and semantically ordinary reading."
+        ]
+      },
+      {
+        "id": "attain",
+        "errors": [
+          "attain 语境2：义项不当，attain 与 dream 搭配不地道，常用 achieve/realize one's dream；attain 语境2：干扰项也能填，abandon 也能填：The young athlete hopes to abandon his childhood dream of winning a medal.；Grammatically and semantically sensible: hoping to give up a dream is a coherent, ordinary reading.；attain 语境2：干扰项也能填，announce 也能填：The young athlete hopes to announce his childhood dream of winning a medal.；'Announce a dream' is a bit odd but understandable; publicly declaring one's dream is a natural enough reading."
+        ]
+      },
+      {
+        "id": "attempt",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "attention",
+        "errors": [
+          "attention 语境3：译文不对应，英文是 the loud noise（巨响），译文误作“外面的巨响”，无端增加了“外面的”。；attention 语境3：干扰项也能填，interest 也能填：The baby kept watching the moving fan, so the loud noise could not draw his interest away.；'draw his interest away' is a natural collocation meaning to divert his interest.；attention 语境2：干扰项也能填，interest 也能填：The teacher raised her voice to get our interest back after the break.；'get our interest back' is a reasonable collocation meaning to regain their interest."
+        ]
+      },
+      {
+        "id": "attract",
+        "errors": [
+          "attract 语境2：译文不对应，“the attention of young children”应译为“幼儿的注意力”，译文“吸引幼儿的注意力”可接受，但“who look at them at once”译文“他们会立刻看过去”中“他们”指代不够明确，建议改为“幼儿会立刻看过去”"
+        ]
+      },
+      {
+        "id": "audio",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "author",
+        "errors": [
+          "author 语境3：干扰项也能填，editor 也能填：The editor of the novel is a young teacher who has never published before.；An editor can be a young teacher who has never published; editors of novels are ordinary roles.；author 语境3：干扰项也能填，reader 也能填：The reader of the novel is a young teacher who has never published before.；A reader of a novel can be a young teacher; the clause about never publishing is compatible with an unpublished reader.；author 语境3：干扰项也能填，reviewer 也能填：The reviewer of the novel is a young teacher "
+        ]
+      },
+      {
+        "id": "authority",
+        "errors": [
+          "authority 语境1：译文不对应，英文 authority 意为“权力/职权”，译文“法律效力”对应的是 effect/validity，与英文意思不对应；authority 语境3：干扰项也能填，ability 也能填：Under the new law, police officers have the ability to enter the building without a warrant.；Grammatical and semantically sensible; ability to enter is a natural physical/capability reading.；authority 语境3：干扰项也能填，chance 也能填：Under the new law, police officers have the chance to enter the building without a warrant.；Grammatical and natural; 'have the chance to' is an ordinary collocatio"
+        ]
+      },
+      {
+        "id": "aviation",
+        "errors": [
+          "aviation：变形有误，aviation通常作不可数名词，没有复数形式 aviations，应删除该形式"
+        ]
+      },
+      {
+        "id": "awe",
+        "errors": [
+          "awe 语境2：干扰项也能填，pride 也能填：When he saw the mountain at sunrise, he was filled with pride.；Being filled with pride at a magnificent sunrise mountain view is a possible natural reading."
+        ]
+      },
+      {
+        "id": "axis",
+        "errors": [
+          "axis 语境3：译文不对应，英文“an imaginary line running from pole to pole”描述的是“一条从一极延伸到另一极的假想线”，译文“这条轴是一条……假想线”把“轴”与“假想线”等同，表述重复且不自然，应译为“一条从一极延伸到另一极的假想线”。"
+        ]
+      },
+      {
+        "id": "bachelor",
+        "errors": [
+          "bachelor 语境2：空位需要变形，bachelor 指未婚男性，主语 She 时填原形不合语法且性别/语义不符，应改用 bachelor 对应的女性形式或调整例句。；bachelor 语境3：空位需要变形，作定语修饰 degree 时通常用 bachelor's degree，填原形 bachelor degree 不合语法。；bachelor 语境2：空位需要变形，目标词填入后不自然：She has never married and often says she enjoys being a bachelor.；Bachelor is conventionally used for an unmarried man, not a woman.；bachelor 语境1：干扰项也能填，master 也能填：He earned a master of science degree after four years at university.；Master of Science is a standard graduate degree, often completed afte"
+        ]
+      },
+      {
+        "id": "back",
+        "errors": [
+          "back 语境1：译文不对应，lie on one's back 意为“仰面躺着”，译文“仰面躺”漏译了 rest（休息）这层意思，建议改为“仰面躺着休息两天”。；back 语境2：干扰项也能填，front 也能填：A cold wind blew from the front of the cave, so we moved toward the entrance.；'Front of the cave' is a normal way to refer to the entrance area, and wind blowing from the front of a cave toward the speaker is a straightforward reading.；back 语境2：干扰项也能填，side 也能填：A cold wind blew from the side of the cave, so we moved toward the entrance.；'Side of the cave' is a natural expression for a later"
+        ]
+      },
+      {
+        "id": "backup",
+        "errors": [
+          "backup 语境2：义项不当，此处 backup 指替补队员，与义项“备份；后援”中的“备份”无关，属于另一个常用义，建议拆分义项或移至其他义项。；backup 语境3：干扰项也能填，report 也能填：After a virus wiped the data, the engineer restored the report saved on an external drive.；A report can be saved on an external drive and restored after data loss; a natural reading exists.；backup 语境3：干扰项也能填，copy 也能填：After a virus wiped the data, the engineer restored the copy saved on an external drive.；A copy saved on an external drive can naturally be restored after data loss.；backup 语境1：干扰"
+        ]
+      },
+      {
+        "id": "backward",
+        "errors": [
+          "backward 语境1：干扰项也能填，quick 也能填：The boy's quick step saved him from the car that rushed past in front of him.；A quick step is a natural description of a fast evasive movement avoiding the car.；backward 语境2：干扰项也能填，quick 也能填：The witness said the thief made a quick movement toward the dark street behind the shop.；A quick movement toward the dark street is a natural, ordinary description."
+        ]
+      },
+      {
+        "id": "bacon",
+        "errors": [
+          "bacon 语境1：干扰项也能填，butter 也能填：The menu lists eggs, butter and toast as the traditional English breakfast.；Butter with toast is natural, and eggs, butter and toast form a plausible breakfast listing."
+        ]
+      },
+      {
+        "id": "bacteria",
+        "errors": [
+          "bacteria 语境1：干扰项也能填，cells 也能填：The lab report showed that the water was full of cells, so we could not drink it.；Water can contain cells (e.g., microorganisms), which could make it undrinkable; grammatically and semantically natural.；bacteria 语境1：干扰项也能填，minerals 也能填：The lab report showed that the water was full of minerals, so we could not drink it.；Water full of minerals can be undrinkable; a natural, ordinary reading.；bacteria 语境1：干扰项也能填，chemicals 也能填：The lab report showed that the water was fu"
+        ]
+      },
+      {
+        "id": "badge",
+        "errors": [
+          "badge 语境2：干扰项也能填，label 也能填：Each officer wears a label on the chest so people can tell who is on duty.；A label can be worn on the chest and can identify a person, so the sentence is natural enough.；badge 语境3：干扰项也能填，ticket 也能填：The guard stopped me at the gate because I had forgotten my ticket at home.；Guards commonly require tickets at gates; forgetting a ticket is a natural reason to be stopped.；badge 语境3：干扰项也能填，license 也能填：The guard stopped me at the gate because I had forgotten my license at ho"
+        ]
+      },
+      {
+        "id": "bag",
+        "errors": [
+          "bag 语境3：干扰项也能填，bottle 也能填：He swung the heavy bottle off his shoulder and dropped it by the door.；A heavy bottle can be carried on the shoulder and swung off; the sentence is grammatical and semantically plausible.；bag 语境3：干扰项也能填，box 也能填：He swung the heavy box off his shoulder and dropped it by the door.；A heavy box can be swung off the shoulder and dropped; natural reading.；bag 语境2：干扰项也能填，box 也能填：The cashier asked whether I needed a plastic box for the milk and eggs.；A plastic box could reasonab"
+        ]
+      },
+      {
+        "id": "bail",
+        "errors": [
+          "bail 语境2：义项不当，refuse to set bail（拒绝设定保释金）搭配不地道，法庭通常表述为 refuse (to grant) bail 或 refuse bail，不常说 set bail；filled 语法无误，但搭配不符合法律英语习惯"
+        ]
+      },
+      {
+        "id": "balcony",
+        "errors": [
+          "balcony 语境2：义项不当，老楼无电梯与“站在阳台上喘口气”逻辑不自然，阳台通常不是爬楼途中休息的地方，搭配不地道。；balcony 语境3：干扰项也能填，garage 也能填：The room felt hot, so she opened the door to the garage for fresh air.；A garage is often a connecting space with outside airflow and can provide cooler, fresher air, so opening the door to it for fresh air is a natural reading.；balcony 语境3：干扰项也能填，basement 也能填：The room felt hot, so she opened the door to the basement for fresh air.；A basement can be a cooler space, and opening the door to it for fresher, c"
+        ]
+      },
+      {
+        "id": "ball",
+        "errors": [
+          "ball~2 语境2：干扰项也能填，fold 也能填：Please fold up that old newspaper and put it in the bin.；'Fold up' is a natural verb for a newspaper, and folding it before putting it in the bin reads ordinarily.；ball~2 语境3：干扰项也能填，fold 也能填：She will fold up the wool and put it in the basket.；'Fold up' can naturally describe handling wool or fabric before placing it in a basket.；ball 语境2：干扰项也能填，cup 也能填：The boy threw the cup to his dog, and it ran after it.；A boy can throw a cup to a dog and the dog can run after it; gr"
+        ]
+      },
+      {
+        "id": "balloon",
+        "errors": [
+          "balloon 语境1：干扰项也能填，bubble 也能填：The rubber bubble grew bigger and bigger as he blew air into it.；A rubber bubble (as in blowing a rubber bubble/bubble gum or a rubber balloon-like bubble) can naturally grow bigger as air is blown into it.；balloon 语境2：干扰项也能填，lantern 也能填：At the birthday party, every lantern on the wall was shaped like a star.；Star-shaped lanterns hung on a wall at a birthday party is a natural, ordinary reading.；balloon 语境2：干扰项也能填，kite 也能填：At the birthday party, every kite on the wa"
+        ]
+      },
+      {
+        "id": "ban",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "band",
+        "errors": [
+          "band 语境3：干扰项也能填，choir 也能填：Because the singer was ill, the choir had to cancel its concert in the city.；A choir is a group that performs concerts and can cancel 'its concert'; a singer being ill causing the choir's cancellation is natural."
+        ]
+      },
+      {
+        "id": "banknote",
+        "errors": [
+          "banknote 语境1：干扰项也能填，coin 也能填：She handed the cashier a coin and waited for her change.；Grammatical and ordinary; handing a coin to a cashier and waiting for change is a natural scenario.；banknote 语境1：干扰项也能填，cheque 也能填：She handed the cashier a cheque and waited for her change.；Paying by cheque and waiting for change is a plausible ordinary transaction."
+        ]
+      },
+      {
+        "id": "banner",
+        "errors": [
+          "banner 语境2：例句 19 个词，建议 6–18 个；banner 语境3：例句 20 个词，建议 6–18 个"
+        ]
+      },
+      {
+        "id": "banquet",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "bare",
+        "errors": [
+          "bare~2 语境3：义项不当，bare her true feelings 搭配不地道，英语通常用 reveal/expose/share one's feelings，bare 多用于 bare one's soul/teeth 等固定搭配；bare 语境3：干扰项也能填，hairy 也能填：The doctor pulled the sheet aside so that the hairy skin around the wound could be examined.；'Hairy skin' is a grammatical and meaningful description of skin, though less central, it reads naturally.；bare 语境3：干扰项也能填，thick 也能填：The doctor pulled the sheet aside so that the thick skin around the wound could be examined.；'Thick skin' is a common, natura"
+        ]
+      },
+      {
+        "id": "bargain",
+        "errors": [
+          "bargain 语境3：义项不当，bargain 作名词表示“协议”时通常指非正式的讨价还价后达成的协议，reach a bargain 搭配不太地道，此处用 agreement 更自然；且与“特价商品”义项合并到同一义项下，意思不统一；bargain~2 语境1：干扰项也能填，chat 也能填：In many markets, you can chat with the seller before you pay.；'Chat with the seller' is a natural, ordinary collocation.；bargain~2 语境1：干扰项也能填，quarrel 也能填：In many markets, you can quarrel with the seller before you pay.；'Quarrel with the seller' is grammatically and semantically natural, though negative in tone.；bargain~2 语境2：干扰项也能填，quarrel 也能填：She l"
+        ]
+      },
+      {
+        "id": "barrel",
+        "errors": [
+          "barrel 语境3：干扰项也能填，box 也能填：The empty box was too heavy to lift, so they rolled it across the yard.；An empty box can be heavy and can be rolled across a yard.；barrel 语境1：干扰项也能填，cup 也能填：The workers filled a wooden cup with fresh water before the long trip.；A wooden cup can naturally be filled with fresh water, even if small.；barrel 语境2：干扰项也能填，box 也能填：This steel box holds two hundred liters of oil, far more than any container beside it.；A steel box could hold two hundred liters of oil as a large con"
+        ]
+      },
+      {
+        "id": "basement",
+        "errors": [
+          "basement 语境1：干扰项也能填，corridor 也能填：The stairs lead down to a corridor that is completely below ground level.；An underground corridor reached by stairs is a natural, ordinary reading.；basement 语境1：干扰项也能填，garage 也能填：The stairs lead down to a garage that is completely below ground level.；An underground garage reached by stairs is a coherent, natural reading.；basement 语境3：干扰项也能填，garage 也能填：Water runs down the walls of the garage whenever the soil outside becomes wet.；A garage with walls affected by we"
+        ]
+      },
+      {
+        "id": "basket",
+        "errors": [
+          "basket 语境1：干扰项也能填，box 也能填：At the market she filled her box with apples and then walked home.；A box is a natural container that can be filled with apples and carried home.；basket 语境1：干扰项也能填，bag 也能填：At the market she filled her bag with apples and then walked home.；A bag is a common container for carrying apples home from the market.；basket 语境3：干扰项也能填，box 也能填：He carried the box of apples by its handle and set it on the table.；A box can have a handle and can be carried with apples, so this reads na"
+        ]
+      },
+      {
+        "id": "basketball",
+        "errors": [
+          "basketball 语境2：例句 22 个词，建议 6–18 个"
+        ]
+      },
+      {
+        "id": "bath",
+        "errors": [
+          "bath 语境2：例句 19 个词，建议 6–18 个"
+        ]
+      },
+      {
+        "id": "battery",
+        "errors": [
+          "battery 语境3：译文不对应，译文“储存多长时间的能量”歧义且与英文不符，英文意为“能储存能量多久才需要充电”。；battery 语境2：干扰项也能填，wire 也能填：This toy car stopped moving, so I opened it and found the wire was missing.；A toy car can have wiring; finding a missing wire is a possible natural explanation, though not the most typical.；battery 语境2：干扰项也能填，engine 也能填：This toy car stopped moving, so I opened it and found the engine was missing.；A toy car could have a motor/engine; a missing engine is a grammatical and possible explanation for stopping."
+        ]
+      },
+      {
+        "id": "bay",
+        "errors": [
+          "bay 语境3：例句 19 个词，建议 6–18 个"
+        ]
+      },
+      {
+        "id": "be",
+        "errors": [
+          "be 语境3：例句其他位置出现答案 was"
+        ]
+      },
+      {
+        "id": "bean",
+        "errors": [
+          "bean 语境3：空位需要变形，several 后需复数，应为 beans，原形 bean 不合语法。；bean 语境3：空位需要变形，目标词填入后不自然：The pods on this climbing plant each hold several bean inside.；Beans fit the pod image, but 'several bean' is ungrammatical because the countable noun needs the plural 'beans'."
+        ]
+      },
+      {
+        "id": "bearing",
+        "errors": [
+          "bearing 语境2：译文不对应，“kept a calm bearing”译为“保持着镇定的举止”生硬，bearing在此更宜理解为“神态/风度”，译文不够对应。"
+        ]
+      },
+      {
+        "id": "beast",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "because",
+        "errors": [
+          "because 语境1：干扰项也能填，when 也能填：We stayed at home when the heavy rain made driving dangerous.；\"when\" is a natural temporal conjunction indicating the time at which they stayed home.；because 语境1：干扰项也能填，if 也能填：We stayed at home if the heavy rain made driving dangerous.；\"if\" yields a natural conditional: they stayed home on occasions when rain made driving dangerous.；because 语境3：干扰项也能填，when 也能填：She spoke slowly when most listeners were not native speakers of English.；\"when\" is natural as a temporal/con"
+        ]
+      },
+      {
+        "id": "become",
+        "errors": [
+          "become 语境1：干扰项也能填，seem 也能填：If you keep practising every day, you will seem much faster and more confident.；Grammatically and semantically natural: practice can make you appear/seem faster and more confident to others.；become 语境1：干扰项也能填，appear 也能填：If you keep practising every day, you will appear much faster and more confident.；'Appear faster and more confident' is a natural reading meaning you will look that way."
+        ]
+      },
+      {
+        "id": "bed",
+        "errors": [
+          "bed 语境1：干扰项也能填，chair 也能填：He pulled the warm covers up and fell asleep in his chair at ten.；People can pull covers up and fall asleep in a chair; grammatically and semantically natural.；bed 语境2：干扰项也能填，sofa 也能填：The small room has only one sofa for two guests, so they take turns sleeping.；Guests could take turns sleeping on the single sofa; natural enough."
+        ]
+      },
+      {
+        "id": "bee",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "beef",
+        "errors": [
+          "beef 语境3：义项不当，“牛群数量增加”并不必然使牛肉供应上升，beef supply 与 herd grew 的因果搭配不自然，语义逻辑不通。；beef 语境1：干扰项也能填，pork 也能填：Muslims do not eat pork because their religion forbids pork and also has rules about cattle slaughter.；Grammatically and semantically natural, though slightly redundant with the following clause.；beef 语境1：空位需要变形，目标词填入后不自然：Muslims do not eat beef because their religion forbids pork and also has rules about cattle slaughter.；Beef is generally permitted under Islamic rules about cattle slaughter, so "
+        ]
+      },
+      {
+        "id": "beer",
+        "errors": [
+          "beer 语境2：干扰项也能填，water 也能填：After work they drank water at the pub and talked about the football match.；Drinking water at a pub is a natural, ordinary reading.；beer 语境2：干扰项也能填，juice 也能填：After work they drank juice at the pub and talked about the football match.；Drinking juice at a pub is grammatical and semantically acceptable, though less typical.；beer 语境2：干扰项也能填，tea 也能填：After work they drank tea at the pub and talked about the football match.；Drinking tea at a pub is a natural, ordinary reading."
+        ]
+      },
+      {
+        "id": "begin",
+        "errors": [
+          "begin 语境1：译文不对应，译文“先简要介绍”遗漏了“with a brief history”（以一段简史开始），且“介绍”属于增译"
+        ]
+      },
+      {
+        "id": "behind",
+        "errors": [
+          "behind 语境2：译文不对应，英文 behind the line 意为“在线的后面”，译文“线的下方”与 behind 不符；且英文用 not above it，译文“不要写在线的上方”应保持“上方/上面”对应关系。；behind 语境1：干扰项也能填，beside 也能填：The little boy hid beside the thick curtain, so his sister walked past without seeing him.；Hiding beside a thick curtain is a plausible ordinary reading, though less concealing than behind; the sentence still reads naturally.；behind 语境2：干扰项也能填，beside 也能填：Write your name beside the line at the bottom of the page, not above it.；Writing your name beside the li"
+        ]
+      },
+      {
+        "id": "bell",
+        "errors": [
+          "bell 语境2：译文不对应，原文\"across the valley\"意为“穿过山谷/在山谷另一侧”，译文“在山谷对面”与原文意思不完全对应，属错译。"
+        ]
+      },
+      {
+        "id": "beloved",
+        "errors": [
+          "beloved 语境3：例句 20 个词，建议 6–18 个；beloved~2 语境3：例句 20 个词，建议 6–18 个"
+        ]
+      },
+      {
+        "id": "below",
+        "errors": [
+          "below~2 语境2：空位需要变形，“looked far below”中 below 作副词直接修饰 look 不自然，此处 far below 更像修饰位置，原形填入后句子语法不通顺，需调整例句或视为搭配不当。；below~2 语境3：译文不对应，英文只说说明印在下方，并未说需要翻面才能找到；译文“把这张纸翻过来才能找到”属增译。；below~2 语境1：干扰项也能填，above 也能填：Read the short passage above and answer the three questions after it.；'above' naturally refers to a passage printed higher on the page, a standard instructional reading.；below 语境3：干扰项也能填，beside 也能填：Water was flowing out because the crack lay three meters beside the warning mark.；A crack can naturally"
+        ]
+      },
+      {
+        "id": "beneath",
+        "errors": [
+          "beneath 语境3：空位需要变形，目标词填入后不自然：A thick layer of ice lies beneath the pond's surface, and the fish stay in the water below.；Ice beneath the pond's surface contradicts the fish being in the water below; ice forms on top of the water, not under it.；beneath 语境3：干扰项也能填，above 也能填：A thick layer of ice lies above the pond's surface, and the fish stay in the water below.；A layer of ice above/on the pond's surface with fish in the water below is a natural reading.；beneath 语境3：干扰项也能填，across 也能填：A thick layer"
+        ]
+      },
+      {
+        "id": "berry",
+        "errors": [
+          "berry 语境1：义项不当，草莓（strawberry）本身即浆果，释义与例句搭配不当且与句意重复，应改为泛指小浆果或换例句"
+        ]
+      },
+      {
+        "id": "beside",
+        "errors": [
+          "beside 语境2：干扰项也能填，under 也能填：She sat under the window and watched the children play in the yard.；Sitting under a window is physically possible and grammatical, though less central than 'beside'; a natural reading exists.；beside 语境3：干扰项也能填，behind 也能填：The old man parked his bike behind the wall where it would not block the narrow path.；Parking a bike behind a wall to keep it out of the way is natural and grammatical."
+        ]
+      },
+      {
+        "id": "besides",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "between",
+        "errors": [
+          "between 语境3：译文不对应，英文 between ourselves 意为“私下地、仅限我们之间（不要外传）”，译文“限定在我们之间，也就是只限于我们这四个人”把 between ourselves 误解为“人数范围”，与英文原意不符。；between 语境3：干扰项也能填，among 也能填：The manager asked us to keep the discussion among ourselves, meaning only the four of us here.；Natural: 'among ourselves' with a plural group is idiomatic and fits the meaning of restricting to the group.；between 语境3：空位需要变形，目标词填入后不自然：The manager asked us to keep the discussion between ourselves, meaning only the four of us here.；With four people,"
+        ]
+      },
+      {
+        "id": "bid",
+        "errors": [
+          "盲审输出无法解析：invalid-review: duplicate, unknown, or incorrectly substituted matrix row"
+        ]
+      },
+      {
+        "id": "big",
+        "errors": [
+          "big 语境2：义项不当，义项中“大的；重要的”把两个不同义项合在一起，例句2、3均为“重要的”义，与例句1“大的”意思不统一，义项划分不清晰；big 语境3：义项不当，“a big step”虽可理解，但此处表“关键/重大一步”更常用“a major step”或“an important step”，搭配不够地道"
+        ]
+      },
+      {
+        "id": "bill",
+        "errors": [
+          "bill 语境1：干扰项也能填，menu 也能填：The total on our menu showed exactly what each dish cost.；A menu lists each dish with prices, so a total on the menu showing what each dish cost is a natural reading."
+        ]
+      },
+      {
+        "id": "billion",
+        "errors": [
+          "billion 语境3：空位需要变形，数词修饰名词复数时应为 billions，填 one billion 语法不正确，应为 one billion seconds 改为 one billion 时需用 billions of 或直接修饰复数需加 -s 形式，此处 filled 不合语法"
+        ]
+      },
+      {
+        "id": "bin",
+        "errors": [
+          "bin 语境2：变形有误，forms 缺失不规则或常见变形，如复数 bins 已列，但“bin”作动词时可加 -ned/-ning，需确认是否漏列；更明确的问题：forms 中“binned”“binning”属于派生词变形，可能不应出现在 forms 里（若仅列名词相关变形）。"
+        ]
+      },
+      {
+        "id": "biography",
+        "errors": [
+          "biography 语境2：译文不对应，“keeps a biography of each national hero”意思是图书馆为每位国家英雄各保存一本传记，译文“每位国家英雄的一本传记”有歧义且不自然，应明确为“每位国家英雄的传记”或“每本国家英雄传记”；biography 语境2：干扰项也能填，photograph 也能填：The library keeps a photograph of each national hero for students to borrow.；A library could keep a photograph of each hero that students can borrow."
+        ]
+      },
+      {
+        "id": "bird",
+        "errors": [
+          "bird 语境3：干扰项也能填，insect 也能填：That insect has a broken wing, so it cannot fly until the bone heals.；Insects can have wings, and a broken wing bone preventing flight is a natural, ordinary reading."
+        ]
+      },
+      {
+        "id": "biscuit",
+        "errors": [
+          "biscuit 语境3：空位需要变形，a packet of 后应接复数 biscuits，原形 biscuit 不合语法；biscuit 语境3：空位需要变形，目标词填入后不自然：Because the bread had gone bad, he opened a packet of biscuit for a quick snack.；'a packet of biscuit' is not natural English; biscuits are usually plural ('a packet of biscuits'), and the singular mass-style reading is unidiomatic."
+        ]
+      },
+      {
+        "id": "bite",
+        "errors": [
+          "bite 语境3：干扰项也能填，scratch 也能填：If you reach into the cage, the parrot may scratch your finger.；A parrot's claws or beak can scratch a finger, a natural ordinary reading.；bite 语境3：干扰项也能填，chew 也能填：If you reach into the cage, the parrot may chew your finger.；Parrots chew with their beaks; chewing a finger is an understandable natural reading.；bite 语境2：干扰项也能填，sting 也能填：A mosquito will sting your skin and leave a red mark.；Mosquitoes are commonly said to sting or bite, and leaving a red mark fits natura"
+        ]
+      },
+      {
+        "id": "bitter",
+        "errors": [
+          "bitter 语境3：译文不对应，“felt bitter”在此表示“愤懑、怨恨”，译为“痛苦”不够准确，宜改为“愤懑/怨恨”。"
+        ]
+      },
+      {
+        "id": "black",
+        "errors": [
+          "black 语境1：干扰项也能填，thick 也能填：In this painting the artist used thick paint for the night sky and white paint for the moon.；Thick paint is a natural way to describe paint used for a night sky in a painting, especially impasto.；black 语境1：干扰项也能填，bright 也能填：In this painting the artist used bright paint for the night sky and white paint for the moon.；Bright paint for the night sky is a natural, ordinary description of vivid paint."
+        ]
+      },
+      {
+        "id": "blackboard",
+        "errors": [
+          "blackboard 语境1：例句 21 个词，建议 6–18 个"
+        ]
+      },
+      {
+        "id": "blanket",
+        "errors": [
+          "Provider HTTP 402: insufficient balance."
+        ]
+      },
+      {
+        "id": "bless",
+        "errors": [
+          "bless 语境2：译文不对应，译文夹杂英文单词“couple”，应译为“这对年轻夫妇”或“这对年轻情侣”。；bless 语境3：干扰项也能填，warn 也能填：Before the long journey the family will warn the travelers and pray for their safe return.；Warning travelers about the journey and praying for their safe return is a coherent, ordinary reading."
+        ]
+      },
+      {
+        "id": "blind",
+        "errors": [
+          "Provider HTTP 402: insufficient balance."
+        ]
+      },
+      {
+        "id": "block",
+        "errors": [
+          "Provider HTTP 402: insufficient balance."
+        ]
+      },
+      {
+        "id": "blood",
+        "errors": [
+          "Provider HTTP 402: insufficient balance."
+        ]
+      },
+      {
+        "id": "bloom",
+        "errors": [
+          "Provider HTTP 402: insufficient balance."
+        ]
+      },
+      {
+        "id": "blossom",
+        "errors": [
+          "Provider HTTP 402: insufficient balance."
+        ]
+      },
+      {
+        "id": "blouse",
+        "errors": [
+          "Provider HTTP 402: insufficient balance."
+        ]
+      },
+      {
+        "id": "blow",
+        "errors": [
+          "Provider HTTP 402: insufficient balance."
+        ]
+      }
+    ],
+    "editorialCases": 241
+  },
+  "notes": [
+    "Machine acceptance means draft-only pipeline acceptance, not human approval or verified correctness.",
+    "The 154 new entries remain outside published courses.",
+    "The original queue and failed candidates are preserved in the ignored local state directory. Resume with the same queue, state and cost ledger, using --resume --retry-failed.",
+    "No production deployment or database modification was performed."
+  ],
+  "qualityAssessment": {
+    "readinessReport": "content/quality/draft-readiness-20261203.json",
+    "entriesBlockedByWorkbench": 152,
+    "workbenchValidationErrors": 156,
+    "structureErrors": 0,
+    "sampleReport": "content/quality/full-main-sample-20261203-agent-review.json",
+    "sampleEntries": 12,
+    "confirmedEnglishAlternativeRowsInSample": 13,
+    "sampleIsNotOverallErrorRate": true
+  }
+}

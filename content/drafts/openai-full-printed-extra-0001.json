@@ -1,0 +1,52 @@
+[
+  {
+    "id": "hostess",
+    "word": "hostess",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈhoʊstəs/",
+      "uk": "/ˈhəʊstəs/"
+    },
+    "forms": [
+      "hostesses"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "hostess",
+        "pos": "n.",
+        "meaning": "女主人（在家庭或私人聚会中邀请并接待宾客的女性）",
+        "contexts": [
+          {
+            "cloze": "At a private dinner, the term ____ means the woman who invited and welcomes the guests.",
+            "translation": "在私人晚宴中，这个词指邀请并迎接宾客的女主人。",
+            "level": 1
+          },
+          {
+            "cloze": "For a garden party, ____ denotes the woman giving the party and receiving her guests.",
+            "translation": "在花园聚会中，这个词指举办聚会并接待宾客的女主人。",
+            "level": 2
+          },
+          {
+            "cloze": "A birthday party's ____ is, by definition, the woman who invites and entertains its guests.",
+            "translation": "按照定义，生日聚会的女主人就是邀请并招待聚会宾客的女性。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "actor",
+          "editor",
+          "identity"
+        ],
+        "collocations": [
+          "a gracious hostess",
+          "the party hostess",
+          "a welcoming hostess"
+        ]
+      }
+    ]
+  }
+]

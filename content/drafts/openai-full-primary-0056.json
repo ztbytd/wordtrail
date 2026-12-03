@@ -1,0 +1,947 @@
+[
+  {
+    "id": "plate",
+    "word": "plate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/pleɪt/",
+      "uk": "/pleɪt/"
+    },
+    "forms": [
+      "plates"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "plate",
+        "pos": "n.",
+        "meaning": "碟",
+        "contexts": [
+          {
+            "cloze": "The round ceramic ____ held my dinner and fitted neatly into the dishwasher.",
+            "translation": "这个圆陶瓷碟盛着我的晚餐，而且能整齐地放进洗碗机。",
+            "level": 1
+          },
+          {
+            "cloze": "The potter shaped a flat clay ____ with a raised rim for serving food.",
+            "translation": "陶工制作了一个边缘凸起的扁平陶碟，用来盛食物。",
+            "level": 2
+          },
+          {
+            "cloze": "A cracked dinner ____ leaked gravy through its ceramic base onto the tablecloth.",
+            "translation": "一个有裂纹的餐碟让肉汁从陶瓷底部漏到了桌布上。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "chart",
+          "budget",
+          "region"
+        ],
+        "collocations": [
+          "dinner plate",
+          "ceramic plate",
+          "a clean plate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "play",
+    "word": "play",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pleɪ/",
+      "us": "/pleɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "play",
+        "pos": "n.",
+        "meaning": "游戏",
+        "contexts": [
+          {
+            "cloze": "Unlike work, ____ is activity done for enjoyment, such as children's invented games.",
+            "translation": "与工作不同，游戏是为了获得乐趣而进行的活动，例如孩子们自创的游戏。",
+            "level": 1
+          },
+          {
+            "cloze": "The puppies' gentle ____ involved chasing each other for fun, without fighting or causing harm.",
+            "translation": "小狗们温和的游戏是互相追逐取乐，并不打架，也不造成伤害。",
+            "level": 2
+          },
+          {
+            "cloze": "During free ____, children choose their own games instead of following a teacher's instructions.",
+            "translation": "在自由游戏期间，孩子们自己选择游戏，而不是遵循老师的指令。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "demand",
+          "delivery",
+          "mass"
+        ],
+        "collocations": [
+          "free play",
+          "outdoor play",
+          "imaginative play"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "playground",
+    "word": "playground",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈpleɪɡraʊnd/",
+      "uk": "/ˈpleɪɡraʊnd/"
+    },
+    "forms": [
+      "playgrounds"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "playground",
+        "pos": "n.",
+        "meaning": "运动场",
+        "contexts": [
+          {
+            "cloze": "During break, pupils play tag in the ____, the school's outdoor yard reserved for children's games.",
+            "translation": "课间，学生们在运动场上玩捉人游戏，那是学校专供孩子们游戏的室外场地。",
+            "level": 1
+          },
+          {
+            "cloze": "Our school ____ needs fresh court markings so children can play basketball there at break.",
+            "translation": "我们学校的运动场需要重新画球场线，好让孩子们课间在那里打篮球。",
+            "level": 2
+          },
+          {
+            "cloze": "The school ____ has basketball hoops and netball courts, but no classrooms or desks.",
+            "translation": "学校运动场上有篮球架和无挡板篮球场，但没有教室或课桌。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "exit",
+          "region",
+          "council"
+        ],
+        "collocations": [
+          "school playground",
+          "playground games",
+          "playground fence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pledge",
+    "word": "pledge",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/pledʒ/",
+      "uk": "/pledʒ/"
+    },
+    "forms": [
+      "pledges"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "pledge",
+        "pos": "n.",
+        "meaning": "诺言",
+        "contexts": [
+          {
+            "cloze": "Her solemn ____ was a promise to return the borrowed money, not a repayment plan.",
+            "translation": "她郑重的诺言是保证归还借款，而不是一份还款计划。",
+            "level": 1
+          },
+          {
+            "cloze": "He made a ____ to keep the secret, giving his word rather than signing a contract.",
+            "translation": "他许下保守秘密的诺言，作出了口头保证，而没有签订合同。",
+            "level": 2
+          },
+          {
+            "cloze": "She repeated her solemn ____ aloud: 'I promise to serve this community honestly throughout my term.'",
+            "translation": "她大声重申了自己郑重的诺言：“我保证在整个任期内诚实地为这个社区服务。”",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "budget",
+          "discount",
+          "union"
+        ],
+        "collocations": [
+          "make a pledge",
+          "keep a pledge",
+          "a solemn pledge"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plenty",
+    "word": "plenty",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈplenti/",
+      "uk": "/ˈplenti/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "plenty",
+        "pos": "n.",
+        "meaning": "大量；充足的数量",
+        "contexts": [
+          {
+            "cloze": "There is ____ of soup for everyone, with enough left over for second helpings.",
+            "translation": "汤很充足，够每个人喝，而且还够再添一份。",
+            "level": 1
+          },
+          {
+            "cloze": "We have ____ of time before departure, so there is no need to hurry.",
+            "translation": "离出发还有充足的时间，所以不必着急。",
+            "level": 2
+          },
+          {
+            "cloze": "Even after watering every plant, we still had ____ of water left in the tank.",
+            "translation": "即使浇完了每一株植物，我们的水箱里仍然剩有充足的水。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "budget",
+          "discount",
+          "process"
+        ],
+        "collocations": [
+          "plenty of time",
+          "plenty of food",
+          "plenty of room"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast",
+    "word": "podcast",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈpɑːdkæst/",
+      "uk": "/ˈpɒdkɑːst/"
+    },
+    "forms": [
+      "podcasts"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "podcast",
+        "pos": "n.",
+        "meaning": "播客",
+        "contexts": [
+          {
+            "cloze": "A ____ is an on-demand audio series whose episodes listeners can download or stream.",
+            "translation": "播客是一种按需收听的音频系列，听众可以下载或在线播放其中的各期节目。",
+            "level": 1
+          },
+          {
+            "cloze": "I subscribe to this ____ for weekly audio episodes, downloaded automatically to my phone.",
+            "translation": "我订阅这个播客，每周的音频节目都会自动下载到我的手机上。",
+            "level": 2
+          },
+          {
+            "cloze": "Her ____ releases a new audio interview every Monday, available through listening apps.",
+            "translation": "她的播客每周一发布一期新的音频访谈，可以通过收听应用播放。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "document",
+          "format",
+          "presentation"
+        ],
+        "collocations": [
+          "listen to a podcast",
+          "subscribe to a podcast",
+          "a podcast episode"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poem",
+    "word": "poem",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈpəʊɪm/",
+      "us": "/ˈpoʊəm/"
+    },
+    "forms": [
+      "poems"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "poem",
+        "pos": "n.",
+        "meaning": "诗",
+        "contexts": [
+          {
+            "cloze": "A ____ is a literary work in verse, rather than an ordinary prose document.",
+            "translation": "诗是用韵文写成的文学作品，而不是普通的散文文件。",
+            "level": 1
+          },
+          {
+            "cloze": "She wrote a ____ in rhyming verse, arranging its lines into four stanzas.",
+            "translation": "她用押韵的韵文写了一首诗，将诗行编排成四个诗节。",
+            "level": 2
+          },
+          {
+            "cloze": "A sonnet is a fourteen-line ____, not a prose document or an oral presentation.",
+            "translation": "十四行诗是一种有十四行的诗，而不是散文文件或口头报告。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "signature",
+          "brand",
+          "delivery"
+        ],
+        "collocations": [
+          "write a poem",
+          "recite a poem",
+          "a love poem"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poet",
+    "word": "poet",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈpoʊət/",
+      "uk": "/ˈpəʊɪt/"
+    },
+    "forms": [
+      "poets"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "poet",
+        "pos": "n.",
+        "meaning": "诗人",
+        "contexts": [
+          {
+            "cloze": "A ____ is defined by writing poems, not by age or employment.",
+            "translation": "诗人的身份取决于创作诗歌，而不取决于年龄或就业情况。",
+            "level": 1
+          },
+          {
+            "cloze": "The title '____' means a writer of poems, regardless of age or employment.",
+            "translation": "“诗人”这一称谓指创作诗歌的人，与年龄或就业情况无关。",
+            "level": 2
+          },
+          {
+            "cloze": "Writing poetry makes someone a ____; being young or having a job does not.",
+            "translation": "创作诗歌使一个人成为诗人；年轻或有工作并不能。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "youth",
+          "employee",
+          "presentation"
+        ],
+        "collocations": [
+          "a famous poet",
+          "a romantic poet",
+          "a poet's work"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "point",
+    "word": "point",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/pɔɪnt/",
+      "uk": "/pɔɪnt/"
+    },
+    "forms": [
+      "points"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "point",
+        "pos": "n.",
+        "meaning": "点",
+        "contexts": [
+          {
+            "cloze": "In geometry, a ____ marks an exact location but has no length, width, or height.",
+            "translation": "在几何学中，点表示一个确切的位置，但没有长度、宽度或高度。",
+            "level": 1
+          },
+          {
+            "cloze": "Two straight lines intersect at a single ____, which has position but no size.",
+            "translation": "两条直线相交于一个点，这个点有位置但没有大小。",
+            "level": 2
+          },
+          {
+            "cloze": "A dot represents a geometric ____: an exact location without any dimensions.",
+            "translation": "一个小圆点表示一个几何学上的点，即没有任何维度的确切位置。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "lane",
+          "format",
+          "option"
+        ],
+        "collocations": [
+          "a fixed point",
+          "a point of intersection",
+          "mark a point"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poison",
+    "word": "poison",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈpɔɪzən/",
+      "uk": "/ˈpɔɪzən/"
+    },
+    "forms": [
+      "poisons"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "poison",
+        "pos": "n.",
+        "meaning": "毒药",
+        "contexts": [
+          {
+            "cloze": "Even one drop of this ____ can kill; it is a toxic chemical, not medicine.",
+            "translation": "这种毒药即使只有一滴也能致命；它是有毒的化学物质，而不是药物。",
+            "level": 1
+          },
+          {
+            "cloze": "The bottle contains ____, a substance that can kill when swallowed, even in tiny amounts.",
+            "translation": "瓶子里装着毒药，这种物质即使只吞下微量也可能致命。",
+            "level": 2
+          },
+          {
+            "cloze": "The killer added ____ to the soup; its toxic chemicals caused fatal organ damage.",
+            "translation": "凶手在汤里加入了毒药，其中的有毒化学物质造成了致命的器官损伤。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "document",
+          "option",
+          "presentation"
+        ],
+        "collocations": [
+          "rat poison",
+          "a lethal poison",
+          "a dose of poison"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "police",
+    "word": "police",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/pəˈliːs/",
+      "uk": "/pəˈliːs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "police",
+        "pos": "n.",
+        "meaning": "警察",
+        "contexts": [
+          {
+            "cloze": "The ____ are the official force responsible for enforcing laws and arresting criminals.",
+            "translation": "警察是负责执法和逮捕罪犯的官方力量。",
+            "level": 1
+          },
+          {
+            "cloze": "Call the ____ to report a burglary; their officers can investigate and arrest suspects.",
+            "translation": "打电话向警察报案，报告入室盗窃事件；警员可以调查并逮捕嫌疑人。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ arrested the burglar and took the suspect to their station for questioning.",
+            "translation": "警察逮捕了窃贼，并将这名嫌疑人带到警察局接受讯问。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "committee",
+          "victim",
+          "genius"
+        ],
+        "collocations": [
+          "call the police",
+          "report to the police",
+          "the local police"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "policy",
+    "word": "policy",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈpɑːləsi/",
+      "uk": "/ˈpɒləsi/"
+    },
+    "forms": [
+      "policies"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "policy",
+        "pos": "n.",
+        "meaning": "政策",
+        "contexts": [
+          {
+            "cloze": "The school's written ____ requires every visitor to sign in, with no exceptions.",
+            "translation": "学校的书面政策要求每位访客都登记，无一例外。",
+            "level": 1
+          },
+          {
+            "cloze": "Under company ____, all employees must wear safety helmets throughout the factory.",
+            "translation": "根据公司政策，所有员工在整个厂区内都必须戴安全帽。",
+            "level": 2
+          },
+          {
+            "cloze": "The government adopted a national ____ banning smoking in all enclosed workplaces.",
+            "translation": "政府通过了一项全国性政策，禁止在所有封闭工作场所吸烟。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "committee",
+          "discount",
+          "trick"
+        ],
+        "collocations": [
+          "government policy",
+          "company policy",
+          "adopt a policy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "politics",
+    "word": "politics",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈpɑːlətɪks/",
+      "uk": "/ˈpɒlətɪks/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "politics",
+        "pos": "n.",
+        "meaning": "政治",
+        "contexts": [
+          {
+            "cloze": "She studies ____, the struggle for power and decision-making in government.",
+            "translation": "她研究政治，即政府中的权力争夺与决策。",
+            "level": 1
+          },
+          {
+            "cloze": "In ____, rival parties compete for votes and the power to govern.",
+            "translation": "在政治中，相互竞争的政党争取选票和执政权。",
+            "level": 2
+          },
+          {
+            "cloze": "The course examines ____: how parties win elections and governments distribute power.",
+            "translation": "这门课程探讨政治：政党如何赢得选举，以及政府如何分配权力。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "trick",
+          "discount",
+          "genius"
+        ],
+        "collocations": [
+          "study politics",
+          "enter politics",
+          "international politics"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poll",
+    "word": "poll",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/poʊl/",
+      "uk": "/pəʊl/"
+    },
+    "forms": [
+      "polls"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "poll",
+        "pos": "n.",
+        "meaning": "投票",
+        "contexts": [
+          {
+            "cloze": "They conducted a ____ to elect their leader, counting one ballot from each eligible voter.",
+            "translation": "他们进行了投票来选举领导人，每位合格选民的一张选票计入票数。",
+            "level": 1
+          },
+          {
+            "cloze": "A ____ was held to elect the chair, with each member casting one ballot.",
+            "translation": "举行了一次选举主席的投票，每位成员投一张选票。",
+            "level": 2
+          },
+          {
+            "cloze": "The members took a ____ to elect a chair, each casting one secret ballot.",
+            "translation": "成员们通过投票选举主席，每人以不记名方式投一张选票。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "trick",
+          "discount",
+          "disaster"
+        ],
+        "collocations": [
+          "hold a poll",
+          "conduct a poll",
+          "a secret poll"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pond",
+    "word": "pond",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/pɑːnd/",
+      "uk": "/pɒnd/"
+    },
+    "forms": [
+      "ponds"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "pond",
+        "pos": "n.",
+        "meaning": "池塘",
+        "contexts": [
+          {
+            "cloze": "The garden's ____ is a small, still body of freshwater, surrounded by reeds.",
+            "translation": "花园里的池塘是一片静止的小型淡水水域，四周长着芦苇。",
+            "level": 1
+          },
+          {
+            "cloze": "Frogs laid eggs in the shallow ____, where still freshwater covered a muddy bottom.",
+            "translation": "青蛙在浅浅的池塘里产卵，静止的淡水覆盖着泥泞的塘底。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike a flowing stream, this small ____ holds still water surrounded entirely by land.",
+            "translation": "与流动的小溪不同，这个小池塘里的水是静止的，四面完全被陆地包围。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "desert",
+          "disaster",
+          "victim"
+        ],
+        "collocations": [
+          "a garden pond",
+          "a shallow pond",
+          "the edge of a pond"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pool",
+    "word": "pool",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/puːl/",
+      "uk": "/puːl/"
+    },
+    "forms": [
+      "pools"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "pool",
+        "pos": "n.",
+        "meaning": "池",
+        "contexts": [
+          {
+            "cloze": "The outdoor ____ holds chlorinated water and has lanes marked for swimming.",
+            "translation": "这个室外泳池装着经过氯消毒的水，并划有游泳道。",
+            "level": 1
+          },
+          {
+            "cloze": "She swam across the ____ twice without climbing out of the water.",
+            "translation": "她横穿泳池游了两趟，中途没有爬出水面。",
+            "level": 2
+          },
+          {
+            "cloze": "This shallow ____ is filled with water for children to paddle in.",
+            "translation": "这个浅水池装满了水，供孩子们戏水。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "studio",
+          "hardware",
+          "chain"
+        ],
+        "collocations": [
+          "swimming pool",
+          "outdoor pool",
+          "pool water"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pop",
+    "word": "pop",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/pɑːp/",
+      "uk": "/pɒp/"
+    },
+    "forms": [
+      "pops"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "pop",
+        "pos": "n.",
+        "meaning": "砰然声",
+        "contexts": [
+          {
+            "cloze": "The balloon burst with a loud ____, a single short, sharp sound.",
+            "translation": "气球爆裂时发出了一声响亮的砰然声，短促而尖锐。",
+            "level": 1
+          },
+          {
+            "cloze": "We heard a ____ when the cork shot out of the bottle.",
+            "translation": "软木塞从瓶中弹出时，我们听到了一声砰然声。",
+            "level": 2
+          },
+          {
+            "cloze": "The soap bubble burst, making a tiny ____ rather than a prolonged hiss.",
+            "translation": "肥皂泡破裂了，发出轻微的砰然声，而不是持续的嘶嘶声。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "crisis",
+          "issue",
+          "chain"
+        ],
+        "collocations": [
+          "a loud pop",
+          "a sharp pop",
+          "with a pop"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "population",
+    "word": "population",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌpɑːpjəˈleɪʃən/",
+      "uk": "/ˌpɒpjəˈleɪʃən/"
+    },
+    "forms": [
+      "populations"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "population",
+        "pos": "n.",
+        "meaning": "人口",
+        "contexts": [
+          {
+            "cloze": "The island's ____ totals five thousand people, counting every resident rather than just spectators.",
+            "translation": "这座岛的人口总计五千，统计的是所有居民，而不只是观众。",
+            "level": 1
+          },
+          {
+            "cloze": "The census counts the entire ____, including babies and residents who never attend performances.",
+            "translation": "人口普查统计全部人口，包括婴儿和从不观看演出的居民。",
+            "level": 2
+          },
+          {
+            "cloze": "The city's ____ rose as births exceeded deaths, even though no newcomers arrived.",
+            "translation": "尽管没有外来人员迁入，这座城市的人口仍因出生人数超过死亡人数而增加。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "audience",
+          "organization",
+          "chain"
+        ],
+        "collocations": [
+          "total population",
+          "population growth",
+          "urban population"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pork",
+    "word": "pork",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/pɔːrk/",
+      "uk": "/pɔːk/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "pork",
+        "pos": "n.",
+        "meaning": "猪肉",
+        "contexts": [
+          {
+            "cloze": "The label identifies this meat as ____, cut from a pig rather than a cow.",
+            "translation": "标签注明这是猪肉，取自猪而不是牛。",
+            "level": 1
+          },
+          {
+            "cloze": "For the dumpling filling, mince some ____, using pig meat rather than beef.",
+            "translation": "做饺子馅时，剁一些猪肉，用猪的肉而不是牛肉。",
+            "level": 2
+          },
+          {
+            "cloze": "She avoids ____ because her diet forbids pig meat but allows beef.",
+            "translation": "她不吃猪肉，因为她的饮食规定禁止吃猪的肉，但允许吃牛肉。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hardware",
+          "studio",
+          "organization"
+        ],
+        "collocations": [
+          "roast pork",
+          "ground pork",
+          "pork chop"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "portion",
+    "word": "portion",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈpɔːrʃən/",
+      "uk": "/ˈpɔːʃən/"
+    },
+    "forms": [
+      "portions"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "portion",
+        "pos": "n.",
+        "meaning": "部分",
+        "contexts": [
+          {
+            "cloze": "Only a small ____ of the wall collapsed; the rest remained standing.",
+            "translation": "只有一小部分墙体倒塌了，其余部分仍然矗立着。",
+            "level": 1
+          },
+          {
+            "cloze": "She read a ____ of the report, not the whole document.",
+            "translation": "她读了报告的一部分，而不是整份文件。",
+            "level": 2
+          },
+          {
+            "cloze": "We sold a ____ of our land and kept the remaining two acres.",
+            "translation": "我们卖掉了土地的一部分，保留了剩下的两英亩。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "issue",
+          "chain",
+          "technique"
+        ],
+        "collocations": [
+          "a small portion",
+          "a large portion",
+          "the remaining portion"
+        ]
+      }
+    ]
+  }
+]

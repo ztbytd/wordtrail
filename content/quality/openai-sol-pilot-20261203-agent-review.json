@@ -1,0 +1,1195 @@
+{
+  "schema": 1,
+  "kind": "agent-review",
+  "reviewDate": "2026-12-03",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "paidApiCalls": 0,
+  "source": {
+    "path": ".local/vocabulary-openai/sol-pilot-new-20261203/accepted.json",
+    "sha256": "daba945031c9ac1ea535196d0076c88970d67a8fb681249f664fc0468a99bc0f",
+    "entryCount": 5
+  },
+  "stateEvidence": {
+    "path": ".local/vocabulary-openai/sol-pilot-new-20261203/state.json",
+    "sha256": "1f7821390a16cc50694a36b38f068bda8dfbea12c39c749cf0d7d5e01b8823f4",
+    "model": "gpt-6.1-sol",
+    "requests": 2,
+    "promptTokens": 3076,
+    "completionTokens": 2320,
+    "estimatedUpperBoundUsd": 0.03089,
+    "amountIsActualBill": false
+  },
+  "method": {
+    "scope": "all five accepted entries; all 15 contexts; all 45 distractor substitutions",
+    "selection": "census of this five-entry output, not a random sample of the full vocabulary",
+    "independentJudgement": "先读取accepted并判断词条和逐项完整填句，再读取state机器复核结论；不以机器ok代替本次语言审查。",
+    "uniqueness": "只按英文完整句通常自然读法判断；不以中文译文或目标义提示排除第二答案；不临时补品牌、拟人或特殊附加场景。",
+    "checks": [
+      "词义与词性",
+      "美英IPA",
+      "名词屈折变化",
+      "搭配与目标完整句",
+      "英文与中文译文对应",
+      "每句每干扰项完整替换",
+      "published身份、POS、中文释义与标签区分",
+      "教学干扰强度与重复模式"
+    ],
+    "externalNetworkCalls": 0,
+    "filesModified": [
+      "content/quality/openai-sol-pilot-20261203-agent-review.json"
+    ]
+  },
+  "summary": {
+    "entries": 5,
+    "senses": 5,
+    "contexts": 15,
+    "distractorSubstitutions": 45,
+    "structureErrors": 0,
+    "confirmedSubstantiveLanguageErrors": 0,
+    "confirmedOrdinarySecondAnswers": 0,
+    "unresolvedPublishedLabels": 0,
+    "uniqueDistractorIds": [
+      "basis",
+      "tone",
+      "finance"
+    ],
+    "sameDistractorSetUsedByEntries": 5,
+    "grammarShortcutContexts": [
+      "elephant:C2"
+    ],
+    "languageOutcome": "no-substantive-language-error-found-in-this-five-entry-sample",
+    "teachingQualityOutcome": "revision-recommended-before-quality-scale-up",
+    "publicationApproved": false
+  },
+  "findings": [
+    {
+      "id": "repeated-weak-distractors",
+      "severity": "teaching-quality",
+      "affectedEntries": [
+        "basket",
+        "ceiling",
+        "elephant",
+        "flour",
+        "factory"
+      ],
+      "evidence": "所有5词的3个distractors依次都是basis/tone/finance，三个抽象名词与篮子、天花板、大象、面粉、工厂的实体义差距很大。",
+      "effect": "本轮唯一性较容易满足；学习者可能无需掌握目标词就能依类别或记住固定错误项选择。它不能证明模型能产出较强的同类干扰题。"
+    },
+    {
+      "id": "article-shortcut",
+      "severity": "teaching-quality",
+      "affectedContexts": [
+        "elephant:C2"
+      ],
+      "evidence": "We watched an ____ spray water over its enormous body. 三个干扰词basis/tone/finance均辅音开头。",
+      "effect": "仅凭an即可排除全部干扰项；改为the并保留充分的英文动物特征线索。"
+    }
+  ],
+  "limitations": [
+    "样本只有5词，且全为名词，不能外推到动词、形容词、多义项、短语或全量词库。",
+    "这5词的候选较弱；5/5机器接受和本次未发现语言错误，不是总体错误率或教学有效性的统计证明。",
+    "IPA依据常见英语读音知识做代理检查，没有调用外部词典或语音服务逐项核验。",
+    "零付费修订段仅给候选与英文线索建议，没有修改accepted/state，也没有沿用原机器QA为新候选背书；应用后须重新完成逐句替换与翻译核对。",
+    "本报告为agent-review，humanReviewed与publicationApproved始终为false。"
+  ],
+  "recommendation": "保留原始accepted/state作为证据。先免费改进每词候选池与必要英文clue，完成新45项替换复核，再评估是否继续小批付费调用；本报告不构成发布或扩量批准。",
+  "entries": [
+    {
+      "entryId": "basket",
+      "entryHash": "04923556a237404944e37b48017518517f2cd3637ae01638db311f0199b6b2cb",
+      "statusObserved": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "languageOutcome": "agent-found-no-substantive-language-error",
+      "structureErrors": [],
+      "lexicalChecks": {
+        "pos": {
+          "observed": "n.",
+          "assessment": "consistent-with-target-sense"
+        },
+        "meaning": {
+          "observed": "篮子",
+          "assessment": "名词篮子对应准确。"
+        },
+        "ipa": {
+          "observed": {
+            "us": "/ˈbæskɪt/",
+            "uk": "/ˈbɑːskɪt/"
+          },
+          "assessment": "美音/bæ/、英音/bɑː/及后续音节均属常见转写。",
+          "externalDictionaryVerification": false
+        },
+        "forms": {
+          "observed": [
+            "baskets"
+          ],
+          "assessment": "baskets为正确名词复数。"
+        },
+        "collocations": {
+          "observed": [
+            "a wicker basket",
+            "a picnic basket",
+            "a basket of fruit"
+          ],
+          "assessment": "agent-found-natural"
+        }
+      },
+      "publishedLabels": [
+        {
+          "id": "basis",
+          "word": "basis",
+          "meaning": "基础；根据",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "tone",
+          "word": "tone",
+          "meaning": "语气；音调",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "finance",
+          "word": "finance",
+          "meaning": "财政；金融",
+          "pos": "n.",
+          "published": true
+        }
+      ],
+      "contexts": [
+        {
+          "contextId": "basket:C1",
+          "contextIndex": 1,
+          "cloze": "She carried fresh apples home in a woven ____.",
+          "translation": "她用一个编织篮子把新鲜苹果提回了家。",
+          "targetFilled": "She carried fresh apples home in a woven basket.",
+          "targetPlausible": true,
+          "targetAssessment": "编织、柳条、提手、野餐容器均自然支持篮子。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "She carried fresh apples home in a woven basis.",
+              "plausible": false,
+              "reason": "basis表示基础或根据，in a woven basis不是盛放苹果的实体容器搭配。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "She carried fresh apples home in a woven tone.",
+              "plausible": false,
+              "reason": "tone表示语气、音调，不能成为装苹果并提回家的编织容器。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "She carried fresh apples home in a woven finance.",
+              "plausible": false,
+              "reason": "finance表示财政、金融，a woven finance也不能指可提走苹果的容器。"
+            }
+          ]
+        },
+        {
+          "contextId": "basket:C2",
+          "contextIndex": 2,
+          "cloze": "The wicker ____ has two handles for carrying groceries.",
+          "translation": "这个柳条篮子有两个提手，方便提购物品。",
+          "targetFilled": "The wicker basket has two handles for carrying groceries.",
+          "targetPlausible": true,
+          "targetAssessment": "编织、柳条、提手、野餐容器均自然支持篮子。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "The wicker basis has two handles for carrying groceries.",
+              "plausible": false,
+              "reason": "basis没有用于提购物品的两个实体提手，wicker basis不是通常的容器名称。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "The wicker tone has two handles for carrying groceries.",
+              "plausible": false,
+              "reason": "wicker tone不能指有两个提手的柳条容器。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "The wicker finance has two handles for carrying groceries.",
+              "plausible": false,
+              "reason": "wicker finance不能指有提手、可装购物品的实体。"
+            }
+          ]
+        },
+        {
+          "contextId": "basket:C3",
+          "contextIndex": 3,
+          "cloze": "He placed a folded blanket inside the picnic ____.",
+          "translation": "他把一条折好的毯子放进了野餐篮。",
+          "targetFilled": "He placed a folded blanket inside the picnic basket.",
+          "targetPlausible": true,
+          "targetAssessment": "编织、柳条、提手、野餐容器均自然支持篮子。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "He placed a folded blanket inside the picnic basis.",
+              "plausible": false,
+              "reason": "picnic basis不能形成可把毯子放进去的空间。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "He placed a folded blanket inside the picnic tone.",
+              "plausible": false,
+              "reason": "picnic tone没有容纳折叠毯子的内部。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "He placed a folded blanket inside the picnic finance.",
+              "plausible": false,
+              "reason": "picnic finance不能成为存放毯子的野餐器具。"
+            }
+          ]
+        }
+      ],
+      "teachingQuality": {
+        "outcome": "revision-recommended",
+        "issues": [
+          "与其余四词完全重复basis/tone/finance；三者均抽象，实体词可凭类别排除，练习难度与选项多样性偏低。"
+        ]
+      },
+      "zeroPaidRevisionProposal": {
+        "kind": "agent-suggestion-only",
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "originalOutputModified": false,
+        "requiresFreshContextSubstitutionReview": true,
+        "candidates": [
+          {
+            "id": "tank",
+            "word": "tank",
+            "meaning": "水箱；油箱",
+            "pos": "n.",
+            "published": true
+          },
+          {
+            "id": "frame",
+            "word": "frame",
+            "meaning": "框架；画框",
+            "pos": "n.",
+            "published": true
+          },
+          {
+            "id": "sheet",
+            "word": "sheet",
+            "meaning": "张；床单",
+            "pos": "n.",
+            "published": true
+          }
+        ],
+        "contexts": [
+          {
+            "contextId": "basket:C1",
+            "proposedCloze": "She carried the apples in a woven ____ with an open top, a firm base, and a handle."
+          },
+          {
+            "contextId": "basket:C2",
+            "proposedCloze": "The wicker ____ has two handles and woven sides that hold loose groceries inside."
+          },
+          {
+            "contextId": "basket:C3",
+            "proposedCloze": "He lifted the picnic ____ by its handle; plates and sandwiches lay inside its woven walls."
+          }
+        ],
+        "notes": [
+          "sheet能自然用于包裹并携带苹果，因此不能直接继承原C1的唯一性；增加有底、有侧壁、有提手的敞口容器线索。",
+          "frame与tank都是实体竞争词；woven sides及存放松散物品的完整容器结构用于排除它们。"
+        ]
+      }
+    },
+    {
+      "entryId": "ceiling",
+      "entryHash": "48f2cdaf20294f1108e8c4648b5adb3c76fb6049d16383333e69a6bbf56f7945",
+      "statusObserved": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "languageOutcome": "agent-found-no-substantive-language-error",
+      "structureErrors": [],
+      "lexicalChecks": {
+        "pos": {
+          "observed": "n.",
+          "assessment": "consistent-with-target-sense"
+        },
+        "meaning": {
+          "observed": "天花板",
+          "assessment": "名词天花板对应准确。"
+        },
+        "ipa": {
+          "observed": {
+            "us": "/ˈsiːlɪŋ/",
+            "uk": "/ˈsiːlɪŋ/"
+          },
+          "assessment": "美英/ˈsiːlɪŋ/转写无异常。",
+          "externalDictionaryVerification": false
+        },
+        "forms": {
+          "observed": [
+            "ceilings"
+          ],
+          "assessment": "ceilings为正确名词复数。"
+        },
+        "collocations": {
+          "observed": [
+            "a high ceiling",
+            "a low ceiling",
+            "paint the ceiling"
+          ],
+          "assessment": "agent-found-natural"
+        }
+      },
+      "publishedLabels": [
+        {
+          "id": "basis",
+          "word": "basis",
+          "meaning": "基础；根据",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "tone",
+          "word": "tone",
+          "meaning": "语气；音调",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "finance",
+          "word": "finance",
+          "meaning": "财政；金融",
+          "pos": "n.",
+          "published": true
+        }
+      ],
+      "contexts": [
+        {
+          "contextId": "ceiling:C1",
+          "contextIndex": 1,
+          "cloze": "A lamp hangs from the ____ above our dining table.",
+          "translation": "一盏灯从我们餐桌上方的天花板垂下来。",
+          "targetFilled": "A lamp hangs from the ceiling above our dining table.",
+          "targetPlausible": true,
+          "targetAssessment": "吊灯悬挂、蜘蛛在头顶爬行及水渍粉刷均是天花板的自然场景。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "A lamp hangs from the basis above our dining table.",
+              "plausible": false,
+              "reason": "basis不能按base底座替读，hangs from the basis在此不是房间顶部灯具悬挂点的通常表达。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "A lamp hangs from the tone above our dining table.",
+              "plausible": false,
+              "reason": "tone是声音或语气，也不是餐桌上方承受吊灯的室内表面。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "A lamp hangs from the finance above our dining table.",
+              "plausible": false,
+              "reason": "finance是抽象财务概念，不是吊灯悬挂的实体表面。"
+            }
+          ]
+        },
+        {
+          "contextId": "ceiling:C2",
+          "contextIndex": 2,
+          "cloze": "Lying in bed, she watched a spider cross the ____.",
+          "translation": "她躺在床上，看着一只蜘蛛爬过天花板。",
+          "targetFilled": "Lying in bed, she watched a spider cross the ceiling.",
+          "targetPlausible": true,
+          "targetAssessment": "吊灯悬挂、蜘蛛在头顶爬行及水渍粉刷均是天花板的自然场景。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "Lying in bed, she watched a spider cross the basis.",
+              "plausible": false,
+              "reason": "spider cross the basis不是蜘蛛在房间实体表面爬行的通常表达。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "Lying in bed, she watched a spider cross the tone.",
+              "plausible": false,
+              "reason": "cross the tone不能指蜘蛛爬过实体表面；不能另造声音可视化等情境。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "Lying in bed, she watched a spider cross the finance.",
+              "plausible": false,
+              "reason": "蜘蛛不能爬过抽象finance；没有部门楼层等其他实体名词。"
+            }
+          ]
+        },
+        {
+          "contextId": "ceiling:C3",
+          "contextIndex": 3,
+          "cloze": "The room's ____ needs painting because water has stained it.",
+          "translation": "这个房间的天花板被水弄出了污渍，需要粉刷。",
+          "targetFilled": "The room's ceiling needs painting because water has stained it.",
+          "targetPlausible": true,
+          "targetAssessment": "吊灯悬挂、蜘蛛在头顶爬行及水渍粉刷均是天花板的自然场景。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "The room's basis needs painting because water has stained it.",
+              "plausible": false,
+              "reason": "room’s basis不是通常需要因水渍而粉刷的房间表面。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "The room's tone needs painting because water has stained it.",
+              "plausible": false,
+              "reason": "tone即使引申为色调，也不是被水弄脏后可直接粉刷的表面；tone needs painting不自然。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "The room's finance needs painting because water has stained it.",
+              "plausible": false,
+              "reason": "room’s finance不是会被水渍弄脏、需要粉刷的实体。"
+            }
+          ]
+        }
+      ],
+      "teachingQuality": {
+        "outcome": "revision-recommended",
+        "issues": [
+          "与其余四词完全重复basis/tone/finance；三者均抽象，实体词可凭类别排除，练习难度与选项多样性偏低。"
+        ]
+      },
+      "zeroPaidRevisionProposal": {
+        "kind": "agent-suggestion-only",
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "originalOutputModified": false,
+        "requiresFreshContextSubstitutionReview": true,
+        "candidates": [
+          {
+            "id": "counter",
+            "word": "counter",
+            "meaning": "柜台",
+            "pos": "n.",
+            "published": true
+          },
+          {
+            "id": "platform",
+            "word": "platform",
+            "meaning": "站台；平台",
+            "pos": "n.",
+            "published": true
+          },
+          {
+            "id": "column",
+            "word": "column",
+            "meaning": "柱子；专栏；列",
+            "pos": "n.",
+            "published": true
+          }
+        ],
+        "contexts": [
+          {
+            "contextId": "ceiling:C1",
+            "proposedCloze": "The lamp hangs from the ____, the flat interior surface that closes the top of the room."
+          },
+          {
+            "contextId": "ceiling:C2",
+            "proposedCloze": "Lying in bed, she watched a spider crawl across the ____, the plastered surface directly overhead."
+          },
+          {
+            "contextId": "ceiling:C3",
+            "proposedCloze": "A roof leak stained the ____ above our heads, so we must repaint the room’s top interior surface."
+          }
+        ],
+        "notes": [
+          "原C2中蜘蛛也能爬过counter/platform，原C3中counter/column也会有水渍、需要粉刷。换入实体候选必须同步加入室内顶部表面的英文空间线索。",
+          "保留三个情境的动作差异，避免仅凭抽象/实体类别排除。"
+        ]
+      }
+    },
+    {
+      "entryId": "elephant",
+      "entryHash": "41094cee46896023f1796d0e2328a110204339bba4156720c8fa045e2bbe166d",
+      "statusObserved": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "languageOutcome": "agent-found-no-substantive-language-error",
+      "structureErrors": [],
+      "lexicalChecks": {
+        "pos": {
+          "observed": "n.",
+          "assessment": "consistent-with-target-sense"
+        },
+        "meaning": {
+          "observed": "大象",
+          "assessment": "名词大象对应准确。"
+        },
+        "ipa": {
+          "observed": {
+            "us": "/ˈeləfənt/",
+            "uk": "/ˈelɪfənt/"
+          },
+          "assessment": "美音中间弱读/ə/与英音/ɪ/是可接受转写差异，未见错误。",
+          "externalDictionaryVerification": false
+        },
+        "forms": {
+          "observed": [
+            "elephants"
+          ],
+          "assessment": "elephants为正确名词复数。"
+        },
+        "collocations": {
+          "observed": [
+            "an elephant herd",
+            "an elephant's trunk",
+            "an African elephant"
+          ],
+          "assessment": "agent-found-natural"
+        }
+      },
+      "publishedLabels": [
+        {
+          "id": "basis",
+          "word": "basis",
+          "meaning": "基础；根据",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "tone",
+          "word": "tone",
+          "meaning": "语气；音调",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "finance",
+          "word": "finance",
+          "meaning": "财政；金融",
+          "pos": "n.",
+          "published": true
+        }
+      ],
+      "contexts": [
+        {
+          "contextId": "elephant:C1",
+          "contextIndex": 1,
+          "cloze": "The ____ used its long trunk to lift a branch.",
+          "translation": "这头大象用长鼻子举起了一根树枝。",
+          "targetFilled": "The elephant used its long trunk to lift a branch.",
+          "targetPlausible": true,
+          "targetAssessment": "长鼻举物、向庞大身体喷水、象牙周围伤口均为大象的自然场景。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "The basis used its long trunk to lift a branch.",
+              "plausible": false,
+              "reason": "basis不指有长鼻并能举树枝的动物。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "The tone used its long trunk to lift a branch.",
+              "plausible": false,
+              "reason": "tone不指有长鼻并能举树枝的动物。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "The finance used its long trunk to lift a branch.",
+              "plausible": false,
+              "reason": "finance不指有长鼻并能举树枝的动物。"
+            }
+          ]
+        },
+        {
+          "contextId": "elephant:C2",
+          "contextIndex": 2,
+          "cloze": "We watched an ____ spray water over its enormous body.",
+          "translation": "我们看着一头大象往它庞大的身躯上喷水。",
+          "targetFilled": "We watched an elephant spray water over its enormous body.",
+          "targetPlausible": true,
+          "targetAssessment": "长鼻举物、向庞大身体喷水、象牙周围伤口均为大象的自然场景。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "We watched an basis spray water over its enormous body.",
+              "plausible": false,
+              "reason": "an basis首先违反不定冠词的语音搭配，basis也没有能向自身喷水的动物身体。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "We watched an tone spray water over its enormous body.",
+              "plausible": false,
+              "reason": "an tone首先违反不定冠词的语音搭配，tone也没有能喷水的动物身体。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "We watched an finance spray water over its enormous body.",
+              "plausible": false,
+              "reason": "an finance首先违反不定冠词的语音搭配，finance也没有能喷水的动物身体。"
+            }
+          ]
+        },
+        {
+          "contextId": "elephant:C3",
+          "contextIndex": 3,
+          "cloze": "The keeper checked the ____ for injuries around its tusks.",
+          "translation": "饲养员检查了这头大象的象牙周围是否有伤。",
+          "targetFilled": "The keeper checked the elephant for injuries around its tusks.",
+          "targetPlausible": true,
+          "targetAssessment": "长鼻举物、向庞大身体喷水、象牙周围伤口均为大象的自然场景。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "The keeper checked the basis for injuries around its tusks.",
+              "plausible": false,
+              "reason": "basis没有象牙，keeper也不能按通常动物照护场景检查它的象牙周围。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "The keeper checked the tone for injuries around its tusks.",
+              "plausible": false,
+              "reason": "tone没有象牙，不能接受这样的动物伤口检查。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "The keeper checked the finance for injuries around its tusks.",
+              "plausible": false,
+              "reason": "finance没有象牙，也不是饲养员检查的动物。"
+            }
+          ]
+        }
+      ],
+      "teachingQuality": {
+        "outcome": "revision-recommended",
+        "issues": [
+          "与其余四词完全重复basis/tone/finance；三者均抽象，实体词可凭类别排除，练习难度与选项多样性偏低。",
+          "C2中an只与elephant搭配，basis/tone/finance三个辅音开头词可凭冠词排除。"
+        ]
+      },
+      "zeroPaidRevisionProposal": {
+        "kind": "agent-suggestion-only",
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "originalOutputModified": false,
+        "requiresFreshContextSubstitutionReview": true,
+        "candidates": [
+          {
+            "id": "actor",
+            "word": "actor",
+            "meaning": "演员",
+            "pos": "n.",
+            "published": true
+          },
+          {
+            "id": "chef",
+            "word": "chef",
+            "meaning": "厨师",
+            "pos": "n.",
+            "published": true
+          },
+          {
+            "id": "merchant",
+            "word": "merchant",
+            "meaning": "商人",
+            "pos": "n.",
+            "published": true
+          }
+        ],
+        "contexts": [
+          {
+            "contextId": "elephant:C1",
+            "proposedCloze": "The ____ used its long trunk to lift a branch while standing on four huge legs."
+          },
+          {
+            "contextId": "elephant:C2",
+            "proposedCloze": "We watched the ____ use its long trunk to spray water over its enormous, four-legged body."
+          },
+          {
+            "contextId": "elephant:C3",
+            "proposedCloze": "The keeper checked the ____ for injuries around its tusks."
+          }
+        ],
+        "notes": [
+          "所选三个原curated候选都是真实可解析的人物名词，比抽象名词更接近实体生物类别，但仍不是动物词的充分近邻库。",
+          "原C2的an改为the，避免冠词直接泄漏答案；增加长鼻与四足身体的英文生理特征。",
+          "现published同POS动物名词不足是词库条件限制；本建议不能证明干扰难度已充分。"
+        ]
+      }
+    },
+    {
+      "entryId": "flour",
+      "entryHash": "8e47456f7f3e454af79d42e997caeb16980667d377db2cd6c11958432c4e0c05",
+      "statusObserved": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "languageOutcome": "agent-found-no-substantive-language-error",
+      "structureErrors": [],
+      "lexicalChecks": {
+        "pos": {
+          "observed": "n.",
+          "assessment": "consistent-with-target-sense"
+        },
+        "meaning": {
+          "observed": "面粉",
+          "assessment": "不可数名词面粉对应准确；pastry此处指烘焙面团，译文与上下文一致。"
+        },
+        "ipa": {
+          "observed": {
+            "us": "/ˈflaʊɚ/",
+            "uk": "/ˈflaʊə/"
+          },
+          "assessment": "美音/ˈflaʊɚ/与非卷舌英音/ˈflaʊə/均可接受。",
+          "externalDictionaryVerification": false
+        },
+        "forms": {
+          "observed": [],
+          "assessment": "常用物质名词义未生成复数或动词变形，恰当。"
+        },
+        "collocations": {
+          "observed": [
+            "wheat flour",
+            "plain flour",
+            "a bag of flour"
+          ],
+          "assessment": "agent-found-natural"
+        }
+      },
+      "publishedLabels": [
+        {
+          "id": "basis",
+          "word": "basis",
+          "meaning": "基础；根据",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "tone",
+          "word": "tone",
+          "meaning": "语气；音调",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "finance",
+          "word": "finance",
+          "meaning": "财政；金融",
+          "pos": "n.",
+          "published": true
+        }
+      ],
+      "contexts": [
+        {
+          "contextId": "flour:C1",
+          "contextIndex": 1,
+          "cloze": "Mix the ____ with water to make bread dough.",
+          "translation": "把面粉和水混合，做成面包面团。",
+          "targetFilled": "Mix the flour with water to make bread dough.",
+          "targetPlausible": true,
+          "targetAssessment": "面粉加水做面团、撒粉防粘、磨小麦供面包店均自然。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "Mix the basis with water to make bread dough.",
+              "plausible": false,
+              "reason": "basis不能按base原料替读；mix the basis with water不是制作面包面团的通常原料表达。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "Mix the tone with water to make bread dough.",
+              "plausible": false,
+              "reason": "tone不是可与水混成面包面团的物质，声音混合的比喻不能解释真实烘焙动作。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "Mix the finance with water to make bread dough.",
+              "plausible": false,
+              "reason": "finance不是与水混合后成为面包面团的食品原料。"
+            }
+          ]
+        },
+        {
+          "contextId": "flour:C2",
+          "contextIndex": 2,
+          "cloze": "Dust the rolling pin with ____ so the pastry won't stick.",
+          "translation": "在擀面杖上撒些面粉，这样酥皮面团就不会粘上去。",
+          "targetFilled": "Dust the rolling pin with flour so the pastry won't stick.",
+          "targetPlausible": true,
+          "targetAssessment": "面粉加水做面团、撒粉防粘、磨小麦供面包店均自然。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "Dust the rolling pin with basis so the pastry won't stick.",
+              "plausible": false,
+              "reason": "basis不是可撒在擀面杖上的防粘粉末。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "Dust the rolling pin with tone so the pastry won't stick.",
+              "plausible": false,
+              "reason": "tone不是烘焙时撒在擀面杖上防止面团粘连的粉末；不能临时补入某色号商品。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "Dust the rolling pin with finance so the pastry won't stick.",
+              "plausible": false,
+              "reason": "finance不是能撒在擀面杖上的物质。"
+            }
+          ]
+        },
+        {
+          "contextId": "flour:C3",
+          "contextIndex": 3,
+          "cloze": "The mill grinds wheat into ____ for local bakeries.",
+          "translation": "这家磨坊把小麦磨成面粉，供应当地的面包店。",
+          "targetFilled": "The mill grinds wheat into flour for local bakeries.",
+          "targetPlausible": true,
+          "targetAssessment": "面粉加水做面团、撒粉防粘、磨小麦供面包店均自然。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "The mill grinds wheat into basis for local bakeries.",
+              "plausible": false,
+              "reason": "grinds wheat into basis不自然，basis也不是磨坊将小麦磨出的烘焙粉料名称。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "The mill grinds wheat into tone for local bakeries.",
+              "plausible": false,
+              "reason": "磨坊磨小麦产出的供面包店使用的物质不是音调tone。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "The mill grinds wheat into finance for local bakeries.",
+              "plausible": false,
+              "reason": "将小麦磨成烘焙粉料是实体加工；finance只可在额外经济比喻中表达价值转化，非本句通常读法。"
+            }
+          ]
+        }
+      ],
+      "teachingQuality": {
+        "outcome": "revision-recommended",
+        "issues": [
+          "与其余四词完全重复basis/tone/finance；三者均抽象，实体词可凭类别排除，练习难度与选项多样性偏低。"
+        ]
+      },
+      "zeroPaidRevisionProposal": {
+        "kind": "agent-suggestion-only",
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "originalOutputModified": false,
+        "requiresFreshContextSubstitutionReview": true,
+        "candidates": [
+          {
+            "id": "dust",
+            "word": "dust",
+            "meaning": "灰尘；尘土",
+            "pos": "n.",
+            "published": true
+          },
+          {
+            "id": "protein",
+            "word": "protein",
+            "meaning": "蛋白质",
+            "pos": "n.",
+            "published": true
+          },
+          {
+            "id": "fuel",
+            "word": "fuel",
+            "meaning": "燃料",
+            "pos": "n.",
+            "published": true
+          }
+        ],
+        "contexts": [
+          {
+            "contextId": "flour:C1",
+            "proposedCloze": "Use wheat ____—the edible powder milled from the grain—to make the ordinary bread dough."
+          },
+          {
+            "contextId": "flour:C2",
+            "proposedCloze": "The baker dusted the rolling pin with wheat ____ taken from the bag of milled grain."
+          },
+          {
+            "contextId": "flour:C3",
+            "proposedCloze": "The mill grinds wheat into ____ for local bakeries."
+          }
+        ],
+        "notes": [
+          "三项都是物质名词；dust与protein比抽象finance/tone更需要词义区分。",
+          "不能直接继承原C1/C2的QA：protein powder可进入某些烘焙配方，dust也能指粉末。需要以普通面包原料、磨制谷物成品等英文线索重新审查；不得只用中文译文排除。",
+          "若新句仍允许通常烘焙读法，继续免费改句或改选其他curated候选；本建议未代替新候选逐句复核。"
+        ]
+      }
+    },
+    {
+      "entryId": "factory",
+      "entryHash": "cb6af12efefc06048cd589ded2805d5d3be9d8334aff59f7ec869de998892961",
+      "statusObserved": "draft",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "languageOutcome": "agent-found-no-substantive-language-error",
+      "structureErrors": [],
+      "lexicalChecks": {
+        "pos": {
+          "observed": "n.",
+          "assessment": "consistent-with-target-sense"
+        },
+        "meaning": {
+          "observed": "工厂",
+          "assessment": "名词工厂对应准确。"
+        },
+        "ipa": {
+          "observed": {
+            "us": "/ˈfæktɚi/",
+            "uk": "/ˈfæktəri/"
+          },
+          "assessment": "美音弱读卷舌/ɚ/与英音/ə/均可接受；未见异常。",
+          "externalDictionaryVerification": false
+        },
+        "forms": {
+          "observed": [
+            "factories"
+          ],
+          "assessment": "factories为正确名词复数。"
+        },
+        "collocations": {
+          "observed": [
+            "a car factory",
+            "a factory worker",
+            "a factory floor"
+          ],
+          "assessment": "agent-found-natural"
+        }
+      },
+      "publishedLabels": [
+        {
+          "id": "basis",
+          "word": "basis",
+          "meaning": "基础；根据",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "tone",
+          "word": "tone",
+          "meaning": "语气；音调",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "finance",
+          "word": "finance",
+          "meaning": "财政；金融",
+          "pos": "n.",
+          "published": true
+        }
+      ],
+      "contexts": [
+        {
+          "contextId": "factory:C1",
+          "contextIndex": 1,
+          "cloze": "This ____ uses automated machines to manufacture car engines.",
+          "translation": "这家工厂使用自动化机器制造汽车发动机。",
+          "targetFilled": "This factory uses automated machines to manufacture car engines.",
+          "targetPlausible": true,
+          "targetAssessment": "自动机器制造发动机、factory floor戴安全帽、装配线故障停产均自然。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "This basis uses automated machines to manufacture car engines.",
+              "plausible": false,
+              "reason": "This basis不能按base基地或factory工厂替读，通常不会作为使用机器制造发动机的场所主体。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "This tone uses automated machines to manufacture car engines.",
+              "plausible": false,
+              "reason": "This tone不是使用机器制造汽车发动机的机构或场所。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "This finance uses automated machines to manufacture car engines.",
+              "plausible": false,
+              "reason": "This finance不是通常可指制造汽车发动机场所的表达；需另补金融公司等实体名词。"
+            }
+          ]
+        },
+        {
+          "contextId": "factory:C2",
+          "contextIndex": 2,
+          "cloze": "Workers must wear safety helmets on the ____ floor.",
+          "translation": "工人在工厂车间里必须戴安全帽。",
+          "targetFilled": "Workers must wear safety helmets on the factory floor.",
+          "targetPlausible": true,
+          "targetAssessment": "自动机器制造发动机、factory floor戴安全帽、装配线故障停产均自然。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "Workers must wear safety helmets on the basis floor.",
+              "plausible": false,
+              "reason": "basis floor不是本句通常的工业车间名称。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "Workers must wear safety helmets on the tone floor.",
+              "plausible": false,
+              "reason": "tone floor不是本句通常需工人戴安全帽的工作场所名称；不能补入品牌名称。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "Workers must wear safety helmets on the finance floor.",
+              "plausible": false,
+              "reason": "finance floor不是这里通常的工业车间表达。若另设财务部门所在楼层且正在施工，需要额外命名和施工条件，不据此计为通常第二答案。"
+            }
+          ]
+        },
+        {
+          "contextId": "factory:C3",
+          "contextIndex": 3,
+          "cloze": "The ____ stopped production when its assembly line broke.",
+          "translation": "这家工厂的装配线发生故障后，工厂停止了生产。",
+          "targetFilled": "The factory stopped production when its assembly line broke.",
+          "targetPlausible": true,
+          "targetAssessment": "自动机器制造发动机、factory floor戴安全帽、装配线故障停产均自然。",
+          "translationAssessment": "agent-found-consistent",
+          "alternatives": [
+            {
+              "distractorId": "basis",
+              "word": "basis",
+              "filled": "The basis stopped production when its assembly line broke.",
+              "plausible": false,
+              "reason": "basis不是有装配线并停止生产的工业场所主体。"
+            },
+            {
+              "distractorId": "tone",
+              "word": "tone",
+              "filled": "The tone stopped production when its assembly line broke.",
+              "plausible": false,
+              "reason": "tone不是有装配线并停止生产的工业场所主体。"
+            },
+            {
+              "distractorId": "finance",
+              "word": "finance",
+              "filled": "The finance stopped production when its assembly line broke.",
+              "plausible": false,
+              "reason": "finance若代指财务部门也不通常拥有制造装配线；为其另补工厂、公司等实体身份超出了本句通常读法。"
+            }
+          ]
+        }
+      ],
+      "teachingQuality": {
+        "outcome": "revision-recommended",
+        "issues": [
+          "与其余四词完全重复basis/tone/finance；三者均抽象，实体词可凭类别排除，练习难度与选项多样性偏低。"
+        ]
+      },
+      "zeroPaidRevisionProposal": {
+        "kind": "agent-suggestion-only",
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "originalOutputModified": false,
+        "requiresFreshContextSubstitutionReview": true,
+        "candidates": [
+          {
+            "id": "clinic",
+            "word": "clinic",
+            "meaning": "诊所",
+            "pos": "n.",
+            "published": true
+          },
+          {
+            "id": "studio",
+            "word": "studio",
+            "meaning": "工作室；演播室",
+            "pos": "n.",
+            "published": true
+          },
+          {
+            "id": "temple",
+            "word": "temple",
+            "meaning": "寺庙；庙宇",
+            "pos": "n.",
+            "published": true
+          }
+        ],
+        "contexts": [
+          {
+            "contextId": "factory:C1",
+            "proposedCloze": "This ____ uses an industrial assembly line to manufacture hundreds of identical car engines every day."
+          },
+          {
+            "contextId": "factory:C2",
+            "proposedCloze": "On the ____ floor, machines pass car engines along a conveyor for mass production, and workers must wear safety helmets."
+          },
+          {
+            "contextId": "factory:C3",
+            "proposedCloze": "The ____ stopped mass-producing car engines when its industrial assembly line broke."
+          }
+        ],
+        "notes": [
+          "三个候选都是实体场所。原C2中studio/clinic/temple在施工或拍摄时都可能要求安全帽，不能直接换词后保留原句。",
+          "加入发动机、连续工业装配线和大量同品生产的英文事实；studio的一般production不等于工业批量制造。"
+        ]
+      }
+    }
+  ]
+}

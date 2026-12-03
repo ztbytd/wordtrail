@@ -1,0 +1,735 @@
+{
+  "schema": 1,
+  "kind": "vocabulary-application-release-check",
+  "label": "应用发布数据检查",
+  "frozen": true,
+  "checkedAt": "2026-12-03T14:29:13.921Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "passed": true,
+  "apiCalls": 0,
+  "canonicalChanged": false,
+  "computedStats": {
+    "books": 3,
+    "wordsPerBook": {
+      "cet4": 6122,
+      "cet6": 7707,
+      "gd-upgrade": 3052
+    },
+    "lexemesPerBook": {
+      "cet4": 6112,
+      "cet6": 7697,
+      "gd-upgrade": 3044
+    },
+    "sensesPerBook": {
+      "cet4": 6122,
+      "cet6": 7707,
+      "gd-upgrade": 3052
+    },
+    "phrasesPerBook": {
+      "cet4": 5,
+      "cet6": 5,
+      "gd-upgrade": 6
+    },
+    "uniqueLexemes": 8064,
+    "uniqueSenses": 8074,
+    "contexts": 24147,
+    "lessons": 5073,
+    "contentVersion": "40a33982e5e1"
+  },
+  "computedStatsHash": "2db245a57598b20a27b66e4ef3f3fb4c3af4951951f4633deb2009317a2140c9",
+  "bindings": [
+    {
+      "file": "content/books.json",
+      "sha256": "bd298a60d00d6b87c16ec01bd1211d630e94ce1fb3f11c5dd825ddf445d74363",
+      "bytes": 490675
+    },
+    {
+      "file": "content/aliases.json",
+      "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+      "bytes": 4
+    },
+    {
+      "file": "content/published-ids.json",
+      "sha256": "1bee2a50508dd5d0aef17ca48e289c54574e26fe7d3b3c752e7c1e66880f4abf",
+      "bytes": 98527
+    },
+    {
+      "file": "content/review-evidence/content-release-20261203-publication-receipt.json",
+      "sha256": "1e40bafab2f799150ce92b6ed6a47fd4520763506f4bfb65624457907e29a7b0",
+      "bytes": 130080
+    },
+    {
+      "file": "content/review-evidence/curriculum-memberships-20261203-final.json",
+      "sha256": "44707c38ecb11490ec57a07f2332ed7579da35be168240fb60f137a9d26d6f3a",
+      "bytes": 11549713
+    },
+    {
+      "file": "content/review-evidence/curriculum-published-baseline-20261203.json",
+      "sha256": "2427435973958bef03e003338e2fbfd6b7ca88639f4e7aa8d435b6239767a218",
+      "bytes": 531211
+    },
+    {
+      "file": "content/words/cet4-campus.json",
+      "sha256": "769034ff4f77ca6ca85e8d4d720f5ab15dc9b28fc502e625b9467964ac269307",
+      "bytes": 13364
+    },
+    {
+      "file": "content/words/cet4-core01.json",
+      "sha256": "dc4ecf73d4fb1bd567beb7e152f9fe6d8e753bf06898cb4d80089eb461e9bc46",
+      "bytes": 19621
+    },
+    {
+      "file": "content/words/cet4-core02.json",
+      "sha256": "a6d02ba5b3f3a523520bed6c5bc1953a6bd16635e0359ff44f6627ee22e9511d",
+      "bytes": 19537
+    },
+    {
+      "file": "content/words/cet4-core03.json",
+      "sha256": "f9963e7144de6350f538324ead70382168924a27d7eaebd080b5920b96c3f9ca",
+      "bytes": 20181
+    },
+    {
+      "file": "content/words/cet4-core04.json",
+      "sha256": "310bec8d88f8661752fab71a1dd18ee3dfba7e531d449966e99fe2406a425c8a",
+      "bytes": 20008
+    },
+    {
+      "file": "content/words/cet4-core05.json",
+      "sha256": "8059c78c6382326830e24b1309c2b0a99f1b01e84c870dba67661bbc66b531d2",
+      "bytes": 19945
+    },
+    {
+      "file": "content/words/cet4-core06.json",
+      "sha256": "461c67f48390dee2372fa3805184e55e2fe7fb63b836adfa2d83608358cbd651",
+      "bytes": 19961
+    },
+    {
+      "file": "content/words/cet4-core07.json",
+      "sha256": "157f03658c82b1e0e9f4d7bbbf08895274ab3d67c8f06da47708ae87641c42c9",
+      "bytes": 20380
+    },
+    {
+      "file": "content/words/cet4-core08.json",
+      "sha256": "5755616674b116d0664ba025501e02c68a5f11f7b3f0ecb30fb3fe3e01670904",
+      "bytes": 20603
+    },
+    {
+      "file": "content/words/cet4-core09.json",
+      "sha256": "7c302cd30f999a9696673ada917949c5c78f92bbeb1568e7ef5ee4e330ea751e",
+      "bytes": 20187
+    },
+    {
+      "file": "content/words/cet4-core10.json",
+      "sha256": "090039206164400035171c7b80fd09f3915bea1f32ca698b8d91ad942a45fe8f",
+      "bytes": 19739
+    },
+    {
+      "file": "content/words/cet4-core11.json",
+      "sha256": "6d9a179adc7af41451ffeb72b3b23711597d9079fc133cea8cb17ec49adb1ac1",
+      "bytes": 19997
+    },
+    {
+      "file": "content/words/cet4-core12.json",
+      "sha256": "224d0d52ea6ba0daf136b61eb91162495a38e5172f818d780beea3fcbc94747a",
+      "bytes": 20156
+    },
+    {
+      "file": "content/words/cet4-core13.json",
+      "sha256": "56fd6cd19fee376d417b8929c9282001a2c914fcc3712e0255939b17477b1612",
+      "bytes": 20065
+    },
+    {
+      "file": "content/words/cet4-core14.json",
+      "sha256": "d24954f2c9505e84f2f410545561f46f7a225c2f78e12fa1e188bba075fde34e",
+      "bytes": 20186
+    },
+    {
+      "file": "content/words/cet4-core15.json",
+      "sha256": "46a3c423b4f058b7b4754e3c21db8ae5695e91f1f4609efbece9dcd8d33a5510",
+      "bytes": 19992
+    },
+    {
+      "file": "content/words/cet4-core16.json",
+      "sha256": "acb92fdcbff48170c01031c5cba6a670521046e8094c22418f0bf76772beae17",
+      "bytes": 20162
+    },
+    {
+      "file": "content/words/cet4-core17.json",
+      "sha256": "c3c475b9ae1d2af6cc226b28b4a4054f06f7203954b74d876435868a7c9b2089",
+      "bytes": 20181
+    },
+    {
+      "file": "content/words/cet4-core18.json",
+      "sha256": "d9ca1297b62024e60c8b218e51d93e5731c2590d15ba0dd94369def72f2eca00",
+      "bytes": 20407
+    },
+    {
+      "file": "content/words/cet4-core19.json",
+      "sha256": "8376ae2ae93a6ce7e2a6106fdab639cb2741874a6d96dd7dab368e8eafa18e13",
+      "bytes": 20090
+    },
+    {
+      "file": "content/words/cet4-core20.json",
+      "sha256": "5b8ebd9065ea8b0914391bd1be584238b478cc82274211f6b7806c84a7d35139",
+      "bytes": 19566
+    },
+    {
+      "file": "content/words/cet4-core21.json",
+      "sha256": "f256adb98f1fe641562f4a1ee315dbcc3a54457a128d860905c173020f2607c1",
+      "bytes": 20213
+    },
+    {
+      "file": "content/words/cet4-core22.json",
+      "sha256": "a4c896ac29d4db024fb24a6fe7ea52ffa51e7fcd1831e86de683b9403cce245a",
+      "bytes": 20054
+    },
+    {
+      "file": "content/words/cet4-core23.json",
+      "sha256": "fe1fdc8e7313a44f83cb836ae231e0886c4f0819a3c896318be218f69ece987c",
+      "bytes": 19873
+    },
+    {
+      "file": "content/words/cet4-core24.json",
+      "sha256": "e38627d62ed602afdc487c0e06ba92a23f13a9dbed33e08ce2ceb15fb72a00ce",
+      "bytes": 20134
+    },
+    {
+      "file": "content/words/cet4-core25.json",
+      "sha256": "34a2e57b34b5f3fa30e2eaaad6e1b188cb22bba9c2331633076d48d3b4ca3abc",
+      "bytes": 19826
+    },
+    {
+      "file": "content/words/cet4-society.json",
+      "sha256": "9e58f5745d79b7df230b0784ca5de0be36bafcd09ad9629b1dabe3dddfa357d8",
+      "bytes": 13586
+    },
+    {
+      "file": "content/words/cet6-research.json",
+      "sha256": "bf2b55ee780030f509a695a6a1d371a95cfe23f4527cbb9ae52c001a4b88fd8c",
+      "bytes": 13839
+    },
+    {
+      "file": "content/words/cet6-world.json",
+      "sha256": "ee969c2c00b8852a505218b7493600298d674d5b0ba488ecfe1230864e456e6c",
+      "bytes": 10588
+    },
+    {
+      "file": "content/words/reviewed-c672e54f9683db546c42.json",
+      "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1",
+      "bytes": 10548176
+    }
+  ],
+  "scope": {
+    "verifiedSourceScopes": [
+      "cet4-2016",
+      "cet6-full-2016",
+      "hvet-english-2021"
+    ],
+    "guangdongBaseline": "2021高职英语课标",
+    "guangdong2027OfficialScopeConfirmed": false,
+    "sourceSenseCoverage": "not-certified",
+    "notice": "广东词书使用2021课标基准，2027考试范围待核。"
+  },
+  "checks": {
+    "shardLayout": "owner-unit-v2",
+    "totalShards": 84,
+    "indexSHA256": "6de1470451c46e93a11a48ae6bfa0b01aac06643dc2cc1cf82ef84e12ad00bf2",
+    "indexBytes": 658898,
+    "builtIndexMatchesCurrent": true,
+    "boot": [
+      {
+        "basePath": "/",
+        "bookId": "cet4",
+        "requestedShards": 2,
+        "fullBookShards": 59,
+        "loadedSenses": 188,
+        "allSenses": 8074,
+        "shardBytes": 98167,
+        "indexBytes": 658898,
+        "fetchesSearchIndex": false
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet6",
+        "requestedShards": 14,
+        "fullBookShards": 74,
+        "loadedSenses": 1290,
+        "allSenses": 8074,
+        "shardBytes": 1137559,
+        "indexBytes": 658898,
+        "fetchesSearchIndex": false
+      },
+      {
+        "basePath": "/",
+        "bookId": "gd-upgrade",
+        "requestedShards": 2,
+        "fullBookShards": 37,
+        "loadedSenses": 284,
+        "allSenses": 8074,
+        "shardBytes": 162878,
+        "indexBytes": 658898,
+        "fetchesSearchIndex": false
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet4",
+        "requestedShards": 2,
+        "fullBookShards": 59,
+        "loadedSenses": 188,
+        "allSenses": 8074,
+        "shardBytes": 98167,
+        "indexBytes": 658898,
+        "fetchesSearchIndex": false
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet6",
+        "requestedShards": 14,
+        "fullBookShards": 74,
+        "loadedSenses": 1290,
+        "allSenses": 8074,
+        "shardBytes": 1137559,
+        "indexBytes": 658898,
+        "fetchesSearchIndex": false
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "gd-upgrade",
+        "requestedShards": 2,
+        "fullBookShards": 37,
+        "loadedSenses": 284,
+        "allSenses": 8074,
+        "shardBytes": 162878,
+        "indexBytes": 658898,
+        "fetchesSearchIndex": false
+      }
+    ],
+    "lessons": [
+      {
+        "basePath": "/",
+        "bookId": "cet4",
+        "unitIndex": 0,
+        "unitId": "campus",
+        "lessonId": "cet4.campus.0",
+        "targetIds": [
+          "attend",
+          "course",
+          "lecture",
+          "review",
+          "prepare"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 0,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet4",
+        "unitIndex": 153,
+        "unitId": "source-0127",
+        "lessonId": "cet4.source-0127.0",
+        "targetIds": [
+          "pocket",
+          "podcast",
+          "poem",
+          "poet",
+          "point"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 2,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet4",
+        "unitIndex": 306,
+        "unitId": "source-0280",
+        "lessonId": "cet4.source-0280.0",
+        "targetIds": [
+          "retelling",
+          "whatsoever"
+        ],
+        "questions": 4,
+        "additionalShardRequests": 1,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet6",
+        "unitIndex": 0,
+        "unitId": "research",
+        "lessonId": "cet6.research.0",
+        "targetIds": [
+          "sustain",
+          "allocate",
+          "retain",
+          "assess",
+          "derive"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 0,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet6",
+        "unitIndex": 193,
+        "unitId": "source-0192",
+        "lessonId": "cet6.source-0192.0",
+        "targetIds": [
+          "tumour",
+          "tune",
+          "tunnel",
+          "turkey",
+          "turn"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 2,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet6",
+        "unitIndex": 385,
+        "unitId": "source-0384",
+        "lessonId": "cet6.source-0384.0",
+        "targetIds": [
+          "zipper",
+          "dating",
+          "microwavable",
+          "networking",
+          "retelling"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 2,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "gd-upgrade",
+        "unitIndex": 0,
+        "unitId": "source-0001",
+        "lessonId": "gd-upgrade.source-0001.0",
+        "targetIds": [
+          "a",
+          "an",
+          "abandon",
+          "able",
+          "aboard"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 0,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "gd-upgrade",
+        "unitIndex": 77,
+        "unitId": "source-0078",
+        "lessonId": "gd-upgrade.source-0078.0",
+        "targetIds": [
+          "month",
+          "moreover",
+          "morning",
+          "most",
+          "mother"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 1,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "gd-upgrade",
+        "unitIndex": 153,
+        "unitId": "source-0154",
+        "lessonId": "gd-upgrade.source-0154.0",
+        "targetIds": [
+          "unlike"
+        ],
+        "questions": 2,
+        "additionalShardRequests": 1,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet4",
+        "unitIndex": 0,
+        "unitId": "campus",
+        "lessonId": "cet4.campus.0",
+        "targetIds": [
+          "attend",
+          "course",
+          "lecture",
+          "review",
+          "prepare"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 0,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet4",
+        "unitIndex": 153,
+        "unitId": "source-0127",
+        "lessonId": "cet4.source-0127.0",
+        "targetIds": [
+          "pocket",
+          "podcast",
+          "poem",
+          "poet",
+          "point"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 2,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet4",
+        "unitIndex": 306,
+        "unitId": "source-0280",
+        "lessonId": "cet4.source-0280.0",
+        "targetIds": [
+          "retelling",
+          "whatsoever"
+        ],
+        "questions": 4,
+        "additionalShardRequests": 1,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet6",
+        "unitIndex": 0,
+        "unitId": "research",
+        "lessonId": "cet6.research.0",
+        "targetIds": [
+          "sustain",
+          "allocate",
+          "retain",
+          "assess",
+          "derive"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 0,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet6",
+        "unitIndex": 193,
+        "unitId": "source-0192",
+        "lessonId": "cet6.source-0192.0",
+        "targetIds": [
+          "tumour",
+          "tune",
+          "tunnel",
+          "turkey",
+          "turn"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 2,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet6",
+        "unitIndex": 385,
+        "unitId": "source-0384",
+        "lessonId": "cet6.source-0384.0",
+        "targetIds": [
+          "zipper",
+          "dating",
+          "microwavable",
+          "networking",
+          "retelling"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 2,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "gd-upgrade",
+        "unitIndex": 0,
+        "unitId": "source-0001",
+        "lessonId": "gd-upgrade.source-0001.0",
+        "targetIds": [
+          "a",
+          "an",
+          "abandon",
+          "able",
+          "aboard"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 0,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "gd-upgrade",
+        "unitIndex": 77,
+        "unitId": "source-0078",
+        "lessonId": "gd-upgrade.source-0078.0",
+        "targetIds": [
+          "month",
+          "moreover",
+          "morning",
+          "most",
+          "mother"
+        ],
+        "questions": 10,
+        "additionalShardRequests": 1,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "gd-upgrade",
+        "unitIndex": 153,
+        "unitId": "source-0154",
+        "lessonId": "gd-upgrade.source-0154.0",
+        "targetIds": [
+          "unlike"
+        ],
+        "questions": 2,
+        "additionalShardRequests": 1,
+        "allChoicesResolved": true,
+        "correctAnswersAccepted": true,
+        "repeatRequests": 0
+      }
+    ],
+    "savedDraftAndHistoryRestore": [
+      {
+        "basePath": "/",
+        "bookId": "cet4",
+        "restoredQueuedId": "unlike",
+        "restoredHistoryId": "zipper",
+        "loadedShards": 4,
+        "totalShards": 84,
+        "offlineCachedReads": 4,
+        "offlineRequiredUncachedShards": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet6",
+        "restoredQueuedId": "unlike",
+        "restoredHistoryId": "zipper",
+        "loadedShards": 16,
+        "totalShards": 84,
+        "offlineCachedReads": 16,
+        "offlineRequiredUncachedShards": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "gd-upgrade",
+        "restoredQueuedId": "unlike",
+        "restoredHistoryId": "zipper",
+        "loadedShards": 4,
+        "totalShards": 84,
+        "offlineCachedReads": 4,
+        "offlineRequiredUncachedShards": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet4",
+        "restoredQueuedId": "unlike",
+        "restoredHistoryId": "zipper",
+        "loadedShards": 4,
+        "totalShards": 84,
+        "offlineCachedReads": 4,
+        "offlineRequiredUncachedShards": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet6",
+        "restoredQueuedId": "unlike",
+        "restoredHistoryId": "zipper",
+        "loadedShards": 16,
+        "totalShards": 84,
+        "offlineCachedReads": 16,
+        "offlineRequiredUncachedShards": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "gd-upgrade",
+        "restoredQueuedId": "unlike",
+        "restoredHistoryId": "zipper",
+        "loadedShards": 4,
+        "totalShards": 84,
+        "offlineCachedReads": 4,
+        "offlineRequiredUncachedShards": 0
+      }
+    ],
+    "legacyPlacement": [
+      {
+        "bookId": "cet4",
+        "oldUnitCount": 27,
+        "newUnitCount": 307,
+        "perfectPlacementQuestions": 12,
+        "unlockedBefore": 26,
+        "unlockedAfter": 26,
+        "completedUnchanged": true,
+        "learnedSkillsXPUnchanged": true,
+        "incrementalReplayEqual": true
+      },
+      {
+        "bookId": "cet6",
+        "oldUnitCount": 2,
+        "newUnitCount": 386,
+        "perfectPlacementQuestions": 12,
+        "unlockedBefore": 1,
+        "unlockedAfter": 1,
+        "completedUnchanged": true,
+        "learnedSkillsXPUnchanged": true,
+        "incrementalReplayEqual": true
+      }
+    ],
+    "preservedOldLessons": 174,
+    "exactBaselinePublishedEntriesPreserved": 575,
+    "issues": []
+  },
+  "method": "Actual published catalog and real client loader modules; fetch responses contain generated hash-shard bytes in memory. Both root path and /wordtrail are exercised. No browser, live network, device deployment or additional language QA is claimed.",
+  "historicalBooks": {
+    "gitCommit": "5856db9bf3949da448369f2054263cf71a3fa9dd",
+    "path": "content/books.json",
+    "rawSHA256": "3518a67bcb29208b8a0c4effc8ee01dbae56ff71c62da03e093fc02e0e2aeb90"
+  },
+  "sourceRecheckedAfterTests": true
+}

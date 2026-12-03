@@ -1,0 +1,227 @@
+[
+  {
+    "id": "how",
+    "word": "how",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/haʊ/",
+      "uk": "/haʊ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "how",
+        "pos": "adv.",
+        "meaning": "如何",
+        "contexts": [
+          {
+            "cloze": "The guide gives detailed instructions on ____ to assemble the chair, step by step.",
+            "translation": "这份指南详细说明了如何一步一步地组装这把椅子。",
+            "level": 1
+          },
+          {
+            "cloze": "Her question about ____ to remove the stain specifically asks for a cleaning method.",
+            "translation": "她提出的关于如何去除污渍的问题，具体问的是清洁方法。",
+            "level": 2
+          },
+          {
+            "cloze": "This diagram provides an explanation of ____ to connect the wires in the correct order.",
+            "translation": "这张示意图说明了如何按正确顺序连接电线。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "somehow",
+          "probably",
+          "backwards"
+        ],
+        "collocations": [
+          "how to do something",
+          "ask how",
+          "explain how"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "however",
+    "word": "however",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/haʊˈevɚ/",
+      "uk": "/haʊˈevə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "however",
+        "pos": "adv.",
+        "meaning": "然而",
+        "contexts": [
+          {
+            "cloze": "In 1900, Britain had a queen; France, ____, was a republic.",
+            "translation": "1900年，英国有女王；然而，法国是共和国。",
+            "level": 1
+          },
+          {
+            "cloze": "In 1969, humans walked on the Moon; nobody, ____, walked on Mars.",
+            "translation": "1969年，人类曾在月球上行走；然而，没有人在火星上行走过。",
+            "level": 2
+          },
+          {
+            "cloze": "In 1800, horses carried passengers; cars, ____, had not yet been invented.",
+            "translation": "1800年，马匹可以载人；然而，汽车当时尚未被发明出来。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rather",
+          "likewise",
+          "lately"
+        ],
+        "collocations": [
+          "however, in practice",
+          "however, this time",
+          "however, the opposite is true"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "if",
+    "word": "if",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɪf/",
+      "uk": "/ɪf/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "if",
+        "pos": "conj.",
+        "meaning": "如果",
+        "contexts": [
+          {
+            "cloze": "____ I were a bird, I would have feathers rather than human skin.",
+            "translation": "如果我是一只鸟，我身上就会长着羽毛，而不是人类的皮肤。",
+            "level": 1
+          },
+          {
+            "cloze": "____ this triangle were a square, it would have four sides rather than three.",
+            "translation": "如果这个三角形是正方形，它就会有四条边，而不是三条。",
+            "level": 2
+          },
+          {
+            "cloze": "____ an hour were only thirty minutes, two hours would equal sixty minutes.",
+            "translation": "如果一小时只有三十分钟，两小时就会等于六十分钟。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "because",
+          "whereas",
+          "unless"
+        ],
+        "collocations": [
+          "if necessary",
+          "if possible",
+          "even if"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "in",
+    "word": "in",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɪn/",
+      "uk": "/ɪn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "in",
+        "pos": "prep.",
+        "meaning": "在里面",
+        "contexts": [
+          {
+            "cloze": "The marble rests ____ the sealed jar, surrounded on all sides by glass.",
+            "translation": "弹珠静静地放在密封的玻璃罐里，四周都被玻璃包围着。",
+            "level": 1
+          },
+          {
+            "cloze": "The letter lies ____ the sealed envelope, between its paper layers and completely hidden.",
+            "translation": "信放在封好的信封里，夹在信封的纸层之间，完全看不见。",
+            "level": 2
+          },
+          {
+            "cloze": "The passengers remain ____ the locked cabin, behind its windows and beneath its roof.",
+            "translation": "乘客们仍在锁着的船舱里，隔着舷窗，头顶是舱顶。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "through",
+          "from",
+          "upon"
+        ],
+        "collocations": [
+          "in a box",
+          "in the room",
+          "in a bag"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "indeed",
+    "word": "indeed",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɪnˈdiːd/",
+      "uk": "/ɪnˈdiːd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "indeed",
+        "pos": "adv.",
+        "meaning": "的确",
+        "contexts": [
+          {
+            "cloze": "Your prediction was correct: yesterday's single toss did ____ land heads, as the recording confirms.",
+            "translation": "你的预测是对的：昨天唯一一次抛硬币的确是正面朝上，录像也证实了这一点。",
+            "level": 1
+          },
+          {
+            "cloze": "That one explosion did ____ occur underground, as you claimed; seismic records confirm the location.",
+            "translation": "那次爆炸的确发生在地下，正如你所说；地震记录证实了爆炸的位置。",
+            "level": 2
+          },
+          {
+            "cloze": "Yesterday's final vote did ____ end in a tie, as predicted; the official count confirms it.",
+            "translation": "昨天的最终投票的确如预测那样以平票结束；官方计票结果证实了这一点。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ever",
+          "namely",
+          "oftentimes"
+        ],
+        "collocations": [
+          "indeed true",
+          "indeed correct",
+          "did indeed happen"
+        ]
+      }
+    ]
+  }
+]

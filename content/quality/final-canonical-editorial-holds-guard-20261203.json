@@ -1,0 +1,607 @@
+{
+  "schema": 1,
+  "kind": "agent-post-apply-canonical-editorial-holds-guard",
+  "frozen": true,
+  "createdAt": "2026-12-03T12:43:54.036Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "languageQaApproved": false,
+  "paidApiCalls": 0,
+  "canonicalChanged": false,
+  "sourceReportsEdited": false,
+  "entryHashAlgorithm": "Project scripts/content-workbench.mjs entryHash: recursively sorted JSON excluding top-level status; status independently required draft.",
+  "summary": {
+    "legacyMultiSenseLabelBindingHolds": 10,
+    "legacyHeldSenses": 20,
+    "explicitUsageEditorialHolds": 2,
+    "officialEntryHashMatches": 12,
+    "holdsReleased": 0
+  },
+  "items": [
+    {
+      "id": "abuse",
+      "category": "legacy-multi-sense-label-binding-hold",
+      "expectedEntryHash": "794ba226c6dac8f0c3174b552b4028a43fdef52e55f0d82a18c53b44d9d10ad0",
+      "actualEntryHash": "794ba226c6dac8f0c3174b552b4028a43fdef52e55f0d82a18c53b44d9d10ad0",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+        "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a",
+        "pointer": "/items/0"
+      },
+      "actual": {
+        "file": "content/drafts/generated-6e45d3f639db-00001.json",
+        "sha256": "23f285f6c9bbc2379ad933ea43946bfa57925aad9d40a29a10c2adff3d78bd85",
+        "pointer": "/7"
+      },
+      "senseCount": 2,
+      "senses": [
+        {
+          "id": "abuse",
+          "pos": "n.",
+          "meaning": "滥用；虐待",
+          "contexts": 3,
+          "distractors": [
+            "income",
+            "apartment",
+            "engine",
+            "certificate"
+          ]
+        },
+        {
+          "id": "abuse~2",
+          "pos": "v.",
+          "meaning": "滥用；虐待",
+          "contexts": 3,
+          "distractors": [
+            "measure",
+            "identify",
+            "recommend",
+            "define"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "accommodate",
+      "category": "legacy-multi-sense-label-binding-hold",
+      "expectedEntryHash": "1251c4c0d5d9fc49de78dd803ccb72c6b2584bc6f99cd4abc182f7bbe23e9706",
+      "actualEntryHash": "1251c4c0d5d9fc49de78dd803ccb72c6b2584bc6f99cd4abc182f7bbe23e9706",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+        "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a",
+        "pointer": "/items/1"
+      },
+      "actual": {
+        "file": "content/drafts/generated-6e45d3f639db-00001.json",
+        "sha256": "23f285f6c9bbc2379ad933ea43946bfa57925aad9d40a29a10c2adff3d78bd85",
+        "pointer": "/9"
+      },
+      "senseCount": 2,
+      "senses": [
+        {
+          "id": "accommodate",
+          "pos": "v.",
+          "meaning": "容纳；为…提供住宿",
+          "contexts": 3,
+          "distractors": [
+            "determine",
+            "define",
+            "recommend",
+            "measure"
+          ]
+        },
+        {
+          "id": "accommodate~2",
+          "pos": "v.",
+          "meaning": "调整；使适应",
+          "contexts": 3,
+          "distractors": [
+            "contain",
+            "purchase",
+            "measure",
+            "identify"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "account",
+      "category": "legacy-multi-sense-label-binding-hold",
+      "expectedEntryHash": "b024f74dc1edc80d11164df8c9cf27416a4859dd86a4d395cc9d7a245a3ae3fd",
+      "actualEntryHash": "b024f74dc1edc80d11164df8c9cf27416a4859dd86a4d395cc9d7a245a3ae3fd",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+        "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a",
+        "pointer": "/items/2"
+      },
+      "actual": {
+        "file": "content/drafts/generated-6e45d3f639db-00001.json",
+        "sha256": "23f285f6c9bbc2379ad933ea43946bfa57925aad9d40a29a10c2adff3d78bd85",
+        "pointer": "/12"
+      },
+      "senseCount": 2,
+      "senses": [
+        {
+          "id": "account",
+          "pos": "n.",
+          "meaning": "账户；账目",
+          "contexts": 3,
+          "distractors": [
+            "accent",
+            "agency",
+            "amount",
+            "answer"
+          ]
+        },
+        {
+          "id": "account~2",
+          "pos": "v.",
+          "meaning": "解释；说明",
+          "contexts": 3,
+          "distractors": [
+            "announce",
+            "apply",
+            "arrange",
+            "admire"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "ache",
+      "category": "legacy-multi-sense-label-binding-hold",
+      "expectedEntryHash": "a31e76a1d085cf01b46a98cdec849026e85d35caff33b6ed606c7c39833b9c83",
+      "actualEntryHash": "a31e76a1d085cf01b46a98cdec849026e85d35caff33b6ed606c7c39833b9c83",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+        "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a",
+        "pointer": "/items/3"
+      },
+      "actual": {
+        "file": "content/drafts/generated-6e45d3f639db-00001.json",
+        "sha256": "23f285f6c9bbc2379ad933ea43946bfa57925aad9d40a29a10c2adff3d78bd85",
+        "pointer": "/19"
+      },
+      "senseCount": 2,
+      "senses": [
+        {
+          "id": "ache",
+          "pos": "n.",
+          "meaning": "疼痛",
+          "contexts": 3,
+          "distractors": [
+            "grace",
+            "pace",
+            "race",
+            "lace"
+          ]
+        },
+        {
+          "id": "ache~2",
+          "pos": "v.",
+          "meaning": "疼痛",
+          "contexts": 3,
+          "distractors": [
+            "glance",
+            "gather",
+            "govern",
+            "deliver"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "act",
+      "category": "legacy-multi-sense-label-binding-hold",
+      "expectedEntryHash": "f5a977444027991f8e774cfe8ff1f5eab9e00c6314e8b500542344fa24a20019",
+      "actualEntryHash": "f5a977444027991f8e774cfe8ff1f5eab9e00c6314e8b500542344fa24a20019",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+        "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a",
+        "pointer": "/items/4"
+      },
+      "actual": {
+        "file": "content/drafts/generated-6e45d3f639db-00001.json",
+        "sha256": "23f285f6c9bbc2379ad933ea43946bfa57925aad9d40a29a10c2adff3d78bd85",
+        "pointer": "/23"
+      },
+      "senseCount": 2,
+      "senses": [
+        {
+          "id": "act",
+          "pos": "v.",
+          "meaning": "行动；表现",
+          "contexts": 3,
+          "distractors": [
+            "rain",
+            "snow",
+            "boil",
+            "freeze"
+          ]
+        },
+        {
+          "id": "act~2",
+          "pos": "n.",
+          "meaning": "行为；行动",
+          "contexts": 3,
+          "distractors": [
+            "tone",
+            "song",
+            "table",
+            "tooth"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "address",
+      "category": "legacy-multi-sense-label-binding-hold",
+      "expectedEntryHash": "737d57bc6a3d768a8cb610521e316afd4b9b3aadd3632182938e4e9ea41e3bdf",
+      "actualEntryHash": "737d57bc6a3d768a8cb610521e316afd4b9b3aadd3632182938e4e9ea41e3bdf",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+        "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a",
+        "pointer": "/items/5"
+      },
+      "actual": {
+        "file": "content/drafts/generated-6e45d3f639db-00001.json",
+        "sha256": "23f285f6c9bbc2379ad933ea43946bfa57925aad9d40a29a10c2adff3d78bd85",
+        "pointer": "/26"
+      },
+      "senseCount": 2,
+      "senses": [
+        {
+          "id": "address",
+          "pos": "n.",
+          "meaning": "地址",
+          "contexts": 3,
+          "distractors": [
+            "hobby",
+            "opinion",
+            "dream",
+            "habit"
+          ]
+        },
+        {
+          "id": "address~2",
+          "pos": "v.",
+          "meaning": "解决；处理",
+          "contexts": 3,
+          "distractors": [
+            "praise",
+            "admire",
+            "enjoy",
+            "celebrate"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "anchor",
+      "category": "legacy-multi-sense-label-binding-hold",
+      "expectedEntryHash": "b7d3fa9b3f326360d0696f9b46e6c3f1b11c488852aba0bd9552f2735b8b9529",
+      "actualEntryHash": "b7d3fa9b3f326360d0696f9b46e6c3f1b11c488852aba0bd9552f2735b8b9529",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+        "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a",
+        "pointer": "/items/6"
+      },
+      "actual": {
+        "file": "content/drafts/generated-c39854707bba-00001.json",
+        "sha256": "362ff6b5637f648cf4227122906afe4f721ffa729c224c96f3e3348cc1c294a7",
+        "pointer": "/31"
+      },
+      "senseCount": 2,
+      "senses": [
+        {
+          "id": "anchor",
+          "pos": "n.",
+          "meaning": "锚；固定物",
+          "contexts": 3,
+          "distractors": [
+            "boot",
+            "candle",
+            "ladder",
+            "pillow"
+          ]
+        },
+        {
+          "id": "anchor~2",
+          "pos": "v.",
+          "meaning": "使固定；系住",
+          "contexts": 3,
+          "distractors": [
+            "paint",
+            "wash",
+            "count",
+            "borrow"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "award",
+      "category": "legacy-multi-sense-label-binding-hold",
+      "expectedEntryHash": "16575b03e5c0ab506f713206dd41afe508fdb2c483a76d067b9042ac61065a5e",
+      "actualEntryHash": "16575b03e5c0ab506f713206dd41afe508fdb2c483a76d067b9042ac61065a5e",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+        "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a",
+        "pointer": "/items/7"
+      },
+      "actual": {
+        "file": "content/drafts/generated-c39854707bba-00001.json",
+        "sha256": "362ff6b5637f648cf4227122906afe4f721ffa729c224c96f3e3348cc1c294a7",
+        "pointer": "/84"
+      },
+      "senseCount": 2,
+      "senses": [
+        {
+          "id": "award",
+          "pos": "n.",
+          "meaning": "奖；奖品",
+          "contexts": 3,
+          "distractors": [
+            "price",
+            "fee",
+            "bill",
+            "fare"
+          ]
+        },
+        {
+          "id": "award~2",
+          "pos": "v.",
+          "meaning": "授予；给予",
+          "contexts": 3,
+          "distractors": [
+            "borrow",
+            "lend",
+            "hire",
+            "rent"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "balance",
+      "category": "legacy-multi-sense-label-binding-hold",
+      "expectedEntryHash": "a7d5e98d4b1a7c066a6ff6ebffa58555d35d556f94d08f1fa2269009e1e1dd81",
+      "actualEntryHash": "a7d5e98d4b1a7c066a6ff6ebffa58555d35d556f94d08f1fa2269009e1e1dd81",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+        "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a",
+        "pointer": "/items/8"
+      },
+      "actual": {
+        "file": "content/drafts/generated-c39854707bba-00001.json",
+        "sha256": "362ff6b5637f648cf4227122906afe4f721ffa729c224c96f3e3348cc1c294a7",
+        "pointer": "/90"
+      },
+      "senseCount": 2,
+      "senses": [
+        {
+          "id": "balance",
+          "pos": "n.",
+          "meaning": "平衡；差额",
+          "contexts": 3,
+          "distractors": [
+            "courage",
+            "pressure",
+            "silence",
+            "talent"
+          ]
+        },
+        {
+          "id": "balance~2",
+          "pos": "v.",
+          "meaning": "使平衡；权衡",
+          "contexts": 3,
+          "distractors": [
+            "borrow",
+            "hide",
+            "ignore",
+            "repeat"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "blank",
+      "category": "legacy-multi-sense-label-binding-hold",
+      "expectedEntryHash": "5ad24842cadb7e5e4bdfc7dbf69ba453c12c27784f821c4405bbfeb912a5a026",
+      "actualEntryHash": "5ad24842cadb7e5e4bdfc7dbf69ba453c12c27784f821c4405bbfeb912a5a026",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+        "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a",
+        "pointer": "/items/9"
+      },
+      "actual": {
+        "file": "content/drafts/generated-c39854707bba-00002.json",
+        "sha256": "ea5d5a8ae711eaf15d0b4efee78962fe29d948b5ca831918a043161e0f93b2fa",
+        "pointer": "/53"
+      },
+      "senseCount": 2,
+      "senses": [
+        {
+          "id": "blank",
+          "pos": "n.",
+          "meaning": "空白处；空格",
+          "contexts": 3,
+          "distractors": [
+            "page",
+            "corner",
+            "sentence",
+            "question"
+          ]
+        },
+        {
+          "id": "blank~2",
+          "pos": "adj.",
+          "meaning": "空白的",
+          "contexts": 3,
+          "distractors": [
+            "narrow",
+            "rough",
+            "heavy",
+            "sharp"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "according",
+      "category": "explicit-usage-editorial-hold",
+      "expectedEntryHash": "c9c2cb711f241b37f5f9e8ced8b247ec41c72a43ce6dc4d26c4e029f5c70dbfb",
+      "actualEntryHash": "c9c2cb711f241b37f5f9e8ced8b247ec41c72a43ce6dc4d26c4e029f5c70dbfb",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": "content/quality/final-selection-usage-holds-proof-20261203.json",
+        "sha256": "cc29be13ac15ba6f99c18ea68ec4cd78c793580eac791e1f978db783be7c9dd6",
+        "pointer": "/items/0/plannedFinalSelection"
+      },
+      "actual": {
+        "file": "content/drafts/openai-full-primary-0174.json",
+        "sha256": "5fc5beb9e182511600d0ea445d58a1e9a77c766c9f0a848073eddb3910290701",
+        "pointer": "/3"
+      },
+      "senseCount": 1,
+      "senses": [
+        {
+          "id": "according",
+          "pos": "adj.",
+          "meaning": "相符的",
+          "contexts": 3,
+          "distractors": [
+            "actual",
+            "potential",
+            "appropriate"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "retarded",
+      "category": "explicit-usage-editorial-hold",
+      "expectedEntryHash": "db009780aedc42728a49eb0d60b9db5922fec7625d1f366fe87d056ab2a21df2",
+      "actualEntryHash": "db009780aedc42728a49eb0d60b9db5922fec7625d1f366fe87d056ab2a21df2",
+      "match": true,
+      "status": "draft",
+      "source": {
+        "file": "content/quality/final-selection-usage-holds-proof-20261203.json",
+        "sha256": "cc29be13ac15ba6f99c18ea68ec4cd78c793580eac791e1f978db783be7c9dd6",
+        "pointer": "/items/1/plannedFinalSelection"
+      },
+      "actual": {
+        "file": "content/drafts/openai-full-primary-0172.json",
+        "sha256": "bac90fa8740c53c66f2e3ca430c149c268e4f4a683ca5e5b08ce1ef0adf3cfa5",
+        "pointer": "/12"
+      },
+      "senseCount": 1,
+      "senses": [
+        {
+          "id": "retarded",
+          "pos": "adj.",
+          "meaning": "智力上迟钝的（过时且具冒犯性的说法，不宜用于称呼他人）",
+          "contexts": 3,
+          "distractors": [
+            "financial",
+            "legal",
+            "manual"
+          ]
+        }
+      ],
+      "holdRemains": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+      "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a"
+    },
+    {
+      "file": "content/quality/final-selection-usage-holds-proof-20261203.json",
+      "sha256": "cc29be13ac15ba6f99c18ea68ec4cd78c793580eac791e1f978db783be7c9dd6"
+    },
+    {
+      "file": "content/drafts/generated-6e45d3f639db-00001.json",
+      "sha256": "23f285f6c9bbc2379ad933ea43946bfa57925aad9d40a29a10c2adff3d78bd85"
+    },
+    {
+      "file": "content/drafts/generated-c39854707bba-00001.json",
+      "sha256": "362ff6b5637f648cf4227122906afe4f721ffa729c224c96f3e3348cc1c294a7"
+    },
+    {
+      "file": "content/drafts/generated-c39854707bba-00002.json",
+      "sha256": "ea5d5a8ae711eaf15d0b4efee78962fe29d948b5ca831918a043161e0f93b2fa"
+    },
+    {
+      "file": "content/drafts/openai-full-primary-0172.json",
+      "sha256": "bac90fa8740c53c66f2e3ca430c149c268e4f4a683ca5e5b08ce1ef0adf3cfa5"
+    },
+    {
+      "file": "content/drafts/openai-full-primary-0174.json",
+      "sha256": "5fc5beb9e182511600d0ea445d58a1e9a77c766c9f0a848073eddb3910290701"
+    }
+  ],
+  "limits": [
+    "Exact post-apply content retention is not evidence that candidate-label sources were retrospectively verified.",
+    "The ten old multi-sense entries remain complete drafts with all twenty original senses; the one-sense repair protocol was not used to discard senses.",
+    "According and retarded retain their explicitly held final selected drafts. No neutral replacement/POS substitution or publication approval is implied."
+  ]
+}

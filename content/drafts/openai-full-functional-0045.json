@@ -1,0 +1,229 @@
+[
+  {
+    "id": "us",
+    "word": "us",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ʌs/",
+      "us": "/ʌs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "us",
+        "pos": "pron.",
+        "meaning": "我们",
+        "contexts": [
+          {
+            "cloze": "We were waiting together when Sarah handed ____ each a ticket.",
+            "translation": "我们正在一起等候，这时萨拉给我们每人递了一张票。",
+            "level": 1
+          },
+          {
+            "cloze": "We could not swim, so the lifeguard pulled ____ both ashore.",
+            "translation": "我们不会游泳，所以救生员把我们俩都拉上了岸。",
+            "level": 2
+          },
+          {
+            "cloze": "We stood side by side while the photographer asked ____ both to smile.",
+            "translation": "我们并肩站着，摄影师让我们两人都笑一笑。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "me",
+          "myself",
+          "ourselves"
+        ],
+        "collocations": [
+          "both of us",
+          "all of us",
+          "with us"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "versus",
+    "word": "versus",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈvɝːsəs/",
+      "uk": "/ˈvɜːsəs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "versus",
+        "pos": "prep.",
+        "meaning": "对...",
+        "contexts": [
+          {
+            "cloze": "The final is Spain ____ Italy; these teams will compete against each other.",
+            "translation": "决赛是西班牙对意大利；这两支球队将相互较量。",
+            "level": 1
+          },
+          {
+            "cloze": "The court lists the case as Smith ____ Jones; Smith is suing Jones.",
+            "translation": "法院将此案列为史密斯诉琼斯案；史密斯正在起诉琼斯。",
+            "level": 2
+          },
+          {
+            "cloze": "The boxing poster reads 'Lee ____ Khan'; they will fight as opponents tonight.",
+            "translation": "拳击海报上写着“李对卡恩”；今晚两人将作为对手交锋。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "for",
+          "toward",
+          "via"
+        ],
+        "collocations": [
+          "a match versus Italy",
+          "the final versus Spain"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "very",
+    "word": "very",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈveri/",
+      "uk": "/ˈveri/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "very",
+        "pos": "adv.",
+        "meaning": "非常",
+        "contexts": [
+          {
+            "cloze": "We ____ much appreciate your clear instructions; they made every step easy.",
+            "translation": "我们非常感谢你清晰的说明；这些说明让每一步都变得简单。",
+            "level": 1
+          },
+          {
+            "cloze": "I ____ much prefer the direct train; it saves two hours and avoids transfers.",
+            "translation": "我非常偏爱这趟直达列车；坐它能节省两小时，还不用换乘。",
+            "level": 2
+          },
+          {
+            "cloze": "I ____ much enjoy these puzzles; solving them is my favorite evening activity.",
+            "translation": "我非常喜欢这些谜题；解谜是我晚上最喜欢的活动。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "merely",
+          "not",
+          "barely"
+        ],
+        "collocations": [
+          "very much appreciate",
+          "very much prefer",
+          "very much enjoy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "via",
+    "word": "via",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈvaɪə/",
+      "uk": "/ˈvaɪə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "via",
+        "pos": "prep.",
+        "meaning": "经由",
+        "contexts": [
+          {
+            "cloze": "The train runs from Leeds to Bristol ____ Birmingham, stopping there halfway through the journey.",
+            "translation": "这趟火车从利兹开往布里斯托尔，经由伯明翰，并在行程中途在那里停靠。",
+            "level": 1
+          },
+          {
+            "cloze": "The flight goes from Madrid to Tokyo ____ Doha, where passengers change planes halfway.",
+            "translation": "这趟航班从马德里飞往东京，经由多哈，乘客在行程中途在那里转机。",
+            "level": 2
+          },
+          {
+            "cloze": "Our parcel went from Oslo to Cairo ____ Rome, its only intermediate sorting center.",
+            "translation": "我们的包裹从奥斯陆寄往开罗，经由罗马，那里是途中唯一的分拣中心。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "from",
+          "for",
+          "into"
+        ],
+        "collocations": [
+          "via London",
+          "via an intermediate stop",
+          "travel via Paris"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "we",
+    "word": "we",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/wiː/",
+      "us": "/wiː/"
+    },
+    "forms": [
+      "us"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "we",
+        "pos": "pron.",
+        "meaning": "我们",
+        "contexts": [
+          {
+            "cloze": "My sister and I agree that ____ are both proud of ourselves.",
+            "translation": "我和我的姊妹都认为，我们俩都为自己感到骄傲。",
+            "level": 1
+          },
+          {
+            "cloze": "Although nobody offers help, ____ are teaching ourselves to cook.",
+            "translation": "虽然没有人提供帮助，但我们正在自学做饭。",
+            "level": 2
+          },
+          {
+            "cloze": "Speaking for everyone here, I confirm that ____ consider ourselves ready.",
+            "translation": "我代表在场的所有人确认，我们认为自己已经准备好了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "it",
+          "they",
+          "he"
+        ],
+        "collocations": [
+          "we all",
+          "we both",
+          "we are"
+        ]
+      }
+    ]
+  }
+]

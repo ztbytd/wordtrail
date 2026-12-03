@@ -414,6 +414,7 @@ export function readTimeout(value){
 }
 
 export async function main(argv,env=process.env,{fetch=globalThis.fetch,print=console.log,sleep,draftsDir=path.join(root,'content','drafts')}={}){
+ if(env.WORDTRAIL_AI_PROVIDER==='openai'){print(JSON.stringify({draft:'refused',reason:'OpenAI配置请使用generate-vocabulary-openai.mjs；旧逐词多轮任务已禁用'}));return 1;}
  const args=parseArgs(argv);
  if(!args){print(USAGE);return 1;}
  if(!env.WORDTRAIL_AI_KEY||!env.WORDTRAIL_AI_MODEL){print(JSON.stringify({draft:'skipped',reason:'未配置模型接口：需要环境变量 WORDTRAIL_AI_KEY 和 WORDTRAIL_AI_MODEL，可选 WORDTRAIL_AI_URL（默认 '+DEFAULT_URL+'）、WORDTRAIL_AI_REVIEW_MODEL、WORDTRAIL_AI_TEMPERATURE 和 WORDTRAIL_AI_TIMEOUT（秒，默认 '+DEFAULT_TIMEOUT_SECONDS+'）'}));return 0;}

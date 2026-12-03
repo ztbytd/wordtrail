@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "stage": "common-extra-oversee-retry",
+  "chunk": "0001",
+  "manifestHash": "a8e267968201e3d70713a6f8bc46fa41d48462e6b02a0523d2493393818c807a",
+  "stateHash": "7a903f000d459927d56623646393b7e9e5064f03857950585fd30cb3632b0a7c",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "oversee",
+      "entryHash": "159d506fe91c183349db5b991e0447d2760e4c7c9e1a8690dd127edfd6b33307",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:03408",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:03408",
+          "raw": "oversee",
+          "headword": "oversee",
+          "page": 97,
+          "pdfPage": 102,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:03408",
+            "raw": "oversee",
+            "headword": "oversee",
+            "page": 97,
+            "pdfPage": 102,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:03408",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:03408",
+          "raw": "oversee",
+          "headword": "oversee",
+          "page": 97,
+          "pdfPage": 102,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:03408",
+            "raw": "oversee",
+            "headword": "oversee",
+            "page": 97,
+            "pdfPage": 102,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

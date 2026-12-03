@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "stage": "baby-boomer-final-repair",
+  "chunk": "0001",
+  "manifestHash": "ba88293693ddb4df1b7eb7c4653f91470550b72a2fd98b4e5838958bf7e7d3d1",
+  "stateHash": "4a715dfc2f68c8aa33a043b60f7b744055ca417d3808db639252bcd04be42280",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "baby_boomer",
+      "entryHash": "f3a6bb72ffb8418956feb7a2b3cf62737ed86341ad5dece5f1f370d4331036da",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00376",
+          "parentHeadword": "baby boom",
+          "relatedIndex": 0,
+          "page": 24,
+          "pdfPage": 29,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00376:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00376:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00376:related:00",
+          "sourceHeadword": "baby boomer",
+          "raw": "babyboomer",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "baby boomer"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00376",
+          "parentHeadword": "baby boom",
+          "relatedIndex": 0,
+          "page": 24,
+          "pdfPage": 29,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00376:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00376:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00376:related:00",
+          "sourceHeadword": "baby boomer",
+          "raw": "babyboomer",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "baby boomer"
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

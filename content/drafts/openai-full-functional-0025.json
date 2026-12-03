@@ -1,0 +1,224 @@
+[
+  {
+    "id": "maybe",
+    "word": "maybe",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈmeɪbi/",
+      "uk": "/ˈmeɪbi/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "maybe",
+        "pos": "adv.",
+        "meaning": "也许",
+        "contexts": [
+          {
+            "cloze": "We cannot conclude that this key fits; ____ it fits, but that remains unproven.",
+            "translation": "我们无法断定这把钥匙是否合适；也许合适，但这仍未得到证实。",
+            "level": 1
+          },
+          {
+            "cloze": "No conclusion follows from these clues; ____ the ring is upstairs, but nobody knows.",
+            "translation": "这些线索不足以得出结论；也许戒指在楼上，但谁也不知道。",
+            "level": 2
+          },
+          {
+            "cloze": "Neither date can be confirmed; ____ Monday is correct, but Tuesday is equally possible.",
+            "translation": "两个日期都无法确认；也许星期一是对的，但星期二也同样有可能。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "yeah",
+          "therefore",
+          "how"
+        ],
+        "collocations": [
+          "maybe not",
+          "maybe next time"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "me",
+    "word": "me",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/miː/",
+      "us": "/miː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "me",
+        "pos": "pron.",
+        "meaning": "我",
+        "contexts": [
+          {
+            "cloze": "The teacher gave the prize to ____, her only male pupil; I alone won.",
+            "translation": "老师把奖品给了我这个她唯一的男学生；只有我获奖了。",
+            "level": 1
+          },
+          {
+            "cloze": "She addressed the envelope to ____, her father; I recognized my own name.",
+            "translation": "她在信封上写下了我这个父亲的收件地址；我认出了自己的名字。",
+            "level": 2
+          },
+          {
+            "cloze": "They chose ____, the only boy present; I was the sole person selected.",
+            "translation": "他们选中了我这个在场唯一的男孩；我是唯一入选的人。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "her",
+          "everyone",
+          "we"
+        ],
+        "collocations": [
+          "to me",
+          "for me",
+          "with me"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "more",
+    "word": "more",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/mɔːr/",
+      "uk": "/mɔː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "more",
+        "pos": "det.",
+        "meaning": "更多的",
+        "contexts": [
+          {
+            "cloze": "We have eight chairs but need ten; please bring two ____ chairs.",
+            "translation": "我们有八把椅子，但需要十把；请再搬两把椅子来。",
+            "level": 1
+          },
+          {
+            "cloze": "The recipe needs five eggs; we have three, so buy two ____ eggs.",
+            "translation": "食谱需要五个鸡蛋；我们有三个，所以再买两个鸡蛋吧。",
+            "level": 2
+          },
+          {
+            "cloze": "The report requires twelve pages; I have nine, so I need three ____ pages.",
+            "translation": "报告要求写十二页；我已写了九页，所以还需要再写三页。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "sixteen",
+          "eighteen",
+          "seven"
+        ],
+        "collocations": [
+          "more time",
+          "more information",
+          "two more chairs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moreover",
+    "word": "moreover",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/mɔːrˈoʊvər/",
+      "uk": "/mɔːrˈəʊvə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "moreover",
+        "pos": "adv.",
+        "meaning": "而且",
+        "contexts": [
+          {
+            "cloze": "The fee is nonrefundable; ____, visitors must show identification under an entirely separate rule.",
+            "translation": "这笔费用不予退还；而且，另一项完全独立的规定要求访客出示身份证件。",
+            "level": 1
+          },
+          {
+            "cloze": "The trail is steep; ____, rain is forecast, quite independently of the terrain.",
+            "translation": "这条小路很陡；而且，天气预报说会下雨，这与地形完全无关。",
+            "level": 2
+          },
+          {
+            "cloze": "Seven is prime; ____, triangles have three sides, an unrelated but equally certain mathematical fact.",
+            "translation": "七是质数；而且，三角形有三条边，这是另一条与前者无关但同样确定的数学事实。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "not",
+          "hardly",
+          "thereby"
+        ],
+        "collocations": [
+          "and moreover"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "most",
+    "word": "most",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/moʊst/",
+      "uk": "/məʊst/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "most",
+        "pos": "det.",
+        "meaning": "大多数的",
+        "contexts": [
+          {
+            "cloze": "In our class, ____ students—eight of the ten—passed; only two failed.",
+            "translation": "我们班大多数学生都及格了，十人中有八人及格，只有两人不及格。",
+            "level": 1
+          },
+          {
+            "cloze": "At the stall, ____ apples—eight of the ten—were ripe, with only two still green.",
+            "translation": "摊位上大多数苹果都熟了，十个中有八个熟了，只有两个还没熟。",
+            "level": 2
+          },
+          {
+            "cloze": "In the survey, ____ voters—eighteen out of twenty—agreed; only two disagreed.",
+            "translation": "调查中，大多数选民表示赞同，二十人中有十八人赞同，只有两人反对。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "seven",
+          "eleven",
+          "forty"
+        ],
+        "collocations": [
+          "most people",
+          "most students",
+          "most cases"
+        ]
+      }
+    ]
+  }
+]

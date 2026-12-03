@@ -1,0 +1,226 @@
+[
+  {
+    "id": "under",
+    "word": "under",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈʌndər/",
+      "uk": "/ˈʌndə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "under",
+        "pos": "prep.",
+        "meaning": "在下面",
+        "contexts": [
+          {
+            "cloze": "The dog hid ____ the bed, entirely below its mattress and surrounded by its legs.",
+            "translation": "狗躲在床下面，整个身子都在床垫下方，四周是床腿。",
+            "level": 1
+          },
+          {
+            "cloze": "Rain stayed outside because we sat ____ the umbrella, directly beneath its waterproof canopy.",
+            "translation": "雨水没有淋到我们，因为我们坐在伞下面，就在防水伞面的正下方。",
+            "level": 2
+          },
+          {
+            "cloze": "The mechanic lay ____ the car, facing its underside with the chassis directly overhead.",
+            "translation": "修理工躺在汽车下面，面朝车底，底盘就在他的正上方。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "across",
+          "between",
+          "among"
+        ],
+        "collocations": [
+          "under the bed",
+          "under an umbrella",
+          "under the car"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "underneath",
+    "word": "underneath",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌʌndərˈniːθ/",
+      "uk": "/ˌʌndəˈniːθ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "underneath",
+        "pos": "adv.",
+        "meaning": "在下面",
+        "contexts": [
+          {
+            "cloze": "The bridge spans the river; boats pass directly ____, between its deck and the water.",
+            "translation": "桥横跨河面；船只从正下方通过，位于桥面与水面之间。",
+            "level": 1
+          },
+          {
+            "cloze": "The mat covers the coin on the floor; look directly ____, not above the mat.",
+            "translation": "垫子盖住了地板上的硬币；要看垫子正下方，而不是垫子上方。",
+            "level": 2
+          },
+          {
+            "cloze": "The shelf is overhead; its shadow falls directly ____, on the floor rather than the ceiling.",
+            "translation": "架子在头顶上方；它的影子落在正下方的地板上，而不是天花板上。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "often",
+          "already",
+          "aloft"
+        ],
+        "collocations": [
+          "directly underneath",
+          "hidden underneath",
+          "look underneath"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "undoubtedly",
+    "word": "undoubtedly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ʌnˈdaʊtɪdli/",
+      "us": "/ʌnˈdaʊtɪdli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "undoubtedly",
+        "pos": "adv.",
+        "meaning": "无疑",
+        "contexts": [
+          {
+            "cloze": "The adverb '____' means 'without doubt' and expresses certainty, not contrast or literal interpretation.",
+            "translation": "副词“无疑”意为“毫无疑问”，表达的是确定性，而非转折或字面解释。",
+            "level": 1
+          },
+          {
+            "cloze": "In 'She is ____ right,' the missing adverb means 'certainly,' expressing certainty rather than degree or literalness.",
+            "translation": "在“她无疑是对的”这句话中，空缺的副词意为“肯定地”，表达确定性，而非程度或字面含义。",
+            "level": 2
+          },
+          {
+            "cloze": "Replace 'without any doubt' with '____' to preserve complete certainty without introducing contrast or literalness.",
+            "translation": "用“无疑”替换“毫无疑问”，以保留完全确定的含义，而不引入转折或字面意义。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "however",
+          "literally",
+          "extremely"
+        ],
+        "collocations": [
+          "undoubtedly true",
+          "undoubtedly correct",
+          "undoubtedly the best"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unless",
+    "word": "unless",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ənˈles/",
+      "uk": "/ənˈles/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "unless",
+        "pos": "conj.",
+        "meaning": "除非",
+        "contexts": [
+          {
+            "cloze": "An integer is even ____ division by two leaves a remainder; even numbers have no remainder.",
+            "translation": "整数都是偶数，除非除以二后有余数；偶数除以二后没有余数。",
+            "level": 1
+          },
+          {
+            "cloze": "A triangle is scalene ____ two sides are equal; scalene triangles have three unequal sides.",
+            "translation": "三角形都是不等边三角形，除非有两条边相等；不等边三角形的三条边各不相等。",
+            "level": 2
+          },
+          {
+            "cloze": "An animal is an invertebrate ____ it has a backbone; invertebrates lack backbones.",
+            "translation": "动物都是无脊椎动物，除非它有脊柱；无脊椎动物没有脊柱。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "because",
+          "provided",
+          "when"
+        ],
+        "collocations": [
+          "unless otherwise stated",
+          "unless absolutely necessary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "upon",
+    "word": "upon",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈpɑːn/",
+      "uk": "/əˈpɒn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "upon",
+        "pos": "prep.",
+        "meaning": "在...之上",
+        "contexts": [
+          {
+            "cloze": "The vase rests ____ the tabletop, with its base touching the upper surface.",
+            "translation": "花瓶放在桌面上，瓶底接触着桌面的上表面。",
+            "level": 1
+          },
+          {
+            "cloze": "Snow rests ____ the roof, covering the upper tiles while the attic beneath stays dry.",
+            "translation": "积雪覆在屋顶上，盖住了顶面的瓦片，而下方的阁楼依然干燥。",
+            "level": 2
+          },
+          {
+            "cloze": "The crown rests ____ the king's head, above his forehead and directly touching his hair.",
+            "translation": "王冠戴在国王头上，位于前额上方，直接接触着他的头发。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "under",
+          "amongst",
+          "amid"
+        ],
+        "collocations": [
+          "rest upon a surface",
+          "sit upon a throne",
+          "place something upon a table"
+        ]
+      }
+    ]
+  }
+]

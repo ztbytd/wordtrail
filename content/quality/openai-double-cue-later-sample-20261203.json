@@ -1,0 +1,979 @@
+{
+  "schema": 1,
+  "kind": "later-double-cue-independent-agent-language-sample",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "selection": {
+    "seed": "later-v3-20261203",
+    "entryCount": 10,
+    "contextCount": 30,
+    "statisticalPopulationErrorRate": false
+  },
+  "evidence": {
+    "input": {
+      "path": ".local/openai-v3-later-blind-input.json",
+      "sha256": "4882a75ef1913aa8af8414a50074d6fd7dd2cb70e4ef9b0bbb71bc6b31a37ffa"
+    },
+    "manifest": {
+      "path": ".local/openai-v3-later-blind-manifest.json",
+      "sha256": "3452617f535fa9ba6b2f4506ff3d8da57ce4a8bd35e560bcccd8cfce7bdc86c5"
+    },
+    "review": {
+      "path": ".local/openai-v3-later-blind-review.json",
+      "sha256": "fe96a97a88d6eee25f869170aab9626daaf9430247644c936886b7d3d62a479a"
+    },
+    "states": {
+      ".local/vocabulary-openai/full-20261203/primary-0046/state.json": "c24c727ee264bd04ade52131af2346049cb6f18672ebcfcd02b37e3381088e93",
+      ".local/vocabulary-openai/full-20261203/primary-0055/state.json": "32c9081901fdb00b507fda6e41e3f65bdc3d5717e669050d04d1d3aa80b6451c",
+      ".local/vocabulary-openai/full-20261203/primary-0054/state.json": "f78f91f1bcc1fc6e559ba5469ef29a9bfe49724f399fe180f0d4742412074032",
+      ".local/vocabulary-openai/full-20261203/primary-0043/state.json": "cab9d18cc0d3cc2b15a0267eee75c0f566250033664e1ae1a00da94b1134c0ee",
+      ".local/vocabulary-openai/full-20261203/primary-0050/state.json": "6907c4fe46c8dc0a706d33cf294459c73e69d46fc27459cbf8eb0e1f0e6af454",
+      ".local/vocabulary-openai/full-20261203/primary-0056/state.json": "c55bb8b791c72f1ea43238676f0a5916fcfb18f370c23232a03d00c32a398e4d",
+      ".local/vocabulary-openai/full-20261203/primary-0047/state.json": "12a2a40eb5349d0402e5559ca29d8fedd03742849ad8a13cb05d81bfa2de108f",
+      ".local/vocabulary-openai/full-20261203/primary-0042/state.json": "f86037b042b2aa273a4de72ac407550b8c867ccf09ed89a9cd7bcca136b2f414",
+      ".local/vocabulary-openai/full-20261203/primary-0052/state.json": "3bd0c1ecc94eb76e5fb0f1c68275a90f280140738953684ae1ded8d20d189017"
+    }
+  },
+  "counts": {
+    "multiple": 0,
+    "none": 0,
+    "wrong": 0
+  },
+  "rows": [
+    {
+      "id": "c_c2c0053b7b5829f23fa89db1",
+      "sentence": "Thin ____ hung above the lake, its tiny water droplets hiding the opposite shore.",
+      "choices": [
+        {
+          "id": "o_2ee5c51469e64f04ba24363b",
+          "word": "storage"
+        },
+        {
+          "id": "o_97b1f2b33bac8b998d615756",
+          "word": "location"
+        },
+        {
+          "id": "o_8669f74fb97a2a91e1b90aa7",
+          "word": "mist"
+        },
+        {
+          "id": "o_8c874659561b1b8aa1470478",
+          "word": "aircraft"
+        }
+      ],
+      "entryId": "mist",
+      "entryHash": "37aaf3bd76b1ec93efdd2cbc22e1628e3ed56e11ef2efe92f13db34add614d66",
+      "review": {
+        "id": "c_c2c0053b7b5829f23fa89db1",
+        "chosen": [
+          "o_8669f74fb97a2a91e1b90aa7"
+        ],
+        "reason": "Only mist consists of airborne water droplets; storage, location and aircraft do not fit that description."
+      }
+    },
+    {
+      "id": "c_899b717b1fe1d9a10aa34300",
+      "sentence": "Morning ____ reduced visibility on the road but vanished as the sun warmed the air.",
+      "choices": [
+        {
+          "id": "o_78ce3dd0558083a1d6f6fa90",
+          "word": "location"
+        },
+        {
+          "id": "o_d8f78c389082c18a02486f22",
+          "word": "aircraft"
+        },
+        {
+          "id": "o_bbb972dcdacbb5ed322eb6c9",
+          "word": "storage"
+        },
+        {
+          "id": "o_5a0e069cc301687417ec7f86",
+          "word": "mist"
+        }
+      ],
+      "entryId": "mist",
+      "entryHash": "37aaf3bd76b1ec93efdd2cbc22e1628e3ed56e11ef2efe92f13db34add614d66",
+      "review": {
+        "id": "c_899b717b1fe1d9a10aa34300",
+        "chosen": [
+          "o_5a0e069cc301687417ec7f86"
+        ],
+        "reason": "Only mist normally obscures roads and disperses as the sun warms the air."
+      }
+    },
+    {
+      "id": "c_2034c9a0b724d171153dfc45",
+      "sentence": "A fine ____ of floating water droplets filled the valley, making distant trees look blurred.",
+      "choices": [
+        {
+          "id": "o_32fd199cf57ca7af48046569",
+          "word": "storage"
+        },
+        {
+          "id": "o_932ae0e5689ea7199aadce20",
+          "word": "mist"
+        },
+        {
+          "id": "o_b628bdb1cc694a3c15e6e909",
+          "word": "aircraft"
+        },
+        {
+          "id": "o_a11f8b131ca4bee8045eee97",
+          "word": "location"
+        }
+      ],
+      "entryId": "mist",
+      "entryHash": "37aaf3bd76b1ec93efdd2cbc22e1628e3ed56e11ef2efe92f13db34add614d66",
+      "review": {
+        "id": "c_2034c9a0b724d171153dfc45",
+        "chosen": [
+          "o_932ae0e5689ea7199aadce20"
+        ],
+        "reason": "Mist is suspended water droplets; the other nouns cannot naturally denote this airborne substance."
+      }
+    },
+    {
+      "id": "c_b81d2a9f26bd57f5dfca4882",
+      "sentence": "The ____ of fallen leaves grew taller as we raked more onto it.",
+      "choices": [
+        {
+          "id": "o_5c9dcb836212f95debea19bc",
+          "word": "fund"
+        },
+        {
+          "id": "o_de342e2b93de0c2b54d2c75b",
+          "word": "dust"
+        },
+        {
+          "id": "o_de55b22d0a89d2e1cefb58e5",
+          "word": "pile"
+        },
+        {
+          "id": "o_dd14d60084a6b9d3d91d3454",
+          "word": "counter"
+        }
+      ],
+      "entryId": "pile",
+      "entryHash": "ab84a14ca5b04474645711a888bc4759c21d62e01143c0abe6a75fe48a84c871",
+      "review": {
+        "id": "c_b81d2a9f26bd57f5dfca4882",
+        "chosen": [
+          "o_de55b22d0a89d2e1cefb58e5"
+        ],
+        "reason": "Only pile denotes a mass of leaves that grows taller when more leaves are raked onto it."
+      }
+    },
+    {
+      "id": "c_e59292a2bdfd1b7aad4abb60",
+      "sentence": "The loose papers formed a ____, with one sheet resting on another.",
+      "choices": [
+        {
+          "id": "o_3c704bd66c6aa53c82ad27dd",
+          "word": "fund"
+        },
+        {
+          "id": "o_05b5a7ff8d542e246d2fa467",
+          "word": "dust"
+        },
+        {
+          "id": "o_e54300e907518fcb77f6965f",
+          "word": "pile"
+        },
+        {
+          "id": "o_958c1a2046da2856c6595f94",
+          "word": "counter"
+        }
+      ],
+      "entryId": "pile",
+      "entryHash": "ab84a14ca5b04474645711a888bc4759c21d62e01143c0abe6a75fe48a84c871",
+      "review": {
+        "id": "c_e59292a2bdfd1b7aad4abb60",
+        "chosen": [
+          "o_e54300e907518fcb77f6965f"
+        ],
+        "reason": "Pile naturally describes stacked papers; the other nouns do not describe this arrangement."
+      }
+    },
+    {
+      "id": "c_d70e92f9be8e5c5a94f881bc",
+      "sentence": "A ____ of dirty plates filled the sink, each plate resting on another.",
+      "choices": [
+        {
+          "id": "o_979488dbdb9abed120aaaf84",
+          "word": "dust"
+        },
+        {
+          "id": "o_7fc443db2c5122b2b62e17b8",
+          "word": "counter"
+        },
+        {
+          "id": "o_b2429f00026d5168596f174f",
+          "word": "pile"
+        },
+        {
+          "id": "o_4bb227e59f930ae1ba9fbdd1",
+          "word": "fund"
+        }
+      ],
+      "entryId": "pile",
+      "entryHash": "ab84a14ca5b04474645711a888bc4759c21d62e01143c0abe6a75fe48a84c871",
+      "review": {
+        "id": "c_d70e92f9be8e5c5a94f881bc",
+        "chosen": [
+          "o_b2429f00026d5168596f174f"
+        ],
+        "reason": "Only pile naturally names the stack of dirty plates in the sink."
+      }
+    },
+    {
+      "id": "c_70eda2d70547366d80e74c91",
+      "sentence": "Our hillside ____ was a packed meal shared outdoors, far from any restaurant.",
+      "choices": [
+        {
+          "id": "o_890109e988d5880284181b9b",
+          "word": "revolution"
+        },
+        {
+          "id": "o_452ed27c73d7d6fa9e97185a",
+          "word": "organization"
+        },
+        {
+          "id": "o_2b16ab8d6e52544738193d67",
+          "word": "demand"
+        },
+        {
+          "id": "o_5cfd9389c3e6cf8618b3d6e1",
+          "word": "picnic"
+        }
+      ],
+      "entryId": "picnic",
+      "entryHash": "159628ee914fd61b42acd43c6275b7a0e808491a4f9b831407ea5d0cf23aec42",
+      "review": {
+        "id": "c_70eda2d70547366d80e74c91",
+        "chosen": [
+          "o_5cfd9389c3e6cf8618b3d6e1"
+        ],
+        "reason": "Only picnic denotes the packed meal shared outdoors; the other nouns do not denote a meal."
+      }
+    },
+    {
+      "id": "c_7557d2757d89552bf855690c",
+      "sentence": "The school ____ consisted of packed lunches eaten outdoors on the grass.",
+      "choices": [
+        {
+          "id": "o_3ecd767a9e14890ae51bb0e6",
+          "word": "picnic"
+        },
+        {
+          "id": "o_a466f0939d1ef51430c3412a",
+          "word": "demand"
+        },
+        {
+          "id": "o_cc22cc7d7476068edcc60c0b",
+          "word": "revolution"
+        },
+        {
+          "id": "o_cfd343494e76468076737c34",
+          "word": "organization"
+        }
+      ],
+      "entryId": "picnic",
+      "entryHash": "159628ee914fd61b42acd43c6275b7a0e808491a4f9b831407ea5d0cf23aec42",
+      "review": {
+        "id": "c_7557d2757d89552bf855690c",
+        "chosen": [
+          "o_3ecd767a9e14890ae51bb0e6"
+        ],
+        "reason": "Picnic can consist of packed lunches eaten outdoors; the other nouns cannot naturally be those lunches."
+      }
+    },
+    {
+      "id": "c_49d9de6ba2ff81ed4a41cd7c",
+      "sentence": "The family ____ was an outdoor meal, eaten on a blanket beside the lake.",
+      "choices": [
+        {
+          "id": "o_02d8e4506acb70d6573c4c05",
+          "word": "demand"
+        },
+        {
+          "id": "o_85f973d0850d950eee37072a",
+          "word": "picnic"
+        },
+        {
+          "id": "o_1f73a077e441312841a6757b",
+          "word": "organization"
+        },
+        {
+          "id": "o_10a15d17f64230a512e97467",
+          "word": "revolution"
+        }
+      ],
+      "entryId": "picnic",
+      "entryHash": "159628ee914fd61b42acd43c6275b7a0e808491a4f9b831407ea5d0cf23aec42",
+      "review": {
+        "id": "c_49d9de6ba2ff81ed4a41cd7c",
+        "chosen": [
+          "o_85f973d0850d950eee37072a"
+        ],
+        "reason": "Only picnic naturally denotes the family's outdoor meal on a blanket."
+      }
+    },
+    {
+      "id": "c_69101cb503aeadf1351da0ed",
+      "sentence": "She chose history as her ____, not merely as an elective.",
+      "choices": [
+        {
+          "id": "o_5b0794b8204a99caeb4128b4",
+          "word": "major"
+        },
+        {
+          "id": "o_24789080357e47a786c3c0dd",
+          "word": "software"
+        },
+        {
+          "id": "o_451ed9a18d47a29cdc77b398",
+          "word": "protein"
+        },
+        {
+          "id": "o_c1afb066e003860e9dc1b11b",
+          "word": "context"
+        }
+      ],
+      "entryId": "major",
+      "entryHash": "8baf00022c997776b633f951cfc5ca2804a435124eb9df9f6e634090690fc5cc",
+      "review": {
+        "id": "c_69101cb503aeadf1351da0ed",
+        "chosen": [
+          "o_5b0794b8204a99caeb4128b4"
+        ],
+        "reason": "Major denotes her principal university subject, contrasting with an elective; the other nouns do not."
+      }
+    },
+    {
+      "id": "c_8abed0ff77f69d5f3b758a84",
+      "sentence": "My ____ is chemistry, the subject I specialize in at university.",
+      "choices": [
+        {
+          "id": "o_afbdb7d293c2854d763bcf6d",
+          "word": "context"
+        },
+        {
+          "id": "o_5dcb73bb74d363c77a32c08a",
+          "word": "software"
+        },
+        {
+          "id": "o_ac97a901f08b8edc765bb63e",
+          "word": "protein"
+        },
+        {
+          "id": "o_9dd0dd5025cf45fc23dc262d",
+          "word": "major"
+        }
+      ],
+      "entryId": "major",
+      "entryHash": "8baf00022c997776b633f951cfc5ca2804a435124eb9df9f6e634090690fc5cc",
+      "review": {
+        "id": "c_8abed0ff77f69d5f3b758a84",
+        "chosen": [
+          "o_9dd0dd5025cf45fc23dc262d"
+        ],
+        "reason": "Only major normally denotes the university subject in which someone specializes."
+      }
+    },
+    {
+      "id": "c_a055120861f4b0db9739ac0f",
+      "sentence": "On my degree form, I listed economics as my ____.",
+      "choices": [
+        {
+          "id": "o_908ac0727c42c3278b615057",
+          "word": "software"
+        },
+        {
+          "id": "o_c4133247f0f21f8e4f1ad2bb",
+          "word": "protein"
+        },
+        {
+          "id": "o_9a1a62d1dd42b7304f1e4a3d",
+          "word": "major"
+        },
+        {
+          "id": "o_e447ad126200a26f9b6e20b9",
+          "word": "context"
+        }
+      ],
+      "entryId": "major",
+      "entryHash": "8baf00022c997776b633f951cfc5ca2804a435124eb9df9f6e634090690fc5cc",
+      "review": {
+        "id": "c_a055120861f4b0db9739ac0f",
+        "chosen": [
+          "o_9a1a62d1dd42b7304f1e4a3d"
+        ],
+        "reason": "Economics can be listed as a major on a degree form; the other nouns do not naturally label that field."
+      }
+    },
+    {
+      "id": "c_261c215aa2e2e817d1cb79f6",
+      "sentence": "The pipe's ____ is its open downstream end, where the water leaves.",
+      "choices": [
+        {
+          "id": "o_ec280be5d45786cce313c4e2",
+          "word": "device"
+        },
+        {
+          "id": "o_e4da6cf2cb2f46f1746abcb2",
+          "word": "growth"
+        },
+        {
+          "id": "o_2ade14dbd0b0c55b610c6d2a",
+          "word": "atmosphere"
+        },
+        {
+          "id": "o_7a10942b5ad29952748c909d",
+          "word": "outlet"
+        }
+      ],
+      "entryId": "outlet",
+      "entryHash": "732cce5af0730c66aeb81c5cd28170497d283428a729ef0a1a13a1fad0268a0d",
+      "review": {
+        "id": "c_261c215aa2e2e817d1cb79f6",
+        "chosen": [
+          "o_7a10942b5ad29952748c909d"
+        ],
+        "reason": "Only outlet naturally names the pipe's downstream opening; an opening itself is not a device."
+      }
+    },
+    {
+      "id": "c_2d57342446785ed35540cd97",
+      "sentence": "The lake has one ____, a narrow channel carrying water away to the sea.",
+      "choices": [
+        {
+          "id": "o_b1a4caadbd1dd3b923d47fb8",
+          "word": "atmosphere"
+        },
+        {
+          "id": "o_7f3b81ff18f4a49f32f313a4",
+          "word": "growth"
+        },
+        {
+          "id": "o_b5cff6969873d2acf7c57f2a",
+          "word": "device"
+        },
+        {
+          "id": "o_3cc115600c7e8f8218c8a18e",
+          "word": "outlet"
+        }
+      ],
+      "entryId": "outlet",
+      "entryHash": "732cce5af0730c66aeb81c5cd28170497d283428a729ef0a1a13a1fad0268a0d",
+      "review": {
+        "id": "c_2d57342446785ed35540cd97",
+        "chosen": [
+          "o_3cc115600c7e8f8218c8a18e"
+        ],
+        "reason": "Outlet naturally denotes a channel draining a lake; the other nouns do not denote this channel."
+      }
+    },
+    {
+      "id": "c_ef6036e8106fc919ed21943b",
+      "sentence": "Unlike the inlet, this ____ is the opening where air escapes from the chamber.",
+      "choices": [
+        {
+          "id": "o_bb0ab6f99408452208192bd2",
+          "word": "atmosphere"
+        },
+        {
+          "id": "o_a8ea14a173d575377d98d376",
+          "word": "outlet"
+        },
+        {
+          "id": "o_ff7e2f073b52455406c2e7d3",
+          "word": "device"
+        },
+        {
+          "id": "o_adc092c7c3776ad9d326bc28",
+          "word": "growth"
+        }
+      ],
+      "entryId": "outlet",
+      "entryHash": "732cce5af0730c66aeb81c5cd28170497d283428a729ef0a1a13a1fad0268a0d",
+      "review": {
+        "id": "c_ef6036e8106fc919ed21943b",
+        "chosen": [
+          "o_a8ea14a173d575377d98d376"
+        ],
+        "reason": "Only outlet normally names the air-exit opening contrasted with an inlet; device does not mean an opening."
+      }
+    },
+    {
+      "id": "c_fa7c427727b7452f0278cbd2",
+      "sentence": "Unlike an ancient Roman, a ____ lives today and uses present-day technology.",
+      "choices": [
+        {
+          "id": "o_82d9ea2e431a5f94e4b985e8",
+          "word": "modern"
+        },
+        {
+          "id": "o_29f491175f909496a887b585",
+          "word": "concept"
+        },
+        {
+          "id": "o_777b2ab0662ec96ed8bb205f",
+          "word": "relationship"
+        },
+        {
+          "id": "o_1e6d8128273e09b1f7f47c43",
+          "word": "debate"
+        }
+      ],
+      "entryId": "modern",
+      "entryHash": "983f333cc1985ffe666d4ccacabb002b32440e9d535b015978109b65f1832283",
+      "review": {
+        "id": "c_fa7c427727b7452f0278cbd2",
+        "chosen": [
+          "o_82d9ea2e431a5f94e4b985e8"
+        ],
+        "reason": "Modern has a conventional formal noun reading, a present-day person; the explicit ancient contrast licenses it."
+      }
+    },
+    {
+      "id": "c_f7461e895d6740cb2f04ae6e",
+      "sentence": "The ancient philosopher never saw electricity; a ____ can grow up using electric lights.",
+      "choices": [
+        {
+          "id": "o_a0ba02746cc1dc6c09a011c6",
+          "word": "concept"
+        },
+        {
+          "id": "o_a151b776072eeadd1011e634",
+          "word": "relationship"
+        },
+        {
+          "id": "o_3e8400a56ad0040871b67d96",
+          "word": "debate"
+        },
+        {
+          "id": "o_9beb4f50d8bae00c0d317fa2",
+          "word": "modern"
+        }
+      ],
+      "entryId": "modern",
+      "entryHash": "983f333cc1985ffe666d4ccacabb002b32440e9d535b015978109b65f1832283",
+      "review": {
+        "id": "c_f7461e895d6740cb2f04ae6e",
+        "chosen": [
+          "o_9beb4f50d8bae00c0d317fa2"
+        ],
+        "reason": "Modern can independently denote a present-day person; none of the other nouns can naturally grow up using lights."
+      }
+    },
+    {
+      "id": "c_a223eccb8921da37ce130c40",
+      "sentence": "As a person of the present age, a ____ shares our century, not Caesar's.",
+      "choices": [
+        {
+          "id": "o_058c281618f382342f24d5e0",
+          "word": "modern"
+        },
+        {
+          "id": "o_b5a1b247c390a7338fc9f3ca",
+          "word": "debate"
+        },
+        {
+          "id": "o_bf133e353e6e9182fdc5c721",
+          "word": "relationship"
+        },
+        {
+          "id": "o_870b826f6c894a3aeb84e9a1",
+          "word": "concept"
+        }
+      ],
+      "entryId": "modern",
+      "entryHash": "983f333cc1985ffe666d4ccacabb002b32440e9d535b015978109b65f1832283",
+      "review": {
+        "id": "c_a223eccb8921da37ce130c40",
+        "chosen": [
+          "o_058c281618f382342f24d5e0"
+        ],
+        "reason": "Modern can mean a person of the present age in formal usage; the other nouns do not denote people."
+      }
+    },
+    {
+      "id": "c_6ce95ed18ccb0e78626534b8",
+      "sentence": "I subscribe to this ____ for weekly audio episodes, downloaded automatically to my phone.",
+      "choices": [
+        {
+          "id": "o_c78128b10bb09c08a5c1d867",
+          "word": "podcast"
+        },
+        {
+          "id": "o_ee809f31bc349e2099f02648",
+          "word": "format"
+        },
+        {
+          "id": "o_9cf6019654aff540a8b31e03",
+          "word": "presentation"
+        },
+        {
+          "id": "o_31a93fa99a2aae0b18fa2062",
+          "word": "document"
+        }
+      ],
+      "entryId": "podcast",
+      "entryHash": "ba40cfc2a41dc189dd4721f9fcda7293eecf4d768643855c85b331cad801bc67",
+      "review": {
+        "id": "c_6ce95ed18ccb0e78626534b8",
+        "chosen": [
+          "o_c78128b10bb09c08a5c1d867"
+        ],
+        "reason": "Podcast is a subscribable audio series; the other nouns do not ordinarily denote an episodic audio feed."
+      }
+    },
+    {
+      "id": "c_4e26c76d2cce0c0256b0e687",
+      "sentence": "Her ____ releases a new audio interview every Monday, available through listening apps.",
+      "choices": [
+        {
+          "id": "o_5f36582c2c0f85d839d992ba",
+          "word": "format"
+        },
+        {
+          "id": "o_fa5db246c52c965c4928ff50",
+          "word": "podcast"
+        },
+        {
+          "id": "o_dc333aa62a2dce0d3a04e050",
+          "word": "presentation"
+        },
+        {
+          "id": "o_ad3d7fedc88cf61262aab303",
+          "word": "document"
+        }
+      ],
+      "entryId": "podcast",
+      "entryHash": "ba40cfc2a41dc189dd4721f9fcda7293eecf4d768643855c85b331cad801bc67",
+      "review": {
+        "id": "c_4e26c76d2cce0c0256b0e687",
+        "chosen": [
+          "o_fa5db246c52c965c4928ff50"
+        ],
+        "reason": "Podcast naturally releases interviews through listening apps; the other nouns do not denote such a programme."
+      }
+    },
+    {
+      "id": "c_32aaa9c4081843fd38f202d3",
+      "sentence": "A ____ is an on-demand audio series whose episodes listeners can download or stream.",
+      "choices": [
+        {
+          "id": "o_fbf788e2e341f00130802d68",
+          "word": "format"
+        },
+        {
+          "id": "o_f261db0521741e761f7f5b20",
+          "word": "document"
+        },
+        {
+          "id": "o_b43bc655b364c961eef55d77",
+          "word": "podcast"
+        },
+        {
+          "id": "o_114847a80d8267282a7e5636",
+          "word": "presentation"
+        }
+      ],
+      "entryId": "podcast",
+      "entryHash": "ba40cfc2a41dc189dd4721f9fcda7293eecf4d768643855c85b331cad801bc67",
+      "review": {
+        "id": "c_32aaa9c4081843fd38f202d3",
+        "chosen": [
+          "o_b43bc655b364c961eef55d77"
+        ],
+        "reason": "Only podcast conventionally denotes an on-demand series of downloadable or streamed audio episodes."
+      }
+    },
+    {
+      "id": "c_d891794881fe45f8587c6117",
+      "sentence": "One slight ____ of her hand shifted the needle several millimetres to the left.",
+      "choices": [
+        {
+          "id": "o_b73da75f9d5ecb4c2249f57d",
+          "word": "debt"
+        },
+        {
+          "id": "o_cd55b9270686fa17c943e535",
+          "word": "concept"
+        },
+        {
+          "id": "o_87d6fe0799f54a5605ee1825",
+          "word": "philosophy"
+        },
+        {
+          "id": "o_d9d12cb82a657faaf65c2369",
+          "word": "move"
+        }
+      ],
+      "entryId": "move",
+      "entryHash": "432532e05b31afe3c72aae6aeb6aa5c0d0bc02740389eeb591f3f431f162adc0",
+      "review": {
+        "id": "c_d891794881fe45f8587c6117",
+        "chosen": [
+          "o_d9d12cb82a657faaf65c2369"
+        ],
+        "reason": "Only move denotes the hand's physical motion that shifts the needle."
+      }
+    },
+    {
+      "id": "c_a2f923a0f668ce3bad5fe7c2",
+      "sentence": "The sensor detected every ____ of his arm, even shifts smaller than a millimetre.",
+      "choices": [
+        {
+          "id": "o_3c8a14c44b84f9a39b85cacb",
+          "word": "debt"
+        },
+        {
+          "id": "o_c4736414f3b537d8e65aa21b",
+          "word": "philosophy"
+        },
+        {
+          "id": "o_0acc1a72cf192e5957e26a17",
+          "word": "concept"
+        },
+        {
+          "id": "o_07a0f993dc382699bacb77ab",
+          "word": "move"
+        }
+      ],
+      "entryId": "move",
+      "entryHash": "432532e05b31afe3c72aae6aeb6aa5c0d0bc02740389eeb591f3f431f162adc0",
+      "review": {
+        "id": "c_a2f923a0f668ce3bad5fe7c2",
+        "chosen": [
+          "o_07a0f993dc382699bacb77ab"
+        ],
+        "reason": "Only move naturally denotes the arm's small physical shifts detected by the sensor."
+      }
+    },
+    {
+      "id": "c_5443ea8526c4223f14af2f6f",
+      "sentence": "Keep perfectly still; any ____ of your head will blur this photograph.",
+      "choices": [
+        {
+          "id": "o_77267c25b805c09129ce347e",
+          "word": "philosophy"
+        },
+        {
+          "id": "o_8748f357db03532eeb58c023",
+          "word": "concept"
+        },
+        {
+          "id": "o_8ba0c9c2d58b946baeb8703a",
+          "word": "move"
+        },
+        {
+          "id": "o_5b0ac37c3efe47ff54db7efb",
+          "word": "debt"
+        }
+      ],
+      "entryId": "move",
+      "entryHash": "432532e05b31afe3c72aae6aeb6aa5c0d0bc02740389eeb591f3f431f162adc0",
+      "review": {
+        "id": "c_5443ea8526c4223f14af2f6f",
+        "chosen": [
+          "o_8ba0c9c2d58b946baeb8703a"
+        ],
+        "reason": "Only move denotes physical head motion that could blur the photograph."
+      }
+    },
+    {
+      "id": "c_3c29d6892b871496d6e9ef22",
+      "sentence": "The sculptor started with a ____ of clay, a solid blob rather than a flat layer.",
+      "choices": [
+        {
+          "id": "o_90ffe0f3978353aeee340990",
+          "word": "lump"
+        },
+        {
+          "id": "o_56e697baebb404e41ece682a",
+          "word": "sheet"
+        },
+        {
+          "id": "o_7f3d30b7de9f02c32e885c45",
+          "word": "muscle"
+        },
+        {
+          "id": "o_e74582cf7dd96aa364de814f",
+          "word": "button"
+        }
+      ],
+      "entryId": "lump",
+      "entryHash": "f9d91a95bac9cb5c5dffb6b31ef43c9e69bcb2daf0efb1f9acaf64794257fb4b",
+      "review": {
+        "id": "c_3c29d6892b871496d6e9ef22",
+        "chosen": [
+          "o_90ffe0f3978353aeee340990"
+        ],
+        "reason": "Lump naturally denotes a blob of clay; sheet contradicts the shape, while button and muscle require special readings."
+      }
+    },
+    {
+      "id": "c_d9d2d385f0486201df6861e2",
+      "sentence": "She dropped a ____ of sugar, one solid cube, into her tea.",
+      "choices": [
+        {
+          "id": "o_a38c061800ca6fc97b020cd5",
+          "word": "button"
+        },
+        {
+          "id": "o_bfef5e72a5600f6879141f19",
+          "word": "sheet"
+        },
+        {
+          "id": "o_baf1817f09d15d5ecc36a047",
+          "word": "lump"
+        },
+        {
+          "id": "o_f7309d62bddffa2ccd5866a2",
+          "word": "muscle"
+        }
+      ],
+      "entryId": "lump",
+      "entryHash": "f9d91a95bac9cb5c5dffb6b31ef43c9e69bcb2daf0efb1f9acaf64794257fb4b",
+      "review": {
+        "id": "c_d9d2d385f0486201df6861e2",
+        "chosen": [
+          "o_baf1817f09d15d5ecc36a047"
+        ],
+        "reason": "A lump of sugar can be one solid cube; button, sheet and muscle do not ordinarily name a sugar cube."
+      }
+    },
+    {
+      "id": "c_1dcc6a44439a114d1ad7187d",
+      "sentence": "A ____ of coal, a single irregular chunk, lay beside the stove.",
+      "choices": [
+        {
+          "id": "o_861a55c13324eee233495282",
+          "word": "lump"
+        },
+        {
+          "id": "o_54aa9e82d2cc5ea0ac5490e8",
+          "word": "button"
+        },
+        {
+          "id": "o_2fc8dd16599732a3d6f5f48f",
+          "word": "sheet"
+        },
+        {
+          "id": "o_3f7ba272c9f233dc5d6ff8ed",
+          "word": "muscle"
+        }
+      ],
+      "entryId": "lump",
+      "entryHash": "f9d91a95bac9cb5c5dffb6b31ef43c9e69bcb2daf0efb1f9acaf64794257fb4b",
+      "review": {
+        "id": "c_1dcc6a44439a114d1ad7187d",
+        "chosen": [
+          "o_861a55c13324eee233495282"
+        ],
+        "reason": "Only lump ordinarily denotes an irregular chunk of coal; the other shapes or substances do not fit."
+      }
+    },
+    {
+      "id": "c_31b47f63afa3c00c672bfbba",
+      "sentence": "Voters elect members of ____, who represent constituencies and vote on national laws.",
+      "choices": [
+        {
+          "id": "o_63590a5da555d19938b03d12",
+          "word": "debate"
+        },
+        {
+          "id": "o_de9f3869bfe0f8590b6a15d1",
+          "word": "economy"
+        },
+        {
+          "id": "o_3951be961d4011a32f35b14c",
+          "word": "parliament"
+        },
+        {
+          "id": "o_07f2ceedf71303f8963fcfbb",
+          "word": "channel"
+        }
+      ],
+      "entryId": "parliament",
+      "entryHash": "aca9eac8d8bad25d3f2893da65b1a7ea3c15ab9d36945ec119e315be514759b6",
+      "review": {
+        "id": "c_31b47f63afa3c00c672bfbba",
+        "chosen": [
+          "o_3951be961d4011a32f35b14c"
+        ],
+        "reason": "Only parliament is a representative body whose elected members vote on national laws."
+      }
+    },
+    {
+      "id": "c_1609fef338a45bcbb6fc3dc2",
+      "sentence": "Only ____ can enact this law; ministers cannot change it by decree.",
+      "choices": [
+        {
+          "id": "o_2d26bcfabf968293ec6f3d20",
+          "word": "economy"
+        },
+        {
+          "id": "o_bc425c87330b31ae88667275",
+          "word": "parliament"
+        },
+        {
+          "id": "o_e3c96566cc5e870054cbb207",
+          "word": "debate"
+        },
+        {
+          "id": "o_89fd9a3d6a6c71439967ac90",
+          "word": "channel"
+        }
+      ],
+      "entryId": "parliament",
+      "entryHash": "aca9eac8d8bad25d3f2893da65b1a7ea3c15ab9d36945ec119e315be514759b6",
+      "review": {
+        "id": "c_1609fef338a45bcbb6fc3dc2",
+        "chosen": [
+          "o_bc425c87330b31ae88667275"
+        ],
+        "reason": "Parliament can enact a law; debate, economy and channel do not ordinarily denote a legislature."
+      }
+    },
+    {
+      "id": "c_18907546002608c5f45ee2d2",
+      "sentence": "The elected ____ passed the bill after members voted on each clause.",
+      "choices": [
+        {
+          "id": "o_aae8b456b17297e432fabdb8",
+          "word": "economy"
+        },
+        {
+          "id": "o_abfdfc634abc72ed50eae64b",
+          "word": "parliament"
+        },
+        {
+          "id": "o_d89f4c08a615a9701ebc7e55",
+          "word": "channel"
+        },
+        {
+          "id": "o_a0fe38e07f12d1dffdf41bd3",
+          "word": "debate"
+        }
+      ],
+      "entryId": "parliament",
+      "entryHash": "aca9eac8d8bad25d3f2893da65b1a7ea3c15ab9d36945ec119e315be514759b6",
+      "review": {
+        "id": "c_18907546002608c5f45ee2d2",
+        "chosen": [
+          "o_abfdfc634abc72ed50eae64b"
+        ],
+        "reason": "Only parliament is naturally an elected body whose members pass bills by voting on clauses."
+      }
+    }
+  ],
+  "limitations": [
+    "Language naturalness and uniqueness do not establish default-sense priority.",
+    "The formal noun use of modern motivates a separate common-sense priority audit.",
+    "Agent review is not human approval."
+  ]
+}

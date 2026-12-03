@@ -1,0 +1,3078 @@
+{
+  "schema": 1,
+  "kind": "agent-independent-gateway-family-generation-blind-sample",
+  "createdAt": "2026-12-03T09:33:44.551Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "published": false,
+  "paidApiCalls": 0,
+  "upstreamModelAuthenticityVerified": false,
+  "scope": "Fixed-seed early family-nva gateway sample only. Each sentence was judged from an English-only opaque-choice input without its keyed option or Chinese context translation. Target IDs and brief source glosses were visible during eligibility/risk stratification, so this is not a fully target-unseen experiment. The per-row expected mapping was compared only after saving independent exact-substitution judgements; saved generation-review conclusions were not used as the correctness criterion. This is agent evidence, not human review, production-wide QA or proof of upstream model weights.",
+  "selection": {
+    "seed": "xigong-family-independent-sample-20261203-v1",
+    "phase": "family-nva",
+    "eligibleSnapshotCount": 42,
+    "entryIds": [
+      "absorption",
+      "accumulative",
+      "accustomed",
+      "adoption",
+      "accomplishment",
+      "admission",
+      "absence",
+      "addiction",
+      "accidental",
+      "action"
+    ],
+    "method": "Require complete unlocked chunk, actual generate profile=xigong-us, saved generation raw and accepted hash equal current canonical. Fixed SHA256 seed: first 3 from explicit derivation/pronunciation risk pool, then 7 remaining. Opaque English-only rows and choices independently shuffled.",
+    "explicitHighRiskEntries": [
+      {
+        "entryId": "absorption",
+        "reason": "-b/-p spelling alternation and /pʃ/ pronunciation."
+      },
+      {
+        "entryId": "accumulative",
+        "reason": "Derived -ive adjective, forms and meaning versus accumulated/accumulating."
+      },
+      {
+        "entryId": "accustomed",
+        "reason": "Participial adjective, usage and no verb-inflection leakage."
+      }
+    ],
+    "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+    "sourceSummarySnapshotSHA256": "b41d8f05a7b904917acbdad194e232e16ecba42e98aac4fc7a0c5723d34ab4a3",
+    "completedChunkIds": [
+      "0001",
+      "0002"
+    ],
+    "oldCachedGenerationIncluded": false,
+    "globalProviderLabelUsedForEligibility": false,
+    "aggregateSnapshotAtomic": false,
+    "samplingLimitation": "First two completed chunks, early alphabetic region; a fixed-seed stratified convenience snapshot is not a representative statistical accuracy estimate for all 2166 family-nva targets."
+  },
+  "privateBlindEvidence": [
+    {
+      "path": ".local/xigong-family-blind-sample-manifest.json",
+      "sha256": "d6978be595045cd4b908b49b128953e2150d7d9ce178b5f0f73834575627f02e"
+    },
+    {
+      "path": ".local/xigong-family-blind-sample-input.json",
+      "sha256": "e812b926ab4cd4cf8973564076303bf57ccc724687b411b97e47f62dca30f5b0"
+    },
+    {
+      "path": ".local/xigong-family-blind-sample-review.json",
+      "sha256": "dffc88cecbe1939702c8530097c5478bd39d845f99a26d4559ff5d21bb7916f3"
+    }
+  ],
+  "counts": {
+    "entries": 10,
+    "contexts": 30,
+    "exactSubstitutionsConsidered": 120,
+    "ordinarySingletonRows": 30,
+    "multipleOrdinaryReadingRows": 0,
+    "noOrdinaryAnswerRows": 0,
+    "confirmedEnglishLanguageDefects": 0,
+    "confirmedIpaDefects": 0,
+    "confirmedFormsDefects": 0,
+    "materialChineseTranslationDefects": 0,
+    "warningItems": 3,
+    "forceRepairEntries": 0
+  },
+  "sourceFreshness": {
+    "selectedStateByteSHAsRecheckedBeforeReport": true,
+    "selectedCanonicalEntryHashesRecheckedBeforeReport": true,
+    "uniqueSelectedIdsAcrossCurrentCanonicalDrafts": true,
+    "producerOrStateModified": false
+  },
+  "dictionaryEvidence": [
+    {
+      "url": "https://dictionary.cambridge.org/pronunciation/english/absorption",
+      "supports": "UK/US /z/ and /pʃ/ pronunciation including rhotic US.",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/absorption?topic=paying-money",
+      "supports": "Physical taking-in sense marked uncountable.",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/accustomed",
+      "supports": "Adjective UK/US IPA, formal usual sense.",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/accustomed",
+      "supports": "Usual/habitual sense normally before noun.",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.merriam-webster.com/dictionary/accumulative",
+      "supports": "Cumulative sense, /-lə-/ alternative, and an injury-effect example.",
+      "checkedAt": "2026-12-03"
+    }
+  ],
+  "entries": [
+    {
+      "entryId": "absorption",
+      "entryHash": "a091886c189421aa7dc7408d67f41ca0cdd80874d6fe9a0e6eef6fea37bd8454",
+      "word": "absorption",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": "-b/-p spelling alternation and /pʃ/ pronunciation.",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00017",
+          "parentHeadword": "absorb",
+          "relatedIndex": 0,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00017:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00017:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00017:related:00",
+          "sourceHeadword": "absorption",
+          "raw": "absorption",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "absorption"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00017",
+          "parentHeadword": "absorb",
+          "relatedIndex": 0,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00017:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00017:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00017:related:00",
+          "sourceHeadword": "absorption",
+          "raw": "absorption",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "absorption"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0001",
+        "recordId": "1",
+        "recordIds": [
+          "ability",
+          "abolition",
+          "absence",
+          "absorption",
+          "abundance"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0001/state.json",
+        "stateSHA256": "21eed015a1913d936cf96df319c326a73a6b155971500be6de201a42671fc0c6",
+        "canonicalFile": "content/drafts/openai-full-family-nva-0001.json",
+        "canonicalFileSHA256": "24ea751c000bd5e113d60fd7fca76681ab1cb4866e858bb06e43d2aa9036e11e",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "bb9cfc78bee56060563b023f30093806d92f231a3364813a74cd1b2e1d205c4c",
+        "generateRawResponseSHA256": "ad69357347ce17559162a1c205546dcc9f4c5323bd63551769c3381e52eba4e1",
+        "rawHashMeaning": "SHA256 of saved generateRawResponse.content UTF8, and JSON.stringify(saved generateRawResponse); not a claim of wire HTTP body capture.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796289934599
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796289987789
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3262,
+          "completion_tokens": 2111,
+          "total_tokens": 5373,
+          "prompt_tokens_details": {
+            "cached_tokens": 530
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1036
+          }
+        },
+        "cachedGenerationIncluded": false
+      },
+      "candidateSources": [
+        {
+          "id": "management",
+          "word": "management",
+          "meaning": "管理；管理层",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/management",
+          "entryHash": "1d81c5aa4a1178e1704656c02f656db08b993483b5c267560c972d3e322aa9c5",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "concept",
+          "word": "concept",
+          "meaning": "概念；观念",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/concept",
+          "entryHash": "c1071001c06c1708780ce79f8c26f75c3a7b32f1758b5e1c73b5fd70ca2f5dc0",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "anniversary",
+          "word": "anniversary",
+          "meaning": "周年纪念日",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/anniversary",
+          "entryHash": "e1e0d3dd97afd0568213c108ed0bcd105310d2d79d124c7a1cf84fab9a1dd61c",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "The three contexts consistently teach physical taking-in, not attention or corporate acquisition.",
+        "ipa": "UK /əbˈzɔːpʃən/ and US /əbˈzɔːrpʃən/ match Cambridge, apart from optional syllable dots.",
+        "forms": "absorptions is the supplied reference plural. The taught process is normally uncountable; do not present this as an everyday plural without context. This is a usage warning, not a confirmed malformed form.",
+        "translation": "The pore, radiation-to-heat, and intestinal-transfer translations preserve their English conditions.",
+        "sources": [
+          "https://dictionary.cambridge.org/pronunciation/english/absorption",
+          "https://dictionary.cambridge.org/dictionary/english/absorption?topic=paying-money"
+        ]
+      },
+      "rows": [
+        {
+          "id": "r_8a5c8d7c51dcfedc",
+          "chosen": [
+            "o_02df5c4b77ac"
+          ],
+          "substitutions": [
+            {
+              "id": "o_5bc88b01e292",
+              "word": "concept",
+              "sentence": "Light concept converts incoming radiation into heat instead of reflecting it back.",
+              "ordinaryFit": false,
+              "reason": "A light concept is an idea and does not itself convert radiation into heat."
+            },
+            {
+              "id": "o_3d3185308cad",
+              "word": "anniversary",
+              "sentence": "Light anniversary converts incoming radiation into heat instead of reflecting it back.",
+              "ordinaryFit": false,
+              "reason": "A light anniversary does not describe a physical radiation process."
+            },
+            {
+              "id": "o_7b4ffc6235e4",
+              "word": "management",
+              "sentence": "Light management converts incoming radiation into heat instead of reflecting it back.",
+              "ordinaryFit": false,
+              "reason": "Light management is a broad control activity, not the specified physical conversion process."
+            },
+            {
+              "id": "o_02df5c4b77ac",
+              "word": "absorption",
+              "sentence": "Light absorption converts incoming radiation into heat instead of reflecting it back.",
+              "ordinaryFit": true,
+              "reason": "Taking in radiation instead of reflecting it can convert its energy to heat."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "absorption",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_02df5c4b77ac",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_446a77fd9924ac38",
+          "chosen": [
+            "o_3d39dc4d2c0a"
+          ],
+          "substitutions": [
+            {
+              "id": "o_cdb97fde94cb",
+              "word": "management",
+              "sentence": "Water management by a sponge involves liquid entering its pores, not remaining on its surface.",
+              "ordinaryFit": false,
+              "reason": "Water management is not the ordinary name for liquid entering a sponge without an unstated control framework."
+            },
+            {
+              "id": "o_8581c635b3b9",
+              "word": "concept",
+              "sentence": "Water concept by a sponge involves liquid entering its pores, not remaining on its surface.",
+              "ordinaryFit": false,
+              "reason": "Water concept by a sponge is not an ordinary physical-process phrase."
+            },
+            {
+              "id": "o_3d39dc4d2c0a",
+              "word": "absorption",
+              "sentence": "Water absorption by a sponge involves liquid entering its pores, not remaining on its surface.",
+              "ordinaryFit": true,
+              "reason": "Liquid entering the pores is absorption rather than surface retention."
+            },
+            {
+              "id": "o_669011ba7e70",
+              "word": "anniversary",
+              "sentence": "Water anniversary by a sponge involves liquid entering its pores, not remaining on its surface.",
+              "ordinaryFit": false,
+              "reason": "A water anniversary by a sponge is not an ordinary phrase."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "absorption",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_3d39dc4d2c0a",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_e76fd3dc140b7520",
+          "chosen": [
+            "o_0cee8bb68451"
+          ],
+          "substitutions": [
+            {
+              "id": "o_b46e3b41d693",
+              "word": "concept",
+              "sentence": "Intestinal concept moves digested nutrients into the bloodstream through the gut wall.",
+              "ordinaryFit": false,
+              "reason": "An intestinal concept is an idea, not a process moving nutrients."
+            },
+            {
+              "id": "o_0cee8bb68451",
+              "word": "absorption",
+              "sentence": "Intestinal absorption moves digested nutrients into the bloodstream through the gut wall.",
+              "ordinaryFit": true,
+              "reason": "Movement of digested nutrients through the gut wall into blood is absorption."
+            },
+            {
+              "id": "o_a386271e6f11",
+              "word": "anniversary",
+              "sentence": "Intestinal anniversary moves digested nutrients into the bloodstream through the gut wall.",
+              "ordinaryFit": false,
+              "reason": "An intestinal anniversary does not name a nutrient-transfer process."
+            },
+            {
+              "id": "o_ed92756f9f14",
+              "word": "management",
+              "sentence": "Intestinal management moves digested nutrients into the bloodstream through the gut wall.",
+              "ordinaryFit": false,
+              "reason": "Intestinal management is not the ordinary name of the nutrient-transfer process without an added treatment framework."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "absorption",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_0cee8bb68451",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "accumulative",
+      "entryHash": "a953556430e1ebb6170774652aacc80b219382d07abcd4426999773fe0901967",
+      "word": "accumulative",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": "Derived -ive adjective, forms and meaning versus accumulated/accumulating.",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00039",
+          "parentHeadword": "accumulate",
+          "relatedIndex": 1,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00039:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00039:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:00039:related:01",
+          "sourceHeadword": "accumulative",
+          "raw": "accumulative",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "accumulative"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00039",
+          "parentHeadword": "accumulate",
+          "relatedIndex": 1,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00039:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00039:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:00039:related:01",
+          "sourceHeadword": "accumulative",
+          "raw": "accumulative",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "accumulative"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0001",
+        "recordId": "4",
+        "recordIds": [
+          "accountancy",
+          "accountability",
+          "accumulation",
+          "accumulative",
+          "accuracy"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0001/state.json",
+        "stateSHA256": "21eed015a1913d936cf96df319c326a73a6b155971500be6de201a42671fc0c6",
+        "canonicalFile": "content/drafts/openai-full-family-nva-0001.json",
+        "canonicalFileSHA256": "24ea751c000bd5e113d60fd7fca76681ab1cb4866e858bb06e43d2aa9036e11e",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "441e5bb921e495834964a4c379ebbd5b8bfdd19e5449d4f840792055bc829157",
+        "generateRawResponseSHA256": "384f60a1ac519c5b3724c12f274ef13c0c3551f99bf1be272c834fa879ea0d6c",
+        "rawHashMeaning": "SHA256 of saved generateRawResponse.content UTF8, and JSON.stringify(saved generateRawResponse); not a claim of wire HTTP body capture.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796289934634
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290007197
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3447,
+          "completion_tokens": 2753,
+          "total_tokens": 6200,
+          "prompt_tokens_details": {
+            "cached_tokens": 528
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1554
+          }
+        },
+        "cachedGenerationIncluded": false
+      },
+      "candidateSources": [
+        {
+          "id": "minimum",
+          "word": "minimum",
+          "meaning": "最低的；最小的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/minimum",
+          "entryHash": "43b5ace804530b6dc7f7188e0c77c6d51e34ec755df7354655b9340a82d2952f",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "equal",
+          "word": "equal",
+          "meaning": "相等的；平等的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/equal",
+          "entryHash": "0aeb3c938716635a47225851ce675b304b9751d3d42f1aeae15d4b3d876a9a4f",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "previous",
+          "word": "previous",
+          "meaning": "以前的；先前的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/previous",
+          "entryHash": "4dfb728e8dc460dee768d5a95634b04fa8524cdea0f638e4c00b255a0b1341f8",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "adj.",
+        "meaning": "Accumulation by successive additions is supported by the supplied reference and Merriam-Webster sense 1 cumulative.",
+        "ipa": "The /-lə-/ pronunciation is an attested Merriam-Webster alternative; no obvious word-stress error. The exact UK/US pair has not been independently exhaustively authenticated.",
+        "forms": "No forms field; no copied accumulate verb inflections.",
+        "translation": "All three Chinese translations preserve successive combination and the stated increase.",
+        "sources": [
+          "https://www.merriam-webster.com/dictionary/accumulative"
+        ]
+      },
+      "rows": [
+        {
+          "id": "r_40abb4616c773ecc",
+          "chosen": [
+            "o_f9b79df857a7"
+          ],
+          "substitutions": [
+            {
+              "id": "o_07316d17a306",
+              "word": "equal",
+              "sentence": "This total is equal, combining successive payments into an increasing amount above the minimum.",
+              "ordinaryFit": false,
+              "reason": "No comparison is supplied; equal does not describe adding successive payments."
+            },
+            {
+              "id": "o_f9b79df857a7",
+              "word": "accumulative",
+              "sentence": "This total is accumulative, combining successive payments into an increasing amount above the minimum.",
+              "ordinaryFit": true,
+              "reason": "Successive payments combine into a growing total."
+            },
+            {
+              "id": "o_86220a9733ce",
+              "word": "previous",
+              "sentence": "This total is previous, combining successive payments into an increasing amount above the minimum.",
+              "ordinaryFit": false,
+              "reason": "Previous does not describe the stated accumulation process."
+            },
+            {
+              "id": "o_0cec6f194d57",
+              "word": "minimum",
+              "sentence": "This total is minimum, combining successive payments into an increasing amount above the minimum.",
+              "ordinaryFit": false,
+              "reason": "Above the minimum expressly rules out a minimum total."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accumulative",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_f9b79df857a7",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_ed05fa18f9c14f54",
+          "chosen": [
+            "o_5af56e245b81"
+          ],
+          "substitutions": [
+            {
+              "id": "o_5af56e245b81",
+              "word": "accumulative",
+              "sentence": "The damage is accumulative, combining successive injuries and increasing beyond the minimum rather than staying constant.",
+              "ordinaryFit": true,
+              "reason": "Successive injuries combine into increasing damage."
+            },
+            {
+              "id": "o_3bfe0ea622c6",
+              "word": "equal",
+              "sentence": "The damage is equal, combining successive injuries and increasing beyond the minimum rather than staying constant.",
+              "ordinaryFit": false,
+              "reason": "No comparison is supplied; equal does not describe increasing combined injuries."
+            },
+            {
+              "id": "o_9d83f759cebe",
+              "word": "minimum",
+              "sentence": "The damage is minimum, combining successive injuries and increasing beyond the minimum rather than staying constant.",
+              "ordinaryFit": false,
+              "reason": "Beyond the minimum rules out minimum damage."
+            },
+            {
+              "id": "o_2cfe1f9ffd98",
+              "word": "previous",
+              "sentence": "The damage is previous, combining successive injuries and increasing beyond the minimum rather than staying constant.",
+              "ordinaryFit": false,
+              "reason": "Previous describes timing, not the stated accumulating effect."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accumulative",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_5af56e245b81",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_143a49dbb74affc4",
+          "chosen": [
+            "o_6a8bc14cc574"
+          ],
+          "substitutions": [
+            {
+              "id": "o_a58c67293b73",
+              "word": "equal",
+              "sentence": "The effect is equal, growing beyond the minimum as successive doses combine instead of remaining unchanged.",
+              "ordinaryFit": false,
+              "reason": "Equal supplies no comparison and does not describe combined growing doses."
+            },
+            {
+              "id": "o_8770f16ef53a",
+              "word": "previous",
+              "sentence": "The effect is previous, growing beyond the minimum as successive doses combine instead of remaining unchanged.",
+              "ordinaryFit": false,
+              "reason": "Previous describes timing rather than the stated growth."
+            },
+            {
+              "id": "o_6a8bc14cc574",
+              "word": "accumulative",
+              "sentence": "The effect is accumulative, growing beyond the minimum as successive doses combine instead of remaining unchanged.",
+              "ordinaryFit": true,
+              "reason": "Successive doses combine into a growing effect."
+            },
+            {
+              "id": "o_f83dbc191a75",
+              "word": "minimum",
+              "sentence": "The effect is minimum, growing beyond the minimum as successive doses combine instead of remaining unchanged.",
+              "ordinaryFit": false,
+              "reason": "Growing beyond the minimum expressly excludes a minimum effect."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accumulative",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_6a8bc14cc574",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "accustomed",
+      "entryHash": "1417a71133993edc3ccea04d9cd3713b82310478c180cbef616a711c4ea68a15",
+      "word": "accustomed",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": "Participial adjective, usage and no verb-inflection leakage.",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00042",
+          "parentHeadword": "accustom",
+          "relatedIndex": 0,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00042:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00042:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00042:related:00",
+          "sourceHeadword": "accustomed",
+          "raw": "accustomed",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "accustomed"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00042",
+          "parentHeadword": "accustom",
+          "relatedIndex": 0,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00042:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00042:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00042:related:00",
+          "sourceHeadword": "accustomed",
+          "raw": "accustomed",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "accustomed"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0001",
+        "recordId": "5",
+        "recordIds": [
+          "accusation",
+          "accustomed",
+          "achievement",
+          "acidity",
+          "acknowledgement"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0001/state.json",
+        "stateSHA256": "21eed015a1913d936cf96df319c326a73a6b155971500be6de201a42671fc0c6",
+        "canonicalFile": "content/drafts/openai-full-family-nva-0001.json",
+        "canonicalFileSHA256": "24ea751c000bd5e113d60fd7fca76681ab1cb4866e858bb06e43d2aa9036e11e",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "f10dad97ccdd2663ed406c38cbb0f249c385e110014b8daf5ffa8268864d080e",
+        "generateRawResponseSHA256": "d058b5f69332c5f256161d24481437d0a1062d1f9af354d1f92514c63c34cf27",
+        "rawHashMeaning": "SHA256 of saved generateRawResponse.content UTF8, and JSON.stringify(saved generateRawResponse); not a claim of wire HTTP body capture.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796289934650
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290005858
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3405,
+          "completion_tokens": 2742,
+          "total_tokens": 6147,
+          "prompt_tokens_details": {
+            "cached_tokens": 521
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1554
+          }
+        },
+        "cachedGenerationIncluded": false
+      },
+      "candidateSources": [
+        {
+          "id": "brief",
+          "word": "brief",
+          "meaning": "简短的；短暂的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/brief",
+          "entryHash": "ce72cf3d3b2c43333818b9f8eeb1018a069dda68c0302a72c31342784c739d85",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "current",
+          "word": "current",
+          "meaning": "当前的；现行的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/current",
+          "entryHash": "3c9a56dba29c5efd10643790db24bba34545dbc0a767329dc03914d7b195b9e3",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "permanent",
+          "word": "permanent",
+          "meaning": "永久的；长期的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/permanent",
+          "entryHash": "1897b6463594a4df85dc711998df37226a9b5d94350e2098c8bcf8cd1a6f5afb",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "adj.",
+        "meaning": "The usual/habitual sense is valid, formal, and normally before the noun; the three modifiers use that sense consistently.",
+        "ipa": "UK/US /əˈkʌstəmd/ match Cambridge, ignoring optional syllable dots.",
+        "forms": "No forms field and no parent-verb inflection leakage.",
+        "translation": "惯常的 matches the repeated past routine, not merely familiarity with a condition.",
+        "sources": [
+          "https://dictionary.cambridge.org/us/dictionary/english/accustomed",
+          "https://www.oxfordlearnersdictionaries.com/definition/english/accustomed"
+        ]
+      },
+      "rows": [
+        {
+          "id": "r_48fb1c8330d6b9b9",
+          "chosen": [
+            "o_13e051c953c6"
+          ],
+          "substitutions": [
+            {
+              "id": "o_60eaf50d1de5",
+              "word": "permanent",
+              "sentence": "The band's permanent lengthy encore was once a nightly tradition, but it is no longer performed.",
+              "ordinaryFit": false,
+              "reason": "A permanent encore is not an ordinary description, and the performance has ended."
+            },
+            {
+              "id": "o_aade6227833f",
+              "word": "current",
+              "sentence": "The band's current lengthy encore was once a nightly tradition, but it is no longer performed.",
+              "ordinaryFit": false,
+              "reason": "Current conflicts with no longer performed."
+            },
+            {
+              "id": "o_3a191c319bc7",
+              "word": "brief",
+              "sentence": "The band's brief lengthy encore was once a nightly tradition, but it is no longer performed.",
+              "ordinaryFit": false,
+              "reason": "Brief conflicts with lengthy for the same encore."
+            },
+            {
+              "id": "o_13e051c953c6",
+              "word": "accustomed",
+              "sentence": "The band's accustomed lengthy encore was once a nightly tradition, but it is no longer performed.",
+              "ordinaryFit": true,
+              "reason": "Accustomed can mean usual; the encore was a nightly tradition."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accustomed",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_13e051c953c6",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_96ff0f975591d599",
+          "chosen": [
+            "o_f683d972efa3"
+          ],
+          "substitutions": [
+            {
+              "id": "o_33b8fd03ea82",
+              "word": "current",
+              "sentence": "Her current lengthy bedtime story was a nightly ritual then, but she no longer reads aloud.",
+              "ordinaryFit": false,
+              "reason": "Current conflicts with a ritual that has ended."
+            },
+            {
+              "id": "o_d68ef0c927bf",
+              "word": "brief",
+              "sentence": "Her brief lengthy bedtime story was a nightly ritual then, but she no longer reads aloud.",
+              "ordinaryFit": false,
+              "reason": "Brief conflicts with lengthy for the same story."
+            },
+            {
+              "id": "o_67828b9f0d93",
+              "word": "permanent",
+              "sentence": "Her permanent lengthy bedtime story was a nightly ritual then, but she no longer reads aloud.",
+              "ordinaryFit": false,
+              "reason": "Permanent conflicts with cessation and is not the ordinary modifier of this nightly reading habit."
+            },
+            {
+              "id": "o_f683d972efa3",
+              "word": "accustomed",
+              "sentence": "Her accustomed lengthy bedtime story was a nightly ritual then, but she no longer reads aloud.",
+              "ordinaryFit": true,
+              "reason": "Accustomed can mean usual and is supported by nightly ritual."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accustomed",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_f683d972efa3",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_04621bd351b6e749",
+          "chosen": [
+            "o_1df677450d65"
+          ],
+          "substitutions": [
+            {
+              "id": "o_37237446a8d6",
+              "word": "permanent",
+              "sentence": "His permanent lengthy walk was a daily habit before the injury, but he cannot walk now.",
+              "ordinaryFit": false,
+              "reason": "A permanent walk is not the ordinary description of an ended daily habit."
+            },
+            {
+              "id": "o_a63a30c783b0",
+              "word": "brief",
+              "sentence": "His brief lengthy walk was a daily habit before the injury, but he cannot walk now.",
+              "ordinaryFit": false,
+              "reason": "Brief conflicts with lengthy."
+            },
+            {
+              "id": "o_1df677450d65",
+              "word": "accustomed",
+              "sentence": "His accustomed lengthy walk was a daily habit before the injury, but he cannot walk now.",
+              "ordinaryFit": true,
+              "reason": "His accustomed walk can mean his usual walk and matches daily habit."
+            },
+            {
+              "id": "o_9aa0e287afab",
+              "word": "current",
+              "sentence": "His current lengthy walk was a daily habit before the injury, but he cannot walk now.",
+              "ordinaryFit": false,
+              "reason": "Current conflicts with his present inability to walk."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accustomed",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_1df677450d65",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "adoption",
+      "entryHash": "97b8d75927fb833d2425af513bea35364b08d7be9521f6ab2106c733c61529e2",
+      "word": "adoption",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00072",
+          "parentHeadword": "adopt",
+          "relatedIndex": 0,
+          "page": 17,
+          "pdfPage": 22,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00072:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00072:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00072:related:00",
+          "sourceHeadword": "adoption",
+          "raw": "adoption",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "adoption"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00072",
+          "parentHeadword": "adopt",
+          "relatedIndex": 0,
+          "page": 17,
+          "pdfPage": 22,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00072:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00072:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00072:related:00",
+          "sourceHeadword": "adoption",
+          "raw": "adoption",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "adoption"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0002",
+        "recordId": "4",
+        "recordIds": [
+          "admission",
+          "admittance",
+          "adoption",
+          "adulthood",
+          "advancement"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0002/state.json",
+        "stateSHA256": "69f6070afc5bb825d335b53069bc5f9baa8949290eb26126e90aa5c65b48cae8",
+        "canonicalFile": "content/drafts/openai-full-family-nva-0002.json",
+        "canonicalFileSHA256": "793f6d749d5beb84840925bf9fb66ac4f9f9e41173d7b9ca7c5e746696f2439c",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "949985263e4a80db3199078b58aef0158160968c71549eaf3c4d2b875c4fb858",
+        "generateRawResponseSHA256": "95c2418b9eb63d48a94b603bf8171a74a9d5b3f3cf10ee57720d2381b4ff11cf",
+        "rawHashMeaning": "SHA256 of saved generateRawResponse.content UTF8, and JSON.stringify(saved generateRawResponse); not a claim of wire HTTP body capture.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290028908
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290080022
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3297,
+          "completion_tokens": 2121,
+          "total_tokens": 5418,
+          "prompt_tokens_details": {
+            "cached_tokens": 476
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1036
+          }
+        },
+        "cachedGenerationIncluded": false
+      },
+      "candidateSources": [
+        {
+          "id": "brand",
+          "word": "brand",
+          "meaning": "品牌；牌子",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/brand",
+          "entryHash": "c7f92a165501ac501fb270e67025c8cfaa1e49b3388190097843fc7968c4a33d",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "origin",
+          "word": "origin",
+          "meaning": "起源；来源",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/origin",
+          "entryHash": "c85fabb37beb72fb7c562bb5a366b7197ad5543c10a037b2e91d3658516bba13",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "atmosphere",
+          "word": "atmosphere",
+          "meaning": "大气；气氛",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/atmosphere",
+          "entryHash": "6095c750e0a51da9499cb3f12a7c39836cd9de5f77f1b38eca3d4accd90b2068",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "All three contexts teach taking a method, software, or standard into use; none requires the child-adoption sense.",
+        "ipa": "No obvious stress or UK/US vowel defect in /əˈdɒpʃən/ versus /əˈdɑːpʃən/. Not independently exhaustively dictionary-checked.",
+        "forms": "adoptions is a regular noun plural; no adopt verb forms were copied.",
+        "translation": "采用 and the three translations agree with actual use rather than mere endorsement.",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_7583182396118445",
+          "chosen": [
+            "o_a3da9dfd62a3"
+          ],
+          "substitutions": [
+            {
+              "id": "o_487e547d39cc",
+              "word": "brand",
+              "sentence": "Full brand of the standard requires every department to use it, not merely endorse it.",
+              "ordinaryFit": false,
+              "reason": "Brand of a standard does not mean taking it into departmental use."
+            },
+            {
+              "id": "o_63a256ec1f12",
+              "word": "atmosphere",
+              "sentence": "Full atmosphere of the standard requires every department to use it, not merely endorse it.",
+              "ordinaryFit": false,
+              "reason": "An atmosphere of a standard is not an ordinary phrase here."
+            },
+            {
+              "id": "o_d01183228566",
+              "word": "origin",
+              "sentence": "Full origin of the standard requires every department to use it, not merely endorse it.",
+              "ordinaryFit": false,
+              "reason": "The origin of a standard is its source, not subsequent use by every department."
+            },
+            {
+              "id": "o_a3da9dfd62a3",
+              "word": "adoption",
+              "sentence": "Full adoption of the standard requires every department to use it, not merely endorse it.",
+              "ordinaryFit": true,
+              "reason": "Actually using the standard distinguishes adoption from endorsement."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "adoption",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_a3da9dfd62a3",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_8959a81412cd6f3f",
+          "chosen": [
+            "o_570ef4ba89e9"
+          ],
+          "substitutions": [
+            {
+              "id": "o_093c395eabe2",
+              "word": "origin",
+              "sentence": "Widespread origin of the new software means many companies now use it instead of older programs.",
+              "ordinaryFit": false,
+              "reason": "Widespread origin does not mean many companies take software into use."
+            },
+            {
+              "id": "o_dfe77bcbd116",
+              "word": "atmosphere",
+              "sentence": "Widespread atmosphere of the new software means many companies now use it instead of older programs.",
+              "ordinaryFit": false,
+              "reason": "Atmosphere of software is not the ordinary phrase for companies using it."
+            },
+            {
+              "id": "o_570ef4ba89e9",
+              "word": "adoption",
+              "sentence": "Widespread adoption of the new software means many companies now use it instead of older programs.",
+              "ordinaryFit": true,
+              "reason": "Taking the new software into regular use is adoption."
+            },
+            {
+              "id": "o_2f92f0637ca9",
+              "word": "brand",
+              "sentence": "Widespread brand of the new software means many companies now use it instead of older programs.",
+              "ordinaryFit": false,
+              "reason": "Widespread brand of software is not the ordinary singular construction or the act of taking it into use."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "adoption",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_570ef4ba89e9",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_a272ceb627361a1f",
+          "chosen": [
+            "o_dfe3c459bc04"
+          ],
+          "substitutions": [
+            {
+              "id": "o_dfe3c459bc04",
+              "word": "adoption",
+              "sentence": "The committee approves adoption of this method, so staff must start using it next week.",
+              "ordinaryFit": true,
+              "reason": "Approving taking the method into use explains the instruction to start using it."
+            },
+            {
+              "id": "o_a3ebad09556e",
+              "word": "origin",
+              "sentence": "The committee approves origin of this method, so staff must start using it next week.",
+              "ordinaryFit": false,
+              "reason": "Approving origin does not mean beginning to use a method."
+            },
+            {
+              "id": "o_41d3d874e5f2",
+              "word": "brand",
+              "sentence": "The committee approves brand of this method, so staff must start using it next week.",
+              "ordinaryFit": false,
+              "reason": "Brand of this method is not an ordinary expression for its implementation."
+            },
+            {
+              "id": "o_3da0d5c4bb7a",
+              "word": "atmosphere",
+              "sentence": "The committee approves atmosphere of this method, so staff must start using it next week.",
+              "ordinaryFit": false,
+              "reason": "Atmosphere of this method is not an ordinary expression for implementation."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "adoption",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_dfe3c459bc04",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "accomplishment",
+      "entryHash": "2b85b9c7be0b4cf348a094d29ae6fa94b9dfb13f63827d8f27543633d1986f7c",
+      "word": "accomplishment",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00032",
+          "parentHeadword": "accomplish",
+          "relatedIndex": 0,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00032:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00032:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00032:related:00",
+          "sourceHeadword": "accomplishment",
+          "raw": "accomplishment",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "accomplishment"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00032",
+          "parentHeadword": "accomplish",
+          "relatedIndex": 0,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00032:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00032:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00032:related:00",
+          "sourceHeadword": "accomplishment",
+          "raw": "accomplishment",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "accomplishment"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0001",
+        "recordId": "3",
+        "recordIds": [
+          "accessible",
+          "accidental",
+          "accomplishment",
+          "accounting",
+          "accountant"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0001/state.json",
+        "stateSHA256": "21eed015a1913d936cf96df319c326a73a6b155971500be6de201a42671fc0c6",
+        "canonicalFile": "content/drafts/openai-full-family-nva-0001.json",
+        "canonicalFileSHA256": "24ea751c000bd5e113d60fd7fca76681ab1cb4866e858bb06e43d2aa9036e11e",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "f68699883b52dbbdcd3e7ede57ac095360ac10191972493a001a0ba069f1029b",
+        "generateRawResponseSHA256": "bef5fcc0175d66f2397f0bb732639afa517f44687712f51ec9bb76329e45936e",
+        "rawHashMeaning": "SHA256 of saved generateRawResponse.content UTF8, and JSON.stringify(saved generateRawResponse); not a claim of wire HTTP body capture.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796289934625
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290004676
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3459,
+          "completion_tokens": 2180,
+          "total_tokens": 5639,
+          "prompt_tokens_details": {
+            "cached_tokens": 550
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1036
+          }
+        },
+        "cachedGenerationIncluded": false
+      },
+      "candidateSources": [
+        {
+          "id": "category",
+          "word": "category",
+          "meaning": "类别；种类",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/category",
+          "entryHash": "2b23e43fa7952ef04b854d7e33240fbcb3fc61dd9ea68bf3d90040cb1501863b",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "tip",
+          "word": "tip",
+          "meaning": "小费；建议",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/tip",
+          "entryHash": "9e37e859face6554808ec05fc1c93520b28451c9a5d03d8d0544beaaafc82be3",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "trick",
+          "word": "trick",
+          "meaning": "诡计；把戏；窍门",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/trick",
+          "entryHash": "714e3f453f466813494da7814b509dbb8ae98533dd3a46f1ae6748911a7e5d98",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "Completed achievement, consistent across athletic success and rehabilitation.",
+        "ipa": "No obvious stress or UK/US vowel defect; /əˈkʌm-/ and US /əˈkɑːm-/ are ordinary patterns. Not independently exhaustively dictionary-checked.",
+        "forms": "accomplishments is the regular noun plural.",
+        "translation": "成就 and achievement contexts agree; no material mistranslation found.",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_8d3514cbbc4a1b79",
+          "chosen": [
+            "o_989d2bb25713"
+          ],
+          "substitutions": [
+            {
+              "id": "o_696297b81d9f",
+              "word": "tip",
+              "sentence": "Winning the marathon after years of training was an tip, not merely a wish.",
+              "ordinaryFit": false,
+              "reason": "An tip has the wrong article and winning is not advice."
+            },
+            {
+              "id": "o_38b443f20d7c",
+              "word": "trick",
+              "sentence": "Winning the marathon after years of training was an trick, not merely a wish.",
+              "ordinaryFit": false,
+              "reason": "An trick has the wrong article; no deception is stated."
+            },
+            {
+              "id": "o_87c43a2e61d6",
+              "word": "category",
+              "sentence": "Winning the marathon after years of training was an category, not merely a wish.",
+              "ordinaryFit": false,
+              "reason": "An category has the wrong article and winning is not a class."
+            },
+            {
+              "id": "o_989d2bb25713",
+              "word": "accomplishment",
+              "sentence": "Winning the marathon after years of training was an accomplishment, not merely a wish.",
+              "ordinaryFit": true,
+              "reason": "A completed demanding achievement contrasts with a mere wish."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accomplishment",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_989d2bb25713",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_23aad48739aecab1",
+          "chosen": [
+            "o_a90391dea008"
+          ],
+          "substitutions": [
+            {
+              "id": "o_a90391dea008",
+              "word": "accomplishment",
+              "sentence": "Learning to walk again after the injury was an accomplishment, earned through months of rehabilitation.",
+              "ordinaryFit": true,
+              "reason": "Regaining walking after rehabilitation is an earned achievement."
+            },
+            {
+              "id": "o_7b380d137643",
+              "word": "tip",
+              "sentence": "Learning to walk again after the injury was an tip, earned through months of rehabilitation.",
+              "ordinaryFit": false,
+              "reason": "An tip has the wrong article and denotes advice."
+            },
+            {
+              "id": "o_75e1eb200f56",
+              "word": "trick",
+              "sentence": "Learning to walk again after the injury was an trick, earned through months of rehabilitation.",
+              "ordinaryFit": false,
+              "reason": "An trick has the wrong article; the sentence describes recovery."
+            },
+            {
+              "id": "o_b735e4a8dcbb",
+              "word": "category",
+              "sentence": "Learning to walk again after the injury was an category, earned through months of rehabilitation.",
+              "ordinaryFit": false,
+              "reason": "An category has the wrong article and denotes a class."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accomplishment",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_a90391dea008",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_0251f21ba9d0c661",
+          "chosen": [
+            "o_d4e1aba5b7a2"
+          ],
+          "substitutions": [
+            {
+              "id": "o_db75d615870e",
+              "word": "category",
+              "sentence": "The medal honors an category: she broke the world record after years of training.",
+              "ordinaryFit": false,
+              "reason": "An category has the wrong article and a class is not the completed record-breaking act."
+            },
+            {
+              "id": "o_d4e1aba5b7a2",
+              "word": "accomplishment",
+              "sentence": "The medal honors an accomplishment: she broke the world record after years of training.",
+              "ordinaryFit": true,
+              "reason": "Breaking the world record is the completed achievement being honored."
+            },
+            {
+              "id": "o_77072b51fe73",
+              "word": "tip",
+              "sentence": "The medal honors an tip: she broke the world record after years of training.",
+              "ordinaryFit": false,
+              "reason": "An tip has the wrong article and advice is not the record-breaking act."
+            },
+            {
+              "id": "o_79c17c348f62",
+              "word": "trick",
+              "sentence": "The medal honors an trick: she broke the world record after years of training.",
+              "ordinaryFit": false,
+              "reason": "An trick has the wrong article and the sentence supplies no deception."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accomplishment",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_d4e1aba5b7a2",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "admission",
+      "entryHash": "d6a72937bb49c8810bcd63cd420516bf5f08df1ec1f0d4f21e07fd8059bc9d8f",
+      "word": "admission",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00070",
+          "parentHeadword": "admit",
+          "relatedIndex": 0,
+          "page": 17,
+          "pdfPage": 22,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00070:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00070:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00070:related:00",
+          "sourceHeadword": "admission",
+          "raw": "admission",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "admission"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00070",
+          "parentHeadword": "admit",
+          "relatedIndex": 0,
+          "page": 17,
+          "pdfPage": 22,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00070:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00070:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00070:related:00",
+          "sourceHeadword": "admission",
+          "raw": "admission",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "admission"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0002",
+        "recordId": "4",
+        "recordIds": [
+          "admission",
+          "admittance",
+          "adoption",
+          "adulthood",
+          "advancement"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0002/state.json",
+        "stateSHA256": "69f6070afc5bb825d335b53069bc5f9baa8949290eb26126e90aa5c65b48cae8",
+        "canonicalFile": "content/drafts/openai-full-family-nva-0002.json",
+        "canonicalFileSHA256": "793f6d749d5beb84840925bf9fb66ac4f9f9e41173d7b9ca7c5e746696f2439c",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "949985263e4a80db3199078b58aef0158160968c71549eaf3c4d2b875c4fb858",
+        "generateRawResponseSHA256": "95c2418b9eb63d48a94b603bf8171a74a9d5b3f3cf10ee57720d2381b4ff11cf",
+        "rawHashMeaning": "SHA256 of saved generateRawResponse.content UTF8, and JSON.stringify(saved generateRawResponse); not a claim of wire HTTP body capture.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290028908
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290080022
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3297,
+          "completion_tokens": 2121,
+          "total_tokens": 5418,
+          "prompt_tokens_details": {
+            "cached_tokens": 476
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1036
+          }
+        },
+        "cachedGenerationIncluded": false
+      },
+      "candidateSources": [
+        {
+          "id": "origin",
+          "word": "origin",
+          "meaning": "起源；来源",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/origin",
+          "entryHash": "c85fabb37beb72fb7c562bb5a366b7197ad5543c10a037b2e91d3658516bba13",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "concern",
+          "word": "concern",
+          "meaning": "担心；关心",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/concern",
+          "entryHash": "120115bf441f6a97e9b8287f7b10b4f958cbdcfbad632cd351fdceac8ecf8d4f",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "atmosphere",
+          "word": "atmosphere",
+          "meaning": "大气；气氛",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/atmosphere",
+          "entryHash": "6095c750e0a51da9499cb3f12a7c39836cd9de5f77f1b38eca3d4accd90b2068",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "Permission to enter consistently, excluding confession, entry fee, and institutional intake senses.",
+        "ipa": "No obvious defect in /ədˈmɪʃən/. Not independently exhaustively dictionary-checked.",
+        "forms": "No forms field, appropriate for the taught uncountable permission sense.",
+        "translation": "准许进入 is consistent with tickets, passes and refusal at an entrance.",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_7dd184aecfbdb2bf",
+          "chosen": [
+            "o_9cb7f90bbcf0"
+          ],
+          "substitutions": [
+            {
+              "id": "o_89f1bcb564fe",
+              "word": "origin",
+              "sentence": "Your pass grants origin to the museum, allowing you through its locked entrance.",
+              "ordinaryFit": false,
+              "reason": "A pass does not grant origin to a museum."
+            },
+            {
+              "id": "o_ee5fa2f935a8",
+              "word": "concern",
+              "sentence": "Your pass grants concern to the museum, allowing you through its locked entrance.",
+              "ordinaryFit": false,
+              "reason": "Grant concern to a museum is not the ordinary access construction."
+            },
+            {
+              "id": "o_e0dd36a03daa",
+              "word": "atmosphere",
+              "sentence": "Your pass grants atmosphere to the museum, allowing you through its locked entrance.",
+              "ordinaryFit": false,
+              "reason": "A pass does not grant atmosphere through a locked entrance."
+            },
+            {
+              "id": "o_9cb7f90bbcf0",
+              "word": "admission",
+              "sentence": "Your pass grants admission to the museum, allowing you through its locked entrance.",
+              "ordinaryFit": true,
+              "reason": "A pass grants permission to enter."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "admission",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_9cb7f90bbcf0",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_d73fce2807d684d4",
+          "chosen": [
+            "o_2f3c1557eb2a"
+          ],
+          "substitutions": [
+            {
+              "id": "o_e96b29e092a7",
+              "word": "origin",
+              "sentence": "Only ticket holders receive origin to the exhibition; everyone else must remain outside.",
+              "ordinaryFit": false,
+              "reason": "Receive origin to an exhibition is not a normal construction."
+            },
+            {
+              "id": "o_2f3c1557eb2a",
+              "word": "admission",
+              "sentence": "Only ticket holders receive admission to the exhibition; everyone else must remain outside.",
+              "ordinaryFit": true,
+              "reason": "Ticket holders receive permission to enter while others remain outside."
+            },
+            {
+              "id": "o_e6a8c4167590",
+              "word": "concern",
+              "sentence": "Only ticket holders receive concern to the exhibition; everyone else must remain outside.",
+              "ordinaryFit": false,
+              "reason": "Concern to the exhibition does not name permission to enter."
+            },
+            {
+              "id": "o_ff0481f5ab57",
+              "word": "atmosphere",
+              "sentence": "Only ticket holders receive atmosphere to the exhibition; everyone else must remain outside.",
+              "ordinaryFit": false,
+              "reason": "Receive atmosphere to an exhibition is not an ordinary construction."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "admission",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_2f3c1557eb2a",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_ede1642115a642e8",
+          "chosen": [
+            "o_00099cfaee3a"
+          ],
+          "substitutions": [
+            {
+              "id": "o_00099cfaee3a",
+              "word": "admission",
+              "sentence": "The guard denies admission to anyone without identification, keeping them outside the building.",
+              "ordinaryFit": true,
+              "reason": "Denying permission to enter keeps people outside."
+            },
+            {
+              "id": "o_b580eb9bfdcc",
+              "word": "concern",
+              "sentence": "The guard denies concern to anyone without identification, keeping them outside the building.",
+              "ordinaryFit": false,
+              "reason": "Denying concern is not the ordinary construction for barring an entrance."
+            },
+            {
+              "id": "o_5e2ac4cf6ba8",
+              "word": "origin",
+              "sentence": "The guard denies origin to anyone without identification, keeping them outside the building.",
+              "ordinaryFit": false,
+              "reason": "Denying origin does not mean refusing entry."
+            },
+            {
+              "id": "o_c969ed46ecd2",
+              "word": "atmosphere",
+              "sentence": "The guard denies atmosphere to anyone without identification, keeping them outside the building.",
+              "ordinaryFit": false,
+              "reason": "Deny atmosphere is not the ordinary construction for refusing entry."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "admission",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_00099cfaee3a",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "absence",
+      "entryHash": "6c6349e3c2845878dc74d6075898affb0aca0a8d62d0f222af38f1f5e4ab8b00",
+      "word": "absence",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00015",
+          "parentHeadword": "absent",
+          "relatedIndex": 0,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00015:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00015:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00015:related:00",
+          "sourceHeadword": "absence",
+          "raw": "absence",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "absence"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00015",
+          "parentHeadword": "absent",
+          "relatedIndex": 0,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00015:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00015:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00015:related:00",
+          "sourceHeadword": "absence",
+          "raw": "absence",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "absence"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0001",
+        "recordId": "1",
+        "recordIds": [
+          "ability",
+          "abolition",
+          "absence",
+          "absorption",
+          "abundance"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0001/state.json",
+        "stateSHA256": "21eed015a1913d936cf96df319c326a73a6b155971500be6de201a42671fc0c6",
+        "canonicalFile": "content/drafts/openai-full-family-nva-0001.json",
+        "canonicalFileSHA256": "24ea751c000bd5e113d60fd7fca76681ab1cb4866e858bb06e43d2aa9036e11e",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "bb9cfc78bee56060563b023f30093806d92f231a3364813a74cd1b2e1d205c4c",
+        "generateRawResponseSHA256": "ad69357347ce17559162a1c205546dcc9f4c5323bd63551769c3381e52eba4e1",
+        "rawHashMeaning": "SHA256 of saved generateRawResponse.content UTF8, and JSON.stringify(saved generateRawResponse); not a claim of wire HTTP body capture.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796289934599
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796289987789
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3262,
+          "completion_tokens": 2111,
+          "total_tokens": 5373,
+          "prompt_tokens_details": {
+            "cached_tokens": 530
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1036
+          }
+        },
+        "cachedGenerationIncluded": false
+      },
+      "candidateSources": [
+        {
+          "id": "entry",
+          "word": "entry",
+          "meaning": "进入；入口；参赛作品",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/entry",
+          "entryHash": "c941c611f895a20fabf63184fcc5ed43a90edb8a89b99755be672990c0d9a538",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "management",
+          "word": "management",
+          "meaning": "管理；管理层",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/management",
+          "entryHash": "1d81c5aa4a1178e1704656c02f656db08b993483b5c267560c972d3e322aa9c5",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "anniversary",
+          "word": "anniversary",
+          "meaning": "周年纪念日",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/anniversary",
+          "entryHash": "e1e0d3dd97afd0568213c108ed0bcd105310d2d79d124c7a1cf84fab9a1dd61c",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "Failure to attend consistently, not lack of a substance or the medical sense.",
+        "ipa": "No obvious defect in /ˈæbsəns/. Not independently exhaustively dictionary-checked.",
+        "forms": "absences is an ordinary plural for separate episodes of nonattendance.",
+        "translation": "缺席 and three attendance translations preserve the English facts.",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_2d7cbb5f39ea19fc",
+          "chosen": [
+            "o_5d167c68ee9d"
+          ],
+          "substitutions": [
+            {
+              "id": "o_5d167c68ee9d",
+              "word": "absence",
+              "sentence": "Her absence from class lasted three days because she was too ill to attend.",
+              "ordinaryFit": true,
+              "reason": "Illness prevents attendance for the specified three days."
+            },
+            {
+              "id": "o_fc6fc7b92742",
+              "word": "entry",
+              "sentence": "Her entry from class lasted three days because she was too ill to attend.",
+              "ordinaryFit": false,
+              "reason": "Entry from class is not the construction for nonattendance."
+            },
+            {
+              "id": "o_4aef38281802",
+              "word": "anniversary",
+              "sentence": "Her anniversary from class lasted three days because she was too ill to attend.",
+              "ordinaryFit": false,
+              "reason": "An anniversary from class is not an ordinary construction."
+            },
+            {
+              "id": "o_2ad0b60f0d39",
+              "word": "management",
+              "sentence": "Her management from class lasted three days because she was too ill to attend.",
+              "ordinaryFit": false,
+              "reason": "Management from class does not describe illness preventing attendance."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "absence",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_5d167c68ee9d",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_00e5de07fd0df3f0",
+          "chosen": [
+            "o_a3599766fb51"
+          ],
+          "substitutions": [
+            {
+              "id": "o_ced05b7db4b0",
+              "word": "management",
+              "sentence": "Please explain your management from yesterday's meeting; everyone else attended, but your chair stayed empty.",
+              "ordinaryFit": false,
+              "reason": "Management from a meeting is not an ordinary construction for an empty seat."
+            },
+            {
+              "id": "o_012bb5b77968",
+              "word": "entry",
+              "sentence": "Please explain your entry from yesterday's meeting; everyone else attended, but your chair stayed empty.",
+              "ordinaryFit": false,
+              "reason": "Entry from a meeting does not name failure to attend."
+            },
+            {
+              "id": "o_2e42e7522b62",
+              "word": "anniversary",
+              "sentence": "Please explain your anniversary from yesterday's meeting; everyone else attended, but your chair stayed empty.",
+              "ordinaryFit": false,
+              "reason": "Anniversary from a meeting does not name nonattendance."
+            },
+            {
+              "id": "o_a3599766fb51",
+              "word": "absence",
+              "sentence": "Please explain your absence from yesterday's meeting; everyone else attended, but your chair stayed empty.",
+              "ordinaryFit": true,
+              "reason": "Everyone else attended while this person left a chair empty."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "absence",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_a3599766fb51",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_a304bcf18366d9a0",
+          "chosen": [
+            "o_5e5fe2948e55"
+          ],
+          "substitutions": [
+            {
+              "id": "o_5e5fe2948e55",
+              "word": "absence",
+              "sentence": "The register records his absence today: he is at home rather than in class.",
+              "ordinaryFit": true,
+              "reason": "Being at home rather than in class explains an attendance absence."
+            },
+            {
+              "id": "o_0c7f5911c9ef",
+              "word": "management",
+              "sentence": "The register records his management today: he is at home rather than in class.",
+              "ordinaryFit": false,
+              "reason": "His management today does not name the recorded nonattendance."
+            },
+            {
+              "id": "o_fd506f354925",
+              "word": "anniversary",
+              "sentence": "The register records his anniversary today: he is at home rather than in class.",
+              "ordinaryFit": false,
+              "reason": "No annual event is supplied to support an anniversary."
+            },
+            {
+              "id": "o_ce3501ec09e6",
+              "word": "entry",
+              "sentence": "The register records his entry today: he is at home rather than in class.",
+              "ordinaryFit": false,
+              "reason": "An attendance entry would normally imply arrival; using record-of-anything would need a changed sense or extra context."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "absence",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_5e5fe2948e55",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "addiction",
+      "entryHash": "24a56618113cbd9594ce10b307ef72f902ab5a127152a012c9969818bf8961c2",
+      "word": "addiction",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00061",
+          "parentHeadword": "addict",
+          "relatedIndex": 0,
+          "page": 17,
+          "pdfPage": 22,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00061:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00061:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00061:related:00",
+          "sourceHeadword": "addiction",
+          "raw": "addiction",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "addiction"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00061",
+          "parentHeadword": "addict",
+          "relatedIndex": 0,
+          "page": 17,
+          "pdfPage": 22,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00061:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00061:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00061:related:00",
+          "sourceHeadword": "addiction",
+          "raw": "addiction",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "addiction"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0002",
+        "recordId": "2",
+        "recordIds": [
+          "activist",
+          "adaptation",
+          "adaptive",
+          "addiction",
+          "addictive"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0002/state.json",
+        "stateSHA256": "69f6070afc5bb825d335b53069bc5f9baa8949290eb26126e90aa5c65b48cae8",
+        "canonicalFile": "content/drafts/openai-full-family-nva-0002.json",
+        "canonicalFileSHA256": "793f6d749d5beb84840925bf9fb66ac4f9f9e41173d7b9ca7c5e746696f2439c",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "6b7bed83fa3f784dc3617a38e5016c14e24c31f10cd8da46753a34906a2d8d36",
+        "generateRawResponseSHA256": "f1b3df6679424d9fa5e29e49e88cff8f9b26cb36346b7d7bdaf121f0b71082a6",
+        "rawHashMeaning": "SHA256 of saved generateRawResponse.content UTF8, and JSON.stringify(saved generateRawResponse); not a claim of wire HTTP body capture.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290022235
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290092392
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 4304,
+          "completion_tokens": 2563,
+          "total_tokens": 6867,
+          "prompt_tokens_details": {
+            "cached_tokens": 478
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1451
+          }
+        },
+        "cachedGenerationIncluded": false
+      },
+      "candidateSources": [
+        {
+          "id": "literature",
+          "word": "literature",
+          "meaning": "文学；文学作品",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/literature",
+          "entryHash": "042ddf62f818dbc78cc936cb7daad221793c551048145cc7238716d1dfcc3400",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "favor",
+          "word": "favor",
+          "meaning": "帮忙；恩惠",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/favor",
+          "entryHash": "15829b08730434590a4d6f15c18da9be4e67ae3f5f33672fe01a1bfd41f8be45",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "rate",
+          "word": "rate",
+          "meaning": "比率；速度",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/rate",
+          "entryHash": "2efd29f9425b46336f753a6ab17095b6ac29d2822daa067cfda25a922ff7ff56",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "Informal compulsive attachment is supported by inability to resist; no clinical diagnosis is implied.",
+        "ipa": "No obvious defect in /əˈdɪkʃən/. Not independently exhaustively dictionary-checked.",
+        "forms": "addictions is a regular noun plural for multiple compulsive attachments.",
+        "translation": "入迷 is within the supplied reference; the Chinese is literal and can be polished, with no clear wrong fact.",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_d507cbfc2549c2b3",
+          "chosen": [
+            "o_ff7f4730f77e"
+          ],
+          "substitutions": [
+            {
+              "id": "o_ff7f4730f77e",
+              "word": "addiction",
+              "sentence": "My addiction to online shopping goes beyond enjoyment: I cannot resist buying unnecessary things.",
+              "ordinaryFit": true,
+              "reason": "Cannot resist unnecessary buying directly supports compulsive dependence."
+            },
+            {
+              "id": "o_df738299d80e",
+              "word": "rate",
+              "sentence": "My rate to online shopping goes beyond enjoyment: I cannot resist buying unnecessary things.",
+              "ordinaryFit": false,
+              "reason": "My rate to shopping is not a normal construction."
+            },
+            {
+              "id": "o_e7d261ba6b7d",
+              "word": "literature",
+              "sentence": "My literature to online shopping goes beyond enjoyment: I cannot resist buying unnecessary things.",
+              "ordinaryFit": false,
+              "reason": "My literature to shopping is not a normal construction."
+            },
+            {
+              "id": "o_f5cd3aec6ac4",
+              "word": "favor",
+              "sentence": "My favor to online shopping goes beyond enjoyment: I cannot resist buying unnecessary things.",
+              "ordinaryFit": false,
+              "reason": "Favor normally takes for, not to, for a preference."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "addiction",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_ff7f4730f77e",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_ef177bcfb51015a2",
+          "chosen": [
+            "o_fcd4b91d1b1b"
+          ],
+          "substitutions": [
+            {
+              "id": "o_007420c75a4b",
+              "word": "favor",
+              "sentence": "My favor to reading means I find it almost impossible to put a book down.",
+              "ordinaryFit": false,
+              "reason": "My favor to reading is not the normal preference construction."
+            },
+            {
+              "id": "o_8c4233e151d9",
+              "word": "literature",
+              "sentence": "My literature to reading means I find it almost impossible to put a book down.",
+              "ordinaryFit": false,
+              "reason": "My literature to reading is not a normal construction."
+            },
+            {
+              "id": "o_fcd4b91d1b1b",
+              "word": "addiction",
+              "sentence": "My addiction to reading means I find it almost impossible to put a book down.",
+              "ordinaryFit": true,
+              "reason": "An inability to put a book down supports compulsive attachment."
+            },
+            {
+              "id": "o_8116cf151f34",
+              "word": "rate",
+              "sentence": "My rate to reading means I find it almost impossible to put a book down.",
+              "ordinaryFit": false,
+              "reason": "My rate to reading is not a normal construction."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "addiction",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_fcd4b91d1b1b",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_bd52e02460cf0914",
+          "chosen": [
+            "o_0a2e9863be15"
+          ],
+          "substitutions": [
+            {
+              "id": "o_c1902908dbda",
+              "word": "literature",
+              "sentence": "My literature to crossword puzzles means I cannot resist doing one every morning.",
+              "ordinaryFit": false,
+              "reason": "My literature to puzzles is not a normal construction."
+            },
+            {
+              "id": "o_0a2e9863be15",
+              "word": "addiction",
+              "sentence": "My addiction to crossword puzzles means I cannot resist doing one every morning.",
+              "ordinaryFit": true,
+              "reason": "Cannot resist doing a puzzle expresses compulsive attachment."
+            },
+            {
+              "id": "o_30b3e23510ba",
+              "word": "rate",
+              "sentence": "My rate to crossword puzzles means I cannot resist doing one every morning.",
+              "ordinaryFit": false,
+              "reason": "My rate to puzzles is not a normal construction."
+            },
+            {
+              "id": "o_7382c5cba064",
+              "word": "favor",
+              "sentence": "My favor to crossword puzzles means I cannot resist doing one every morning.",
+              "ordinaryFit": false,
+              "reason": "My favor to puzzles is not the ordinary preference construction."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "addiction",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_0a2e9863be15",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "accidental",
+      "entryHash": "1f6084b6a3dd646d4777307f180b99f889eae1e40012d681e1904a54b720194f",
+      "word": "accidental",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00028",
+          "parentHeadword": "accident",
+          "relatedIndex": 0,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00028:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00028:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00028:related:00",
+          "sourceHeadword": "accidental",
+          "raw": "accidental",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "accidental"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00028",
+          "parentHeadword": "accident",
+          "relatedIndex": 0,
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00028:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00028:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00028:related:00",
+          "sourceHeadword": "accidental",
+          "raw": "accidental",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "accidental"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0001",
+        "recordId": "3",
+        "recordIds": [
+          "accessible",
+          "accidental",
+          "accomplishment",
+          "accounting",
+          "accountant"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0001/state.json",
+        "stateSHA256": "21eed015a1913d936cf96df319c326a73a6b155971500be6de201a42671fc0c6",
+        "canonicalFile": "content/drafts/openai-full-family-nva-0001.json",
+        "canonicalFileSHA256": "24ea751c000bd5e113d60fd7fca76681ab1cb4866e858bb06e43d2aa9036e11e",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "f68699883b52dbbdcd3e7ede57ac095360ac10191972493a001a0ba069f1029b",
+        "generateRawResponseSHA256": "bef5fcc0175d66f2397f0bb732639afa517f44687712f51ec9bb76329e45936e",
+        "rawHashMeaning": "SHA256 of saved generateRawResponse.content UTF8, and JSON.stringify(saved generateRawResponse); not a claim of wire HTTP body capture.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796289934625
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290004676
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3459,
+          "completion_tokens": 2180,
+          "total_tokens": 5639,
+          "prompt_tokens_details": {
+            "cached_tokens": 550
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1036
+          }
+        },
+        "cachedGenerationIncluded": false
+      },
+      "candidateSources": [
+        {
+          "id": "independent",
+          "word": "independent",
+          "meaning": "独立的；自主的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/independent",
+          "entryHash": "c8e803f6b68f4f65b20b42d857eef7f3cbe381cda827b48e24e4e50339150b8f",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "likely",
+          "word": "likely",
+          "meaning": "可能的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/likely",
+          "entryHash": "064edbdd59a3c00b987fffcc428482451a2ff36a57e16d363d26b7ac951be532",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "universal",
+          "word": "universal",
+          "meaning": "普遍的；全世界的",
+          "pos": "adj.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/universal",
+          "entryHash": "79cde61e85c901d01783fe99d5070b4210aa4258af6c56b3275018681fd77a89",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "adj.",
+        "meaning": "Unintended/chance-caused consistently, not musical accidentals or ancillary facts.",
+        "ipa": "No obvious stress defect in /ˌæksɪˈdentəl/. A single transcription is not proof of exhaustive accent coverage.",
+        "forms": "No forms field; the reference noun plural accidentals was correctly excluded.",
+        "translation": "意外的 preserves non-deliberate causation in all three contexts.",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_870b6674c1231d3e",
+          "chosen": [
+            "o_4746086ca5e6"
+          ],
+          "substitutions": [
+            {
+              "id": "o_662f8a7f51da",
+              "word": "likely",
+              "sentence": "The collision was purely likely rather than planned; neither driver intended to hit the other car.",
+              "ordinaryFit": false,
+              "reason": "Purely likely is not ordinary here and likelihood does not mean unplanned."
+            },
+            {
+              "id": "o_4746086ca5e6",
+              "word": "accidental",
+              "sentence": "The collision was purely accidental rather than planned; neither driver intended to hit the other car.",
+              "ordinaryFit": true,
+              "reason": "Neither driver intended the collision, supporting an unplanned event."
+            },
+            {
+              "id": "o_726daeea0af1",
+              "word": "universal",
+              "sentence": "The collision was purely universal rather than planned; neither driver intended to hit the other car.",
+              "ordinaryFit": false,
+              "reason": "A single collision is not universal in this context."
+            },
+            {
+              "id": "o_45a18751338e",
+              "word": "independent",
+              "sentence": "The collision was purely independent rather than planned; neither driver intended to hit the other car.",
+              "ordinaryFit": false,
+              "reason": "Independent requires a relevant relation; no separate event is supplied."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accidental",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_4746086ca5e6",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_6ea138a9576701c5",
+          "chosen": [
+            "o_0c566fde92f6"
+          ],
+          "substitutions": [
+            {
+              "id": "o_3189c056d6ba",
+              "word": "universal",
+              "sentence": "By 'universal,' the report means unplanned and caused by chance, not deliberate.",
+              "ordinaryFit": false,
+              "reason": "Universal does not mean unplanned or chance-caused."
+            },
+            {
+              "id": "o_a2e34925128c",
+              "word": "independent",
+              "sentence": "By 'independent,' the report means unplanned and caused by chance, not deliberate.",
+              "ordinaryFit": false,
+              "reason": "Independent does not mean chance-caused rather than deliberate."
+            },
+            {
+              "id": "o_0c566fde92f6",
+              "word": "accidental",
+              "sentence": "By 'accidental,' the report means unplanned and caused by chance, not deliberate.",
+              "ordinaryFit": true,
+              "reason": "The supplied definition states the ordinary accidental sense."
+            },
+            {
+              "id": "o_df508d003247",
+              "word": "likely",
+              "sentence": "By 'likely,' the report means unplanned and caused by chance, not deliberate.",
+              "ordinaryFit": false,
+              "reason": "Likely concerns probability, not absence of intention."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accidental",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_0c566fde92f6",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_112dc1530de07e0a",
+          "chosen": [
+            "o_b14da8f25e51"
+          ],
+          "substitutions": [
+            {
+              "id": "o_12a906bc681c",
+              "word": "likely",
+              "sentence": "The deletion was entirely likely: I pressed the wrong key, intending to save the file.",
+              "ordinaryFit": false,
+              "reason": "Entirely likely does not explain a completed unintended deletion."
+            },
+            {
+              "id": "o_cb15479fed17",
+              "word": "universal",
+              "sentence": "The deletion was entirely universal: I pressed the wrong key, intending to save the file.",
+              "ordinaryFit": false,
+              "reason": "A deletion of one file is not universal in this context."
+            },
+            {
+              "id": "o_b14da8f25e51",
+              "word": "accidental",
+              "sentence": "The deletion was entirely accidental: I pressed the wrong key, intending to save the file.",
+              "ordinaryFit": true,
+              "reason": "The wrong key caused deletion when saving was intended."
+            },
+            {
+              "id": "o_856d6266259b",
+              "word": "independent",
+              "sentence": "The deletion was entirely independent: I pressed the wrong key, intending to save the file.",
+              "ordinaryFit": false,
+              "reason": "No second process or comparison supports the relational sense of independent."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "accidental",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_b14da8f25e51",
+          "agreesWithKey": true
+        }
+      ]
+    },
+    {
+      "entryId": "action",
+      "entryHash": "985f67d4f089856f8c9b1af1c7ed070e7ae35cc90f4535edc93fb12628425047",
+      "word": "action",
+      "status": "draft",
+      "version": 1,
+      "selectedRisk": null,
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:00052",
+          "parentHeadword": "act",
+          "relatedIndex": 0,
+          "page": 17,
+          "pdfPage": 22,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00052:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00052:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00052:related:00",
+          "sourceHeadword": "action",
+          "raw": "action",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "action"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00052",
+          "parentHeadword": "act",
+          "relatedIndex": 0,
+          "page": 17,
+          "pdfPage": 22,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:00052:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00052:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00052:related:00",
+          "sourceHeadword": "action",
+          "raw": "action",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "action"
+        }
+      ],
+      "provenance": {
+        "stage": "family-nva",
+        "chunk": "0002",
+        "recordId": "1",
+        "recordIds": [
+          "acquaintance",
+          "acquisition",
+          "action",
+          "acting",
+          "activity"
+        ],
+        "stateFile": ".local/vocabulary-openai/full-20261203/secondary/family-nva/0002/state.json",
+        "stateSHA256": "69f6070afc5bb825d335b53069bc5f9baa8949290eb26126e90aa5c65b48cae8",
+        "canonicalFile": "content/drafts/openai-full-family-nva-0002.json",
+        "canonicalFileSHA256": "793f6d749d5beb84840925bf9fb66ac4f9f9e41173d7b9ca7c5e746696f2439c",
+        "sourceManifestSHA256": "b60df6471416a32f54691fc74aaaa92e07347edfd9490bf4ebdd3d69e4d5f4f9",
+        "generateRawContentSHA256": "d87daff1a2f40d93a751ff1e8ce9cd915d968760dd61ac667d6ddd4f4543e88d",
+        "generateRawResponseSHA256": "e4b7135fd0e246de60ba243768fd7ec03a3c3b12d95176c340119db4b2fc2add",
+        "rawHashMeaning": "SHA256 of saved generateRawResponse.content UTF8, and JSON.stringify(saved generateRawResponse); not a claim of wire HTTP body capture.",
+        "phaseTransports": {
+          "generate": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290002569
+          },
+          "review": {
+            "profile": "xigong-us",
+            "endpoint": "https://us.xigong.cloud/v1/chat/completions",
+            "model": "gpt-6.1-sol",
+            "referencePricing": {
+              "inputUsdPerMillion": 2.5,
+              "outputUsdPerMillion": 10,
+              "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            "estimateBasis": "official-price-reference-estimate-not-gateway-bill",
+            "providerActualBill": false,
+            "providerActualPriceKnown": false,
+            "referenceIsProviderUpperBound": false,
+            "segmentId": "7c57c33d677f9ef678ab5c63",
+            "dispatchedAt": 1796290064204
+          }
+        },
+        "model": "gpt-6.1-sol",
+        "usage": {
+          "prompt_tokens": 3276,
+          "completion_tokens": 2085,
+          "total_tokens": 5361,
+          "prompt_tokens_details": {
+            "cached_tokens": 584
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1036
+          }
+        },
+        "cachedGenerationIncluded": false
+      },
+      "candidateSources": [
+        {
+          "id": "crisis",
+          "word": "crisis",
+          "meaning": "危机",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/crisis",
+          "entryHash": "7ab6b003b8e45e4f3175b22860b221211434feb59d6acc564bcb7fc597f9187b",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "surgery",
+          "word": "surgery",
+          "meaning": "手术",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/surgery",
+          "entryHash": "0691f7204b0378d95bc4ce11b88fd6cf46bcc07dfc82f8ce9a30fd1ef9d6843f",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        },
+        {
+          "id": "signature",
+          "word": "signature",
+          "meaning": "签名",
+          "pos": "n.",
+          "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+          "payloadPointer": "/words/signature",
+          "entryHash": "96425c667740708deb99f72685dad0d3341a29cba1daee8c45e46d97bc894819",
+          "bankFileSHA256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+          "status": "published"
+        }
+      ],
+      "metadataChecks": {
+        "status": "no-confirmed-material-defect",
+        "pos": "n.",
+        "meaning": "Doing rather than merely talking; no film plot, litigation or verb sense mixed in.",
+        "ipa": "No obvious defect in /ˈækʃən/. Not independently exhaustively dictionary-checked.",
+        "forms": "actions is a regular plural in the action/deed family; actioned/actioning from the reference verb were excluded.",
+        "translation": "行动 and all three translations preserve the doing-versus-discussing distinction.",
+        "sources": []
+      },
+      "rows": [
+        {
+          "id": "r_a81cf3bfe69a61a9",
+          "chosen": [
+            "o_0119139bc1f1"
+          ],
+          "substitutions": [
+            {
+              "id": "o_0119139bc1f1",
+              "word": "action",
+              "sentence": "Take action now: close the leaking valve instead of merely discussing the problem.",
+              "ordinaryFit": true,
+              "reason": "Take action is the idiom for doing the specified practical task."
+            },
+            {
+              "id": "o_a17af653d837",
+              "word": "signature",
+              "sentence": "Take signature now: close the leaking valve instead of merely discussing the problem.",
+              "ordinaryFit": false,
+              "reason": "Take signature needs another construction and does not mean closing a valve."
+            },
+            {
+              "id": "o_6a7aa76cc238",
+              "word": "surgery",
+              "sentence": "Take surgery now: close the leaking valve instead of merely discussing the problem.",
+              "ordinaryFit": false,
+              "reason": "Take surgery is not the ordinary idiom and no medical operation is present."
+            },
+            {
+              "id": "o_2d9e93554ab2",
+              "word": "crisis",
+              "sentence": "Take crisis now: close the leaking valve instead of merely discussing the problem.",
+              "ordinaryFit": false,
+              "reason": "Take crisis is not an ordinary construction."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "action",
+          "contextIndex": 0,
+          "expectedChoiceId": "o_0119139bc1f1",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_4cc06387d70e652a",
+          "chosen": [
+            "o_7a9f09262163"
+          ],
+          "substitutions": [
+            {
+              "id": "o_4858d885c17c",
+              "word": "surgery",
+              "sentence": "We need surgery rather than promises: repair the broken fence, do not just discuss it.",
+              "ordinaryFit": false,
+              "reason": "Surgery ordinarily concerns a medical operation; applying it to a fence needs an unstated metaphor."
+            },
+            {
+              "id": "o_0544da82d2b5",
+              "word": "signature",
+              "sentence": "We need signature rather than promises: repair the broken fence, do not just discuss it.",
+              "ordinaryFit": false,
+              "reason": "A signature does not perform the requested fence repair."
+            },
+            {
+              "id": "o_7a9f09262163",
+              "word": "action",
+              "sentence": "We need action rather than promises: repair the broken fence, do not just discuss it.",
+              "ordinaryFit": true,
+              "reason": "Actual repair contrasts with promises and discussion."
+            },
+            {
+              "id": "o_e50894939a78",
+              "word": "crisis",
+              "sentence": "We need crisis rather than promises: repair the broken fence, do not just discuss it.",
+              "ordinaryFit": false,
+              "reason": "A crisis is a problem, not the requested practical response."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "action",
+          "contextIndex": 1,
+          "expectedChoiceId": "o_7a9f09262163",
+          "agreesWithKey": true
+        },
+        {
+          "id": "r_5ebd5b8a2226583b",
+          "chosen": [
+            "o_47115db9bc09"
+          ],
+          "substitutions": [
+            {
+              "id": "o_df3e7c04098b",
+              "word": "surgery",
+              "sentence": "Putting the evacuation plan into surgery means actually leaving, not simply reading the instructions.",
+              "ordinaryFit": false,
+              "reason": "Putting a plan into surgery is not an ordinary idiom."
+            },
+            {
+              "id": "o_1b81e19e508a",
+              "word": "crisis",
+              "sentence": "Putting the evacuation plan into crisis means actually leaving, not simply reading the instructions.",
+              "ordinaryFit": false,
+              "reason": "Putting a plan into crisis does not mean carrying it out."
+            },
+            {
+              "id": "o_47115db9bc09",
+              "word": "action",
+              "sentence": "Putting the evacuation plan into action means actually leaving, not simply reading the instructions.",
+              "ordinaryFit": true,
+              "reason": "Put a plan into action means implement it."
+            },
+            {
+              "id": "o_f9cb48c0ed28",
+              "word": "signature",
+              "sentence": "Putting the evacuation plan into signature means actually leaving, not simply reading the instructions.",
+              "ordinaryFit": false,
+              "reason": "Putting a plan into signature is not an ordinary idiom."
+            }
+          ],
+          "confidence": "high",
+          "defect": "none",
+          "senseId": "action",
+          "contextIndex": 2,
+          "expectedChoiceId": "o_47115db9bc09",
+          "agreesWithKey": true
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "entryId": "accomplishment",
+      "entryHash": "2b85b9c7be0b4cf348a094d29ae6fa94b9dfb13f63827d8f27543633d1986f7c",
+      "type": "teaching-distractor-strength",
+      "severity": "warning",
+      "detail": "All three contexts use an before the blank; tip/trick/category all require a, so the entire distractor set can be eliminated by the article alone. The keyed answer is unique, but this does not test a close semantic distinction.",
+      "forceRepair": false
+    },
+    {
+      "entryId": "absorption",
+      "entryHash": "a091886c189421aa7dc7408d67f41ca0cdd80874d6fe9a0e6eef6fea37bd8454",
+      "type": "sense-specific-form-usage",
+      "severity": "warning",
+      "detail": "The three contexts teach the normally uncountable physical process. Supplied forms=[absorptions] is not a misspelling, but its technical count use should not be implied as the default everyday form.",
+      "forceRepair": false,
+      "source": "https://dictionary.cambridge.org/dictionary/english/absorption?topic=paying-money"
+    },
+    {
+      "entryId": "accustomed",
+      "entryHash": "1417a71133993edc3ccea04d9cd3713b82310478c180cbef616a711c4ea68a15",
+      "type": "register-and-repetition",
+      "severity": "warning",
+      "detail": "The usual sense is dictionary-supported formal usage. All three contexts share the lengthy habit + no longer pattern; a future editorial pass could diversify them without treating this as a second-answer defect.",
+      "forceRepair": false,
+      "source": "https://dictionary.cambridge.org/us/dictionary/english/accustomed"
+    }
+  ],
+  "forceRepairRecommendations": [],
+  "limitations": [
+    "Only these 10 entries/30 contexts were independently assessed.",
+    "No human approval, publication decision, full dependency-closure audit, provider billing verification or upstream model authentication is supplied.",
+    "Metadata pass checks selected sense/POS, translations and obvious IPA/forms defects; it does not independently authenticate every accent transcription or all possible countability contexts."
+  ],
+  "blindDesign": {
+    "perRowExpectedChoiceHiddenDuringEnglishJudgement": true,
+    "contextTranslationsHiddenDuringEnglishJudgement": true,
+    "opaqueChoiceIds": true,
+    "independentlyShuffledRowsAndChoices": true,
+    "targetIdsAndBriefSourceGlossesVisibleDuringSampling": true,
+    "fullyTargetUnseen": false,
+    "generationReviewConclusionsUsedForJudgement": false,
+    "englishJudgementsSavedBeforeExpectedMappingComparison": true
+  }
+}

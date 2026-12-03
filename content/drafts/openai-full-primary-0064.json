@@ -1,0 +1,716 @@
+[
+  {
+    "id": "sandwich",
+    "word": "sandwich",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsænwɪtʃ/",
+      "uk": "/ˈsænwɪdʒ/"
+    },
+    "forms": [
+      "sandwiches"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "sandwich",
+        "pos": "n.",
+        "meaning": "三明治",
+        "contexts": [
+          {
+            "cloze": "This ____ has ham between two slices of bread.",
+            "translation": "这个三明治的两片面包之间夹着火腿。",
+            "level": 1
+          },
+          {
+            "cloze": "She cut her cheese ____ diagonally, making two bread triangles with filling inside.",
+            "translation": "她把奶酪三明治沿对角线切开，切成两个里面有馅的面包三角块。",
+            "level": 2
+          },
+          {
+            "cloze": "For lunch, assemble a ____ by putting chicken between two buttered bread slices.",
+            "translation": "午餐时，把鸡肉夹在两片涂了黄油的面包之间，做成一个三明治。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "pattern",
+          "function",
+          "destination"
+        ],
+        "collocations": [
+          "a ham sandwich",
+          "a cheese sandwich",
+          "make a sandwich"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sauce",
+    "word": "sauce",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/sɔːs/",
+      "uk": "/sɔːs/"
+    },
+    "forms": [
+      "sauces"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "sauce",
+        "pos": "n.",
+        "meaning": "调味汁；酱汁",
+        "contexts": [
+          {
+            "cloze": "Fermented soybeans give this dark soy ____ its salty flavor.",
+            "translation": "发酵的大豆赋予这种老抽咸味。",
+            "level": 1
+          },
+          {
+            "cloze": "A teaspoon of soy ____ adds saltiness to the stir-fried vegetables.",
+            "translation": "一茶匙酱油给炒蔬菜增添了咸味。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike sweet syrup, soy ____ tastes salty and comes from fermented soybeans.",
+            "translation": "与甜糖浆不同，酱油味咸，由发酵的大豆制成。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "electricity",
+          "discount",
+          "mood"
+        ],
+        "collocations": [
+          "soy sauce",
+          "light soy sauce",
+          "dark soy sauce"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sausage",
+    "word": "sausage",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsɔːsɪdʒ/",
+      "uk": "/ˈsɒsɪdʒ/"
+    },
+    "forms": [
+      "sausages"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "sausage",
+        "pos": "n.",
+        "meaning": "香肠",
+        "contexts": [
+          {
+            "cloze": "The butcher filled a thin casing with minced pork to make a ____.",
+            "translation": "肉贩把猪肉末灌进薄肠衣里，做成一根香肠。",
+            "level": 1
+          },
+          {
+            "cloze": "Prick the ____ before frying so its casing does not burst.",
+            "translation": "煎之前在香肠上扎孔，以免肠衣爆裂。",
+            "level": 2
+          },
+          {
+            "cloze": "Inside this grilled ____ is seasoned minced meat enclosed in an edible casing.",
+            "translation": "这根烤香肠里面是调过味的肉末，外面包着可食用的肠衣。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "pattern",
+          "direction",
+          "proposal"
+        ],
+        "collocations": [
+          "a pork sausage",
+          "grilled sausage",
+          "sausage meat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "save",
+    "word": "save",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/seɪv/",
+      "uk": "/seɪv/"
+    },
+    "forms": [
+      "saves"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "save",
+        "pos": "n.",
+        "meaning": "救球",
+        "contexts": [
+          {
+            "cloze": "The goalkeeper's fingertip ____ kept the ball from crossing the goal line.",
+            "translation": "守门员用指尖完成的救球使球没有越过球门线。",
+            "level": 1
+          },
+          {
+            "cloze": "Her diving ____ stopped the penalty kick and denied the opposing team a goal.",
+            "translation": "她飞身救球，扑出了点球，阻止了对方进球。",
+            "level": 2
+          },
+          {
+            "cloze": "The keeper made a ____ by catching the shot before it entered the net.",
+            "translation": "守门员在射门的球入网前将其接住，完成了一次救球。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "discount",
+          "direction",
+          "function"
+        ],
+        "collocations": [
+          "make a save",
+          "a diving save",
+          "a brilliant save"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scan",
+    "word": "scan",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/skæn/",
+      "uk": "/skæn/"
+    },
+    "forms": [
+      "scans"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "scan",
+        "pos": "n.",
+        "meaning": "审视",
+        "contexts": [
+          {
+            "cloze": "A quick ____ of the crowd revealed the face she was looking for.",
+            "translation": "快速审视人群后，她发现了自己正在寻找的那张面孔。",
+            "level": 1
+          },
+          {
+            "cloze": "His visual ____ of the shelves located the missing book without touching anything.",
+            "translation": "他用目光审视书架，没有碰任何东西就找到了丢失的书。",
+            "level": 2
+          },
+          {
+            "cloze": "She gave the room a quick ____, moving her eyes from corner to corner.",
+            "translation": "她快速审视了一下房间，目光从一个角落移向另一个角落。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "pattern",
+          "proposal",
+          "mood"
+        ],
+        "collocations": [
+          "a quick scan",
+          "a visual scan",
+          "a scan of the room"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scandal",
+    "word": "scandal",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈskændəl/",
+      "uk": "/ˈskændəl/"
+    },
+    "forms": [
+      "scandals"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "scandal",
+        "pos": "n.",
+        "meaning": "丑闻",
+        "contexts": [
+          {
+            "cloze": "The minister resigned amid a corruption ____, after newspapers revealed his secret bribes.",
+            "translation": "报纸揭露了这位部长秘密收受贿赂的行为，他在腐败丑闻中辞职了。",
+            "level": 1
+          },
+          {
+            "cloze": "News of systematic cheating erupted into a national ____, publicly disgracing the entire cycling federation.",
+            "translation": "系统性作弊的消息引发了全国性的丑闻，使整个自行车联合会公开蒙羞。",
+            "level": 2
+          },
+          {
+            "cloze": "The charity was engulfed in a financial ____ after reporters revealed its directors had stolen donations.",
+            "translation": "记者揭露该慈善机构的董事侵吞捐款后，这家机构深陷财务丑闻。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "description",
+          "trick",
+          "intelligence"
+        ],
+        "collocations": [
+          "a corruption scandal",
+          "expose a scandal",
+          "a major scandal"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scar",
+    "word": "scar",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/skɑː/",
+      "us": "/skɑr/"
+    },
+    "forms": [
+      "scars"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "scar",
+        "pos": "n.",
+        "meaning": "疤痕",
+        "contexts": [
+          {
+            "cloze": "The cut healed into a flat, white ____, not a raised lump.",
+            "translation": "伤口愈合后留下了一道平坦的白色疤痕，而不是凸起的肿块。",
+            "level": 1
+          },
+          {
+            "cloze": "A flat ____ outlines the old burn, long after the damaged skin healed.",
+            "translation": "受损皮肤愈合很久以后，一道平坦的疤痕仍勾勒着旧烧伤的轮廓。",
+            "level": 2
+          },
+          {
+            "cloze": "The surgeon traced the old ____, a smooth line left by a healed incision.",
+            "translation": "外科医生沿着那道旧疤痕比画着，那是切口愈合后留下的一条平滑线痕。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "protection",
+          "estate",
+          "debt"
+        ],
+        "collocations": [
+          "leave a scar",
+          "a surgical scar",
+          "a permanent scar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scare",
+    "word": "scare",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/sker/",
+      "uk": "/skeə/"
+    },
+    "forms": [
+      "scares"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "scare",
+        "pos": "n.",
+        "meaning": "惊吓",
+        "contexts": [
+          {
+            "cloze": "The sudden bang gave me a ____, making me jump despite the empty room.",
+            "translation": "突如其来的巨响吓了我一跳，尽管房间里空无一人，我还是猛地一惊。",
+            "level": 1
+          },
+          {
+            "cloze": "The lifelike rubber snake gave her a ____ before she realized it was harmless.",
+            "translation": "那条逼真的橡胶蛇吓了她一跳，随后她才意识到它没有危险。",
+            "level": 2
+          },
+          {
+            "cloze": "The false fire alarm gave everyone a ____, although there was no actual danger.",
+            "translation": "误报的火警让大家受了一场惊吓，尽管实际上并没有危险。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "mood",
+          "trick",
+          "intelligence"
+        ],
+        "collocations": [
+          "give someone a scare",
+          "a sudden scare",
+          "a nasty scare"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scatter",
+    "word": "scatter",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈskætər/",
+      "uk": "/ˈskætə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "scatter",
+        "pos": "n.",
+        "meaning": "散射",
+        "contexts": [
+          {
+            "cloze": "The instrument measures light ____ as rays spread away from their original direction.",
+            "translation": "当光线偏离原来的方向散开时，这台仪器会测量光的散射。",
+            "level": 1
+          },
+          {
+            "cloze": "Dust increases laser ____, sending light sideways instead of allowing a straight beam.",
+            "translation": "灰尘增加了激光的散射，使光向侧面散开，而不是形成笔直的光束。",
+            "level": 2
+          },
+          {
+            "cloze": "Engineers reduce radar ____ to keep outgoing waves concentrated rather than dispersed.",
+            "translation": "工程师减少雷达波的散射，使发射出去的波保持集中而不分散。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "growth",
+          "element",
+          "description"
+        ],
+        "collocations": [
+          "light scatter",
+          "radar scatter",
+          "reduce scatter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scene",
+    "word": "scene",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/siːn/",
+      "us": "/siːn/"
+    },
+    "forms": [
+      "scenes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "scene",
+        "pos": "n.",
+        "meaning": "场（戏剧中一幕内的一个段落）",
+        "contexts": [
+          {
+            "cloze": "Each ____ in this play is a subdivision of an act, with its own setting.",
+            "translation": "这部戏中的每一场都是一幕的组成部分，各有自己的场景设定。",
+            "level": 1
+          },
+          {
+            "cloze": "The script labels this section 'Act Two, ____ One'; it ends when the curtain falls.",
+            "translation": "剧本将这一部分标为第二幕第一场，落幕时这一场结束。",
+            "level": 2
+          },
+          {
+            "cloze": "In this script, each ____ is numbered within an act and ends with a blackout.",
+            "translation": "在这个剧本中，每一场都在所属的一幕内编号，并以灯光熄灭结束。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "edition",
+          "poetry",
+          "core"
+        ],
+        "collocations": [
+          "the opening scene",
+          "rehearse a scene",
+          "a scene in a play"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scold",
+    "word": "scold",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/skoʊld/",
+      "uk": "/skəʊld/"
+    },
+    "forms": [
+      "scolds"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "scold",
+        "pos": "n.",
+        "meaning": "好骂街的人；惯于责骂别人的人",
+        "contexts": [
+          {
+            "cloze": "The dictionary defines a ____ as someone who habitually nags and angrily finds fault.",
+            "translation": "词典把好骂街的人定义为惯于唠叨责骂、动辄挑错的人。",
+            "level": 1
+          },
+          {
+            "cloze": "Calling someone a ____ means they habitually nag and criticize, not merely disagree.",
+            "translation": "称某人为好骂街的人，意味着此人惯于唠叨指责，而不只是意见不同。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike an occasional critic, a ____ is characterized by constant nagging and angry faultfinding.",
+            "translation": "与偶尔提出批评的人不同，好骂街的人的特点是不停地唠叨责骂、气冲冲地挑错。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "lawyer",
+          "consumer",
+          "operator"
+        ],
+        "collocations": [
+          "a notorious scold",
+          "a terrible scold",
+          "an old scold"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scope",
+    "word": "scope",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/skəʊp/",
+      "us": "/skoʊp/"
+    },
+    "forms": [
+      "scopes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "scope",
+        "pos": "n.",
+        "meaning": "范围",
+        "contexts": [
+          {
+            "cloze": "The study is limited in ____ to coastal cities; its findings do not cover inland areas.",
+            "translation": "这项研究的范围仅限于沿海城市，其研究结果不涵盖内陆地区。",
+            "level": 1
+          },
+          {
+            "cloze": "This review is narrow in ____: it examines safety procedures, not salaries or working hours.",
+            "translation": "此次审查的范围很窄：只检查安全规程，不涉及薪资或工作时间。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ of this inquiry means its coverage, not how long the investigation lasts.",
+            "translation": "这次调查的范围指的是它涵盖的内容，而不是调查持续的时间。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "issue",
+          "proposal",
+          "length"
+        ],
+        "collocations": [
+          "within the scope of",
+          "limited in scope",
+          "the scope of a study"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "score",
+    "word": "score",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/skɔː/",
+      "us": "/skɔr/"
+    },
+    "forms": [
+      "scores"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "score",
+        "pos": "n.",
+        "meaning": "得分",
+        "contexts": [
+          {
+            "cloze": "His game ____ rose from ten points to twelve after he earned two more points.",
+            "translation": "他又获得两分后，比赛得分从十分升到了十二分。",
+            "level": 1
+          },
+          {
+            "cloze": "Her exam ____ was eighty points out of one hundred, the class's highest total.",
+            "translation": "她的考试得分是百分制的八十分，为全班最高分。",
+            "level": 2
+          },
+          {
+            "cloze": "The displayed ____ was zero points for each team, so the match remained tied.",
+            "translation": "显示的得分是两队各零分，因此比赛仍是平局。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "length",
+          "draft",
+          "proposal"
+        ],
+        "collocations": [
+          "a high score",
+          "an exam score",
+          "a perfect score"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scout",
+    "word": "scout",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/skaʊt/",
+      "uk": "/skaʊt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "scout",
+        "pos": "n.",
+        "meaning": "守候；警戒守望（旧式短语用法）",
+        "contexts": [
+          {
+            "cloze": "The guards stayed on the ____ for intruders, watching the gate throughout the night.",
+            "translation": "卫兵整夜守望着大门，警戒入侵者。",
+            "level": 1
+          },
+          {
+            "cloze": "Hidden behind rocks, we remained on the ____ for approaching troops until dawn.",
+            "translation": "我们藏在岩石后守候着，警惕靠近的部队，直到黎明。",
+            "level": 2
+          },
+          {
+            "cloze": "All night, the sentry remained on the ____ for enemies, alert beside the gate.",
+            "translation": "哨兵整夜在门旁警觉地守候，提防敌人。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "lawyer",
+          "witness",
+          "operator"
+        ],
+        "collocations": [
+          "on the scout",
+          "on the scout for enemies",
+          "remain on the scout"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scratch",
+    "word": "scratch",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/skrætʃ/",
+      "uk": "/skrætʃ/"
+    },
+    "forms": [
+      "scratches"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "scratch",
+        "pos": "n.",
+        "meaning": "抓痕；划痕",
+        "contexts": [
+          {
+            "cloze": "A single ____ crossed the glass, a thin surface mark left by a key.",
+            "translation": "玻璃上横着一道划痕，是钥匙留下的细细的表面痕迹。",
+            "level": 1
+          },
+          {
+            "cloze": "The cat left a ____ on the tabletop, a shallow line made by its claw.",
+            "translation": "猫在桌面上留下了一道抓痕，那是爪子划出的浅线。",
+            "level": 2
+          },
+          {
+            "cloze": "This lens has a ____: a thin groove on its surface, not a crack.",
+            "translation": "这个镜片有一道划痕：那是表面的细槽，不是裂纹。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "injury",
+          "discount",
+          "grant"
+        ],
+        "collocations": [
+          "a deep scratch",
+          "a surface scratch",
+          "leave a scratch"
+        ]
+      }
+    ]
+  }
+]

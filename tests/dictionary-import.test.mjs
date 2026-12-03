@@ -27,3 +27,10 @@ test('word-family references retain their parent relationship without becoming h
  assert.equal(r.report.requested,2);assert.deepEqual(r.entries.find(e=>e.word==='ability').scopeRefs,[{scopeId:'cet4',entryId:'able-row',relationship:'related-candidate',relatedIndex:1,parentHeadword:'able'}]);
  assert.equal(r.entries.some(e=>e.word==='am'),false);
 });
+test('parenthetical complements query the composed reference and never import standalone fragments',()=>{
+ const scopes=[{id:'cet6',entries:[{id:'coup-row',headword:'coup',variants:[],related:[{headword:'d’état',relationship:'parenthetical-complement',composedHeadword:'coup d’état',includeAsStandalone:false},{headword:'discarded',includeAsStandalone:false}]}]}];
+ const r=importReference([{word:'coup',translation:'政变'},{word:'d\'état',translation:'片段'},{word:'discarded',translation:'不独立导入'}],scopes,{sha256});
+ assert.equal(r.report.requested,2);assert.deepEqual(r.report.missing,["coup d'état"]);assert.deepEqual(r.entries.map(e=>e.word),['coup']);
+ const composed=importReference([{word:"coup d'état",translation:'政变'}],scopes,{sha256}).entries[0];
+ assert.equal(composed.kind,'phrase');assert.equal(composed.scopeRefs[0].relationship,'related-candidate');assert.equal(composed.scopeRefs[0].candidateRelationship,'parenthetical-complement');assert.equal(composed.scopeRefs[0].includeAsStandalone,false);assert.equal(composed.scopeRefs[0].entryId,'coup-row');
+});

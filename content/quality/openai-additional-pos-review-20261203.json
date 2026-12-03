@@ -1,0 +1,2394 @@
+{
+  "schema": 1,
+  "kind": "agent-review",
+  "date": "2026-12-03",
+  "reviewType": "independent-additional-default-pos-and-sense-selection",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "canonicalReplacementApproved": false,
+  "paidAiCalls": 0,
+  "reviewer": {
+    "kind": "independent-agent-editorial-review",
+    "secondPass": {
+      "scope": "items20-through38",
+      "approved": 17,
+      "deferred": 2
+    }
+  },
+  "scope": {
+    "input38Only": true,
+    "notAnAllSensesAudit": true,
+    "notACanonicalContentReview": true,
+    "old75Unchanged": true
+  },
+  "method": [
+    "Missing a POS in an incomplete English definition is only a screening signal, never negative evidence. Compare positive Chinese/English reference support and actual modern usage.",
+    "Approve only a specific justified correction to this selected default; do not declare other common noun/verb senses nonexistent or add new senses.",
+    "Where both current and proposed uses have neutral modern dictionary support, defer the forced replacement. CET default ordering is editorial judgment, not an official frequency or syllabus-order claim.",
+    "Checked publisher dictionaries for pronunciation, irregular forms and contested classifications; all future generated content still needs full English-context, forms, phonetic and dependency checks."
+  ],
+  "inputs": {
+    "proposed38": {
+      "path": ".local/vocabulary-openai/additional-pos-corrections.json",
+      "sha256": "7d14944e3f882a5d95c96854852d3f83d6b389a356736972cc50d269595b8c51"
+    },
+    "upstream205Review": {
+      "path": "content/quality/openai-pos-evidence-review-20261203.json",
+      "sha256": "cecceb7e3b632af62cf2143eb57a49ab87f351e4d615c3d6694d741986834dab"
+    },
+    "frozen75": {
+      "path": ".local/vocabulary-openai/common-sense-final-targets.json",
+      "sha256": "3af29636e619a76c39abffaef724c9672b68ac10f521ed8734d62d2db5154b40",
+      "count": 75,
+      "usedOnlyToExcludeOverlap": true
+    }
+  },
+  "upstreamCountsNotReaudited": {
+    "keep": 127,
+    "already-in-frozen75-excluded": 21,
+    "recommend-additional-correction": 38,
+    "defer": 19
+  },
+  "negativeEvidenceSanityChecks": [
+    "author n.作家 remains valid although the fixed English fragment only shows a verb.",
+    "dusk n.薄暮 remains valid although the fixed English fragment only shows become dusk."
+  ],
+  "summary": {
+    "input": 38,
+    "approved": 36,
+    "deferred": 2,
+    "approvedPosChanges": 31,
+    "approvedSamePosMeaningCorrections": 5,
+    "byPos": {
+      "v.": 19,
+      "adj.": 8,
+      "adv.": 4,
+      "n.": 5
+    },
+    "nva": 32,
+    "referenceAdverbs": 4,
+    "overlapWithFrozen75": 0,
+    "deferredIds": [
+      "festival",
+      "judiciary"
+    ]
+  },
+  "rows": [
+    {
+      "id": "elect",
+      "word": "elect",
+      "currentPos": "n.",
+      "currentMeaning": "当选人",
+      "proposedPos": "v.",
+      "proposedMeaning": "选举",
+      "decision": "approve-selected-correction",
+      "reason": "投票选举职务的动词有正面词义支持；当前名词当选人更依赖集合或特定表达，不能据名词先列作通用默认。",
+      "proposalJsonHash": "e23f1cf6a840d58d658f07cc701c4d78d9ceb3fc1f46241a289b1e2df2017fbb",
+      "fixedReferencePositiveSupport": [
+        "n. 当选人, 被选的人",
+        "a. 被选的, 选出的",
+        "vt. 选举, 选择",
+        "vi. 作选择"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/elect",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "i'lekt",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "elected",
+            "electing",
+            "elects"
+          ],
+          "safeFormsFromFixedReference": [
+            "elected",
+            "electing",
+            "elects"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "irrational",
+      "word": "irrational",
+      "currentPos": "n.",
+      "currentMeaning": "无理数",
+      "proposedPos": "adj.",
+      "proposedMeaning": "不合理的",
+      "decision": "approve-selected-correction",
+      "reason": "保留无理数的数学义确实存在这一事实；本轮选不合逻辑的通用形容词，而不是把数学词性判为不存在。",
+      "proposalJsonHash": "82bdfa3d25d0a7df570c8c646dd39905835b34a8dece421ae174a8151d1bcab7",
+      "fixedReferencePositiveSupport": [
+        "n. 无理数",
+        "a. 无理性的, 不合理的"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/irrational",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "i'ræʃәnәl",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "irrationals"
+          ],
+          "safeFormsFromFixedReference": [],
+          "mustNotCopyForSelectedSense": [
+            "irrationals"
+          ],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "adj.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "less",
+      "word": "less",
+      "currentPos": "n.",
+      "currentMeaning": "较少",
+      "proposedPos": "adv.",
+      "proposedMeaning": "较少",
+      "decision": "approve-selected-correction",
+      "reason": "程度、频率修饰的比较副词是正常生产性用法；当前名词较少多是省略或名物化，不能据此设计普通事物名词课。",
+      "proposalJsonHash": "cfab5e7b87f584c0e5b9ca1c75fa26bde1b8e78ac28c0174bd4544c0956279e1",
+      "fixedReferencePositiveSupport": [
+        "n. 较少, 较小",
+        "a. 少的, 小的",
+        "adv. 较少, 较小, 较差",
+        "[计] 最低成本估算与调度法"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/less",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "les",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [],
+          "safeFormsFromFixedReference": [],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "reference",
+          "requiredPos": "adv.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "manufacture",
+      "word": "manufacture",
+      "currentPos": "n.",
+      "currentMeaning": "产品",
+      "proposedPos": "v.",
+      "proposedMeaning": "制造",
+      "decision": "approve-selected-correction",
+      "reason": "制造过程的名词也普通，不应否认；但当前中文选的是产品，易把集合产品义当单个可数物。指定制造动词可明确修正这一选义。",
+      "proposalJsonHash": "2375f25cc79da034e4da1a1941dac167bc442b3444e4b08f99e354f12faceaf6",
+      "fixedReferencePositiveSupport": [
+        "n. 产品, 制造",
+        "vt. 制造, 假造",
+        "vi. 制造"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/manufacture",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": ".mænju'fæktʃә",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "manufactured",
+            "manufactures",
+            "manufacturing"
+          ],
+          "safeFormsFromFixedReference": [
+            "manufactured",
+            "manufactures",
+            "manufacturing"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "melt",
+      "word": "melt",
+      "currentPos": "n.",
+      "currentMeaning": "熔化",
+      "proposedPos": "v.",
+      "proposedMeaning": "熔化",
+      "decision": "approve-selected-correction",
+      "reason": "固体变液体的动作动词明确；熔体、食品等名词不是当前通用动作熔化的合适默认词性。",
+      "proposalJsonHash": "7e67db7c9d560d07819ab06588bf1f15dc107325264e41167e6f05eb914d8a83",
+      "fixedReferencePositiveSupport": [
+        "n. 熔化, 熔化物, 溶解",
+        "v. (使)熔化, (使)溶解, (使)消散, (使)变软"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/melt",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "melt",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "melted",
+            "melting",
+            "melts"
+          ],
+          "safeFormsFromFixedReference": [
+            "melted",
+            "melting",
+            "melts"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "next",
+      "word": "next",
+      "currentPos": "n.",
+      "currentMeaning": "下一个",
+      "proposedPos": "adj.",
+      "proposedMeaning": "下一个的",
+      "decision": "approve-selected-correction",
+      "reason": "在明确名词前修饰紧接当前之后的一项，可用形容词标签；独立next也可作代词，不能把该事实当普通名词下一个的充分依据。",
+      "proposalJsonHash": "0bf65cb70b03090fd7391acd24588a76e2b60dc8f45b8e5c21c4abdf13ea6429",
+      "fixedReferencePositiveSupport": [
+        "n. 下一个",
+        "a. 下一个的, 其次的, 贴近的",
+        "adv. 然后, 下次, 次于",
+        "[计] 近邻干扰"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/grammar/british-grammar/next?q=Next+adverb",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'nekst",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [],
+          "safeFormsFromFixedReference": [],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "adj.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "outgoing",
+      "word": "outgoing",
+      "currentPos": "n.",
+      "currentMeaning": "外出",
+      "proposedPos": "adj.",
+      "proposedMeaning": "即将离职的",
+      "decision": "approve-selected-correction",
+      "reason": "当前名词外出不适合作普通默认。所选即将离任是权威学习词典明确列出的前置形容词义；外向的同样普通，本结论不判其错误、不新增第三义。",
+      "proposalJsonHash": "cc92d8c47f29c372c20465393e5c496d4b567b322e9502d7eff60297e6e05d8a",
+      "fixedReferencePositiveSupport": [
+        "n. 外出, 开支, 流出",
+        "a. 喜欢外出的, 即将离职的, 乐于助人的"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/outgoing",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'autgәuiŋ",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "outgoings"
+          ],
+          "safeFormsFromFixedReference": [],
+          "mustNotCopyForSelectedSense": [
+            "outgoings"
+          ],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "adj.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "overnight",
+      "word": "overnight",
+      "currentPos": "n.",
+      "currentMeaning": "前一天晚上",
+      "proposedPos": "adv.",
+      "proposedMeaning": "整夜",
+      "decision": "approve-selected-correction",
+      "reason": "持续一夜的副词有直接支持；前一天晚上不是现代普通独立名词的合适默认释义。",
+      "proposalJsonHash": "5930c42b4201dbd4039875a22761776a598f06d2152a082418cfa2bc914af521",
+      "fixedReferencePositiveSupport": [
+        "n. 前一天晚上, 一夜的逗留",
+        "a. 通宵的, 晚上的, 前夜的",
+        "adv. 在前一夜, 整夜, 昨晚一晚上"
+      ],
+      "dictionaryEvidence": [],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'әuvәnait",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "overnights"
+          ],
+          "safeFormsFromFixedReference": [],
+          "mustNotCopyForSelectedSense": [
+            "overnights"
+          ],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "reference",
+          "requiredPos": "adv.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "perfect",
+      "word": "perfect",
+      "currentPos": "n.",
+      "currentMeaning": "完成时",
+      "proposedPos": "adj.",
+      "proposedMeaning": "完美的",
+      "decision": "approve-selected-correction",
+      "reason": "形容词完美的适合通用首课，完成时名词是语法术语；不把真实语法义判为不存在。必须区分形容词与完善动词的重音。",
+      "proposalJsonHash": "c449fc19991ab5686a6241c8d513885ce928621b4c6b74b2a5d883819245cd00",
+      "fixedReferencePositiveSupport": [
+        "n. 完成时",
+        "a. 完美的, 完好的, 理想的, 熟练的, 精确的, 完成式的",
+        "vt. 使完美, 修改, 使精通, 改善, 使熟练"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/pronunciation/english/perfect",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'pә:fikt",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety.",
+          "verifiedDictionaryFacts": {
+            "note": "Adjective and grammar noun have initial stress; the perfect/improve verb has final stress. Reject perfected/perfecting/perfects for this adjective.",
+            "verifiedForSelectedSense": {
+              "uk": "/ˈpɜː.fekt/",
+              "us": "/ˈpɝː.fekt/"
+            },
+            "mustNotCopyForSelectedSense": [
+              "/pəˈfekt/",
+              "/pɝːˈfekt/"
+            ],
+            "url": "https://dictionary.cambridge.org/pronunciation/english/perfect"
+          }
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "perfected",
+            "perfecting",
+            "perfects"
+          ],
+          "safeFormsFromFixedReference": [],
+          "mustNotCopyForSelectedSense": [
+            "perfected",
+            "perfecting",
+            "perfects"
+          ],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "adj.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "pour",
+      "word": "pour",
+      "currentPos": "n.",
+      "currentMeaning": "流出",
+      "proposedPos": "v.",
+      "proposedMeaning": "倒",
+      "decision": "approve-selected-correction",
+      "reason": "使液体从容器流出的动词明确；a pour等量酒名词虽真实，不能支持把裸词普通释为名词流出。",
+      "proposalJsonHash": "b535c46db289fadf01a8a131251ab21b1affdcc6d45fd48b6b56012dd7e19b68",
+      "fixedReferencePositiveSupport": [
+        "n. 流出, 倾泻, 骤雨",
+        "vt. 倒, 灌, 注, 倾泻, 诉说, 倾吐",
+        "vi. 倾泻, 蜂涌而来, 下大雨"
+      ],
+      "dictionaryEvidence": [],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "pɒ:",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "poured",
+            "pouring",
+            "pours"
+          ],
+          "safeFormsFromFixedReference": [
+            "poured",
+            "pouring",
+            "pours"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "reject",
+      "word": "reject",
+      "currentPos": "n.",
+      "currentMeaning": "被拒之人",
+      "proposedPos": "v.",
+      "proposedMeaning": "拒绝",
+      "decision": "approve-selected-correction",
+      "reason": "拒绝接受的动词适合作通用教学目标。次品、被拒者等名词也真实；本轮不抹去名词，只避免用被拒者作该词默认首课。",
+      "proposalJsonHash": "a4172a53d3774bc0087d8304654926b2b92bd388d95df368a7ff60530d6e6f1f",
+      "fixedReferencePositiveSupport": [
+        "n. 被拒之人, 被弃之物, 不合格品, 次品",
+        "vt. 拒绝, 抵制, 否决, 驳回, 丢弃, 呕出"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/reject",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "ri'dʒekt",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety.",
+          "verifiedDictionaryFacts": {
+            "note": "Selected verb has second-syllable stress; noun reject has initial stress. This is POS contrast, not UK versus US.",
+            "verifiedForSelectedSense": {
+              "uk": "/rɪˈdʒekt/",
+              "us": "/rɪˈdʒekt/"
+            },
+            "mustNotCopyForSelectedSense": [
+              "/ˈriː.dʒekt/"
+            ],
+            "url": "https://dictionary.cambridge.org/dictionary/english/reject"
+          }
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "rejected",
+            "rejecting",
+            "rejects"
+          ],
+          "safeFormsFromFixedReference": [
+            "rejected",
+            "rejecting",
+            "rejects"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "retire",
+      "word": "retire",
+      "currentPos": "n.",
+      "currentMeaning": "隐居",
+      "proposedPos": "v.",
+      "proposedMeaning": "退休",
+      "decision": "approve-selected-correction",
+      "reason": "结束职业工作的退休动词有直接支持；名词隐居不是现代通用行为名词的常规选择。",
+      "proposalJsonHash": "1723ec6eace8bc3f14ab58d78be7feff491bfe1a249cbae31380b02347db968e",
+      "fixedReferencePositiveSupport": [
+        "n. 隐居",
+        "vi. 引退, 退役, 退休, 退去, 撤退, 退却",
+        "vt. 使...撤退, 辞退"
+      ],
+      "dictionaryEvidence": [],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "ri'taiә",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "retired",
+            "retiring",
+            "retires"
+          ],
+          "safeFormsFromFixedReference": [
+            "retired",
+            "retiring",
+            "retires"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "revise",
+      "word": "revise",
+      "currentPos": "n.",
+      "currentMeaning": "校订",
+      "proposedPos": "v.",
+      "proposedMeaning": "修正",
+      "decision": "approve-selected-correction",
+      "reason": "重新检查并修改文本或计划的动词明确；印刷校样的名词是专门用法。英国英语考试复习义也存在，本轮不新增。",
+      "proposalJsonHash": "491d941a768ddab744cf321f0839aa83df13ecdee6a93626e3e557b4dbe16b1b",
+      "fixedReferencePositiveSupport": [
+        "n. 校订, 修正, 改样",
+        "vt. 校订, 修正, 校正"
+      ],
+      "dictionaryEvidence": [],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "ri'vaiz",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "revised",
+            "revising",
+            "revises"
+          ],
+          "safeFormsFromFixedReference": [
+            "revised",
+            "revising",
+            "revises"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "shallow",
+      "word": "shallow",
+      "currentPos": "n.",
+      "currentMeaning": "水浅的地方",
+      "proposedPos": "adj.",
+      "proposedMeaning": "浅的",
+      "decision": "approve-selected-correction",
+      "reason": "深度小的形容词明确；浅水处名词常以shallows表达，不应把它当默认单数事物词。",
+      "proposalJsonHash": "1973a9a0e055e3ce93b327983f817411fcb3df5c6e8ecc0e088d641a5c2995a7",
+      "fixedReferencePositiveSupport": [
+        "n. 水浅的地方, 浅滩",
+        "a. 浅的, 肤浅的",
+        "v. (使)变浅"
+      ],
+      "dictionaryEvidence": [],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'ʃælәu",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "shallows",
+            "shallower",
+            "shallowest",
+            "shallowed",
+            "shallowing"
+          ],
+          "safeFormsFromFixedReference": [
+            "shallower",
+            "shallowest"
+          ],
+          "mustNotCopyForSelectedSense": [
+            "shallows",
+            "shallowed",
+            "shallowing"
+          ],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "adj.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "shrink",
+      "word": "shrink",
+      "currentPos": "n.",
+      "currentMeaning": "收缩",
+      "proposedPos": "v.",
+      "proposedMeaning": "收缩",
+      "decision": "approve-selected-correction",
+      "reason": "尺寸变小的动作宜用动词；心理医生名词虽通用口语，但不是当前收缩这个选中义，不能为当前词性解围。",
+      "proposalJsonHash": "6df99f2378341443d2e61ed74565457cfd9485aa1ffbf67a9eec73291297c04c",
+      "fixedReferencePositiveSupport": [
+        "n. 收缩, 萎缩, 回避",
+        "vi. 收缩, 退缩, 萎缩, 缩小, 回避",
+        "vt. 使收缩, 使缩小"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/shrink",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "ʃriŋk",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "shrank",
+            "shrunk",
+            "shrinking",
+            "shrinks"
+          ],
+          "safeFormsFromFixedReference": [
+            "shrank",
+            "shrunk",
+            "shrinking",
+            "shrinks"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms. Prefer the standard shrank/shrunk set for this first lesson; other dictionary-listed participle variants need deliberate verification rather than blind copying.",
+          "evidence": [
+            {
+              "url": "https://dictionary.cambridge.org/grammar/british-grammar/table-of-irregular-",
+              "finding": "Standard learning-table forms are shrink, shrank, shrunk."
+            }
+          ]
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "shut",
+      "word": "shut",
+      "currentPos": "n.",
+      "currentMeaning": "关闭",
+      "proposedPos": "v.",
+      "proposedMeaning": "关上",
+      "decision": "approve-selected-correction",
+      "reason": "关门窗的动词明确，裸名词关闭不宜默认；闭着的形容词也正常，本轮不另改到形容词。原固定IPA末音错误须修。",
+      "proposalJsonHash": "55c6b7e3aefbedd039150bd873e7aa44f042290fc946a00eb86d087e83b8d6f9",
+      "fixedReferencePositiveSupport": [
+        "n. 关闭",
+        "vt. 关上, 闭起, 幽禁, 合拢, 轧住",
+        "vi. 关上, 停止营业"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/shut",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "ʃʌʃ",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety.",
+          "verifiedDictionaryFacts": {
+            "note": "Fixed reference IPA ʃʌʃ is erroneous here. Use final /t/ in both varieties. Past and past participle remain shut, not shuted/shutted.",
+            "verifiedForSelectedSense": {
+              "uk": "/ʃʌt/",
+              "us": "/ʃʌt/"
+            },
+            "mustNotCopyForSelectedSense": [
+              "/ʃʌʃ/"
+            ],
+            "url": "https://dictionary.cambridge.org/dictionary/english/shut"
+          }
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "shutting",
+            "shuts"
+          ],
+          "safeFormsFromFixedReference": [
+            "shutting",
+            "shuts"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms. Past and participle equal the base shut; the app omits the base itself from forms. Keep shuts/shutting; do not invent shuted/shutted."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "sudden",
+      "word": "sudden",
+      "currentPos": "n.",
+      "currentMeaning": "突然",
+      "proposedPos": "adj.",
+      "proposedMeaning": "突然的",
+      "decision": "approve-selected-correction",
+      "reason": "突然的形容词明确；all of a sudden是常用固定表达，不使sudden成为可随意用于普通名词槽的词。",
+      "proposalJsonHash": "2e5a01040108cbc948b5577796512d25d571f0cc7dd3519fecc25a18896bb2f0",
+      "fixedReferencePositiveSupport": [
+        "n. 突然, 忽然",
+        "a. 突然的, 意外的, 快速的"
+      ],
+      "dictionaryEvidence": [],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'sʌdn",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [],
+          "safeFormsFromFixedReference": [],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "adj.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "thank",
+      "word": "thank",
+      "currentPos": "n.",
+      "currentMeaning": "谢意",
+      "proposedPos": "v.",
+      "proposedMeaning": "感谢",
+      "decision": "approve-selected-correction",
+      "reason": "感谢某人的动词明确；名词谢意通常用thanks，不能把基础词thank按普通可数谢意处理。thanks在动词义也可作三单，不能一概删除。",
+      "proposalJsonHash": "2f9e6ce37276d6795791f299b70f5a4ff4f856eb98c635621d6d7f28abc83bf4",
+      "fixedReferencePositiveSupport": [
+        "n. 谢意, 感谢",
+        "vt. 谢谢, 感谢"
+      ],
+      "dictionaryEvidence": [],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "θæŋk",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "thanked",
+            "thanking",
+            "thanks"
+          ],
+          "safeFormsFromFixedReference": [
+            "thanked",
+            "thanking",
+            "thanks"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "want",
+      "word": "want",
+      "currentPos": "n.",
+      "currentMeaning": "需要的东西",
+      "proposedPos": "v.",
+      "proposedMeaning": "想要",
+      "decision": "approve-selected-correction",
+      "reason": "想要某物或想做某事是基础动词义；wants、缺乏等名词也有用途，但当前需要的东西不宜占此基础词的默认。",
+      "proposalJsonHash": "4a0349c8585385c194e6930fa66411617f82d4f35a94b505585d5f8ada8de254",
+      "fixedReferencePositiveSupport": [
+        "n. 需要的东西, 缺乏, 贫困, 需要",
+        "vt. 要, 希望, 应该, 缺少",
+        "vi. 生活困苦, 需要, 缺少"
+      ],
+      "dictionaryEvidence": [],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "wɒnt",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "wanted",
+            "wants",
+            "wanting"
+          ],
+          "safeFormsFromFixedReference": [
+            "wanted",
+            "wants",
+            "wanting"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "clench",
+      "word": "clench",
+      "currentPos": "n.",
+      "currentMeaning": "牢牢抓住",
+      "proposedPos": "v.",
+      "proposedMeaning": "紧握",
+      "decision": "approve-selected-correction",
+      "reason": "紧握拳头的动作动词有直接支持，当前名词牢牢抓住是动作式译文；不把受限a clench名物化当一般默认。",
+      "proposalJsonHash": "de4cdd0757399ed4536605581897b717ab4b9023bf0c5f3d76b5e3397504894a",
+      "fixedReferencePositiveSupport": [
+        "n. 牢牢抓住, 钉紧, 敲弯钉尖",
+        "vt. 紧握, 牢牢地抓住, 确定, 敲弯",
+        "vi. 握紧, 钉牢"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/clench",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "klentʃ",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "clenched",
+            "clenching",
+            "clenches"
+          ],
+          "safeFormsFromFixedReference": [
+            "clenched",
+            "clenching",
+            "clenches"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "exempt",
+      "word": "exempt",
+      "currentPos": "n.",
+      "currentMeaning": "免税者",
+      "proposedPos": "v.",
+      "proposedMeaning": "豁免",
+      "decision": "approve-selected-correction",
+      "reason": "豁免某人某项义务的动词有正面支持；免税者属于受限人称名词。被豁免的形容词也常用，本轮不新增。",
+      "proposalJsonHash": "f6c1324a9752c26aedf25998980b0f5f174ac4bbe55908928c0b3354bad4b2be",
+      "fixedReferencePositiveSupport": [
+        "n. 免税者, 被免除义务者",
+        "a. 免除的",
+        "vt. 使免除, 豁免"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/exempt",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "ig'zempt",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "exempted",
+            "exempting",
+            "exempts"
+          ],
+          "safeFormsFromFixedReference": [
+            "exempted",
+            "exempting",
+            "exempts"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "mow",
+      "word": "mow",
+      "currentPos": "n.",
+      "currentMeaning": "草堆",
+      "proposedPos": "v.",
+      "proposedMeaning": "割草",
+      "decision": "approve-selected-correction",
+      "reason": "现代割草动词与草堆名词是同形异音项目，不能把名词音沿用于动词，也不能当英美差异。过去分词mown须纳入核验。",
+      "proposalJsonHash": "4580aae89f81b4e351558a5d5944799b1b78447947218bb5dec81030b7a338fc",
+      "fixedReferencePositiveSupport": [
+        "n. 草堆, 皱眉, 怪脸",
+        "vt. 割草",
+        "vi. 割草, 做怪脸"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/mow",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        },
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/mow",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "mau. mәu",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety.",
+          "verifiedDictionaryFacts": {
+            "note": "Grass-cutting verb: UK /məʊ/, US /moʊ/. Hay-storage noun /maʊ/ is a different POS/sense, not a dialect alternative.",
+            "verifiedForSelectedSense": {
+              "uk": "/məʊ/",
+              "us": "/moʊ/"
+            },
+            "mustNotCopyForSelectedSense": [
+              "/maʊ/"
+            ],
+            "url": "https://dictionary.cambridge.org/dictionary/english/mow"
+          }
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "mowing",
+            "mowed",
+            "mows"
+          ],
+          "safeFormsFromFixedReference": [
+            "mowing",
+            "mowed",
+            "mows"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms.",
+          "verifiedAdditionalForms": [
+            "mown"
+          ],
+          "requiredVerifiedForms": [
+            "mows",
+            "mowed",
+            "mown",
+            "mowing"
+          ],
+          "evidence": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/mow",
+              "finding": "Past mowed; past participle mown or mowed."
+            }
+          ]
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "safeguard",
+      "word": "safeguard",
+      "currentPos": "n.",
+      "currentMeaning": "保卫",
+      "proposedPos": "n.",
+      "proposedMeaning": "保护措施",
+      "decision": "approve-selected-correction",
+      "reason": "保护措施、规则或设施是普通名词义；当前保卫偏动作译文。保留名词，仅精确中文和选中义的词形。",
+      "proposalJsonHash": "c3e208d074a5c02aea91748075a999431c3d23a93ddf1371b804c2301680279d",
+      "fixedReferencePositiveSupport": [
+        "n. 保卫, 保护措施, 防护设施",
+        "vt. 保卫, 保护"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/safeguard",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'seifgɑ:d",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "safeguards",
+            "safeguarding",
+            "safeguarded"
+          ],
+          "safeFormsFromFixedReference": [
+            "safeguards"
+          ],
+          "mustNotCopyForSelectedSense": [
+            "safeguarding",
+            "safeguarded"
+          ],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "n.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "shatter",
+      "word": "shatter",
+      "currentPos": "n.",
+      "currentMeaning": "碎片",
+      "proposedPos": "v.",
+      "proposedMeaning": "打碎",
+      "decision": "approve-selected-correction",
+      "reason": "使易碎物碎成许多片的动词明确；裸名词碎片不是现代通用默认。",
+      "proposalJsonHash": "e9a57b8416fb7c265a2fd27e195b46f28d9c86d0b90a40ce32630f987fb0fab8",
+      "fixedReferencePositiveSupport": [
+        "n. 碎片, 粉碎, 落叶, 喷洒",
+        "vt. 打碎, 使散开, 粉碎, 破坏",
+        "vi. 粉碎, 损坏, 脱落"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/shatter",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'ʃætә",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "shattered",
+            "shattering",
+            "shatters"
+          ],
+          "safeFormsFromFixedReference": [
+            "shattered",
+            "shattering",
+            "shatters"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "motorbike",
+      "word": "motorbike",
+      "currentPos": "n.",
+      "currentMeaning": "机动脚踏两用车",
+      "proposedPos": "n.",
+      "proposedMeaning": "摩托车",
+      "decision": "approve-selected-correction",
+      "reason": "现代普通名词为摩托车，不要求有脚踏装置。纠正过窄中文，不因英文片段缺名词而改成动词。",
+      "proposalJsonHash": "387888993da39a74834af9a4e3984aa43d14c644f69652c99b5ecd635a0c46bd",
+      "fixedReferencePositiveSupport": [
+        "n. 机动脚踏两用车, 摩托车"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/motorcycle",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'mәjtәbaik",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "motorbikes",
+            "motorbiking"
+          ],
+          "safeFormsFromFixedReference": [
+            "motorbikes"
+          ],
+          "mustNotCopyForSelectedSense": [
+            "motorbiking",
+            "motorbiked"
+          ],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "n.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "hotdog",
+      "word": "hotdog",
+      "currentPos": "v.",
+      "currentMeaning": "卖弄",
+      "proposedPos": "n.",
+      "proposedMeaning": "热狗",
+      "decision": "approve-selected-correction",
+      "reason": "AHD官方词头明确接受hot dog与hotdog两种写法且首个名词义为食品；可保持现有稳定word=hotdog改食品义，不顺带更改variants。",
+      "proposalJsonHash": "da2cbc602e4881d3c0020793414df3358cde7f582fef98eb07996faa9f5cae97",
+      "fixedReferencePositiveSupport": [
+        "v. 卖弄"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?id=H5304500",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": null,
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "hotdogs",
+            "hotdogging"
+          ],
+          "safeFormsFromFixedReference": [
+            "hotdogs"
+          ],
+          "mustNotCopyForSelectedSense": [
+            "hotdogging",
+            "hotdogged"
+          ],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "n.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "statue",
+      "word": "statue",
+      "currentPos": "v.",
+      "currentMeaning": "以雕像装饰",
+      "proposedPos": "n.",
+      "proposedMeaning": "雕像",
+      "decision": "approve-selected-correction",
+      "reason": "人物或动物形象雕像的名词明确；以雕像装饰的动词不是通用默认。旧IPA拼法不能当现代US/UK成对读音。",
+      "proposalJsonHash": "0f6b75a7abaa2f41531e40fbd5ea7cda16ee6827b0177eefc5bac100c7f7e87b",
+      "fixedReferencePositiveSupport": [
+        "vt. 以雕像装饰",
+        "n. 雕像"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/statue",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'stætju",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety.",
+          "verifiedDictionaryFacts": {
+            "note": "Recheck modern /ˈstætʃ.uː/ rather than mechanically wrapping the old stætju string in slashes.",
+            "url": "https://dictionary.cambridge.org/dictionary/english/statue"
+          }
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "statues"
+          ],
+          "safeFormsFromFixedReference": [
+            "statues"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "n.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "disrupt",
+      "word": "disrupt",
+      "currentPos": "adj.",
+      "currentMeaning": "分裂的",
+      "proposedPos": "v.",
+      "proposedMeaning": "扰乱",
+      "decision": "approve-selected-correction",
+      "reason": "扰乱正常活动的动词明确；当前裸形容词分裂的不宜作为现代默认。disrupted和disruptive不是基础词的可互换拼写。",
+      "proposalJsonHash": "8f9be66cd6fa5ed77b3c15081c7bac8726f1698f7ec8f99ec0a7c418c2c7e065",
+      "fixedReferencePositiveSupport": [
+        "a. 分裂的, 中断的",
+        "vt. 使分裂, 使瓦解"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/disrupt",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "dis'rʌpt",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "disrupted",
+            "disrupting",
+            "disrupts"
+          ],
+          "safeFormsFromFixedReference": [
+            "disrupted",
+            "disrupting",
+            "disrupts"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "festival",
+      "word": "festival",
+      "currentPos": "adj.",
+      "currentMeaning": "节日的",
+      "proposedPos": "n.",
+      "proposedMeaning": "节日",
+      "decision": "defer",
+      "reason": "暂缓强改。Collins既收录普通名词，也中性收录形容词或modifier节日的，未将此义标旧或专门。名词适合教学不等于当前词性已被证明错误。",
+      "proposalJsonHash": "13dd7d5d63779a15037300b82f645b6d5eec5dfda2e6d35f15ef9848a5dc5c46",
+      "fixedReferencePositiveSupport": [
+        "a. 节日的, 喜庆的, 快乐的",
+        "n. 节日, 庆祝, 欢宴"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/festival",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'festәvәl",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "festivals"
+          ],
+          "safeFormsFromFixedReference": [
+            "festivals"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "n.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "regardless",
+      "word": "regardless",
+      "currentPos": "adj.",
+      "currentMeaning": "不管",
+      "proposedPos": "adv.",
+      "proposedMeaning": "不加理会地",
+      "decision": "approve-selected-correction",
+      "reason": "独立副词表示不理会阻碍而仍继续，有正面支持；不能用regardless of的介词短语槽证明普通形容词不管。",
+      "proposalJsonHash": "6d91d070bc19d758ef1b86153094473d4373d143e785d12b36b756b419756c9e",
+      "fixedReferencePositiveSupport": [
+        "a. 不管, 不注意, 不顾"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/regardless",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "ri'gɑ:dlis",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [],
+          "safeFormsFromFixedReference": [],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "reference",
+          "requiredPos": "adv.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "sometime",
+      "word": "sometime",
+      "currentPos": "adj.",
+      "currentMeaning": "以前的",
+      "proposedPos": "adv.",
+      "proposedMeaning": "某个时候",
+      "decision": "approve-selected-correction",
+      "reason": "不确定某个时候的副词明确；以前的形容词偏正式受限。必须保持sometime、sometimes与some time之间的区别。",
+      "proposalJsonHash": "1e53cf37d4ee6f5189306e0deace22983251c73dc10aab230f3deee0c5431a0a",
+      "fixedReferencePositiveSupport": [
+        "a. 以前的, 某一时间的",
+        "adv. 改天, 来日"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/sometime",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'sʌmtaim",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [],
+          "safeFormsFromFixedReference": [],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "reference",
+          "requiredPos": "adv.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "sore",
+      "word": "sore",
+      "currentPos": "adj.",
+      "currentMeaning": "悲伤的",
+      "proposedPos": "adj.",
+      "proposedMeaning": "疼痛的",
+      "decision": "approve-selected-correction",
+      "reason": "保留形容词而把悲伤的改成身体疼痛的有明确基础义依据；不能因英文片段缺形容词就更换词性。名词疮的复数不是形容词变形。",
+      "proposalJsonHash": "b1e0392e16d9ce72687a6900f52ead317fe510a6a5679b7d16e4aff7e9e63930",
+      "fixedReferencePositiveSupport": [
+        "a. 悲伤的, 痛的, 引起痛苦的",
+        "n. 痛处, 溃疡, 疮"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/sore",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "sɒ:",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "sores",
+            "sorer"
+          ],
+          "safeFormsFromFixedReference": [
+            "sorer"
+          ],
+          "mustNotCopyForSelectedSense": [
+            "sores"
+          ],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms.",
+          "verifiedAdditionalForms": [
+            "sorest"
+          ],
+          "evidence": [
+            {
+              "url": "https://www.collinsdictionary.com/dictionary/english/sore",
+              "finding": "Adjective comparative sorer and superlative sorest are explicitly listed."
+            }
+          ]
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "adj.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "upset",
+      "word": "upset",
+      "currentPos": "adj.",
+      "currentMeaning": "弄翻的",
+      "proposedPos": "adj.",
+      "proposedMeaning": "心烦的",
+      "decision": "approve-selected-correction",
+      "reason": "人情绪受扰的心烦的形容词明确；当前弄翻的偏物理分词状态。形容词不沿用动词upsets/upsetting，也不套名词首重音。",
+      "proposalJsonHash": "ea51b7365debe44a623be476c8a1a7b15c260380ed319c124ccff6175ae8f3c9",
+      "fixedReferencePositiveSupport": [
+        "a. 弄翻的, 混乱的, 心烦的",
+        "vt. 弄翻, 颠覆, 推翻, 打乱, 使不适, 使心烦",
+        "vi. 翻倒"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/upset",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "ʌp'set",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety.",
+          "verifiedDictionaryFacts": {
+            "note": "Selected emotional adjective is /ʌpˈset/, not the initial-stressed noun. Verb-only forms do not belong to this adjective.",
+            "url": "https://dictionary.cambridge.org/dictionary/english/upset"
+          }
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "upsetting",
+            "upsets"
+          ],
+          "safeFormsFromFixedReference": [],
+          "mustNotCopyForSelectedSense": [
+            "upsetting",
+            "upsets"
+          ],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "adj.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "invert",
+      "word": "invert",
+      "currentPos": "adj.",
+      "currentMeaning": "转化的",
+      "proposedPos": "v.",
+      "proposedMeaning": "使颠倒",
+      "decision": "approve-selected-correction",
+      "reason": "把方向或顺序颠倒的动词有直接支持；转化的形容词限特定技术表达，不宜作一般默认。",
+      "proposalJsonHash": "d5868acc15055650386217bde972e65e86cf0ef5c10116a945bdc3bbcd4a0c04",
+      "fixedReferencePositiveSupport": [
+        "a. 转化的",
+        "vt. 使反转, 使颠倒, 使转化",
+        "n. 颠倒的事物",
+        "[计] 倒置; 反转"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/invert",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "in'vә:t",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "inverting",
+            "inverts",
+            "inverted"
+          ],
+          "safeFormsFromFixedReference": [
+            "inverting",
+            "inverts",
+            "inverted"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "judiciary",
+      "word": "judiciary",
+      "currentPos": "adj.",
+      "currentMeaning": "司法的",
+      "proposedPos": "n.",
+      "proposedMeaning": "司法系统",
+      "decision": "defer",
+      "reason": "暂缓强改。Collins中性收录司法的形容词，未标旧或专门；名词司法系统同样有效，但不能仅凭另一本学习词典主要列名词就判当前形容词需要纠错。",
+      "proposalJsonHash": "7d17161430964557303a2c6bf9a2c9265c1636f755d2bc1c2cb06f0ebce2c972",
+      "fixedReferencePositiveSupport": [
+        "a. 司法的, 法院的, 法官的",
+        "n. 司法部, 司法系统, 法官"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/judiciary",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/judiciary",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "dʒu:'diʃiәri",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "judiciaries"
+          ],
+          "safeFormsFromFixedReference": [
+            "judiciaries"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "n.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "rotate",
+      "word": "rotate",
+      "currentPos": "adj.",
+      "currentMeaning": "辐状的",
+      "proposedPos": "v.",
+      "proposedMeaning": "旋转",
+      "decision": "approve-selected-correction",
+      "reason": "辐状花冠的形容词有明确植物学限定；普通绕轴转动的动词更适合当前通用目标。US动词首重音可成立，不能一概归错到植物义。",
+      "proposalJsonHash": "6ada9717686ad4a753b9956ec017e6ad49ae54c728291a5ab3f6d9d38b5ae7df",
+      "fixedReferencePositiveSupport": [
+        "a. 辐状的",
+        "vt. 使旋转, 使转动, 使轮流",
+        "vi. 旋转, 循环",
+        "[计] 旋转"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/rotate",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        },
+        {
+          "url": "https://dictionary.cambridge.org/pronunciation/english/rotate",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        },
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/rotate",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'rәuteit",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety.",
+          "verifiedDictionaryFacts": {
+            "note": "Cambridge verb UK has final main stress, US has initial main stress. Do not mark every initial-stressed verb pronunciation as botanical adjective usage.",
+            "verifiedForSelectedSense": {
+              "uk": "/rəʊˈteɪt/",
+              "us": "/ˈroʊ.teɪt/"
+            },
+            "url": "https://dictionary.cambridge.org/pronunciation/english/rotate"
+          }
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "rotating",
+            "rotated",
+            "rotates"
+          ],
+          "safeFormsFromFixedReference": [
+            "rotating",
+            "rotated",
+            "rotates"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "segregate",
+      "word": "segregate",
+      "currentPos": "adj.",
+      "currentMeaning": "分离的",
+      "proposedPos": "v.",
+      "proposedMeaning": "使隔离",
+      "decision": "approve-selected-correction",
+      "reason": "群体隔离的动作动词有直接支持；旧选裸形容词分离的较受限。词尾/eɪt/与名词形容词/ɪt/的区别须按词性处理。",
+      "proposalJsonHash": "847e27b0127ab8c2e93d5639f225ea3dbb47eb07292fa9f8e96582ac86850d64",
+      "fixedReferencePositiveSupport": [
+        "a. 分离的, 被隔离的",
+        "vi. 分离, 隔离, 分凝",
+        "vt. 使分离, 使隔离"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/segregate",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        },
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/segregate",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "'segrigeit",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety.",
+          "verifiedDictionaryFacts": {
+            "note": "Selected verb ends /ɡeɪt/. Collins contrasts US noun/adjective usually ending /ɡɪt/; this is not a UK/US pair.",
+            "verifiedForSelectedSense": {
+              "uk": "/ˈseɡ.rɪ.ɡeɪt/",
+              "us": "/ˈseɡ.rə.ɡeɪt/"
+            },
+            "url": "https://www.collinsdictionary.com/dictionary/english/segregate"
+          }
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "segregated",
+            "segregating",
+            "segregates"
+          ],
+          "safeFormsFromFixedReference": [
+            "segregated",
+            "segregating",
+            "segregates"
+          ],
+          "mustNotCopyForSelectedSense": [],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "v.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "tram",
+      "word": "tram",
+      "currentPos": "n.",
+      "currentMeaning": "电车轨道",
+      "proposedPos": "n.",
+      "proposedMeaning": "有轨电车",
+      "decision": "approve-selected-correction",
+      "reason": "现代一般名词指有轨电车车辆；轨道、煤车等旧或专门义不宜默认。保留名词，清除乘电车动词词形。",
+      "proposalJsonHash": "7fac75ddd94b535bd99cd3c0bf4e45e3b397efe21d6675cd5aadf72c62707609",
+      "fixedReferencePositiveSupport": [
+        "n. 电车轨道, 煤车, 纬纱, 纬丝",
+        "vt. 用煤车运载",
+        "vi. 乘电车"
+      ],
+      "dictionaryEvidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/tram",
+          "kind": "publisher-primary-dictionary",
+          "retrievedOn": "2026-12-03"
+        }
+      ],
+      "metadataReview": {
+        "phonetic": {
+          "status": "legacy-reference-not-a-ready-us-uk-pair",
+          "referencePronunciation": {
+            "ipa": "træm",
+            "variety": "unspecified"
+          },
+          "referenceIsNotUsUkPair": true,
+          "requiresFreshDraftUsUkReview": true,
+          "note": "Recompute both pronunciations for the selected POS/sense. Legacy unspecified IPA is provenance, not approval of either variety."
+        },
+        "forms": {
+          "status": "sense-specific-editorial-guidance-not-generated-content-approval",
+          "referenceForms": [
+            "trams",
+            "tramming",
+            "trammed"
+          ],
+          "safeFormsFromFixedReference": [
+            "trams"
+          ],
+          "mustNotCopyForSelectedSense": [
+            "tramming",
+            "trammed"
+          ],
+          "additionalInflectionsRequireVerification": true,
+          "notes": "Keep only real inflections of this exact taught sense; never treat derivatives, other lemmas, or more/most phrases as forms."
+        },
+        "generationRoute": {
+          "mode": "published-nva-bank",
+          "requiredPos": "n.",
+          "requirements": "Use true same-POS candidates for this selected sense and independently test every English substitution; do not reuse the old noun bank after a POS change."
+        },
+        "identity": {
+          "requirements": "Keep id, word, kind, caseSensitive, variants, version and sourceRefs unchanged. This selection does not approve a new alias or resolve source-number ambiguity."
+        }
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ]
+}

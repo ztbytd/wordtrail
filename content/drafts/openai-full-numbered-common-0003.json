@@ -1,0 +1,768 @@
+[
+  {
+    "id": "staple",
+    "word": "staple",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsteɪpəl/",
+      "uk": "/ˈsteɪpəl/"
+    },
+    "forms": [
+      "staples"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "staple",
+        "pos": "n.",
+        "meaning": "主要产物",
+        "contexts": [
+          {
+            "cloze": "Cotton is the region's agricultural ____, accounting for most of its crop exports.",
+            "translation": "棉花是该地区的主要农产品，占其农作物出口的大部分。",
+            "level": 1
+          },
+          {
+            "cloze": "Wheat remains the farm's leading ____, grown across nearly all its cultivated land.",
+            "translation": "小麦仍是这家农场的主要产物，几乎种遍了所有耕地。",
+            "level": 2
+          },
+          {
+            "cloze": "Coffee became the island's export ____, making up eighty percent of its harvested produce.",
+            "translation": "咖啡成为该岛的主要出口农产品，占其农产品收成的百分之八十。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "device",
+          "issue",
+          "proposal"
+        ],
+        "collocations": [
+          "an agricultural staple",
+          "an export staple",
+          "the region's staple"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stem",
+    "word": "stem",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/stem/",
+      "uk": "/stem/"
+    },
+    "forms": [
+      "stems"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "stem",
+        "pos": "n.",
+        "meaning": "茎",
+        "contexts": [
+          {
+            "cloze": "The flower's ____ supports its petals and carries water upward from the roots.",
+            "translation": "这朵花的茎支撑着花瓣，并把水分从根部向上输送。",
+            "level": 1
+          },
+          {
+            "cloze": "Leaves grow directly from the plant's green ____, which connects them to its roots.",
+            "translation": "叶子直接从植物的绿色茎上长出，茎将叶子与根部连接起来。",
+            "level": 2
+          },
+          {
+            "cloze": "The rose's thorny ____ rises from the roots and holds a flower at its tip.",
+            "translation": "这株玫瑰带刺的茎从根部向上生长，顶端托着一朵花。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "device",
+          "length",
+          "existence"
+        ],
+        "collocations": [
+          "a flower stem",
+          "a green stem",
+          "a thorny stem"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stick",
+    "word": "stick",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/stɪk/",
+      "uk": "/stɪk/"
+    },
+    "forms": [
+      "sticks"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "stick",
+        "pos": "n.",
+        "meaning": "棍",
+        "contexts": [
+          {
+            "cloze": "The dog fetched a wooden ____ and dropped the bark-covered branch at my feet.",
+            "translation": "狗叼回一根木棍，把这根带树皮的树枝放在我脚边。",
+            "level": 1
+          },
+          {
+            "cloze": "He peeled bark from a fallen ____ before throwing the slender branch onto the fire.",
+            "translation": "他剥掉一根掉落木棍上的树皮，然后把这根细树枝扔进火里。",
+            "level": 2
+          },
+          {
+            "cloze": "She snapped a dry ____ in half, exposing the wood beneath its bark.",
+            "translation": "她把一根干木棍折成两半，露出了树皮下面的木质部分。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "client",
+          "debt",
+          "comfort"
+        ],
+        "collocations": [
+          "a wooden stick",
+          "a dry stick",
+          "snap a stick"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "still",
+    "word": "still",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/stɪl/",
+      "us": "/stɪl/"
+    },
+    "forms": [
+      "stills"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "still",
+        "pos": "n.",
+        "meaning": "蒸馏室",
+        "contexts": [
+          {
+            "cloze": "A ____ is a distilling room where alcohol vapor is cooled back into liquid.",
+            "translation": "蒸馏室是进行蒸馏的房间，酒精蒸气在这里冷却并重新变成液体。",
+            "level": 1
+          },
+          {
+            "cloze": "The distillery calls its distilling room the ____, not the storage room or bottling hall.",
+            "translation": "这家酿酒厂将进行蒸馏的房间称为蒸馏室，而不是储藏室或装瓶大厅。",
+            "level": 2
+          },
+          {
+            "cloze": "Inside the ____, a dedicated distilling room, workers turn fermented liquid into spirits.",
+            "translation": "在蒸馏室这间专门进行蒸馏的房间里，工人将发酵液制成烈酒。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "branch",
+          "management",
+          "connection"
+        ],
+        "collocations": [
+          "enter the still",
+          "work inside the still",
+          "leave the still"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "store",
+    "word": "store",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/stɔr/",
+      "uk": "/stɔː/"
+    },
+    "forms": [
+      "stores"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "store",
+        "pos": "n.",
+        "meaning": "商店",
+        "contexts": [
+          {
+            "cloze": "Customers push shopping carts through the ____, choosing groceries from aisles of shelves.",
+            "translation": "顾客推着购物车穿过商店，从一排排货架上挑选食品杂货。",
+            "level": 1
+          },
+          {
+            "cloze": "The hardware ____ sells hammers and nails, with checkout counters beside its entrance.",
+            "translation": "这家五金商店出售锤子和钉子，入口旁设有收银台。",
+            "level": 2
+          },
+          {
+            "cloze": "Shoppers enter the ____ through glass doors and pay for clothes at its checkout.",
+            "translation": "购物者穿过玻璃门进入商店，在收银台付款购买衣服。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "client",
+          "device",
+          "proposal"
+        ],
+        "collocations": [
+          "a grocery store",
+          "a hardware store",
+          "a clothing store"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "story",
+    "word": "story",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈstɔːri/",
+      "uk": "/ˈstɔːri/"
+    },
+    "forms": [
+      "stories"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "story",
+        "pos": "n.",
+        "meaning": "故事",
+        "contexts": [
+          {
+            "cloze": "For homework, write a complete fictional ____, not advice or one chapter from a longer book.",
+            "translation": "家庭作业是写一个完整的虚构故事，而不是建议或长篇书籍中的某一章。",
+            "level": 1
+          },
+          {
+            "cloze": "At bedtime, tell a complete ____ with imaginary characters, not just one chapter from a book.",
+            "translation": "睡前讲一个有虚构人物的完整故事，而不只是书中的某一章。",
+            "level": 2
+          },
+          {
+            "cloze": "Her contest entry is a standalone ____, telling an entire fictional adventure rather than one chapter.",
+            "translation": "她的参赛作品是一个独立完整的故事，讲述了一次完整的虚构冒险，而不是其中一章。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tip",
+          "command",
+          "chapter"
+        ],
+        "collocations": [
+          "tell a story",
+          "a bedtime story",
+          "a short story"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "strain",
+    "word": "strain",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/streɪn/",
+      "uk": "/streɪn/"
+    },
+    "forms": [
+      "strains"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "strain",
+        "pos": "n.",
+        "meaning": "紧张",
+        "contexts": [
+          {
+            "cloze": "The constant worry puts a ____ on her nerves, leaving her unable to relax.",
+            "translation": "持续的担忧使她神经紧张，无法放松。",
+            "level": 1
+          },
+          {
+            "cloze": "Under severe mental ____, he cannot relax because he constantly worries about his sick child.",
+            "translation": "由于一直担心生病的孩子，他精神高度紧张，无法放松。",
+            "level": 2
+          },
+          {
+            "cloze": "Waiting anxiously for test results creates emotional ____, a tense state that prevents her from relaxing.",
+            "translation": "焦急地等待检查结果使她情绪紧张，这种紧绷的状态让她无法放松。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "desire",
+          "command",
+          "direction"
+        ],
+        "collocations": [
+          "mental strain",
+          "emotional strain",
+          "under strain"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stroke",
+    "word": "stroke",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/stroʊk/",
+      "uk": "/strəʊk/"
+    },
+    "forms": [
+      "strokes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "stroke",
+        "pos": "n.",
+        "meaning": "笔划",
+        "contexts": [
+          {
+            "cloze": "In calligraphy, a ____ is one unbroken pen movement that leaves a single ink mark.",
+            "translation": "在书法中，一笔是笔连续移动一次所留下的一道墨迹。",
+            "level": 1
+          },
+          {
+            "cloze": "The teacher counted each ____ as one continuous ink line, ending wherever the pen lifted.",
+            "translation": "老师把每一道连续的墨线算作一笔，笔抬起的地方就是这一笔的终点。",
+            "level": 2
+          },
+          {
+            "cloze": "In the sketch, each pencil ____ is a single drawn line, not the pencil's pointed end.",
+            "translation": "在这幅素描中，每一铅笔笔划都是画出的一条线，而不是指铅笔尖。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tip",
+          "flash",
+          "direction"
+        ],
+        "collocations": [
+          "a pen stroke",
+          "a brush stroke",
+          "a downward stroke"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "subject",
+    "word": "subject",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsʌbdʒɪkt/",
+      "uk": "/ˈsʌbdʒɪkt/"
+    },
+    "forms": [
+      "subjects"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "subject",
+        "pos": "n.",
+        "meaning": "科目",
+        "contexts": [
+          {
+            "cloze": "Physics is a school ____, taught as a full course rather than a chapter within biology.",
+            "translation": "物理是一门学校科目，作为完整课程教授，而不是生物课中的一个章节。",
+            "level": 1
+          },
+          {
+            "cloze": "Her report card lists mathematics as her strongest ____, with separate grades for algebra and geometry.",
+            "translation": "她的成绩单显示，数学是她最擅长的科目，代数和几何分别评分。",
+            "level": 2
+          },
+          {
+            "cloze": "To graduate, choose one foreign language as a ____, taking classes and exams throughout the year.",
+            "translation": "要毕业，就要选择一门外语作为学习科目，全年上课并参加考试。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "chapter",
+          "document",
+          "direction"
+        ],
+        "collocations": [
+          "a school subject",
+          "a compulsory subject",
+          "a favorite subject"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suit",
+    "word": "suit",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/suːt/",
+      "uk": "/suːt/"
+    },
+    "forms": [
+      "suits"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "suit",
+        "pos": "n.",
+        "meaning": "套装",
+        "contexts": [
+          {
+            "cloze": "His wool ____ consists of a matching jacket and trousers, both cut from the same fabric.",
+            "translation": "他的羊毛套装由配套的夹克和长裤组成，两件都用同一种面料裁制。",
+            "level": 1
+          },
+          {
+            "cloze": "The tailor made my ____ in two pieces: a fitted jacket and matching trousers.",
+            "translation": "裁缝为我做的套装分为两件：一件合身的夹克和一条配套长裤。",
+            "level": 2
+          },
+          {
+            "cloze": "For the interview, wear a business ____ with matching jacket and trousers, rather than casual jeans.",
+            "translation": "面试时穿夹克和长裤相配的商务套装，不要穿休闲牛仔裤。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "crown",
+          "document",
+          "flash"
+        ],
+        "collocations": [
+          "a business suit",
+          "a wool suit",
+          "a two-piece suit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "swallow",
+    "word": "swallow",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈswɑːloʊ/",
+      "uk": "/ˈswɒləʊ/"
+    },
+    "forms": [
+      "swallows"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "swallow",
+        "pos": "n.",
+        "meaning": "燕子",
+        "contexts": [
+          {
+            "cloze": "A ____ caught flying insects with its beak, then returned to its mud nest.",
+            "translation": "一只燕子用喙捕捉飞虫，然后回到泥筑的巢里。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ spread its pointed wings and forked tail before flying south for winter.",
+            "translation": "这只燕子展开尖尖的翅膀和分叉的尾巴，随后飞往南方过冬。",
+            "level": 2
+          },
+          {
+            "cloze": "We watched a ____ feed insects to its chicks in a cup-shaped mud nest.",
+            "translation": "我们看着一只燕子在杯状的泥巢里给雏鸟喂虫子。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "executive",
+          "motor",
+          "chain"
+        ],
+        "collocations": [
+          "a swallow's nest",
+          "a flock of swallows",
+          "swallows flying south"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tear",
+    "word": "tear",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/tɪr/",
+      "uk": "/tɪə/"
+    },
+    "forms": [
+      "tears"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "tear",
+        "pos": "n.",
+        "meaning": "泪滴",
+        "contexts": [
+          {
+            "cloze": "A salty ____ formed in her eye and rolled down her cheek.",
+            "translation": "一滴咸咸的眼泪在她眼中凝聚，顺着脸颊滚落。",
+            "level": 1
+          },
+          {
+            "cloze": "She wiped a ____ from her lower eyelid, leaving a tiny wet streak.",
+            "translation": "她擦去下眼睑上的一滴泪，留下一道细小的湿痕。",
+            "level": 2
+          },
+          {
+            "cloze": "A single ____ escaped his eye as he cried, wetting the corner of his pillow.",
+            "translation": "他哭泣时，一滴泪从眼中滑落，打湿了枕头的一角。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "executive",
+          "chain",
+          "sheet"
+        ],
+        "collocations": [
+          "shed a tear",
+          "wipe away a tear",
+          "a single tear"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tense",
+    "word": "tense",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/tens/",
+      "uk": "/tens/"
+    },
+    "forms": [
+      "tenser",
+      "tensest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "tense",
+        "pos": "adj.",
+        "meaning": "紧张的",
+        "contexts": [
+          {
+            "cloze": "His muscles were ____ with anxiety, held tight instead of resting loosely.",
+            "translation": "他的肌肉因焦虑而紧绷着，没有松弛下来。",
+            "level": 1
+          },
+          {
+            "cloze": "She felt ____ with nervous anticipation, unable to relax while waiting for her exam results.",
+            "translation": "等待考试结果时，她满怀忐忑，感到紧张，无法放松。",
+            "level": 2
+          },
+          {
+            "cloze": "The atmosphere became ____ with unspoken hostility; nobody felt relaxed enough to speak freely.",
+            "translation": "暗藏的敌意使气氛变得紧张，谁也无法放松地畅所欲言。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "average",
+          "manual",
+          "permanent"
+        ],
+        "collocations": [
+          "feel tense",
+          "a tense atmosphere",
+          "tense muscles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "utter",
+    "word": "utter",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈʌtər/",
+      "uk": "/ˈʌtə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "utter",
+        "pos": "adj.",
+        "meaning": "全然的",
+        "contexts": [
+          {
+            "cloze": "The rescue was an ____ failure: nobody was saved, and not one objective was achieved.",
+            "translation": "这次救援彻底失败了：没有人获救，也没有实现任何一个目标。",
+            "level": 1
+          },
+          {
+            "cloze": "Finding no survivors and no usable supplies, we called the expedition an ____ disaster.",
+            "translation": "没有发现幸存者，也没有找到可用的补给，我们称这次远征是一场彻头彻尾的灾难。",
+            "level": 2
+          },
+          {
+            "cloze": "His story was an ____ fabrication: not one person, place, or event was real.",
+            "translation": "他的故事完全是捏造的：没有一个人物、地点或事件是真实的。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "broad",
+          "manual",
+          "fellow"
+        ],
+        "collocations": [
+          "utter nonsense",
+          "utter silence",
+          "an utter failure"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "well",
+    "word": "well",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/wel/",
+      "uk": "/wel/"
+    },
+    "forms": [
+      "wells"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "well",
+        "pos": "n.",
+        "meaning": "井",
+        "contexts": [
+          {
+            "cloze": "They dug a deep ____ until groundwater appeared, then lowered a bucket to collect it.",
+            "translation": "他们挖了一口深井，直到地下水涌出，然后放下水桶取水。",
+            "level": 1
+          },
+          {
+            "cloze": "The village draws drinking water from a ____, a shaft reaching the underground water supply.",
+            "translation": "村里从一口井中取饮用水，这口竖井直达地下水源。",
+            "level": 2
+          },
+          {
+            "cloze": "A rope lowered the bucket into the stone-lined ____ to fetch water from deep underground.",
+            "translation": "绳子将水桶放入石砌内壁的井中，从地下深处取水。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "motor",
+          "chain",
+          "sheet"
+        ],
+        "collocations": [
+          "dig a well",
+          "well water",
+          "a deep well"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wind",
+    "word": "wind",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/wɪnd/",
+      "us": "/wɪnd/"
+    },
+    "forms": [
+      "winds"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "wind",
+        "pos": "n.",
+        "meaning": "风",
+        "contexts": [
+          {
+            "cloze": "The ____ blew from the north, bending every tree southward.",
+            "translation": "风从北方吹来，把每一棵树都吹得向南弯曲。",
+            "level": 1
+          },
+          {
+            "cloze": "We measured the ____ at twenty knots using an anemometer.",
+            "translation": "我们用风速计测得风速为二十节。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ blew sand into our faces during the desert storm.",
+            "translation": "沙漠风暴期间，风把沙子吹到我们脸上。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "connection",
+          "protection",
+          "harm"
+        ],
+        "collocations": [
+          "strong wind",
+          "a gust of wind",
+          "wind direction"
+        ]
+      }
+    ]
+  }
+]

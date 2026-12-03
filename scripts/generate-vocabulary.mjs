@@ -9,6 +9,8 @@ import {normalize,entriesToWords,validateEntries} from '../shared/core.mjs';
 import {normalizeHeadword,stableEntryId} from './import-dictionary.mjs';
 import {draftItem,draftEntries,createRequest,createReview,checkDraft,readDraftFiles,readTemperature,readTimeout,DEFAULT_URL} from './draft-content.mjs';
 import {catalog,readEntries,readBasicWords} from './validate-content.mjs';
+import {withCostLedger,costCapMicros,validateCostBinding} from './vocabulary-cost.mjs';
+export {withCostLedger,FLASH_COST_PRICING,costCapMicros,validateCostBinding} from './vocabulary-cost.mjs';
 
 const ROOT=fileURLToPath(new URL('../',import.meta.url));
 const itemId=item=>item.id??stableEntryId(item.word);
@@ -68,36 +70,43 @@ export function parseGenerationInput(value){
 }
 
 export class BudgetExceeded extends Error{constructor(message){super(message);this.budget=true;this.fatal=true;}}
-export function createBudgetedFetch({state,maxRequests,maxTokens,maxOutputTokens=2400,fetch=globalThis.fetch,onChange=()=>{},log=()=>{},now=Date.now}){
+export function createBudgetedFetch({state,maxRequests,maxTokens,maxOutputTokens=2400,costGuard=null,fetch=globalThis.fetch,onChange=()=>{},log=()=>{},now=Date.now}){
+ if(state.costBudget||state.costEstimate?.ledger){if(!costGuard)throw new Error('该状态已绑定费用预算，不能退回无费用账本模式');const bound=costGuard.snapshot();validateCostBinding(state,{costLedger:bound.ledger,maxCostCny:bound.capCny});}
  state.usage??={requests:0,promptTokens:0,completionTokens:0,totalTokens:0,unknownTokens:0,reservedTokens:0};
  const usage=state.usage;
  return async(url,options)=>{
-  const body=JSON.parse(options.body),reserve=Buffer.byteLength(JSON.stringify(body.messages||[]),'utf8')+Number(body.max_tokens||maxOutputTokens)+1024;
+  const body=JSON.parse(options.body),inputUpperBound=Buffer.byteLength(JSON.stringify(body.messages||[]),'utf8')+1024,outputUpperBound=Number(body.max_tokens||maxOutputTokens),reserve=inputUpperBound+outputUpperBound;
   if(usage.requests>=maxRequests)throw new BudgetExceeded('请求预算已用完');
   if(usage.totalTokens+usage.unknownTokens+usage.reservedTokens+reserve>maxTokens)throw new BudgetExceeded('Token预算不足以预留本次请求');
-  usage.requests++;usage.reservedTokens+=reserve;const ordinal=usage.requests,started=now();onChange();let accounted=false;
+  const costReservation=costGuard?.reserve({model:body.model,inputUpperBound,outputUpperBound});
+  usage.requests++;usage.reservedTokens+=reserve;const ordinal=usage.requests,started=now();let accounted=false,dispatched=false,reportedUsage,reportedModel;
   try{
-   const response=await fetch(url,options);let data;try{data=await response.clone().json();}catch{}
+   if(costGuard)state.costEstimate=costGuard.snapshot();onChange();dispatched=true;
+   const response=await fetch(url,options);let data;try{data=await response.clone().json();}catch{}reportedUsage=data?.usage;reportedModel=data?.model;
    const actual=data?.usage,prompt=Number(actual?.prompt_tokens),completion=Number(actual?.completion_tokens),total=Number(actual?.total_tokens??(Number.isFinite(prompt)&&Number.isFinite(completion)?prompt+completion:NaN));
    if(Number.isSafeInteger(total)&&total>=0){usage.promptTokens+=Number.isSafeInteger(prompt)&&prompt>=0?prompt:0;usage.completionTokens+=Number.isSafeInteger(completion)&&completion>=0?completion:0;usage.totalTokens+=total;accounted=true;}
    log({event:'model_request',request:ordinal,phase:String(body.messages?.[0]?.content||'').startsWith('BLIND_CONTEXT_REVIEW')?'blind-context':/审校员/.test(body.messages?.[0]?.content||'')?'review':'draft',model:body.model,reportedModel:typeof data?.model==='string'?data.model:undefined,status:response.status,durationMs:Math.max(0,now()-started),usage:accounted?{promptTokens:Number.isFinite(prompt)?prompt:undefined,completionTokens:Number.isFinite(completion)?completion:undefined,totalTokens:total}:null});
    return response;
-  }finally{usage.reservedTokens-=reserve;if(!accounted)usage.unknownTokens+=reserve;onChange();}
+  }finally{
+   usage.reservedTokens-=reserve;if(!accounted)usage.unknownTokens+=reserve;
+   try{if(costGuard){if(dispatched)costGuard.settle(costReservation,reportedUsage,reportedModel);else costGuard.cancel(costReservation);}}
+   finally{if(costGuard){state.costEstimate=costGuard.snapshot();log({event:'cost_estimate',request:ordinal,...state.costEstimate});}onChange();}
+  }
  };
 }
 
 export async function runGeneration(input,options={}){
  if(!options.outDir)throw new Error('必须提供outDir');
+ const costEnabled=options.maxCostCny!==undefined||options.costLedger!==undefined;
+ if(costEnabled&&(options.maxCostCny===undefined||!options.costLedger))throw new Error('CNY预算需同时显式提供--max-cost-cny和--cost-ledger');
+ const boundState=options.stateFile&&fs.existsSync(options.stateFile)?JSON.parse(fs.readFileSync(options.stateFile,'utf8')):null;
+ validateCostBinding(boundState,options);
  fs.mkdirSync(options.outDir,{recursive:true});const lock=path.join(options.outDir,'.generation.lock');
- if(fs.existsSync(lock)){
-  let owner;try{owner=JSON.parse(fs.readFileSync(lock,'utf8'));}catch{throw new Error('生成目录锁无法读取，请检查'+lock);}
-  let alive=true;try{process.kill(owner.pid,0);}catch(error){if(error.code==='ESRCH')alive=false;}
-  if(alive)throw new Error('生成目录已有运行中的队列');fs.unlinkSync(lock);
- }
- let handle;try{handle=fs.openSync(lock,'wx');fs.writeFileSync(handle,JSON.stringify({pid:process.pid,at:Date.now()}));return await executeGeneration(input,options);}
+ let handle;try{handle=fs.openSync(lock,'wx');fs.writeFileSync(handle,JSON.stringify({pid:process.pid,at:Date.now()}));return costEnabled?await withCostLedger({...options,boundState},costGuard=>executeGeneration(input,{...options,costGuard})):await executeGeneration(input,options);}
+ catch(error){if(error.code==='EEXIST')throw new Error('生成目录已有运行中或待人工核对的锁，拒绝并发使用');throw error;}
  finally{if(handle!==undefined){fs.closeSync(handle);fs.unlinkSync(lock);}}
 }
-async function executeGeneration(input,{stateFile,outDir,words={},books=[],basicWords=null,reserved=[],limit=100,concurrency=6,batchSize=100,resume=false,retryFailed=false,maxRequests=1000,maxTokens=2000000,model='deepseek-flash',reviewModel=model,maxOutputTokens=2400,maxReviewTokens=4000,reasoningEffort='none',requestConfig={},fetch=globalThis.fetch,produce,log=()=>{},now=Date.now}={}){
+async function executeGeneration(input,{stateFile,outDir,words={},books=[],basicWords=null,reserved=[],limit=100,concurrency=6,batchSize=100,resume=false,retryFailed=false,maxRequests=1000,maxTokens=2000000,costGuard=null,model='deepseek-flash',reviewModel=model,maxOutputTokens=2400,maxReviewTokens=4000,reasoningEffort='none',requestConfig={},fetch=globalThis.fetch,produce,log=()=>{},now=Date.now}={}){
  concurrency=positive(concurrency,'concurrency',24);limit=positive(limit,'limit');batchSize=positive(batchSize,'batchSize',1000);maxRequests=positive(maxRequests,'maxRequests');maxTokens=positive(maxTokens,'maxTokens');
  if(!stateFile||!outDir)throw new Error('必须提供stateFile和outDir');
  const queue=parseGenerationInput(input),fingerprint=hash(queue.items),exists=fs.existsSync(stateFile),safeLog=entry=>log(JSON.parse(JSON.stringify(entry).replaceAll(requestConfig.key||'\u0000','[redacted]')));
@@ -118,7 +127,8 @@ async function executeGeneration(input,{stateFile,outDir,words={},books=[],basic
  for(const record of Object.values(state.records))if(record.status==='running'||retryFailed&&record.status==='failed')record.status='pending';
  atomicJSON(path.join(path.dirname(stateFile),'queue.json'),queue);
  atomicJSON(path.join(path.dirname(stateFile),'manifest.json'),{schema:1,fingerprint,sources:queue.sources||[],reference:queue.reference||null,needsSenseReview:queue.needsSenseReview||[],items:queue.items.map(({reference,...item})=>({...item,referenceSource:reference?.source||null}))});
- const transport=createBudgetedFetch({state,maxRequests,maxTokens,maxOutputTokens,fetch,onChange:save,log:safeLog,now});
+ if(costGuard){state.costEstimate=costGuard.snapshot();state.costBudget={ledger:state.costEstimate.ledger,approvedCapCny:state.costEstimate.capCny};}
+ const transport=createBudgetedFetch({state,maxRequests,maxTokens,maxOutputTokens,costGuard,fetch,onChange:save,log:safeLog,now});
  const draftRequest=createRequest({...requestConfig,model,maxTokens:maxOutputTokens,reasoningEffort,fetch:transport}),reviewRequest=createRequest({...requestConfig,model:reviewModel,maxTokens:maxReviewTokens,reasoningEffort,fetch:transport});
  const auditLine=value=>JSON.stringify(value).replaceAll(requestConfig.key||'\u0000','[redacted]')+'\n';
  const review=createReview(reviewRequest,{requireEvidence:true,words:known,onEvidence:evidence=>{fs.appendFileSync(path.join(path.dirname(stateFile),'model-qa.jsonl'),auditLine({at:now(),model:reviewModel,...evidence}));}});let stopped=null,started=0,cursor=0;
@@ -145,23 +155,25 @@ async function executeGeneration(input,{stateFile,outDir,words={},books=[],basic
     if(error.budget||error.fatal){stopped=message;}save();safeLog({event:'entry_result',id:item.id,result:state.records[item.id].status,error:message});}
   }
  };
- save();await Promise.all(Array.from({length:concurrency},worker));
+ save();const jobs=await Promise.allSettled(Array.from({length:concurrency},worker));const rejected=jobs.find(job=>job.status==='rejected');if(rejected)throw rejected.reason;
  const failures=queue.items.filter(item=>state.records[item.id]?.status==='failed').map(item=>({...item,errors:state.records[item.id].errors}));
  atomicJSON(path.join(path.dirname(stateFile),'failures.json'),{schema:1,items:failures});
  const counts={accepted:0,failed:0,skipped:0,pending:0};for(const item of queue.items){const status=state.records[item.id]?.status;counts[Object.hasOwn(counts,status)?status:'pending']++;}
- state.lastRun={at:now(),started,stopped,counts};save();safeLog({event:'generation_complete',...state.lastRun,usage:state.usage,model,reviewModel,humanReviewed:false});return state;
+ if(costGuard)state.costEstimate=costGuard.snapshot();state.lastRun={at:now(),started,stopped,counts};save();safeLog({event:'generation_complete',...state.lastRun,usage:state.usage,...costGuard&&{costEstimate:state.costEstimate},model,reviewModel,humanReviewed:false});return state;
 }
 
 export function parseGenerationArgs(argv){
  const result={limit:100,concurrency:6,batchSize:100,maxRequests:1000,maxTokens:2000000,resume:false,retryFailed:false,queueOnly:false,scopes:path.join(ROOT,'content/scopes'),reference:path.join(ROOT,'content/reference/ecdict.json'),drafts:path.join(ROOT,'content/drafts'),state:path.join(ROOT,'.local/vocabulary-generation/state.json')};
- const values={'--input':'input','--scopes':'scopes','--reference':'reference','--drafts':'drafts','--state':'state','--limit':'limit','--concurrency':'concurrency','--batch-size':'batchSize','--max-requests':'maxRequests','--max-tokens':'maxTokens'};
+ const values={'--input':'input','--scopes':'scopes','--reference':'reference','--drafts':'drafts','--state':'state','--limit':'limit','--concurrency':'concurrency','--batch-size':'batchSize','--max-requests':'maxRequests','--max-tokens':'maxTokens','--max-cost-cny':'maxCostCny','--cost-ledger':'costLedger'};
  for(let i=0;i<argv.length;i++){const arg=argv[i];if(arg==='--resume')result.resume=true;else if(arg==='--retry-failed')result.retryFailed=true;else if(arg==='--queue-only')result.queueOnly=true;else if(values[arg]){const value=argv[++i];if(!value||value.startsWith('--'))throw new Error('参数缺少值：'+arg);result[values[arg]]=value;}else throw new Error('未知参数：'+arg);}
  for(const field of ['limit','concurrency','batchSize','maxRequests','maxTokens'])result[field]=positive(result[field],field,field==='concurrency'?24:field==='batchSize'?1000:Number.MAX_SAFE_INTEGER);
- for(const field of ['input','scopes','reference','drafts','state'])if(result[field])result[field]=path.resolve(result[field]);
+ if(result.maxCostCny!==undefined||result.costLedger!==undefined){if(result.maxCostCny===undefined||!result.costLedger)throw new Error('CNY预算需同时显式提供--max-cost-cny和--cost-ledger');costCapMicros(result.maxCostCny);}
+ for(const field of ['input','scopes','reference','drafts','state','costLedger'])if(result[field])result[field]=path.resolve(result[field]);
  return result;
 }
 
 export async function main(argv=process.argv.slice(2),env=process.env,{fetch=globalThis.fetch,print=value=>console.log(JSON.stringify(value))}={}){
+ if(env.WORDTRAIL_AI_PROVIDER==='openai'&&!argv.includes('--queue-only'))throw new Error('OpenAI配置请使用generate-vocabulary-openai.mjs；旧逐词多轮任务已禁用');
  const args=parseGenerationArgs(argv),entries=readEntries(),drafts=readDraftFiles(args.drafts).flat();
  let queue;
  if(args.resume&&fs.existsSync(args.state)&&!args.input)queue=JSON.parse(fs.readFileSync(path.join(path.dirname(args.state),'queue.json'),'utf8'));

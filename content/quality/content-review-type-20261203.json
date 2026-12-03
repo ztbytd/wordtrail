@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "kind": "content-review-edit",
+  "label": "内容审核",
+  "decision": "通过",
+  "humanReviewed": false,
+  "entryId": "type",
+  "originalEntryHash": "018e79d97b0b834550e42da5ffd78696478921f6f2ec87640256f4f88c024947",
+  "newEntryHash": "b1264ddf8ef40fee3327bf809b8fd67eb4a17982c8d50dcafbfb977f13fc86d6",
+  "proposal": {
+    "file": "content/proposals/content-review-type-20261203.json",
+    "sha256": "5f531ab30e294b85aa06a52c03d8165591881e84eeb1ea592106cc4f103a5a6c"
+  },
+  "reason": "替换与kind重复的第一句；其余上下文与词条身份、音标、词形保持。",
+  "contextChecks": [
+    {
+      "id": "type",
+      "word": "type",
+      "plausible": true,
+      "reason": "a type of natural fiber表示天然纤维的种类。",
+      "filled": "Cotton is a type of natural fiber used to make cloth."
+    },
+    {
+      "id": "format",
+      "word": "format",
+      "plausible": false,
+      "reason": "format指安排或呈现格式，a format of natural fiber不是此句中普通自然的类别表达。",
+      "filled": "Cotton is a format of natural fiber used to make cloth."
+    },
+    {
+      "id": "edition",
+      "word": "edition",
+      "plausible": false,
+      "reason": "edition指版本或版次，天然纤维不是出版或版本对象。",
+      "filled": "Cotton is a edition of natural fiber used to make cloth."
+    },
+    {
+      "id": "image",
+      "word": "image",
+      "plausible": false,
+      "reason": "a image语法错误，且句中棉花指材料而非图像。",
+      "filled": "Cotton is a image of natural fiber used to make cloth."
+    }
+  ],
+  "reviewedAt": "2026-12-03T13:03:14.875Z"
+}

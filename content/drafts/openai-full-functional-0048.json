@@ -1,0 +1,227 @@
+[
+  {
+    "id": "with",
+    "word": "with",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/wɪð, wɪθ/",
+      "uk": "/wɪð, wɪθ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "with",
+        "pos": "prep.",
+        "meaning": "和...在一起",
+        "contexts": [
+          {
+            "cloze": "I walked ____ my sister, side by side, and neither of us followed the other.",
+            "translation": "我和自己的姐妹并肩走着，我们谁也没有跟在对方后面。",
+            "level": 1
+          },
+          {
+            "cloze": "She entered ____ her sister, hand in hand and at exactly the same moment.",
+            "translation": "她和自己的姐妹手牵着手，在完全相同的时刻一起走了进去。",
+            "level": 2
+          },
+          {
+            "cloze": "He lives ____ his mother; both share one apartment and eat breakfast together there daily.",
+            "translation": "他和母亲住在一起；两人同住一套公寓，每天都在那里一起吃早饭。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "after",
+          "amongst",
+          "without"
+        ],
+        "collocations": [
+          "walk with someone",
+          "enter with someone",
+          "live with someone"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "without",
+    "word": "without",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/wɪˈðaʊt/",
+      "uk": "/wɪˈðaʊt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "without",
+        "pos": "prep.",
+        "meaning": "没有",
+        "contexts": [
+          {
+            "cloze": "These headphones work ____ wires; Bluetooth carries the sound, and no cable connects them.",
+            "translation": "这些耳机没有电线也能工作；声音通过蓝牙传输，而且没有线缆连接它们。",
+            "level": 1
+          },
+          {
+            "cloze": "The cake is made entirely ____ eggs; it is vegan, with mashed banana replacing every egg.",
+            "translation": "这个蛋糕制作时完全不放鸡蛋；它是纯素的，用香蕉泥替代了所有鸡蛋。",
+            "level": 2
+          },
+          {
+            "cloze": "The watch runs ____ batteries; winding its spring supplies power, and it contains no electrical parts.",
+            "translation": "这块手表没有电池也能走；给发条上弦为它提供动力，而且它不含任何电气部件。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "on",
+          "for",
+          "besides"
+        ],
+        "collocations": [
+          "without wires",
+          "without eggs",
+          "without batteries"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "would",
+    "word": "would",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/wʊd/",
+      "uk": "/wʊd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "would",
+        "pos": "aux.",
+        "meaning": "会（表示假设）",
+        "contexts": [
+          {
+            "cloze": "Had we divided ten by two, the answer ____ have been five, not twenty.",
+            "translation": "假如当时我们用十除以二，答案就会是五，而不是二十。",
+            "level": 1
+          },
+          {
+            "cloze": "Had yesterday been Monday, today ____ be Tuesday, but it is actually Friday.",
+            "translation": "假如昨天是星期一，今天就会是星期二，但今天实际上是星期五。",
+            "level": 2
+          },
+          {
+            "cloze": "Had the triangle been equilateral, each interior angle ____ have measured sixty degrees, not ninety.",
+            "translation": "假如那个三角形是等边三角形，每个内角就会是六十度，而不是九十度。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "may",
+          "can",
+          "shall"
+        ],
+        "collocations": [
+          "would be",
+          "would have been",
+          "would happen if"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yes",
+    "word": "yes",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/jes/",
+      "uk": "/jes/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "yes",
+        "pos": "interj.",
+        "meaning": "是的（答语）",
+        "contexts": [
+          {
+            "cloze": "When asked whether two plus two equals four, say \"____\" to affirm the correct equation.",
+            "translation": "当被问到二加二是否等于四时，回答“是的”，肯定这个正确的等式。",
+            "level": 1
+          },
+          {
+            "cloze": "She answered \"____\" in agreement when asked whether a triangle has exactly three sides.",
+            "translation": "当被问到三角形是否恰好有三条边时，她回答“是的”，表示认同。",
+            "level": 2
+          },
+          {
+            "cloze": "He replied \"____\" affirmatively, confirming that he accepted the invitation rather than refusing it.",
+            "translation": "他肯定地回答“是的”，确认自己接受了邀请，而不是拒绝。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "no",
+          "hello",
+          "goodbye"
+        ],
+        "collocations": [
+          "say yes",
+          "yes, please",
+          "yes or no"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yet",
+    "word": "yet",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/jet/",
+      "uk": "/jet/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "yet",
+        "pos": "adv.",
+        "meaning": "还",
+        "contexts": [
+          {
+            "cloze": "No passengers have boarded as ____; boarding will begin in ten minutes.",
+            "translation": "还没有乘客登机；十分钟后才开始登机。",
+            "level": 1
+          },
+          {
+            "cloze": "The results are unknown as ____; testing is still underway.",
+            "translation": "结果还不清楚；检测仍在进行中。",
+            "level": 2
+          },
+          {
+            "cloze": "We have received no applications as ____; the application period opens tomorrow.",
+            "translation": "我们还没有收到任何申请；申请期明天才开始。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "already",
+          "afterwards",
+          "first"
+        ],
+        "collocations": [
+          "not yet",
+          "as yet",
+          "not ready yet"
+        ]
+      }
+    ]
+  }
+]

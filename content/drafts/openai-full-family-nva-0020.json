@@ -1,0 +1,934 @@
+[
+  {
+    "id": "dominant",
+    "word": "dominant",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdɒmɪnənt/",
+      "us": "/ˈdɑːmənənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dominant",
+        "pos": "adj.",
+        "meaning": "占优势的",
+        "contexts": [
+          {
+            "cloze": "This firm is ____ over its only rival, setting the price that the rival must follow.",
+            "translation": "这家公司相对于唯一的竞争对手占据优势，所定价格迫使对方跟随。",
+            "level": 1
+          },
+          {
+            "cloze": "The lion is ____ over the other male, always taking first access to food.",
+            "translation": "这头狮子相对于另一头雄狮占据优势，总能优先获取食物。",
+            "level": 2
+          },
+          {
+            "cloze": "Here, ____ means more powerful than any rival, not simply capable of surviving hardship.",
+            "translation": "这里，占优势的意思是比任何竞争对手都强大，而不只是能够熬过困境。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "responsible",
+          "effective",
+          "tough"
+        ],
+        "collocations": [
+          "a dominant position",
+          "a dominant firm",
+          "the dominant species"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "donation",
+    "word": "donation",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/dəʊˈneɪʃən/",
+      "us": "/doʊˈneɪʃən/"
+    },
+    "forms": [
+      "donations"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "donation",
+        "pos": "n.",
+        "meaning": "捐赠物",
+        "contexts": [
+          {
+            "cloze": "This ____ of a single blanket is a gift, not a purchase.",
+            "translation": "这一捐赠物是一条毯子，是赠送的，而非购买的。",
+            "level": 1
+          },
+          {
+            "cloze": "The museum accepts this ____ of one painting, offered freely without payment.",
+            "translation": "博物馆接受了这一捐赠物，即一幅无偿赠送的画。",
+            "level": 2
+          },
+          {
+            "cloze": "Please label this ____ as a gift: one used coat, freely given.",
+            "translation": "请将这一捐赠物标注为赠品：一件无偿赠送的旧外套。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "mass",
+          "fortune",
+          "tradition"
+        ],
+        "collocations": [
+          "a clothing donation",
+          "a food donation",
+          "accept a donation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "donor",
+    "word": "donor",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdəʊnə/",
+      "us": "/ˈdoʊnər/"
+    },
+    "forms": [
+      "donors"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "donor",
+        "pos": "n.",
+        "meaning": "捐赠人",
+        "contexts": [
+          {
+            "cloze": "The ____ gives blood freely; this person receives no payment for it.",
+            "translation": "这位捐赠人无偿献血，不因此获得任何报酬。",
+            "level": 1
+          },
+          {
+            "cloze": "Each ____ is an individual who gives money freely, not a company selling a service.",
+            "translation": "每位捐赠人都是无偿捐款的个人，而不是出售服务的公司。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ voluntarily gives one kidney; this living person is neither a buyer nor a seller.",
+            "translation": "这位捐赠人自愿捐出一个肾脏；这位在世的个人既不是买方，也不是卖方。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "corporation",
+          "media",
+          "fortune"
+        ],
+        "collocations": [
+          "a blood donor",
+          "an organ donor",
+          "an anonymous donor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dosage",
+    "word": "dosage",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdəʊsɪdʒ/",
+      "us": "/ˈdoʊsɪdʒ/"
+    },
+    "forms": [
+      "dosages"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dosage",
+        "pos": "n.",
+        "meaning": "剂量",
+        "contexts": [
+          {
+            "cloze": "The prescribed ____ is one tablet twice daily, not the tablet's weight.",
+            "translation": "规定的剂量是每日两次，每次一片，而不是药片的重量。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ is five millilitres twice daily; it describes medicine intake, not physical weight.",
+            "translation": "剂量是每日两次，每次五毫升；它说明用药量，而不是物体重量。",
+            "level": 2
+          },
+          {
+            "cloze": "The label gives the ____ as one drop hourly, specifying both medicine quantity and frequency.",
+            "translation": "标签注明剂量为每小时一滴，同时说明了用药量和用药频率。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "mass",
+          "theory",
+          "tradition"
+        ],
+        "collocations": [
+          "the recommended dosage",
+          "the prescribed dosage",
+          "adjust the dosage"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "doubtful",
+    "word": "doubtful",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdaʊtfəl/",
+      "us": "/ˈdaʊtfəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "doubtful",
+        "pos": "adj.",
+        "meaning": "可疑的",
+        "contexts": [
+          {
+            "cloze": "This document is of ____ authenticity: its signature belongs to someone born a century later.",
+            "translation": "这份文件的真实性可疑：其签名属于一个晚出生一百年的人。",
+            "level": 1
+          },
+          {
+            "cloze": "The authenticity of this painting is ____ because its pigment was invented after the artist's death.",
+            "translation": "这幅画的真实性可疑，因为它使用的颜料是在画家去世后才被发明的。",
+            "level": 2
+          },
+          {
+            "cloze": "The accuracy of this report is ____: its total contradicts every figure listed beneath it.",
+            "translation": "这份报告的准确性可疑：其总数与下方列出的每个数字都相矛盾。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "actual",
+          "effective",
+          "tough"
+        ],
+        "collocations": [
+          "doubtful authenticity",
+          "doubtful accuracy",
+          "a doubtful claim"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drainage",
+    "word": "drainage",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdreɪnɪdʒ/",
+      "us": "/ˈdreɪnɪdʒ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "drainage",
+        "pos": "n.",
+        "meaning": "排水",
+        "contexts": [
+          {
+            "cloze": "Natural ____ occurs when surplus water seeps downhill out of the soil.",
+            "translation": "当多余的水从土壤中向坡下渗出时，就发生了自然排水。",
+            "level": 1
+          },
+          {
+            "cloze": "This soil allows rapid ____: excess water escapes instead of collecting around the root.",
+            "translation": "这种土壤排水迅速：多余的水会流走，而不是积聚在根部周围。",
+            "level": 2
+          },
+          {
+            "cloze": "Here, ____ means removing unwanted water through a pipe, not bringing water in.",
+            "translation": "这里，排水是指通过管道排走多余的水，而不是把水引进来。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "software",
+          "cash",
+          "entry"
+        ],
+        "collocations": [
+          "soil drainage",
+          "good drainage",
+          "improve drainage"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drawing",
+    "word": "drawing",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdrɔːɪŋ/",
+      "us": "/ˈdrɔːɪŋ/"
+    },
+    "forms": [
+      "drawings"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "drawing",
+        "pos": "n.",
+        "meaning": "图画",
+        "contexts": [
+          {
+            "cloze": "This ____ consists of pencil lines on paper, not code on a screen.",
+            "translation": "这幅图画由纸上的铅笔线条构成，而不是屏幕上的代码。",
+            "level": 1
+          },
+          {
+            "cloze": "Please frame this pencil ____ of a tree and hang it on the wall.",
+            "translation": "请把这幅用铅笔画的树装框，挂到墙上。",
+            "level": 2
+          },
+          {
+            "cloze": "The artist erases a crooked line from the unfinished ____ of a horse.",
+            "translation": "画家从那幅尚未完成的马的图画中擦去了一条歪斜的线。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "vision",
+          "software",
+          "cash"
+        ],
+        "collocations": [
+          "a pencil drawing",
+          "a detailed drawing",
+          "frame a drawing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dreamy",
+    "word": "dreamy",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdriːmi/",
+      "us": "/ˈdriːmi/"
+    },
+    "forms": [
+      "dreamier",
+      "dreamiest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dreamy",
+        "pos": "adj.",
+        "meaning": "空幻的",
+        "contexts": [
+          {
+            "cloze": "The landscape feels ____ rather than real, with floating castles dissolving into mist.",
+            "translation": "这片景色显得空幻而不真实，漂浮的城堡渐渐消融在薄雾中。",
+            "level": 1
+          },
+          {
+            "cloze": "Soft focus makes the scene strangely ____, as though reality has melted away.",
+            "translation": "柔焦使这个场景显得格外空幻，仿佛现实已经消融。",
+            "level": 2
+          },
+          {
+            "cloze": "The tale becomes increasingly ____ as solid objects fade into impossible shapes.",
+            "translation": "随着实物逐渐化为不可能存在的形状，这个故事变得越来越空幻。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "minor",
+          "potential",
+          "former"
+        ],
+        "collocations": [
+          "a dreamy atmosphere",
+          "a dreamy landscape",
+          "a dreamy quality"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "driver",
+    "word": "driver",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdraɪvə/",
+      "us": "/ˈdraɪvɚ/"
+    },
+    "forms": [
+      "drivers"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "driver",
+        "pos": "n.",
+        "meaning": "驾驶员",
+        "contexts": [
+          {
+            "cloze": "The ____ grips the steering wheel and checks the rearview mirror before turning.",
+            "translation": "驾驶员握住方向盘，转弯前查看后视镜。",
+            "level": 1
+          },
+          {
+            "cloze": "Our taxi ____ asks for the destination, then starts the engine.",
+            "translation": "我们的出租车驾驶员询问目的地，然后启动发动机。",
+            "level": 2
+          },
+          {
+            "cloze": "The bus ____ presses the brake and opens the door for a passenger.",
+            "translation": "公共汽车驾驶员踩下刹车，为一位乘客打开车门。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "loan",
+          "item",
+          "entry"
+        ],
+        "collocations": [
+          "a bus driver",
+          "a taxi driver",
+          "an experienced driver"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drunken",
+    "word": "drunken",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdrʌŋkən/",
+      "us": "/ˈdrʌŋkən/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "drunken",
+        "pos": "adj.",
+        "meaning": "酒醉的",
+        "contexts": [
+          {
+            "cloze": "The heavily ____ guest slurs every word after drinking a bottle of wine.",
+            "translation": "喝下一瓶葡萄酒后，那位酩酊大醉的客人每个字都说得含糊不清。",
+            "level": 1
+          },
+          {
+            "cloze": "After six whiskies, the passenger is too ____ to walk straight without support.",
+            "translation": "喝了六杯威士忌后，那位乘客醉得不扶着东西就无法走直线。",
+            "level": 2
+          },
+          {
+            "cloze": "In a deeply ____ stupor after excessive vodka, the guest cannot answer a simple question.",
+            "translation": "那位客人喝了过量的伏特加，陷入酩酊大醉的昏沉状态，连简单的问题也无法回答。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "raw",
+          "extreme",
+          "potential"
+        ],
+        "collocations": [
+          "a drunken passenger",
+          "a drunken guest",
+          "a drunken stupor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drunkard",
+    "word": "drunkard",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdrʌŋkəd/",
+      "us": "/ˈdrʌŋkɚd/"
+    },
+    "forms": [
+      "drunkards"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "drunkard",
+        "pos": "n.",
+        "meaning": "酒鬼",
+        "contexts": [
+          {
+            "cloze": "A ____ is someone habitually drunk from excessive alcohol consumption, not merely an occasional drinker.",
+            "translation": "酒鬼是指因过量饮酒而经常醉酒的人，而不只是偶尔喝酒的人。",
+            "level": 1
+          },
+          {
+            "cloze": "Call someone a ____ only for habitual drunkenness, not simply for buying a drink.",
+            "translation": "只有当一个人经常醉酒时才称其为酒鬼，而不是仅仅因为这个人买了一杯酒。",
+            "level": 2
+          },
+          {
+            "cloze": "The label ____ describes a person given to excessive drinking, rather than an occasional customer.",
+            "translation": "酒鬼这个称呼描述的是嗜好过量饮酒的人，而不是偶尔光顾的顾客。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "consumer",
+          "source",
+          "link"
+        ],
+        "collocations": [
+          "a habitual drunkard",
+          "a notorious drunkard",
+          "an old drunkard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dryer",
+    "word": "dryer",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdraɪə/",
+      "us": "/ˈdraɪɚ/"
+    },
+    "forms": [
+      "dryers"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dryer",
+        "pos": "n.",
+        "meaning": "干衣机",
+        "contexts": [
+          {
+            "cloze": "Load wet towels into the tumble ____ and select a heated drying cycle.",
+            "translation": "把湿毛巾放进滚筒干衣机，选择加热烘干程序。",
+            "level": 1
+          },
+          {
+            "cloze": "Clean the tumble ____ filter regularly to remove lint left by drying clothes.",
+            "translation": "定期清理滚筒干衣机的过滤网，去除烘干衣物时留下的绒毛。",
+            "level": 2
+          },
+          {
+            "cloze": "At the laundromat, the tumble ____ dries our washed bedding with hot air.",
+            "translation": "在自助洗衣店，滚筒干衣机用热风烘干我们洗过的床上用品。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "item",
+          "investment",
+          "stock"
+        ],
+        "collocations": [
+          "a tumble dryer",
+          "a dryer drum",
+          "a dryer setting"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "durability",
+    "word": "durability",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌdjʊərəˈbɪləti/",
+      "us": "/ˌdʊrəˈbɪləti/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "durability",
+        "pos": "n.",
+        "meaning": "耐久性",
+        "contexts": [
+          {
+            "cloze": "The coating's ____ is its ability to withstand years of friction without wearing away.",
+            "translation": "涂层的耐久性是指它承受多年摩擦而不磨损殆尽的能力。",
+            "level": 1
+          },
+          {
+            "cloze": "By ____, we mean resistance to repeated wear over time, not size or appearance.",
+            "translation": "我们所说的耐久性，是指长期抵抗反复磨损的能力，而不是尺寸或外观。",
+            "level": 2
+          },
+          {
+            "cloze": "For this fabric, ____ means surviving repeated washing without tearing or losing strength.",
+            "translation": "对这种面料来说，耐久性意味着经过反复洗涤仍不撕裂或降低强度。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "length",
+          "stock",
+          "investment"
+        ],
+        "collocations": [
+          "long-term durability",
+          "excellent durability",
+          "test for durability"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dusty",
+    "word": "dusty",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈdʌsti/",
+      "us": "/ˈdʌsti/"
+    },
+    "forms": [
+      "dustier",
+      "dustiest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dusty",
+        "pos": "adj.",
+        "meaning": "灰尘多的",
+        "contexts": [
+          {
+            "cloze": "The clean shelf became ____ as airborne dirt settled into a thick grey layer.",
+            "translation": "随着空气中的尘土沉积成厚厚的灰色尘层，原本干净的架子变得满是灰尘。",
+            "level": 1
+          },
+          {
+            "cloze": "The mirror grew ____ as fine dirt accumulated, gradually hiding its reflection.",
+            "translation": "随着细小尘土不断积聚，镜子变得满是灰尘，映出的影像逐渐模糊。",
+            "level": 2
+          },
+          {
+            "cloze": "My shoes became ____ on the dirt road as passing traffic raised clouds of powdery soil.",
+            "translation": "过往车辆扬起阵阵细土，我的鞋子在土路上沾满了灰尘。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "external",
+          "domestic",
+          "central"
+        ],
+        "collocations": [
+          "a dusty shelf",
+          "a dusty road",
+          "a dusty room"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dynamics",
+    "word": "dynamics",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/daɪˈnæmɪks/",
+      "us": "/daɪˈnæmɪks/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dynamics",
+        "pos": "n.",
+        "meaning": "动力学",
+        "contexts": [
+          {
+            "cloze": "In physics, ____ is the branch that explains motion through forces, unlike geometry.",
+            "translation": "在物理学中，动力学是通过力来解释运动的分支，与几何学不同。",
+            "level": 1
+          },
+          {
+            "cloze": "Unlike statics, ____ studies accelerating bodies and relates their motion to the forces acting on them.",
+            "translation": "与静力学不同，动力学研究有加速度的物体，并将其运动与所受的力联系起来。",
+            "level": 2
+          },
+          {
+            "cloze": "As a branch of mechanics, ____ uses force and mass to explain changes in velocity.",
+            "translation": "作为力学的一个分支，动力学利用力和质量来解释速度的变化。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "behavior",
+          "length",
+          "source"
+        ],
+        "collocations": [
+          "classical dynamics",
+          "rigid-body dynamics",
+          "the laws of dynamics"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "earnings",
+    "word": "earnings",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈɜːnɪŋz/",
+      "us": "/ˈɝːnɪŋz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "earnings",
+        "pos": "n.",
+        "meaning": "所赚的钱",
+        "contexts": [
+          {
+            "cloze": "Her ____ are paid monthly for her work and total two thousand dollars before tax.",
+            "translation": "她工作所赚的钱按月支付，税前总计两千美元。",
+            "level": 1
+          },
+          {
+            "cloze": "The baker's ____ come from selling bread and are recorded as income, not borrowed money.",
+            "translation": "面包师所赚的钱来自卖面包，记作收入，而不是借款。",
+            "level": 2
+          },
+          {
+            "cloze": "My ____ are the wages I receive for work, not the money I borrow.",
+            "translation": "我所赚的钱是工作获得的工资，不是借来的钱。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "performance",
+          "reputation",
+          "flow"
+        ],
+        "collocations": [
+          "monthly earnings",
+          "total earnings",
+          "earnings before tax"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eastern",
+    "word": "eastern",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈiːstən/",
+      "us": "/ˈiːstɚn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "eastern",
+        "pos": "adj.",
+        "meaning": "东方的",
+        "contexts": [
+          {
+            "cloze": "The ____ shore faces sunrise, directly opposite the western shore.",
+            "translation": "东侧的岸边面朝日出的方向，与西侧的岸边正好相对。",
+            "level": 1
+          },
+          {
+            "cloze": "On a north-up map, the ____ edge lies to the right, opposite the western edge.",
+            "translation": "在北方朝上的地图上，东侧边缘位于右边，与西侧边缘相对。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ gate faces the rising sun, while the western gate faces the setting sun.",
+            "translation": "东侧的大门面朝升起的太阳，而西侧的大门面朝落下的太阳。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "civil",
+          "emotional",
+          "alert"
+        ],
+        "collocations": [
+          "eastern coast",
+          "eastern region",
+          "eastern border"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ecological",
+    "word": "ecological",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌiːkəˈlɒdʒɪkəl/",
+      "us": "/ˌiːkəˈlɑːdʒɪkəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ecological",
+        "pos": "adj.",
+        "meaning": "生态学的",
+        "contexts": [
+          {
+            "cloze": "Here, ____ means relating to interactions between an organism and its environment, not personal feelings.",
+            "translation": "这里，生态学的指与生物和其环境之间的相互作用有关，而不是与个人感受有关。",
+            "level": 1
+          },
+          {
+            "cloze": "____ science focuses on relationships between organisms and their environment, rather than personal feelings.",
+            "translation": "生态学的科学研究关注生物与其环境之间的关系，而非个人感受。",
+            "level": 2
+          },
+          {
+            "cloze": "We classify this research as ____ because it examines how habitat conditions shape a food web.",
+            "translation": "我们将这项研究归为生态学研究，因为它考察栖息地条件如何塑造食物网。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "emotional",
+          "exact",
+          "alert"
+        ],
+        "collocations": [
+          "ecological research",
+          "ecological study",
+          "ecological theory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "economist",
+    "word": "economist",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɪˈkɒnəmɪst/",
+      "us": "/ɪˈkɑːnəmɪst/"
+    },
+    "forms": [
+      "economists"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "economist",
+        "pos": "n.",
+        "meaning": "经济学者",
+        "contexts": [
+          {
+            "cloze": "An ____ is a scholar of inflation and trade, not simply anyone employed by a company.",
+            "translation": "经济学者是研究通货膨胀和贸易的学者，而不只是受雇于公司的人。",
+            "level": 1
+          },
+          {
+            "cloze": "An ____ studies how scarce resources are allocated; having a paid job alone does not qualify.",
+            "translation": "经济学者研究稀缺资源如何分配；仅仅拥有一份有报酬的工作并不足以具备这一资格。",
+            "level": 2
+          },
+          {
+            "cloze": "We call this researcher an ____ for expertise in inflation and trade, not for holding a job.",
+            "translation": "我们称这位研究者为经济学者，是因为其在通货膨胀和贸易方面的专业知识，而非因为其有工作。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "employee",
+          "presentation",
+          "performance"
+        ],
+        "collocations": [
+          "leading economist",
+          "academic economist",
+          "chief economist"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "economical",
+    "word": "economical",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌiːkəˈnɒmɪkəl/",
+      "us": "/ˌiːkəˈnɑːmɪkəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "economical",
+        "pos": "adj.",
+        "meaning": "节俭的",
+        "contexts": [
+          {
+            "cloze": "Being ____ with money means avoiding waste and spending no more than necessary.",
+            "translation": "用钱节俭意味着避免浪费，不花超过必要数额的钱。",
+            "level": 1
+          },
+          {
+            "cloze": "Being ____ with food means saving leftovers for another meal instead of wasting them.",
+            "translation": "在食物方面节俭意味着把剩饭留到下一餐，而不是浪费掉。",
+            "level": 2
+          },
+          {
+            "cloze": "We call a shopper ____ for avoiding needless purchases and carefully limiting spending.",
+            "translation": "我们称购物者节俭，是因为其避免不必要的购买并谨慎控制开支。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "emotional",
+          "precious",
+          "brief"
+        ],
+        "collocations": [
+          "economical with money",
+          "economical with food",
+          "economical household"
+        ]
+      }
+    ]
+  }
+]

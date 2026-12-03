@@ -1,0 +1,52 @@
+[
+  {
+    "id": "terminate",
+    "word": "terminate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈtɜː.mɪ.neɪt/",
+      "us": "/ˈtɝː.mə.neɪt/"
+    },
+    "forms": [
+      "terminates",
+      "terminated",
+      "terminating"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "terminate",
+        "pos": "v.",
+        "meaning": "终止；使结束",
+        "contexts": [
+          {
+            "cloze": "Please ____ the contract outright, leaving it void rather than assigning it or signing a replacement.",
+            "translation": "请直接终止这份合同，使其失效，而不是转让合同或另签一份替代合同。",
+            "level": 1
+          },
+          {
+            "cloze": "Press this button to ____ the call immediately, not redirect it or start another one.",
+            "translation": "按这个按钮立即终止通话，而不是转接通话或发起另一次通话。",
+            "level": 2
+          },
+          {
+            "cloze": "You can ____ the running process by killing it, without moving it or launching a replacement.",
+            "translation": "你可以通过强制结束正在运行的进程来终止它，而不必移动它或启动替代进程。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "survive",
+          "replace",
+          "transfer"
+        ],
+        "collocations": [
+          "terminate a contract",
+          "terminate a call",
+          "terminate a process"
+        ]
+      }
+    ]
+  }
+]

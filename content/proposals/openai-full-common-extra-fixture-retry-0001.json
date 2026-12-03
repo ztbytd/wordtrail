@@ -1,0 +1,50 @@
+[
+  {
+    "id": "fixture",
+    "word": "fixture",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈfɪks.tʃə(r)/",
+      "us": "/ˈfɪks.tʃɚ/"
+    },
+    "forms": [
+      "fixtures"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "fixture",
+        "pos": "n.",
+        "meaning": "固定装置",
+        "contexts": [
+          {
+            "cloze": "The electrician replaced the light ____, unscrewing its mounting plate and disconnecting its permanent wiring.",
+            "translation": "电工拧下灯具的安装板并断开其固定接线，更换了这个灯具。",
+            "level": 1
+          },
+          {
+            "cloze": "The bathroom ____ is bolted to the wall and connected directly to the building's water pipes.",
+            "translation": "这件浴室固定装置用螺栓固定在墙上，并直接连接到楼内的水管。",
+            "level": 2
+          },
+          {
+            "cloze": "This electrical ____ is recessed into the wall and supplies power through two sockets.",
+            "translation": "这个电气固定装置嵌在墙内，通过两个插座供电。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "sample",
+          "campus",
+          "payment"
+        ],
+        "collocations": [
+          "light fixture",
+          "bathroom fixture",
+          "electrical fixture"
+        ]
+      }
+    ]
+  }
+]

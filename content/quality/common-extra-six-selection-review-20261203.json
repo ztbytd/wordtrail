@@ -1,0 +1,1004 @@
+{
+  "schema": 1,
+  "kind": "agent-common-extra-six-source-review",
+  "frozen": true,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "createdAt": "2026-12-03T12:03:29.742Z",
+  "reviewer": "agent; primary IPA/forms facts independently supplied by PWA agent",
+  "items": [
+    {
+      "id": "bankruptcy",
+      "word": "bankruptcy",
+      "pos": "n.",
+      "meaning": "破产",
+      "targetHash": "6f221068d2b59e6f1a353c2d1aeb6c3c96ad66602ba48bd33f0ee27b540671db",
+      "target": {
+        "id": "bankruptcy",
+        "word": "bankruptcy",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "parentEntryId": "cet-english-2016:00411",
+            "parentHeadword": "bankrupt",
+            "relatedIndex": 0,
+            "page": 25,
+            "pdfPage": 30,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:00411:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:00411:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:00411:related:00",
+            "sourceHeadword": "bankruptcy",
+            "raw": "bankruptcy",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "bankruptcy"
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:00411",
+            "parentHeadword": "bankrupt",
+            "relatedIndex": 0,
+            "page": 25,
+            "pdfPage": 30,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:00411:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:00411:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:00411:related:00",
+            "sourceHeadword": "bankruptcy",
+            "raw": "bankruptcy",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "bankruptcy"
+          }
+        ],
+        "reference": {
+          "id": "bankruptcy",
+          "word": "bankruptcy",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00411",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "bankrupt"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00411",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "bankrupt"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'bæŋkrәptsi",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 破产者",
+            "[经] 破产, 倒闭"
+          ],
+          "referenceDefinition": "n. a state of complete lack of some abstract property\\nn. inability to discharge all your debts as they come due\\nn. a legal process intended to insure equality among the creditors of a corporation declared to be insolvent",
+          "referencePos": "",
+          "forms": [
+            "bankruptcies"
+          ],
+          "tags": [
+            "cet6",
+            "toefl"
+          ],
+          "frequency": {
+            "bnc": 5401,
+            "frq": 4171
+          }
+        },
+        "referenceProvenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "bankruptcy"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "347762fbae3ce89faa6c7c45436459b39e9a725f6ffbe0ce141aeb2cdae262da"
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "pos": "n.",
+        "meaning": "破产",
+        "hint": "n. 破产；只教此现代常用义，重核IPA和真实屈折，不沿用错误旧义。Financial bankruptcy, not a bankrupt person.",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "破产",
+          "method": "agent-primary-source-common-extra-six",
+          "evidence": "Financial bankruptcy, not a bankrupt person."
+        },
+        "generationNotes": "The previous selected source sense was wrong. Replace the old target sense with the explicit modern common sense. Produce actual ordinary exercises, not statements about an invalid source meaning, lexical limitations, or unavailable distractors. Financial bankruptcy, not a bankrupt person.",
+        "metadataRecheckInstructions": "Recheck complete sense metadata for n. 破产. Verified source IPA {\"uk\":\"/ˈbæŋ.krəpt.si/\",\"us\":\"/ˈbæŋ.krəpt.si/\"}; genuine forms [\"bankruptcies\"]. Use IPA for the selected current POS. Do not inherit old wrong-POS IPA or forms. Financial bankruptcy, not a bankrupt person.",
+        "metadataReview": {
+          "kind": "agent-primary-source-extra-six",
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "phonetic": {
+            "uk": "/ˈbæŋ.krəpt.si/",
+            "us": "/ˈbæŋ.krəpt.si/"
+          },
+          "forms": [
+            "bankruptcies"
+          ],
+          "sources": [
+            "https://dictionary.cambridge.org/us/dictionary/english/bankruptcy"
+          ],
+          "sourceClaimsNotHumanCertification": true
+        },
+        "requiresSenseMetadataReview": true
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/bankruptcy"
+      ],
+      "phonetic": {
+        "uk": "/ˈbæŋ.krəpt.si/",
+        "us": "/ˈbæŋ.krəpt.si/"
+      },
+      "forms": [
+        "bankruptcies"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "resourceful",
+      "word": "resourceful",
+      "pos": "adj.",
+      "meaning": "足智多谋的",
+      "targetHash": "2c5e6c5c0e38687f74cd0a585ecffa22f4483d4379dc6ad0bc11a56609513aaf",
+      "target": {
+        "id": "resourceful",
+        "word": "resourceful",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "parentEntryId": "cet-english-2016:04014",
+            "parentHeadword": "resource",
+            "relatedIndex": 0,
+            "page": 111,
+            "pdfPage": 116,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:04014:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:04014:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:04014:related:00",
+            "sourceHeadword": "resourceful",
+            "raw": "resourceful",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "resourceful"
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:04014",
+            "parentHeadword": "resource",
+            "relatedIndex": 0,
+            "page": 111,
+            "pdfPage": 116,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:04014:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:04014:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:04014:related:00",
+            "sourceHeadword": "resourceful",
+            "raw": "resourceful",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "resourceful"
+          }
+        ],
+        "reference": {
+          "id": "resourceful",
+          "word": "resourceful",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04014",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "resource"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04014",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "resource"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "ri'sɒ:sful",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "a. 资源丰富的, 策略的, 机智的",
+            "[法] 资源丰富的, 善于遂机应变的, 足智多谋的"
+          ],
+          "referenceDefinition": "s. having inner resources; adroit or imaginative",
+          "referencePos": "",
+          "forms": [],
+          "tags": [
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 18468,
+            "frq": 14594
+          }
+        },
+        "referenceProvenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "resourceful"
+          ],
+          "fixedReferenceFile": {
+            "path": "content/reference/ecdict.json",
+            "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+          },
+          "referenceContentHash": "1f698feb5f4e5ffcc0b069e7d2badafa1fd986f2eecb7921875a01b6f15b6adc"
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "pos": "adj.",
+        "meaning": "足智多谋的",
+        "hint": "adj. 足智多谋的；只教此现代常用义，重核IPA和真实屈折，不沿用错误旧义。Able to find practical solutions independently, not rich in natural resources. No more/most phrases in forms.",
+        "referenceSelection": {
+          "pos": "adj.",
+          "meaning": "足智多谋的",
+          "method": "agent-primary-source-common-extra-six",
+          "evidence": "Able to find practical solutions independently, not rich in natural resources. No more/most phrases in forms."
+        },
+        "generationNotes": "The previous selected source sense was wrong. Replace the old target sense with the explicit modern common sense. Produce actual ordinary exercises, not statements about an invalid source meaning, lexical limitations, or unavailable distractors. Able to find practical solutions independently, not rich in natural resources. No more/most phrases in forms.",
+        "metadataRecheckInstructions": "Recheck complete sense metadata for adj. 足智多谋的. Verified source IPA {\"uk\":\"/rɪˈzɔː.sfəl/\",\"us\":\"/rɪˈsɔːr.sfəl/\"}; genuine forms []. Use IPA for the selected current POS. Do not inherit old wrong-POS IPA or forms. Able to find practical solutions independently, not rich in natural resources. No more/most phrases in forms.",
+        "metadataReview": {
+          "kind": "agent-primary-source-extra-six",
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "phonetic": {
+            "uk": "/rɪˈzɔː.sfəl/",
+            "us": "/rɪˈsɔːr.sfəl/"
+          },
+          "forms": [],
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/resourceful?q=Resourceful"
+          ],
+          "sourceClaimsNotHumanCertification": true
+        },
+        "requiresSenseMetadataReview": true
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/resourceful?q=Resourceful"
+      ],
+      "phonetic": {
+        "uk": "/rɪˈzɔː.sfəl/",
+        "us": "/rɪˈsɔːr.sfəl/"
+      },
+      "forms": [],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "logo",
+      "word": "logo",
+      "pos": "n.",
+      "meaning": "标志",
+      "targetHash": "c0c2bff688b5a5aedc434493e13599f828449c731f1e225882c5eb315b123fab",
+      "target": {
+        "id": "logo",
+        "word": "logo",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:02876",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02876",
+            "raw": "logo",
+            "headword": "logo",
+            "page": 84,
+            "pdfPage": 89,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02876",
+              "raw": "logo",
+              "headword": "logo",
+              "page": 84,
+              "pdfPage": 89,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:02876",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02876",
+            "raw": "logo",
+            "headword": "logo",
+            "page": 84,
+            "pdfPage": 89,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02876",
+              "raw": "logo",
+              "headword": "logo",
+              "page": 84,
+              "pdfPage": 89,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "logo",
+          "word": "logo",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02876"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02876"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'lәugәu",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 连合活字, 商标, 徽标",
+            "[计] 徽标"
+          ],
+          "referenceDefinition": "n. a company emblem or device",
+          "referencePos": "",
+          "forms": [
+            "logos"
+          ],
+          "tags": [],
+          "frequency": {
+            "bnc": 6999,
+            "frq": 5920
+          }
+        },
+        "referenceProvenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "logo"
+          ]
+        },
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "pos": "n.",
+        "meaning": "标志",
+        "hint": "n. 标志；只教此现代常用义，重核IPA和真实屈折，不沿用错误旧义。A visual symbol identifying an organization or company, not historical printing type.",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "标志",
+          "method": "agent-primary-source-common-extra-six",
+          "evidence": "A visual symbol identifying an organization or company, not historical printing type."
+        },
+        "generationNotes": "The previous selected source sense was wrong. Replace the old target sense with the explicit modern common sense. Produce actual ordinary exercises, not statements about an invalid source meaning, lexical limitations, or unavailable distractors. A visual symbol identifying an organization or company, not historical printing type.",
+        "metadataRecheckInstructions": "Recheck complete sense metadata for n. 标志. Verified source IPA {\"uk\":\"/ˈləʊ.ɡəʊ/\",\"us\":\"/ˈloʊ.ɡoʊ/\"}; genuine forms [\"logos\"]. Use IPA for the selected current POS. Do not inherit old wrong-POS IPA or forms. A visual symbol identifying an organization or company, not historical printing type.",
+        "metadataReview": {
+          "kind": "agent-primary-source-extra-six",
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "phonetic": {
+            "uk": "/ˈləʊ.ɡəʊ/",
+            "us": "/ˈloʊ.ɡoʊ/"
+          },
+          "forms": [
+            "logos"
+          ],
+          "sources": [
+            "https://dictionary.cambridge.org/us/dictionary/english/logo?topic=advertising-marketing-and-merchandising"
+          ],
+          "sourceClaimsNotHumanCertification": true
+        },
+        "requiresSenseMetadataReview": true
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/logo?topic=advertising-marketing-and-merchandising"
+      ],
+      "phonetic": {
+        "uk": "/ˈləʊ.ɡəʊ/",
+        "us": "/ˈloʊ.ɡoʊ/"
+      },
+      "forms": [
+        "logos"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "lounge",
+      "word": "lounge",
+      "pos": "n.",
+      "meaning": "休息室",
+      "targetHash": "f2946b0b0b79a06ec104531f033da8b22bfed22fbbb912ea9bfc2b3701b60d8d",
+      "target": {
+        "id": "lounge",
+        "word": "lounge",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:02895",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02895",
+            "raw": "★lounge",
+            "headword": "lounge",
+            "page": 84,
+            "pdfPage": 89,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02895",
+              "raw": "★lounge",
+              "headword": "lounge",
+              "page": 84,
+              "pdfPage": 89,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-increment-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:02895",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02895",
+            "raw": "★lounge",
+            "headword": "lounge",
+            "page": 84,
+            "pdfPage": 89,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02895",
+              "raw": "★lounge",
+              "headword": "lounge",
+              "page": 84,
+              "pdfPage": 89,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "lounge",
+          "word": "lounge",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02895"
+            },
+            {
+              "scopeId": "cet6-increment-2016",
+              "entryId": "cet-english-2016:02895"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "laundʒ",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 闲逛, 休闲室, 长沙发",
+            "vi. 闲混, (懒洋洋地)躺",
+            "vt. 闲混"
+          ],
+          "referenceDefinition": "n. a room (as in a hotel or airport) with seating where people can wait\\nv. sit or recline comfortably",
+          "referencePos": "",
+          "forms": [
+            "lounges",
+            "lounging",
+            "lounged"
+          ],
+          "tags": [
+            "gk",
+            "cet6",
+            "ky",
+            "ielts",
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 4410,
+            "frq": 5990
+          }
+        },
+        "referenceProvenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "lounge"
+          ]
+        },
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "pos": "n.",
+        "meaning": "休息室",
+        "hint": "n. 休息室；只教此现代常用义，重核IPA和真实屈折，不沿用错误旧义。A room for resting or waiting at an airport or hotel, not the verb for idling.",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "休息室",
+          "method": "agent-primary-source-common-extra-six",
+          "evidence": "A room for resting or waiting at an airport or hotel, not the verb for idling."
+        },
+        "generationNotes": "The previous selected source sense was wrong. Replace the old target sense with the explicit modern common sense. Produce actual ordinary exercises, not statements about an invalid source meaning, lexical limitations, or unavailable distractors. A room for resting or waiting at an airport or hotel, not the verb for idling.",
+        "metadataRecheckInstructions": "Recheck complete sense metadata for n. 休息室. Verified source IPA {\"uk\":\"/laʊndʒ/\",\"us\":\"/laʊndʒ/\"}; genuine forms [\"lounges\"]. Use IPA for the selected current POS. Do not inherit old wrong-POS IPA or forms. A room for resting or waiting at an airport or hotel, not the verb for idling.",
+        "metadataReview": {
+          "kind": "agent-primary-source-extra-six",
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "phonetic": {
+            "uk": "/laʊndʒ/",
+            "us": "/laʊndʒ/"
+          },
+          "forms": [
+            "lounges"
+          ],
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/lounge?topic=not-holding-the-body-upright"
+          ],
+          "sourceClaimsNotHumanCertification": true
+        },
+        "requiresSenseMetadataReview": true
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/lounge?topic=not-holding-the-body-upright"
+      ],
+      "phonetic": {
+        "uk": "/laʊndʒ/",
+        "us": "/laʊndʒ/"
+      },
+      "forms": [
+        "lounges"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "oversee",
+      "word": "oversee",
+      "pos": "v.",
+      "meaning": "监督",
+      "targetHash": "a38b00a09c9c1b5b077063452da09557c334584f05efbf3d1b8ac14177063bd0",
+      "target": {
+        "id": "oversee",
+        "word": "oversee",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:03408",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:03408",
+            "raw": "oversee",
+            "headword": "oversee",
+            "page": 97,
+            "pdfPage": 102,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:03408",
+              "raw": "oversee",
+              "headword": "oversee",
+              "page": 97,
+              "pdfPage": 102,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:03408",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:03408",
+            "raw": "oversee",
+            "headword": "oversee",
+            "page": 97,
+            "pdfPage": 102,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:03408",
+              "raw": "oversee",
+              "headword": "oversee",
+              "page": 97,
+              "pdfPage": 102,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "oversee",
+          "word": "oversee",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03408"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03408"
+            }
+          ],
+          "pronunciation": {
+            "ipa": ".әuvә'si:",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "vt. 向下看, 了望, 监督, 偷看到",
+            "[法] 监察, 监督, 俯瞰"
+          ],
+          "referenceDefinition": "v. watch and direct",
+          "referencePos": "",
+          "forms": [
+            "overseeing",
+            "oversees",
+            "oversaw",
+            "overseen"
+          ],
+          "tags": [
+            "toefl",
+            "ielts",
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 8611,
+            "frq": 4055
+          }
+        },
+        "referenceProvenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "oversee"
+          ]
+        },
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "pos": "v.",
+        "meaning": "监督",
+        "hint": "v. 监督；只教此现代常用义，重核IPA和真实屈折，不沿用错误旧义。Supervise work to ensure it is done correctly, not look down from above.",
+        "referenceSelection": {
+          "pos": "v.",
+          "meaning": "监督",
+          "method": "agent-primary-source-common-extra-six",
+          "evidence": "Supervise work to ensure it is done correctly, not look down from above."
+        },
+        "generationNotes": "The previous selected source sense was wrong. Replace the old target sense with the explicit modern common sense. Produce actual ordinary exercises, not statements about an invalid source meaning, lexical limitations, or unavailable distractors. Supervise work to ensure it is done correctly, not look down from above.",
+        "metadataRecheckInstructions": "Recheck complete sense metadata for v. 监督. Verified source IPA {\"uk\":\"/ˌəʊ.vəˈsiː/\",\"us\":\"/ˌoʊ.vɚˈsiː/\"}; genuine forms [\"oversees\",\"oversaw\",\"overseen\",\"overseeing\"]. Use IPA for the selected current POS. Do not inherit old wrong-POS IPA or forms. Supervise work to ensure it is done correctly, not look down from above.",
+        "metadataReview": {
+          "kind": "agent-primary-source-extra-six",
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "phonetic": {
+            "uk": "/ˌəʊ.vəˈsiː/",
+            "us": "/ˌoʊ.vɚˈsiː/"
+          },
+          "forms": [
+            "oversees",
+            "oversaw",
+            "overseen",
+            "overseeing"
+          ],
+          "sources": [
+            "https://dictionary.cambridge.org/us/dictionary/english/oversee",
+            "https://www.oxfordlearnersdictionaries.com/definition/english/oversee"
+          ],
+          "sourceClaimsNotHumanCertification": true
+        },
+        "requiresSenseMetadataReview": true
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/oversee",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/oversee"
+      ],
+      "phonetic": {
+        "uk": "/ˌəʊ.vəˈsiː/",
+        "us": "/ˌoʊ.vɚˈsiː/"
+      },
+      "forms": [
+        "oversees",
+        "oversaw",
+        "overseen",
+        "overseeing"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "terminate",
+      "word": "terminate",
+      "pos": "v.",
+      "meaning": "终止",
+      "targetHash": "b3455153646082d77c655811654203d117601e2e669128577847a6d37554277d",
+      "target": {
+        "id": "terminate",
+        "word": "terminate",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:04808",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:04808",
+            "raw": "★terminate",
+            "headword": "terminate",
+            "page": 130,
+            "pdfPage": 135,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:04808",
+              "raw": "★terminate",
+              "headword": "terminate",
+              "page": 130,
+              "pdfPage": 135,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-increment-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:04808",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:04808",
+            "raw": "★terminate",
+            "headword": "terminate",
+            "page": 130,
+            "pdfPage": 135,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:04808",
+              "raw": "★terminate",
+              "headword": "terminate",
+              "page": 130,
+              "pdfPage": 135,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "terminate",
+          "word": "terminate",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04808"
+            },
+            {
+              "scopeId": "cet6-increment-2016",
+              "entryId": "cet-english-2016:04808"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'tә:mineit",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "a. 有结尾的, (可)结束的",
+            "vi. 结束, 终止, 满期",
+            "vt. 使停止, 使结束, 使终止",
+            "[计] 终止"
+          ],
+          "referenceDefinition": "v bring to an end or halt\\nv have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical\\nv be the end of; be the last or concluding part of\\nv terminate the employment of; discharge from an office or position",
+          "referencePos": "",
+          "forms": [
+            "terminated",
+            "terminating",
+            "terminates"
+          ],
+          "tags": [
+            "cet6",
+            "ky",
+            "toefl",
+            "ielts",
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 5291,
+            "frq": 7189
+          }
+        },
+        "referenceProvenance": {
+          "sourceId": "ecdict",
+          "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+          "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+          "matchedReferenceIds": [
+            "terminate"
+          ]
+        },
+        "humanReviewed": false,
+        "publicationApproved": false,
+        "pos": "v.",
+        "meaning": "终止",
+        "hint": "v. 终止；只教此现代常用义，重核IPA和真实屈折，不沿用错误旧义。Bring something to an end. Verb IPA must end /eɪt/, not an old adjective weak ending.",
+        "referenceSelection": {
+          "pos": "v.",
+          "meaning": "终止",
+          "method": "agent-primary-source-common-extra-six",
+          "evidence": "Bring something to an end. Verb IPA must end /eɪt/, not an old adjective weak ending."
+        },
+        "generationNotes": "The previous selected source sense was wrong. Replace the old target sense with the explicit modern common sense. Produce actual ordinary exercises, not statements about an invalid source meaning, lexical limitations, or unavailable distractors. Bring something to an end. Verb IPA must end /eɪt/, not an old adjective weak ending.",
+        "metadataRecheckInstructions": "Recheck complete sense metadata for v. 终止. Verified source IPA {\"uk\":\"/ˈtɜː.mɪ.neɪt/\",\"us\":\"/ˈtɝː.mə.neɪt/\"}; genuine forms [\"terminates\",\"terminated\",\"terminating\"]. Use IPA for the selected current POS. Do not inherit old wrong-POS IPA or forms. Bring something to an end. Verb IPA must end /eɪt/, not an old adjective weak ending.",
+        "metadataReview": {
+          "kind": "agent-primary-source-extra-six",
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "phonetic": {
+            "uk": "/ˈtɜː.mɪ.neɪt/",
+            "us": "/ˈtɝː.mə.neɪt/"
+          },
+          "forms": [
+            "terminates",
+            "terminated",
+            "terminating"
+          ],
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/terminate"
+          ],
+          "sourceClaimsNotHumanCertification": true
+        },
+        "requiresSenseMetadataReview": true
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/terminate"
+      ],
+      "phonetic": {
+        "uk": "/ˈtɜː.mɪ.neɪt/",
+        "us": "/ˈtɝː.mə.neɪt/"
+      },
+      "forms": [
+        "terminates",
+        "terminated",
+        "terminating"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ]
+}

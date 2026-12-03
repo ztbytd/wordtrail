@@ -1,0 +1,2536 @@
+{
+  "schema": 1,
+  "kind": "agent-review",
+  "reviewDate": "2026-12-03",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "paidApiCalls": 0,
+  "sources": [
+    {
+      "path": "content/drafts/generated-c39854707bba-00001.json",
+      "sha256": "9807e2d89d0d5b402ec1a3ffc406186fea78f59777182830362370af2e317b2a",
+      "entries": 100
+    },
+    {
+      "path": "content/drafts/generated-c39854707bba-00002.json",
+      "sha256": "853a5e8987b8855743d546dd0cd717c9d955b89b88f2c34dfa41c0d16e17b63a",
+      "entries": 54
+    }
+  ],
+  "sampling": {
+    "method": "Six fixed-seed random entries without replacement from file-1 order then file-2 order, followed by six predeclared high-risk entries not already selected.",
+    "algorithm": "LCG uint32: state=(1664525*state+1013904223) mod 2^32; floor((state/2^32)*remainingCount)",
+    "seed": 20261203,
+    "randomSampleIds": [
+      "awkward",
+      "barrier",
+      "alphabet",
+      "beat",
+      "baby",
+      "aptitude"
+    ],
+    "riskPriority": [
+      "about",
+      "at",
+      "before",
+      "being",
+      "attribute",
+      "better",
+      "ass",
+      "bitch",
+      "bar",
+      "bear"
+    ],
+    "riskSampleIds": [
+      "about",
+      "at",
+      "before",
+      "being",
+      "attribute",
+      "better"
+    ]
+  },
+  "criteria": {
+    "confirmed": "Clear ordinary English alternative with a stated complete substituted sentence; the Chinese target translation is not used to rule it out.",
+    "contextSensitive": "A possible but less direct collocation or reading; retained for secondary review and excluded from confirmed counts.",
+    "phoneticScope": "Agent linguistic screening; no external dictionary, pronunciation corpus or paid model was queried.",
+    "dependencyPolicy": "Strict reference counts distinguish published, same file, sibling requested file, legacy gloss fallback and unresolved. A sibling dependency is not available when only one file is published."
+  },
+  "summary": {
+    "sampleEntries": 12,
+    "senses": 12,
+    "contexts": 36,
+    "distractorSubstitutions": 144,
+    "confirmedAlternativeRows": 13,
+    "confirmedLanguageRevisionIds": [
+      "alphabet",
+      "beat",
+      "baby",
+      "about",
+      "at",
+      "better"
+    ],
+    "contextSensitiveRows": 26,
+    "sampleDependency": {
+      "entries": 12,
+      "senseCount": 12,
+      "distractorReferences": 48,
+      "categories": {
+        "published": 2,
+        "same-file": 4,
+        "sibling-file": 1,
+        "legacy-gloss-only": 0,
+        "unresolved": 41
+      },
+      "uniqueUnresolvedIds": [
+        "after",
+        "altitude",
+        "behind",
+        "beside",
+        "between",
+        "bitter",
+        "bridge",
+        "compare",
+        "copy",
+        "devote",
+        "dictionary",
+        "eager",
+        "for",
+        "grammar",
+        "gratitude",
+        "heavier",
+        "hollow",
+        "in",
+        "join",
+        "larger",
+        "latitude",
+        "machine",
+        "object",
+        "on",
+        "paragraph",
+        "sentence",
+        "serve",
+        "slower",
+        "stiff",
+        "student",
+        "surface",
+        "talent",
+        "teacher",
+        "thank",
+        "through",
+        "to",
+        "tool",
+        "vehicle",
+        "without",
+        "worker",
+        "worse"
+      ]
+    },
+    "fullBatchDependency": [
+      {
+        "file": "content/drafts/generated-c39854707bba-00001.json",
+        "entries": 100,
+        "senseCount": 103,
+        "distractorReferences": 412,
+        "categories": {
+          "published": 48,
+          "same-file": 18,
+          "sibling-file": 5,
+          "legacy-gloss-only": 7,
+          "unresolved": 334
+        },
+        "uniqueUnresolvedIds": [
+          "ability",
+          "abroad",
+          "across",
+          "address",
+          "admire",
+          "advantage",
+          "agriculture",
+          "airfield",
+          "airport",
+          "airway",
+          "altitude",
+          "amount",
+          "apologize",
+          "arduous",
+          "artificial",
+          "asleep",
+          "badge",
+          "balcony",
+          "band",
+          "banner",
+          "barely",
+          "basement",
+          "basket",
+          "basketball",
+          "because",
+          "bedroom",
+          "beginner",
+          "behind",
+          "below",
+          "beneath",
+          "beside",
+          "between",
+          "bill",
+          "birth rate",
+          "bitter",
+          "blanket",
+          "block",
+          "boil",
+          "boot",
+          "bore",
+          "both",
+          "bullet",
+          "but",
+          "calm",
+          "cancel",
+          "candle",
+          "captain",
+          "carefully",
+          "carrot",
+          "cause",
+          "chance",
+          "chemistry",
+          "clothing",
+          "collect",
+          "comedy",
+          "compare",
+          "conceal",
+          "concert",
+          "contemporary",
+          "corridor",
+          "cotton",
+          "count",
+          "courage",
+          "cousin",
+          "cow",
+          "crowd",
+          "decorate",
+          "decoration",
+          "defend",
+          "delight",
+          "deny",
+          "depart",
+          "destroy",
+          "detach",
+          "devote",
+          "dictionary",
+          "dismiss",
+          "divide",
+          "doubt",
+          "driver",
+          "each",
+          "eager",
+          "employ",
+          "energy",
+          "engineer",
+          "enjoy",
+          "ever",
+          "every",
+          "excuse",
+          "famous",
+          "fare",
+          "farmer",
+          "for",
+          "force",
+          "foreground",
+          "forgive",
+          "formal",
+          "frighten",
+          "fry",
+          "furniture",
+          "garage",
+          "garden",
+          "geography",
+          "geometry",
+          "gift",
+          "glass",
+          "good",
+          "gradually",
+          "grammar",
+          "grandma",
+          "grape",
+          "gratitude",
+          "group",
+          "guard",
+          "habit",
+          "happy",
+          "hardly",
+          "heating",
+          "hide",
+          "hollow",
+          "hungry",
+          "in",
+          "indoors",
+          "insolent",
+          "instead",
+          "journalist",
+          "keep",
+          "kind",
+          "kitchen",
+          "knife",
+          "laboratory",
+          "ladder",
+          "latitude",
+          "learner",
+          "leave",
+          "lemon",
+          "lend",
+          "lesson",
+          "lighting",
+          "lucky",
+          "machinery",
+          "medicine",
+          "mildly",
+          "miner",
+          "modern",
+          "modest",
+          "mouse",
+          "narrow",
+          "nearly",
+          "never",
+          "niece",
+          "nod",
+          "noise",
+          "noun",
+          "novice",
+          "numerous",
+          "object",
+          "on",
+          "only",
+          "opera",
+          "or",
+          "otherwise",
+          "outdoors",
+          "outside",
+          "overseas",
+          "paint",
+          "paragraph",
+          "parcel",
+          "passenger",
+          "patience",
+          "peach",
+          "peel",
+          "persuade",
+          "pillow",
+          "playground",
+          "polite",
+          "politely",
+          "population",
+          "praise",
+          "pressure",
+          "price",
+          "prize",
+          "produce",
+          "profitable",
+          "pronoun",
+          "proud",
+          "quiet",
+          "rabbit",
+          "rarely",
+          "reason",
+          "receipt",
+          "recent",
+          "refuse",
+          "reject",
+          "remain",
+          "remind",
+          "rent",
+          "repair",
+          "repeat",
+          "reply",
+          "result",
+          "return",
+          "reward",
+          "road",
+          "safe",
+          "sailor",
+          "satisfy",
+          "scarcely",
+          "scatter",
+          "sculpture",
+          "seldom",
+          "sentence",
+          "several",
+          "sheep",
+          "sigh",
+          "silence",
+          "silent",
+          "silently",
+          "sister",
+          "slightly",
+          "so",
+          "soldier",
+          "soon",
+          "sound",
+          "spear",
+          "stationery",
+          "steady",
+          "steel",
+          "stiff",
+          "still",
+          "stone",
+          "stop",
+          "street",
+          "student",
+          "subtract",
+          "sudden",
+          "surface",
+          "suspicious",
+          "swimming",
+          "sword",
+          "talent",
+          "teacher",
+          "team",
+          "tedious",
+          "through",
+          "ticket",
+          "to",
+          "toolbox",
+          "toward",
+          "trainee",
+          "treasure",
+          "upstairs",
+          "useful",
+          "vague",
+          "verb",
+          "vigorous",
+          "vivid",
+          "voice",
+          "volleyball",
+          "warm",
+          "wash",
+          "wealthy",
+          "whisper",
+          "whistle",
+          "within",
+          "without",
+          "worker",
+          "yet"
+        ]
+      },
+      {
+        "file": "content/drafts/generated-c39854707bba-00002.json",
+        "entries": 54,
+        "senseCount": 55,
+        "distractorReferences": 220,
+        "categories": {
+          "published": 21,
+          "same-file": 0,
+          "sibling-file": 7,
+          "legacy-gloss-only": 5,
+          "unresolved": 187
+        },
+        "uniqueUnresolvedIds": [
+          "after",
+          "almost",
+          "balcony",
+          "basement",
+          "basket",
+          "basketball",
+          "behind",
+          "beside",
+          "bird",
+          "boil",
+          "bottle",
+          "breathe",
+          "bridge",
+          "bring",
+          "build",
+          "bunch",
+          "burn",
+          "carry",
+          "chemistry",
+          "collar",
+          "collect",
+          "common",
+          "container",
+          "cook",
+          "copy",
+          "corner",
+          "cough",
+          "count",
+          "cover",
+          "dance",
+          "danger",
+          "death",
+          "dentist",
+          "depart",
+          "desk",
+          "dessert",
+          "diary",
+          "dictionary",
+          "dinner",
+          "divide",
+          "doe",
+          "doubt",
+          "drawer",
+          "drop",
+          "elbow",
+          "escape",
+          "extra",
+          "farmer",
+          "fear",
+          "festival",
+          "few",
+          "final",
+          "finger",
+          "flame",
+          "flock",
+          "fold",
+          "football",
+          "forest",
+          "forget",
+          "furniture",
+          "gap",
+          "garage",
+          "garden",
+          "geography",
+          "geometry",
+          "habit",
+          "hair",
+          "handle",
+          "hardly",
+          "harvest",
+          "heavier",
+          "heavy",
+          "help",
+          "hen",
+          "herd",
+          "history",
+          "holiday",
+          "insect",
+          "interest",
+          "join",
+          "knee",
+          "larger",
+          "lend",
+          "lesson",
+          "letter",
+          "loosen",
+          "lot",
+          "machine",
+          "magazine",
+          "many",
+          "mare",
+          "marriage",
+          "memory",
+          "mirror",
+          "mouse",
+          "mouth",
+          "much",
+          "narrow",
+          "noise",
+          "novelist",
+          "obey",
+          "object",
+          "older",
+          "page",
+          "physics",
+          "pile",
+          "pocket",
+          "possibly",
+          "praise",
+          "press",
+          "price",
+          "pride",
+          "print",
+          "punish",
+          "question",
+          "rabbit",
+          "recipe",
+          "refuse",
+          "reject",
+          "repair",
+          "report",
+          "seldom",
+          "sell",
+          "sentence",
+          "serve",
+          "shadow",
+          "shake",
+          "sharp",
+          "shelf",
+          "shoulder",
+          "shout",
+          "silence",
+          "sing",
+          "sleep",
+          "sleeve",
+          "slower",
+          "smell",
+          "sow",
+          "speech",
+          "spend",
+          "squad",
+          "square",
+          "steal",
+          "stretch",
+          "surface",
+          "sweat",
+          "swing",
+          "tailor",
+          "talent",
+          "tennis",
+          "textbook",
+          "thank",
+          "throat",
+          "tool",
+          "towel",
+          "usual",
+          "vacation",
+          "vehicle",
+          "voice",
+          "volleyball",
+          "wedding",
+          "weigh",
+          "whisper",
+          "within",
+          "worse",
+          "worst"
+        ]
+      }
+    ],
+    "humanApprovedEntries": 0,
+    "readyForPracticeClaim": false
+  },
+  "samples": [
+    {
+      "entryId": "awkward",
+      "entryHash": "1b1c4c9c9775b9db5f182c3a55e05ad33b7ce312b5ad5b7269b6750902d924af",
+      "sourceFile": "content/drafts/generated-c39854707bba-00001.json",
+      "statusObserved": "draft",
+      "selection": "fixed-seed-random",
+      "fieldReview": {
+        "meaning": "尴尬/棘手均是常用义，三句分别覆盖尴尬处境和难处理选择。",
+        "pos": "a.作为adjective缩写可识别。",
+        "phonetic": "所列美/英读音未见确定错误；本轮未向外部词典逐音素核源。",
+        "forms": "awkwarder/awkwardest可见于英语用法，more/most awkward更常见；不据此判为错误。",
+        "translation": "三句与所给英文基本对应。"
+      },
+      "confirmedAlternativeCount": 0,
+      "confirmedAlternatives": [],
+      "secondaryCheckCount": 1,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "awkward",
+          "id": "eager",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "awkward",
+          "id": "bitter",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "awkward",
+          "id": "hollow",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "awkward",
+          "id": "stiff",
+          "category": "unresolved"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "awkward|context|0",
+          "senseId": "awkward",
+          "contextNo": 1,
+          "cloze": "There was an ____ silence after he said the wrong name.",
+          "targetFilled": "There was an awkward silence after he said the wrong name.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "他说错名字后，出现了令人尴尬的沉默。",
+          "distractors": [
+            {
+              "id": "eager",
+              "filled": "There was an eager silence after he said the wrong name.",
+              "judgement": "context-sensitive",
+              "reason": "an eager silence可描写期待中的安静，但wrong name的具体线索更偏尴尬；作为待二审读法，不计已确认双答案。"
+            },
+            {
+              "id": "bitter",
+              "filled": "There was an bitter silence after he said the wrong name.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "原文an后直接接bitter的辅音首音，冠词不匹配。"
+            },
+            {
+              "id": "hollow",
+              "filled": "There was an hollow silence after he said the wrong name.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "原文an后直接接hollow的辅音首音，冠词不匹配。"
+            },
+            {
+              "id": "stiff",
+              "filled": "There was an stiff silence after he said the wrong name.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "原文an后直接接stiff的辅音首音，冠词不匹配。"
+            }
+          ]
+        },
+        {
+          "contextId": "awkward|context|1",
+          "senseId": "awkward",
+          "contextNo": 2,
+          "cloze": "Asking a stranger about her age can put you in an ____ position.",
+          "targetFilled": "Asking a stranger about her age can put you in an awkward position.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "问陌生人的年龄可能会让你陷入尴尬的处境。",
+          "distractors": [
+            {
+              "id": "eager",
+              "filled": "Asking a stranger about her age can put you in an eager position.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "eager通常描述有期待的人/态度，eager position/choice不构成这里的自然常见搭配。"
+            },
+            {
+              "id": "bitter",
+              "filled": "Asking a stranger about her age can put you in an bitter position.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "原文an后直接接bitter的辅音首音，冠词不匹配。"
+            },
+            {
+              "id": "hollow",
+              "filled": "Asking a stranger about her age can put you in an hollow position.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "原文an后直接接hollow的辅音首音，冠词不匹配。"
+            },
+            {
+              "id": "stiff",
+              "filled": "Asking a stranger about her age can put you in an stiff position.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "原文an后直接接stiff的辅音首音，冠词不匹配。"
+            }
+          ]
+        },
+        {
+          "contextId": "awkward|context|2",
+          "senseId": "awkward",
+          "contextNo": 3,
+          "cloze": "The manager faced an ____ choice between cutting staff and closing the branch.",
+          "targetFilled": "The manager faced an awkward choice between cutting staff and closing the branch.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "经理面临一个棘手的选择：要么裁员，要么关闭分店。",
+          "distractors": [
+            {
+              "id": "eager",
+              "filled": "The manager faced an eager choice between cutting staff and closing the branch.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "eager通常描述有期待的人/态度，eager position/choice不构成这里的自然常见搭配。"
+            },
+            {
+              "id": "bitter",
+              "filled": "The manager faced an bitter choice between cutting staff and closing the branch.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "原文an后直接接bitter的辅音首音，冠词不匹配。"
+            },
+            {
+              "id": "hollow",
+              "filled": "The manager faced an hollow choice between cutting staff and closing the branch.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "原文an后直接接hollow的辅音首音，冠词不匹配。"
+            },
+            {
+              "id": "stiff",
+              "filled": "The manager faced an stiff choice between cutting staff and closing the branch.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "原文an后直接接stiff的辅音首音，冠词不匹配。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-dependency-revision-and-secondary-check",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "barrier",
+      "entryHash": "294cfb168cc3b6f32c9cf062bfa64907e51e29967d5f522e54fe6276b1b91b4b",
+      "sourceFile": "content/drafts/generated-c39854707bba-00002.json",
+      "statusObserved": "draft",
+      "selection": "fixed-seed-random",
+      "fieldReview": {
+        "meaning": "障碍/隔阂与所给语境相符。",
+        "pos": "n.正确。",
+        "phonetic": "美/英读音未见确定错误；括号(r)是非卷舌英音的标法。",
+        "forms": "barriers正确。",
+        "translation": "三句基本对应。"
+      },
+      "confirmedAlternativeCount": 0,
+      "confirmedAlternatives": [],
+      "secondaryCheckCount": 5,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "barrier",
+          "id": "surface",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "barrier",
+          "id": "bridge",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "barrier",
+          "id": "signal",
+          "category": "published",
+          "word": "signal",
+          "meaning": "信号；标志"
+        },
+        {
+          "senseId": "barrier",
+          "id": "talent",
+          "category": "unresolved"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "barrier|context|0",
+          "senseId": "barrier",
+          "contextNo": 1,
+          "cloze": "The heavy snow became a ____ for the rescue team.",
+          "targetFilled": "The heavy snow became a barrier for the rescue team.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "大雪成了救援队的障碍。",
+          "distractors": [
+            {
+              "id": "surface",
+              "filled": "The heavy snow became a surface for the rescue team.",
+              "judgement": "context-sensitive",
+              "reason": "积雪可能形成行进表面，但surface for the rescue team缺少用途补语；需补充场景才能判断自然程度。"
+            },
+            {
+              "id": "bridge",
+              "filled": "The heavy snow became a bridge for the rescue team.",
+              "judgement": "context-sensitive",
+              "reason": "雪桥能供救援队通行，但原句没有沟壑/河流线索；不计确定反例。"
+            },
+            {
+              "id": "signal",
+              "filled": "The heavy snow became a signal for the rescue team.",
+              "judgement": "context-sensitive",
+              "reason": "大雪可能成为救援队的天气警示，但became a signal没有说明信号内容；留待语境二审。"
+            },
+            {
+              "id": "talent",
+              "filled": "The heavy snow became a talent for the rescue team.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "snow became a talent与该名词的常用类别或搭配不合；未得到清楚的普通读法。"
+            }
+          ]
+        },
+        {
+          "contextId": "barrier|context|1",
+          "senseId": "barrier",
+          "contextNo": 2,
+          "cloze": "Language can be a serious ____ when you work in a foreign country.",
+          "targetFilled": "Language can be a serious barrier when you work in a foreign country.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "在国外工作时，语言可能是一个严重的障碍。",
+          "distractors": [
+            {
+              "id": "surface",
+              "filled": "Language can be a serious surface when you work in a foreign country.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "a serious surface与language在此处的常用搭配不自然。"
+            },
+            {
+              "id": "bridge",
+              "filled": "Language can be a serious bridge when you work in a foreign country.",
+              "judgement": "context-sensitive",
+              "reason": "语言作为沟通桥梁是常见比喻，但serious bridge修饰搭配不够自然；不计确定反例。"
+            },
+            {
+              "id": "signal",
+              "filled": "Language can be a serious signal when you work in a foreign country.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "a serious signal与language在此处的常用搭配不自然。"
+            },
+            {
+              "id": "talent",
+              "filled": "Language can be a serious talent when you work in a foreign country.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "a serious talent与language在此处的常用搭配不自然。"
+            }
+          ]
+        },
+        {
+          "contextId": "barrier|context|2",
+          "senseId": "barrier",
+          "contextNo": 3,
+          "cloze": "The new law aims to remove every ____ that keeps women out of science.",
+          "targetFilled": "The new law aims to remove every barrier that keeps women out of science.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "这项新法律旨在消除阻碍女性进入科学领域的每一个障碍。",
+          "distractors": [
+            {
+              "id": "surface",
+              "filled": "The new law aims to remove every surface that keeps women out of science.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "surface that keeps women out of science与remove搭配及阻碍含义不相容，未得到普通读法。"
+            },
+            {
+              "id": "bridge",
+              "filled": "The new law aims to remove every bridge that keeps women out of science.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "bridge that keeps women out of science与remove搭配及阻碍含义不相容，未得到普通读法。"
+            },
+            {
+              "id": "signal",
+              "filled": "The new law aims to remove every signal that keeps women out of science.",
+              "judgement": "context-sensitive",
+              "reason": "排斥性的环境信号可以阻止女性进入科学领域，但remove every signal的具体制度含义需二审。"
+            },
+            {
+              "id": "talent",
+              "filled": "The new law aims to remove every talent that keeps women out of science.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "talent that keeps women out of science与remove搭配及阻碍含义不相容，未得到普通读法。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-dependency-revision-and-secondary-check",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "alphabet",
+      "entryHash": "05abfbacfe9a93a3ea0d7fbd4b122efe79578461eb55a17406463ef77f6d2acc",
+      "sourceFile": "content/drafts/generated-c39854707bba-00001.json",
+      "statusObserved": "draft",
+      "selection": "fixed-seed-random",
+      "fieldReview": {
+        "meaning": "字母表/一套字母为常用义。",
+        "pos": "n.正确。",
+        "phonetic": "所列读音未见确定错误。",
+        "forms": "alphabets正确。",
+        "translation": "三句基本对应；C3保留A/Z字母，未泄露目标英文词。"
+      },
+      "confirmedAlternativeCount": 1,
+      "confirmedAlternatives": [
+        {
+          "contextId": "alphabet|context|0",
+          "cloze": "Children learn the ____ before they learn to read words.",
+          "id": "grammar",
+          "filled": "Children learn the grammar before they learn to read words.",
+          "judgement": "confirmed",
+          "reason": "儿童在识字前习得口语语法是正常的教育/语言发展读法。完整英文无需中文目标提示也可成立。"
+        }
+      ],
+      "secondaryCheckCount": 2,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "alphabet",
+          "id": "dictionary",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "alphabet",
+          "id": "sentence",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "alphabet",
+          "id": "grammar",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "alphabet",
+          "id": "paragraph",
+          "category": "unresolved"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "alphabet|context|0",
+          "senseId": "alphabet",
+          "contextNo": 1,
+          "cloze": "Children learn the ____ before they learn to read words.",
+          "targetFilled": "Children learn the alphabet before they learn to read words.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "孩子们在学会读单词之前先学字母表。",
+          "distractors": [
+            {
+              "id": "dictionary",
+              "filled": "Children learn the dictionary before they learn to read words.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "在一般读写发展读法中，先学dictionary再学读词不构成该句的正常教学关系。"
+            },
+            {
+              "id": "sentence",
+              "filled": "Children learn the sentence before they learn to read words.",
+              "judgement": "context-sensitive",
+              "reason": "先学会口头句子再识别书面词也可能成立，但the sentence需要更具体的课堂指代，故不计确定反例。"
+            },
+            {
+              "id": "grammar",
+              "filled": "Children learn the grammar before they learn to read words.",
+              "judgement": "confirmed",
+              "reason": "儿童在识字前习得口语语法是正常的教育/语言发展读法。完整英文无需中文目标提示也可成立。"
+            },
+            {
+              "id": "paragraph",
+              "filled": "Children learn the paragraph before they learn to read words.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "在一般读写发展读法中，先学paragraph再学读词不构成该句的正常教学关系。"
+            }
+          ]
+        },
+        {
+          "contextId": "alphabet|context|1",
+          "senseId": "alphabet",
+          "contextNo": 2,
+          "cloze": "English uses the Latin ____, while Greek uses a different one.",
+          "targetFilled": "English uses the Latin alphabet, while Greek uses a different one.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "英语使用拉丁字母表，而希腊语使用另一种。",
+          "distractors": [
+            {
+              "id": "dictionary",
+              "filled": "English uses the Latin dictionary, while Greek uses a different one.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "English uses the Latin dictionary不能在一般语言系统读法下与Greek uses a different one自然对应。"
+            },
+            {
+              "id": "sentence",
+              "filled": "English uses the Latin sentence, while Greek uses a different one.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "English uses the Latin sentence不能在一般语言系统读法下与Greek uses a different one自然对应。"
+            },
+            {
+              "id": "grammar",
+              "filled": "English uses the Latin grammar, while Greek uses a different one.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "English uses the Latin grammar不能在一般语言系统读法下与Greek uses a different one自然对应。"
+            },
+            {
+              "id": "paragraph",
+              "filled": "English uses the Latin paragraph, while Greek uses a different one.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "English uses the Latin paragraph不能在一般语言系统读法下与Greek uses a different one自然对应。"
+            }
+          ]
+        },
+        {
+          "contextId": "alphabet|context|2",
+          "senseId": "alphabet",
+          "contextNo": 3,
+          "cloze": "Our teacher wrote the whole ____ on the board, from A to Z.",
+          "targetFilled": "Our teacher wrote the whole alphabet on the board, from A to Z.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "老师把整个字母表从A到Z写在了黑板上。",
+          "distractors": [
+            {
+              "id": "dictionary",
+              "filled": "Our teacher wrote the whole dictionary on the board, from A to Z.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "whole dictionary on the board, from A to Z缺少普通、无需另加场景的读法。"
+            },
+            {
+              "id": "sentence",
+              "filled": "Our teacher wrote the whole sentence on the board, from A to Z.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "whole sentence on the board, from A to Z缺少普通、无需另加场景的读法。"
+            },
+            {
+              "id": "grammar",
+              "filled": "Our teacher wrote the whole grammar on the board, from A to Z.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "whole grammar on the board, from A to Z缺少普通、无需另加场景的读法。"
+            },
+            {
+              "id": "paragraph",
+              "filled": "Our teacher wrote the whole paragraph on the board, from A to Z.",
+              "judgement": "context-sensitive",
+              "reason": "from A to Z也可作“全部”的习语，但与whole paragraph同时使用较冗余，保留待二审。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-language-and-dependency-revision",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "beat",
+      "entryHash": "d74c25bbd2f45a3ea1917b1526a6245507e3e93566e2a966c53616f855eb07e8",
+      "sourceFile": "content/drafts/generated-c39854707bba-00002.json",
+      "statusObserved": "draft",
+      "selection": "fixed-seed-random",
+      "fieldReview": {
+        "meaning": "打败和敲打都是常用义，但属于可以拆开的两个教学义项；建议审校时决定是否拆分。",
+        "pos": "v.与三个语境一致。",
+        "phonetic": "/biːt/正确。",
+        "forms": "beats/beaten/beating正确。过去式beat与原形相同，当前规则不重复保存原形，不能把未重复列beat误报为缺失。",
+        "translation": "三句基本对应。C1将过去进球与未来决赛并列，未唯一限制未来动作。"
+      },
+      "confirmedAlternativeCount": 1,
+      "confirmedAlternatives": [
+        {
+          "contextId": "beat|context|0",
+          "cloze": "Our team scored three goals and will ____ theirs in the final match tomorrow.",
+          "id": "join",
+          "filled": "Our team scored three goals and will join theirs in the final match tomorrow.",
+          "judgement": "confirmed",
+          "reason": "join theirs in the final match可表示与对方队伍会师决赛；先前进了三球与晋级决赛相容，并不必然表示打败对方。"
+        }
+      ],
+      "secondaryCheckCount": 1,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "beat",
+          "id": "join",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "beat",
+          "id": "serve",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "beat",
+          "id": "copy",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "beat",
+          "id": "thank",
+          "category": "unresolved"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "beat|context|0",
+          "senseId": "beat",
+          "contextNo": 1,
+          "cloze": "Our team scored three goals and will ____ theirs in the final match tomorrow.",
+          "targetFilled": "Our team scored three goals and will beat theirs in the final match tomorrow.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "我们队进了三个球，明天将在决赛中打败他们队。",
+          "distractors": [
+            {
+              "id": "join",
+              "filled": "Our team scored three goals and will join theirs in the final match tomorrow.",
+              "judgement": "confirmed",
+              "reason": "join theirs in the final match可表示与对方队伍会师决赛；先前进了三球与晋级决赛相容，并不必然表示打败对方。"
+            },
+            {
+              "id": "serve",
+              "filled": "Our team scored three goals and will serve theirs in the final match tomorrow.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "scored three goals与serve theirs in the final match的常见体育搭配不自然。"
+            },
+            {
+              "id": "copy",
+              "filled": "Our team scored three goals and will copy theirs in the final match tomorrow.",
+              "judgement": "context-sensitive",
+              "reason": "copy another team可以指模仿其战术，但theirs直接指team而非style，需核对自然程度。"
+            },
+            {
+              "id": "thank",
+              "filled": "Our team scored three goals and will thank theirs in the final match tomorrow.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "scored three goals与thank theirs in the final match的常见体育搭配不自然。"
+            }
+          ]
+        },
+        {
+          "contextId": "beat|context|1",
+          "senseId": "beat",
+          "contextNo": 2,
+          "cloze": "Please ____ the drum twice before the song begins.",
+          "targetFilled": "Please beat the drum twice before the song begins.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "歌曲开始前请敲两下鼓。",
+          "distractors": [
+            {
+              "id": "join",
+              "filled": "Please join the drum twice before the song begins.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "join the drum twice不能在普通鼓乐演奏读法下成立。"
+            },
+            {
+              "id": "serve",
+              "filled": "Please serve the drum twice before the song begins.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "serve the drum twice不能在普通鼓乐演奏读法下成立。"
+            },
+            {
+              "id": "copy",
+              "filled": "Please copy the drum twice before the song begins.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "copy the drum twice不能在普通鼓乐演奏读法下成立。"
+            },
+            {
+              "id": "thank",
+              "filled": "Please thank the drum twice before the song begins.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "thank the drum twice不能在普通鼓乐演奏读法下成立。"
+            }
+          ]
+        },
+        {
+          "contextId": "beat|context|2",
+          "senseId": "beat",
+          "contextNo": 3,
+          "cloze": "No one expected the weaker side to ____ the champions, yet the final score was three to one.",
+          "targetFilled": "No one expected the weaker side to beat the champions, yet the final score was three to one.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "没人料到较弱的一方会打败冠军队，可最终比分是三比一。",
+          "distractors": [
+            {
+              "id": "join",
+              "filled": "No one expected the weaker side to join the champions, yet the final score was three to one.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "weaker side to join the champions与yet及三比一比分的逻辑衔接不自然。"
+            },
+            {
+              "id": "serve",
+              "filled": "No one expected the weaker side to serve the champions, yet the final score was three to one.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "weaker side to serve the champions与yet及三比一比分的逻辑衔接不自然。"
+            },
+            {
+              "id": "copy",
+              "filled": "No one expected the weaker side to copy the champions, yet the final score was three to one.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "weaker side to copy the champions与yet及三比一比分的逻辑衔接不自然。"
+            },
+            {
+              "id": "thank",
+              "filled": "No one expected the weaker side to thank the champions, yet the final score was three to one.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "weaker side to thank the champions与yet及三比一比分的逻辑衔接不自然。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-language-and-dependency-revision",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "baby",
+      "entryHash": "e3883ecec7ad840856ee9da017783807e9f609c277d2844736fe4bc79f12fdd9",
+      "sourceFile": "content/drafts/generated-c39854707bba-00001.json",
+      "statusObserved": "draft",
+      "selection": "fixed-seed-random",
+      "fieldReview": {
+        "meaning": "婴儿/婴孩正确，但milk/head support/arrive均不能单独确保对象就是婴儿。",
+        "pos": "展示的义项为n.。",
+        "phonetic": "美/英/ˈbeɪbi/未见确定错误。",
+        "forms": "babies为名词复数；babying/babied属于同一拼写的动词baby。词条级形式可存在，详情宜标明词性，不能把后两项称为名词变形。",
+        "translation": "英文本身给定she/his，译文没有额外推断性别。C3把arrive具体译作降生，忠实于目标读法，但英文也能表示普通访客到达。"
+      },
+      "confirmedAlternativeCount": 6,
+      "confirmedAlternatives": [
+        {
+          "contextId": "baby|context|0",
+          "cloze": "The ____ cried loudly because she was hungry and wanted milk.",
+          "id": "student",
+          "filled": "The student cried loudly because she was hungry and wanted milk.",
+          "judgement": "confirmed",
+          "reason": "学生可以是会因饥饿、想喝奶而哭的儿童；英文没有年龄或新生儿线索排除这一常见读法。"
+        },
+        {
+          "contextId": "baby|context|1",
+          "cloze": "Please hold the ____ carefully and support his head with your hand.",
+          "id": "adult",
+          "filled": "Please hold the adult carefully and support his head with your hand.",
+          "judgement": "confirmed",
+          "reason": "照护或搬扶受伤/虚弱成年人时，小心抱扶并托住头部是常见指令；该句没有婴儿专属动作。"
+        },
+        {
+          "contextId": "baby|context|1",
+          "cloze": "Please hold the ____ carefully and support his head with your hand.",
+          "id": "student",
+          "filled": "Please hold the student carefully and support his head with your hand.",
+          "judgement": "confirmed",
+          "reason": "学校照护受伤学生时，这是一句正常的搬扶指令，support his head不限定婴儿。"
+        },
+        {
+          "contextId": "baby|context|1",
+          "cloze": "Please hold the ____ carefully and support his head with your hand.",
+          "id": "teacher",
+          "filled": "Please hold the teacher carefully and support his head with your hand.",
+          "judgement": "confirmed",
+          "reason": "照护受伤教师时句子可自然成立；职业名词不会使托扶头部在英语中不成立。"
+        },
+        {
+          "contextId": "baby|context|1",
+          "cloze": "Please hold the ____ carefully and support his head with your hand.",
+          "id": "worker",
+          "filled": "Please hold the worker carefully and support his head with your hand.",
+          "judgement": "confirmed",
+          "reason": "照护受伤工人时句子可自然成立，头部支撑不是婴儿专属语义。"
+        },
+        {
+          "contextId": "baby|context|2",
+          "cloze": "The young couple bought a small bed for the ____ who would arrive in two months.",
+          "id": "student",
+          "filled": "The young couple bought a small bed for the student who would arrive in two months.",
+          "judgement": "confirmed",
+          "reason": "年轻夫妇为两个月后到来的寄宿/交换学生买小床是普通生活场景；arrive不是born的同义限定。"
+        }
+      ],
+      "secondaryCheckCount": 6,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "baby",
+          "id": "adult",
+          "category": "same-file",
+          "file": "generated-c39854707bba-00001.json",
+          "word": "adult",
+          "meaning": "成年人"
+        },
+        {
+          "senseId": "baby",
+          "id": "student",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "baby",
+          "id": "teacher",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "baby",
+          "id": "worker",
+          "category": "unresolved"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "baby|context|0",
+          "senseId": "baby",
+          "contextNo": 1,
+          "cloze": "The ____ cried loudly because she was hungry and wanted milk.",
+          "targetFilled": "The baby cried loudly because she was hungry and wanted milk.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "这个婴儿大声哭闹，因为她饿了，想吃奶。",
+          "distractors": [
+            {
+              "id": "adult",
+              "filled": "The adult cried loudly because she was hungry and wanted milk.",
+              "judgement": "context-sensitive",
+              "reason": "成年人饥饿想喝奶也可能哭，但通常还需情绪/照护背景；不计确定反例。"
+            },
+            {
+              "id": "student",
+              "filled": "The student cried loudly because she was hungry and wanted milk.",
+              "judgement": "confirmed",
+              "reason": "学生可以是会因饥饿、想喝奶而哭的儿童；英文没有年龄或新生儿线索排除这一常见读法。"
+            },
+            {
+              "id": "teacher",
+              "filled": "The teacher cried loudly because she was hungry and wanted milk.",
+              "judgement": "context-sensitive",
+              "reason": "语法可成立，但教师因饥饿想喝奶而哭通常需要额外情绪背景；不计确定反例。"
+            },
+            {
+              "id": "worker",
+              "filled": "The worker cried loudly because she was hungry and wanted milk.",
+              "judgement": "context-sensitive",
+              "reason": "语法可成立，但需要额外情绪或照护背景；不计确定反例。"
+            }
+          ]
+        },
+        {
+          "contextId": "baby|context|1",
+          "senseId": "baby",
+          "contextNo": 2,
+          "cloze": "Please hold the ____ carefully and support his head with your hand.",
+          "targetFilled": "Please hold the baby carefully and support his head with your hand.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "请小心抱住这个婴儿，用手托住他的头。",
+          "distractors": [
+            {
+              "id": "adult",
+              "filled": "Please hold the adult carefully and support his head with your hand.",
+              "judgement": "confirmed",
+              "reason": "照护或搬扶受伤/虚弱成年人时，小心抱扶并托住头部是常见指令；该句没有婴儿专属动作。"
+            },
+            {
+              "id": "student",
+              "filled": "Please hold the student carefully and support his head with your hand.",
+              "judgement": "confirmed",
+              "reason": "学校照护受伤学生时，这是一句正常的搬扶指令，support his head不限定婴儿。"
+            },
+            {
+              "id": "teacher",
+              "filled": "Please hold the teacher carefully and support his head with your hand.",
+              "judgement": "confirmed",
+              "reason": "照护受伤教师时句子可自然成立；职业名词不会使托扶头部在英语中不成立。"
+            },
+            {
+              "id": "worker",
+              "filled": "Please hold the worker carefully and support his head with your hand.",
+              "judgement": "confirmed",
+              "reason": "照护受伤工人时句子可自然成立，头部支撑不是婴儿专属语义。"
+            }
+          ]
+        },
+        {
+          "contextId": "baby|context|2",
+          "senseId": "baby",
+          "contextNo": 3,
+          "cloze": "The young couple bought a small bed for the ____ who would arrive in two months.",
+          "targetFilled": "The young couple bought a small bed for the baby who would arrive in two months.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "这对年轻夫妇为两个月后即将降生的宝宝买了一张小床。",
+          "distractors": [
+            {
+              "id": "adult",
+              "filled": "The young couple bought a small bed for the adult who would arrive in two months.",
+              "judgement": "context-sensitive",
+              "reason": "可以指将到访的成年客人，但the adult的具体指代不如student直接，作为待二审读法。"
+            },
+            {
+              "id": "student",
+              "filled": "The young couple bought a small bed for the student who would arrive in two months.",
+              "judgement": "confirmed",
+              "reason": "年轻夫妇为两个月后到来的寄宿/交换学生买小床是普通生活场景；arrive不是born的同义限定。"
+            },
+            {
+              "id": "teacher",
+              "filled": "The young couple bought a small bed for the teacher who would arrive in two months.",
+              "judgement": "context-sensitive",
+              "reason": "可能指借宿教师，但需要补充住宿关系；不计确定反例。"
+            },
+            {
+              "id": "worker",
+              "filled": "The young couple bought a small bed for the worker who would arrive in two months.",
+              "judgement": "context-sensitive",
+              "reason": "可能指住家的雇员，但需要补充雇佣/住宿关系；不计确定反例。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-language-and-dependency-revision",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "aptitude",
+      "entryHash": "830d49fbcae92a7e143937e6e592b8ac282f8d16343b0da9491607b4ecb9916b",
+      "sourceFile": "content/drafts/generated-c39854707bba-00001.json",
+      "statusObserved": "draft",
+      "selection": "fixed-seed-random",
+      "fieldReview": {
+        "meaning": "天资/才能正确。",
+        "pos": "n.正确。",
+        "phonetic": "英音含/j/、美音不含/j/的标注未见确定错误。",
+        "forms": "aptitudes正确。",
+        "translation": "三句与目标读法基本对应。"
+      },
+      "confirmedAlternativeCount": 0,
+      "confirmedAlternatives": [],
+      "secondaryCheckCount": 2,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "aptitude",
+          "id": "attitude",
+          "category": "same-file",
+          "file": "generated-c39854707bba-00001.json",
+          "word": "attitude",
+          "meaning": "态度；看法"
+        },
+        {
+          "senseId": "aptitude",
+          "id": "altitude",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "aptitude",
+          "id": "gratitude",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "aptitude",
+          "id": "latitude",
+          "category": "unresolved"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "aptitude|context|0",
+          "senseId": "aptitude",
+          "contextNo": 1,
+          "cloze": "She showed a natural ____ for music from an early age.",
+          "targetFilled": "She showed a natural aptitude for music from an early age.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "她从小就显露出音乐方面的天资。",
+          "distractors": [
+            {
+              "id": "attitude",
+              "filled": "She showed a natural attitude for music from an early age.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "attitude通常接toward/to该活动，原句for补语不自然。"
+            },
+            {
+              "id": "altitude",
+              "filled": "She showed a natural altitude for music from an early age.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "altitude表示高度，不能自然支配这里的for music/learning/solving补语。"
+            },
+            {
+              "id": "gratitude",
+              "filled": "She showed a natural gratitude for music from an early age.",
+              "judgement": "context-sensitive",
+              "reason": "gratitude for music可表示对音乐的感激，但a natural gratitude不是最常见搭配；不计确定反例。"
+            },
+            {
+              "id": "latitude",
+              "filled": "She showed a natural latitude for music from an early age.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "latitude表示纬度或自由范围，与能力测试/音乐天资的搭配缺乏自然读法。"
+            }
+          ]
+        },
+        {
+          "contextId": "aptitude|context|1",
+          "senseId": "aptitude",
+          "contextNo": 2,
+          "cloze": "The test is designed to measure your ____ for learning languages.",
+          "targetFilled": "The test is designed to measure your aptitude for learning languages.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "这项测试旨在衡量你学习语言的天资。",
+          "distractors": [
+            {
+              "id": "attitude",
+              "filled": "The test is designed to measure your attitude for learning languages.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "attitude通常接toward/to该活动，原句for补语不自然。"
+            },
+            {
+              "id": "altitude",
+              "filled": "The test is designed to measure your altitude for learning languages.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "altitude表示高度，不能自然支配这里的for music/learning/solving补语。"
+            },
+            {
+              "id": "gratitude",
+              "filled": "The test is designed to measure your gratitude for learning languages.",
+              "judgement": "context-sensitive",
+              "reason": "心理问卷可以测量对学习经历的感激，但原句未给出问卷目的，需二审。"
+            },
+            {
+              "id": "latitude",
+              "filled": "The test is designed to measure your latitude for learning languages.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "latitude表示纬度或自由范围，与能力测试/音乐天资的搭配缺乏自然读法。"
+            }
+          ]
+        },
+        {
+          "contextId": "aptitude|context|2",
+          "senseId": "aptitude",
+          "contextNo": 3,
+          "cloze": "His ____ for solving difficult math problems impressed all the teachers.",
+          "targetFilled": "His aptitude for solving difficult math problems impressed all the teachers.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "他解决数学难题的才能给所有老师留下了深刻印象。",
+          "distractors": [
+            {
+              "id": "attitude",
+              "filled": "His attitude for solving difficult math problems impressed all the teachers.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "attitude通常接toward/to该活动，原句for补语不自然。"
+            },
+            {
+              "id": "altitude",
+              "filled": "His altitude for solving difficult math problems impressed all the teachers.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "altitude表示高度，不能自然支配这里的for music/learning/solving补语。"
+            },
+            {
+              "id": "gratitude",
+              "filled": "His gratitude for solving difficult math problems impressed all the teachers.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "gratitude在这里的具体感激对象或原因不充分。"
+            },
+            {
+              "id": "latitude",
+              "filled": "His latitude for solving difficult math problems impressed all the teachers.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "latitude表示纬度或自由范围，与能力测试/音乐天资的搭配缺乏自然读法。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-dependency-revision-and-secondary-check",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "about",
+      "entryHash": "718e46438e42f5ef5ab8285e8957087ca4a81a47c4f761fd90123ebb0db1e185",
+      "sourceFile": "content/drafts/generated-c39854707bba-00001.json",
+      "statusObserved": "draft",
+      "selection": "high-risk",
+      "riskReason": "高频介词，多个介词能改变句意但仍构成正常英文。",
+      "fieldReview": {
+        "meaning": "关于/有关与三个目标读法一致。",
+        "pos": "prep.正确。",
+        "phonetic": "/əˈbaʊt/未见确定错误。",
+        "forms": "介词无必需屈折变化。",
+        "translation": "三句与目标读法对应，但不能用这些译文排除without等英文另解。"
+      },
+      "confirmedAlternativeCount": 1,
+      "confirmedAlternatives": [
+        {
+          "contextId": "about|context|2",
+          "cloze": "We had a long talk ____ the plan for next term, and everyone shared ideas.",
+          "id": "without",
+          "filled": "We had a long talk without the plan for next term, and everyone shared ideas.",
+          "judgement": "confirmed",
+          "reason": "without the plan可表示开会讨论时没有计划文件/尚无既定计划，everyone shared ideas与此相容；完整英文仍自然。"
+        }
+      ],
+      "secondaryCheckCount": 1,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "about",
+          "id": "against",
+          "category": "same-file",
+          "file": "generated-c39854707bba-00001.json",
+          "word": "against",
+          "meaning": "反对；违反"
+        },
+        {
+          "senseId": "about",
+          "id": "between",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "about",
+          "id": "through",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "about",
+          "id": "without",
+          "category": "unresolved"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "about|context|0",
+          "senseId": "about",
+          "contextNo": 1,
+          "cloze": "This book is ____ the history of ancient China.",
+          "targetFilled": "This book is about the history of ancient China.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "这本书是关于中国古代历史的。",
+          "distractors": [
+            {
+              "id": "against",
+              "filled": "This book is against the history of ancient China.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "is against the history of ancient China未形成自然的书籍主题或空间关系。"
+            },
+            {
+              "id": "between",
+              "filled": "This book is between the history of ancient China.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "is between the history of ancient China未形成自然的书籍主题或空间关系。"
+            },
+            {
+              "id": "through",
+              "filled": "This book is through the history of ancient China.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "is through the history of ancient China未形成自然的书籍主题或空间关系。"
+            },
+            {
+              "id": "without",
+              "filled": "This book is without the history of ancient China.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "is without the history of ancient China未形成自然的书籍主题或空间关系。"
+            }
+          ]
+        },
+        {
+          "contextId": "about|context|1",
+          "senseId": "about",
+          "contextNo": 2,
+          "cloze": "The teacher asked us to write a short report ____ air pollution.",
+          "targetFilled": "The teacher asked us to write a short report about air pollution.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "老师让我们写一篇关于空气污染的简短报告。",
+          "distractors": [
+            {
+              "id": "against",
+              "filled": "The teacher asked us to write a short report against air pollution.",
+              "judgement": "context-sensitive",
+              "reason": "report against air pollution可能被理解为反污染倡议，但report against通常需要更明确的反对对象或用途；不计确定反例。"
+            },
+            {
+              "id": "between",
+              "filled": "The teacher asked us to write a short report between air pollution.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "write a report between air pollution在该句中缺少自然的补语/修饰关系。"
+            },
+            {
+              "id": "through",
+              "filled": "The teacher asked us to write a short report through air pollution.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "write a report through air pollution在该句中缺少自然的补语/修饰关系。"
+            },
+            {
+              "id": "without",
+              "filled": "The teacher asked us to write a short report without air pollution.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "write a report without air pollution在该句中缺少自然的补语/修饰关系。"
+            }
+          ]
+        },
+        {
+          "contextId": "about|context|2",
+          "senseId": "about",
+          "contextNo": 3,
+          "cloze": "We had a long talk ____ the plan for next term, and everyone shared ideas.",
+          "targetFilled": "We had a long talk about the plan for next term, and everyone shared ideas.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "我们就下学期的计划谈了很久，每个人都分享了想法。",
+          "distractors": [
+            {
+              "id": "against",
+              "filled": "We had a long talk against the plan for next term, and everyone shared ideas.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "a long talk against the plan在该句中不是自然的常用搭配。"
+            },
+            {
+              "id": "between",
+              "filled": "We had a long talk between the plan for next term, and everyone shared ideas.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "a long talk between the plan在该句中不是自然的常用搭配。"
+            },
+            {
+              "id": "through",
+              "filled": "We had a long talk through the plan for next term, and everyone shared ideas.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "a long talk through the plan在该句中不是自然的常用搭配。"
+            },
+            {
+              "id": "without",
+              "filled": "We had a long talk without the plan for next term, and everyone shared ideas.",
+              "judgement": "confirmed",
+              "reason": "without the plan可表示开会讨论时没有计划文件/尚无既定计划，everyone shared ideas与此相容；完整英文仍自然。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-language-and-dependency-revision",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "at",
+      "entryHash": "cdd2890fee28e4d6290b272d6fd17560308f749f422d8cc614dc443a7026e195",
+      "sourceFile": "content/drafts/generated-c39854707bba-00001.json",
+      "statusObserved": "draft",
+      "selection": "high-risk",
+      "riskReason": "地点介词重叠；see someone to与see someone at可能同形异构。",
+      "fieldReview": {
+        "meaning": "表示地点/时间正确。",
+        "pos": "prep.正确。",
+        "phonetic": "/æt/是合法强读式，实际连读可弱读/ət/，未列弱读不直接构成错误。",
+        "forms": "介词无必需屈折变化。",
+        "translation": "三句与at读法对应；C2改用in或to后存在另一正常英文读法。"
+      },
+      "confirmedAlternativeCount": 2,
+      "confirmedAlternatives": [
+        {
+          "contextId": "at|context|1",
+          "cloze": "I will see you ____ the airport entrance, right next to the information desk.",
+          "id": "in",
+          "filled": "I will see you in the airport entrance, right next to the information desk.",
+          "judgement": "confirmed",
+          "reason": "in the airport entrance可定位人在入口空间内，后面的information desk进一步支持空间读法；不必限定at。"
+        },
+        {
+          "contextId": "at|context|1",
+          "cloze": "I will see you ____ the airport entrance, right next to the information desk.",
+          "id": "to",
+          "filled": "I will see you to the airport entrance, right next to the information desk.",
+          "judgement": "confirmed",
+          "reason": "see someone to a place是“送某人到某处”的常用结构；I will see you to the airport entrance是自然英文。"
+        }
+      ],
+      "secondaryCheckCount": 1,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "at",
+          "id": "in",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "at",
+          "id": "on",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "at",
+          "id": "to",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "at",
+          "id": "for",
+          "category": "unresolved"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "at|context|0",
+          "senseId": "at",
+          "contextNo": 1,
+          "cloze": "The train arrives ____ noon, so we should be there before twelve.",
+          "targetFilled": "The train arrives at noon, so we should be there before twelve.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "火车中午到站，所以我们得在十二点前到那里。",
+          "distractors": [
+            {
+              "id": "in",
+              "filled": "The train arrives in noon, so we should be there before twelve.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "in noon/midnight不是这里的标准时间介词搭配。"
+            },
+            {
+              "id": "on",
+              "filled": "The train arrives on noon, so we should be there before twelve.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "on noon/midnight不是这里的标准时间介词搭配。"
+            },
+            {
+              "id": "to",
+              "filled": "The train arrives to noon, so we should be there before twelve.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "to noon/midnight不是这里的标准时间介词搭配。"
+            },
+            {
+              "id": "for",
+              "filled": "The train arrives for noon, so we should be there before twelve.",
+              "judgement": "context-sensitive",
+              "reason": "for noon在部分英式用法中可表示赶在中午，但arrives for noon的自然程度有地域差异；不计确定反例。"
+            }
+          ]
+        },
+        {
+          "contextId": "at|context|1",
+          "senseId": "at",
+          "contextNo": 2,
+          "cloze": "I will see you ____ the airport entrance, right next to the information desk.",
+          "targetFilled": "I will see you at the airport entrance, right next to the information desk.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "我在机场入口见你，就在问询台旁边。",
+          "distractors": [
+            {
+              "id": "in",
+              "filled": "I will see you in the airport entrance, right next to the information desk.",
+              "judgement": "confirmed",
+              "reason": "in the airport entrance可定位人在入口空间内，后面的information desk进一步支持空间读法；不必限定at。"
+            },
+            {
+              "id": "on",
+              "filled": "I will see you on the airport entrance, right next to the information desk.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "see you on the airport entrance不构成该句的普通地点/护送读法。"
+            },
+            {
+              "id": "to",
+              "filled": "I will see you to the airport entrance, right next to the information desk.",
+              "judgement": "confirmed",
+              "reason": "see someone to a place是“送某人到某处”的常用结构；I will see you to the airport entrance是自然英文。"
+            },
+            {
+              "id": "for",
+              "filled": "I will see you for the airport entrance, right next to the information desk.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "see you for the airport entrance不构成该句的普通地点/护送读法。"
+            }
+          ]
+        },
+        {
+          "contextId": "at|context|2",
+          "senseId": "at",
+          "contextNo": 3,
+          "cloze": "The fireworks start ____ midnight, so the square will be full of people then.",
+          "targetFilled": "The fireworks start at midnight, so the square will be full of people then.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "烟火在午夜开始，所以那时广场上会挤满人。",
+          "distractors": [
+            {
+              "id": "in",
+              "filled": "The fireworks start in midnight, so the square will be full of people then.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "in noon/midnight不是这里的标准时间介词搭配。"
+            },
+            {
+              "id": "on",
+              "filled": "The fireworks start on midnight, so the square will be full of people then.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "on noon/midnight不是这里的标准时间介词搭配。"
+            },
+            {
+              "id": "to",
+              "filled": "The fireworks start to midnight, so the square will be full of people then.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "to noon/midnight不是这里的标准时间介词搭配。"
+            },
+            {
+              "id": "for",
+              "filled": "The fireworks start for midnight, so the square will be full of people then.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "for noon/midnight不是这里的标准时间介词搭配。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-language-and-dependency-revision",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "before",
+      "entryHash": "77e619552fd0ba40bd9c3db80c62c025772781b4c31fe6181637c42f3fad681c",
+      "sourceFile": "content/drafts/generated-c39854707bba-00002.json",
+      "statusObserved": "draft",
+      "selection": "high-risk",
+      "riskReason": "时间关系与截止日的逻辑约束。",
+      "fieldReview": {
+        "meaning": "在……之前正确。",
+        "pos": "prep.与空位后一项名词/时间短语一致。",
+        "phonetic": "美/英所列读音未见确定错误。",
+        "forms": "介词无必需屈折变化。",
+        "translation": "三句基本对应。C3的deadline Friday通常可包括Friday当天，而before Friday不包括当天；宜明确截止时点，作为语境精度问题，非已确认的候选双答案。"
+      },
+      "confirmedAlternativeCount": 0,
+      "confirmedAlternatives": [],
+      "secondaryCheckCount": 0,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "before",
+          "id": "after",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "before",
+          "id": "behind",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "before",
+          "id": "beside",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "before",
+          "id": "against",
+          "category": "sibling-file",
+          "file": "generated-c39854707bba-00001.json",
+          "word": "against",
+          "meaning": "反对；违反"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "before|context|0",
+          "senseId": "before",
+          "contextNo": 1,
+          "cloze": "The store closes at 9 p.m., so you must buy milk ____ 9 p.m.",
+          "targetFilled": "The store closes at 9 p.m., so you must buy milk before 9 p.m.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "商店晚上9点关门，所以你必须在晚上9点之前买牛奶。",
+          "distractors": [
+            {
+              "id": "after",
+              "filled": "The store closes at 9 p.m., so you must buy milk after 9 p.m.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "前句关门、发车或截止时点与so引出的after要求在普通办事/乘车/交稿语境中冲突。"
+            },
+            {
+              "id": "behind",
+              "filled": "The store closes at 9 p.m., so you must buy milk behind 9 p.m.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "behind 9 p.m.不是这里自然的时间先后表达。"
+            },
+            {
+              "id": "beside",
+              "filled": "The store closes at 9 p.m., so you must buy milk beside 9 p.m.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "beside 9 p.m.不是这里自然的时间先后表达。"
+            },
+            {
+              "id": "against",
+              "filled": "The store closes at 9 p.m., so you must buy milk against 9 p.m.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "against 9 p.m.不是这里自然的时间先后表达。"
+            }
+          ]
+        },
+        {
+          "contextId": "before|context|1",
+          "senseId": "before",
+          "contextNo": 2,
+          "cloze": "The train departs at 8:00, so we need to be at the station ____ 8:00.",
+          "targetFilled": "The train departs at 8:00, so we need to be at the station before 8:00.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "火车8点出发，所以我们需要在8点之前到达车站。",
+          "distractors": [
+            {
+              "id": "after",
+              "filled": "The train departs at 8:00, so we need to be at the station after 8:00.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "前句关门、发车或截止时点与so引出的after要求在普通办事/乘车/交稿语境中冲突。"
+            },
+            {
+              "id": "behind",
+              "filled": "The train departs at 8:00, so we need to be at the station behind 8:00.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "behind 8:00不是这里自然的时间先后表达。"
+            },
+            {
+              "id": "beside",
+              "filled": "The train departs at 8:00, so we need to be at the station beside 8:00.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "beside 8:00不是这里自然的时间先后表达。"
+            },
+            {
+              "id": "against",
+              "filled": "The train departs at 8:00, so we need to be at the station against 8:00.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "against 8:00不是这里自然的时间先后表达。"
+            }
+          ]
+        },
+        {
+          "contextId": "before|context|2",
+          "senseId": "before",
+          "contextNo": 3,
+          "cloze": "The deadline is Friday, so you have to submit your essay ____ Friday.",
+          "targetFilled": "The deadline is Friday, so you have to submit your essay before Friday.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "截止日期是星期五，所以你必须在星期五之前提交论文。",
+          "distractors": [
+            {
+              "id": "after",
+              "filled": "The deadline is Friday, so you have to submit your essay after Friday.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "前句关门、发车或截止时点与so引出的after要求在普通办事/乘车/交稿语境中冲突。"
+            },
+            {
+              "id": "behind",
+              "filled": "The deadline is Friday, so you have to submit your essay behind Friday.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "behind Friday不是这里自然的时间先后表达。"
+            },
+            {
+              "id": "beside",
+              "filled": "The deadline is Friday, so you have to submit your essay beside Friday.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "beside Friday不是这里自然的时间先后表达。"
+            },
+            {
+              "id": "against",
+              "filled": "The deadline is Friday, so you have to submit your essay against Friday.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "against Friday不是这里自然的时间先后表达。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-dependency-revision-and-secondary-check",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "being",
+      "entryHash": "8917c969cbd009df61cc2030784aebfcfee620fe2e6dd4c2320d488e2f721170",
+      "sourceFile": "content/drafts/generated-c39854707bba-00002.json",
+      "statusObserved": "draft",
+      "selection": "high-risk",
+      "riskReason": "动名词/独立名词及living object等边界。",
+      "fieldReview": {
+        "meaning": "生物/人是being的名词义，三句都在该范围。",
+        "pos": "n.正确；不是把本条当be的进行形式。",
+        "phonetic": "所列美/英读音未见确定错误。",
+        "forms": "beings为名词复数，正确。",
+        "translation": "三句与目标读法基本对应。"
+      },
+      "confirmedAlternativeCount": 0,
+      "confirmedAlternatives": [],
+      "secondaryCheckCount": 1,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "being",
+          "id": "object",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "being",
+          "id": "machine",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "being",
+          "id": "tool",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "being",
+          "id": "vehicle",
+          "category": "unresolved"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "being|context|0",
+          "senseId": "being",
+          "contextNo": 1,
+          "cloze": "A whale is a large ____ that lives in the ocean.",
+          "targetFilled": "A whale is a large being that lives in the ocean.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "鲸鱼是一种生活在海洋里的大型生物。",
+          "distractors": [
+            {
+              "id": "object",
+              "filled": "A whale is a large object that lives in the ocean.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "object living in the ocean/under the sea需要赋予无生命制品生命或另加科幻场景，不能据此当普通替代。"
+            },
+            {
+              "id": "machine",
+              "filled": "A whale is a large machine that lives in the ocean.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "machine living in the ocean/under the sea需要赋予无生命制品生命或另加科幻场景，不能据此当普通替代。"
+            },
+            {
+              "id": "tool",
+              "filled": "A whale is a large tool that lives in the ocean.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "tool living in the ocean/under the sea需要赋予无生命制品生命或另加科幻场景，不能据此当普通替代。"
+            },
+            {
+              "id": "vehicle",
+              "filled": "A whale is a large vehicle that lives in the ocean.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "vehicle living in the ocean/under the sea需要赋予无生命制品生命或另加科幻场景，不能据此当普通替代。"
+            }
+          ]
+        },
+        {
+          "contextId": "being|context|1",
+          "senseId": "being",
+          "contextNo": 2,
+          "cloze": "Scientists found a tiny ____ living deep under the sea.",
+          "targetFilled": "Scientists found a tiny being living deep under the sea.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "科学家们在深海发现了一种微小的生物。",
+          "distractors": [
+            {
+              "id": "object",
+              "filled": "Scientists found a tiny object living deep under the sea.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "object living in the ocean/under the sea需要赋予无生命制品生命或另加科幻场景，不能据此当普通替代。"
+            },
+            {
+              "id": "machine",
+              "filled": "Scientists found a tiny machine living deep under the sea.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "machine living in the ocean/under the sea需要赋予无生命制品生命或另加科幻场景，不能据此当普通替代。"
+            },
+            {
+              "id": "tool",
+              "filled": "Scientists found a tiny tool living deep under the sea.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "tool living in the ocean/under the sea需要赋予无生命制品生命或另加科幻场景，不能据此当普通替代。"
+            },
+            {
+              "id": "vehicle",
+              "filled": "Scientists found a tiny vehicle living deep under the sea.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "vehicle living in the ocean/under the sea需要赋予无生命制品生命或另加科幻场景，不能据此当普通替代。"
+            }
+          ]
+        },
+        {
+          "contextId": "being|context|2",
+          "senseId": "being",
+          "contextNo": 3,
+          "cloze": "Every living ____ needs clean water to stay alive.",
+          "targetFilled": "Every living being needs clean water to stay alive.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "每一个生物都需要干净的水才能存活。",
+          "distractors": [
+            {
+              "id": "object",
+              "filled": "Every living object needs clean water to stay alive.",
+              "judgement": "context-sensitive",
+              "reason": "living object有时泛指有生命物体，但标准表达更常用living thing/being；保留二审，不计确定反例。"
+            },
+            {
+              "id": "machine",
+              "filled": "Every living machine needs clean water to stay alive.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "living machine通常指无生命制品，与need water to stay alive的常见生命体读法不合。"
+            },
+            {
+              "id": "tool",
+              "filled": "Every living tool needs clean water to stay alive.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "living tool通常指无生命制品，与need water to stay alive的常见生命体读法不合。"
+            },
+            {
+              "id": "vehicle",
+              "filled": "Every living vehicle needs clean water to stay alive.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "living vehicle通常指无生命制品，与need water to stay alive的常见生命体读法不合。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-dependency-revision-and-secondary-check",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "attribute",
+      "entryHash": "da856fbb38e5798f93927b45653e61d5d494f9e091a6586840b096a09e4eab8f",
+      "sourceFile": "content/drafts/generated-c39854707bba-00001.json",
+      "statusObserved": "draft",
+      "selection": "high-risk",
+      "riskReason": "常用动词与名词同形，attribute/compare/attach的补语可能重叠。",
+      "fieldReview": {
+        "meaning": "归因/归功于正确，to补语搭配与该动词义一致。",
+        "pos": "v.正确；本轮未把它误作名词首音节重音。",
+        "phonetic": "读音重音在第二音节，与动词一致；美音不写长音符号的体系差异不据此判错。",
+        "forms": "attributes/attributed/attributing正确。",
+        "translation": "三句与目标读法对应，但补语结构也可能允许compare等其他关系。"
+      },
+      "confirmedAlternativeCount": 0,
+      "confirmedAlternatives": [],
+      "secondaryCheckCount": 2,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "attribute",
+          "id": "blame",
+          "category": "published",
+          "word": "blame",
+          "meaning": "责怪；归咎于"
+        },
+        {
+          "senseId": "attribute",
+          "id": "compare",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "attribute",
+          "id": "attach",
+          "category": "same-file",
+          "file": "generated-c39854707bba-00001.json",
+          "word": "attach",
+          "meaning": "附上；系上"
+        },
+        {
+          "senseId": "attribute",
+          "id": "devote",
+          "category": "unresolved"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "attribute|context|0",
+          "senseId": "attribute",
+          "contextNo": 1,
+          "cloze": "The doctors ____ his rapid recovery to the new treatment.",
+          "targetFilled": "The doctors attribute his rapid recovery to the new treatment.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "医生们把他的快速康复归因于这种新疗法。",
+          "distractors": [
+            {
+              "id": "blame",
+              "filled": "The doctors blame his rapid recovery to the new treatment.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "blame sth通常接on，不能用这里的to补语。"
+            },
+            {
+              "id": "compare",
+              "filled": "The doctors compare his rapid recovery to the new treatment.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "该名词组合与compare...to...缺少普通自然的搭配关系。"
+            },
+            {
+              "id": "attach",
+              "filled": "The doctors attach his rapid recovery to the new treatment.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "该名词组合与attach...to...缺少普通自然的搭配关系。"
+            },
+            {
+              "id": "devote",
+              "filled": "The doctors devote his rapid recovery to the new treatment.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "devote recovery/climate change/success to该原因不符合常用支配关系。"
+            }
+          ]
+        },
+        {
+          "contextId": "attribute|context|1",
+          "senseId": "attribute",
+          "contextNo": 2,
+          "cloze": "Scientists often ____ climate change to human activity.",
+          "targetFilled": "Scientists often attribute climate change to human activity.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "科学家们常常把气候变化归因于人类活动。",
+          "distractors": [
+            {
+              "id": "blame",
+              "filled": "Scientists often blame climate change to human activity.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "blame sth通常接on，不能用这里的to补语。"
+            },
+            {
+              "id": "compare",
+              "filled": "Scientists often compare climate change to human activity.",
+              "judgement": "context-sensitive",
+              "reason": "compare climate change to human activity可被理解为比较两类变化/数据，但比较维度未出现；不计确定反例。"
+            },
+            {
+              "id": "attach",
+              "filled": "Scientists often attach climate change to human activity.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "该名词组合与attach...to...缺少普通自然的搭配关系。"
+            },
+            {
+              "id": "devote",
+              "filled": "Scientists often devote climate change to human activity.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "devote recovery/climate change/success to该原因不符合常用支配关系。"
+            }
+          ]
+        },
+        {
+          "contextId": "attribute|context|2",
+          "senseId": "attribute",
+          "contextNo": 3,
+          "cloze": "She refuses to ____ her success to luck alone.",
+          "targetFilled": "She refuses to attribute her success to luck alone.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "她拒绝把自己的成功仅仅归功于运气。",
+          "distractors": [
+            {
+              "id": "blame",
+              "filled": "She refuses to blame her success to luck alone.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "blame sth通常接on，不能用这里的to补语。"
+            },
+            {
+              "id": "compare",
+              "filled": "She refuses to compare her success to luck alone.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "该名词组合与compare...to...缺少普通自然的搭配关系。"
+            },
+            {
+              "id": "attach",
+              "filled": "She refuses to attach her success to luck alone.",
+              "judgement": "context-sensitive",
+              "reason": "attach her success to luck可接近“联系成功与运气”的比喻读法，但不如tie/attribute惯用；不计确定反例。"
+            },
+            {
+              "id": "devote",
+              "filled": "She refuses to devote her success to luck alone.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "devote recovery/climate change/success to该原因不符合常用支配关系。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-dependency-revision-and-secondary-check",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "better",
+      "entryHash": "b99fd0563b26fb0974c420b858cc48dbbcdc23e4fd73cba363c19b4a83c8d7a0",
+      "sourceFile": "content/drafts/generated-c39854707bba-00002.json",
+      "statusObserved": "draft",
+      "selection": "high-risk",
+      "riskReason": "good/well的不规则比较级；成本优势不能推出其他比较级不成立。",
+      "fieldReview": {
+        "meaning": "较好的正确；词目关系应记录它是good/well的比较级，不能作为普通-er派生规则的例子。",
+        "pos": "adj.与one/coat/writing的目标读法相符。",
+        "phonetic": "所列美/英读音未见确定错误。",
+        "forms": "本条已是比较级，不要求再生成betterer等形式；空forms不判错。",
+        "translation": "三句基本对应。C2便宜仅支持成本优势，不排除更慢/较差方案。"
+      },
+      "confirmedAlternativeCount": 2,
+      "confirmedAlternatives": [
+        {
+          "contextId": "better|context|1",
+          "cloze": "After comparing the two plans, the manager chose the ____ one since it costs less.",
+          "id": "worse",
+          "filled": "After comparing the two plans, the manager chose the worse one since it costs less.",
+          "judgement": "confirmed",
+          "reason": "为预算接受质量较差但更便宜的方案是普通决策；costs less不能排除worse。"
+        },
+        {
+          "contextId": "better|context|1",
+          "cloze": "After comparing the two plans, the manager chose the ____ one since it costs less.",
+          "id": "slower",
+          "filled": "After comparing the two plans, the manager chose the slower one since it costs less.",
+          "judgement": "confirmed",
+          "reason": "经理为节省费用选择执行更慢的方案是普通成本/速度权衡。英文原句没有说明更慢不可能。"
+        }
+      ],
+      "secondaryCheckCount": 4,
+      "dependencyCompleteForPublishedPlusEitherRequestedFile": false,
+      "distractorResolution": [
+        {
+          "senseId": "better",
+          "id": "worse",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "better",
+          "id": "larger",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "better",
+          "id": "slower",
+          "category": "unresolved"
+        },
+        {
+          "senseId": "better",
+          "id": "heavier",
+          "category": "unresolved"
+        }
+      ],
+      "contextReviews": [
+        {
+          "contextId": "better|context|0",
+          "senseId": "better",
+          "contextNo": 1,
+          "cloze": "This coat is ____ than the cheap one because the cloth feels much softer.",
+          "targetFilled": "This coat is better than the cheap one because the cloth feels much softer.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "这件外套比那件便宜的好，因为布料摸起来柔软得多。",
+          "distractors": [
+            {
+              "id": "worse",
+              "filled": "This coat is worse than the cheap one because the cloth feels much softer.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "worse与soft cloth的because线索不构成直接自然的比较读法。"
+            },
+            {
+              "id": "larger",
+              "filled": "This coat is larger than the cheap one because the cloth feels much softer.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "larger与soft cloth的because线索不构成直接自然的比较读法。"
+            },
+            {
+              "id": "slower",
+              "filled": "This coat is slower than the cheap one because the cloth feels much softer.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "slower与soft cloth的because线索不构成直接自然的比较读法。"
+            },
+            {
+              "id": "heavier",
+              "filled": "This coat is heavier than the cheap one because the cloth feels much softer.",
+              "judgement": "context-sensitive",
+              "reason": "较软材料与较重外套可以同时成立，但because给出的因果联系不足，需二审，不计确定反例。"
+            }
+          ]
+        },
+        {
+          "contextId": "better|context|1",
+          "senseId": "better",
+          "contextNo": 2,
+          "cloze": "After comparing the two plans, the manager chose the ____ one since it costs less.",
+          "targetFilled": "After comparing the two plans, the manager chose the better one since it costs less.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "比较了两份方案后，经理选了较好的那份，因为它的花费更少。",
+          "distractors": [
+            {
+              "id": "worse",
+              "filled": "After comparing the two plans, the manager chose the worse one since it costs less.",
+              "judgement": "confirmed",
+              "reason": "为预算接受质量较差但更便宜的方案是普通决策；costs less不能排除worse。"
+            },
+            {
+              "id": "larger",
+              "filled": "After comparing the two plans, the manager chose the larger one since it costs less.",
+              "judgement": "context-sensitive",
+              "reason": "larger plan可指容量/规模更大的方案，低价也能成为选择原因，但plan的规模维度未明确；不计确定反例。"
+            },
+            {
+              "id": "slower",
+              "filled": "After comparing the two plans, the manager chose the slower one since it costs less.",
+              "judgement": "confirmed",
+              "reason": "经理为节省费用选择执行更慢的方案是普通成本/速度权衡。英文原句没有说明更慢不可能。"
+            },
+            {
+              "id": "heavier",
+              "filled": "After comparing the two plans, the manager chose the heavier one since it costs less.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "heavier one若指方案，缺少普通可比较的重量意义。"
+            }
+          ]
+        },
+        {
+          "contextId": "better|context|2",
+          "senseId": "better",
+          "contextNo": 3,
+          "cloze": "Your writing is much ____ than it was last term; the grammar mistakes have almost disappeared.",
+          "targetFilled": "Your writing is much better than it was last term; the grammar mistakes have almost disappeared.",
+          "targetJudgement": "no-confirmed-grammar-or-translation-error-in-agent-screen",
+          "translation": "你的写作比上学期好多了，语法错误几乎都不见了。",
+          "distractors": [
+            {
+              "id": "worse",
+              "filled": "Your writing is much worse than it was last term; the grammar mistakes have almost disappeared.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "该比较级与writing及后面的语法准确性线索衔接不自然。"
+            },
+            {
+              "id": "larger",
+              "filled": "Your writing is much larger than it was last term; the grammar mistakes have almost disappeared.",
+              "judgement": "context-sensitive",
+              "reason": "writing可指字迹，字写得更大而语法错误变少并不矛盾，但需确定这里是否应理解为handwriting；不计确定反例。"
+            },
+            {
+              "id": "slower",
+              "filled": "Your writing is much slower than it was last term; the grammar mistakes have almost disappeared.",
+              "judgement": "context-sensitive",
+              "reason": "writing也可指写作过程，速度更慢而语法更准确存在正常读法；语境是否足够明确留待二审。"
+            },
+            {
+              "id": "heavier",
+              "filled": "Your writing is much heavier than it was last term; the grammar mistakes have almost disappeared.",
+              "judgement": "not-natural-in-ordinary-reading",
+              "reason": "该比较级与writing及后面的语法准确性线索衔接不自然。"
+            }
+          ]
+        }
+      ],
+      "decision": "requires-language-and-dependency-revision",
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "recommendation": "保持draft。补齐可解析的干扰项义项和释义，人工复核明确双答案与待二审项。任何改句或换选项都会改变entryHash并需要重新验证原有模型证据。154条机器接受不能表述为154条可练习或已人工审校词条。"
+}

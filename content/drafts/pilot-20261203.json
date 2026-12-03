@@ -15,29 +15,28 @@
       {
         "id": "abbreviation",
         "pos": "n.",
-        "meaning": "缩写；缩略形式",
+        "meaning": "缩写词",
         "contexts": [
           {
-            "cloze": "The ____ for this word is short and easy.",
-            "translation": "这个词的缩写简短又好记。",
+            "cloze": "The title 'Dr' is an ____ of the longer word 'Doctor'.",
+            "translation": "“医生”这个英文头衔的简写，是对应的较长英文单词的缩写词。",
             "level": 1
           },
           {
-            "cloze": "Many students find this ____ hard to remember.",
-            "translation": "许多学生觉得这个缩写很难记住。",
+            "cloze": "On this calendar, 'Jan.' is an ____ that shortens 'January' to its first three letters.",
+            "translation": "在这本日历上，表示一月的英文缩写词将完整单词缩短为其前三个字母。",
             "level": 2
           },
           {
-            "cloze": "The teacher explained every ____ in the reading passage.",
-            "translation": "老师讲解了阅读文章里的每一个缩写。",
+            "cloze": "The dictionary lists 'approx.' as an ____, a shortened written form of 'approximately'.",
+            "translation": "词典将表示“大约”的英文简写列为缩写词，即该英文单词的简短书写形式。",
             "level": 3
           }
         ],
         "distractors": [
-          "method",
-          "decision",
-          "subject",
-          "sentence"
+          "profile",
+          "presentation",
+          "range"
         ],
         "collocations": [
           "a common abbreviation",
@@ -53,12 +52,11 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈbaɪd/",
-      "uk": "/əˈbaɪd/"
+      "uk": "/əˈbaɪd/",
+      "us": "/əˈbaɪd/"
     },
     "forms": [
       "abides",
-      "abode",
       "abided",
       "abiding"
     ],
@@ -69,26 +67,25 @@
         "meaning": "遵守；遵循",
         "contexts": [
           {
-            "cloze": "Every member must ____ by the rules of the club.",
-            "translation": "每位成员都必须遵守俱乐部的规定。",
+            "cloze": "Drivers must ____ by the speed limit, keeping their speed below fifty kilometres per hour.",
+            "translation": "驾驶员必须遵守限速规定，将车速保持在每小时五十公里以下。",
             "level": 1
           },
           {
-            "cloze": "If you want to work here, you should ____ by the safety rules.",
-            "translation": "如果你想在这里工作，就应该遵守安全规定。",
+            "cloze": "Both players must ____ by the referee's decision, accepting the result without appeal.",
+            "translation": "两名选手都必须遵从裁判的决定，接受结果而不提出申诉。",
             "level": 2
           },
           {
-            "cloze": "We will ____ by the decision that the group makes today.",
-            "translation": "我们将遵守小组今天作出的决定。",
+            "cloze": "Visitors must ____ by the museum's no-photography rule and keep their cameras switched off.",
+            "translation": "参观者必须遵守博物馆禁止拍照的规定，并保持相机关闭。",
             "level": 3
           }
         ],
         "distractors": [
-          "escape",
-          "ignore",
-          "refuse",
-          "replace"
+          "confirm",
+          "recall",
+          "admit"
         ],
         "collocations": [
           "abide by the rules",
@@ -111,29 +108,28 @@
       {
         "id": "abnormal",
         "pos": "adj.",
-        "meaning": "异常的；不正常的",
+        "meaning": "反常的",
         "contexts": [
           {
-            "cloze": "The doctor found an ____ change in his blood test.",
-            "translation": "医生在他的血液检查中发现了一处异常的变化。",
+            "cloze": "A sudden temperature of forty degrees is ____ for this normally cold mountain village.",
+            "translation": "这个通常寒冷的山村突然出现四十度高温，这是反常的。",
             "level": 1
           },
           {
-            "cloze": "Such cold weather is ____ for this season of the year.",
-            "translation": "这样的寒冷天气在一年中的这个季节是不正常的。",
+            "cloze": "The engine's loud knocking is ____, since it normally runs quietly.",
+            "translation": "这台发动机平常运转安静，因此现在发出很响的敲击声是反常的。",
             "level": 2
           },
           {
-            "cloze": "If you notice any ____ noise from the engine, please turn it off at once.",
-            "translation": "如果你注意到发动机发出任何异常的噪音，请立刻把它关掉。",
+            "cloze": "The doctor called the blood test result ____ because it fell outside the healthy range.",
+            "translation": "医生认为这项血液检查结果是反常的，因为它超出了健康范围。",
             "level": 3
           }
         ],
         "distractors": [
-          "ordinary",
-          "typical",
-          "regular",
-          "natural"
+          "remote",
+          "industrial",
+          "loose"
         ],
         "collocations": [
           "abnormal behavior",
@@ -149,8 +145,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/əˈkɔːrdɪŋ tu/",
-      "uk": "/əˈkɔːdɪŋ tuː/"
+      "uk": "/əˈkɔːdɪŋ tuː/",
+      "us": "/əˈkɔːrdɪŋ tu/"
     },
     "kind": "phrase",
     "senses": [
@@ -160,26 +156,25 @@
         "meaning": "根据；按照",
         "contexts": [
           {
-            "cloze": "The train leaves at eight ____ the timetable.",
-            "translation": "根据时刻表，火车八点开。",
+            "cloze": "The manual states this plainly: ____ the manual, this button stops the motor.",
+            "translation": "手册对此写得很清楚：根据手册的说明，这个按钮会使电机停止。",
             "level": 1
           },
           {
-            "cloze": "The meeting will be held next Monday ____ the notice.",
-            "translation": "根据通知，会议将于下周一举行。",
+            "cloze": "This table copies the report: ____ the report, the total is forty.",
+            "translation": "这张表格照着报告抄录：根据报告，总数是四十。",
             "level": 2
           },
           {
-            "cloze": "Students should hand in their homework on time ____ the rules.",
-            "translation": "根据规定，学生应该按时交作业。",
+            "cloze": "The timetable gives the only departure time: ____ the timetable, the train leaves at six.",
+            "translation": "时刻表标明了唯一的发车时间：根据时刻表，火车六点出发。",
             "level": 3
           }
         ],
         "distractors": [
-          "because of",
-          "instead of",
-          "except for",
-          "along with"
+          "amongst",
+          "during",
+          "of"
         ],
         "collocations": [
           "according to the plan",
@@ -208,26 +203,25 @@
         "meaning": "公元",
         "contexts": [
           {
-            "cloze": "The ancient wall was completed in 120 ____.",
-            "translation": "这堵古城墙于公元一百二十年完工。",
+            "cloze": "The calendar year 120 ____ lies in the Christian era, not the era before it.",
+            "translation": "公元一百二十年属于基督教纪元，而不是该纪元之前的时代。",
             "level": 1
           },
           {
-            "cloze": "Written records of this town begin in 450 ____.",
-            "translation": "这个镇的书面记载始于公元四百五十年。",
+            "cloze": "A year labelled ____ comes after the era traditionally marked BC.",
+            "translation": "标为公元的年份在传统上标为公元前的时代之后。",
             "level": 2
           },
           {
-            "cloze": "The scholar dated the old coin to 900 ____.",
-            "translation": "这位学者把这枚古钱币的年代定在公元九百年。",
+            "cloze": "The inscription names the calendar year 450 ____, within the fifth century of the Christian era.",
+            "translation": "铭文标明的是公元四百五十年，属于基督教纪元的第五世纪。",
             "level": 3
           }
         ],
         "distractors": [
-          "AM",
-          "PM",
-          "etc.",
-          "vs."
+          "a_m_7b455f2d",
+          "p_m_36e11c18",
+          "bc"
         ],
         "collocations": [
           "in 100 AD",

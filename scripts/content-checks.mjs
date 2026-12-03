@@ -5,11 +5,11 @@ const BLANK='____';
 export const RULES={leak:'答案泄露',duplicate:'重复例句',whitespace:'空格',punctuation:'中英文标点混用',fullwidth:'全角字母或数字',distractor:'干扰项与答案同义',length:'例句长度',ending:'句末标点',similar:'相似语境','distractor-pos':'干扰项词性不一致','distractor-unit':'干扰项是同单元目标词',scope:'超纲词'};
 const tokens=text=>(String(text).match(/[A-Za-z]+(?:'[A-Za-z]+)?/g)||[]).map(t=>t.toLowerCase());
 // The word itself, its listed forms and the regular inflections.
-export function inflections(word,forms=[],{kind='word',caseSensitive=false}={}){
+export function inflections(word,forms=[],{kind='word',caseSensitive=false,pos}={}){
  const key=value=>caseSensitive?String(value).normalize('NFKC').trim().replace(/\s+/g,' '):normalize(value),w=key(word),set=new Set([w,...forms.map(key)]);
  // Phrase inflection belongs in explicit forms (takes off / took off), and
  // abbreviations must never gain invented -s/-ed/-ing spellings.
- if(kind!=='word'||/\s/.test(w))return set;
+ if(kind!=='word'||/\s/.test(w)||pos&&['adv.','prep.','conj.','pron.','det.','num.','abbr.','interj.','aux.','art.'].includes(pos))return set;
  for(const suffix of ['s','es','ed','ing'])set.add(w+suffix);
  if(w.endsWith('e')){set.add(w+'d');set.add(w.slice(0,-1)+'ing');}
  if(/[^aeiou]y$/.test(w)){set.add(w.slice(0,-1)+'ies');set.add(w.slice(0,-1)+'ied');}

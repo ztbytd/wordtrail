@@ -1,0 +1,182 @@
+[
+  {
+    "id": "less",
+    "word": "less",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/les/",
+      "us": "/les/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "less",
+        "pos": "adv.",
+        "meaning": "较少",
+        "contexts": [
+          {
+            "cloze": "She calls ____ often than before: once a week instead of every day.",
+            "translation": "她打电话的频率比以前低了：以前每天打，现在每周打一次。",
+            "level": 1
+          },
+          {
+            "cloze": "Please speak ____ loudly than before; your voice must drop from a shout to a whisper.",
+            "translation": "请比刚才小声些说话；你必须把喊叫声降为耳语声。",
+            "level": 2
+          },
+          {
+            "cloze": "These days, I walk ____ quickly than before, taking twice as long over the same distance.",
+            "translation": "这些天，我走路比以前慢了，同样的路程要花以前两倍的时间。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "very",
+          "partly",
+          "now"
+        ],
+        "collocations": [
+          "less often",
+          "less loudly",
+          "less quickly"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "overnight",
+    "word": "overnight",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌəʊvəˈnaɪt/",
+      "us": "/ˌoʊvɚˈnaɪt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "overnight",
+        "pos": "adv.",
+        "meaning": "整夜",
+        "contexts": [
+          {
+            "cloze": "Let the beans soak ____, meaning all night rather than just a few minutes.",
+            "translation": "让豆子浸泡整夜，也就是泡一整个晚上，而不是只泡几分钟。",
+            "level": 1
+          },
+          {
+            "cloze": "The guard worked ____, meaning continuously from sunset until sunrise, not during daylight.",
+            "translation": "这名警卫整夜工作，也就是从日落一直工作到日出，而不是在白天工作。",
+            "level": 2
+          },
+          {
+            "cloze": "Keep the heater running ____, that is, through the entire night, switching it off at dawn.",
+            "translation": "让暖气整夜开着，也就是整个夜间都保持运行，到黎明时再关掉。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "shortly",
+          "hitherto",
+          "now"
+        ],
+        "collocations": [
+          "soak overnight",
+          "work overnight",
+          "stay overnight"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regardless",
+    "word": "regardless",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/rɪˈɡɑːdləs/",
+      "us": "/rɪˈɡɑːrdləs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "regardless",
+        "pos": "adv.",
+        "meaning": "不加理会地",
+        "contexts": [
+          {
+            "cloze": "Despite repeated orders to stop, they ignore every warning and continue the entire operation ____.",
+            "translation": "尽管屡次被命令停止，他们仍无视所有警告，不加理会地继续进行整项行动。",
+            "level": 1
+          },
+          {
+            "cloze": "Officials forbid the march, but we ignore the ban and march the full route ____.",
+            "translation": "官员们禁止游行，但我们无视禁令，不加理会地走完整条游行路线。",
+            "level": 2
+          },
+          {
+            "cloze": "Critics demand cancellation, but we reject their advice and stage the whole performance ____.",
+            "translation": "批评者要求取消演出，但我们拒绝采纳他们的建议，不加理会地完成整场演出。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "partly",
+          "absolutely",
+          "especially"
+        ],
+        "collocations": [
+          "continue regardless",
+          "carry on regardless",
+          "press ahead regardless"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sometime",
+    "word": "sometime",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsʌmtaɪm/",
+      "us": "/ˈsʌmtaɪm/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "sometime",
+        "pos": "adv.",
+        "meaning": "某个时候",
+        "contexts": [
+          {
+            "cloze": "Please schedule our only meeting for ____ next week; any day will do.",
+            "translation": "请把我们唯一的一次会议安排在下周的某个时候；哪天都行。",
+            "level": 1
+          },
+          {
+            "cloze": "The launch is set for ____ in May, but the exact date remains undecided.",
+            "translation": "发布活动定于五月的某个时候举行，但具体日期尚未确定。",
+            "level": 2
+          },
+          {
+            "cloze": "We must arrange the single delivery for ____ tomorrow, at an hour you choose.",
+            "translation": "我们必须把这唯一的一次送货安排在明天的某个时候，具体几点由你来选。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "henceforth",
+          "ultimately",
+          "rarely"
+        ],
+        "collocations": [
+          "sometime next week",
+          "sometime in May",
+          "sometime tomorrow"
+        ]
+      }
+    ]
+  }
+]
