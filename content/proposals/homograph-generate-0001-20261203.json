@@ -1,0 +1,255 @@
+[
+  {
+    "id": "appropriate_sense_misappropriate",
+    "word": "appropriate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈprəʊprieɪt/",
+      "us": "/əˈproʊprieɪt/"
+    },
+    "forms": [
+      "appropriates",
+      "appropriated",
+      "appropriating"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "appropriate_sense_misappropriate",
+        "pos": "v.",
+        "meaning": "挪用；擅自占用",
+        "contexts": [
+          {
+            "cloze": "Nobody may ____ public funds as personal property without authorization, even temporarily.",
+            "translation": "任何人都不得未经授权将公款据为私有，哪怕只是暂时的。",
+            "level": 1
+          },
+          {
+            "cloze": "Trespassers sometimes ____ others' land as their own without permission, fencing out the owners.",
+            "translation": "侵入者有时会未经许可将他人的土地据为己有，并用围栏将土地所有者挡在外面。",
+            "level": 2
+          },
+          {
+            "cloze": "Employees must not ____ company equipment as their personal property without permission from its owner.",
+            "translation": "员工不得未经所有者许可就将公司设备据为私有。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "replace",
+          "ascribe",
+          "enrich"
+        ],
+        "collocations": [
+          "appropriate public funds",
+          "appropriate company property",
+          "appropriate land"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bank_sense_riverbank",
+    "word": "bank",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/bæŋk/",
+      "us": "/bæŋk/"
+    },
+    "forms": [
+      "banks"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "bank_sense_riverbank",
+        "pos": "n.",
+        "meaning": "河岸",
+        "contexts": [
+          {
+            "cloze": "We swam ashore and climbed the river's muddy ____ above the current.",
+            "translation": "我们游到岸边，爬上了水流上方泥泞的河岸。",
+            "level": 1
+          },
+          {
+            "cloze": "The river overflowed its ____ and flooded the fields on either side.",
+            "translation": "河水漫过河岸，淹没了两侧的田地。",
+            "level": 2
+          },
+          {
+            "cloze": "From our canoe, we stepped ashore onto the river's grassy ____.",
+            "translation": "我们从独木舟上迈步上岸，踏上了长满青草的河岸。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "scratch",
+          "belt",
+          "link"
+        ],
+        "collocations": [
+          "river bank",
+          "a grassy bank",
+          "the opposite bank"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bore_sense_drill",
+    "word": "bore",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/bɔː/",
+      "us": "/bɔːr/"
+    },
+    "forms": [
+      "bores",
+      "bored",
+      "boring"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "bore_sense_drill",
+        "pos": "v.",
+        "meaning": "钻（孔）",
+        "contexts": [
+          {
+            "cloze": "Use this rotating drill bit to ____ a circular hole through the wooden panel.",
+            "translation": "用这个旋转的钻头在木板上钻一个圆孔。",
+            "level": 1
+          },
+          {
+            "cloze": "We must ____ through solid rock with a drill to create a passage.",
+            "translation": "我们必须用钻机钻穿坚硬的岩石，开出一条通道。",
+            "level": 2
+          },
+          {
+            "cloze": "To fit the cable, ____ a hole in the wall using a masonry drill.",
+            "translation": "为了安装电缆，用冲击钻在墙上钻一个孔。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "replace",
+          "rehabilitate",
+          "prosecute"
+        ],
+        "collocations": [
+          "bore a hole",
+          "bore through wood",
+          "bore into rock"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bound_sense_certain",
+    "word": "bound",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/baʊnd/",
+      "us": "/baʊnd/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "bound_sense_certain",
+        "pos": "adj.",
+        "meaning": "必定会的",
+        "contexts": [
+          {
+            "cloze": "With no support beneath it, the heavy stone is ____ to fall.",
+            "translation": "这块沉重的石头下面没有任何支撑，必定会掉下来。",
+            "level": 1
+          },
+          {
+            "cloze": "At normal pressure, water heated above boiling point is ____ to become steam.",
+            "translation": "在常压下，水被加热到沸点以上必定会变成水蒸气。",
+            "level": 2
+          },
+          {
+            "cloze": "An unprotected iron gate is ____ to rust after years in salty rain.",
+            "translation": "没有防护层的铁门经过多年含盐雨水的侵蚀，必定会生锈。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "gloomy",
+          "thankful",
+          "grim"
+        ],
+        "collocations": [
+          "be bound to happen",
+          "be bound to fail",
+          "be bound to notice"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bow_sense_bend",
+    "word": "bow",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/baʊ/",
+      "us": "/baʊ/"
+    },
+    "forms": [
+      "bows",
+      "bowed",
+      "bowing"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "bow_sense_bend",
+        "pos": "v.",
+        "meaning": "鞠躬",
+        "contexts": [
+          {
+            "cloze": "The performers ____ at the waist to thank the audience after the applause.",
+            "translation": "掌声过后，表演者弯腰鞠躬，向观众致谢。",
+            "level": 1
+          },
+          {
+            "cloze": "Please ____ your head in respect as the memorial ceremony begins.",
+            "translation": "纪念仪式开始时，请低头致敬。",
+            "level": 2
+          },
+          {
+            "cloze": "In this greeting, guests ____ by bending forward rather than shaking hands.",
+            "translation": "在这种问候礼中，宾客通过向前弯腰鞠躬致意，而不是握手。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "affiliate",
+          "cling",
+          "dine"
+        ],
+        "collocations": [
+          "bow to the audience",
+          "bow your head",
+          "bow deeply"
+        ]
+      }
+    ]
+  }
+]

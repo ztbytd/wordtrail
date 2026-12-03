@@ -1,6 +1,7 @@
 // T18 word detail sheet: phonetics, every sense with examples (each can be read
 // aloud), collocations, forms, and the learner's record for each skill.
 import {wordDetail} from '../../shared/word-detail.mjs';
+import {pronunciationText} from '../../shared/pronunciation.mjs';
 export function createWordPage(ctx){
 const {C,book,bookmarkButton,button,createRun,h,icon,primary,resume,s,say,sectionTitle,state}=ctx;
 function wordSheet(wordId){
@@ -10,7 +11,7 @@ function wordSheet(wordId){
  return h('div',{class:'word-detail'},[
   h('div',{class:'word-detail-title'},[
    h('div',{class:'word-detail-head'},[h('h2',d.word),phonetics.length?h('p',{class:'word-phonetics'},phonetics):null]),
-   h('div',{class:'word-detail-actions'},[button(icon('audio'),()=>say(d.word),{'aria-label':'朗读单词'}),bookmarkButton(wordId)])
+   h('div',{class:'word-detail-actions'},[button(icon('audio'),()=>say(pronunciationText(C.words[wordId])),{'aria-label':'朗读单词'}),bookmarkButton(wordId)])
   ]),
   extra?h('p',{class:'word-forms'},extra):null,
   ...d.senses.map((sense,i)=>h('section',{class:['word-sense',sense.id===wordId?'is-current':''],'aria-label':'义项 '+(i+1)},[

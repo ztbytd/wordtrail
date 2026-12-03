@@ -1,0 +1,5467 @@
+{
+  "schema": 1,
+  "kind": "homograph-final-independent-substitution-review",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "passed": true,
+  "unresolved": 0,
+  "counts": {
+    "entries": 79,
+    "contexts": 237,
+    "exactSubstitutions": 948
+  },
+  "method": "Every current English context and exact displayed alternative set has an independently parsed passing fits vector. Unchanged English components may reuse their original passing review; editorial meaning/translation/IPA/forms review is separately bound to each full current entry hash.",
+  "entries": [
+    {
+      "entryId": "appropriate_sense_misappropriate",
+      "contentHash": "8d8f95b546813f81400d181d6370111565208db35402c8ce7f40cd844a1b7d0b",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0001/state.json",
+        "sha256": "4951ed868496263b0ad66ce2e03d235851894dc4089ae936c2a4bac6c9c3058e"
+      },
+      "sourceEntryHash": "8d8f95b546813f81400d181d6370111565208db35402c8ce7f40cd844a1b7d0b",
+      "reviewedEnglishHash": "1f68a21ffc00db175c55bf05e9ef780455d464d4c9c314327df01969fa0b6996",
+      "rows": [
+        {
+          "id": "c_6413ab2c8695735e0fafba5d",
+          "entryId": "appropriate_sense_misappropriate",
+          "senseId": "appropriate_sense_misappropriate",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_63e7f5fb6039d2d8dbe62724"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_63e7f5fb6039d2d8dbe62724",
+          "matches": true
+        },
+        {
+          "id": "c_5f1424955d34682fa87ca070",
+          "entryId": "appropriate_sense_misappropriate",
+          "senseId": "appropriate_sense_misappropriate",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_9c0d231f8023a54462fc902b"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_9c0d231f8023a54462fc902b",
+          "matches": true
+        },
+        {
+          "id": "c_649301a9b3809e78a253013f",
+          "entryId": "appropriate_sense_misappropriate",
+          "senseId": "appropriate_sense_misappropriate",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_7269606757be65261e4805e7"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_7269606757be65261e4805e7",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "bank_sense_riverbank",
+      "contentHash": "8edd6897d7a662a2a8b24b1cd058393ab344a6a034dcedb80cd0608b05b78122",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/review-changed/0001/state.json",
+        "sha256": "7db593d6fe22b64889dbaf5b68b66bf83f54ede20edc420ea3d13fb46854b997"
+      },
+      "sourceEntryHash": "8edd6897d7a662a2a8b24b1cd058393ab344a6a034dcedb80cd0608b05b78122",
+      "reviewedEnglishHash": "01807af19c92d1c93115d73d7f645d1c11e1539727af788431afd8c40be280a6",
+      "rows": [
+        {
+          "id": "c_fbbe8146ef49f297fb724aec",
+          "entryId": "bank_sense_riverbank",
+          "senseId": "bank_sense_riverbank",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_abc763976b5d18d4f7a8fea7"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_abc763976b5d18d4f7a8fea7",
+          "matches": true
+        },
+        {
+          "id": "c_a32160383794e54cfa6c9047",
+          "entryId": "bank_sense_riverbank",
+          "senseId": "bank_sense_riverbank",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_1ce6aa7b9da83755f5a02fd9"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_1ce6aa7b9da83755f5a02fd9",
+          "matches": true
+        },
+        {
+          "id": "c_c9c375b94c82ca6fccf683fc",
+          "entryId": "bank_sense_riverbank",
+          "senseId": "bank_sense_riverbank",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_c5e0d0efaad782607ca397ba"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_c5e0d0efaad782607ca397ba",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "bore_sense_drill",
+      "contentHash": "b64c37748d8162d6db9e2f130d7c15935a3ad4a98280de9dafb41f8215909299",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0001/state.json",
+        "sha256": "4951ed868496263b0ad66ce2e03d235851894dc4089ae936c2a4bac6c9c3058e"
+      },
+      "sourceEntryHash": "3ba1b84b04557d2d36c3d09f21a87474afc4b9927fcd039709d3c91e0c0065ac",
+      "reviewedEnglishHash": "fecf59d412eae8d074c5594808611a8f1de859b00ecdd6320e26953ff852e41c",
+      "rows": [
+        {
+          "id": "c_c8d9be3abf1b8b2fec229d81",
+          "entryId": "bore_sense_drill",
+          "senseId": "bore_sense_drill",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_05f02d12473d745cfd495bf8"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_05f02d12473d745cfd495bf8",
+          "matches": true
+        },
+        {
+          "id": "c_252da6ee3c828e2dbe6fa178",
+          "entryId": "bore_sense_drill",
+          "senseId": "bore_sense_drill",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_3b261076cdd206b7d15b0ff3"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3b261076cdd206b7d15b0ff3",
+          "matches": true
+        },
+        {
+          "id": "c_7926352897d1b60f08a7bf04",
+          "entryId": "bore_sense_drill",
+          "senseId": "bore_sense_drill",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_77a0e08c889863bf6d5bd9a0"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_77a0e08c889863bf6d5bd9a0",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "bound_sense_certain",
+      "contentHash": "ca364544e3d395875807f05d34cfc8903e58e4531e0d338a0bbdfc69c5f8932a",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0001/state.json",
+        "sha256": "4951ed868496263b0ad66ce2e03d235851894dc4089ae936c2a4bac6c9c3058e"
+      },
+      "sourceEntryHash": "ca364544e3d395875807f05d34cfc8903e58e4531e0d338a0bbdfc69c5f8932a",
+      "reviewedEnglishHash": "0edf589bbf9d39af1face8328205a56bd5617951cc49c3edac64a09152f79ccf",
+      "rows": [
+        {
+          "id": "c_80d246248516043e7af00339",
+          "entryId": "bound_sense_certain",
+          "senseId": "bound_sense_certain",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_38bb3b1bde89f73beb2d63bb"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_38bb3b1bde89f73beb2d63bb",
+          "matches": true
+        },
+        {
+          "id": "c_f6c2555573a201548a454458",
+          "entryId": "bound_sense_certain",
+          "senseId": "bound_sense_certain",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_82784a37f3517ef786616659"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_82784a37f3517ef786616659",
+          "matches": true
+        },
+        {
+          "id": "c_56067dab49fffc4c32f9d767",
+          "entryId": "bound_sense_certain",
+          "senseId": "bound_sense_certain",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_cf39e7a9728f58d6e131f5b8"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_cf39e7a9728f58d6e131f5b8",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "bow_sense_bend",
+      "contentHash": "6d74d75ca05bc1bffef9d57cfdacadb53aa42a2ce1754a22a0192eef4e0d8392",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0001/state.json",
+        "sha256": "4951ed868496263b0ad66ce2e03d235851894dc4089ae936c2a4bac6c9c3058e"
+      },
+      "sourceEntryHash": "6d74d75ca05bc1bffef9d57cfdacadb53aa42a2ce1754a22a0192eef4e0d8392",
+      "reviewedEnglishHash": "4adfe5ce3ffe1cefa9942854dba1e87685a06820ef313ecaa6c267a804e695f8",
+      "rows": [
+        {
+          "id": "c_9f6398bb85029fe5ba3d7202",
+          "entryId": "bow_sense_bend",
+          "senseId": "bow_sense_bend",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_38dc06ec468c4b1fa9511e45"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_38dc06ec468c4b1fa9511e45",
+          "matches": true
+        },
+        {
+          "id": "c_8913cf04a90cd9bf5d3c0e91",
+          "entryId": "bow_sense_bend",
+          "senseId": "bow_sense_bend",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_bd84ec1b5d4b615be2297fa2"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_bd84ec1b5d4b615be2297fa2",
+          "matches": true
+        },
+        {
+          "id": "c_c8b6e473aeff997e08af9443",
+          "entryId": "bow_sense_bend",
+          "senseId": "bow_sense_bend",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_7911172e1705ed37c3ab2cf6"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_7911172e1705ed37c3ab2cf6",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "bound_sense_heading_for",
+      "contentHash": "d4686ee3577f59232c37af52c5acf246898a21e7b2e1876ef94b24066ac9c48f",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/review-changed/0001/state.json",
+        "sha256": "7db593d6fe22b64889dbaf5b68b66bf83f54ede20edc420ea3d13fb46854b997"
+      },
+      "sourceEntryHash": "d4686ee3577f59232c37af52c5acf246898a21e7b2e1876ef94b24066ac9c48f",
+      "reviewedEnglishHash": "0f19d2b5ec1f5fecbc040170046f5d97203479197edbcfff1cf5671389d21c13",
+      "rows": [
+        {
+          "id": "c_528e6ace755980ee91ee2c83",
+          "entryId": "bound_sense_heading_for",
+          "senseId": "bound_sense_heading_for",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_2667434ed72c5de1457c366d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_2667434ed72c5de1457c366d",
+          "matches": true
+        },
+        {
+          "id": "c_6fa5d071eb9e42eed92ddb4b",
+          "entryId": "bound_sense_heading_for",
+          "senseId": "bound_sense_heading_for",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_8c9506ebd4e83d111df90803"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_8c9506ebd4e83d111df90803",
+          "matches": true
+        },
+        {
+          "id": "c_6e2122418b8ecb473c7fa26a",
+          "entryId": "bound_sense_heading_for",
+          "senseId": "bound_sense_heading_for",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_b2a72c9737b80c616e042d8d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_b2a72c9737b80c616e042d8d",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "box_sense_fight",
+      "contentHash": "99a333b829259d112ecdd4974e0abe345818ee0e1cad724b14452ccca869576e",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0002/state.json",
+        "sha256": "1c8703508a8574bbe23ab314c3cb85155d642a4a4645d7775ebb8f8745362fb4"
+      },
+      "sourceEntryHash": "99a333b829259d112ecdd4974e0abe345818ee0e1cad724b14452ccca869576e",
+      "reviewedEnglishHash": "fc0ce241c407a5de3a2d9cade267df94de7e77145fbadad6b0f1a65252fdc4da",
+      "rows": [
+        {
+          "id": "c_6b9632310541d5dfd4f82ad0",
+          "entryId": "box_sense_fight",
+          "senseId": "box_sense_fight",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_5c0ff29d83b899ef00234fa2"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_5c0ff29d83b899ef00234fa2",
+          "matches": true
+        },
+        {
+          "id": "c_4f41f2a2f67363f65acd3bd2",
+          "entryId": "box_sense_fight",
+          "senseId": "box_sense_fight",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_293f5a0a3dd26573ec9c0935"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_293f5a0a3dd26573ec9c0935",
+          "matches": true
+        },
+        {
+          "id": "c_8c6c297e4b43b6a9d0e7100a",
+          "entryId": "box_sense_fight",
+          "senseId": "box_sense_fight",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_79b55ac40627641aa5e6d3b9"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_79b55ac40627641aa5e6d3b9",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "can_sense_container",
+      "contentHash": "a748b049b97510ca31043e840ebe331fd065500f231cfc73bea0391a2b74758a",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/review-changed/0001/state.json",
+        "sha256": "7db593d6fe22b64889dbaf5b68b66bf83f54ede20edc420ea3d13fb46854b997"
+      },
+      "sourceEntryHash": "a748b049b97510ca31043e840ebe331fd065500f231cfc73bea0391a2b74758a",
+      "reviewedEnglishHash": "94ced3a702072519ef735d756f830d0e7a74bf04d47e9372b1a54b78d29ff908",
+      "rows": [
+        {
+          "id": "c_da5e06e66e2865f22f8dc70a",
+          "entryId": "can_sense_container",
+          "senseId": "can_sense_container",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_4b33e287169eb507b0a2b69e"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_4b33e287169eb507b0a2b69e",
+          "matches": true
+        },
+        {
+          "id": "c_15b91b1215ce3a7cb3ac5390",
+          "entryId": "can_sense_container",
+          "senseId": "can_sense_container",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_dbac1f13b85af3792f977c81"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_dbac1f13b85af3792f977c81",
+          "matches": true
+        },
+        {
+          "id": "c_9396ae399a3ec8f57bf06f44",
+          "entryId": "can_sense_container",
+          "senseId": "can_sense_container",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_3d731562436d5d62edbdf062"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3d731562436d5d62edbdf062",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "compound_sense_aggravate",
+      "contentHash": "a866c5356cff74f064f3817d6a4bbd1a94331209783d87d74611cce87bde07eb",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0002/state.json",
+        "sha256": "1c8703508a8574bbe23ab314c3cb85155d642a4a4645d7775ebb8f8745362fb4"
+      },
+      "sourceEntryHash": "a866c5356cff74f064f3817d6a4bbd1a94331209783d87d74611cce87bde07eb",
+      "reviewedEnglishHash": "3fc82573809b123b993c8efb0b4924d6790299599cad8ddb15eb1dcc267c37e4",
+      "rows": [
+        {
+          "id": "c_462bf2ce80051c249cb33e4d",
+          "entryId": "compound_sense_aggravate",
+          "senseId": "compound_sense_aggravate",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_a1a47eed4aec3401a4e8d47e"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a1a47eed4aec3401a4e8d47e",
+          "matches": true
+        },
+        {
+          "id": "c_b4d403884be1f762deb8ad3d",
+          "entryId": "compound_sense_aggravate",
+          "senseId": "compound_sense_aggravate",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_1963cca062a0ac11cd65b182"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_1963cca062a0ac11cd65b182",
+          "matches": true
+        },
+        {
+          "id": "c_6e90ff6f949d573c813fb485",
+          "entryId": "compound_sense_aggravate",
+          "senseId": "compound_sense_aggravate",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_c493ba5410950c98a954dd55"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_c493ba5410950c98a954dd55",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "content_sense_satisfied",
+      "contentHash": "a89143d3b82bcbcd2fac5fbb75f8a4ccac900f723b6863a17063342b95c1d41e",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0002/state.json",
+        "sha256": "1c8703508a8574bbe23ab314c3cb85155d642a4a4645d7775ebb8f8745362fb4"
+      },
+      "sourceEntryHash": "a89143d3b82bcbcd2fac5fbb75f8a4ccac900f723b6863a17063342b95c1d41e",
+      "reviewedEnglishHash": "4ad6b43911fcf046da4cad1cf2560a3f5d634853db2ffe586a0dd743e8a59ebe",
+      "rows": [
+        {
+          "id": "c_2cca507db6c1c9fb7c3fb51f",
+          "entryId": "content_sense_satisfied",
+          "senseId": "content_sense_satisfied",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_436b6581b1962ff2478186e1"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_436b6581b1962ff2478186e1",
+          "matches": true
+        },
+        {
+          "id": "c_b9a30187ba1935d365f53766",
+          "entryId": "content_sense_satisfied",
+          "senseId": "content_sense_satisfied",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_4d87882d59799f81db892c43"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_4d87882d59799f81db892c43",
+          "matches": true
+        },
+        {
+          "id": "c_384b5e08a1cbc88afc4bcfab",
+          "entryId": "content_sense_satisfied",
+          "senseId": "content_sense_satisfied",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_128c33e74618974a367439cd"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_128c33e74618974a367439cd",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "contract_sense_shrink",
+      "contentHash": "67fd812915897816e719141248fd8195177bcdefb65b7a04bc50eab7309e4543",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0003/state.json",
+        "sha256": "a0d1238890ba5db6c85143c84b4476982547fcd395df69a5ce98bb943cde3447"
+      },
+      "sourceEntryHash": "67fd812915897816e719141248fd8195177bcdefb65b7a04bc50eab7309e4543",
+      "reviewedEnglishHash": "6c0881cdff382662fe5f9723cbcd440c3d6f6af35324e3950104c2afff6bdd7e",
+      "rows": [
+        {
+          "id": "c_f0eb750e001f2c95c72646fd",
+          "entryId": "contract_sense_shrink",
+          "senseId": "contract_sense_shrink",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_51a3f9bf4f8b60d20e92b68c"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_51a3f9bf4f8b60d20e92b68c",
+          "matches": true
+        },
+        {
+          "id": "c_65eec5acaab790598ba25d7d",
+          "entryId": "contract_sense_shrink",
+          "senseId": "contract_sense_shrink",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_235e956286df80c5c88bc3e9"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_235e956286df80c5c88bc3e9",
+          "matches": true
+        },
+        {
+          "id": "c_758717bbbec5ba59ea8caf6e",
+          "entryId": "contract_sense_shrink",
+          "senseId": "contract_sense_shrink",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_792d29fb4f3d83a46b24af7b"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_792d29fb4f3d83a46b24af7b",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "converse_sense_talk",
+      "contentHash": "c4b9f46a7f2be052a9b64639b7b4517fe6393c128d91e3545a6a29f201b6ced7",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0003/state.json",
+        "sha256": "a0d1238890ba5db6c85143c84b4476982547fcd395df69a5ce98bb943cde3447"
+      },
+      "sourceEntryHash": "c4b9f46a7f2be052a9b64639b7b4517fe6393c128d91e3545a6a29f201b6ced7",
+      "reviewedEnglishHash": "a3361c438a4c878da0b865b685c232968bf91a51abd1cde42dcc81e63182989c",
+      "rows": [
+        {
+          "id": "c_c949a9288ec52560a8637c8b",
+          "entryId": "converse_sense_talk",
+          "senseId": "converse_sense_talk",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_fb22106e6cdfe163ee599da9"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_fb22106e6cdfe163ee599da9",
+          "matches": true
+        },
+        {
+          "id": "c_efa11a4a9dc4a342a8fda3c4",
+          "entryId": "converse_sense_talk",
+          "senseId": "converse_sense_talk",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_3999348f34fa063c7b5a60b4"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3999348f34fa063c7b5a60b4",
+          "matches": true
+        },
+        {
+          "id": "c_6e02d625ad29a855d07340b3",
+          "entryId": "converse_sense_talk",
+          "senseId": "converse_sense_talk",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_624d14c48a8b7d503fb5e3a6"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_624d14c48a8b7d503fb5e3a6",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "court_sense_sports",
+      "contentHash": "0a5234b61ccc4ba764c939ac1ef827765cb22e2eefb485cdaae400fc7a05b546",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0003/state.json",
+        "sha256": "a0d1238890ba5db6c85143c84b4476982547fcd395df69a5ce98bb943cde3447"
+      },
+      "sourceEntryHash": "0a5234b61ccc4ba764c939ac1ef827765cb22e2eefb485cdaae400fc7a05b546",
+      "reviewedEnglishHash": "2b922efde1d2464a461f431cdd175d9b0c2aed24cea7dfebf5abbe7178f19a91",
+      "rows": [
+        {
+          "id": "c_20fc17cc1b42ecf9af5947a8",
+          "entryId": "court_sense_sports",
+          "senseId": "court_sense_sports",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_8d32b99cd13e9150b934a080"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_8d32b99cd13e9150b934a080",
+          "matches": true
+        },
+        {
+          "id": "c_7f91d3c08257d1a10f947ecc",
+          "entryId": "court_sense_sports",
+          "senseId": "court_sense_sports",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_9e47fba6126afa34d2a849ca"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_9e47fba6126afa34d2a849ca",
+          "matches": true
+        },
+        {
+          "id": "c_6985ae99926323c8df610181",
+          "entryId": "court_sense_sports",
+          "senseId": "court_sense_sports",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_8a765936972c102af8e547df"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_8a765936972c102af8e547df",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "date_sense_fruit",
+      "contentHash": "8ff077e6ebaa49f9c56f019fdecc637640ef0abdc8e9b034d4e0157fedb76e85",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/review-changed/0001/state.json",
+        "sha256": "7db593d6fe22b64889dbaf5b68b66bf83f54ede20edc420ea3d13fb46854b997"
+      },
+      "sourceEntryHash": "8ff077e6ebaa49f9c56f019fdecc637640ef0abdc8e9b034d4e0157fedb76e85",
+      "reviewedEnglishHash": "540a1ddd5dfebd9ecaafa67feea01b8d9d4e76a169046b302cc8fb3121ccd740",
+      "rows": [
+        {
+          "id": "c_9bc77fbb36d9b3239f9723b3",
+          "entryId": "date_sense_fruit",
+          "senseId": "date_sense_fruit",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_57aa17cf69f653ffcbe9204a"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_57aa17cf69f653ffcbe9204a",
+          "matches": true
+        },
+        {
+          "id": "c_d5d496c221f68d72ec935ffd",
+          "entryId": "date_sense_fruit",
+          "senseId": "date_sense_fruit",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_1ecbcd2324ef2d9d1e1aae7c"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_1ecbcd2324ef2d9d1e1aae7c",
+          "matches": true
+        },
+        {
+          "id": "c_89ac6bc79981fba9a3fa83fa",
+          "entryId": "date_sense_fruit",
+          "senseId": "date_sense_fruit",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_a8526f86434a385a0a7e6cff"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a8526f86434a385a0a7e6cff",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "deal_sense_handle",
+      "contentHash": "5c92f902ae53fce81bd370191900ed75ce20fbc1afd1b00005190597a9a8395e",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0003/state.json",
+        "sha256": "a0d1238890ba5db6c85143c84b4476982547fcd395df69a5ce98bb943cde3447"
+      },
+      "sourceEntryHash": "5c92f902ae53fce81bd370191900ed75ce20fbc1afd1b00005190597a9a8395e",
+      "reviewedEnglishHash": "8f25d5b406011fd15ed15f34e68754c82111871f85f8d817ab690ee0bea374a5",
+      "rows": [
+        {
+          "id": "c_a21aea3b39195b4d9f4bb20b",
+          "entryId": "deal_sense_handle",
+          "senseId": "deal_sense_handle",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_b4fbd5f0a4f34972f8a4a1c8"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_b4fbd5f0a4f34972f8a4a1c8",
+          "matches": true
+        },
+        {
+          "id": "c_08336df169fed17d2fc280b9",
+          "entryId": "deal_sense_handle",
+          "senseId": "deal_sense_handle",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_3b0209be968a31bc6aacddd8"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3b0209be968a31bc6aacddd8",
+          "matches": true
+        },
+        {
+          "id": "c_0f3b1db176ffe5a0fee9d363",
+          "entryId": "deal_sense_handle",
+          "senseId": "deal_sense_handle",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_2110e2b016f6542c370d41c4"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_2110e2b016f6542c370d41c4",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "defect_sense_leave_side",
+      "contentHash": "770dada5709560bbb166415462b3a5b5ed2cbc28e901dc439ed13238f2dfd808",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0004/state.json",
+        "sha256": "039d8cceb9327bcdaa85e7958dbca055119b51800bc34b9b5a14d5d7bd42b7a5"
+      },
+      "sourceEntryHash": "770dada5709560bbb166415462b3a5b5ed2cbc28e901dc439ed13238f2dfd808",
+      "reviewedEnglishHash": "29d8cc18a7ef02adee644f8a4d5fde87f1d930ce1873c3741e06899126b2f2cc",
+      "rows": [
+        {
+          "id": "c_e9301b86c2b733671f867cde",
+          "entryId": "defect_sense_leave_side",
+          "senseId": "defect_sense_leave_side",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_8a0e6158bc09ed4ce5dc5ac6"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_8a0e6158bc09ed4ce5dc5ac6",
+          "matches": true
+        },
+        {
+          "id": "c_b8f989a2f96628ed52adc9f1",
+          "entryId": "defect_sense_leave_side",
+          "senseId": "defect_sense_leave_side",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_600ff5a96708e6f5fe925b99"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_600ff5a96708e6f5fe925b99",
+          "matches": true
+        },
+        {
+          "id": "c_d41efd67a617cb43da1efa68",
+          "entryId": "defect_sense_leave_side",
+          "senseId": "defect_sense_leave_side",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_5c59107b0dcf5449d61402a3"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_5c59107b0dcf5449d61402a3",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "desert_sense_abandon",
+      "contentHash": "26718bc3d91d23e1d1b77dbd15527890de226b48024e72836db3f61a2df976bc",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0004/state.json",
+        "sha256": "039d8cceb9327bcdaa85e7958dbca055119b51800bc34b9b5a14d5d7bd42b7a5"
+      },
+      "sourceEntryHash": "26718bc3d91d23e1d1b77dbd15527890de226b48024e72836db3f61a2df976bc",
+      "reviewedEnglishHash": "051fcea224f91bb75343457efa02a4ef465dcb29425539bccb72194f736d20a7",
+      "rows": [
+        {
+          "id": "c_c338552bb1b6be86d5f5074a",
+          "entryId": "desert_sense_abandon",
+          "senseId": "desert_sense_abandon",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_f8794f25384002ccb9014ef2"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_f8794f25384002ccb9014ef2",
+          "matches": true
+        },
+        {
+          "id": "c_8daf4878386da539a14ffb69",
+          "entryId": "desert_sense_abandon",
+          "senseId": "desert_sense_abandon",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_ed6efc43116472da477c8867"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_ed6efc43116472da477c8867",
+          "matches": true
+        },
+        {
+          "id": "c_0ecb8afca65b6d1c12b63a44",
+          "entryId": "desert_sense_abandon",
+          "senseId": "desert_sense_abandon",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_458f9db930be1866b19e8d90"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_458f9db930be1866b19e8d90",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "fair_sense_just",
+      "contentHash": "ca89dba13c201be18a18d6c5cae8769f3e3c87d73d584700153e4160a3f0f0ea",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0004/state.json",
+        "sha256": "039d8cceb9327bcdaa85e7958dbca055119b51800bc34b9b5a14d5d7bd42b7a5"
+      },
+      "sourceEntryHash": "ca89dba13c201be18a18d6c5cae8769f3e3c87d73d584700153e4160a3f0f0ea",
+      "reviewedEnglishHash": "61d774f862defe9442eaeb1e2ccfdf5cd4c9e6dcf6379573e49ef9e82b19110e",
+      "rows": [
+        {
+          "id": "c_94595c62aa78dec8467519f5",
+          "entryId": "fair_sense_just",
+          "senseId": "fair_sense_just",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_a1b5664fcc2e3acbc4dac028"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a1b5664fcc2e3acbc4dac028",
+          "matches": true
+        },
+        {
+          "id": "c_f41a73b875719f58f982741d",
+          "entryId": "fair_sense_just",
+          "senseId": "fair_sense_just",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_855823b805f499ea8e820d8d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_855823b805f499ea8e820d8d",
+          "matches": true
+        },
+        {
+          "id": "c_a88f1f3c48d0c864a621ed44",
+          "entryId": "fair_sense_just",
+          "senseId": "fair_sense_just",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_9c8d2d33547380a85a3b07c8"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_9c8d2d33547380a85a3b07c8",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "fine_sense_excellent",
+      "contentHash": "b102f731a5248322b9a990c60903908eb508185a52830605a9cbff66f8e2bafc",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0004/state.json",
+        "sha256": "039d8cceb9327bcdaa85e7958dbca055119b51800bc34b9b5a14d5d7bd42b7a5"
+      },
+      "sourceEntryHash": "b102f731a5248322b9a990c60903908eb508185a52830605a9cbff66f8e2bafc",
+      "reviewedEnglishHash": "61cb285eb69b8f6f72ad30b07678c4f1cda6dd7f19455c7787ce5b558852b483",
+      "rows": [
+        {
+          "id": "c_d7c711d3c6466ae9fe442136",
+          "entryId": "fine_sense_excellent",
+          "senseId": "fine_sense_excellent",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_cbd7ab5b692055e6e425dbd4"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_cbd7ab5b692055e6e425dbd4",
+          "matches": true
+        },
+        {
+          "id": "c_1d8a5b812cb0371df6c23d12",
+          "entryId": "fine_sense_excellent",
+          "senseId": "fine_sense_excellent",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_600b923a61617cda7bd8b431"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_600b923a61617cda7bd8b431",
+          "matches": true
+        },
+        {
+          "id": "c_304fed9cff7c62919cd2c3a6",
+          "entryId": "fine_sense_excellent",
+          "senseId": "fine_sense_excellent",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_969512b56f310c0f681e10ce"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_969512b56f310c0f681e10ce",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "fall_sense_autumn",
+      "contentHash": "cb08288965d34d6ee56b92747ac2b2b42bfc62d28e5e24e22e0786a66e2f00c8",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/review-changed/0001/state.json",
+        "sha256": "7db593d6fe22b64889dbaf5b68b66bf83f54ede20edc420ea3d13fb46854b997"
+      },
+      "sourceEntryHash": "cb08288965d34d6ee56b92747ac2b2b42bfc62d28e5e24e22e0786a66e2f00c8",
+      "reviewedEnglishHash": "0ddb2bbba6a36b6581813bc53cd6af0e8e1d3d9a01f1dbe8e461c211668fca03",
+      "rows": [
+        {
+          "id": "c_2c76cdc2b5c1107123b7f402",
+          "entryId": "fall_sense_autumn",
+          "senseId": "fall_sense_autumn",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_a06b003a71ba7a389d7273ec"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a06b003a71ba7a389d7273ec",
+          "matches": true
+        },
+        {
+          "id": "c_bf492586d80f1ab40acd6455",
+          "entryId": "fall_sense_autumn",
+          "senseId": "fall_sense_autumn",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_7d909ef322e266a6037483dc"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_7d909ef322e266a6037483dc",
+          "matches": true
+        },
+        {
+          "id": "c_e4c9f3b352b88d1152d6be3e",
+          "entryId": "fall_sense_autumn",
+          "senseId": "fall_sense_autumn",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_aeb43254c2068be060ff8e8a"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_aeb43254c2068be060ff8e8a",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "firm_sense_solid",
+      "contentHash": "94dd7451fa41d82bb66ef53e3f115aa7c0451b9a54461b70a45f95057da603d1",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0005/state.json",
+        "sha256": "99590f995498103a2598b6806f2ab8441efe38e2a24a3757ae53cda2c4b864c3"
+      },
+      "sourceEntryHash": "94dd7451fa41d82bb66ef53e3f115aa7c0451b9a54461b70a45f95057da603d1",
+      "reviewedEnglishHash": "001c81b5aea834422a0097d07ee5c9bd80ee4ec25e64febf0d97a3861639d217",
+      "rows": [
+        {
+          "id": "c_fc42c7d036243b217e2fce34",
+          "entryId": "firm_sense_solid",
+          "senseId": "firm_sense_solid",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_efc7e9efc05b508a63769c89"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_efc7e9efc05b508a63769c89",
+          "matches": true
+        },
+        {
+          "id": "c_67074a831ea5e06a1de39b90",
+          "entryId": "firm_sense_solid",
+          "senseId": "firm_sense_solid",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_88666210df6ad4587cafa396"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_88666210df6ad4587cafa396",
+          "matches": true
+        },
+        {
+          "id": "c_cae37b12190f7d1dea37b18e",
+          "entryId": "firm_sense_solid",
+          "senseId": "firm_sense_solid",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_f8169454802f8a42f84e25e8"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_f8169454802f8a42f84e25e8",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "flat_sense_apartment",
+      "contentHash": "5bb4862f6be9b22f8dba1cc355d9a748580e64ccd74eaed9b04a5b871b9f48e0",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0005/state.json",
+        "sha256": "99590f995498103a2598b6806f2ab8441efe38e2a24a3757ae53cda2c4b864c3"
+      },
+      "sourceEntryHash": "5bb4862f6be9b22f8dba1cc355d9a748580e64ccd74eaed9b04a5b871b9f48e0",
+      "reviewedEnglishHash": "967eee0db2ab8f33939f19a7d5951cb1e7baa04a91a318ea410d0962bcae7302",
+      "rows": [
+        {
+          "id": "c_964ccaf4946ad1916ada8333",
+          "entryId": "flat_sense_apartment",
+          "senseId": "flat_sense_apartment",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_abb36361d1f4b671949f8ff9"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_abb36361d1f4b671949f8ff9",
+          "matches": true
+        },
+        {
+          "id": "c_09b49cf333dd9a9247ea146d",
+          "entryId": "flat_sense_apartment",
+          "senseId": "flat_sense_apartment",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_d52e2229fc169f280e223177"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_d52e2229fc169f280e223177",
+          "matches": true
+        },
+        {
+          "id": "c_0849911b59f8f6cafe671190",
+          "entryId": "flat_sense_apartment",
+          "senseId": "flat_sense_apartment",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_8cad122c4c92c5e02443dbf5"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_8cad122c4c92c5e02443dbf5",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "fly_sense_air",
+      "contentHash": "9934fcb02d02ed71102a00eacf1792f8febdd7ceaefbb76a4eb9bf398618f2d4",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/review-changed/0002/state.json",
+        "sha256": "371ac067289699376db632bae1f0124132f81808a0d4d6458756ca152a652845"
+      },
+      "sourceEntryHash": "9934fcb02d02ed71102a00eacf1792f8febdd7ceaefbb76a4eb9bf398618f2d4",
+      "reviewedEnglishHash": "7c01613006fd50c36a033f130ef56aa0774de2cffaab482b3e8a8801bb29b28c",
+      "rows": [
+        {
+          "id": "c_0a5c0dcda0aee3f6f986ed1d",
+          "entryId": "fly_sense_air",
+          "senseId": "fly_sense_air",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_c0b51583d7fe36e74237a657"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_c0b51583d7fe36e74237a657",
+          "matches": true
+        },
+        {
+          "id": "c_b17fa75c39cf42ed930d42b5",
+          "entryId": "fly_sense_air",
+          "senseId": "fly_sense_air",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_9ebdc005b0f51fc02ce27e4a"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_9ebdc005b0f51fc02ce27e4a",
+          "matches": true
+        },
+        {
+          "id": "c_29ceb0a26e7264f1127c8efc",
+          "entryId": "fly_sense_air",
+          "senseId": "fly_sense_air",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_a754e17e2e65d22b6e463e07"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a754e17e2e65d22b6e463e07",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "hack_sense_computer",
+      "contentHash": "b930f11d63fe5b4ed822ef57038abdd421c85dbc178421237d939b434d339208",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0005/state.json",
+        "sha256": "99590f995498103a2598b6806f2ab8441efe38e2a24a3757ae53cda2c4b864c3"
+      },
+      "sourceEntryHash": "b930f11d63fe5b4ed822ef57038abdd421c85dbc178421237d939b434d339208",
+      "reviewedEnglishHash": "5789e9cfadf8b731c0cea4136181d716dd40c5be7ce6479f3031fb3f508a23ce",
+      "rows": [
+        {
+          "id": "c_396eaafd6ae5c8da41edc551",
+          "entryId": "hack_sense_computer",
+          "senseId": "hack_sense_computer",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_019fe8492f300a24202cd422"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_019fe8492f300a24202cd422",
+          "matches": true
+        },
+        {
+          "id": "c_e6a073ccee2337ce004ceec4",
+          "entryId": "hack_sense_computer",
+          "senseId": "hack_sense_computer",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_a0435f525255bc05be3259c6"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a0435f525255bc05be3259c6",
+          "matches": true
+        },
+        {
+          "id": "c_ee51eb45f23f8ad54c9c8900",
+          "entryId": "hack_sense_computer",
+          "senseId": "hack_sense_computer",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_a4b598e5519babc810a895aa"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a4b598e5519babc810a895aa",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "hail_sense_taxi",
+      "contentHash": "432af3dc8a18554683f90b3fbf345cdcff6b36730eb6cbc6d78656794132046f",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0005/state.json",
+        "sha256": "99590f995498103a2598b6806f2ab8441efe38e2a24a3757ae53cda2c4b864c3"
+      },
+      "sourceEntryHash": "432af3dc8a18554683f90b3fbf345cdcff6b36730eb6cbc6d78656794132046f",
+      "reviewedEnglishHash": "bb650194b8a3430d23a5b0407de875dfb421890f60fb0faf81f81449d263d915",
+      "rows": [
+        {
+          "id": "c_0e3ac27e7815de820fdf85f3",
+          "entryId": "hail_sense_taxi",
+          "senseId": "hail_sense_taxi",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_a9faab4ecdef59ea95adb3ba"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a9faab4ecdef59ea95adb3ba",
+          "matches": true
+        },
+        {
+          "id": "c_538082360da15c1bf3015f0e",
+          "entryId": "hail_sense_taxi",
+          "senseId": "hail_sense_taxi",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_68d547a9c152f827090f3633"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_68d547a9c152f827090f3633",
+          "matches": true
+        },
+        {
+          "id": "c_bdb2e18c24337ee6deed8985",
+          "entryId": "hail_sense_taxi",
+          "senseId": "hail_sense_taxi",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_51bf6e352da227375b901964"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_51bf6e352da227375b901964",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "host_sense_multitude",
+      "contentHash": "82541d0f278693086f9c1037a4aea995ac8fffa4433840b118ea07fae71ad0bf",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0006/state.json",
+        "sha256": "a004c72dd842d7abf52ea0df684c648e0efbcbcf32c414b479277768a3e1c67a"
+      },
+      "sourceEntryHash": "82541d0f278693086f9c1037a4aea995ac8fffa4433840b118ea07fae71ad0bf",
+      "reviewedEnglishHash": "ced8f5d3ec6a8bb02e98a39a91e0e3688dfc1050a04382d7f54d438b9fcc2e83",
+      "rows": [
+        {
+          "id": "c_cf4293b7385c44d4d3e4381a",
+          "entryId": "host_sense_multitude",
+          "senseId": "host_sense_multitude",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_22b3bda20ab3cf41b7356641"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_22b3bda20ab3cf41b7356641",
+          "matches": true
+        },
+        {
+          "id": "c_36e7a6b8b425686bddf6919b",
+          "entryId": "host_sense_multitude",
+          "senseId": "host_sense_multitude",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_190179f0c16f2c06439cb87e"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_190179f0c16f2c06439cb87e",
+          "matches": true
+        },
+        {
+          "id": "c_27e4d659e4690879e5e5b84a",
+          "entryId": "host_sense_multitude",
+          "senseId": "host_sense_multitude",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_a2d322589fa9fb7d4c6381a0"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a2d322589fa9fb7d4c6381a0",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "implement_sense_tool",
+      "contentHash": "9955b04ddd3b6f73736e1a812a73beaeb7c20577f329f5d6157593ca03cac8cc",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0006/state.json",
+        "sha256": "a004c72dd842d7abf52ea0df684c648e0efbcbcf32c414b479277768a3e1c67a"
+      },
+      "sourceEntryHash": "9955b04ddd3b6f73736e1a812a73beaeb7c20577f329f5d6157593ca03cac8cc",
+      "reviewedEnglishHash": "14242cf090ab96256582ba7ac11d2f83dece9e12c857dc84fda3b4c2aedb9f7b",
+      "rows": [
+        {
+          "id": "c_43486bb1e69ef6b2538c6280",
+          "entryId": "implement_sense_tool",
+          "senseId": "implement_sense_tool",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_d788dae1d35113b96bead3ba"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_d788dae1d35113b96bead3ba",
+          "matches": true
+        },
+        {
+          "id": "c_5dbafa5d56ac5b2987b5eae0",
+          "entryId": "implement_sense_tool",
+          "senseId": "implement_sense_tool",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_8c22ed76b643f1e5d1f1daf5"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_8c22ed76b643f1e5d1f1daf5",
+          "matches": true
+        },
+        {
+          "id": "c_824a5e57c86105f53fba574e",
+          "entryId": "implement_sense_tool",
+          "senseId": "implement_sense_tool",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_ead5533a3c085f68151c98b2"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_ead5533a3c085f68151c98b2",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "invalid_sense_not_valid",
+      "contentHash": "9e2c24ec5df5070cc305146549db45ec18c39037107f918aeda06927d498f9ce",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0006/state.json",
+        "sha256": "a004c72dd842d7abf52ea0df684c648e0efbcbcf32c414b479277768a3e1c67a"
+      },
+      "sourceEntryHash": "9e2c24ec5df5070cc305146549db45ec18c39037107f918aeda06927d498f9ce",
+      "reviewedEnglishHash": "4955c8b78b98a988cd82fd3123d8648365e45c00ddae457bdefdbc1598b9394f",
+      "rows": [
+        {
+          "id": "c_3c8dc0d37467b03ee5e674e8",
+          "entryId": "invalid_sense_not_valid",
+          "senseId": "invalid_sense_not_valid",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_3d7f102044b9c00cab96d0b1"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3d7f102044b9c00cab96d0b1",
+          "matches": true
+        },
+        {
+          "id": "c_90647addf7a5a0740a0f9c7e",
+          "entryId": "invalid_sense_not_valid",
+          "senseId": "invalid_sense_not_valid",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_12183bc1471e916324bb3120"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_12183bc1471e916324bb3120",
+          "matches": true
+        },
+        {
+          "id": "c_2e9c43ab810629a5fba0fe4f",
+          "entryId": "invalid_sense_not_valid",
+          "senseId": "invalid_sense_not_valid",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_82e821614f3fc72613852e83"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_82e821614f3fc72613852e83",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "jam_sense_traffic",
+      "contentHash": "b593319aae9e15c19dcf848623cf4ab449a4c2e94507ff3b4c1ec9f52ae3c466",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0006/state.json",
+        "sha256": "a004c72dd842d7abf52ea0df684c648e0efbcbcf32c414b479277768a3e1c67a"
+      },
+      "sourceEntryHash": "b593319aae9e15c19dcf848623cf4ab449a4c2e94507ff3b4c1ec9f52ae3c466",
+      "reviewedEnglishHash": "00061e34098d85bb570201ad056ec2e3600d4aebe2b06c14331bffb7cec7d58e",
+      "rows": [
+        {
+          "id": "c_fbee3302ae28cd4094bd664a",
+          "entryId": "jam_sense_traffic",
+          "senseId": "jam_sense_traffic",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_b8eabccab358d74ddd6b9ded"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_b8eabccab358d74ddd6b9ded",
+          "matches": true
+        },
+        {
+          "id": "c_ca47f7b6b0f57c40fd6d97d4",
+          "entryId": "jam_sense_traffic",
+          "senseId": "jam_sense_traffic",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_69ea5618c903afc356eec091"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_69ea5618c903afc356eec091",
+          "matches": true
+        },
+        {
+          "id": "c_5e6fe712bf8986930be26d68",
+          "entryId": "jam_sense_traffic",
+          "senseId": "jam_sense_traffic",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_45dab6a259dfa84f028f524e"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_45dab6a259dfa84f028f524e",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "jar_sense_jolt",
+      "contentHash": "e016fe20a492e84b58d1659de89b4a7cfd24a74e1aa3b6558bdcdb211cfc2132",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0006/state.json",
+        "sha256": "a004c72dd842d7abf52ea0df684c648e0efbcbcf32c414b479277768a3e1c67a"
+      },
+      "sourceEntryHash": "e016fe20a492e84b58d1659de89b4a7cfd24a74e1aa3b6558bdcdb211cfc2132",
+      "reviewedEnglishHash": "2d5c7b17b3d92a6860b120a4ee4218add59a2e07d5be79828b1eebf081dc1fcd",
+      "rows": [
+        {
+          "id": "c_be031710def298c59f165363",
+          "entryId": "jar_sense_jolt",
+          "senseId": "jar_sense_jolt",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_7cb243bd0f3f79ae87db9532"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_7cb243bd0f3f79ae87db9532",
+          "matches": true
+        },
+        {
+          "id": "c_ebef871482460d65896b97dc",
+          "entryId": "jar_sense_jolt",
+          "senseId": "jar_sense_jolt",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_e37457d98337c3b88d250493"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_e37457d98337c3b88d250493",
+          "matches": true
+        },
+        {
+          "id": "c_fe3560cf64e1e729ebd53bd9",
+          "entryId": "jar_sense_jolt",
+          "senseId": "jar_sense_jolt",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_fe71bbf0616b5af4dd60ecdc"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_fe71bbf0616b5af4dd60ecdc",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "just_sense_recently",
+      "contentHash": "57d1b284fceec53254e984f26e55242cd9a3064efe5d2a103acc9cbdbfb92df2",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0007/state.json",
+        "sha256": "52f72fb86826465bd47d41813d8a8d762eb6f67df14fce3124c77fff1a7e0d08"
+      },
+      "sourceEntryHash": "57d1b284fceec53254e984f26e55242cd9a3064efe5d2a103acc9cbdbfb92df2",
+      "reviewedEnglishHash": "3ceb13e4e79d6a8f3ac6ec92f4716a63c5754a789718b6797e288958a14535f5",
+      "rows": [
+        {
+          "id": "c_3a813c5b3891ef59e2c2a582",
+          "entryId": "just_sense_recently",
+          "senseId": "just_sense_recently",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_efd16deba6a85aa904027a75"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_efd16deba6a85aa904027a75",
+          "matches": true
+        },
+        {
+          "id": "c_c90e365f75bcfc88fb08350e",
+          "entryId": "just_sense_recently",
+          "senseId": "just_sense_recently",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_e37b30b3cd0828c342e1b321"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_e37b30b3cd0828c342e1b321",
+          "matches": true
+        },
+        {
+          "id": "c_84a16cc7ba492a64e63d2a44",
+          "entryId": "just_sense_recently",
+          "senseId": "just_sense_recently",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_547b81a12ac1f3f9943093fa"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_547b81a12ac1f3f9943093fa",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "lead_sense_guide",
+      "contentHash": "a708a498964790b7d40f3a7029f47c69281f9dd80130aa414262bb48a3f9bdf6",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0007/state.json",
+        "sha256": "52f72fb86826465bd47d41813d8a8d762eb6f67df14fce3124c77fff1a7e0d08"
+      },
+      "sourceEntryHash": "a708a498964790b7d40f3a7029f47c69281f9dd80130aa414262bb48a3f9bdf6",
+      "reviewedEnglishHash": "3f11a45dc8d66141d013a34bb871107d6e067afe096dfade171592224b084276",
+      "rows": [
+        {
+          "id": "c_54efe5e1970986cf3238650c",
+          "entryId": "lead_sense_guide",
+          "senseId": "lead_sense_guide",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_0676c937d466f6f11fe5e02a"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_0676c937d466f6f11fe5e02a",
+          "matches": true
+        },
+        {
+          "id": "c_5ffeb32509aeb789d7fbeddc",
+          "entryId": "lead_sense_guide",
+          "senseId": "lead_sense_guide",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_5b59cf2a8eb131af7e254a58"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_5b59cf2a8eb131af7e254a58",
+          "matches": true
+        },
+        {
+          "id": "c_a700d417618e66cac10e62f6",
+          "entryId": "lead_sense_guide",
+          "senseId": "lead_sense_guide",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_88db2e42eaa117d31c64f096"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_88db2e42eaa117d31c64f096",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "lie_sense_recline",
+      "contentHash": "25d5a0ee4e1a542c73949209dccb9b10fbb961e1feb2516abfee1809608cc06e",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0007/state.json",
+        "sha256": "52f72fb86826465bd47d41813d8a8d762eb6f67df14fce3124c77fff1a7e0d08"
+      },
+      "sourceEntryHash": "25d5a0ee4e1a542c73949209dccb9b10fbb961e1feb2516abfee1809608cc06e",
+      "reviewedEnglishHash": "4a2deb5733f1e5c58377e82a76531ce0b7cc971667e567c1a6c78c3325fe7e31",
+      "rows": [
+        {
+          "id": "c_5262b858450cff49aea8c9dc",
+          "entryId": "lie_sense_recline",
+          "senseId": "lie_sense_recline",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_38b22cf655c1db3f83ec978f"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_38b22cf655c1db3f83ec978f",
+          "matches": true
+        },
+        {
+          "id": "c_9826b178b1e65a1bc764d504",
+          "entryId": "lie_sense_recline",
+          "senseId": "lie_sense_recline",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_624ddce7fc1fcf8b88b96595"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_624ddce7fc1fcf8b88b96595",
+          "matches": true
+        },
+        {
+          "id": "c_45f1230fd586df055ce1dbde",
+          "entryId": "lie_sense_recline",
+          "senseId": "lie_sense_recline",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_393d4d8bbff0ca03f23836b8"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_393d4d8bbff0ca03f23836b8",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "light_sense_not_heavy",
+      "contentHash": "2df54de15c2b68bdaf1fc40554f8ba77f630ab1ed436e1921ef137ee91007c60",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0007/state.json",
+        "sha256": "52f72fb86826465bd47d41813d8a8d762eb6f67df14fce3124c77fff1a7e0d08"
+      },
+      "sourceEntryHash": "2df54de15c2b68bdaf1fc40554f8ba77f630ab1ed436e1921ef137ee91007c60",
+      "reviewedEnglishHash": "819e13d709fc1820029307b6ea9cda79a5f3baaba9e48efc6bf0e4c57aeed87e",
+      "rows": [
+        {
+          "id": "c_cac76fcb472e35be0debb447",
+          "entryId": "light_sense_not_heavy",
+          "senseId": "light_sense_not_heavy",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_3288e192c79cd6d087c68407"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3288e192c79cd6d087c68407",
+          "matches": true
+        },
+        {
+          "id": "c_bc0508dada1d6bb7e00a7c9e",
+          "entryId": "light_sense_not_heavy",
+          "senseId": "light_sense_not_heavy",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_dda696469d405e4e2c3587e0"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_dda696469d405e4e2c3587e0",
+          "matches": true
+        },
+        {
+          "id": "c_ef77bc4a9b5094dea30849c1",
+          "entryId": "light_sense_not_heavy",
+          "senseId": "light_sense_not_heavy",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_66ae4396c166c7e9a3ef2056"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_66ae4396c166c7e9a3ef2056",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "like_sense_enjoy",
+      "contentHash": "c1d7eeecaabfd6add94c2090c8cc43c2f4c937655ee815d7b16725bd16191346",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0007/state.json",
+        "sha256": "52f72fb86826465bd47d41813d8a8d762eb6f67df14fce3124c77fff1a7e0d08"
+      },
+      "sourceEntryHash": "c1d7eeecaabfd6add94c2090c8cc43c2f4c937655ee815d7b16725bd16191346",
+      "reviewedEnglishHash": "00a5af42fa1b20e1556ba35038a09b5d3bda1e3007604a47429920427c417b31",
+      "rows": [
+        {
+          "id": "c_0c7ef8997f2e60b9a3487b4a",
+          "entryId": "like_sense_enjoy",
+          "senseId": "like_sense_enjoy",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_fef9f59fa59a41c94a032d23"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_fef9f59fa59a41c94a032d23",
+          "matches": true
+        },
+        {
+          "id": "c_4101c83ef95d324041678deb",
+          "entryId": "like_sense_enjoy",
+          "senseId": "like_sense_enjoy",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_e4952283220e1eb98046490b"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_e4952283220e1eb98046490b",
+          "matches": true
+        },
+        {
+          "id": "c_aec7139a0fdabfce67ce826c",
+          "entryId": "like_sense_enjoy",
+          "senseId": "like_sense_enjoy",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_b4dc0012375bba0736b5543b"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_b4dc0012375bba0736b5543b",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "live_sense_reside",
+      "contentHash": "968b57466b5b60db25da2bf3f9b917b11023bdb0974bd25ff662d1ff26cce4cd",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0008/state.json",
+        "sha256": "e5c2196126f03ae0dd1cfeae77373e7f5a10e8e242b1d4b056b55c4a4ea4520b"
+      },
+      "sourceEntryHash": "968b57466b5b60db25da2bf3f9b917b11023bdb0974bd25ff662d1ff26cce4cd",
+      "reviewedEnglishHash": "727c23c64760413f02cccc99835a02782d34166be49a5aca0a6209e27b38e2d9",
+      "rows": [
+        {
+          "id": "c_2bdb16b14239e813e24102a8",
+          "entryId": "live_sense_reside",
+          "senseId": "live_sense_reside",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_11dc6a33d8ad78d994650975"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_11dc6a33d8ad78d994650975",
+          "matches": true
+        },
+        {
+          "id": "c_c3c114a2835390ff885d13a6",
+          "entryId": "live_sense_reside",
+          "senseId": "live_sense_reside",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_301fb03ed5c9326ce386fc16"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_301fb03ed5c9326ce386fc16",
+          "matches": true
+        },
+        {
+          "id": "c_e8de3dd55df14ea26e8d089a",
+          "entryId": "live_sense_reside",
+          "senseId": "live_sense_reside",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_edd0777d6681d4a904a1cfc5"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_edd0777d6681d4a904a1cfc5",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "long_sense_yearn",
+      "contentHash": "be34dbaefdaf019ad186504a7f0dcd78c11437a9330a5bcc1565570c9fb450ab",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0008/state.json",
+        "sha256": "e5c2196126f03ae0dd1cfeae77373e7f5a10e8e242b1d4b056b55c4a4ea4520b"
+      },
+      "sourceEntryHash": "be34dbaefdaf019ad186504a7f0dcd78c11437a9330a5bcc1565570c9fb450ab",
+      "reviewedEnglishHash": "a7efa9255cb9883e81dcff2c229e2158e4da500af4b42bf6fbeea8886c44b15f",
+      "rows": [
+        {
+          "id": "c_77a0d16c35601d3b9c7f1227",
+          "entryId": "long_sense_yearn",
+          "senseId": "long_sense_yearn",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_5386d2f8263324d0b0daaca2"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_5386d2f8263324d0b0daaca2",
+          "matches": true
+        },
+        {
+          "id": "c_88b464eae271916a15884537",
+          "entryId": "long_sense_yearn",
+          "senseId": "long_sense_yearn",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_26b28fdf6eddb217fefb7cb9"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_26b28fdf6eddb217fefb7cb9",
+          "matches": true
+        },
+        {
+          "id": "c_ce0df2e012746883f1df7d15",
+          "entryId": "long_sense_yearn",
+          "senseId": "long_sense_yearn",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_2e190043e1de93b1e907e0c0"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_2e190043e1de93b1e907e0c0",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "mean_sense_signify",
+      "contentHash": "ac8ec7c44a96ee13d584beb42c02587b045b8bbe12846e369aa6498b497cd5d3",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0008/state.json",
+        "sha256": "e5c2196126f03ae0dd1cfeae77373e7f5a10e8e242b1d4b056b55c4a4ea4520b"
+      },
+      "sourceEntryHash": "ac8ec7c44a96ee13d584beb42c02587b045b8bbe12846e369aa6498b497cd5d3",
+      "reviewedEnglishHash": "d6a045d551ced280b946dfb8486eef16eff3fb1bb7d2c1444eb026dca7f444a0",
+      "rows": [
+        {
+          "id": "c_bab8af321ce50b4f042d0317",
+          "entryId": "mean_sense_signify",
+          "senseId": "mean_sense_signify",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_815c1064109e09cd7276d448"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_815c1064109e09cd7276d448",
+          "matches": true
+        },
+        {
+          "id": "c_d75e87030eae727bc6ac83eb",
+          "entryId": "mean_sense_signify",
+          "senseId": "mean_sense_signify",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_c88f600792158224ea111bb3"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_c88f600792158224ea111bb3",
+          "matches": true
+        },
+        {
+          "id": "c_16f8106348200a3192023198",
+          "entryId": "mean_sense_signify",
+          "senseId": "mean_sense_signify",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_c5f5c7889f6aac100a034823"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_c5f5c7889f6aac100a034823",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "mine_sense_possessive",
+      "contentHash": "95be38fdd9e9384ac515328547650c74694a46f587cb36de68c00fa26f42dd7a",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0008/state.json",
+        "sha256": "e5c2196126f03ae0dd1cfeae77373e7f5a10e8e242b1d4b056b55c4a4ea4520b"
+      },
+      "sourceEntryHash": "95be38fdd9e9384ac515328547650c74694a46f587cb36de68c00fa26f42dd7a",
+      "reviewedEnglishHash": "ee618ebc6cd4c630ac29fe66ad2cf6565c106ae277a85e7a062e981f395f73a8",
+      "rows": [
+        {
+          "id": "c_2305d2cf51543336b2a7707c",
+          "entryId": "mine_sense_possessive",
+          "senseId": "mine_sense_possessive",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_c4821a8d3b0bdb391038a1cf"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_c4821a8d3b0bdb391038a1cf",
+          "matches": true
+        },
+        {
+          "id": "c_9b203d5b23ef8c3421f5b7f7",
+          "entryId": "mine_sense_possessive",
+          "senseId": "mine_sense_possessive",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_d8264de53af83951d57a374f"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_d8264de53af83951d57a374f",
+          "matches": true
+        },
+        {
+          "id": "c_9044620103ee4cc796c27ecf",
+          "entryId": "mine_sense_possessive",
+          "senseId": "mine_sense_possessive",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_96b70768cdeb52e24ad48e65"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_96b70768cdeb52e24ad48e65",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "minute_sense_tiny",
+      "contentHash": "4ad30b9fe50cf9778e07596719946a8fd36cbf581fd306dfc529405bc85482b6",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0008/state.json",
+        "sha256": "e5c2196126f03ae0dd1cfeae77373e7f5a10e8e242b1d4b056b55c4a4ea4520b"
+      },
+      "sourceEntryHash": "4ad30b9fe50cf9778e07596719946a8fd36cbf581fd306dfc529405bc85482b6",
+      "reviewedEnglishHash": "95a1102ed5ebdc6b7d539a55d9ea223f1c7b16b63e764e8ea7e7346fb8bdba3f",
+      "rows": [
+        {
+          "id": "c_6d949585c7f4a8732e780fc4",
+          "entryId": "minute_sense_tiny",
+          "senseId": "minute_sense_tiny",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_5ed044e740e6497d5754d824"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_5ed044e740e6497d5754d824",
+          "matches": true
+        },
+        {
+          "id": "c_9702a9fdae8f1c28316b6de1",
+          "entryId": "minute_sense_tiny",
+          "senseId": "minute_sense_tiny",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_fc2482c49770c79af161fea3"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_fc2482c49770c79af161fea3",
+          "matches": true
+        },
+        {
+          "id": "c_6ecfb6bf8c7c1b055d1310b6",
+          "entryId": "minute_sense_tiny",
+          "senseId": "minute_sense_tiny",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_422d7852b6a4563aec13e8af"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_422d7852b6a4563aec13e8af",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "mean_sense_average",
+      "contentHash": "94d496d4031020e77897f55ada532077c61f2e01b801d1b526e24f2bf9fae6d2",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0009/state.json",
+        "sha256": "72e64bf88173ef074f0031c8070d9bad90306f243687112cd54a97074a7bf1a4"
+      },
+      "sourceEntryHash": "94d496d4031020e77897f55ada532077c61f2e01b801d1b526e24f2bf9fae6d2",
+      "reviewedEnglishHash": "9354f67f0ca3d1082af3aaaeafe50f7fe85c6c71af4d089e712bc89f8499b062",
+      "rows": [
+        {
+          "id": "c_84d6da2fd7bd96648ecb8bb7",
+          "entryId": "mean_sense_average",
+          "senseId": "mean_sense_average",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_27c987e96482d03c8895f7b4"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_27c987e96482d03c8895f7b4",
+          "matches": true
+        },
+        {
+          "id": "c_771bb3f73b07f09e412cfc53",
+          "entryId": "mean_sense_average",
+          "senseId": "mean_sense_average",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_348a8d1ac1e102c82bb08b0d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_348a8d1ac1e102c82bb08b0d",
+          "matches": true
+        },
+        {
+          "id": "c_3d2986c3cee538b5eb19129e",
+          "entryId": "mean_sense_average",
+          "senseId": "mean_sense_average",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_f2c9ec2a09cbd0fda74ca35e"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_f2c9ec2a09cbd0fda74ca35e",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "mine_sense_explosive",
+      "contentHash": "7b7c4f7bb344c660243d9388ff211e216ea10d8c9e9562c64a72009ef67674d6",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0009/state.json",
+        "sha256": "72e64bf88173ef074f0031c8070d9bad90306f243687112cd54a97074a7bf1a4"
+      },
+      "sourceEntryHash": "7b7c4f7bb344c660243d9388ff211e216ea10d8c9e9562c64a72009ef67674d6",
+      "reviewedEnglishHash": "0464a479a37eaf4aa32d37db41b04d40bb44924ac7a2adf52aa03b19a65395f4",
+      "rows": [
+        {
+          "id": "c_3cf8a654c049284d8f2980cb",
+          "entryId": "mine_sense_explosive",
+          "senseId": "mine_sense_explosive",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_23262317f96b5eff57c51a63"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_23262317f96b5eff57c51a63",
+          "matches": true
+        },
+        {
+          "id": "c_76c86b80b6359e5fe6abb943",
+          "entryId": "mine_sense_explosive",
+          "senseId": "mine_sense_explosive",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_de065ce7b8aabdbf9278b948"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_de065ce7b8aabdbf9278b948",
+          "matches": true
+        },
+        {
+          "id": "c_100d47a82f34f54a255ba1da",
+          "entryId": "mine_sense_explosive",
+          "senseId": "mine_sense_explosive",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_c2ab0ea535843858d0ae39a8"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_c2ab0ea535843858d0ae39a8",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "miss_sense_title",
+      "contentHash": "a84f8717434213bfd1b725972641c68cb955bc3db87a041b5b625d3d5b525431",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0009/state.json",
+        "sha256": "72e64bf88173ef074f0031c8070d9bad90306f243687112cd54a97074a7bf1a4"
+      },
+      "sourceEntryHash": "a84f8717434213bfd1b725972641c68cb955bc3db87a041b5b625d3d5b525431",
+      "reviewedEnglishHash": "f4f159d2f9621d9097c0dea406bcc2d16571a7911e11396059acd0b93a1a0c50",
+      "rows": [
+        {
+          "id": "c_27c82472a225d0c695574e82",
+          "entryId": "miss_sense_title",
+          "senseId": "miss_sense_title",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_1bd7091b8d87a32350dcdcf9"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_1bd7091b8d87a32350dcdcf9",
+          "matches": true
+        },
+        {
+          "id": "c_4286f4e85ad9773f9aa4a0a3",
+          "entryId": "miss_sense_title",
+          "senseId": "miss_sense_title",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_7d34916ca3bc4fe35069b020"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_7d34916ca3bc4fe35069b020",
+          "matches": true
+        },
+        {
+          "id": "c_e40fe694a859840b11b5e4a8",
+          "entryId": "miss_sense_title",
+          "senseId": "miss_sense_title",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_cfcc3561c24f34e1470b7037"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_cfcc3561c24f34e1470b7037",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "mount_sense_mountain_title",
+      "contentHash": "ead19665d063734d54b2d4151b05c1a8fd86e6f53680c104c9f393844747974b",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0009/state.json",
+        "sha256": "72e64bf88173ef074f0031c8070d9bad90306f243687112cd54a97074a7bf1a4"
+      },
+      "sourceEntryHash": "ead19665d063734d54b2d4151b05c1a8fd86e6f53680c104c9f393844747974b",
+      "reviewedEnglishHash": "01758c8f5411ab471d0a6477365ea614056b1bb536bd7fa5e6fa2e54fef52984",
+      "rows": [
+        {
+          "id": "c_be7224a374660a322c8faddd",
+          "entryId": "mount_sense_mountain_title",
+          "senseId": "mount_sense_mountain_title",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_2bb087f257057b7f6af621b3"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_2bb087f257057b7f6af621b3",
+          "matches": true
+        },
+        {
+          "id": "c_c0d40506818dafb89a9fc242",
+          "entryId": "mount_sense_mountain_title",
+          "senseId": "mount_sense_mountain_title",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_b0d07788129f84c02c607d57"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_b0d07788129f84c02c607d57",
+          "matches": true
+        },
+        {
+          "id": "c_5603479fa3b98e612117f1ba",
+          "entryId": "mount_sense_mountain_title",
+          "senseId": "mount_sense_mountain_title",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_4136e86e107987bbe898779d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_4136e86e107987bbe898779d",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "novel_sense_new",
+      "contentHash": "72e198f21dbdb2e0fe2a7e14de18bfc1c44a3bcd34e6652b2f0ccee114142a81",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0009/state.json",
+        "sha256": "72e64bf88173ef074f0031c8070d9bad90306f243687112cd54a97074a7bf1a4"
+      },
+      "sourceEntryHash": "72e198f21dbdb2e0fe2a7e14de18bfc1c44a3bcd34e6652b2f0ccee114142a81",
+      "reviewedEnglishHash": "5f21a45e38ffb8184f86bbb1b178c2434ef6bacd6a123c82e5ae4216ecb91997",
+      "rows": [
+        {
+          "id": "c_257a3d98a4f7268e62db79a9",
+          "entryId": "novel_sense_new",
+          "senseId": "novel_sense_new",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_f65776fb84e76261784d1929"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_f65776fb84e76261784d1929",
+          "matches": true
+        },
+        {
+          "id": "c_d9034a2ed98733536cf21998",
+          "entryId": "novel_sense_new",
+          "senseId": "novel_sense_new",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_ab8ff3ab59855373d9e085cd"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_ab8ff3ab59855373d9e085cd",
+          "matches": true
+        },
+        {
+          "id": "c_974c0c1f5f904e826919d23a",
+          "entryId": "novel_sense_new",
+          "senseId": "novel_sense_new",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_2a3aa111bb7b76bfc2d890b1"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_2a3aa111bb7b76bfc2d890b1",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "miss_sense_fail_to_catch",
+      "contentHash": "a1317fe4745b1f45124e51e15e235883339741344fbf917d18e4ebb8a087cf51",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0010/state.json",
+        "sha256": "841cd59c11f641e927a6c3c62132cfb7b9a3187bd26383fc2664908eb631c682"
+      },
+      "sourceEntryHash": "a1317fe4745b1f45124e51e15e235883339741344fbf917d18e4ebb8a087cf51",
+      "reviewedEnglishHash": "e17e04da36f6ad595db2fc398ba6b4ccef43385c8ed943a036d13a57dd2bb5bd",
+      "rows": [
+        {
+          "id": "c_8dc02fbed575032b6781e44d",
+          "entryId": "miss_sense_fail_to_catch",
+          "senseId": "miss_sense_fail_to_catch",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_59dd98966fac1f60f84578b5"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_59dd98966fac1f60f84578b5",
+          "matches": true
+        },
+        {
+          "id": "c_80276c09d0bc5dcdd9f71f39",
+          "entryId": "miss_sense_fail_to_catch",
+          "senseId": "miss_sense_fail_to_catch",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_c4f9de09bd40b1fa5016ac06"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_c4f9de09bd40b1fa5016ac06",
+          "matches": true
+        },
+        {
+          "id": "c_e531ead5113ad28e2a025f69",
+          "entryId": "miss_sense_fail_to_catch",
+          "senseId": "miss_sense_fail_to_catch",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_76e96d677644a2e4ff1dfd8c"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_76e96d677644a2e4ff1dfd8c",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "object_sense_oppose",
+      "contentHash": "8038b5afc3ed2c074e901211cab821e8431de93aa77a69ea090a1ec2e638fbf4",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0010/state.json",
+        "sha256": "841cd59c11f641e927a6c3c62132cfb7b9a3187bd26383fc2664908eb631c682"
+      },
+      "sourceEntryHash": "8038b5afc3ed2c074e901211cab821e8431de93aa77a69ea090a1ec2e638fbf4",
+      "reviewedEnglishHash": "15ad2fc3340fd1c5c76dfab40e8b1567e60623626e5610d241ab11087cf5779b",
+      "rows": [
+        {
+          "id": "c_e601a533ad6ae04d8106b394",
+          "entryId": "object_sense_oppose",
+          "senseId": "object_sense_oppose",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_91c25181f534f4546fac5d5e"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_91c25181f534f4546fac5d5e",
+          "matches": true
+        },
+        {
+          "id": "c_c72e79d22bea403c3a3850d0",
+          "entryId": "object_sense_oppose",
+          "senseId": "object_sense_oppose",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_416ffbb5bd6eeea214400555"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_416ffbb5bd6eeea214400555",
+          "matches": true
+        },
+        {
+          "id": "c_dc5f33939c4d3904af26e8a9",
+          "entryId": "object_sense_oppose",
+          "senseId": "object_sense_oppose",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_031a2bf235c08a20ad7099c5"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_031a2bf235c08a20ad7099c5",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "orient_sense_find_direction",
+      "contentHash": "f3c34276c8c843ec920b44e67e505751a73271317c47a7e3c49344f43358843f",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0010/state.json",
+        "sha256": "841cd59c11f641e927a6c3c62132cfb7b9a3187bd26383fc2664908eb631c682"
+      },
+      "sourceEntryHash": "f3c34276c8c843ec920b44e67e505751a73271317c47a7e3c49344f43358843f",
+      "reviewedEnglishHash": "5f539b02109cd9b7e18cd8069348a1e6e3698bd68e73f017a2fbf94e648ac55e",
+      "rows": [
+        {
+          "id": "c_951b14be6514bff704e47979",
+          "entryId": "orient_sense_find_direction",
+          "senseId": "orient_sense_find_direction",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_9f327290b2d074734942d41d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_9f327290b2d074734942d41d",
+          "matches": true
+        },
+        {
+          "id": "c_57233253748860c54b8e2fd5",
+          "entryId": "orient_sense_find_direction",
+          "senseId": "orient_sense_find_direction",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_7a186bc3597615409b79eb6a"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_7a186bc3597615409b79eb6a",
+          "matches": true
+        },
+        {
+          "id": "c_6cb55247d82b042f94567725",
+          "entryId": "orient_sense_find_direction",
+          "senseId": "orient_sense_find_direction",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_da103a3fea7e0468157332ea"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_da103a3fea7e0468157332ea",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "park_sense_vehicle",
+      "contentHash": "e4af9acf048124d419a74044f08338542de03507ba7d83ab7906345d32116fef",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0010/state.json",
+        "sha256": "841cd59c11f641e927a6c3c62132cfb7b9a3187bd26383fc2664908eb631c682"
+      },
+      "sourceEntryHash": "e4af9acf048124d419a74044f08338542de03507ba7d83ab7906345d32116fef",
+      "reviewedEnglishHash": "f4629b6bdba97babd9d7219ac791396d3b4821abb843cc7855955580085b54cc",
+      "rows": [
+        {
+          "id": "c_0db5e9dbfebde906ca7b0c89",
+          "entryId": "park_sense_vehicle",
+          "senseId": "park_sense_vehicle",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_6139d93a21d69fef801c1a0c"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_6139d93a21d69fef801c1a0c",
+          "matches": true
+        },
+        {
+          "id": "c_15b792bfff9b28f9bae74452",
+          "entryId": "park_sense_vehicle",
+          "senseId": "park_sense_vehicle",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_b2917599d0554e3879d196ea"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_b2917599d0554e3879d196ea",
+          "matches": true
+        },
+        {
+          "id": "c_4f664d96ae4f8d07ae3de6ba",
+          "entryId": "park_sense_vehicle",
+          "senseId": "park_sense_vehicle",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_12cb23ef81be400cb124acd9"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_12cb23ef81be400cb124acd9",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "patient_sense_tolerant",
+      "contentHash": "3def85a263587e43e0afd5deff407029531e00c7d2af868cc7e777210bb26762",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0010/state.json",
+        "sha256": "841cd59c11f641e927a6c3c62132cfb7b9a3187bd26383fc2664908eb631c682"
+      },
+      "sourceEntryHash": "3def85a263587e43e0afd5deff407029531e00c7d2af868cc7e777210bb26762",
+      "reviewedEnglishHash": "140b166d3eb3bd24d7f585585f7dd55f3bfc0576dacdecbbf26f9afdbb512d6c",
+      "rows": [
+        {
+          "id": "c_5d7ba3b22e62f794ced46607",
+          "entryId": "patient_sense_tolerant",
+          "senseId": "patient_sense_tolerant",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_ecc0b979f7f68c3351da400b"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_ecc0b979f7f68c3351da400b",
+          "matches": true
+        },
+        {
+          "id": "c_97a8909584dcfc33ca7d515a",
+          "entryId": "patient_sense_tolerant",
+          "senseId": "patient_sense_tolerant",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_fcf2dc9547fa0a2c5666a36e"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_fcf2dc9547fa0a2c5666a36e",
+          "matches": true
+        },
+        {
+          "id": "c_630d29def78a56aaffe82b21",
+          "entryId": "patient_sense_tolerant",
+          "senseId": "patient_sense_tolerant",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_630e16f1d6f47cfb0e29d58a"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_630e16f1d6f47cfb0e29d58a",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "post_sense_mail",
+      "contentHash": "2977caeff42c7b3171c6b0c7c7ba99f1b91560c364680eef1cecc117ab177b60",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/review-changed/0002/state.json",
+        "sha256": "371ac067289699376db632bae1f0124132f81808a0d4d6458756ca152a652845"
+      },
+      "sourceEntryHash": "2977caeff42c7b3171c6b0c7c7ba99f1b91560c364680eef1cecc117ab177b60",
+      "reviewedEnglishHash": "70a1b201477839bd821aea707f9482d36ec55668f1a72f7550fa53d2399e6c08",
+      "rows": [
+        {
+          "id": "c_40b8e1e3fa5bb6cebbb16729",
+          "entryId": "post_sense_mail",
+          "senseId": "post_sense_mail",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_e777055486f1f75d1df009d3"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_e777055486f1f75d1df009d3",
+          "matches": true
+        },
+        {
+          "id": "c_abca6fdbd8efb12c83b02205",
+          "entryId": "post_sense_mail",
+          "senseId": "post_sense_mail",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_b04bac572dfca1a084e844ce"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_b04bac572dfca1a084e844ce",
+          "matches": true
+        },
+        {
+          "id": "c_b158df08c8f489ed2f23eae4",
+          "entryId": "post_sense_mail",
+          "senseId": "post_sense_mail",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_e762817ff7da6c51c8900698"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_e762817ff7da6c51c8900698",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "pound_sense_hit",
+      "contentHash": "5916739781f0fff9ef62c4a431b12ddec6373719447a656eca39f14917dda3c8",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0011/state.json",
+        "sha256": "62fdd85febb772c018bb1cb38a7c000b9424add0fc5d1086eb0aa23f8f31b60d"
+      },
+      "sourceEntryHash": "5916739781f0fff9ef62c4a431b12ddec6373719447a656eca39f14917dda3c8",
+      "reviewedEnglishHash": "49de13f6fff1136be8fdaa909c0f08a8ab16e90c21983b8433f8d424c9b185dd",
+      "rows": [
+        {
+          "id": "c_3a0cb20c4122bc3a674aa26e",
+          "entryId": "pound_sense_hit",
+          "senseId": "pound_sense_hit",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_1b6d0a8083703abd62be07a9"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_1b6d0a8083703abd62be07a9",
+          "matches": true
+        },
+        {
+          "id": "c_5508226d64b64bf35a864492",
+          "entryId": "pound_sense_hit",
+          "senseId": "pound_sense_hit",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_9673fae9831e868c4c34c781"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_9673fae9831e868c4c34c781",
+          "matches": true
+        },
+        {
+          "id": "c_5e352faaa4fcd275d7520b97",
+          "entryId": "pound_sense_hit",
+          "senseId": "pound_sense_hit",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_20700fbf12eb00c89cfcbc37"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_20700fbf12eb00c89cfcbc37",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "present_sense_attending",
+      "contentHash": "038e3a6ec910a5b3949ba98ac9d6d06072f1c638c51422b8198c92bfdc7ccfcf",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0011/state.json",
+        "sha256": "62fdd85febb772c018bb1cb38a7c000b9424add0fc5d1086eb0aa23f8f31b60d"
+      },
+      "sourceEntryHash": "038e3a6ec910a5b3949ba98ac9d6d06072f1c638c51422b8198c92bfdc7ccfcf",
+      "reviewedEnglishHash": "544d3bc0e075784c6c06388d680a37b5f6dd5046072d59ddd3df907688dc2604",
+      "rows": [
+        {
+          "id": "c_8b38bb32f496d2d0061d761d",
+          "entryId": "present_sense_attending",
+          "senseId": "present_sense_attending",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_11425d3ed4b10908ce4e8ce5"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_11425d3ed4b10908ce4e8ce5",
+          "matches": true
+        },
+        {
+          "id": "c_9410f8ad3f6efd4a8b3df605",
+          "entryId": "present_sense_attending",
+          "senseId": "present_sense_attending",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_466e5feb525f607a8f8e4543"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_466e5feb525f607a8f8e4543",
+          "matches": true
+        },
+        {
+          "id": "c_7d9306c23a27bab86332d063",
+          "entryId": "present_sense_attending",
+          "senseId": "present_sense_attending",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_63c935dc664a0af5b2e11f5f"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_63c935dc664a0af5b2e11f5f",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "press_sense_media",
+      "contentHash": "527fd0a50dd9d8413517218fcc085fa6aa89c66d76f4fdddf00e2d210bdd745c",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0011/state.json",
+        "sha256": "62fdd85febb772c018bb1cb38a7c000b9424add0fc5d1086eb0aa23f8f31b60d"
+      },
+      "sourceEntryHash": "527fd0a50dd9d8413517218fcc085fa6aa89c66d76f4fdddf00e2d210bdd745c",
+      "reviewedEnglishHash": "fd5f09c85f336565684a3cdd720ee277ee29aa9d6e2f85e53a575edd875c4a30",
+      "rows": [
+        {
+          "id": "c_85f6166d5ef3ee28db112ebe",
+          "entryId": "press_sense_media",
+          "senseId": "press_sense_media",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_83259e99e77662d8453cdf0f"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_83259e99e77662d8453cdf0f",
+          "matches": true
+        },
+        {
+          "id": "c_8dd24699349ca7d9208ac665",
+          "entryId": "press_sense_media",
+          "senseId": "press_sense_media",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_9332df561034dc8637456970"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_9332df561034dc8637456970",
+          "matches": true
+        },
+        {
+          "id": "c_10a2a54f176a32dffa430aa2",
+          "entryId": "press_sense_media",
+          "senseId": "press_sense_media",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_472d161da02bffc779572f3d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_472d161da02bffc779572f3d",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "project_sense_image",
+      "contentHash": "a8e1b72a7eb4984e850db569d4c504c30c08ee6f07e778b8069ae124125ae539",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0011/state.json",
+        "sha256": "62fdd85febb772c018bb1cb38a7c000b9424add0fc5d1086eb0aa23f8f31b60d"
+      },
+      "sourceEntryHash": "a8e1b72a7eb4984e850db569d4c504c30c08ee6f07e778b8069ae124125ae539",
+      "reviewedEnglishHash": "cfc0a35a72234264ef856e519a62bafd15279c0cc83533c07d471c6737fcacbe",
+      "rows": [
+        {
+          "id": "c_2ce78d2eb3c12d29eb8fea3d",
+          "entryId": "project_sense_image",
+          "senseId": "project_sense_image",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_69019bf3c059104b719a7d90"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_69019bf3c059104b719a7d90",
+          "matches": true
+        },
+        {
+          "id": "c_1d87551abe3cdd8c992887cf",
+          "entryId": "project_sense_image",
+          "senseId": "project_sense_image",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_38e2bac829245ce652e23d8f"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_38e2bac829245ce652e23d8f",
+          "matches": true
+        },
+        {
+          "id": "c_d65adc6865ab482b621e9376",
+          "entryId": "project_sense_image",
+          "senseId": "project_sense_image",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_f47775ca680d04d2282445ad"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_f47775ca680d04d2282445ad",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "present_sense_gift",
+      "contentHash": "c39b739bccea8d98226ad577f7de67a14462dadbe4d2f1b2cc117d2958d97031",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0012/state.json",
+        "sha256": "f2b941d1a0afc2838d316a6b624caf3c9423a084c51e8270b4b2a988f71c80bd"
+      },
+      "sourceEntryHash": "c39b739bccea8d98226ad577f7de67a14462dadbe4d2f1b2cc117d2958d97031",
+      "reviewedEnglishHash": "5606b94633daf9be4399796f3a84bb49378d1253d8ae40dd71ae6a68f6d3bebc",
+      "rows": [
+        {
+          "id": "c_2b973ff85115ec8a420dcf44",
+          "entryId": "present_sense_gift",
+          "senseId": "present_sense_gift",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_29c1c5b1e2999552a903d284"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_29c1c5b1e2999552a903d284",
+          "matches": true
+        },
+        {
+          "id": "c_bd6fa3aa5cdf74b5bbaefa45",
+          "entryId": "present_sense_gift",
+          "senseId": "present_sense_gift",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_a1dd7a670d09ad432b39370f"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a1dd7a670d09ad432b39370f",
+          "matches": true
+        },
+        {
+          "id": "c_16e04d3ecf1ebc5860af3a1f",
+          "entryId": "present_sense_gift",
+          "senseId": "present_sense_gift",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_ebea97875fe36d71e081425d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_ebea97875fe36d71e081425d",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "race_sense_competition",
+      "contentHash": "e5d6b8cabcd9869670ddcea8fd4482f04447bff0c40293b68ecf62ab3b1b4de9",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0012/state.json",
+        "sha256": "f2b941d1a0afc2838d316a6b624caf3c9423a084c51e8270b4b2a988f71c80bd"
+      },
+      "sourceEntryHash": "e5d6b8cabcd9869670ddcea8fd4482f04447bff0c40293b68ecf62ab3b1b4de9",
+      "reviewedEnglishHash": "5a7908d132fca00930f9433893544b39c517bb62fa832731301b9b50348591a3",
+      "rows": [
+        {
+          "id": "c_ca06578cac8f5910302dbe97",
+          "entryId": "race_sense_competition",
+          "senseId": "race_sense_competition",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_675e9561961e0d9e22c71bf5"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_675e9561961e0d9e22c71bf5",
+          "matches": true
+        },
+        {
+          "id": "c_0d4014a1bfeb065c246f452f",
+          "entryId": "race_sense_competition",
+          "senseId": "race_sense_competition",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_780c5fa9c5da2bb4d50021d8"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_780c5fa9c5da2bb4d50021d8",
+          "matches": true
+        },
+        {
+          "id": "c_84952c45d694177c4af843ea",
+          "entryId": "race_sense_competition",
+          "senseId": "race_sense_competition",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_ae6b3f4f2df0b706eaed720d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_ae6b3f4f2df0b706eaed720d",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "resort_sense_recourse",
+      "contentHash": "cfcd449072379f17205c4da82b93b90d1cc03e55a98bc89814133afabf76abb2",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0012/state.json",
+        "sha256": "f2b941d1a0afc2838d316a6b624caf3c9423a084c51e8270b4b2a988f71c80bd"
+      },
+      "sourceEntryHash": "cfcd449072379f17205c4da82b93b90d1cc03e55a98bc89814133afabf76abb2",
+      "reviewedEnglishHash": "f75b01a37439b5d77a037709abc07a6ea64de6d5ff629b6a21ac57eb5f6d3201",
+      "rows": [
+        {
+          "id": "c_58f7a7ab71e1c2494ef49ac8",
+          "entryId": "resort_sense_recourse",
+          "senseId": "resort_sense_recourse",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_a821fff7edb21bbe7f1faa48"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a821fff7edb21bbe7f1faa48",
+          "matches": true
+        },
+        {
+          "id": "c_f87783612656c0dcfba2fdea",
+          "entryId": "resort_sense_recourse",
+          "senseId": "resort_sense_recourse",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_372b71ae746f044c83a944d0"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_372b71ae746f044c83a944d0",
+          "matches": true
+        },
+        {
+          "id": "c_c9f0e64201c02d97fac0aeff",
+          "entryId": "resort_sense_recourse",
+          "senseId": "resort_sense_recourse",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_6b6825d0b4f318221d2e1279"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_6b6825d0b4f318221d2e1279",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "rest_sense_remainder",
+      "contentHash": "eef1f084220795e0879d56bf0878456ddf3cc75887cd30052126964f3354a779",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0012/state.json",
+        "sha256": "f2b941d1a0afc2838d316a6b624caf3c9423a084c51e8270b4b2a988f71c80bd"
+      },
+      "sourceEntryHash": "eef1f084220795e0879d56bf0878456ddf3cc75887cd30052126964f3354a779",
+      "reviewedEnglishHash": "0e7b7d08234774e7b2589031559716ef29542c57c78c70c9ed202403d57f40a4",
+      "rows": [
+        {
+          "id": "c_4832658f0a11801d0f8a5275",
+          "entryId": "rest_sense_remainder",
+          "senseId": "rest_sense_remainder",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_8f5b03136a1084dc6d7bcef7"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_8f5b03136a1084dc6d7bcef7",
+          "matches": true
+        },
+        {
+          "id": "c_960128eb3747dd9599e1c688",
+          "entryId": "rest_sense_remainder",
+          "senseId": "rest_sense_remainder",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_03390c69d0628d1b4620c84d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_03390c69d0628d1b4620c84d",
+          "matches": true
+        },
+        {
+          "id": "c_599b320d1bbed3f51d4e8bd6",
+          "entryId": "rest_sense_remainder",
+          "senseId": "rest_sense_remainder",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_e7b5a04ddbe7a8ae315d410b"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_e7b5a04ddbe7a8ae315d410b",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "row_sense_argument",
+      "contentHash": "4a0f67931c124c66ab9ac441f66fa644cd880f42d45bc8ef0e476ddc8a60cede",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0012/state.json",
+        "sha256": "f2b941d1a0afc2838d316a6b624caf3c9423a084c51e8270b4b2a988f71c80bd"
+      },
+      "sourceEntryHash": "4a0f67931c124c66ab9ac441f66fa644cd880f42d45bc8ef0e476ddc8a60cede",
+      "reviewedEnglishHash": "99b6debfae58741692fc040d0c6c9d9646e8aff2382f751b68bf7210c5d1d846",
+      "rows": [
+        {
+          "id": "c_db48ecb65d1a03cac225438d",
+          "entryId": "row_sense_argument",
+          "senseId": "row_sense_argument",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_7049336ec5ee9b165e3bef69"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_7049336ec5ee9b165e3bef69",
+          "matches": true
+        },
+        {
+          "id": "c_91ee60455053c0a8893db61e",
+          "entryId": "row_sense_argument",
+          "senseId": "row_sense_argument",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_00c24b1fe21598ca36d062e5"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_00c24b1fe21598ca36d062e5",
+          "matches": true
+        },
+        {
+          "id": "c_088cc620616b7eb8ab561eb9",
+          "entryId": "row_sense_argument",
+          "senseId": "row_sense_argument",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_bed51886baec285e08f7e22b"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_bed51886baec285e08f7e22b",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "present_sense_give",
+      "contentHash": "d595ba100a2b95a268b3664555d00404c1cd671690ec221568aade42854aac5b",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0013/state.json",
+        "sha256": "b553d4d3899dd2a6603d197c8eb915ca8041a303c3ba6100bef6911cd0f2420b"
+      },
+      "sourceEntryHash": "d595ba100a2b95a268b3664555d00404c1cd671690ec221568aade42854aac5b",
+      "reviewedEnglishHash": "475ef8f0590413c431e56263d362a312e136dea000d3ee70172e9d23995a456f",
+      "rows": [
+        {
+          "id": "c_66358bd29ad877c2cc957ac2",
+          "entryId": "present_sense_give",
+          "senseId": "present_sense_give",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_ad232ce13ba42259fdadabc5"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_ad232ce13ba42259fdadabc5",
+          "matches": true
+        },
+        {
+          "id": "c_c3eefe4ff4d21393a291b276",
+          "entryId": "present_sense_give",
+          "senseId": "present_sense_give",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_3f156bf608ab877d7fba7c24"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3f156bf608ab877d7fba7c24",
+          "matches": true
+        },
+        {
+          "id": "c_9c69a979bf4b79ba77007898",
+          "entryId": "present_sense_give",
+          "senseId": "present_sense_give",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_aa525bf81d3f79f425d16b9c"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_aa525bf81d3f79f425d16b9c",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "second_sense_ordinal",
+      "contentHash": "ef87f350938c59440ee49bb0e3191c5e0bc7f288b494e4fb061406511910a833",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/review-final-second/0001/state.json",
+        "sha256": "6ae1a8841b4579e2f6737707891bb2c15e8599262aaa84bb933ec34eecde778e"
+      },
+      "sourceEntryHash": "ef87f350938c59440ee49bb0e3191c5e0bc7f288b494e4fb061406511910a833",
+      "reviewedEnglishHash": "2aa3d049a4a6af3fa8c3f759889cc5c88a00721f09d23984acb695be4632eafe",
+      "rows": [
+        {
+          "id": "c_1520c973e7eae9c91a2fb988",
+          "entryId": "second_sense_ordinal",
+          "senseId": "second_sense_ordinal",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_4706736bd5042e7a6a87ff3a"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_4706736bd5042e7a6a87ff3a",
+          "matches": true
+        },
+        {
+          "id": "c_b070be8ba96a941b158952f6",
+          "entryId": "second_sense_ordinal",
+          "senseId": "second_sense_ordinal",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_3de499bcc7ea6a80dac9446e"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3de499bcc7ea6a80dac9446e",
+          "matches": true
+        },
+        {
+          "id": "c_515b4404ccb436dfc9241e5e",
+          "entryId": "second_sense_ordinal",
+          "senseId": "second_sense_ordinal",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_6c1aecf3625fa5d36d3724cb"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_6c1aecf3625fa5d36d3724cb",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "sound_sense_reliable",
+      "contentHash": "f8ed944d468c410eff539aad152c735af025458d5e82492bac2c0b7fe989333a",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0013/state.json",
+        "sha256": "b553d4d3899dd2a6603d197c8eb915ca8041a303c3ba6100bef6911cd0f2420b"
+      },
+      "sourceEntryHash": "f8ed944d468c410eff539aad152c735af025458d5e82492bac2c0b7fe989333a",
+      "reviewedEnglishHash": "4f463910726759f303484ec62428662fa6d845497e08ee36e3d24c635b0919a6",
+      "rows": [
+        {
+          "id": "c_59bf959bbbe141a62bcef0aa",
+          "entryId": "sound_sense_reliable",
+          "senseId": "sound_sense_reliable",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_2ce3d8cad431c6d6d770778b"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_2ce3d8cad431c6d6d770778b",
+          "matches": true
+        },
+        {
+          "id": "c_36dad96cbf90c0a158edc0ad",
+          "entryId": "sound_sense_reliable",
+          "senseId": "sound_sense_reliable",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_beb04a256d6606899a58d131"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_beb04a256d6606899a58d131",
+          "matches": true
+        },
+        {
+          "id": "c_7d4e08c8039bc3099eae59c8",
+          "entryId": "sound_sense_reliable",
+          "senseId": "sound_sense_reliable",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_e0187d85bcb7756da5bc2579"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_e0187d85bcb7756da5bc2579",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "stamp_sense_postage",
+      "contentHash": "96601e181462fd738157030b411db1723fe61b264d8ddb9e26f4215fc03f9d29",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0013/state.json",
+        "sha256": "b553d4d3899dd2a6603d197c8eb915ca8041a303c3ba6100bef6911cd0f2420b"
+      },
+      "sourceEntryHash": "96601e181462fd738157030b411db1723fe61b264d8ddb9e26f4215fc03f9d29",
+      "reviewedEnglishHash": "42cff67b576508fc2d71f96709696a19ba40baf0df1ae5eaacacb0147ab828d1",
+      "rows": [
+        {
+          "id": "c_8de2c234b9171b3828789f66",
+          "entryId": "stamp_sense_postage",
+          "senseId": "stamp_sense_postage",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_8ebe7226ee8b66803567b888"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_8ebe7226ee8b66803567b888",
+          "matches": true
+        },
+        {
+          "id": "c_894af87e8192df33cffb60c9",
+          "entryId": "stamp_sense_postage",
+          "senseId": "stamp_sense_postage",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_220cb9d75afddfbfeb9ebcf0"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_220cb9d75afddfbfeb9ebcf0",
+          "matches": true
+        },
+        {
+          "id": "c_02c2f6a10add7cdb10738dfe",
+          "entryId": "stamp_sense_postage",
+          "senseId": "stamp_sense_postage",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_6feb99f6bcaf1207c6d2f1de"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_6feb99f6bcaf1207c6d2f1de",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "staple_sense_fastener",
+      "contentHash": "ce21430677071611c26f631f4b959811aad5681e62289e9e250c2cb9fdbb5d5f",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0013/state.json",
+        "sha256": "b553d4d3899dd2a6603d197c8eb915ca8041a303c3ba6100bef6911cd0f2420b"
+      },
+      "sourceEntryHash": "ce21430677071611c26f631f4b959811aad5681e62289e9e250c2cb9fdbb5d5f",
+      "reviewedEnglishHash": "02c00e5082731e0eece366e2a6b78ce35879752e2d9c02c8dc28904d709f73ae",
+      "rows": [
+        {
+          "id": "c_81309248a8ef7b151666b26c",
+          "entryId": "staple_sense_fastener",
+          "senseId": "staple_sense_fastener",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_8df0554ea9cc0ee44a3b5547"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_8df0554ea9cc0ee44a3b5547",
+          "matches": true
+        },
+        {
+          "id": "c_f1279e6e418d5b51f3fd8cda",
+          "entryId": "staple_sense_fastener",
+          "senseId": "staple_sense_fastener",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_39632b5e9d1652c99b218acb"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_39632b5e9d1652c99b218acb",
+          "matches": true
+        },
+        {
+          "id": "c_20de66100083fc6cf07ebf4c",
+          "entryId": "staple_sense_fastener",
+          "senseId": "staple_sense_fastener",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_d3d4bc11a59c49047975f37c"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_d3d4bc11a59c49047975f37c",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "stem_sense_stop",
+      "contentHash": "76c3d8db587254406ce7acc26b4e3f983334e52b230e1e6d3f05b6035cef6547",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0014/state.json",
+        "sha256": "bf01e868e4a6c8290825198eecb38c92f3d04c12d38ce64118626f959ef12c00"
+      },
+      "sourceEntryHash": "76c3d8db587254406ce7acc26b4e3f983334e52b230e1e6d3f05b6035cef6547",
+      "reviewedEnglishHash": "b319b4d1bfca46cc0468592107520bfc644a61c0a9707bb8fda6059b62770ea4",
+      "rows": [
+        {
+          "id": "c_0a776f17da1ac4164ea34512",
+          "entryId": "stem_sense_stop",
+          "senseId": "stem_sense_stop",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_bdf1b3b099cbac7e78494506"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_bdf1b3b099cbac7e78494506",
+          "matches": true
+        },
+        {
+          "id": "c_56fbe4f9e092be4525163312",
+          "entryId": "stem_sense_stop",
+          "senseId": "stem_sense_stop",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_1fbf6228c1c97088cea02ae1"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_1fbf6228c1c97088cea02ae1",
+          "matches": true
+        },
+        {
+          "id": "c_10ea69cf4719cb418c19f6c6",
+          "entryId": "stem_sense_stop",
+          "senseId": "stem_sense_stop",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_b35a764c975975d22f541dd7"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_b35a764c975975d22f541dd7",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "stick_sense_adhere",
+      "contentHash": "29ba492f3fbabf540a13b6585f270bc027e6261c182043ac657690d7086a8ff6",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0014/state.json",
+        "sha256": "bf01e868e4a6c8290825198eecb38c92f3d04c12d38ce64118626f959ef12c00"
+      },
+      "sourceEntryHash": "29ba492f3fbabf540a13b6585f270bc027e6261c182043ac657690d7086a8ff6",
+      "reviewedEnglishHash": "7f73e5132d4677851757003eab206d589fe974a22db16bc6758030d76a856f37",
+      "rows": [
+        {
+          "id": "c_218f048717aa9eb3beef9732",
+          "entryId": "stick_sense_adhere",
+          "senseId": "stick_sense_adhere",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_1d41c6adc966c0f0310f2d73"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_1d41c6adc966c0f0310f2d73",
+          "matches": true
+        },
+        {
+          "id": "c_af04d2a8ce9f11674ab6d742",
+          "entryId": "stick_sense_adhere",
+          "senseId": "stick_sense_adhere",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_bb493c3a64b4349fa9c5739b"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_bb493c3a64b4349fa9c5739b",
+          "matches": true
+        },
+        {
+          "id": "c_19380cc1fd1d58816b7bf83d",
+          "entryId": "stick_sense_adhere",
+          "senseId": "stick_sense_adhere",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_70170f615e4eb093da3ea29d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_70170f615e4eb093da3ea29d",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "still_sense_continuing",
+      "contentHash": "2139ae372a2ac915a4bfb35c07dc0c77a4f84d9f6e27c294fca26c4d6a99e79a",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0014/state.json",
+        "sha256": "bf01e868e4a6c8290825198eecb38c92f3d04c12d38ce64118626f959ef12c00"
+      },
+      "sourceEntryHash": "2139ae372a2ac915a4bfb35c07dc0c77a4f84d9f6e27c294fca26c4d6a99e79a",
+      "reviewedEnglishHash": "ee00f869d1188a4a33639f7f887fec2f0c416f22ad7d87f01126f30836a494f9",
+      "rows": [
+        {
+          "id": "c_8f72a7742d3740a52f30e8f6",
+          "entryId": "still_sense_continuing",
+          "senseId": "still_sense_continuing",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_3067fb579c05a054b05e4179"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3067fb579c05a054b05e4179",
+          "matches": true
+        },
+        {
+          "id": "c_fa1b717562f5304e8fd98a97",
+          "entryId": "still_sense_continuing",
+          "senseId": "still_sense_continuing",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_0f29037bc28ace175e9b3e4e"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_0f29037bc28ace175e9b3e4e",
+          "matches": true
+        },
+        {
+          "id": "c_24c7baa19c17921f123d5ea2",
+          "entryId": "still_sense_continuing",
+          "senseId": "still_sense_continuing",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_16d51fc319df35dbcf027e1f"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_16d51fc319df35dbcf027e1f",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "store_sense_keep",
+      "contentHash": "7c1259b5b5f5b0ebfcd1b1dc64c72da58ac99b973866c0d502a2f7455c5297e2",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0014/state.json",
+        "sha256": "bf01e868e4a6c8290825198eecb38c92f3d04c12d38ce64118626f959ef12c00"
+      },
+      "sourceEntryHash": "7c1259b5b5f5b0ebfcd1b1dc64c72da58ac99b973866c0d502a2f7455c5297e2",
+      "reviewedEnglishHash": "11b32d450345925eb9906263aa3748afdf55b451105c5056ee2774d793e5b4b3",
+      "rows": [
+        {
+          "id": "c_5c034d047e59fcab93521027",
+          "entryId": "store_sense_keep",
+          "senseId": "store_sense_keep",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_fa9917e204f1dbccc91c2d7b"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_fa9917e204f1dbccc91c2d7b",
+          "matches": true
+        },
+        {
+          "id": "c_5541bdd5afde63f4bc65aa0c",
+          "entryId": "store_sense_keep",
+          "senseId": "store_sense_keep",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_e70c4ca402ea72ac87a6921d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_e70c4ca402ea72ac87a6921d",
+          "matches": true
+        },
+        {
+          "id": "c_041fe32aa725cec7114fbeb4",
+          "entryId": "store_sense_keep",
+          "senseId": "store_sense_keep",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_728ef2eea64a2a38dd65a381"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_728ef2eea64a2a38dd65a381",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "strain_sense_variety",
+      "contentHash": "94bbf275e43b8e840b91f95d3d6d2c2578fe357a34cf505af6f1aca7840bc704",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0014/state.json",
+        "sha256": "bf01e868e4a6c8290825198eecb38c92f3d04c12d38ce64118626f959ef12c00"
+      },
+      "sourceEntryHash": "94bbf275e43b8e840b91f95d3d6d2c2578fe357a34cf505af6f1aca7840bc704",
+      "reviewedEnglishHash": "fe6426a3b037cc44ac9f5f93f96b89400de40c018c3d7f8023b7a7c10e61c7f8",
+      "rows": [
+        {
+          "id": "c_08b0b0017364922ecfde64c3",
+          "entryId": "strain_sense_variety",
+          "senseId": "strain_sense_variety",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_2b4036628fd10b3143fb48e8"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_2b4036628fd10b3143fb48e8",
+          "matches": true
+        },
+        {
+          "id": "c_c10b4947ebbd07799c31c59e",
+          "entryId": "strain_sense_variety",
+          "senseId": "strain_sense_variety",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_03493bbfd5b499fc307c9fcd"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_03493bbfd5b499fc307c9fcd",
+          "matches": true
+        },
+        {
+          "id": "c_3cfcfb5f68c323420c6a7e66",
+          "entryId": "strain_sense_variety",
+          "senseId": "strain_sense_variety",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_81271be881ce2bbd652a5efb"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_81271be881ce2bbd652a5efb",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "tense_sense_grammar",
+      "contentHash": "9b3542ff10946a063a3b82ef7638c931f2af5b5c8cefff3ed72eaa728473ca42",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0016/state.json",
+        "sha256": "c8c49ee8afd1c298ff9d80a3afbbd81a21263aae124c34e2656ad17888d9353c"
+      },
+      "sourceEntryHash": "9b3542ff10946a063a3b82ef7638c931f2af5b5c8cefff3ed72eaa728473ca42",
+      "reviewedEnglishHash": "148e0a130ed1182e832f093863c6c41deddd9a414a7de0075d4fbbcc0f1d371c",
+      "rows": [
+        {
+          "id": "c_0906c8b22096dabbc33a7c46",
+          "entryId": "tense_sense_grammar",
+          "senseId": "tense_sense_grammar",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_67e88a1f1ee264917038556d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_67e88a1f1ee264917038556d",
+          "matches": true
+        },
+        {
+          "id": "c_b2e2dc703b9755680cc271bd",
+          "entryId": "tense_sense_grammar",
+          "senseId": "tense_sense_grammar",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_abfde39b36774200d0bc0523"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_abfde39b36774200d0bc0523",
+          "matches": true
+        },
+        {
+          "id": "c_8d7927e421e2a1a1a7d84bd0",
+          "entryId": "tense_sense_grammar",
+          "senseId": "tense_sense_grammar",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_3f6414c8ef0b324c80ed26f2"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3f6414c8ef0b324c80ed26f2",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "utter_sense_say",
+      "contentHash": "2be219fcf51b9d2b5e1a359b17a4d288a5bfb342053022e1d879fba29d4cfde5",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0016/state.json",
+        "sha256": "c8c49ee8afd1c298ff9d80a3afbbd81a21263aae124c34e2656ad17888d9353c"
+      },
+      "sourceEntryHash": "2be219fcf51b9d2b5e1a359b17a4d288a5bfb342053022e1d879fba29d4cfde5",
+      "reviewedEnglishHash": "f2e3092a3251519fca8f05112b91b04541a24ce4a6a400644b939dd04db02186",
+      "rows": [
+        {
+          "id": "c_a205ff2b06bff2e18613d3f6",
+          "entryId": "utter_sense_say",
+          "senseId": "utter_sense_say",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_defa4c84abc05e17b8b26db5"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_defa4c84abc05e17b8b26db5",
+          "matches": true
+        },
+        {
+          "id": "c_0073562d97ebdcec5720bc01",
+          "entryId": "utter_sense_say",
+          "senseId": "utter_sense_say",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_a552e80332f4ecffc2673f05"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_a552e80332f4ecffc2673f05",
+          "matches": true
+        },
+        {
+          "id": "c_067920705b66a3e7dc924acb",
+          "entryId": "utter_sense_say",
+          "senseId": "utter_sense_say",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_492c36859fe9e55099546beb"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_492c36859fe9e55099546beb",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "well_sense_satisfactorily",
+      "contentHash": "6fb85d290fdf50897127a8af8f2b77dd57df058defed0022db59f23de2f27c2b",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0016/state.json",
+        "sha256": "c8c49ee8afd1c298ff9d80a3afbbd81a21263aae124c34e2656ad17888d9353c"
+      },
+      "sourceEntryHash": "6fb85d290fdf50897127a8af8f2b77dd57df058defed0022db59f23de2f27c2b",
+      "reviewedEnglishHash": "bbadc90a270260578b3c34e5faa2c3493abfebd47c1ae01b29fca65143925580",
+      "rows": [
+        {
+          "id": "c_5197ec53a85c23d81412a242",
+          "entryId": "well_sense_satisfactorily",
+          "senseId": "well_sense_satisfactorily",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_164c526cb871d4b70ca75289"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_164c526cb871d4b70ca75289",
+          "matches": true
+        },
+        {
+          "id": "c_c917c975149140e0424e3d54",
+          "entryId": "well_sense_satisfactorily",
+          "senseId": "well_sense_satisfactorily",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_3abdc05f68f8e248b2301714"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3abdc05f68f8e248b2301714",
+          "matches": true
+        },
+        {
+          "id": "c_437dc94c75de6de2190839d9",
+          "entryId": "well_sense_satisfactorily",
+          "senseId": "well_sense_satisfactorily",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_df2dd9fef7038b87efd68918"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_df2dd9fef7038b87efd68918",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "wind_sense_clock",
+      "contentHash": "3a530a736c8dfd6706b4e5fec8714928eff27d09b110ad6102e7e46834f6699d",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate/0016/state.json",
+        "sha256": "c8c49ee8afd1c298ff9d80a3afbbd81a21263aae124c34e2656ad17888d9353c"
+      },
+      "sourceEntryHash": "3a530a736c8dfd6706b4e5fec8714928eff27d09b110ad6102e7e46834f6699d",
+      "reviewedEnglishHash": "d1e682d8c826c6b9ea27dda7cd2be204e111c5ec83f75d19138fd1da4c10cdf9",
+      "rows": [
+        {
+          "id": "c_36084d1e847d696e8cd1f04b",
+          "entryId": "wind_sense_clock",
+          "senseId": "wind_sense_clock",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_8c3a974dbb8c8f32d505c227"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_8c3a974dbb8c8f32d505c227",
+          "matches": true
+        },
+        {
+          "id": "c_0e7ce179df7d124b5dcb5198",
+          "entryId": "wind_sense_clock",
+          "senseId": "wind_sense_clock",
+          "context": 1,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_c546d715bf408e17cf789c36"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_c546d715bf408e17cf789c36",
+          "matches": true
+        },
+        {
+          "id": "c_e36dd631a19ed8bc5e6e8bb3",
+          "entryId": "wind_sense_clock",
+          "senseId": "wind_sense_clock",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_00994781369467fb77abb680"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_00994781369467fb77abb680",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "stroke_sense_caress",
+      "contentHash": "87de8067db7a25f1f23e27b7d9dfac8ab674a2e6d9713f66e9997b0426da6fc9",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate-tail/0001/state.json",
+        "sha256": "3722846f6be8e27e0616ca3048414f7129eeaff3fa312ef42742bc59d17314b5"
+      },
+      "sourceEntryHash": "87de8067db7a25f1f23e27b7d9dfac8ab674a2e6d9713f66e9997b0426da6fc9",
+      "reviewedEnglishHash": "327ca668e50eeacda02db34cf7798818e52c9aba3c6efba65da028d096b652dc",
+      "rows": [
+        {
+          "id": "c_5c498aa9e66c49145aa424b8",
+          "entryId": "stroke_sense_caress",
+          "senseId": "stroke_sense_caress",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_aa4e4fdc7544adb576fc4966"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_aa4e4fdc7544adb576fc4966",
+          "matches": true
+        },
+        {
+          "id": "c_f03a5875bc9bc243acc1ed07",
+          "entryId": "stroke_sense_caress",
+          "senseId": "stroke_sense_caress",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_d81ecde151eae467239cddda"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_d81ecde151eae467239cddda",
+          "matches": true
+        },
+        {
+          "id": "c_55e8213a48f2e9ef5dcdb734",
+          "entryId": "stroke_sense_caress",
+          "senseId": "stroke_sense_caress",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_7e14050d46118aa69dafc311"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_7e14050d46118aa69dafc311",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "subject_sense_expose",
+      "contentHash": "2f924a61013f58fa9949902e8acd5cd023f84ceecb6cb2a0146e713740a16a5a",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate-tail/0001/state.json",
+        "sha256": "3722846f6be8e27e0616ca3048414f7129eeaff3fa312ef42742bc59d17314b5"
+      },
+      "sourceEntryHash": "2f924a61013f58fa9949902e8acd5cd023f84ceecb6cb2a0146e713740a16a5a",
+      "reviewedEnglishHash": "094f4213a1832bff99f92fb794c575e3655b238b59f86f6f329046be1a4c0500",
+      "rows": [
+        {
+          "id": "c_24e6d29b5e04f6372188e016",
+          "entryId": "subject_sense_expose",
+          "senseId": "subject_sense_expose",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_deaa6f13d508a7760785af1f"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_deaa6f13d508a7760785af1f",
+          "matches": true
+        },
+        {
+          "id": "c_ba148be2cd1f652f2d8b3c32",
+          "entryId": "subject_sense_expose",
+          "senseId": "subject_sense_expose",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_7a82c19f4fc39e3cbdf92bba"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_7a82c19f4fc39e3cbdf92bba",
+          "matches": true
+        },
+        {
+          "id": "c_34fff97a9c4d56c3383242b2",
+          "entryId": "subject_sense_expose",
+          "senseId": "subject_sense_expose",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_357598c87441f8bff3b44abb"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_357598c87441f8bff3b44abb",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "suit_sense_fit",
+      "contentHash": "08e60062c54ed3a144b40350ed28c481cf9fa5a325e3f04a333ec462ee096880",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate-tail/0001/state.json",
+        "sha256": "3722846f6be8e27e0616ca3048414f7129eeaff3fa312ef42742bc59d17314b5"
+      },
+      "sourceEntryHash": "08e60062c54ed3a144b40350ed28c481cf9fa5a325e3f04a333ec462ee096880",
+      "reviewedEnglishHash": "fb8f47ce964d224589c4bfcf7f98396169e7e0de43937f02048063084e6cbc65",
+      "rows": [
+        {
+          "id": "c_8e449ed67834839fe2f7bff0",
+          "entryId": "suit_sense_fit",
+          "senseId": "suit_sense_fit",
+          "context": 2,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_1495ca6ff6d5ab06a1a5ff66"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_1495ca6ff6d5ab06a1a5ff66",
+          "matches": true
+        },
+        {
+          "id": "c_fecebb5322899ca65298de9a",
+          "entryId": "suit_sense_fit",
+          "senseId": "suit_sense_fit",
+          "context": 3,
+          "fits": [
+            false,
+            false,
+            true,
+            false
+          ],
+          "chosen": [
+            "o_d9a523f466f0d3101624eaf8"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_d9a523f466f0d3101624eaf8",
+          "matches": true
+        },
+        {
+          "id": "c_26f067a93f0bc4a8d913a56c",
+          "entryId": "suit_sense_fit",
+          "senseId": "suit_sense_fit",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_669b9ac1781393b6efa4ef37"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_669b9ac1781393b6efa4ef37",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "swallow_sense_ingest",
+      "contentHash": "c3b5dde474b17e6a26b690f1fec255c5d8f966318a7557e5cf41d56a5d8b42e3",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate-tail/0001/state.json",
+        "sha256": "3722846f6be8e27e0616ca3048414f7129eeaff3fa312ef42742bc59d17314b5"
+      },
+      "sourceEntryHash": "c3b5dde474b17e6a26b690f1fec255c5d8f966318a7557e5cf41d56a5d8b42e3",
+      "reviewedEnglishHash": "d749ec353117b16a9b8066aa01419913028fbf6e634cbc27c10205fa0668ca7f",
+      "rows": [
+        {
+          "id": "c_bdc13b8d0438d02d50ec9d70",
+          "entryId": "swallow_sense_ingest",
+          "senseId": "swallow_sense_ingest",
+          "context": 2,
+          "fits": [
+            false,
+            false,
+            false,
+            true
+          ],
+          "chosen": [
+            "o_3a74844bfe451d7afd3e6dab"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_3a74844bfe451d7afd3e6dab",
+          "matches": true
+        },
+        {
+          "id": "c_bafa53436f7ed74f798d2f08",
+          "entryId": "swallow_sense_ingest",
+          "senseId": "swallow_sense_ingest",
+          "context": 3,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_0cb4966671a7e75f536304cd"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_0cb4966671a7e75f536304cd",
+          "matches": true
+        },
+        {
+          "id": "c_f5d9b75da6efe44170c2afd9",
+          "entryId": "swallow_sense_ingest",
+          "senseId": "swallow_sense_ingest",
+          "context": 1,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_03d7e5302e298ac4d9e9cd33"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_03d7e5302e298ac4d9e9cd33",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "entryId": "tear_sense_rip",
+      "contentHash": "ff159ba9cb6cd8e2149c4433c635fb8408e1aecb8794a1f0a5db70ffac2e4cbf",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/homograph-completion-20261203/generate-tail/0001/state.json",
+        "sha256": "3722846f6be8e27e0616ca3048414f7129eeaff3fa312ef42742bc59d17314b5"
+      },
+      "sourceEntryHash": "ff159ba9cb6cd8e2149c4433c635fb8408e1aecb8794a1f0a5db70ffac2e4cbf",
+      "reviewedEnglishHash": "44393fe52f89561d679f38539254e3b264d018c47834aaebd10fcf9484abae79",
+      "rows": [
+        {
+          "id": "c_3c9e1095aec561921a05113a",
+          "entryId": "tear_sense_rip",
+          "senseId": "tear_sense_rip",
+          "context": 2,
+          "fits": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_b0db48a51452a73a207d238c"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_b0db48a51452a73a207d238c",
+          "matches": true
+        },
+        {
+          "id": "c_27411af38ccb73af687c33cf",
+          "entryId": "tear_sense_rip",
+          "senseId": "tear_sense_rip",
+          "context": 3,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_1f4ab87a6985766b5e6d28ea"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_1f4ab87a6985766b5e6d28ea",
+          "matches": true
+        },
+        {
+          "id": "c_b62fab39cf348e6b25c82274",
+          "entryId": "tear_sense_rip",
+          "senseId": "tear_sense_rip",
+          "context": 1,
+          "fits": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "chosen": [
+            "o_6c38045ebc90a235b955941d"
+          ],
+          "defect": "none",
+          "reason": "",
+          "expectedChoiceId": "o_6c38045ebc90a235b955941d",
+          "matches": true
+        }
+      ]
+    }
+  ]
+}

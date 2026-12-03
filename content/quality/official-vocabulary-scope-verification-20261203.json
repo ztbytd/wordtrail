@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "kind": "official-vocabulary-scope-verification-summary",
+  "label": "词书范围核实",
+  "frozen": true,
+  "checkedAt": "2026-12-03T15:11:38.688Z",
+  "asOfLocalDate": "2026-12-03",
+  "timeZone": "Asia/Shanghai",
+  "baseCommit": "a88d9361be386fe2a94c04227c311901ae4966b4",
+  "contentVersion": "40a33982e5e1",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "paidModelApiCalls": 0,
+  "conclusion": "当前词书不能认定为官方完整覆盖。已取得来源的主拼写均有对应内容，但已确认部分同形异义读法未收录；广东2027公共英语原章未取得。",
+  "headwordCount": {
+    "visibleCetRowsVerified": 5377,
+    "pdfPagesVerified": 129,
+    "priorExtractionMissingRowsFound": 0,
+    "printedDeclaredTotal": 5418,
+    "difference": 41,
+    "differenceIsConfirmed41MissingWords": false,
+    "issuingAuthorityExplanationObtained": false
+  },
+  "numberedHeadwords": {
+    "groups": 75,
+    "sourceRows": 154,
+    "minimumConfirmedMissingReadings": 5,
+    "fullSemanticMappingCertified": false,
+    "notice": "上标标识同形异音异义/同形异义词分列，不是完整词典义项清单。不得把原行数减当前义项数直接当作精确缺项数。"
+  },
+  "confirmedExamples": [
+    {
+      "word": "lead",
+      "missingMeaning": "引导",
+      "dictionaryURL": "https://www.collinsdictionary.com/dictionary/english/lead",
+      "currentEntries": [
+        {
+          "id": "lead",
+          "contentHash": "e43798507d696682f713f942a4f35010b8a19b5b05a8fd9f174ec27c8fb84aa5",
+          "senses": [
+            {
+              "id": "lead",
+              "pos": "n.",
+              "meaning": "铅",
+              "phonetic": {
+                "us": "/led/",
+                "uk": "/led/"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "confirmed-missing-modern-homograph-reading"
+    },
+    {
+      "word": "minute",
+      "missingMeaning": "微小的",
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/minute",
+      "currentEntries": [
+        {
+          "id": "minute",
+          "contentHash": "69de3ace889c4031673fce4d57bbde8c346e3dd29c59b764caaa1a241e0018ef",
+          "senses": [
+            {
+              "id": "minute",
+              "pos": "n.",
+              "meaning": "分",
+              "phonetic": {
+                "us": "/ˈmɪnɪt/",
+                "uk": "/ˈmɪnɪt/"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "confirmed-missing-modern-homograph-reading"
+    },
+    {
+      "word": "invalid",
+      "missingMeaning": "无效的",
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/invalid",
+      "currentEntries": [
+        {
+          "id": "invalid",
+          "contentHash": "a32a937cb153bc39fd9fe1b1da01afe93765b9cccefc56f1d63c918e99a82593",
+          "senses": [
+            {
+              "id": "invalid",
+              "pos": "n.",
+              "meaning": "病人",
+              "phonetic": {
+                "uk": "/ˈɪnvəlɪd/",
+                "us": "/ˈɪnvəlɪd/"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "confirmed-missing-modern-homograph-reading"
+    },
+    {
+      "word": "tear",
+      "missingMeaning": "撕破",
+      "dictionaryURL": "https://www.collinsdictionary.com/dictionary/english/tear",
+      "currentEntries": [
+        {
+          "id": "tear",
+          "contentHash": "169081d50102e3e047a498c5fe48c8d98f53d79e3757d87a38ddc75e937164a8",
+          "senses": [
+            {
+              "id": "tear",
+              "pos": "n.",
+              "meaning": "泪滴",
+              "phonetic": {
+                "us": "/tɪr/",
+                "uk": "/tɪə/"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "confirmed-missing-modern-homograph-reading"
+    },
+    {
+      "word": "wind",
+      "missingMeaning": "缠绕；上发条",
+      "dictionaryURL": "https://www.collinsdictionary.com/dictionary/english/wind",
+      "currentEntries": [
+        {
+          "id": "wind",
+          "contentHash": "586c32927aed180a3a448c907ed2995c3cc3a729c0520281085f52f223388464",
+          "senses": [
+            {
+              "id": "wind",
+              "pos": "n.",
+              "meaning": "风",
+              "phonetic": {
+                "uk": "/wɪnd/",
+                "us": "/wɪnd/"
+              }
+            }
+          ]
+        }
+      ],
+      "status": "confirmed-missing-modern-homograph-reading"
+    }
+  ],
+  "guangdong": {
+    "referenceScope": "hvet-english-2021",
+    "referenceRows": 3000,
+    "referenceNormalizedHeadwordGroups": 2999,
+    "referencePrimaryGroupsMissing": 0,
+    "examScope": "gd-upgrade-public-english-2027",
+    "official2027AdmissionRulesVerified": true,
+    "official2027PublicEnglishChapterObtained": false,
+    "official2027MissingWordCount": null
+  },
+  "nextWork": [
+    "按逐组核实清单补齐已确认的同形异义读法，并为剩余分列组建立词义、读音与课程映射。",
+    "取得2027《专业目录及考试要求》公共英语原章后，以其明确范围重新核对广东词书。"
+  ],
+  "evidence": [
+    {
+      "file": "content/quality/cet-headword-count-verification-20261203.json",
+      "sha256": "2a5f9206b09892c0b73d52c6c2386fb232acfdec97d84bea9d18f74a123cecf9"
+    },
+    {
+      "file": "content/quality/cet-numbered-headword-verification-20261203.json",
+      "sha256": "3035c098850c6c4132e69382ddb64970b7c10f27cf83e86b25975261cbc10622"
+    },
+    {
+      "file": "content/quality/gd-upgrade-2027-scope-verification-20261203.json",
+      "sha256": "99a2a69d242c88a0d7c872e33744f1e57c6f6dbea6666503fe357595fb52fecf"
+    },
+    {
+      "file": "content/quality/printed-spelling-verification-20261203.json",
+      "sha256": "f59e258ea7ede38e249d06e81d7b11a5430e5c2cfc4ab5847e2701263aaf16fd"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "post_sense_mail",
+    "word": "post",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pəʊst/",
+      "us": "/poʊst/"
+    },
+    "forms": [
+      "posts",
+      "posted",
+      "posting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "post_sense_mail",
+        "pos": "v.",
+        "meaning": "邮寄",
+        "contexts": [
+          {
+            "cloze": "In Britain, people ____ letters first-class using stamps rather than sending them electronically.",
+            "translation": "在英国，人们贴上邮票，用一等邮件邮寄信件，而不是通过电子方式发送。",
+            "level": 1
+          },
+          {
+            "cloze": "Please ____ this postcard to my home address; the stamp covers delivery.",
+            "translation": "请把这张明信片邮寄到我家；这枚邮票已支付邮资。",
+            "level": 2
+          },
+          {
+            "cloze": "We will ____ your parcel by registered mail, so a postal worker will deliver it.",
+            "translation": "我们会以挂号邮件邮寄你的包裹，因此会由邮政工作人员投递。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "submit",
+          "translate",
+          "expel"
+        ],
+        "collocations": [
+          "post a letter",
+          "post a parcel",
+          "post something first-class"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pound_sense_hit",
+    "word": "pound",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/paʊnd/",
+      "us": "/paʊnd/"
+    },
+    "forms": [
+      "pounds",
+      "pounded",
+      "pounding"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "pound_sense_hit",
+        "pos": "v.",
+        "meaning": "猛击",
+        "contexts": [
+          {
+            "cloze": "Use a heavy mallet to ____ the metal repeatedly until it becomes flat.",
+            "translation": "用一把沉重的木槌反复猛击这块金属，直到它变平。",
+            "level": 1
+          },
+          {
+            "cloze": "The drummer will ____ on the bass drum with force, producing repeated booming beats.",
+            "translation": "鼓手会用力猛击大鼓，发出接连不断的低沉鼓声。",
+            "level": 2
+          },
+          {
+            "cloze": "To break the thick ice, ____ it repeatedly with the blunt end of a hammer.",
+            "translation": "要打破厚冰，就用锤子钝的一端反复猛击它。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "submit",
+          "cram",
+          "expel"
+        ],
+        "collocations": [
+          "pound on the door",
+          "pound with a hammer",
+          "pound repeatedly"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "present_sense_attending",
+    "word": "present",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈprez.ənt/",
+      "us": "/ˈprez.ənt/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "present_sense_attending",
+        "pos": "adj.",
+        "meaning": "在场的",
+        "contexts": [
+          {
+            "cloze": "Anyone physically in the courtroom is marked ____, while absent witnesses are recorded separately.",
+            "translation": "凡是本人身处法庭的人都被标记为在场，缺席的证人则另行记录。",
+            "level": 1
+          },
+          {
+            "cloze": "The teacher counted twelve students ____ in the classroom and three absent.",
+            "translation": "老师清点后发现，十二名学生在教室里，三名缺席。",
+            "level": 2
+          },
+          {
+            "cloze": "You must be ____ in person for this examination; remote attendance does not count.",
+            "translation": "这场考试你必须亲自在场；远程参加不算数。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "potential",
+          "indebted",
+          "out"
+        ],
+        "collocations": [
+          "be present at a meeting",
+          "physically present",
+          "those present"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "press_sense_media",
+    "word": "press",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pres/",
+      "us": "/pres/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "press_sense_media",
+        "pos": "n.",
+        "meaning": "新闻界；新闻媒体",
+        "contexts": [
+          {
+            "cloze": "The ____, meaning newspapers and their reporters, investigated the scandal and published their findings.",
+            "translation": "新闻界，也就是报纸及其记者，调查了这起丑闻并发表了调查结果。",
+            "level": 1
+          },
+          {
+            "cloze": "Freedom of the ____ allows newspapers to investigate officials and publish criticism without government censorship.",
+            "translation": "新闻自由使报纸能够调查官员并发表批评，而不受政府审查。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ reported the election results across several newspapers, quoting interviews conducted by its journalists.",
+            "translation": "新闻媒体通过几家报纸报道了选举结果，并引用了旗下记者的采访内容。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "shop",
+          "chant",
+          "symptom"
+        ],
+        "collocations": [
+          "freedom of the press",
+          "the local press",
+          "press coverage"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "project_sense_image",
+    "word": "project",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/prəˈdʒekt/",
+      "us": "/prəˈdʒekt/"
+    },
+    "forms": [
+      "projects",
+      "projected",
+      "projecting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "project_sense_image",
+        "pos": "v.",
+        "meaning": "投射（影像）",
+        "contexts": [
+          {
+            "cloze": "This projector can ____ a sharply focused image onto the wall through its glass lens.",
+            "translation": "这台投影仪可以通过玻璃镜头把清晰的影像投射到墙上。",
+            "level": 1
+          },
+          {
+            "cloze": "Use the cinema projector to ____ the film onto the white screen for the audience.",
+            "translation": "用影院放映机把影片投射到白色银幕上，供观众观看。",
+            "level": 2
+          },
+          {
+            "cloze": "These optical devices ____ enlarged photographs onto a screen by shining light through transparent slides.",
+            "translation": "这些光学设备让光线穿过透明幻灯片，将放大的照片投射到屏幕上。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "submit",
+          "translate",
+          "cram"
+        ],
+        "collocations": [
+          "project an image",
+          "project onto a screen",
+          "project a film"
+        ]
+      }
+    ]
+  }
+]

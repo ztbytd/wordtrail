@@ -1,0 +1,3759 @@
+{
+  "schema": 1,
+  "kind": "content-review",
+  "frozen": true,
+  "passed": true,
+  "unresolved": 0,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "reviewedAt": "2026-12-03T15:37:13.643Z",
+  "method": "Direct editorial examination of each exact four-option English substitution, followed by Chinese alignment and comparison with previously verified target pronunciation/forms. No model call; no human or publication approval.",
+  "sourceEvidence": [
+    {
+      "file": ".local/vocabulary-openai/homograph-completion-20261203/review-current.json",
+      "sha256": "7a112daa5379c8c9604ecebf3da6989e4daaa5757a18be3aee9341e827642a33"
+    },
+    {
+      "file": "content/proposals/homograph-targets-part2-20261203.json",
+      "sha256": "a91fe2c44b19a75eb907095676ae6a45ff495dbdfebe038d3121baf4e2f17dfa"
+    },
+    {
+      "file": ".local/vocabulary-openai/homograph-completion-20261203/published-bank.json",
+      "sha256": "f72e9c2ade1544f8be012980d78875912b7392df74e2c4cf060bc0da1d83f75e"
+    }
+  ],
+  "counts": {
+    "expected": 24,
+    "reviewed": 24,
+    "corrected": 1,
+    "retained": 23,
+    "contexts": 72,
+    "exactSubstitutions": 288
+  },
+  "entries": [
+    {
+      "entryId": "press_sense_media",
+      "originalContentHash": "527fd0a50dd9d8413517218fcc085fa6aa89c66d76f4fdddf00e2d210bdd745c",
+      "contentHash": "527fd0a50dd9d8413517218fcc085fa6aa89c66d76f4fdddf00e2d210bdd745c",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/pres/",
+          "us": "/pres/"
+        },
+        "forms": [],
+        "formsPresence": "omitted-equivalent-to-empty-array",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "shop",
+          "word": "shop",
+          "pos": "n.",
+          "meaning": "商店",
+          "publishedEntryId": "shop",
+          "publishedEntryHash": "f9e5180ba0a05876e34005833f67da944970a4ae3e288997406ae72304c57d64"
+        },
+        {
+          "id": "chant",
+          "word": "chant",
+          "pos": "n.",
+          "meaning": "圣歌",
+          "publishedEntryId": "chant",
+          "publishedEntryHash": "a7f79a3445b1d8d0d23882af84f89768a5c3c171ab72ef1b81e49313e6326bdb"
+        },
+        {
+          "id": "symptom",
+          "word": "symptom",
+          "pos": "n.",
+          "meaning": "症状",
+          "publishedEntryId": "symptom",
+          "publishedEntryHash": "868b42c4648e7555fbfc50f3f87871242c89726e7544cec372629cb49f3b8b2a"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "The ____, meaning newspapers and their reporters, investigated the scandal and published their findings.",
+          "translation": "新闻界，也就是报纸及其记者，调查了这起丑闻并发表了调查结果。",
+          "observation": "The explicit definition newspapers and reporters excludes the other three nouns.",
+          "substitutions": [
+            {
+              "id": "press_sense_media",
+              "word": "press",
+              "sentence": "The press, meaning newspapers and their reporters, investigated the scandal and published their findings.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "shop",
+              "word": "shop",
+              "sentence": "The shop, meaning newspapers and their reporters, investigated the scandal and published their findings.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "chant",
+              "word": "chant",
+              "sentence": "The chant, meaning newspapers and their reporters, investigated the scandal and published their findings.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "symptom",
+              "word": "symptom",
+              "sentence": "The symptom, meaning newspapers and their reporters, investigated the scandal and published their findings.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "press_sense_media"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "Freedom of the ____ allows newspapers to investigate officials and publish criticism without government censorship.",
+          "translation": "新闻自由使报纸能够调查官员并发表批评，而不受政府审查。",
+          "observation": "Freedom of the press is the news-publication freedom specified by investigation and censorship.",
+          "substitutions": [
+            {
+              "id": "press_sense_media",
+              "word": "press",
+              "sentence": "Freedom of the press allows newspapers to investigate officials and publish criticism without government censorship.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "shop",
+              "word": "shop",
+              "sentence": "Freedom of the shop allows newspapers to investigate officials and publish criticism without government censorship.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "chant",
+              "word": "chant",
+              "sentence": "Freedom of the chant allows newspapers to investigate officials and publish criticism without government censorship.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "symptom",
+              "word": "symptom",
+              "sentence": "Freedom of the symptom allows newspapers to investigate officials and publish criticism without government censorship.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "press_sense_media"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "The ____ reported the election results across several newspapers, quoting interviews conducted by its journalists.",
+          "translation": "新闻媒体通过几家报纸报道了选举结果，并引用了旗下记者的采访内容。",
+          "observation": "The newspapers and their journalists establish a collective news-media subject.",
+          "substitutions": [
+            {
+              "id": "press_sense_media",
+              "word": "press",
+              "sentence": "The press reported the election results across several newspapers, quoting interviews conducted by its journalists.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "shop",
+              "word": "shop",
+              "sentence": "The shop reported the election results across several newspapers, quoting interviews conducted by its journalists.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "chant",
+              "word": "chant",
+              "sentence": "The chant reported the election results across several newspapers, quoting interviews conducted by its journalists.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "symptom",
+              "word": "symptom",
+              "sentence": "The symptom reported the election results across several newspapers, quoting interviews conducted by its journalists.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "press_sense_media"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "project_sense_image",
+      "originalContentHash": "a8e1b72a7eb4984e850db569d4c504c30c08ee6f07e778b8069ae124125ae539",
+      "contentHash": "a8e1b72a7eb4984e850db569d4c504c30c08ee6f07e778b8069ae124125ae539",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/prəˈdʒekt/",
+          "us": "/prəˈdʒekt/"
+        },
+        "forms": [
+          "projects",
+          "projected",
+          "projecting"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "submit",
+          "word": "submit",
+          "pos": "v.",
+          "meaning": "提交；呈递",
+          "publishedEntryId": "submit",
+          "publishedEntryHash": "6ee3617ec98657614e0b5ece49a9f0ce45c051b9dca62e58ebde3849d66fce82"
+        },
+        {
+          "id": "translate",
+          "word": "translate",
+          "pos": "v.",
+          "meaning": "翻译",
+          "publishedEntryId": "translate",
+          "publishedEntryHash": "567f8f29930d18b62385dc397d9d8d8aa855cd62b97b0acf13314b085b808dbc"
+        },
+        {
+          "id": "cram",
+          "word": "cram",
+          "pos": "v.",
+          "meaning": "塞满",
+          "publishedEntryId": "cram",
+          "publishedEntryHash": "f01cc9df80ad9fec86b5d025e13b650df18cce25ead90d391c4678a2b0d699a4"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "This projector can ____ a sharply focused image onto the wall through its glass lens.",
+          "translation": "这台投影仪可以通过玻璃镜头把清晰的影像投射到墙上。",
+          "observation": "A projector, focused image, wall and lens require optical projection; submit/translate/cram do not fit this construction.",
+          "substitutions": [
+            {
+              "id": "project_sense_image",
+              "word": "project",
+              "sentence": "This projector can project a sharply focused image onto the wall through its glass lens.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "submit",
+              "word": "submit",
+              "sentence": "This projector can submit a sharply focused image onto the wall through its glass lens.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "translate",
+              "word": "translate",
+              "sentence": "This projector can translate a sharply focused image onto the wall through its glass lens.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "cram",
+              "word": "cram",
+              "sentence": "This projector can cram a sharply focused image onto the wall through its glass lens.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "project_sense_image"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "Use the cinema projector to ____ the film onto the white screen for the audience.",
+          "translation": "用影院放映机把影片投射到白色银幕上，供观众观看。",
+          "observation": "A cinema projector sending a film onto a screen requires project, not submission, translation or packing.",
+          "substitutions": [
+            {
+              "id": "project_sense_image",
+              "word": "project",
+              "sentence": "Use the cinema projector to project the film onto the white screen for the audience.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "submit",
+              "word": "submit",
+              "sentence": "Use the cinema projector to submit the film onto the white screen for the audience.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "translate",
+              "word": "translate",
+              "sentence": "Use the cinema projector to translate the film onto the white screen for the audience.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "cram",
+              "word": "cram",
+              "sentence": "Use the cinema projector to cram the film onto the white screen for the audience.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "project_sense_image"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "These optical devices ____ enlarged photographs onto a screen by shining light through transparent slides.",
+          "translation": "这些光学设备让光线穿过透明幻灯片，将放大的照片投射到屏幕上。",
+          "observation": "Light through transparent slides explains an optical operation, excluding the other verbs.",
+          "substitutions": [
+            {
+              "id": "project_sense_image",
+              "word": "project",
+              "sentence": "These optical devices project enlarged photographs onto a screen by shining light through transparent slides.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "submit",
+              "word": "submit",
+              "sentence": "These optical devices submit enlarged photographs onto a screen by shining light through transparent slides.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "translate",
+              "word": "translate",
+              "sentence": "These optical devices translate enlarged photographs onto a screen by shining light through transparent slides.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "cram",
+              "word": "cram",
+              "sentence": "These optical devices cram enlarged photographs onto a screen by shining light through transparent slides.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "project_sense_image"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "race_sense_competition",
+      "originalContentHash": "e5d6b8cabcd9869670ddcea8fd4482f04447bff0c40293b68ecf62ab3b1b4de9",
+      "contentHash": "e5d6b8cabcd9869670ddcea8fd4482f04447bff0c40293b68ecf62ab3b1b4de9",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/reɪs/",
+          "us": "/reɪs/"
+        },
+        "forms": [
+          "races"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "offer",
+          "word": "offer",
+          "pos": "n.",
+          "meaning": "给予（物）；主动提供",
+          "publishedEntryId": "offer",
+          "publishedEntryHash": "b157cffe22f1bc81cdd9db4c38e6cfdbf12595af6652dcbd1cf4c8921604f28f"
+        },
+        {
+          "id": "eradication",
+          "word": "eradication",
+          "pos": "n.",
+          "meaning": "连根拔除",
+          "publishedEntryId": "eradication",
+          "publishedEntryHash": "37660c9fc983bc820b4436bbd08e55fab72ed88fb27c1fc5d0eed859f1070b05"
+        },
+        {
+          "id": "trolley",
+          "word": "trolley",
+          "pos": "n.",
+          "meaning": "电车",
+          "publishedEntryId": "trolley",
+          "publishedEntryHash": "f138c723d6048816956211ebde13d46fe220ae0eda813a384e3a208105031b13"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "In this ____, all runners start together, and the first across the finish line wins.",
+          "translation": "在这场赛跑中，所有跑步者同时出发，最先冲过终点线的人获胜。",
+          "observation": "Runners, a simultaneous start and winning at a finish line establish a race.",
+          "substitutions": [
+            {
+              "id": "race_sense_competition",
+              "word": "race",
+              "sentence": "In this race, all runners start together, and the first across the finish line wins.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "offer",
+              "word": "offer",
+              "sentence": "In this offer, all runners start together, and the first across the finish line wins.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "eradication",
+              "word": "eradication",
+              "sentence": "In this eradication, all runners start together, and the first across the finish line wins.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "trolley",
+              "word": "trolley",
+              "sentence": "In this trolley, all runners start together, and the first across the finish line wins.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "race_sense_competition"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "The swimming ____ starts at the whistle; whoever reaches the far wall first wins.",
+          "translation": "这场游泳比赛鸣哨开始，谁先到达对面的池壁谁就获胜。",
+          "observation": "The swimmers and first-to-the-wall winning rule establish a swimming race.",
+          "substitutions": [
+            {
+              "id": "race_sense_competition",
+              "word": "race",
+              "sentence": "The swimming race starts at the whistle; whoever reaches the far wall first wins.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "offer",
+              "word": "offer",
+              "sentence": "The swimming offer starts at the whistle; whoever reaches the far wall first wins.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "eradication",
+              "word": "eradication",
+              "sentence": "The swimming eradication starts at the whistle; whoever reaches the far wall first wins.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "trolley",
+              "word": "trolley",
+              "sentence": "The swimming trolley starts at the whistle; whoever reaches the far wall first wins.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "race_sense_competition"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "Cyclists in the ____ share a starting line and compete to finish first.",
+          "translation": "参加这场比赛的自行车选手从同一起跑线出发，争夺第一个到达终点的位置。",
+          "observation": "Cyclists sharing a start and competing to finish first establish a race.",
+          "substitutions": [
+            {
+              "id": "race_sense_competition",
+              "word": "race",
+              "sentence": "Cyclists in the race share a starting line and compete to finish first.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "offer",
+              "word": "offer",
+              "sentence": "Cyclists in the offer share a starting line and compete to finish first.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "eradication",
+              "word": "eradication",
+              "sentence": "Cyclists in the eradication share a starting line and compete to finish first.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "trolley",
+              "word": "trolley",
+              "sentence": "Cyclists in the trolley share a starting line and compete to finish first.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "race_sense_competition"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "resort_sense_recourse",
+      "originalContentHash": "cfcd449072379f17205c4da82b93b90d1cc03e55a98bc89814133afabf76abb2",
+      "contentHash": "cfcd449072379f17205c4da82b93b90d1cc03e55a98bc89814133afabf76abb2",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/rɪˈzɔːt/",
+          "us": "/rɪˈzɔːrt/"
+        },
+        "forms": [
+          "resorts",
+          "resorted",
+          "resorting"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "compel",
+          "word": "compel",
+          "pos": "v.",
+          "meaning": "强迫",
+          "publishedEntryId": "compel",
+          "publishedEntryHash": "ac3c8de143517ce44a7062ea237d654f26031791dbd2475846fcf58a0a335ec8"
+        },
+        {
+          "id": "wield",
+          "word": "wield",
+          "pos": "v.",
+          "meaning": "挥舞",
+          "publishedEntryId": "wield",
+          "publishedEntryHash": "1f72a913f6d97c2fedbcf1727cf50072ae72e060b2695815a112e6d2816918f5"
+        },
+        {
+          "id": "compensate",
+          "word": "compensate",
+          "pos": "v.",
+          "meaning": "偿还",
+          "publishedEntryId": "compensate",
+          "publishedEntryHash": "9779bbe2e620d30ae76d777610866abb1f91354a65e689efa498de66feaca81c"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "When every peaceful negotiation fails, we may have to ____ to force as a last measure.",
+          "translation": "当所有和平谈判都失败时，我们可能不得不将武力作为最后手段。",
+          "observation": "Resort to force as a last measure is grammatical and explicitly motivated; the other verbs do not take this frame.",
+          "substitutions": [
+            {
+              "id": "resort_sense_recourse",
+              "word": "resort",
+              "sentence": "When every peaceful negotiation fails, we may have to resort to force as a last measure.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "compel",
+              "word": "compel",
+              "sentence": "When every peaceful negotiation fails, we may have to compel to force as a last measure.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "wield",
+              "word": "wield",
+              "sentence": "When every peaceful negotiation fails, we may have to wield to force as a last measure.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "compensate",
+              "word": "compensate",
+              "sentence": "When every peaceful negotiation fails, we may have to compensate to force as a last measure.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "resort_sense_recourse"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "If repeated repair attempts fail, we must ____ to replacing the entire machine.",
+          "translation": "如果多次维修尝试都失败，我们就必须不得已更换整台机器。",
+          "observation": "After failed repairs, resort to replacing is grammatical; compel/wield/compensate cannot take this objectless to-gerund frame.",
+          "substitutions": [
+            {
+              "id": "resort_sense_recourse",
+              "word": "resort",
+              "sentence": "If repeated repair attempts fail, we must resort to replacing the entire machine.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "compel",
+              "word": "compel",
+              "sentence": "If repeated repair attempts fail, we must compel to replacing the entire machine.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "wield",
+              "word": "wield",
+              "sentence": "If repeated repair attempts fail, we must wield to replacing the entire machine.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "compensate",
+              "word": "compensate",
+              "sentence": "If repeated repair attempts fail, we must compensate to replacing the entire machine.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "resort_sense_recourse"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "Only after exhausting their savings did they ____ to borrowing money to buy food.",
+          "translation": "直到耗尽积蓄后，他们才不得已借钱买食物。",
+          "observation": "Savings exhausted before resort to borrowing provides the recourse sense; other options fail the complementation.",
+          "substitutions": [
+            {
+              "id": "resort_sense_recourse",
+              "word": "resort",
+              "sentence": "Only after exhausting their savings did they resort to borrowing money to buy food.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "compel",
+              "word": "compel",
+              "sentence": "Only after exhausting their savings did they compel to borrowing money to buy food.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "wield",
+              "word": "wield",
+              "sentence": "Only after exhausting their savings did they wield to borrowing money to buy food.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "compensate",
+              "word": "compensate",
+              "sentence": "Only after exhausting their savings did they compensate to borrowing money to buy food.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "resort_sense_recourse"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "rest_sense_remainder",
+      "originalContentHash": "eef1f084220795e0879d56bf0878456ddf3cc75887cd30052126964f3354a779",
+      "contentHash": "eef1f084220795e0879d56bf0878456ddf3cc75887cd30052126964f3354a779",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/rest/",
+          "us": "/rest/"
+        },
+        "forms": [],
+        "formsPresence": "omitted-equivalent-to-empty-array",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "offer",
+          "word": "offer",
+          "pos": "n.",
+          "meaning": "给予（物）；主动提供",
+          "publishedEntryId": "offer",
+          "publishedEntryHash": "b157cffe22f1bc81cdd9db4c38e6cfdbf12595af6652dcbd1cf4c8921604f28f"
+        },
+        {
+          "id": "eradication",
+          "word": "eradication",
+          "pos": "n.",
+          "meaning": "连根拔除",
+          "publishedEntryId": "eradication",
+          "publishedEntryHash": "37660c9fc983bc820b4436bbd08e55fab72ed88fb27c1fc5d0eed859f1070b05"
+        },
+        {
+          "id": "safe",
+          "word": "safe",
+          "pos": "n.",
+          "meaning": "保险箱",
+          "publishedEntryId": "safe",
+          "publishedEntryHash": "2bf0a321188e2d5ae8419a16879844d6a6f4ee06aacf51b9500b86823b5c6979"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "I ate two slices; the ____ of the six slices went into the fridge.",
+          "translation": "我吃了两片；六片中剩下的部分放进了冰箱。",
+          "observation": "Two of six eaten leaves the rest; offer/eradication/safe do not name that remaining subset.",
+          "substitutions": [
+            {
+              "id": "rest_sense_remainder",
+              "word": "rest",
+              "sentence": "I ate two slices; the rest of the six slices went into the fridge.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "offer",
+              "word": "offer",
+              "sentence": "I ate two slices; the offer of the six slices went into the fridge.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "eradication",
+              "word": "eradication",
+              "sentence": "I ate two slices; the eradication of the six slices went into the fridge.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "safe",
+              "word": "safe",
+              "sentence": "I ate two slices; the safe of the six slices went into the fridge.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "rest_sense_remainder"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "The ____ of my ten coins totaled seven after I spent three.",
+          "translation": "我的十枚硬币花掉三枚后，剩下的部分总共是七枚。",
+          "observation": "The remaining seven after three are spent is the rest, not an offer, eradication or container.",
+          "substitutions": [
+            {
+              "id": "rest_sense_remainder",
+              "word": "rest",
+              "sentence": "The rest of my ten coins totaled seven after I spent three.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "offer",
+              "word": "offer",
+              "sentence": "The offer of my ten coins totaled seven after I spent three.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "eradication",
+              "word": "eradication",
+              "sentence": "The eradication of my ten coins totaled seven after I spent three.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "safe",
+              "word": "safe",
+              "sentence": "The safe of my ten coins totaled seven after I spent three.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "rest_sense_remainder"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "We used four sheets; the ____ of the twelve sheets numbered eight.",
+          "translation": "我们用了四张纸；十二张纸中剩下的部分有八张。",
+          "observation": "The eight sheets left after four of twelve are used are the rest.",
+          "substitutions": [
+            {
+              "id": "rest_sense_remainder",
+              "word": "rest",
+              "sentence": "We used four sheets; the rest of the twelve sheets numbered eight.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "offer",
+              "word": "offer",
+              "sentence": "We used four sheets; the offer of the twelve sheets numbered eight.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "eradication",
+              "word": "eradication",
+              "sentence": "We used four sheets; the eradication of the twelve sheets numbered eight.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "safe",
+              "word": "safe",
+              "sentence": "We used four sheets; the safe of the twelve sheets numbered eight.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "rest_sense_remainder"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "row_sense_argument",
+      "originalContentHash": "4a0f67931c124c66ab9ac441f66fa644cd880f42d45bc8ef0e476ddc8a60cede",
+      "contentHash": "4a0f67931c124c66ab9ac441f66fa644cd880f42d45bc8ef0e476ddc8a60cede",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/raʊ/",
+          "us": "/raʊ/"
+        },
+        "forms": [
+          "rows"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "offer",
+          "word": "offer",
+          "pos": "n.",
+          "meaning": "给予（物）；主动提供",
+          "publishedEntryId": "offer",
+          "publishedEntryHash": "b157cffe22f1bc81cdd9db4c38e6cfdbf12595af6652dcbd1cf4c8921604f28f"
+        },
+        {
+          "id": "clock",
+          "word": "clock",
+          "pos": "n.",
+          "meaning": "时钟",
+          "publishedEntryId": "clock",
+          "publishedEntryHash": "841b0b3eb098b105a508807e6281e71d6dfbdb0f5827961805cc1935a2714efd"
+        },
+        {
+          "id": "steamer",
+          "word": "steamer",
+          "pos": "n.",
+          "meaning": "汽船",
+          "publishedEntryId": "steamer",
+          "publishedEntryHash": "8421ea330ae81153868068ef0393f646fb3ec4ce1148c647776d6fd6b4875a98"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "Their ____ was a noisy argument, with both neighbours shouting insults about the fence.",
+          "translation": "他们的争吵十分吵闹，两位邻居都在为围栏的事高声辱骂对方。",
+          "observation": "Noisy argument, insults and shouting directly specify row.",
+          "substitutions": [
+            {
+              "id": "row_sense_argument",
+              "word": "row",
+              "sentence": "Their row was a noisy argument, with both neighbours shouting insults about the fence.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "offer",
+              "word": "offer",
+              "sentence": "Their offer was a noisy argument, with both neighbours shouting insults about the fence.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "clock",
+              "word": "clock",
+              "sentence": "Their clock was a noisy argument, with both neighbours shouting insults about the fence.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "steamer",
+              "word": "steamer",
+              "sentence": "Their steamer was a noisy argument, with both neighbours shouting insults about the fence.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "row_sense_argument"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "The couple had a ____, shouting angrily at each other over who should pay.",
+          "translation": "这对伴侣发生了争吵，为该由谁付钱而愤怒地相互叫喊。",
+          "observation": "Angry reciprocal shouting over payment establishes a row, not a clock or steamer; a offer is also ungrammatical.",
+          "substitutions": [
+            {
+              "id": "row_sense_argument",
+              "word": "row",
+              "sentence": "The couple had a row, shouting angrily at each other over who should pay.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "offer",
+              "word": "offer",
+              "sentence": "The couple had a offer, shouting angrily at each other over who should pay.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "clock",
+              "word": "clock",
+              "sentence": "The couple had a clock, shouting angrily at each other over who should pay.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "steamer",
+              "word": "steamer",
+              "sentence": "The couple had a steamer, shouting angrily at each other over who should pay.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "row_sense_argument"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "What began as a disagreement became a blazing ____, with both sides yelling accusations.",
+          "translation": "起初的意见分歧变成了激烈的争吵，双方都高声指责对方。",
+          "observation": "Blazing row with accusations describes an escalating quarrel.",
+          "substitutions": [
+            {
+              "id": "row_sense_argument",
+              "word": "row",
+              "sentence": "What began as a disagreement became a blazing row, with both sides yelling accusations.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "offer",
+              "word": "offer",
+              "sentence": "What began as a disagreement became a blazing offer, with both sides yelling accusations.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "clock",
+              "word": "clock",
+              "sentence": "What began as a disagreement became a blazing clock, with both sides yelling accusations.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "steamer",
+              "word": "steamer",
+              "sentence": "What began as a disagreement became a blazing steamer, with both sides yelling accusations.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "row_sense_argument"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "second_sense_ordinal",
+      "originalContentHash": "60c635fc70b7a0ba42f5d3a280680d1d87a2cfd96ee9b82b5fd2eb38e9cbb41e",
+      "contentHash": "9084b7abcb5ab9d97ab173bdcf541dc43c24954e5219e0e1b3fa4399e3c6b6d3",
+      "decision": "approved",
+      "changed": true,
+      "notes": [
+        "Use finished in second place and the collocation second place; keep the exactly-one-runner-ahead fact and align Chinese."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/ˈsekənd/",
+          "us": "/ˈsekənd/"
+        },
+        "forms": [],
+        "formsPresence": "omitted-equivalent-to-empty-array",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "eighth",
+          "word": "eighth",
+          "pos": "num.",
+          "meaning": "第八",
+          "publishedEntryId": "eighth",
+          "publishedEntryHash": "290a24bd5911454f0f99ec05fcbe672f15dc2c2cee81768dbb4d6d1dfd4fc167"
+        },
+        {
+          "id": "ninth",
+          "word": "ninth",
+          "pos": "num.",
+          "meaning": "第九",
+          "publishedEntryId": "ninth",
+          "publishedEntryHash": "30cdf9d7213418fd59fc70ea49225ce37f8121bfc2229f75b6309b982d12d032"
+        },
+        {
+          "id": "ten",
+          "word": "ten",
+          "pos": "num.",
+          "meaning": "十",
+          "publishedEntryId": "ten",
+          "publishedEntryHash": "d163d3e4ee5b98103eb33c3ea952105afbaa4e35b4eeb520b2324f98323c1425"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "Read the ____ chapter, immediately after the first and before the third.",
+          "translation": "阅读第二章，它紧接第一章，位于第三章之前。",
+          "observation": "The position between first and third is second; eighth/ninth contradict it and ten is not this ordinal.",
+          "substitutions": [
+            {
+              "id": "second_sense_ordinal",
+              "word": "second",
+              "sentence": "Read the second chapter, immediately after the first and before the third.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "eighth",
+              "word": "eighth",
+              "sentence": "Read the eighth chapter, immediately after the first and before the third.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ninth",
+              "word": "ninth",
+              "sentence": "Read the ninth chapter, immediately after the first and before the third.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ten",
+              "word": "ten",
+              "sentence": "Read the ten chapter, immediately after the first and before the third.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "second_sense_ordinal"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "Only one runner finished ahead of Mei, so she finished in ____ place.",
+          "translation": "只有一名选手比小梅先到达终点，所以她获得了第二名。",
+          "observation": "Exactly one runner ahead entails second place. The proposed wording uses the standard finished in second place construction.",
+          "substitutions": [
+            {
+              "id": "second_sense_ordinal",
+              "word": "second",
+              "sentence": "Only one runner finished ahead of Mei, so she finished in second place.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "eighth",
+              "word": "eighth",
+              "sentence": "Only one runner finished ahead of Mei, so she finished in eighth place.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ninth",
+              "word": "ninth",
+              "sentence": "Only one runner finished ahead of Mei, so she finished in ninth place.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ten",
+              "word": "ten",
+              "sentence": "Only one runner finished ahead of Mei, so she finished in ten place.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "second_sense_ordinal"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "In this numbered list, the ____ item follows item one and precedes item three.",
+          "translation": "在这份编号列表中，第二项位于第一项之后、第三项之前。",
+          "observation": "The numbered position after one and before three is second.",
+          "substitutions": [
+            {
+              "id": "second_sense_ordinal",
+              "word": "second",
+              "sentence": "In this numbered list, the second item follows item one and precedes item three.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "eighth",
+              "word": "eighth",
+              "sentence": "In this numbered list, the eighth item follows item one and precedes item three.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ninth",
+              "word": "ninth",
+              "sentence": "In this numbered list, the ninth item follows item one and precedes item three.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ten",
+              "word": "ten",
+              "sentence": "In this numbered list, the ten item follows item one and precedes item three.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "second_sense_ordinal"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "sound_sense_reliable",
+      "originalContentHash": "f8ed944d468c410eff539aad152c735af025458d5e82492bac2c0b7fe989333a",
+      "contentHash": "f8ed944d468c410eff539aad152c735af025458d5e82492bac2c0b7fe989333a",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/saʊnd/",
+          "us": "/saʊnd/"
+        },
+        "forms": [
+          "sounder",
+          "soundest"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "destined",
+          "word": "destined",
+          "pos": "adj.",
+          "meaning": "预定的",
+          "publishedEntryId": "destined",
+          "publishedEntryHash": "cae605b26ea8408f433217863e774140b65b6053e756922a247058533b3b50ae"
+        },
+        {
+          "id": "intermediate",
+          "word": "intermediate",
+          "pos": "adj.",
+          "meaning": "中级的",
+          "publishedEntryId": "intermediate",
+          "publishedEntryHash": "f816f5c3413b82a1b29a2f752fc7c68b68c44aba373e74783821e0f8edea72b3"
+        },
+        {
+          "id": "declarative",
+          "word": "declarative",
+          "pos": "adj.",
+          "meaning": "宣言的",
+          "publishedEntryId": "declarative",
+          "publishedEntryHash": "4b0ed0d764c1f4c47ad63128304034cda64f3f173933b968ef9815f6d7a42227"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "A logically ____ argument uses true premises and valid deductions, rather than unsupported assumptions.",
+          "translation": "逻辑上可靠的论证使用真实的前提和有效的推导，而不是没有根据的假设。",
+          "observation": "True premises and valid deductions define logically sound; destined/intermediate/declarative do not express that quality.",
+          "substitutions": [
+            {
+              "id": "sound_sense_reliable",
+              "word": "sound",
+              "sentence": "A logically sound argument uses true premises and valid deductions, rather than unsupported assumptions.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "destined",
+              "word": "destined",
+              "sentence": "A logically destined argument uses true premises and valid deductions, rather than unsupported assumptions.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "intermediate",
+              "word": "intermediate",
+              "sentence": "A logically intermediate argument uses true premises and valid deductions, rather than unsupported assumptions.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "declarative",
+              "word": "declarative",
+              "sentence": "A logically declarative argument uses true premises and valid deductions, rather than unsupported assumptions.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "sound_sense_reliable"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "The reasoning is logically ____: every premise is true, and each inference follows validly.",
+          "translation": "这一推理在逻辑上是可靠的：每个前提都是真实的，而且每一步推导都成立。",
+          "observation": "The explicit true-premise and valid-inference criterion establishes sound reasoning.",
+          "substitutions": [
+            {
+              "id": "sound_sense_reliable",
+              "word": "sound",
+              "sentence": "The reasoning is logically sound: every premise is true, and each inference follows validly.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "destined",
+              "word": "destined",
+              "sentence": "The reasoning is logically destined: every premise is true, and each inference follows validly.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "intermediate",
+              "word": "intermediate",
+              "sentence": "The reasoning is logically intermediate: every premise is true, and each inference follows validly.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "declarative",
+              "word": "declarative",
+              "sentence": "The reasoning is logically declarative: every premise is true, and each inference follows validly.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "sound_sense_reliable"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "We need a ____ basis for this decision: verified facts and reasoning free from logical errors.",
+          "translation": "我们需要为这项决定提供可靠的依据：经过核实的事实和没有逻辑错误的推理。",
+          "observation": "Verified facts and error-free reasoning establish a sound basis, without an unprovided technical declaration framework.",
+          "substitutions": [
+            {
+              "id": "sound_sense_reliable",
+              "word": "sound",
+              "sentence": "We need a sound basis for this decision: verified facts and reasoning free from logical errors.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "destined",
+              "word": "destined",
+              "sentence": "We need a destined basis for this decision: verified facts and reasoning free from logical errors.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "intermediate",
+              "word": "intermediate",
+              "sentence": "We need a intermediate basis for this decision: verified facts and reasoning free from logical errors.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "declarative",
+              "word": "declarative",
+              "sentence": "We need a declarative basis for this decision: verified facts and reasoning free from logical errors.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "sound_sense_reliable"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "stamp_sense_postage",
+      "originalContentHash": "96601e181462fd738157030b411db1723fe61b264d8ddb9e26f4215fc03f9d29",
+      "contentHash": "96601e181462fd738157030b411db1723fe61b264d8ddb9e26f4215fc03f9d29",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/stæmp/",
+          "us": "/stæmp/"
+        },
+        "forms": [
+          "stamps"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "snob",
+          "word": "snob",
+          "pos": "n.",
+          "meaning": "势利的人",
+          "publishedEntryId": "snob",
+          "publishedEntryHash": "48004aafc87ea28267530adbfbfdca5ded97711cfc45c12988db3dc71f903630"
+        },
+        {
+          "id": "investor",
+          "word": "investor",
+          "pos": "n.",
+          "meaning": "投资者",
+          "publishedEntryId": "investor",
+          "publishedEntryHash": "88d85c73a76167e8e48076abbaf23540fab424a985e79d4952a7b053256b79f4"
+        },
+        {
+          "id": "relay",
+          "word": "relay",
+          "pos": "n.",
+          "meaning": "驿马",
+          "publishedEntryId": "relay",
+          "publishedEntryHash": "81e13d96db0b08c988dd5cdb5d2b884038dd6f958cf4114a362c6b29fa643253"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "Stick a ____ on the envelope to show that postage has been paid before mailing it.",
+          "translation": "寄信前，在信封上贴一张邮票，表明邮资已付。",
+          "observation": "The item attached to an envelope to evidence prepaid postage is a stamp, not the people or relay.",
+          "substitutions": [
+            {
+              "id": "stamp_sense_postage",
+              "word": "stamp",
+              "sentence": "Stick a stamp on the envelope to show that postage has been paid before mailing it.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "snob",
+              "word": "snob",
+              "sentence": "Stick a snob on the envelope to show that postage has been paid before mailing it.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "investor",
+              "word": "investor",
+              "sentence": "Stick a investor on the envelope to show that postage has been paid before mailing it.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "relay",
+              "word": "relay",
+              "sentence": "Stick a relay on the envelope to show that postage has been paid before mailing it.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stamp_sense_postage"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "This adhesive ____ pays for postal delivery; attach it to the parcel before posting.",
+          "translation": "这张背面带胶的邮票用于支付邮递费用；寄包裹前把它贴上。",
+          "observation": "An adhesive item paying postage and attached before posting is a stamp.",
+          "substitutions": [
+            {
+              "id": "stamp_sense_postage",
+              "word": "stamp",
+              "sentence": "This adhesive stamp pays for postal delivery; attach it to the parcel before posting.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "snob",
+              "word": "snob",
+              "sentence": "This adhesive snob pays for postal delivery; attach it to the parcel before posting.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "investor",
+              "word": "investor",
+              "sentence": "This adhesive investor pays for postal delivery; attach it to the parcel before posting.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "relay",
+              "word": "relay",
+              "sentence": "This adhesive relay pays for postal delivery; attach it to the parcel before posting.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stamp_sense_postage"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "The envelope needs a ____ worth two dollars to cover the postal delivery fee.",
+          "translation": "这个信封上需要贴一张面值两元的邮票来支付邮递费用。",
+          "observation": "A two-dollar item covering postage on an envelope is a stamp.",
+          "substitutions": [
+            {
+              "id": "stamp_sense_postage",
+              "word": "stamp",
+              "sentence": "The envelope needs a stamp worth two dollars to cover the postal delivery fee.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "snob",
+              "word": "snob",
+              "sentence": "The envelope needs a snob worth two dollars to cover the postal delivery fee.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "investor",
+              "word": "investor",
+              "sentence": "The envelope needs a investor worth two dollars to cover the postal delivery fee.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "relay",
+              "word": "relay",
+              "sentence": "The envelope needs a relay worth two dollars to cover the postal delivery fee.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stamp_sense_postage"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "staple_sense_fastener",
+      "originalContentHash": "ce21430677071611c26f631f4b959811aad5681e62289e9e250c2cb9fdbb5d5f",
+      "contentHash": "ce21430677071611c26f631f4b959811aad5681e62289e9e250c2cb9fdbb5d5f",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/ˈsteɪpəl/",
+          "us": "/ˈsteɪpəl/"
+        },
+        "forms": [
+          "staples"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "troop",
+          "word": "troop",
+          "pos": "n.",
+          "meaning": "军队",
+          "publishedEntryId": "troop",
+          "publishedEntryHash": "832ad092ad853568c07b63db637ad2745ec6b51290e3bbf47891c75c6e63531f"
+        },
+        {
+          "id": "investor",
+          "word": "investor",
+          "pos": "n.",
+          "meaning": "投资者",
+          "publishedEntryId": "investor",
+          "publishedEntryHash": "88d85c73a76167e8e48076abbaf23540fab424a985e79d4952a7b053256b79f4"
+        },
+        {
+          "id": "relay",
+          "word": "relay",
+          "pos": "n.",
+          "meaning": "驿马",
+          "publishedEntryId": "relay",
+          "publishedEntryHash": "81e13d96db0b08c988dd5cdb5d2b884038dd6f958cf4114a362c6b29fa643253"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "A ____ is a small wire fastener whose two pointed legs pierce paper and bend flat.",
+          "translation": "订书钉是一种小型金属丝紧固件，两条尖腿穿透纸张后弯折压平。",
+          "observation": "A two-legged bent wire paper fastener is a staple, not a troop, person or relay.",
+          "substitutions": [
+            {
+              "id": "staple_sense_fastener",
+              "word": "staple",
+              "sentence": "A staple is a small wire fastener whose two pointed legs pierce paper and bend flat.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "troop",
+              "word": "troop",
+              "sentence": "A troop is a small wire fastener whose two pointed legs pierce paper and bend flat.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "investor",
+              "word": "investor",
+              "sentence": "A investor is a small wire fastener whose two pointed legs pierce paper and bend flat.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "relay",
+              "word": "relay",
+              "sentence": "A relay is a small wire fastener whose two pointed legs pierce paper and bend flat.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "staple_sense_fastener"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "Remove the bent metal ____ from the papers; its two folded ends hold the sheets together.",
+          "translation": "把弯曲的金属订书钉从纸张上取下来；它的两个折弯末端把这些纸固定在一起。",
+          "observation": "A bent metal fastener with folded ends holding sheets is a staple.",
+          "substitutions": [
+            {
+              "id": "staple_sense_fastener",
+              "word": "staple",
+              "sentence": "Remove the bent metal staple from the papers; its two folded ends hold the sheets together.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "troop",
+              "word": "troop",
+              "sentence": "Remove the bent metal troop from the papers; its two folded ends hold the sheets together.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "investor",
+              "word": "investor",
+              "sentence": "Remove the bent metal investor from the papers; its two folded ends hold the sheets together.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "relay",
+              "word": "relay",
+              "sentence": "Remove the bent metal relay from the papers; its two folded ends hold the sheets together.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "staple_sense_fastener"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "The stapler drives a U-shaped ____ through the pages, then folds its wire ends underneath.",
+          "translation": "订书机把一枚凹字形订书钉压穿纸页，然后将它的金属丝末端折在纸页下面。",
+          "observation": "A stapler driving a U-shaped wire item through pages establishes a staple.",
+          "substitutions": [
+            {
+              "id": "staple_sense_fastener",
+              "word": "staple",
+              "sentence": "The stapler drives a U-shaped staple through the pages, then folds its wire ends underneath.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "troop",
+              "word": "troop",
+              "sentence": "The stapler drives a U-shaped troop through the pages, then folds its wire ends underneath.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "investor",
+              "word": "investor",
+              "sentence": "The stapler drives a U-shaped investor through the pages, then folds its wire ends underneath.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "relay",
+              "word": "relay",
+              "sentence": "The stapler drives a U-shaped relay through the pages, then folds its wire ends underneath.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "staple_sense_fastener"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "stem_sense_stop",
+      "originalContentHash": "76c3d8db587254406ce7acc26b4e3f983334e52b230e1e6d3f05b6035cef6547",
+      "contentHash": "76c3d8db587254406ce7acc26b4e3f983334e52b230e1e6d3f05b6035cef6547",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/stem/",
+          "us": "/stem/"
+        },
+        "forms": [
+          "stems",
+          "stemmed",
+          "stemming"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "restore",
+          "word": "restore",
+          "pos": "v.",
+          "meaning": "回复",
+          "publishedEntryId": "restore",
+          "publishedEntryHash": "718e3764a5648a24a428db252ee7ab737eacb58f2a5a6326e0d00c3932807f67"
+        },
+        {
+          "id": "overlook",
+          "word": "overlook",
+          "pos": "v.",
+          "meaning": "俯瞰",
+          "publishedEntryId": "overlook",
+          "publishedEntryHash": "4752ed7e89c9e269f1264d4ec25462df55ea81c5ccef31de67e3ca2589ed57e9"
+        },
+        {
+          "id": "contradict",
+          "word": "contradict",
+          "pos": "v.",
+          "meaning": "反驳",
+          "publishedEntryId": "contradict",
+          "publishedEntryHash": "7e1b397ff2ddff80b3f9a60912d47c5fca0cfd0094931d4c65b9045b5761542f"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "Press firmly on the wound to ____ the bleeding until blood stops escaping.",
+          "translation": "用力按住伤口以止血，直到血液不再流出。",
+          "observation": "Wound pressure until bleeding stops entails stem; restore contradicts the stated endpoint.",
+          "substitutions": [
+            {
+              "id": "stem_sense_stop",
+              "word": "stem",
+              "sentence": "Press firmly on the wound to stem the bleeding until blood stops escaping.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "restore",
+              "word": "restore",
+              "sentence": "Press firmly on the wound to restore the bleeding until blood stops escaping.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "overlook",
+              "word": "overlook",
+              "sentence": "Press firmly on the wound to overlook the bleeding until blood stops escaping.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "contradict",
+              "word": "contradict",
+              "sentence": "Press firmly on the wound to contradict the bleeding until blood stops escaping.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stem_sense_stop"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "Engineers must ____ the flow through the breach before more water floods the village.",
+          "translation": "工程师必须在更多水淹进村庄之前阻止水流穿过缺口。",
+          "observation": "Stopping flow through a breach before flooding requires stem; restore contradicts flood prevention and the other verbs do not express it.",
+          "substitutions": [
+            {
+              "id": "stem_sense_stop",
+              "word": "stem",
+              "sentence": "Engineers must stem the flow through the breach before more water floods the village.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "restore",
+              "word": "restore",
+              "sentence": "Engineers must restore the flow through the breach before more water floods the village.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "overlook",
+              "word": "overlook",
+              "sentence": "Engineers must overlook the flow through the breach before more water floods the village.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "contradict",
+              "word": "contradict",
+              "sentence": "Engineers must contradict the flow through the breach before more water floods the village.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stem_sense_stop"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "Quarantine can ____ the spread of infection by preventing contact between infected and healthy animals.",
+          "translation": "隔离可以通过阻止染病动物与健康动物接触来遏制感染传播。",
+          "observation": "Quarantine preventing infected contact stems spread; it does not restore, overlook or contradict the spread.",
+          "substitutions": [
+            {
+              "id": "stem_sense_stop",
+              "word": "stem",
+              "sentence": "Quarantine can stem the spread of infection by preventing contact between infected and healthy animals.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "restore",
+              "word": "restore",
+              "sentence": "Quarantine can restore the spread of infection by preventing contact between infected and healthy animals.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "overlook",
+              "word": "overlook",
+              "sentence": "Quarantine can overlook the spread of infection by preventing contact between infected and healthy animals.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "contradict",
+              "word": "contradict",
+              "sentence": "Quarantine can contradict the spread of infection by preventing contact between infected and healthy animals.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stem_sense_stop"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "stick_sense_adhere",
+      "originalContentHash": "29ba492f3fbabf540a13b6585f270bc027e6261c182043ac657690d7086a8ff6",
+      "contentHash": "29ba492f3fbabf540a13b6585f270bc027e6261c182043ac657690d7086a8ff6",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/stɪk/",
+          "us": "/stɪk/"
+        },
+        "forms": [
+          "sticks",
+          "stuck",
+          "sticking"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "restore",
+          "word": "restore",
+          "pos": "v.",
+          "meaning": "回复",
+          "publishedEntryId": "restore",
+          "publishedEntryHash": "718e3764a5648a24a428db252ee7ab737eacb58f2a5a6326e0d00c3932807f67"
+        },
+        {
+          "id": "recite",
+          "word": "recite",
+          "pos": "v.",
+          "meaning": "背诵",
+          "publishedEntryId": "recite",
+          "publishedEntryHash": "37cf262e3ca8989843e7f16276a367d20d244cdcc82757c352d454d2fea6cdf7"
+        },
+        {
+          "id": "overlook",
+          "word": "overlook",
+          "pos": "v.",
+          "meaning": "俯瞰",
+          "publishedEntryId": "overlook",
+          "publishedEntryHash": "4752ed7e89c9e269f1264d4ec25462df55ea81c5ccef31de67e3ca2589ed57e9"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "Use glue to ____ this new label onto the jar so it stays attached.",
+          "translation": "用胶水把这张新标签粘到罐子上，让它保持固定。",
+          "observation": "Glue, a new label and staying attached establish stick; restore does not naturally take this new-object onto frame.",
+          "substitutions": [
+            {
+              "id": "stick_sense_adhere",
+              "word": "stick",
+              "sentence": "Use glue to stick this new label onto the jar so it stays attached.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "restore",
+              "word": "restore",
+              "sentence": "Use glue to restore this new label onto the jar so it stays attached.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "recite",
+              "word": "recite",
+              "sentence": "Use glue to recite this new label onto the jar so it stays attached.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "overlook",
+              "word": "overlook",
+              "sentence": "Use glue to overlook this new label onto the jar so it stays attached.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stick_sense_adhere"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "Please ____ the torn paper edges together with tape, leaving no gap between them.",
+          "translation": "请用胶带把撕开的纸张边缘粘在一起，中间不要留缝。",
+          "observation": "Tape joins torn edges together; recite/overlook and restore edges together do not fit the exact wording.",
+          "substitutions": [
+            {
+              "id": "stick_sense_adhere",
+              "word": "stick",
+              "sentence": "Please stick the torn paper edges together with tape, leaving no gap between them.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "restore",
+              "word": "restore",
+              "sentence": "Please restore the torn paper edges together with tape, leaving no gap between them.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "recite",
+              "word": "recite",
+              "sentence": "Please recite the torn paper edges together with tape, leaving no gap between them.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "overlook",
+              "word": "overlook",
+              "sentence": "Please overlook the torn paper edges together with tape, leaving no gap between them.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stick_sense_adhere"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "These decorations will ____ to the window because their backs are coated with adhesive.",
+          "translation": "这些装饰物会粘在窗户上，因为它们的背面涂有黏合剂。",
+          "observation": "Adhesive-coated backs cause decorations to stick to a window; other verbs fail the frame or meaning.",
+          "substitutions": [
+            {
+              "id": "stick_sense_adhere",
+              "word": "stick",
+              "sentence": "These decorations will stick to the window because their backs are coated with adhesive.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "restore",
+              "word": "restore",
+              "sentence": "These decorations will restore to the window because their backs are coated with adhesive.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "recite",
+              "word": "recite",
+              "sentence": "These decorations will recite to the window because their backs are coated with adhesive.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "overlook",
+              "word": "overlook",
+              "sentence": "These decorations will overlook to the window because their backs are coated with adhesive.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stick_sense_adhere"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "still_sense_continuing",
+      "originalContentHash": "2139ae372a2ac915a4bfb35c07dc0c77a4f84d9f6e27c294fca26c4d6a99e79a",
+      "contentHash": "2139ae372a2ac915a4bfb35c07dc0c77a4f84d9f6e27c294fca26c4d6a99e79a",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/stɪl/",
+          "us": "/stɪl/"
+        },
+        "forms": [],
+        "formsPresence": "omitted-equivalent-to-empty-array",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "hitherto",
+          "word": "hitherto",
+          "pos": "adv.",
+          "meaning": "迄今",
+          "publishedEntryId": "hitherto",
+          "publishedEntryHash": "bb7b05e0d02f4847a48543791e3efd255eab54caafb8adc3b8be8c9298dd376d"
+        },
+        {
+          "id": "whatsoever",
+          "word": "whatsoever",
+          "pos": "adv.",
+          "meaning": "丝毫",
+          "publishedEntryId": "whatsoever",
+          "publishedEntryHash": "0d46a4c4caa8f78c108c9df502e0177e03b8e9096722876070a8c72cd397e302"
+        },
+        {
+          "id": "somewhat",
+          "word": "somewhat",
+          "pos": "adv.",
+          "meaning": "稍微",
+          "publishedEntryId": "somewhat",
+          "publishedEntryHash": "8ebfeea60b096257bb9fc399f6d0d2e0a2dd72550e05d0ff44cebb64fa3afbc7"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "You promised to leave by noon; why are you ____ here at three?",
+          "translation": "你答应中午之前离开，为什么三点了你还在这里？",
+          "observation": "Remaining after the promised departure time requires still; somewhat here is not an ordinary exact substitution.",
+          "substitutions": [
+            {
+              "id": "still_sense_continuing",
+              "word": "still",
+              "sentence": "You promised to leave by noon; why are you still here at three?",
+              "ordinaryFit": true
+            },
+            {
+              "id": "hitherto",
+              "word": "hitherto",
+              "sentence": "You promised to leave by noon; why are you hitherto here at three?",
+              "ordinaryFit": false
+            },
+            {
+              "id": "whatsoever",
+              "word": "whatsoever",
+              "sentence": "You promised to leave by noon; why are you whatsoever here at three?",
+              "ordinaryFit": false
+            },
+            {
+              "id": "somewhat",
+              "word": "somewhat",
+              "sentence": "You promised to leave by noon; why are you somewhat here at three?",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "still_sense_continuing"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "The rain began yesterday and is ____ falling today, despite forecasts of clear skies.",
+          "translation": "雨从昨天开始下，尽管天气预报说会放晴，今天仍然在下。",
+          "observation": "Yesterday-to-today continuation of rain is still falling; the alternative adverbs do not naturally express this construction.",
+          "substitutions": [
+            {
+              "id": "still_sense_continuing",
+              "word": "still",
+              "sentence": "The rain began yesterday and is still falling today, despite forecasts of clear skies.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "hitherto",
+              "word": "hitherto",
+              "sentence": "The rain began yesterday and is hitherto falling today, despite forecasts of clear skies.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "whatsoever",
+              "word": "whatsoever",
+              "sentence": "The rain began yesterday and is whatsoever falling today, despite forecasts of clear skies.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "somewhat",
+              "word": "somewhat",
+              "sentence": "The rain began yesterday and is somewhat falling today, despite forecasts of clear skies.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "still_sense_continuing"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "I am ____ waiting for Monday's delivery on Friday, although next-day arrival was guaranteed.",
+          "translation": "周五了，我仍在等待周一的那批送货，尽管对方保证次日送达。",
+          "observation": "Present waiting despite a missed next-day guarantee requires still; am hitherto/whatsoever/somewhat waiting is not ordinary here.",
+          "substitutions": [
+            {
+              "id": "still_sense_continuing",
+              "word": "still",
+              "sentence": "I am still waiting for Monday's delivery on Friday, although next-day arrival was guaranteed.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "hitherto",
+              "word": "hitherto",
+              "sentence": "I am hitherto waiting for Monday's delivery on Friday, although next-day arrival was guaranteed.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "whatsoever",
+              "word": "whatsoever",
+              "sentence": "I am whatsoever waiting for Monday's delivery on Friday, although next-day arrival was guaranteed.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "somewhat",
+              "word": "somewhat",
+              "sentence": "I am somewhat waiting for Monday's delivery on Friday, although next-day arrival was guaranteed.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "still_sense_continuing"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "store_sense_keep",
+      "originalContentHash": "7c1259b5b5f5b0ebfcd1b1dc64c72da58ac99b973866c0d502a2f7455c5297e2",
+      "contentHash": "7c1259b5b5f5b0ebfcd1b1dc64c72da58ac99b973866c0d502a2f7455c5297e2",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/stɔː(r)/",
+          "us": "/stɔːr/"
+        },
+        "forms": [
+          "stores",
+          "stored",
+          "storing"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "recite",
+          "word": "recite",
+          "pos": "v.",
+          "meaning": "背诵",
+          "publishedEntryId": "recite",
+          "publishedEntryHash": "37cf262e3ca8989843e7f16276a367d20d244cdcc82757c352d454d2fea6cdf7"
+        },
+        {
+          "id": "commute",
+          "word": "commute",
+          "pos": "v.",
+          "meaning": "交换",
+          "publishedEntryId": "commute",
+          "publishedEntryHash": "29c0d91742bf06d4fa2b9e9589f00cf0f49c0192f614c233aecdd58c10cd1188"
+        },
+        {
+          "id": "contradict",
+          "word": "contradict",
+          "pos": "v.",
+          "meaning": "反驳",
+          "publishedEntryId": "contradict",
+          "publishedEntryHash": "7e1b397ff2ddff80b3f9a60912d47c5fca0cfd0094931d4c65b9045b5761542f"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "We ____ harvested apples in a cool cellar to keep them fresh for winter meals.",
+          "translation": "我们把收获的苹果存放在凉爽的地窖里，让它们保持新鲜，留到冬天食用。",
+          "observation": "Keeping harvested apples in a cellar for winter establishes storage.",
+          "substitutions": [
+            {
+              "id": "store_sense_keep",
+              "word": "store",
+              "sentence": "We store harvested apples in a cool cellar to keep them fresh for winter meals.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "recite",
+              "word": "recite",
+              "sentence": "We recite harvested apples in a cool cellar to keep them fresh for winter meals.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "commute",
+              "word": "commute",
+              "sentence": "We commute harvested apples in a cool cellar to keep them fresh for winter meals.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "contradict",
+              "word": "contradict",
+              "sentence": "We contradict harvested apples in a cool cellar to keep them fresh for winter meals.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "store_sense_keep"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "You can ____ these files on a memory card and retrieve them when needed.",
+          "translation": "你可以把这些文件存储在存储卡上，需要时再读取。",
+          "observation": "Putting files on a memory card for later retrieval establishes storage, not recitation, commuting or contradiction.",
+          "substitutions": [
+            {
+              "id": "store_sense_keep",
+              "word": "store",
+              "sentence": "You can store these files on a memory card and retrieve them when needed.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "recite",
+              "word": "recite",
+              "sentence": "You can recite these files on a memory card and retrieve them when needed.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "commute",
+              "word": "commute",
+              "sentence": "You can commute these files on a memory card and retrieve them when needed.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "contradict",
+              "word": "contradict",
+              "sentence": "You can contradict these files on a memory card and retrieve them when needed.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "store_sense_keep"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "____ spare blankets in sealed bags until guests need them, keeping moisture and dust out.",
+          "translation": "把备用毯子存放在密封袋里，直到客人需要时再取出，以防潮防尘。",
+          "observation": "Keeping spare blankets sealed until needed establishes storage.",
+          "substitutions": [
+            {
+              "id": "store_sense_keep",
+              "word": "store",
+              "sentence": "store spare blankets in sealed bags until guests need them, keeping moisture and dust out.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "recite",
+              "word": "recite",
+              "sentence": "recite spare blankets in sealed bags until guests need them, keeping moisture and dust out.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "commute",
+              "word": "commute",
+              "sentence": "commute spare blankets in sealed bags until guests need them, keeping moisture and dust out.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "contradict",
+              "word": "contradict",
+              "sentence": "contradict spare blankets in sealed bags until guests need them, keeping moisture and dust out.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "store_sense_keep"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "strain_sense_variety",
+      "originalContentHash": "94bbf275e43b8e840b91f95d3d6d2c2578fe357a34cf505af6f1aca7840bc704",
+      "contentHash": "94bbf275e43b8e840b91f95d3d6d2c2578fe357a34cf505af6f1aca7840bc704",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/streɪn/",
+          "us": "/streɪn/"
+        },
+        "forms": [
+          "strains"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "leaflet",
+          "word": "leaflet",
+          "pos": "n.",
+          "meaning": "小叶；复叶中单独的一片叶片",
+          "publishedEntryId": "leaflet",
+          "publishedEntryHash": "1c4b9575134c85998e5702565c5044e521b35ea84eab3a003418b5f2b9f168f4"
+        },
+        {
+          "id": "female",
+          "word": "female",
+          "pos": "n.",
+          "meaning": "女性",
+          "publishedEntryId": "female",
+          "publishedEntryHash": "7183c7a634a5297aa18f52882a14f4c77d401e41aedc0f8866f1cb0537b3b6be"
+        },
+        {
+          "id": "photographer",
+          "word": "photographer",
+          "pos": "n.",
+          "meaning": "摄影师",
+          "publishedEntryId": "photographer",
+          "publishedEntryHash": "fa0b81b77489f76f7ac8fb0f7d10111be7511b642a9d3d261d8aa7956f55f87e"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "This bacterial ____ differs genetically from others of the same species and resists penicillin.",
+          "translation": "这一细菌菌株在遗传上不同于同一物种的其他菌株，而且能抵抗青霉素。",
+          "observation": "A genetically distinct bacterial type with drug resistance is a strain; female does not describe an ordinary bacterial sex.",
+          "substitutions": [
+            {
+              "id": "strain_sense_variety",
+              "word": "strain",
+              "sentence": "This bacterial strain differs genetically from others of the same species and resists penicillin.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "leaflet",
+              "word": "leaflet",
+              "sentence": "This bacterial leaflet differs genetically from others of the same species and resists penicillin.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "female",
+              "word": "female",
+              "sentence": "This bacterial female differs genetically from others of the same species and resists penicillin.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "photographer",
+              "word": "photographer",
+              "sentence": "This bacterial photographer differs genetically from others of the same species and resists penicillin.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "strain_sense_variety"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "Farmers grow a drought-resistant ____ of wheat whose offspring inherit its ability to survive dry conditions.",
+          "translation": "农民种植一种抗旱小麦品系，其后代能遗传它在干旱条件下生存的能力。",
+          "observation": "An inherited drought-resistant wheat line is a strain; female of wheat is not an ordinary exact substitution in this wording.",
+          "substitutions": [
+            {
+              "id": "strain_sense_variety",
+              "word": "strain",
+              "sentence": "Farmers grow a drought-resistant strain of wheat whose offspring inherit its ability to survive dry conditions.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "leaflet",
+              "word": "leaflet",
+              "sentence": "Farmers grow a drought-resistant leaflet of wheat whose offspring inherit its ability to survive dry conditions.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "female",
+              "word": "female",
+              "sentence": "Farmers grow a drought-resistant female of wheat whose offspring inherit its ability to survive dry conditions.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "photographer",
+              "word": "photographer",
+              "sentence": "Farmers grow a drought-resistant photographer of wheat whose offspring inherit its ability to survive dry conditions.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "strain_sense_variety"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "Researchers identified a new ____ of the virus by sequencing its distinctive inherited mutations.",
+          "translation": "研究人员通过测定其独特遗传突变的序列，鉴定出该病毒的一个新毒株。",
+          "observation": "Sequenced inherited viral mutations distinguish a strain; leaflets, females and photographers are not types of viruses.",
+          "substitutions": [
+            {
+              "id": "strain_sense_variety",
+              "word": "strain",
+              "sentence": "Researchers identified a new strain of the virus by sequencing its distinctive inherited mutations.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "leaflet",
+              "word": "leaflet",
+              "sentence": "Researchers identified a new leaflet of the virus by sequencing its distinctive inherited mutations.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "female",
+              "word": "female",
+              "sentence": "Researchers identified a new female of the virus by sequencing its distinctive inherited mutations.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "photographer",
+              "word": "photographer",
+              "sentence": "Researchers identified a new photographer of the virus by sequencing its distinctive inherited mutations.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "strain_sense_variety"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "stroke_sense_caress",
+      "originalContentHash": "87de8067db7a25f1f23e27b7d9dfac8ab674a2e6d9713f66e9997b0426da6fc9",
+      "contentHash": "87de8067db7a25f1f23e27b7d9dfac8ab674a2e6d9713f66e9997b0426da6fc9",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/strəʊk/",
+          "us": "/stroʊk/"
+        },
+        "forms": [
+          "strokes",
+          "stroked",
+          "stroking"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "dig",
+          "word": "dig",
+          "pos": "v.",
+          "meaning": "挖",
+          "publishedEntryId": "dig",
+          "publishedEntryHash": "6600ef9961d3b589ef9028a13c4239973f4216fe4aeaf85b5ccbc01ccdf477b1"
+        },
+        {
+          "id": "amplify",
+          "word": "amplify",
+          "pos": "v.",
+          "meaning": "增强",
+          "publishedEntryId": "amplify",
+          "publishedEntryHash": "7fbc5cf919e59469ac86028223dc151e9a41b38c3ff5805f3fdad1d5410a896c"
+        },
+        {
+          "id": "tempt",
+          "word": "tempt",
+          "pos": "v.",
+          "meaning": "诱惑",
+          "publishedEntryId": "tempt",
+          "publishedEntryHash": "06051e088cc6a833971855adeb1efe7ee9d20a4fa4f722812f363c83db065ea5"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "Use your palm to ____ the dog's fur gently, moving repeatedly from head to tail.",
+          "translation": "用手掌轻轻抚摸狗的毛，从头到尾反复移动。",
+          "observation": "Repeated gentle palm movement along the fur is stroking; dig does not naturally describe these light surface passes.",
+          "substitutions": [
+            {
+              "id": "stroke_sense_caress",
+              "word": "stroke",
+              "sentence": "Use your palm to stroke the dog's fur gently, moving repeatedly from head to tail.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "dig",
+              "word": "dig",
+              "sentence": "Use your palm to dig the dog's fur gently, moving repeatedly from head to tail.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "amplify",
+              "word": "amplify",
+              "sentence": "Use your palm to amplify the dog's fur gently, moving repeatedly from head to tail.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "tempt",
+              "word": "tempt",
+              "sentence": "Use your palm to tempt the dog's fur gently, moving repeatedly from head to tail.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stroke_sense_caress"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "To soothe the child, ____ their hair gently with repeated, slow movements of your hand.",
+          "translation": "为了安抚这个孩子，用手反复缓慢地轻抚孩子的头发。",
+          "observation": "Repeated slow gentle hand movements through hair to soothe a child establish stroke.",
+          "substitutions": [
+            {
+              "id": "stroke_sense_caress",
+              "word": "stroke",
+              "sentence": "To soothe the child, stroke their hair gently with repeated, slow movements of your hand.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "dig",
+              "word": "dig",
+              "sentence": "To soothe the child, dig their hair gently with repeated, slow movements of your hand.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "amplify",
+              "word": "amplify",
+              "sentence": "To soothe the child, amplify their hair gently with repeated, slow movements of your hand.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "tempt",
+              "word": "tempt",
+              "sentence": "To soothe the child, tempt their hair gently with repeated, slow movements of your hand.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stroke_sense_caress"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "You can ____ my arm gently, sliding your fingers back and forth without pressing hard.",
+          "translation": "你可以轻抚我的手臂，让手指来回滑动，不要用力按压。",
+          "observation": "Gentle fingers sliding back and forth over an arm without hard pressure establish stroke.",
+          "substitutions": [
+            {
+              "id": "stroke_sense_caress",
+              "word": "stroke",
+              "sentence": "You can stroke my arm gently, sliding your fingers back and forth without pressing hard.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "dig",
+              "word": "dig",
+              "sentence": "You can dig my arm gently, sliding your fingers back and forth without pressing hard.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "amplify",
+              "word": "amplify",
+              "sentence": "You can amplify my arm gently, sliding your fingers back and forth without pressing hard.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "tempt",
+              "word": "tempt",
+              "sentence": "You can tempt my arm gently, sliding your fingers back and forth without pressing hard.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "stroke_sense_caress"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "subject_sense_expose",
+      "originalContentHash": "2f924a61013f58fa9949902e8acd5cd023f84ceecb6cb2a0146e713740a16a5a",
+      "contentHash": "2f924a61013f58fa9949902e8acd5cd023f84ceecb6cb2a0146e713740a16a5a",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/səbˈdʒekt/",
+          "us": "/səbˈdʒekt/"
+        },
+        "forms": [
+          "subjects",
+          "subjected",
+          "subjecting"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "amplify",
+          "word": "amplify",
+          "pos": "v.",
+          "meaning": "增强",
+          "publishedEntryId": "amplify",
+          "publishedEntryHash": "7fbc5cf919e59469ac86028223dc151e9a41b38c3ff5805f3fdad1d5410a896c"
+        },
+        {
+          "id": "perpetuate",
+          "word": "perpetuate",
+          "pos": "v.",
+          "meaning": "使永存",
+          "publishedEntryId": "perpetuate",
+          "publishedEntryHash": "a15b032eeb059eed3a1c30fd5b3d9d0161492505ff3042581199413ca1ea99a8"
+        },
+        {
+          "id": "exclude",
+          "word": "exclude",
+          "pos": "v.",
+          "meaning": "除外",
+          "publishedEntryId": "exclude",
+          "publishedEntryHash": "eb1fbb35115f20a6cdd76d0d660e85c91de4cd340c5036e669187af622fde9d0"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "Do not ____ the prisoners to further humiliation by forcing them to kneel again.",
+          "translation": "不要强迫囚犯们再次下跪，让他们遭受进一步的羞辱。",
+          "observation": "Subject prisoners to humiliation is grammatical; amplify/perpetuate/exclude prisoners to humiliation are not.",
+          "substitutions": [
+            {
+              "id": "subject_sense_expose",
+              "word": "subject",
+              "sentence": "Do not subject the prisoners to further humiliation by forcing them to kneel again.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "amplify",
+              "word": "amplify",
+              "sentence": "Do not amplify the prisoners to further humiliation by forcing them to kneel again.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "perpetuate",
+              "word": "perpetuate",
+              "sentence": "Do not perpetuate the prisoners to further humiliation by forcing them to kneel again.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "Do not exclude the prisoners to further humiliation by forcing them to kneel again.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "subject_sense_expose"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "This test will ____ the metal to extreme heat until it begins to deform.",
+          "translation": "这项测试将使这种金属经受极高的温度，直到它开始变形。",
+          "observation": "Subject metal to extreme heat expresses exposing the metal; the other verbs do not take this to-complement.",
+          "substitutions": [
+            {
+              "id": "subject_sense_expose",
+              "word": "subject",
+              "sentence": "This test will subject the metal to extreme heat until it begins to deform.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "amplify",
+              "word": "amplify",
+              "sentence": "This test will amplify the metal to extreme heat until it begins to deform.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "perpetuate",
+              "word": "perpetuate",
+              "sentence": "This test will perpetuate the metal to extreme heat until it begins to deform.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "This test will exclude the metal to extreme heat until it begins to deform.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "subject_sense_expose"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "The procedure can ____ a patient to intense pain without providing any medical benefit.",
+          "translation": "这项操作可能使患者遭受剧烈疼痛，却不带来任何医疗益处。",
+          "observation": "Subject a patient to pain expresses causing the patient to experience pain; the alternatives fail this frame.",
+          "substitutions": [
+            {
+              "id": "subject_sense_expose",
+              "word": "subject",
+              "sentence": "The procedure can subject a patient to intense pain without providing any medical benefit.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "amplify",
+              "word": "amplify",
+              "sentence": "The procedure can amplify a patient to intense pain without providing any medical benefit.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "perpetuate",
+              "word": "perpetuate",
+              "sentence": "The procedure can perpetuate a patient to intense pain without providing any medical benefit.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "The procedure can exclude a patient to intense pain without providing any medical benefit.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "subject_sense_expose"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "suit_sense_fit",
+      "originalContentHash": "08e60062c54ed3a144b40350ed28c481cf9fa5a325e3f04a333ec462ee096880",
+      "contentHash": "08e60062c54ed3a144b40350ed28c481cf9fa5a325e3f04a333ec462ee096880",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/suːt/",
+          "us": "/suːt/"
+        },
+        "forms": [
+          "suits",
+          "suited",
+          "suiting"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "advertise",
+          "word": "advertise",
+          "pos": "v.",
+          "meaning": "做广告；宣传",
+          "publishedEntryId": "advertise",
+          "publishedEntryHash": "fda01c406bf6e248708bad9e5a82ecb0f3cb6dabebc7826181ab5f4868904d6c"
+        },
+        {
+          "id": "tempt",
+          "word": "tempt",
+          "pos": "v.",
+          "meaning": "诱惑",
+          "publishedEntryId": "tempt",
+          "publishedEntryHash": "06051e088cc6a833971855adeb1efe7ee9d20a4fa4f722812f363c83db065ea5"
+        },
+        {
+          "id": "exclude",
+          "word": "exclude",
+          "pos": "v.",
+          "meaning": "除外",
+          "publishedEntryId": "exclude",
+          "publishedEntryHash": "eb1fbb35115f20a6cdd76d0d660e85c91de4cd340c5036e669187af622fde9d0"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "This adjustable desk can ____ your height, whether you are very short or very tall.",
+          "translation": "这张可调节的桌子能适合你的身高，无论你很矮还是很高。",
+          "observation": "An adjustable desk matching both short and tall users suits their height; height is not advertised, tempted or excluded by that adjustment.",
+          "substitutions": [
+            {
+              "id": "suit_sense_fit",
+              "word": "suit",
+              "sentence": "This adjustable desk can suit your height, whether you are very short or very tall.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "advertise",
+              "word": "advertise",
+              "sentence": "This adjustable desk can advertise your height, whether you are very short or very tall.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "tempt",
+              "word": "tempt",
+              "sentence": "This adjustable desk can tempt your height, whether you are very short or very tall.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "This adjustable desk can exclude your height, whether you are very short or very tall.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "suit_sense_fit"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "The appointment must ____ your availability; choose a time when you are actually free.",
+          "translation": "预约时间必须适合你的空闲安排；选一个你确实有空的时间。",
+          "observation": "Choosing a time when the person is free establishes suit your availability; the distractor verbs do not fit this relationship.",
+          "substitutions": [
+            {
+              "id": "suit_sense_fit",
+              "word": "suit",
+              "sentence": "The appointment must suit your availability; choose a time when you are actually free.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "advertise",
+              "word": "advertise",
+              "sentence": "The appointment must advertise your availability; choose a time when you are actually free.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "tempt",
+              "word": "tempt",
+              "sentence": "The appointment must tempt your availability; choose a time when you are actually free.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "The appointment must exclude your availability; choose a time when you are actually free.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "suit_sense_fit"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "This ramp should ____ wheelchair access requirements because its slope meets the specified limit.",
+          "translation": "这个坡道应该能满足轮椅通行的要求，因为它的坡度符合规定的限值。",
+          "observation": "A ramp slope meeting the specified access limit suits the requirements; advertising or excluding those requirements contradicts the stated satisfaction.",
+          "substitutions": [
+            {
+              "id": "suit_sense_fit",
+              "word": "suit",
+              "sentence": "This ramp should suit wheelchair access requirements because its slope meets the specified limit.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "advertise",
+              "word": "advertise",
+              "sentence": "This ramp should advertise wheelchair access requirements because its slope meets the specified limit.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "tempt",
+              "word": "tempt",
+              "sentence": "This ramp should tempt wheelchair access requirements because its slope meets the specified limit.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "This ramp should exclude wheelchair access requirements because its slope meets the specified limit.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "suit_sense_fit"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "swallow_sense_ingest",
+      "originalContentHash": "c3b5dde474b17e6a26b690f1fec255c5d8f966318a7557e5cf41d56a5d8b42e3",
+      "contentHash": "c3b5dde474b17e6a26b690f1fec255c5d8f966318a7557e5cf41d56a5d8b42e3",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/ˈswɒləʊ/",
+          "us": "/ˈswɑːloʊ/"
+        },
+        "forms": [
+          "swallows",
+          "swallowed",
+          "swallowing"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "dig",
+          "word": "dig",
+          "pos": "v.",
+          "meaning": "挖",
+          "publishedEntryId": "dig",
+          "publishedEntryHash": "6600ef9961d3b589ef9028a13c4239973f4216fe4aeaf85b5ccbc01ccdf477b1"
+        },
+        {
+          "id": "exclude",
+          "word": "exclude",
+          "pos": "v.",
+          "meaning": "除外",
+          "publishedEntryId": "exclude",
+          "publishedEntryHash": "eb1fbb35115f20a6cdd76d0d660e85c91de4cd340c5036e669187af622fde9d0"
+        },
+        {
+          "id": "perpetuate",
+          "word": "perpetuate",
+          "pos": "v.",
+          "meaning": "使永存",
+          "publishedEntryId": "perpetuate",
+          "publishedEntryHash": "a15b032eeb059eed3a1c30fd5b3d9d0161492505ff3042581199413ca1ea99a8"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "Chew each bite thoroughly before you ____ it, letting it pass down your throat.",
+          "translation": "每一口都要充分咀嚼后再吞咽，让食物沿着喉咙下去。",
+          "observation": "A chewed bite passing down the throat is swallowed; dig it meaning enjoy it does not ordinarily describe this explicitly timed ingestion step.",
+          "substitutions": [
+            {
+              "id": "swallow_sense_ingest",
+              "word": "swallow",
+              "sentence": "Chew each bite thoroughly before you swallow it, letting it pass down your throat.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "dig",
+              "word": "dig",
+              "sentence": "Chew each bite thoroughly before you dig it, letting it pass down your throat.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "Chew each bite thoroughly before you exclude it, letting it pass down your throat.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "perpetuate",
+              "word": "perpetuate",
+              "sentence": "Chew each bite thoroughly before you perpetuate it, letting it pass down your throat.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "swallow_sense_ingest"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "You must ____ the water in your mouth for it to reach your stomach.",
+          "translation": "你必须把嘴里的水咽下去，它才能到达胃里。",
+          "observation": "Moving mouth-held water to the stomach requires swallowing; the distractors do not describe that movement.",
+          "substitutions": [
+            {
+              "id": "swallow_sense_ingest",
+              "word": "swallow",
+              "sentence": "You must swallow the water in your mouth for it to reach your stomach.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "dig",
+              "word": "dig",
+              "sentence": "You must dig the water in your mouth for it to reach your stomach.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "You must exclude the water in your mouth for it to reach your stomach.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "perpetuate",
+              "word": "perpetuate",
+              "sentence": "You must perpetuate the water in your mouth for it to reach your stomach.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "swallow_sense_ingest"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "Can you ____ this tablet whole, without chewing, so it passes down your throat?",
+          "translation": "你能不咀嚼就把这片药整个咽下，让它通过喉咙吗？",
+          "observation": "Passing an unchewed whole tablet down the throat requires swallow.",
+          "substitutions": [
+            {
+              "id": "swallow_sense_ingest",
+              "word": "swallow",
+              "sentence": "Can you swallow this tablet whole, without chewing, so it passes down your throat?",
+              "ordinaryFit": true
+            },
+            {
+              "id": "dig",
+              "word": "dig",
+              "sentence": "Can you dig this tablet whole, without chewing, so it passes down your throat?",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "Can you exclude this tablet whole, without chewing, so it passes down your throat?",
+              "ordinaryFit": false
+            },
+            {
+              "id": "perpetuate",
+              "word": "perpetuate",
+              "sentence": "Can you perpetuate this tablet whole, without chewing, so it passes down your throat?",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "swallow_sense_ingest"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "tear_sense_rip",
+      "originalContentHash": "ff159ba9cb6cd8e2149c4433c635fb8408e1aecb8794a1f0a5db70ffac2e4cbf",
+      "contentHash": "ff159ba9cb6cd8e2149c4433c635fb8408e1aecb8794a1f0a5db70ffac2e4cbf",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/teə(r)/",
+          "us": "/ter/"
+        },
+        "forms": [
+          "tears",
+          "tore",
+          "torn",
+          "tearing"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "dig",
+          "word": "dig",
+          "pos": "v.",
+          "meaning": "挖",
+          "publishedEntryId": "dig",
+          "publishedEntryHash": "6600ef9961d3b589ef9028a13c4239973f4216fe4aeaf85b5ccbc01ccdf477b1"
+        },
+        {
+          "id": "amplify",
+          "word": "amplify",
+          "pos": "v.",
+          "meaning": "增强",
+          "publishedEntryId": "amplify",
+          "publishedEntryHash": "7fbc5cf919e59469ac86028223dc151e9a41b38c3ff5805f3fdad1d5410a896c"
+        },
+        {
+          "id": "exclude",
+          "word": "exclude",
+          "pos": "v.",
+          "meaning": "除外",
+          "publishedEntryId": "exclude",
+          "publishedEntryHash": "eb1fbb35115f20a6cdd76d0d660e85c91de4cd340c5036e669187af622fde9d0"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "Pull the paper in opposite directions to ____ it into two separate pieces.",
+          "translation": "朝相反方向拉这张纸，把它撕成分开的两片。",
+          "observation": "Opposite pulls splitting paper into pieces establish tear; dig/amplify/exclude do not express this operation.",
+          "substitutions": [
+            {
+              "id": "tear_sense_rip",
+              "word": "tear",
+              "sentence": "Pull the paper in opposite directions to tear it into two separate pieces.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "dig",
+              "word": "dig",
+              "sentence": "Pull the paper in opposite directions to dig it into two separate pieces.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "amplify",
+              "word": "amplify",
+              "sentence": "Pull the paper in opposite directions to amplify it into two separate pieces.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "Pull the paper in opposite directions to exclude it into two separate pieces.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "tear_sense_rip"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "You can ____ this cloth by hand along the notch, separating its woven threads.",
+          "translation": "你可以沿着缺口用手撕开这块布，使交织的纱线分离。",
+          "observation": "Hand-separating woven cloth along a notch establishes tear.",
+          "substitutions": [
+            {
+              "id": "tear_sense_rip",
+              "word": "tear",
+              "sentence": "You can tear this cloth by hand along the notch, separating its woven threads.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "dig",
+              "word": "dig",
+              "sentence": "You can dig this cloth by hand along the notch, separating its woven threads.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "amplify",
+              "word": "amplify",
+              "sentence": "You can amplify this cloth by hand along the notch, separating its woven threads.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "You can exclude this cloth by hand along the notch, separating its woven threads.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "tear_sense_rip"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "Do not ____ the letter apart; keep the paper intact instead of ripping it.",
+          "translation": "不要把这封信撕碎；保持信纸完整，不要撕破它。",
+          "observation": "Keep paper intact instead of ripping expressly contrasts with tear the letter apart.",
+          "substitutions": [
+            {
+              "id": "tear_sense_rip",
+              "word": "tear",
+              "sentence": "Do not tear the letter apart; keep the paper intact instead of ripping it.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "dig",
+              "word": "dig",
+              "sentence": "Do not dig the letter apart; keep the paper intact instead of ripping it.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "amplify",
+              "word": "amplify",
+              "sentence": "Do not amplify the letter apart; keep the paper intact instead of ripping it.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "exclude",
+              "word": "exclude",
+              "sentence": "Do not exclude the letter apart; keep the paper intact instead of ripping it.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "tear_sense_rip"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "tense_sense_grammar",
+      "originalContentHash": "9b3542ff10946a063a3b82ef7638c931f2af5b5c8cefff3ed72eaa728473ca42",
+      "contentHash": "9b3542ff10946a063a3b82ef7638c931f2af5b5c8cefff3ed72eaa728473ca42",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/tens/",
+          "us": "/tens/"
+        },
+        "forms": [
+          "tenses"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "pressure",
+          "word": "pressure",
+          "pos": "n.",
+          "meaning": "压力",
+          "publishedEntryId": "pressure",
+          "publishedEntryHash": "2347d104bee928b08f98232468d56af2b866ab609e4710a11c532c39ef55e8bd"
+        },
+        {
+          "id": "astonishment",
+          "word": "astonishment",
+          "pos": "n.",
+          "meaning": "惊异",
+          "publishedEntryId": "astonishment",
+          "publishedEntryHash": "854828dbfcb597e5cc72632b64c2e82e57fed123cc06d7f329befeadd09c6b04"
+        },
+        {
+          "id": "instalment",
+          "word": "instalment",
+          "pos": "n.",
+          "meaning": "就职",
+          "publishedEntryId": "instalment",
+          "publishedEntryHash": "4afdc333b1bc658845c7a5d6e1a3b21ec5e107f64da75a8cc2f98294e4230284"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "The verb changes from present to past because its ____ marks when the action happens.",
+          "translation": "这个动词从现在时变为过去时，因为它的时态标明动作发生的时间。",
+          "observation": "A grammatical verb category changing present to past and marking time is tense.",
+          "substitutions": [
+            {
+              "id": "tense_sense_grammar",
+              "word": "tense",
+              "sentence": "The verb changes from present to past because its tense marks when the action happens.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "pressure",
+              "word": "pressure",
+              "sentence": "The verb changes from present to past because its pressure marks when the action happens.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "astonishment",
+              "word": "astonishment",
+              "sentence": "The verb changes from present to past because its astonishment marks when the action happens.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "instalment",
+              "word": "instalment",
+              "sentence": "The verb changes from present to past because its instalment marks when the action happens.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "tense_sense_grammar"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "In grammar, identify the verb's ____: does it express past, present, or future time?",
+          "translation": "在语法中，判断这个动词的时态：它表示过去、现在还是将来的时间？",
+          "observation": "The pedagogical grammatical time category is tense; the three distractor nouns do not name it.",
+          "substitutions": [
+            {
+              "id": "tense_sense_grammar",
+              "word": "tense",
+              "sentence": "In grammar, identify the verb's tense: does it express past, present, or future time?",
+              "ordinaryFit": true
+            },
+            {
+              "id": "pressure",
+              "word": "pressure",
+              "sentence": "In grammar, identify the verb's pressure: does it express past, present, or future time?",
+              "ordinaryFit": false
+            },
+            {
+              "id": "astonishment",
+              "word": "astonishment",
+              "sentence": "In grammar, identify the verb's astonishment: does it express past, present, or future time?",
+              "ordinaryFit": false
+            },
+            {
+              "id": "instalment",
+              "word": "instalment",
+              "sentence": "In grammar, identify the verb's instalment: does it express past, present, or future time?",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "tense_sense_grammar"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "Choose the past ____ of the verb because the action happened yesterday, not today.",
+          "translation": "选择这个动词的过去时态，因为动作发生在昨天，而不是今天。",
+          "observation": "Past tense of a verb is the grammatical form specified by yesterday.",
+          "substitutions": [
+            {
+              "id": "tense_sense_grammar",
+              "word": "tense",
+              "sentence": "Choose the past tense of the verb because the action happened yesterday, not today.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "pressure",
+              "word": "pressure",
+              "sentence": "Choose the past pressure of the verb because the action happened yesterday, not today.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "astonishment",
+              "word": "astonishment",
+              "sentence": "Choose the past astonishment of the verb because the action happened yesterday, not today.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "instalment",
+              "word": "instalment",
+              "sentence": "Choose the past instalment of the verb because the action happened yesterday, not today.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "tense_sense_grammar"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "utter_sense_say",
+      "originalContentHash": "2be219fcf51b9d2b5e1a359b17a4d288a5bfb342053022e1d879fba29d4cfde5",
+      "contentHash": "2be219fcf51b9d2b5e1a359b17a4d288a5bfb342053022e1d879fba29d4cfde5",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/ˈʌt.ə(r)/",
+          "us": "/ˈʌ.t̬ɚ/"
+        },
+        "forms": [
+          "utters",
+          "uttered",
+          "uttering"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "distinguish",
+          "word": "distinguish",
+          "pos": "v.",
+          "meaning": "区别",
+          "publishedEntryId": "distinguish",
+          "publishedEntryHash": "66265c9d8318e46dfde647b9a59774aab2881e1aef0880a5eefff560d05d97f4"
+        },
+        {
+          "id": "depict",
+          "word": "depict",
+          "pos": "v.",
+          "meaning": "描述",
+          "publishedEntryId": "depict",
+          "publishedEntryHash": "ae5248ec9fb1de9a579d00c091340a30467cf67a2242b8ef44f54a1342e5ce83"
+        },
+        {
+          "id": "heighten",
+          "word": "heighten",
+          "pos": "v.",
+          "meaning": "增高",
+          "publishedEntryId": "heighten",
+          "publishedEntryHash": "558049391d383142c869009ba81a4f68d39a77645f7c6810125eb057efde829b"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "With my mouth completely closed, I cannot ____ that word aloud with clear pronunciation.",
+          "translation": "嘴巴完全闭着时，我无法发音清晰地大声说出那个词。",
+          "observation": "Producing a word aloud with clear pronunciation requires utter; distinguish a word aloud is not ordinary production wording.",
+          "substitutions": [
+            {
+              "id": "utter_sense_say",
+              "word": "utter",
+              "sentence": "With my mouth completely closed, I cannot utter that word aloud with clear pronunciation.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "distinguish",
+              "word": "distinguish",
+              "sentence": "With my mouth completely closed, I cannot distinguish that word aloud with clear pronunciation.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "depict",
+              "word": "depict",
+              "sentence": "With my mouth completely closed, I cannot depict that word aloud with clear pronunciation.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "heighten",
+              "word": "heighten",
+              "sentence": "With my mouth completely closed, I cannot heighten that word aloud with clear pronunciation.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "utter_sense_say"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "To test your recovered voice, try to ____ a single audible syllable, without whispering.",
+          "translation": "为了测试你恢复后的嗓音，试着发出一个听得见的音节，不要用气声。",
+          "observation": "Producing one audible voiced syllable to test a recovered voice requires utter.",
+          "substitutions": [
+            {
+              "id": "utter_sense_say",
+              "word": "utter",
+              "sentence": "To test your recovered voice, try to utter a single audible syllable, without whispering.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "distinguish",
+              "word": "distinguish",
+              "sentence": "To test your recovered voice, try to distinguish a single audible syllable, without whispering.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "depict",
+              "word": "depict",
+              "sentence": "To test your recovered voice, try to depict a single audible syllable, without whispering.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "heighten",
+              "word": "heighten",
+              "sentence": "To test your recovered voice, try to heighten a single audible syllable, without whispering.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "utter_sense_say"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "The actor had to ____ the phrase aloud, using only his voice rather than a recording.",
+          "translation": "这个演员必须只用自己的嗓音大声说出那个短语，而不能使用录音。",
+          "observation": "An actor producing a phrase with his own voice rather than a recording utters it; depict a phrase aloud is not an ordinary exact substitution.",
+          "substitutions": [
+            {
+              "id": "utter_sense_say",
+              "word": "utter",
+              "sentence": "The actor had to utter the phrase aloud, using only his voice rather than a recording.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "distinguish",
+              "word": "distinguish",
+              "sentence": "The actor had to distinguish the phrase aloud, using only his voice rather than a recording.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "depict",
+              "word": "depict",
+              "sentence": "The actor had to depict the phrase aloud, using only his voice rather than a recording.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "heighten",
+              "word": "heighten",
+              "sentence": "The actor had to heighten the phrase aloud, using only his voice rather than a recording.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "utter_sense_say"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "well_sense_satisfactorily",
+      "originalContentHash": "6fb85d290fdf50897127a8af8f2b77dd57df058defed0022db59f23de2f27c2b",
+      "contentHash": "6fb85d290fdf50897127a8af8f2b77dd57df058defed0022db59f23de2f27c2b",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/wel/",
+          "us": "/wel/"
+        },
+        "forms": [
+          "better",
+          "best"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "utterly",
+          "word": "utterly",
+          "pos": "adv.",
+          "meaning": "完全地",
+          "publishedEntryId": "utterly",
+          "publishedEntryHash": "d936fc1268c0963cb07d77fc98f74ae126086d9d4771a486e33c0c1191e3df4c"
+        },
+        {
+          "id": "immensely",
+          "word": "immensely",
+          "pos": "adv.",
+          "meaning": "无限地",
+          "publishedEntryId": "immensely",
+          "publishedEntryHash": "8e445cad6e167b2959c9a48dd026295eead0b710fd3979617ac1b0c61ae7f68f"
+        },
+        {
+          "id": "geometrically",
+          "word": "geometrically",
+          "pos": "adv.",
+          "meaning": "用几何学",
+          "publishedEntryId": "geometrically",
+          "publishedEntryHash": "f6049244aa2c56e68f548d0e6513c79cf10172d7157c837c36d64ba97dadf0c0"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "She translated the poem ____: every line preserved its meaning and rhythm.",
+          "translation": "她把这首诗翻译得很好：每一行都保留了原意和韵律。",
+          "observation": "Preserved meaning and rhythm evaluate translation quality as well; utterly/immensely/geometrically do not naturally modify this exact verb phrase.",
+          "substitutions": [
+            {
+              "id": "well_sense_satisfactorily",
+              "word": "well",
+              "sentence": "She translated the poem well: every line preserved its meaning and rhythm.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "utterly",
+              "word": "utterly",
+              "sentence": "She translated the poem utterly: every line preserved its meaning and rhythm.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "immensely",
+              "word": "immensely",
+              "sentence": "She translated the poem immensely: every line preserved its meaning and rhythm.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "geometrically",
+              "word": "geometrically",
+              "sentence": "She translated the poem geometrically: every line preserved its meaning and rhythm.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "well_sense_satisfactorily"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "She sang the lullaby ____: every note was accurate, and every word was clear.",
+          "translation": "她把这首摇篮曲唱得很好：每个音都准确，每个字都清楚。",
+          "observation": "Accurate notes and clear words evaluate singing quality as well.",
+          "substitutions": [
+            {
+              "id": "well_sense_satisfactorily",
+              "word": "well",
+              "sentence": "She sang the lullaby well: every note was accurate, and every word was clear.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "utterly",
+              "word": "utterly",
+              "sentence": "She sang the lullaby utterly: every note was accurate, and every word was clear.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "immensely",
+              "word": "immensely",
+              "sentence": "She sang the lullaby immensely: every note was accurate, and every word was clear.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "geometrically",
+              "word": "geometrically",
+              "sentence": "She sang the lullaby geometrically: every note was accurate, and every word was clear.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "well_sense_satisfactorily"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "He cooked the soup ____: it tasted delicious, with perfectly balanced seasoning.",
+          "translation": "他把这道汤做得很好：味道鲜美，调味恰到好处。",
+          "observation": "Delicious soup and balanced seasoning evaluate cooking quality as well.",
+          "substitutions": [
+            {
+              "id": "well_sense_satisfactorily",
+              "word": "well",
+              "sentence": "He cooked the soup well: it tasted delicious, with perfectly balanced seasoning.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "utterly",
+              "word": "utterly",
+              "sentence": "He cooked the soup utterly: it tasted delicious, with perfectly balanced seasoning.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "immensely",
+              "word": "immensely",
+              "sentence": "He cooked the soup immensely: it tasted delicious, with perfectly balanced seasoning.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "geometrically",
+              "word": "geometrically",
+              "sentence": "He cooked the soup geometrically: it tasted delicious, with perfectly balanced seasoning.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "well_sense_satisfactorily"
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "wind_sense_clock",
+      "originalContentHash": "3a530a736c8dfd6706b4e5fec8714928eff27d09b110ad6102e7e46834f6699d",
+      "contentHash": "3a530a736c8dfd6706b4e5fec8714928eff27d09b110ad6102e7e46834f6699d",
+      "decision": "approved",
+      "changed": false,
+      "notes": [
+        "English, Chinese translation, supplied pronunciation and inflections retained."
+      ],
+      "metadata": {
+        "phonetic": {
+          "uk": "/waɪnd/",
+          "us": "/waɪnd/"
+        },
+        "forms": [
+          "winds",
+          "wound",
+          "winding"
+        ],
+        "formsPresence": "explicit",
+        "identityPreserved": true
+      },
+      "candidateSources": [
+        {
+          "id": "depress",
+          "word": "depress",
+          "pos": "v.",
+          "meaning": "使沮丧",
+          "publishedEntryId": "depress",
+          "publishedEntryHash": "7d490b288a7c44f2d0f238bc40bca6f6b23106d3f69820ba3f0cc24fa0d3f61e"
+        },
+        {
+          "id": "distinguish",
+          "word": "distinguish",
+          "pos": "v.",
+          "meaning": "区别",
+          "publishedEntryId": "distinguish",
+          "publishedEntryHash": "66265c9d8318e46dfde647b9a59774aab2881e1aef0880a5eefff560d05d97f4"
+        },
+        {
+          "id": "heighten",
+          "word": "heighten",
+          "pos": "v.",
+          "meaning": "增高",
+          "publishedEntryId": "heighten",
+          "publishedEntryHash": "558049391d383142c869009ba81a4f68d39a77645f7c6810125eb057efde829b"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "Turn the key to ____ the clock, tightening its spring so it can run.",
+          "translation": "转动钥匙给这个钟上发条，拧紧它的弹簧，使它能够运转。",
+          "observation": "Turning a clock key and tightening its spring to run it requires wind.",
+          "substitutions": [
+            {
+              "id": "wind_sense_clock",
+              "word": "wind",
+              "sentence": "Turn the key to wind the clock, tightening its spring so it can run.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "depress",
+              "word": "depress",
+              "sentence": "Turn the key to depress the clock, tightening its spring so it can run.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "distinguish",
+              "word": "distinguish",
+              "sentence": "Turn the key to distinguish the clock, tightening its spring so it can run.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "heighten",
+              "word": "heighten",
+              "sentence": "Turn the key to heighten the clock, tightening its spring so it can run.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "wind_sense_clock"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "You need to ____ this mechanical watch by rotating its crown, storing energy in its spring.",
+          "translation": "你需要旋转表冠给这块机械表上发条，把能量储存在它的弹簧中。",
+          "observation": "Rotating a mechanical-watch crown to store spring energy requires wind.",
+          "substitutions": [
+            {
+              "id": "wind_sense_clock",
+              "word": "wind",
+              "sentence": "You need to wind this mechanical watch by rotating its crown, storing energy in its spring.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "depress",
+              "word": "depress",
+              "sentence": "You need to depress this mechanical watch by rotating its crown, storing energy in its spring.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "distinguish",
+              "word": "distinguish",
+              "sentence": "You need to distinguish this mechanical watch by rotating its crown, storing energy in its spring.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "heighten",
+              "word": "heighten",
+              "sentence": "You need to heighten this mechanical watch by rotating its crown, storing energy in its spring.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "wind_sense_clock"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "To ____ this clock, turn its key until the spring is tight; never press the dial.",
+          "translation": "要给这个钟上发条，就转动它的钥匙，直到弹簧绷紧；切勿按压表盘。",
+          "observation": "Turning the key until the clock spring is tight requires wind; depressing the clock is inconsistent with the stated operation.",
+          "substitutions": [
+            {
+              "id": "wind_sense_clock",
+              "word": "wind",
+              "sentence": "To wind this clock, turn its key until the spring is tight; never press the dial.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "depress",
+              "word": "depress",
+              "sentence": "To depress this clock, turn its key until the spring is tight; never press the dial.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "distinguish",
+              "word": "distinguish",
+              "sentence": "To distinguish this clock, turn its key until the spring is tight; never press the dial.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "heighten",
+              "word": "heighten",
+              "sentence": "To heighten this clock, turn its key until the spring is tight; never press the dial.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "wind_sense_clock"
+          ]
+        }
+      ]
+    }
+  ],
+  "pendingEntryIds": [],
+  "proposal": {
+    "file": "content/proposals/homograph-content-corrections-part2-20261203.json",
+    "sha256": "84125a993ba4a5138775a4e769613a8542ae0eb03eb939f1f8962c991ac45667"
+  },
+  "limits": [
+    "This review assesses the supplied senses and candidates; it does not certify numbered source-ordinal meaning assignments.",
+    "No published or canonical content is changed by this proposal."
+  ]
+}

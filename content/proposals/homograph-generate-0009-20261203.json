@@ -1,0 +1,243 @@
+[
+  {
+    "id": "mean_sense_average",
+    "word": "mean",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/miːn/",
+      "us": "/miːn/"
+    },
+    "forms": [
+      "means"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "mean_sense_average",
+        "pos": "n.",
+        "meaning": "平均数",
+        "contexts": [
+          {
+            "cloze": "The ____ of two and six is four: add them, then divide by two.",
+            "translation": "二和六的平均数是四：先相加，再除以二。",
+            "level": 1
+          },
+          {
+            "cloze": "To calculate the ____ of three and nine, divide their sum by two.",
+            "translation": "要计算三和九的平均数，就把它们的和除以二。",
+            "level": 2
+          },
+          {
+            "cloze": "For four, five, and nine, the ____ is six because eighteen divided by three equals six.",
+            "translation": "四、五和九的平均数是六，因为十八除以三等于六。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "renewal",
+          "detriment",
+          "challenge"
+        ],
+        "collocations": [
+          "arithmetic mean",
+          "calculate the mean",
+          "mean of a set"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mine_sense_explosive",
+    "word": "mine",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/maɪn/",
+      "us": "/maɪn/"
+    },
+    "forms": [
+      "mines"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "mine_sense_explosive",
+        "pos": "n.",
+        "meaning": "地雷",
+        "contexts": [
+          {
+            "cloze": "A buried ____ is an explosive weapon designed to detonate under a footstep.",
+            "translation": "埋在地下的地雷是一种设计成受到脚步踩压就会爆炸的武器。",
+            "level": 1
+          },
+          {
+            "cloze": "The soldier must disarm the ____ beneath the soil before its pressure trigger causes an explosion.",
+            "translation": "士兵必须在压力触发装置引发爆炸之前，解除土下那枚地雷的引爆装置。",
+            "level": 2
+          },
+          {
+            "cloze": "This ____ contains an explosive charge and lies underground to destroy a vehicle passing over it.",
+            "translation": "这枚地雷装有炸药，埋在地下，用来炸毁从上方驶过的车辆。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "transmitter",
+          "jet",
+          "twist"
+        ],
+        "collocations": [
+          "buried mine",
+          "step on a mine",
+          "clear a mine"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "miss_sense_title",
+    "word": "Miss",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/mɪs/",
+      "us": "/mɪs/"
+    },
+    "kind": "word",
+    "caseSensitive": true,
+    "variants": [],
+    "senses": [
+      {
+        "id": "miss_sense_title",
+        "pos": "n.",
+        "meaning": "小姐",
+        "contexts": [
+          {
+            "cloze": "Use ____ before Brown, her surname, because she requests the traditional title for an unmarried woman.",
+            "translation": "在她的姓氏布朗之前使用小姐这一称谓，因为她要求使用未婚女性的传统称谓。",
+            "level": 1
+          },
+          {
+            "cloze": "The unmarried woman chooses ____ Green as her formal title and surname on the invitation.",
+            "translation": "这位未婚女性选择在请柬上使用格林小姐作为她的正式称谓和姓氏。",
+            "level": 2
+          },
+          {
+            "cloze": "Address the letter to ____ Patel, using the unmarried recipient's preferred courtesy title before her surname.",
+            "translation": "信件收件人写帕特尔小姐，在这位未婚收件人的姓氏前使用她偏好的礼貌称谓。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "mute",
+          "transmitter",
+          "challenge"
+        ],
+        "collocations": [
+          "Miss Smith",
+          "Dear Miss Brown",
+          "Miss Taylor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mount_sense_mountain_title",
+    "word": "Mount",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/maʊnt/",
+      "us": "/maʊnt/"
+    },
+    "kind": "word",
+    "caseSensitive": true,
+    "variants": [],
+    "senses": [
+      {
+        "id": "mount_sense_mountain_title",
+        "pos": "n.",
+        "meaning": "山",
+        "contexts": [
+          {
+            "cloze": "The name ____ Everest begins with the mountain title commonly abbreviated as Mt.",
+            "translation": "珠穆朗玛峰的英文名称以表示山的称谓开头，这个称谓通常有缩写形式。",
+            "level": 1
+          },
+          {
+            "cloze": "In the mountain name ____ Fuji, the missing title identifies Japan's famous volcanic peak.",
+            "translation": "在富士山的英文山名中，缺失的称谓表明它是日本著名的火山山峰。",
+            "level": 2
+          },
+          {
+            "cloze": "Write ____ Kilimanjaro on the map, placing the mountain title before this African peak's proper name.",
+            "translation": "在地图上写出乞力马扎罗山的英文名称，把表示山的称谓放在这座非洲山峰的专名前面。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tide",
+          "jet",
+          "renewal"
+        ],
+        "collocations": [
+          "Mount Everest",
+          "Mount Fuji",
+          "Mount Kilimanjaro"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "novel_sense_new",
+    "word": "novel",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈnɒv.əl/",
+      "us": "/ˈnɑː.vəl/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "novel_sense_new",
+        "pos": "adj.",
+        "meaning": "新颖的",
+        "contexts": [
+          {
+            "cloze": "This entirely homegrown invention is ____ in design, unlike anything our country or any other has produced.",
+            "translation": "这项完全自主研发的发明在设计上很新颖，与我国或任何其他国家此前生产的东西都不同。",
+            "level": 1
+          },
+          {
+            "cloze": "Our local engineer's ____ solution uses an entirely unprecedented technique developed here, not imported from abroad.",
+            "translation": "我们本地工程师的新颖解决方案采用了一种完全前所未有的技术，该技术在本地开发，并非从国外引进。",
+            "level": 2
+          },
+          {
+            "cloze": "The locally developed pattern is ____ because nobody anywhere has ever created a design like it before.",
+            "translation": "这种在本地开发的图案很新颖，因为此前任何地方都没有人创造过这样的设计。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "foreign",
+          "respective",
+          "complacent"
+        ],
+        "collocations": [
+          "novel approach",
+          "novel idea",
+          "novel technique"
+        ]
+      }
+    ]
+  }
+]

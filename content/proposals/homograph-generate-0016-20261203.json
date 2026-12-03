@@ -1,0 +1,207 @@
+[
+  {
+    "id": "tense_sense_grammar",
+    "word": "tense",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/tens/",
+      "us": "/tens/"
+    },
+    "forms": [
+      "tenses"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "tense_sense_grammar",
+        "pos": "n.",
+        "meaning": "时态",
+        "contexts": [
+          {
+            "cloze": "The verb changes from present to past because its ____ marks when the action happens.",
+            "translation": "这个动词从现在时变为过去时，因为它的时态标明动作发生的时间。",
+            "level": 1
+          },
+          {
+            "cloze": "In grammar, identify the verb's ____: does it express past, present, or future time?",
+            "translation": "在语法中，判断这个动词的时态：它表示过去、现在还是将来的时间？",
+            "level": 2
+          },
+          {
+            "cloze": "Choose the past ____ of the verb because the action happened yesterday, not today.",
+            "translation": "选择这个动词的过去时态，因为动作发生在昨天，而不是今天。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "pressure",
+          "astonishment",
+          "instalment"
+        ],
+        "collocations": [
+          "past tense",
+          "present tense",
+          "verb tense"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "utter_sense_say",
+    "word": "utter",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈʌt.ə(r)/",
+      "us": "/ˈʌ.t̬ɚ/"
+    },
+    "forms": [
+      "utters",
+      "uttered",
+      "uttering"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "utter_sense_say",
+        "pos": "v.",
+        "meaning": "说出；发出（声音）",
+        "contexts": [
+          {
+            "cloze": "With my mouth completely closed, I cannot ____ that word aloud with clear pronunciation.",
+            "translation": "嘴巴完全闭着时，我无法发音清晰地大声说出那个词。",
+            "level": 1
+          },
+          {
+            "cloze": "To test your recovered voice, try to ____ a single audible syllable, without whispering.",
+            "translation": "为了测试你恢复后的嗓音，试着发出一个听得见的音节，不要用气声。",
+            "level": 2
+          },
+          {
+            "cloze": "The actor had to ____ the phrase aloud, using only his voice rather than a recording.",
+            "translation": "这个演员必须只用自己的嗓音大声说出那个短语，而不能使用录音。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "distinguish",
+          "depict",
+          "heighten"
+        ],
+        "collocations": [
+          "utter a word",
+          "utter a sound",
+          "utter a cry"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "well_sense_satisfactorily",
+    "word": "well",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/wel/",
+      "us": "/wel/"
+    },
+    "forms": [
+      "better",
+      "best"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "well_sense_satisfactorily",
+        "pos": "adv.",
+        "meaning": "好；令人满意地",
+        "contexts": [
+          {
+            "cloze": "She translated the poem ____: every line preserved its meaning and rhythm.",
+            "translation": "她把这首诗翻译得很好：每一行都保留了原意和韵律。",
+            "level": 1
+          },
+          {
+            "cloze": "She sang the lullaby ____: every note was accurate, and every word was clear.",
+            "translation": "她把这首摇篮曲唱得很好：每个音都准确，每个字都清楚。",
+            "level": 2
+          },
+          {
+            "cloze": "He cooked the soup ____: it tasted delicious, with perfectly balanced seasoning.",
+            "translation": "他把这道汤做得很好：味道鲜美，调味恰到好处。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "utterly",
+          "immensely",
+          "geometrically"
+        ],
+        "collocations": [
+          "perform well",
+          "write well",
+          "do well"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wind_sense_clock",
+    "word": "wind",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/waɪnd/",
+      "us": "/waɪnd/"
+    },
+    "forms": [
+      "winds",
+      "wound",
+      "winding"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "wind_sense_clock",
+        "pos": "v.",
+        "meaning": "给钟表等上发条",
+        "contexts": [
+          {
+            "cloze": "Turn the key to ____ the clock, tightening its spring so it can run.",
+            "translation": "转动钥匙给这个钟上发条，拧紧它的弹簧，使它能够运转。",
+            "level": 1
+          },
+          {
+            "cloze": "You need to ____ this mechanical watch by rotating its crown, storing energy in its spring.",
+            "translation": "你需要旋转表冠给这块机械表上发条，把能量储存在它的弹簧中。",
+            "level": 2
+          },
+          {
+            "cloze": "To ____ this clock, turn its key until the spring is tight; never press the dial.",
+            "translation": "要给这个钟上发条，就转动它的钥匙，直到弹簧绷紧；切勿按压表盘。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "depress",
+          "distinguish",
+          "heighten"
+        ],
+        "collocations": [
+          "wind a clock",
+          "wind a watch",
+          "wind the mainspring"
+        ]
+      }
+    ]
+  }
+]

@@ -29,6 +29,15 @@ test('multi-book release preserves every old unit/lesson and appends determinist
  const expanded=planVocabularyRelease({...input,booksDocument:plan.proposedBooks});assert(expanded.canApply,JSON.stringify(expanded.issues));assert.deepEqual(expanded.proposedBooks.books[0].units.slice(0,3),plan.proposedBooks.books[0].units);assert(expanded.proposedBooks.books[0].sealedPartialUnits.includes(plan.changes[0].appended.at(-1).id));
 });
 
+test('a source title capitalization needs explicit dictionary evidence and keeps spelling distinctions',()=>{
+ const input=fixture(1),fresh=input.entries.at(-1);fresh.word='Miss';fresh.caseSensitive=true;
+ input.scopes[0].entries[0].headword='miss';input.audits[0].document.scopeHashes['cet4-2016']=scopeHash(input.scopes[0]);input.reviews=[review(fresh)];
+ const adjustment={kind:'title-capitalization',from:'miss',to:'Miss',basis:'The dictionary title uses initial capitalization.',dictionaryURL:'https://dictionary.cambridge.org/dictionary/english/miss'};
+ const mappings=change=>buildSourceMemberships({entries:input.entries,scopes:input.scopes,rowMappings:[{scopeId:'cet4-2016',sourceRowId:'row0',entryIds:[fresh.id],spellingAdjustments:{[fresh.id]:change}}]}).memberships;
+ assert(planVocabularyRelease({...input,memberships:mappings(adjustment)}).canApply);
+ for(const change of [undefined,{...adjustment,from:'other'},{...adjustment,to:'MISS'},{...adjustment,basis:''},{...adjustment,dictionaryURL:''}])assert(!planVocabularyRelease({...input,memberships:mappings(change)}).canApply);
+});
+
 test('greedy grouping defers both forward and reverse distractors by displayed spelling without dropping words',()=>{
  const es=['alpha','beta','gamma','delta'].map((id,i)=>entry(id,i));es[0].senses[0].distractors=['beta','invite','discard'];es[3].senses[0].distractors=['gamma','invite','discard'];
  const words=entriesToWords(es),result=groupCourseWords(es.map(e=>e.id),words,{size:3});assert.deepEqual(result.groups,[['alpha','gamma'],['beta','delta']]);assert.equal(result.groups.flat().length,4);
@@ -38,7 +47,7 @@ test('greedy grouping defers both forward and reverse distractors by displayed s
 
 test('draft status, stale content/reviews, bad source scope, wrong source membership and 2027 claims cannot apply',()=>{
  for(const [code,mutate]of [['not-published',x=>{x.entries.at(-1).status='draft';}],['membership-content-hash',x=>{x.entries.at(-1).senses[0].meaning='变更释义';}],['publication-review-missing',x=>{x.reviews=[];}],['scope-audit-binding',x=>{x.audits[0].document.sourceSha256='f'.repeat(64);}],['scope-not-admitted',x=>{x.scopes[0].status='pending-2027';}],['book-source-binding',x=>{x.memberships[0].sourceRefs[0].entryId='missing';}]]){const input=fixture(1);mutate(input);const plan=planVocabularyRelease(input);assert.equal(plan.canApply,false,code);assert(plan.issues.some(issue=>issue.code===code),JSON.stringify(plan.issues));}
- const input=fixture(1);input.scopes[0].id='hvet-english-2021';input.memberships=buildSourceMemberships({entries:input.entries,scopes:input.scopes}).memberships;input.audits[0].document.scopeHashes={'hvet-english-2021':scopeHash(input.scopes[0])};const gd=planVocabularyRelease(input);assert(gd.canApply,JSON.stringify(gd.issues));assert.match(gd.proposedBooks.books.at(-1).name,/2021/);assert.match(gd.proposedBooks.books.at(-1).description,/2027.*待核/);assert.equal(planVocabularyRelease({...input,bookMetadata:{'gd-upgrade':{name:'广东2027官方词书'}}}).canApply,false);
+ const input=fixture(1);input.scopes[0].id='hvet-english-2021';input.memberships=buildSourceMemberships({entries:input.entries,scopes:input.scopes}).memberships;input.audits[0].document.scopeHashes={'hvet-english-2021':scopeHash(input.scopes[0])};const gd=planVocabularyRelease(input);assert(gd.canApply,JSON.stringify(gd.issues));assert.equal(gd.proposedBooks.books.at(-1).name,'广东专升本英语');assert.match(gd.proposedBooks.books.at(-1).description,/2021课标/);assert.equal(planVocabularyRelease({...input,bookMetadata:{'gd-upgrade':{name:'广东2027官方词书'}}}).canApply,false);
 });
 
 test('source memberships keep book overlap, explicit independent forms, family provenance and unknown rows visible',()=>{

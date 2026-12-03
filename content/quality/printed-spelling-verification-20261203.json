@@ -1,0 +1,417 @@
+{
+  "schema": 1,
+  "kind": "official-printed-spelling-verification",
+  "checkedAt": "2026-12-03T15:02:28.625Z",
+  "baseCommit": "a88d9361be386fe2a94c04227c311901ae4966b4",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "sourceCoverage": {
+    "metric": "lexicalCoverage matches a headword group by its canonical spelling OR a printed alternative; printedFormCoverage separately requires every printed form. Both use published book membership and exclude related forms. Neither establishes sense correctness or editorial readiness.",
+    "errors": [],
+    "warnings": [
+      "cet4-2016: source declared count has an unresolved discrepancy",
+      "cet6-full-2016: source declared count has an unresolved discrepancy",
+      "cet6-increment-2016: source declared count has an unresolved discrepancy",
+      "gd-upgrade-public-english-2027: examination scope is pending; reference data is provisional",
+      "cet-english-2016: extracted headword rows differ from the source declaration by -41"
+    ],
+    "scopes": [
+      {
+        "scopeId": "cet4-2016",
+        "sourceId": "cet-english-2016",
+        "bookId": "cet4",
+        "status": "extracted-count-review",
+        "assessed": true,
+        "sourceHeadwordRows": 4114,
+        "distinctHeadwords": 4037,
+        "distinctPrintedForms": 4127,
+        "availablePrintedForms": 4126,
+        "publishedPrintedFormsInBook": 4126,
+        "printedFormCoverage": 0.999758,
+        "missingPrintedForms": [
+          "celcius"
+        ],
+        "availableHeadwords": 4037,
+        "publishedAnyBookHeadwords": 4037,
+        "publishedInBookHeadwords": 4037,
+        "publishedInBookRowsWithSpellingMatch": 4114,
+        "lexicalCoverage": 1,
+        "senseCoverage": "not-assessed",
+        "homographRowsRequiringSenseReview": 150,
+        "editorialRowsRequiringReview": 1,
+        "missingHeadwords": 0,
+        "missing": []
+      },
+      {
+        "scopeId": "cet6-full-2016",
+        "sourceId": "cet-english-2016",
+        "bookId": "cet6",
+        "status": "extracted-count-review",
+        "assessed": true,
+        "sourceHeadwordRows": 5377,
+        "distinctHeadwords": 5296,
+        "distinctPrintedForms": 5403,
+        "availablePrintedForms": 5401,
+        "publishedPrintedFormsInBook": 5401,
+        "printedFormCoverage": 0.99963,
+        "missingPrintedForms": [
+          "celcius",
+          "sobre"
+        ],
+        "availableHeadwords": 5296,
+        "publishedAnyBookHeadwords": 5296,
+        "publishedInBookHeadwords": 5296,
+        "publishedInBookRowsWithSpellingMatch": 5377,
+        "lexicalCoverage": 1,
+        "senseCoverage": "not-assessed",
+        "homographRowsRequiringSenseReview": 154,
+        "editorialRowsRequiringReview": 2,
+        "missingHeadwords": 0,
+        "missing": []
+      },
+      {
+        "scopeId": "cet6-increment-2016",
+        "sourceId": "cet-english-2016",
+        "bookId": "cet6",
+        "status": "extracted-count-review",
+        "assessed": true,
+        "sourceHeadwordRows": 1263,
+        "distinctHeadwords": 1263,
+        "distinctPrintedForms": 1281,
+        "availablePrintedForms": 1280,
+        "publishedPrintedFormsInBook": 1280,
+        "printedFormCoverage": 0.999219,
+        "missingPrintedForms": [
+          "sobre"
+        ],
+        "availableHeadwords": 1263,
+        "publishedAnyBookHeadwords": 1263,
+        "publishedInBookHeadwords": 1263,
+        "publishedInBookRowsWithSpellingMatch": 1263,
+        "lexicalCoverage": 1,
+        "senseCoverage": "not-assessed",
+        "homographRowsRequiringSenseReview": 4,
+        "editorialRowsRequiringReview": 1,
+        "missingHeadwords": 0,
+        "missing": []
+      },
+      {
+        "scopeId": "gd-upgrade-public-english-2027",
+        "bookId": "gd-upgrade",
+        "status": "pending",
+        "referenceScopeId": "hvet-english-2021",
+        "assessed": false,
+        "lexicalCoverage": null,
+        "senseCoverage": "not-assessed"
+      },
+      {
+        "scopeId": "hvet-english-2021",
+        "sourceId": "hvet-english-2021",
+        "bookId": "gd-upgrade",
+        "status": "extracted",
+        "assessed": true,
+        "sourceHeadwordRows": 3000,
+        "distinctHeadwords": 2999,
+        "distinctPrintedForms": 3044,
+        "availablePrintedForms": 3042,
+        "publishedPrintedFormsInBook": 3042,
+        "printedFormCoverage": 0.999343,
+        "missingPrintedForms": [
+          "does",
+          "has"
+        ],
+        "availableHeadwords": 2999,
+        "publishedAnyBookHeadwords": 2999,
+        "publishedInBookHeadwords": 2999,
+        "publishedInBookRowsWithSpellingMatch": 3000,
+        "lexicalCoverage": 1,
+        "senseCoverage": "not-assessed",
+        "homographRowsRequiringSenseReview": 0,
+        "editorialRowsRequiringReview": 0,
+        "missingHeadwords": 0,
+        "missing": []
+      }
+    ]
+  },
+  "inflections": [
+    {
+      "form": "does",
+      "entryId": "do",
+      "contentHash": "52028feeb9dc277138bdb219740fbd99c48f8c2886894b4e5bbde314c23b9633",
+      "sourceRow": {
+        "id": "hvet-english-2021:00813",
+        "raw": "do/does",
+        "headword": "do",
+        "page": 31,
+        "pdfPage": 33,
+        "grade": "entry",
+        "variants": [
+          "does"
+        ],
+        "homograph": null,
+        "related": []
+      },
+      "forms": [
+        "does",
+        "did",
+        "done",
+        "doing"
+      ],
+      "storedAs": "inflection-metadata",
+      "independentLessonTarget": false,
+      "displayedInWordSheet": true
+    },
+    {
+      "form": "has",
+      "entryId": "have",
+      "contentHash": "0ec662973233e051481693d41b6483cb225fd3661e01b7ec3997b695d7e8fd2e",
+      "sourceRow": {
+        "id": "hvet-english-2021:01255",
+        "raw": "*have/has",
+        "headword": "have",
+        "page": 37,
+        "pdfPage": 39,
+        "grade": "foundation",
+        "variants": [
+          "has"
+        ],
+        "homograph": null,
+        "related": []
+      },
+      "forms": [
+        "has",
+        "had",
+        "having"
+      ],
+      "storedAs": "inflection-metadata",
+      "independentLessonTarget": false,
+      "displayedInWordSheet": true
+    }
+  ],
+  "questionablePrintedAlternatives": [
+    {
+      "form": "Celcius",
+      "accepted": "Celsius",
+      "source": {
+        "id": "cet-english-2016:00798",
+        "raw": "Celsius/Ｇcius",
+        "headword": "Celsius",
+        "page": 34,
+        "pdfPage": 39,
+        "grade": "cet4",
+        "variants": [
+          "Celcius"
+        ],
+        "homograph": null,
+        "related": [],
+        "editorialCorrection": {
+          "status": "needs-review",
+          "sourceForm": "Celsius/-cius",
+          "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+        }
+      },
+      "status": "printed-alternative-not-confirmed-as-current-standard-English",
+      "publishedAsAcceptedVariant": false,
+      "visualEvidence": {
+        "file": ".local/root-official-verification-20261203/cet-pdf-39.png",
+        "sha256": "b1df9ad459662d8620f9c69813585af142557483a3d0d3dc8e0b509bb8922aeb"
+      },
+      "note": "原PDF确有此缩写式拼法；不因词表包含就认定为现代标准英语变体，不静默增补。"
+    },
+    {
+      "form": "sobre",
+      "accepted": "sober",
+      "source": {
+        "id": "cet-english-2016:04400",
+        "raw": "★sober/Ｇre",
+        "headword": "sober",
+        "page": 120,
+        "pdfPage": 125,
+        "grade": "cet6",
+        "variants": [
+          "sobre"
+        ],
+        "homograph": null,
+        "related": [],
+        "editorialCorrection": {
+          "status": "needs-review",
+          "sourceForm": "sober/-re",
+          "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+        }
+      },
+      "status": "printed-alternative-not-confirmed-as-current-standard-English",
+      "publishedAsAcceptedVariant": false,
+      "visualEvidence": {
+        "file": ".local/root-official-verification-20261203/cet-pdf-125.png",
+        "sha256": "7769a0b32d9a342a6ea814c3be0dbc5f8e833fdab794031004f617201f745f65"
+      },
+      "note": "原PDF确有此缩写式拼法；不因词表包含就认定为现代标准英语变体，不静默增补。"
+    }
+  ],
+  "conclusions": {
+    "enumeratedPrimaryHeadwordsMissing": 0,
+    "headwordCoverageMeansEveryDictionarySense": false,
+    "allPrintedStringsHaveIndependentLessons": false,
+    "pendingExamScope": "gd-upgrade-public-english-2027"
+  },
+  "primaryReferences": [
+    {
+      "url": "https://cet.neea.cn/xhtml1/folder/16113/1588-1.htm",
+      "finding": "官方大纲目录当前仍列英语2016年修订版。"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/celsius",
+      "finding": "现代英语词典列Celsius。"
+    },
+    {
+      "url": "https://www.merriam-webster.com/dictionary/sober",
+      "finding": "当前词头sober，sobre仅出现于中古英语词源说明。"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "content/books.json",
+      "sha256": "bd298a60d00d6b87c16ec01bd1211d630e94ce1fb3f11c5dd825ddf445d74363"
+    },
+    {
+      "file": "content/scopes/cet4-2016.json",
+      "sha256": "6b1ee695cf6529fcd75941806c15462dee05c3435b694687a0bf247ab7e934c2"
+    },
+    {
+      "file": "content/scopes/cet6-full-2016.json",
+      "sha256": "4dc1bb3a193f34201e2f88801f09909db742a9fce1ced0bad988976d75ef652c"
+    },
+    {
+      "file": "content/scopes/cet6-increment-2016.json",
+      "sha256": "edcaccc09eeff57999dd577e844712c0ddce3bf50ded104988a460087f580921"
+    },
+    {
+      "file": "content/scopes/gd-upgrade-public-english-2027.json",
+      "sha256": "38ac6abca93a6fb67173ec6f6163f34c8e1de7f0cf69259e56846ff68c846ba0"
+    },
+    {
+      "file": "content/scopes/hvet-english-2021.json",
+      "sha256": "7f947e69a0a755a8c0e769b5682483093052f0667518a03ed9b9790ed15270d2"
+    },
+    {
+      "file": "content/words/cet4-campus.json",
+      "sha256": "8315b838e1ee749461a46bd8b41ce342aece6be0efaa3498f1a5ecff837b3399"
+    },
+    {
+      "file": "content/words/cet4-core01.json",
+      "sha256": "367ab419dcd276d42446349a9900bd171942fea8aa7ff60a7263506bb45bedf6"
+    },
+    {
+      "file": "content/words/cet4-core02.json",
+      "sha256": "847c63a956c8ecd621b573421da6f9b05df9a6560b566f920288cd505f60988d"
+    },
+    {
+      "file": "content/words/cet4-core03.json",
+      "sha256": "7f413ed4d61d6899110e8f851378ee75238b667212b71fa946baacae94ac5ac5"
+    },
+    {
+      "file": "content/words/cet4-core04.json",
+      "sha256": "adbf54befa723c14ae13c3543cef5092f12ac56e28b4972de636627888cb5f1b"
+    },
+    {
+      "file": "content/words/cet4-core05.json",
+      "sha256": "57fc95153ba302b16b1d892c60af30d618ff5fd3c110be73120eaf1358aeec4a"
+    },
+    {
+      "file": "content/words/cet4-core06.json",
+      "sha256": "a069bfc85ad053a05261347a2b85ecff027d33a5b325cb765fbfa1d0d4b0a889"
+    },
+    {
+      "file": "content/words/cet4-core07.json",
+      "sha256": "b64e763729f56723b052b41bb2acd2bc6567698d4b893d1aa0b0936c6013a29d"
+    },
+    {
+      "file": "content/words/cet4-core08.json",
+      "sha256": "6ada0f01f354e078a1e3354889a623a4fe52e5b04dc498b5d5c18d7966dcf8b2"
+    },
+    {
+      "file": "content/words/cet4-core09.json",
+      "sha256": "c1a5a4825b5f1ccbc1881cc2d6eb9046af6aee26a8bb41d435b1652de7a99f5a"
+    },
+    {
+      "file": "content/words/cet4-core10.json",
+      "sha256": "2a663ac72ab502066528508458d935bedcce7a7b4cd707e0aca9d4f91ef0d8d7"
+    },
+    {
+      "file": "content/words/cet4-core11.json",
+      "sha256": "7d78ff1587e0306d3898eaa98384f4ac025f9bfd3381252a5794635776db4bd3"
+    },
+    {
+      "file": "content/words/cet4-core12.json",
+      "sha256": "d28509faafc1380b20175b9a698a371dadcfb9a9d365e90d3eb68aba7ce62a58"
+    },
+    {
+      "file": "content/words/cet4-core13.json",
+      "sha256": "32b26ced780f9ca0f6208ea74e72b66e8962152a20bd2ade42af86b6cb0c68dd"
+    },
+    {
+      "file": "content/words/cet4-core14.json",
+      "sha256": "710d478f27d6f2098d7683257a8e08df16cf651f47b95e65fc4bec2efe0547de"
+    },
+    {
+      "file": "content/words/cet4-core15.json",
+      "sha256": "0a39ba6090cfb187491499e046d4b5070dfddd11a88979b9b62a06c476b0dedd"
+    },
+    {
+      "file": "content/words/cet4-core16.json",
+      "sha256": "15309e90680dc86278d6842ba177f758e5b74e007ed180b6795ae7e4e7419ad6"
+    },
+    {
+      "file": "content/words/cet4-core17.json",
+      "sha256": "902554f696bfe77d5107007498a3f680ee44c4689f39c2b328080f186f0e8d73"
+    },
+    {
+      "file": "content/words/cet4-core18.json",
+      "sha256": "c7f70b10c323764c52680f951ca2aa7300d264799c860c494fac5b3afb2e7e69"
+    },
+    {
+      "file": "content/words/cet4-core19.json",
+      "sha256": "2e44e2d53b89ec64588f2cdc08d6699469c23699bbf854b44d55edceb148cb93"
+    },
+    {
+      "file": "content/words/cet4-core20.json",
+      "sha256": "e3d22db0324f0f2201ac9380fa99020737c31cb5ef25a83d43eb084f537f494c"
+    },
+    {
+      "file": "content/words/cet4-core21.json",
+      "sha256": "8f93dd85f97a1029ebfc1d92ce25fb0489247f8740bbe6c379b59fbb92c4d427"
+    },
+    {
+      "file": "content/words/cet4-core22.json",
+      "sha256": "43875082ca5d185d733036e055a4cf67375df1bdd160cd82162dad8b47b7721b"
+    },
+    {
+      "file": "content/words/cet4-core23.json",
+      "sha256": "7741f596776368df229044443c76f590369854c6ce73e0ecac56bc0c933ca9b5"
+    },
+    {
+      "file": "content/words/cet4-core24.json",
+      "sha256": "34e0646e94dcca2aae8879ee190194441090ffacb8ff41f1785fdc6bf78d3a49"
+    },
+    {
+      "file": "content/words/cet4-core25.json",
+      "sha256": "8ec42a2174eb4339cf3459a9dc650c4692f6da3b88617004fdf5f813bf4532fc"
+    },
+    {
+      "file": "content/words/cet4-society.json",
+      "sha256": "c111bed874cb93f21988e244f195c8b0791d0462277bd757207a069a7a644703"
+    },
+    {
+      "file": "content/words/cet6-research.json",
+      "sha256": "50d663b01feb562027709a2e54b7b4bd9862a094e7968ef1f759473f3589fea7"
+    },
+    {
+      "file": "content/words/cet6-world.json",
+      "sha256": "55af0bd4812758104a4cf86dabf95bcf3d51180ace9b5d0f3edbce0acf2f1891"
+    },
+    {
+      "file": "content/words/reviewed-c672e54f9683db546c42.json",
+      "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+    }
+  ]
+}

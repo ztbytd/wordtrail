@@ -1,0 +1,2572 @@
+{
+  "schema": 1,
+  "kind": "homograph-target-proposals",
+  "title": "编号同形词补充目标：第1至25组",
+  "frozen": true,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "sourceAudit": {
+    "file": "content/quality/cet-numbered-headword-verification-20261203.json",
+    "sha256": "3035c098850c6c4132e69382ddb64970b7c10f27cf83e86b25975261cbc10622"
+  },
+  "sourceFiles": [
+    {
+      "file": "content/quality/cet-numbered-headword-verification-20261203.json",
+      "sha256": "3035c098850c6c4132e69382ddb64970b7c10f27cf83e86b25975261cbc10622"
+    },
+    {
+      "file": "content/scopes/cet4-2016.json",
+      "sha256": "6b1ee695cf6529fcd75941806c15462dee05c3435b694687a0bf247ab7e934c2"
+    },
+    {
+      "file": "content/scopes/cet6-full-2016.json",
+      "sha256": "4dc1bb3a193f34201e2f88801f09909db742a9fce1ced0bad988976d75ef652c"
+    },
+    {
+      "file": "content/scopes/hvet-english-2021.json",
+      "sha256": "7f947e69a0a755a8c0e769b5682483093052f0667518a03ed9b9790ed15270d2"
+    }
+  ],
+  "groupRange": {
+    "start": 0,
+    "endExclusive": 25,
+    "first": "appropriate",
+    "last": "hail"
+  },
+  "scopeNote": "这是待生成三语境与干扰项的单义目标，不是已发布课程。原表只有词形，所有印刷编号仍未映射到具体词典义；本提案为现教义以外的现代常用义，原行ID与书归属可追溯。",
+  "counts": {
+    "groupsAudited": 25,
+    "sourceRows": 51,
+    "groupsWithNewTargets": 24,
+    "groupsAlreadyCovered": 1,
+    "targets": 25,
+    "cet4Targets": 25,
+    "cet6Targets": 25,
+    "gdUpgradeTargets": 20,
+    "targetIdCollisions": 0,
+    "identicalExistingMeanings": 0,
+    "unresolvedTargetDefinitions": 0
+  },
+  "items": [
+    {
+      "id": "appropriate_sense_misappropriate",
+      "word": "appropriate",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "挪用；擅自占用",
+      "phonetic": {
+        "uk": "/əˈprəʊprieɪt/",
+        "us": "/əˈproʊprieɪt/"
+      },
+      "forms": [
+        "appropriates",
+        "appropriated",
+        "appropriating"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00248",
+          "headword": "appropriate",
+          "raw": "appropriate1",
+          "page": 21,
+          "pdfPage": 26,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00249",
+          "headword": "appropriate",
+          "raw": "★appropriate2",
+          "page": 21,
+          "pdfPage": 26,
+          "grade": "cet6",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00144",
+          "headword": "appropriate",
+          "raw": "**appropriate",
+          "page": 22,
+          "pdfPage": 24,
+          "grade": "extension",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/appropriate",
+      "hint": "教未经许可拿来私用的动词义；三句均明确未经授权。不要混入合法拨款义，末尾为/eɪt/，不是旧形容词的/ət/。",
+      "currentSenseIds": [
+        "appropriate"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 0,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge TAKE：拿来自己使用，通常未经许可。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "bank_sense_riverbank",
+      "word": "bank",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "河岸",
+      "phonetic": {
+        "uk": "/bæŋk/",
+        "us": "/bæŋk/"
+      },
+      "forms": [
+        "banks"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00408",
+          "headword": "bank",
+          "raw": "bank1",
+          "page": 25,
+          "pdfPage": 30,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00409",
+          "headword": "bank",
+          "raw": "bank2",
+          "page": 25,
+          "pdfPage": 30,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00227",
+          "headword": "bank",
+          "raw": "bank",
+          "page": 24,
+          "pdfPage": 26,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/bank",
+      "hint": "只教河流边的陆地；用水流、两岸、上岸等两项英文线索，排除金融机构。",
+      "currentSenseIds": [
+        "bank"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 1,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge RIVER：沿河侧的隆起陆地。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "bore_sense_drill",
+      "word": "bore",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "钻（孔）",
+      "phonetic": {
+        "uk": "/bɔː/",
+        "us": "/bɔːr/"
+      },
+      "forms": [
+        "bores",
+        "bored",
+        "boring"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00579",
+          "headword": "bore",
+          "raw": "bore1",
+          "page": 29,
+          "pdfPage": 34,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00580",
+          "headword": "bore",
+          "raw": "bore2",
+          "page": 29,
+          "pdfPage": 34,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00324",
+          "headword": "bore",
+          "raw": "**bore",
+          "page": 25,
+          "pdfPage": 27,
+          "grade": "extension",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/bore",
+      "hint": "教用工具钻洞，保留bore a hole/bore through的搭配；不要改为使人厌烦或bear的过去式。",
+      "currentSenseIds": [
+        "bore"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 2,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge MAKE A HOLE：使用工具打出孔洞。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "bound_sense_certain",
+      "word": "bound",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "adj.",
+      "meaning": "必定会的",
+      "phonetic": {
+        "uk": "/baʊnd/",
+        "us": "/baʊnd/"
+      },
+      "forms": [],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00590",
+          "headword": "bound",
+          "raw": "bound1",
+          "page": 30,
+          "pdfPage": 35,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00591",
+          "headword": "bound",
+          "raw": "bound2",
+          "page": 30,
+          "pdfPage": 35,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00592",
+          "headword": "bound",
+          "raw": "bound3",
+          "page": 30,
+          "pdfPage": 35,
+          "grade": "cet4",
+          "homograph": 3,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00334",
+          "headword": "bound",
+          "raw": "**bound",
+          "page": 25,
+          "pdfPage": 27,
+          "grade": "extension",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/bound",
+      "hint": "固定be bound to + 动词原形，表示必定或极可能发生；不是负有义务，也不是跳跃。三句都保留to。",
+      "currentSenseIds": [
+        "bound"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 3,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge CERTAIN：某事一定或极可能发生。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "bound_sense_heading_for",
+      "word": "bound",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "adj.",
+      "meaning": "前往……的",
+      "phonetic": {
+        "uk": "/baʊnd/",
+        "us": "/baʊnd/"
+      },
+      "forms": [],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00590",
+          "headword": "bound",
+          "raw": "bound1",
+          "page": 30,
+          "pdfPage": 35,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00591",
+          "headword": "bound",
+          "raw": "bound2",
+          "page": 30,
+          "pdfPage": 35,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00592",
+          "headword": "bound",
+          "raw": "bound3",
+          "page": 30,
+          "pdfPage": 35,
+          "grade": "cet4",
+          "homograph": 3,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00334",
+          "headword": "bound",
+          "raw": "**bound",
+          "page": 25,
+          "pdfPage": 27,
+          "grade": "extension",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/bound",
+      "hint": "教bound for + 目的地，表示朝某地行进；不是bound to的必然义，也不是bind的屈折词形。",
+      "currentSenseIds": [
+        "bound"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 3,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge DIRECTION：向某一方向或终点行进。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "bow_sense_bend",
+      "word": "bow",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "鞠躬",
+      "phonetic": {
+        "uk": "/baʊ/",
+        "us": "/baʊ/"
+      },
+      "forms": [
+        "bows",
+        "bowed",
+        "bowing"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00596",
+          "headword": "bow",
+          "raw": "bow1",
+          "page": 30,
+          "pdfPage": 35,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00597",
+          "headword": "bow",
+          "raw": "bow2",
+          "page": 30,
+          "pdfPage": 35,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00336",
+          "headword": "bow",
+          "raw": "*bow",
+          "page": 25,
+          "pdfPage": 27,
+          "grade": "foundation",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/bow",
+      "hint": "教弯腰或低头表示敬意或致意，读/baʊ/；不要使用旧弓箭义/bəʊ, boʊ/或拉琴弓义。",
+      "currentSenseIds": [
+        "bow"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 4,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge BEND：低头或弯腰以示尊敬或致意。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "box_sense_fight",
+      "word": "box",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "进行拳击",
+      "phonetic": {
+        "uk": "/bɒks/",
+        "us": "/bɑːks/"
+      },
+      "forms": [
+        "boxes",
+        "boxed",
+        "boxing"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00600",
+          "headword": "box",
+          "raw": "box1",
+          "page": 30,
+          "pdfPage": 35,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00601",
+          "headword": "box",
+          "raw": "box2",
+          "page": 30,
+          "pdfPage": 35,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00339",
+          "headword": "box",
+          "raw": "box",
+          "page": 25,
+          "pdfPage": 27,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/box",
+      "hint": "教戴拳击手套进行拳击运动；以拳击规则及出拳线索锁定，区别盒子名词和装箱动词。",
+      "currentSenseIds": [
+        "box"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 5,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge FIGHT：以拳头进行拳击运动。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "can_sense_container",
+      "word": "can",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "金属罐",
+      "phonetic": {
+        "uk": "/kæn/",
+        "us": "/kæn/"
+      },
+      "forms": [
+        "cans"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00726",
+          "headword": "can",
+          "raw": "can1",
+          "page": 33,
+          "pdfPage": 38,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00727",
+          "headword": "can",
+          "raw": "can2",
+          "page": 33,
+          "pdfPage": 38,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00401",
+          "headword": "can",
+          "raw": "can",
+          "page": 26,
+          "pdfPage": 28,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/can",
+      "hint": "可数名词，金属制食品或饮料容器；不是能力情态动词，不生成could/canned作为本名词词形。",
+      "currentSenseIds": [
+        "can"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 6,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge CONTAINER：盛装食物或饮料的金属容器。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "compound_sense_aggravate",
+      "word": "compound",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "使加重；使恶化",
+      "phonetic": {
+        "uk": "/kəmˈpaʊnd/",
+        "us": "/kəmˈpaʊnd/"
+      },
+      "forms": [
+        "compounds",
+        "compounded",
+        "compounding"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01026",
+          "headword": "compound",
+          "raw": "compound1",
+          "page": 40,
+          "pdfPage": 45,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01027",
+          "headword": "compound",
+          "raw": "compound2",
+          "page": 40,
+          "pdfPage": 45,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/compound",
+      "hint": "教加重已有问题或困难，动词重音在第二音节；不是混合物名词，不以化合物解释句代替真实恶化语境。",
+      "currentSenseIds": [
+        "compound"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 8,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge WORSEN：使问题或困难局面变得更糟。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "content_sense_satisfied",
+      "word": "content",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "adj.",
+      "meaning": "满意的；满足的",
+      "phonetic": {
+        "uk": "/kənˈtent/",
+        "us": "/kənˈtent/"
+      },
+      "forms": [],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01110",
+          "headword": "content",
+          "raw": "content1",
+          "page": 42,
+          "pdfPage": 47,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01111",
+          "headword": "content",
+          "raw": "content2",
+          "page": 42,
+          "pdfPage": 47,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00613",
+          "headword": "content",
+          "raw": "content",
+          "page": 29,
+          "pdfPage": 31,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/content",
+      "hint": "表语形容词，be content with或content to；表示满足于现状。读末音节重音，不是内容名词。",
+      "currentSenseIds": [
+        "content"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 9,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge adjective：对处境满意，不要求改变或改善。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "contract_sense_shrink",
+      "word": "contract",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "收缩；缩小",
+      "phonetic": {
+        "uk": "/kənˈtrækt/",
+        "us": "/kənˈtrækt/"
+      },
+      "forms": [
+        "contracts",
+        "contracted",
+        "contracting"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01117",
+          "headword": "contract",
+          "raw": "contract1",
+          "page": 42,
+          "pdfPage": 47,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01118",
+          "headword": "contract",
+          "raw": "contract2",
+          "page": 42,
+          "pdfPage": 47,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00618",
+          "headword": "contract",
+          "raw": "contract",
+          "page": 29,
+          "pdfPage": 31,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/contract",
+      "hint": "教物体因温度或作用而缩短缩小，可及物或不及物；动词第二音节重音，不混入签约或感染疾病。",
+      "currentSenseIds": [
+        "contract"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 10,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge BECOME SMALLER/REDUCE：变小变短或使之如此。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "converse_sense_talk",
+      "word": "converse",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "交谈",
+      "phonetic": {
+        "uk": "/kənˈvɜːs/",
+        "us": "/kənˈvɝːs/"
+      },
+      "forms": [
+        "converses",
+        "conversed",
+        "conversing"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01130",
+          "headword": "converse",
+          "raw": "converse1",
+          "page": 42,
+          "pdfPage": 47,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01131",
+          "headword": "converse",
+          "raw": "★converse2",
+          "page": 42,
+          "pdfPage": 47,
+          "grade": "cet6",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/converse",
+      "hint": "不及物动词，converse with someone/about something；第二音节重音。不是相反事物的名词义。",
+      "currentSenseIds": [
+        "converse"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 11,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge TALK：与人进行交谈。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "court_sense_sports",
+      "word": "court",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "球场",
+      "phonetic": {
+        "uk": "/kɔːt/",
+        "us": "/kɔːrt/"
+      },
+      "forms": [
+        "courts"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01191",
+          "headword": "court",
+          "raw": "court1",
+          "page": 44,
+          "pdfPage": 49,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01192",
+          "headword": "court",
+          "raw": "court2",
+          "page": 44,
+          "pdfPage": 49,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00655",
+          "headword": "court",
+          "raw": "court",
+          "page": 29,
+          "pdfPage": 31,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/court",
+      "hint": "教网球或篮球等有边界线的比赛场地，用球网、球线、发球或投篮等英文双线索；不是法院。",
+      "currentSenseIds": [
+        "court"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 12,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge SPORT：在地面划定用于网球或篮球等运动的区域。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "date_sense_fruit",
+      "word": "date",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "椰枣",
+      "phonetic": {
+        "uk": "/deɪt/",
+        "us": "/deɪt/"
+      },
+      "forms": [
+        "dates"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01298",
+          "headword": "date",
+          "raw": "date1",
+          "page": 46,
+          "pdfPage": 51,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01299",
+          "headword": "date",
+          "raw": "date2",
+          "page": 46,
+          "pdfPage": 51,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00707",
+          "headword": "date",
+          "raw": "date",
+          "page": 30,
+          "pdfPage": 32,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/date",
+      "hint": "只教棕榈树所结的甜褐色果实，使用果核、果肉、棕榈树等真实线索；不是日期或约会。",
+      "currentSenseIds": [
+        "date"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 13,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge FRUIT：棕榈树结出的甜褐色果实。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "deal_sense_handle",
+      "word": "deal",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "处理；应对",
+      "phonetic": {
+        "uk": "/diːl/",
+        "us": "/diːl/"
+      },
+      "forms": [
+        "deals",
+        "dealt",
+        "dealing"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01310",
+          "headword": "deal",
+          "raw": "deal1",
+          "page": 47,
+          "pdfPage": 52,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01311",
+          "headword": "deal",
+          "raw": "deal2",
+          "page": 47,
+          "pdfPage": 52,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00713",
+          "headword": "deal",
+          "raw": "deal",
+          "page": 30,
+          "pdfPage": 32,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/deal-with",
+      "hint": "本义使用deal with + 问题/事务；空格填deal时with须在原句中保留，不得把及物handle句法硬套给deal。不教交易名词。",
+      "currentSenseIds": [
+        "deal"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 14,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge deal with TAKE ACTION：采取行动解决问题或完成事务。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "defect_sense_leave_side",
+      "word": "defect",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "叛变；投奔对方",
+      "phonetic": {
+        "uk": "/dɪˈfekt/",
+        "us": "/dɪˈfekt/"
+      },
+      "forms": [
+        "defects",
+        "defected",
+        "defecting"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01341",
+          "headword": "defect",
+          "raw": "defect1",
+          "page": 47,
+          "pdfPage": 52,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01342",
+          "headword": "defect",
+          "raw": "defect2",
+          "page": 47,
+          "pdfPage": 52,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/defect",
+      "hint": "教离开原国家、政党或组织转投对立方，强调改变效忠对象；第二音节重音，不是缺点名词。",
+      "currentSenseIds": [
+        "defect"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 15,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge LEAVE：离开国家或组织而加入敌方或竞争组织。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "desert_sense_abandon",
+      "word": "desert",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "遗弃；抛弃",
+      "phonetic": {
+        "uk": "/dɪˈzɜːt/",
+        "us": "/dɪˈzɝːt/"
+      },
+      "forms": [
+        "deserts",
+        "deserted",
+        "deserting"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01394",
+          "headword": "desert",
+          "raw": "desert1",
+          "page": 49,
+          "pdfPage": 54,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01395",
+          "headword": "desert",
+          "raw": "desert2",
+          "page": 49,
+          "pdfPage": 54,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00751",
+          "headword": "desert",
+          "raw": "desert",
+          "page": 30,
+          "pdfPage": 32,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/desert",
+      "hint": "及物动词，抛下有照顾责任的人或离弃支持对象，使用明确离去及不再支持的双线索；不是沙漠名词。",
+      "currentSenseIds": [
+        "desert"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 16,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge LEAVE：离开某人，不再提供帮助或支持。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "fair_sense_just",
+      "word": "fair",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "adj.",
+      "meaning": "公平的；公正的",
+      "phonetic": {
+        "uk": "/feə/",
+        "us": "/fer/"
+      },
+      "forms": [
+        "fairer",
+        "fairest"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01878",
+          "headword": "fair",
+          "raw": "fair1",
+          "page": 60,
+          "pdfPage": 65,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01879",
+          "headword": "fair",
+          "raw": "fair2",
+          "page": 60,
+          "pdfPage": 65,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01002",
+          "headword": "fair",
+          "raw": "fair",
+          "page": 34,
+          "pdfPage": 36,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/fair",
+      "hint": "教按同样规则、公正对待他人；不是展览会、浅色或天气晴朗。",
+      "currentSenseIds": [
+        "fair"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 17,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge RIGHT：合理、公正、平等地对待人。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "fall_sense_autumn",
+      "word": "fall",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "秋天（美式）",
+      "phonetic": {
+        "uk": "/fɔːl/",
+        "us": "/fɑːl/"
+      },
+      "forms": [
+        "falls"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01883",
+          "headword": "fall",
+          "raw": "fall1",
+          "page": 60,
+          "pdfPage": 65,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01884",
+          "headword": "fall",
+          "raw": "fall2",
+          "page": 60,
+          "pdfPage": 65,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01004",
+          "headword": "fall",
+          "raw": "fall",
+          "page": 34,
+          "pdfPage": 36,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/fall",
+      "hint": "季节名词，美式英语对应autumn。真实季节或落叶成熟线索，不教下落；本名词不列fell/fallen。",
+      "currentSenseIds": [
+        "fall"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 18,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge SEASON：夏季之后、冬季之前的季节，标记US。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "fine_sense_excellent",
+      "word": "fine",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "adj.",
+      "meaning": "优质的；出色的",
+      "phonetic": {
+        "uk": "/faɪn/",
+        "us": "/faɪn/"
+      },
+      "forms": [
+        "finer",
+        "finest"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01951",
+          "headword": "fine",
+          "raw": "fine1",
+          "page": 62,
+          "pdfPage": 67,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01952",
+          "headword": "fine",
+          "raw": "fine2",
+          "page": 62,
+          "pdfPage": 67,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01046",
+          "headword": "fine",
+          "raw": "fine",
+          "page": 34,
+          "pdfPage": 36,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/fine",
+      "hint": "教品质优良或表现出色的形容词，可用比较级最高级；不混不可分级的Everything is fine表语满足义，也不是罚款。",
+      "currentSenseIds": [
+        "fine"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 19,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge EXCELLENT：品质优良或明显高于平均水平。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "firm_sense_solid",
+      "word": "firm",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "adj.",
+      "meaning": "牢固的；坚实的",
+      "phonetic": {
+        "uk": "/fɜːm/",
+        "us": "/fɝːm/"
+      },
+      "forms": [
+        "firmer",
+        "firmest"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01961",
+          "headword": "firm",
+          "raw": "firm1",
+          "page": 62,
+          "pdfPage": 67,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01962",
+          "headword": "firm",
+          "raw": "firm2",
+          "page": 62,
+          "pdfPage": 67,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01053",
+          "headword": "firm",
+          "raw": "firm",
+          "page": 34,
+          "pdfPage": 36,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/firm",
+      "hint": "教物理上稳固、结实、不容易松动的状态，使用固定及承重线索；不是公司名词，不混坚定信仰等抽象义。",
+      "currentSenseIds": [
+        "firm"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 20,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge FIXED/HARD：牢固不易移动、松脱或倒塌，结实而非柔软。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "flat_sense_apartment",
+      "word": "flat",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "公寓（英式）",
+      "phonetic": {
+        "uk": "/flæt/",
+        "us": "/flæt/"
+      },
+      "forms": [
+        "flats"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01976",
+          "headword": "flat",
+          "raw": "flat1",
+          "page": 63,
+          "pdfPage": 68,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:01977",
+          "headword": "flat",
+          "raw": "flat2",
+          "page": 63,
+          "pdfPage": 68,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01063",
+          "headword": "flat",
+          "raw": "flat",
+          "page": 34,
+          "pdfPage": 36,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/flat",
+      "hint": "英式可数名词，较大建筑内的一套住房；真实租房/居住/楼层线索，不是平坦形容词。",
+      "currentSenseIds": [
+        "flat"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 21,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge HOME：较大建筑内通常同层的一套居住房间，标记UK。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "fly_sense_air",
+      "word": "fly",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "飞；飞行",
+      "phonetic": {
+        "uk": "/flaɪ/",
+        "us": "/flaɪ/"
+      },
+      "forms": [
+        "flies",
+        "flew",
+        "flown",
+        "flying"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:02001",
+          "headword": "fly",
+          "raw": "fly1",
+          "page": 63,
+          "pdfPage": 68,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:02002",
+          "headword": "fly",
+          "raw": "fly2",
+          "page": 63,
+          "pdfPage": 68,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01075",
+          "headword": "fly",
+          "raw": "fly",
+          "page": 34,
+          "pdfPage": 36,
+          "grade": "entry",
+          "role": "main"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/fly",
+      "hint": "教鸟、飞机等在空中飞行，语境以当前原形填空为准；不规则词形flew/flown必须保留，不能写成flied，不是苍蝇。",
+      "currentSenseIds": [
+        "fly"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 22,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge MOVE THROUGH AIR/TRAVEL：在空中移动或乘飞机旅行，过去式flew、过去分词flown。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "hack_sense_computer",
+      "word": "hack",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "非法侵入（计算机系统）",
+      "phonetic": {
+        "uk": "/hæk/",
+        "us": "/hæk/"
+      },
+      "forms": [
+        "hacks",
+        "hacked",
+        "hacking"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:02256",
+          "headword": "hack",
+          "raw": "hack1",
+          "page": 69,
+          "pdfPage": 74,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:02257",
+          "headword": "hack",
+          "raw": "hack2",
+          "page": 69,
+          "pdfPage": 74,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/hack",
+      "hint": "教未经许可进入电脑系统获取或更改信息；保留hack into + 系统搭配或真实及物用法，不教劈砍。",
+      "currentSenseIds": [
+        "hack"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 23,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge COMPUTING：未经许可进入他人的计算机系统获取或改变信息。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "hail_sense_taxi",
+      "word": "hail",
+      "kind": "word",
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "招手叫停（车辆）",
+      "phonetic": {
+        "uk": "/heɪl/",
+        "us": "/heɪl/"
+      },
+      "forms": [
+        "hails",
+        "hailed",
+        "hailing"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:02258",
+          "headword": "hail",
+          "raw": "hail1",
+          "page": 69,
+          "pdfPage": 74,
+          "grade": "cet4",
+          "homograph": 1,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        },
+        {
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:02259",
+          "headword": "hail",
+          "raw": "hail2",
+          "page": 69,
+          "pdfPage": 74,
+          "grade": "cet4",
+          "homograph": 2,
+          "role": "main",
+          "ordinalBinding": "unassigned"
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/hail",
+      "hint": "教在路边示意让出租车等停下来，使用招手及车辆停靠双线索；不是冰雹、称赞或hail from。",
+      "currentSenseIds": [
+        "hail"
+      ],
+      "originalOrdinal": "unassigned",
+      "sourceOrdinalResolved": false,
+      "sourceGroupIndex": 24,
+      "dictionaryEvidence": {
+        "publisher": "Cambridge University Press & Assessment",
+        "access": "official-search-result-content",
+        "pageBytesArchived": false,
+        "senseSummary": "Cambridge CALL：招呼以引起注意，包含招呼出租车的用法。",
+        "phoneticNote": "英国/美国目标词性读音；音节分隔点省略，保留重音与音素。"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "groupAudit": [
+    {
+      "groupIndex": 0,
+      "word": "appropriate",
+      "sourceRowIds": [
+        "cet-english-2016:00248",
+        "cet-english-2016:00249"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "appropriate",
+          "pos": "adj.",
+          "meaning": "适当的；合适的",
+          "entryHash": "c430f03c7b968198ed2638fcb16e3584f7982da57a907ca91fe4c5f493d82804",
+          "sourceFile": "content/words/cet4-core08.json",
+          "sourceFileSha256": "6ada0f01f354e078a1e3354889a623a4fe52e5b04dc498b5d5c18d7966dcf8b2"
+        }
+      ],
+      "newTargetIds": [
+        "appropriate_sense_misappropriate"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 1,
+      "word": "bank",
+      "sourceRowIds": [
+        "cet-english-2016:00408",
+        "cet-english-2016:00409"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "bank",
+          "pos": "n.",
+          "meaning": "银行",
+          "entryHash": "eacff5aaa5efcebc039ae20ffbe031ace184972a084b7823e473da681c7fda83",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "bank_sense_riverbank"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 2,
+      "word": "bore",
+      "sourceRowIds": [
+        "cet-english-2016:00579",
+        "cet-english-2016:00580"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "bore",
+          "pos": "n.",
+          "meaning": "令人讨厌的人",
+          "entryHash": "824d01c31ae5ef6bce0e124faa28424b24982333dc8b57fdea84e45d57eb93ea",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "bore_sense_drill"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 3,
+      "word": "bound",
+      "sourceRowIds": [
+        "cet-english-2016:00590",
+        "cet-english-2016:00591",
+        "cet-english-2016:00592"
+      ],
+      "printedRowCount": 3,
+      "currentSenses": [
+        {
+          "senseId": "bound",
+          "pos": "n.",
+          "meaning": "跃",
+          "entryHash": "423e203ed4ce42cefc829b7a4686e88fe8b08a50d28cecdc1fb95055755c7d2b",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "bound_sense_certain",
+        "bound_sense_heading_for"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 3,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 4,
+      "word": "bow",
+      "sourceRowIds": [
+        "cet-english-2016:00596",
+        "cet-english-2016:00597"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "bow",
+          "pos": "n.",
+          "meaning": "弓",
+          "entryHash": "3766dbdd006fdadac6750f30fbf6c4755fa280be71c6f9b7c24f009a5053eb43",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "bow_sense_bend"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 5,
+      "word": "box",
+      "sourceRowIds": [
+        "cet-english-2016:00600",
+        "cet-english-2016:00601"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "box",
+          "pos": "n.",
+          "meaning": "盒子",
+          "entryHash": "b320f00ffeba897b2ab6933f4af549768ecb9b350e56ac0c8d00fecacd90ce97",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "box_sense_fight"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 6,
+      "word": "can",
+      "sourceRowIds": [
+        "cet-english-2016:00726",
+        "cet-english-2016:00727"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "can",
+          "pos": "aux.",
+          "meaning": "能（表示能力）",
+          "entryHash": "2637339c88a1a4e745929763527ad42dab88952ad31e88279646f0a40a59ae3c",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "can_sense_container"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 7,
+      "word": "check",
+      "sourceRowIds": [
+        "cet-english-2016:00840",
+        "cet-english-2016:00841"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "cheque",
+          "pos": "n.",
+          "meaning": "支票",
+          "entryHash": "84ae77b554b98de07b175def6c0ec63f9ec2c426ae0da8c2253a6c7d99dfe55a",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        },
+        {
+          "senseId": "check",
+          "pos": "n.",
+          "meaning": "检查",
+          "entryHash": "452d748d974ed46cb902e08d083f35d177bf8bb30ec8b2be6aae839f9002bb58",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [],
+      "decision": "existing-contrasts-present",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "check的检查义与cheque的支票义已教，保留现有两义，不生成重复目标。"
+    },
+    {
+      "groupIndex": 8,
+      "word": "compound",
+      "sourceRowIds": [
+        "cet-english-2016:01026",
+        "cet-english-2016:01027"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "compound",
+          "pos": "n.",
+          "meaning": "混合物",
+          "entryHash": "c35b4fb4ccaeca29ffc4c9bee997d1284ac63dc7392540d792ec3c7326cc087e",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "compound_sense_aggravate"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 9,
+      "word": "content",
+      "sourceRowIds": [
+        "cet-english-2016:01110",
+        "cet-english-2016:01111"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "content",
+          "pos": "n.",
+          "meaning": "内容",
+          "entryHash": "da07850fa9436b4ddd0d074c7e76470f15ababa4c440fed539e25a33590b15ed",
+          "sourceFile": "content/words/cet4-core03.json",
+          "sourceFileSha256": "7f413ed4d61d6899110e8f851378ee75238b667212b71fa946baacae94ac5ac5"
+        }
+      ],
+      "newTargetIds": [
+        "content_sense_satisfied"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 10,
+      "word": "contract",
+      "sourceRowIds": [
+        "cet-english-2016:01117",
+        "cet-english-2016:01118"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "contract",
+          "pos": "n.",
+          "meaning": "合同；契约",
+          "entryHash": "00b89c5ad4bf9e3ba2d26e8eb7a392bacc880d9273616cbdc2deb2682b14a4b2",
+          "sourceFile": "content/words/cet4-core04.json",
+          "sourceFileSha256": "adbf54befa723c14ae13c3543cef5092f12ac56e28b4972de636627888cb5f1b"
+        }
+      ],
+      "newTargetIds": [
+        "contract_sense_shrink"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 11,
+      "word": "converse",
+      "sourceRowIds": [
+        "cet-english-2016:01130",
+        "cet-english-2016:01131"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "converse",
+          "pos": "n.",
+          "meaning": "相反的事物",
+          "entryHash": "6abe99cef62531dfcc2155fc81d31c982da13edaa44c7a448db611e906a768e4",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "converse_sense_talk"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 12,
+      "word": "court",
+      "sourceRowIds": [
+        "cet-english-2016:01191",
+        "cet-english-2016:01192"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "court",
+          "pos": "n.",
+          "meaning": "法院",
+          "entryHash": "bcabe3047ff990e7ce096b27f7847f27557e7253464ad64685e0f67d383dfc61",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "court_sense_sports"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 13,
+      "word": "date",
+      "sourceRowIds": [
+        "cet-english-2016:01298",
+        "cet-english-2016:01299"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "date",
+          "pos": "n.",
+          "meaning": "日期",
+          "entryHash": "0f89470d97ff5e90a2824ff8451cfca10a1a5d4e26049f3f903ef18312386aa3",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "date_sense_fruit"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 14,
+      "word": "deal",
+      "sourceRowIds": [
+        "cet-english-2016:01310",
+        "cet-english-2016:01311"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "deal",
+          "pos": "n.",
+          "meaning": "交易",
+          "entryHash": "23a6d3c4fafadd0a9b75292e493f3b92c02e2a9c0c60507279106953e8afc2b1",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "deal_sense_handle"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 15,
+      "word": "defect",
+      "sourceRowIds": [
+        "cet-english-2016:01341",
+        "cet-english-2016:01342"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "defect",
+          "pos": "n.",
+          "meaning": "缺点",
+          "entryHash": "c8388621bae79fab860a9da5bec086fceb4503e0f997fd5adc79e16132873833",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "defect_sense_leave_side"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 16,
+      "word": "desert",
+      "sourceRowIds": [
+        "cet-english-2016:01394",
+        "cet-english-2016:01395"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "desert",
+          "pos": "n.",
+          "meaning": "沙漠",
+          "entryHash": "9683a2c0f054460457aa89386e1efc433df8defe76b820d2d18a6d4c6136d73c",
+          "sourceFile": "content/words/cet4-core17.json",
+          "sourceFileSha256": "902554f696bfe77d5107007498a3f680ee44c4689f39c2b328080f186f0e8d73"
+        }
+      ],
+      "newTargetIds": [
+        "desert_sense_abandon"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 17,
+      "word": "fair",
+      "sourceRowIds": [
+        "cet-english-2016:01878",
+        "cet-english-2016:01879"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "fair",
+          "pos": "n.",
+          "meaning": "展览会",
+          "entryHash": "0273b31800c258bb0e09fc5a0053452d56201407de66c180a659060cc8657342",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "fair_sense_just"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 18,
+      "word": "fall",
+      "sourceRowIds": [
+        "cet-english-2016:01883",
+        "cet-english-2016:01884"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "fall",
+          "pos": "n.",
+          "meaning": "落下",
+          "entryHash": "7811d15ff0d258e72f9fcc0ec71c1f04ee9ab2f4de458020f4fb0f59d4e776b7",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "fall_sense_autumn"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 19,
+      "word": "fine",
+      "sourceRowIds": [
+        "cet-english-2016:01951",
+        "cet-english-2016:01952"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "fine",
+          "pos": "n.",
+          "meaning": "罚款",
+          "entryHash": "921593d18232493cd69a0dc174217a35cf4709fb102d30f2c007e0149f9c92bd",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "fine_sense_excellent"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 20,
+      "word": "firm",
+      "sourceRowIds": [
+        "cet-english-2016:01961",
+        "cet-english-2016:01962"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "firm",
+          "pos": "n.",
+          "meaning": "公司",
+          "entryHash": "af11398e02f8c9984dbb30ce52fe8a51560bf20caf169cb49696828dd93755de",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "firm_sense_solid"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 21,
+      "word": "flat",
+      "sourceRowIds": [
+        "cet-english-2016:01976",
+        "cet-english-2016:01977"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "flat",
+          "pos": "adj.",
+          "meaning": "平坦的",
+          "entryHash": "b3ce082265a86faa38046cf25bbf5718cd3665955e48610a2c9f811c009a8236",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "flat_sense_apartment"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 22,
+      "word": "fly",
+      "sourceRowIds": [
+        "cet-english-2016:02001",
+        "cet-english-2016:02002"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "fly",
+          "pos": "n.",
+          "meaning": "苍蝇",
+          "entryHash": "88af4995f196bc3ce8745e333d9611734a905bdecdc58eef3a31cfaace738440",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "fly_sense_air"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 23,
+      "word": "hack",
+      "sourceRowIds": [
+        "cet-english-2016:02256",
+        "cet-english-2016:02257"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "hack",
+          "pos": "n.",
+          "meaning": "劈",
+          "entryHash": "5b983aa62104c86a76f3ab33e89b94a01513a8ec0f5d11aaec33a2d5c64da2c3",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "hack_sense_computer"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    },
+    {
+      "groupIndex": 24,
+      "word": "hail",
+      "sourceRowIds": [
+        "cet-english-2016:02258",
+        "cet-english-2016:02259"
+      ],
+      "printedRowCount": 2,
+      "currentSenses": [
+        {
+          "senseId": "hail",
+          "pos": "n.",
+          "meaning": "冰雹",
+          "entryHash": "5fd377d5260c133a1768a95f291b42b7a4ab5553b72598251884c888ca3b8b4d",
+          "sourceFile": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sourceFileSha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "newTargetIds": [
+        "hail_sense_taxi"
+      ],
+      "decision": "additional-modern-senses-defined",
+      "modernContrastCount": 2,
+      "originalOrdinal": "unassigned",
+      "note": "已检查新增词性/义项与当前教学不同；本计数核对现代教学对比数量，不把原表编号当成已提供的词典释义。"
+    }
+  ],
+  "selfCheck": {
+    "passed": true,
+    "checks": [
+      "25组逐组核对当前已教义与新增义",
+      "check/cheque既有两义不重复生成",
+      "bound三分列组新增两个不同现代形容词义",
+      "目标词性对应英美读音及合法词形",
+      "主拼写按冻结CET与HVET词表决定书归属",
+      "原表行ID完整保留且不编造编号到词义映射",
+      "新ID与当前词条和义项ID无冲突",
+      "所有当前源词条文件字节SHA与已核报告一致"
+    ],
+    "notClaimed": [
+      "印刷编号与新词义的唯一对应关系",
+      "新目标已经具备例句或已通过出版审核"
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+[
+  {
+    "id": "bank_sense_riverbank",
+    "word": "bank",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/bæŋk/",
+      "us": "/bæŋk/"
+    },
+    "forms": [
+      "banks"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "bank_sense_riverbank",
+        "pos": "n.",
+        "meaning": "河岸",
+        "contexts": [
+          {
+            "cloze": "We swam ashore and climbed the river's muddy ____ above the current.",
+            "translation": "我们游到岸边，爬上了水流上方泥泞的河岸。",
+            "level": 1
+          },
+          {
+            "cloze": "The river overflowed its ____ and flooded the fields on either side.",
+            "translation": "河水漫过河岸，淹没了两侧的田地。",
+            "level": 2
+          },
+          {
+            "cloze": "From our canoe, we stepped ashore onto the river's grassy ____.",
+            "translation": "我们从独木舟上迈步上岸，踏上了长满青草的河岸。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "scratch",
+          "document",
+          "link"
+        ],
+        "collocations": [
+          "river bank",
+          "a grassy bank",
+          "the opposite bank"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bound_sense_heading_for",
+    "word": "bound",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/baʊnd/",
+      "us": "/baʊnd/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "bound_sense_heading_for",
+        "pos": "adj.",
+        "meaning": "前往……的",
+        "contexts": [
+          {
+            "cloze": "This train is ____ for London and will terminate there, not in Manchester.",
+            "translation": "这列火车开往伦敦，终点站在那里，而不是曼彻斯特。",
+            "level": 1
+          },
+          {
+            "cloze": "Our ship is ____ for Tokyo, where we will dock tomorrow morning.",
+            "translation": "我们的船正驶往东京，明天早晨将在那里靠岸。",
+            "level": 2
+          },
+          {
+            "cloze": "Passengers ____ for Beijing should board this flight; its only destination is Beijing.",
+            "translation": "前往北京的乘客应登上这个航班；它唯一的目的地是北京。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "conservative",
+          "edible",
+          "majestic"
+        ],
+        "collocations": [
+          "bound for London",
+          "homeward bound",
+          "bound for the coast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "can_sense_container",
+    "word": "can",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/kæn/",
+      "us": "/kæn/"
+    },
+    "forms": [
+      "cans"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "can_sense_container",
+        "pos": "n.",
+        "meaning": "金属罐",
+        "contexts": [
+          {
+            "cloze": "Pull the metal tab on this aluminum ____ to drink the soda inside.",
+            "translation": "拉开这个铝罐上的金属拉环，就可以喝里面的汽水。",
+            "level": 1
+          },
+          {
+            "cloze": "This sealed steel ____ holds baked beans; use an opener to cut through its lid.",
+            "translation": "这个密封的钢罐装着焗豆；用开罐器切开罐盖。",
+            "level": 2
+          },
+          {
+            "cloze": "Crush the empty aluminum ____ after drinking its juice, then recycle the flattened container.",
+            "translation": "喝完果汁后把空铝罐压扁，再回收这个压扁的容器。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "certificate",
+          "carton",
+          "paint"
+        ],
+        "collocations": [
+          "a can of beans",
+          "an aluminum can",
+          "open a can"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "date_sense_fruit",
+    "word": "date",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/deɪt/",
+      "us": "/deɪt/"
+    },
+    "forms": [
+      "dates"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "date_sense_fruit",
+        "pos": "n.",
+        "meaning": "椰枣",
+        "contexts": [
+          {
+            "cloze": "A ____ is a sweet palm fruit with wrinkled brown skin and one hard stone.",
+            "translation": "椰枣是一种甜的棕榈科水果，表皮褐色有褶皱，内有一颗硬核。",
+            "level": 1
+          },
+          {
+            "cloze": "A ripe ____ grows on a palm tree and has sweet, chewy flesh.",
+            "translation": "成熟的椰枣长在棕榈树上，果肉香甜而有嚼劲。",
+            "level": 2
+          },
+          {
+            "cloze": "Split the ____ lengthwise and remove its stone before chopping the sticky flesh.",
+            "translation": "把这颗椰枣纵向剖开并去核，然后切碎黏软的果肉。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "breakfast",
+          "predecessor",
+          "speaker"
+        ],
+        "collocations": [
+          "a ripe date",
+          "a dried date",
+          "date palm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fall_sense_autumn",
+    "word": "fall",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/fɔːl/",
+      "us": "/fɑːl/"
+    },
+    "forms": [
+      "falls"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "fall_sense_autumn",
+        "pos": "n.",
+        "meaning": "秋天（美式）",
+        "contexts": [
+          {
+            "cloze": "In American English, ____ names the season between summer and winter, when many leaves change color.",
+            "translation": "在美式英语中，秋天指夏冬之间的季节，许多树叶在这时变色。",
+            "level": 1
+          },
+          {
+            "cloze": "The four seasons, in order, are spring, summer, ____, and winter.",
+            "translation": "四季依次为春、夏、秋、冬。",
+            "level": 2
+          },
+          {
+            "cloze": "During ____, the season following summer, our maple leaves turn red before winter arrives.",
+            "translation": "在夏季之后的秋天，我们这里的枫叶会在冬季来临前变红。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "cold",
+          "surplus",
+          "sale"
+        ],
+        "collocations": [
+          "in the fall",
+          "early fall",
+          "the fall harvest"
+        ]
+      }
+    ]
+  }
+]

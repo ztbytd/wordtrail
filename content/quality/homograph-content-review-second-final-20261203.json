@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "kind": "content-review",
+  "frozen": true,
+  "passed": true,
+  "unresolved": 0,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "reviewedAt": "2026-12-03T15:48:49.895Z",
+  "counts": {
+    "entries": 1,
+    "changedEntries": 1,
+    "contexts": 3,
+    "exactSubstitutions": 12
+  },
+  "sourceEvidence": [
+    {
+      "file": "content/drafts/homograph-completion-20261203.json",
+      "sha256": "b948adc2219be61924e9848a5f947f3f0f2efa2ba7fb3b32f08528bf5698c000"
+    },
+    {
+      "file": ".local/vocabulary-openai/homograph-completion-20261203/published-bank.json",
+      "sha256": "f72e9c2ade1544f8be012980d78875912b7392df74e2c4cf060bc0da1d83f75e"
+    },
+    {
+      "file": ".local/vocabulary-openai/homograph-completion-20261203/review-changed/0002/state.json",
+      "sha256": "371ac067289699376db632bae1f0124132f81808a0d4d6458756ca152a652845"
+    },
+    {
+      "file": "content/quality/homograph-content-review-part2-20261203.json",
+      "sha256": "d529a1631f1a9a40af137a310c1354085cb270b9d8594c10657ff80492c93a1d"
+    }
+  ],
+  "supersedes": {
+    "file": "content/quality/homograph-content-review-part2-20261203.json",
+    "entryId": "second_sense_ordinal",
+    "previousContentHash": "9084b7abcb5ab9d97ab173bdcf541dc43c24954e5219e0e1b3fa4399e3c6b6d3",
+    "scope": "Only the final content hash and C1 uniqueness judgement for this entry; the earlier frozen report remains unchanged."
+  },
+  "entries": [
+    {
+      "entryId": "second_sense_ordinal",
+      "originalContentHash": "9084b7abcb5ab9d97ab173bdcf541dc43c24954e5219e0e1b3fa4399e3c6b6d3",
+      "contentHash": "ef87f350938c59440ee49bb0e3191c5e0bc7f288b494e4fb061406511910a833",
+      "decision": "approved",
+      "notes": [
+        "Replace the reading-sequence instruction with explicit sequential chapter numbering after independent blind feedback identified a plausible reading-order interpretation.",
+        "Only C1 English and its Chinese translation change; C2, C3, all candidates, IPA, forms, IDs and identity fields remain unchanged."
+      ],
+      "candidateSources": [
+        {
+          "id": "eighth",
+          "word": "eighth",
+          "pos": "num.",
+          "meaning": "第八"
+        },
+        {
+          "id": "ninth",
+          "word": "ninth",
+          "pos": "num.",
+          "meaning": "第九"
+        },
+        {
+          "id": "ten",
+          "word": "ten",
+          "pos": "num.",
+          "meaning": "十"
+        }
+      ],
+      "contexts": [
+        {
+          "index": 0,
+          "cloze": "The textbook numbers its chapters in order; chapter 2 is the ____ chapter.",
+          "translation": "这本教科书按顺序给各章编号；第2章就是第二章。",
+          "observation": "Chapters numbered in order make numeric chapter 2 the second chapter; eighth and ninth contradict the given numbering, and ten is not an ordinal here. This is a chapter-number fact, not an instruction to choose a reading sequence.",
+          "substitutions": [
+            {
+              "id": "second_sense_ordinal",
+              "word": "second",
+              "sentence": "The textbook numbers its chapters in order; chapter 2 is the second chapter.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "eighth",
+              "word": "eighth",
+              "sentence": "The textbook numbers its chapters in order; chapter 2 is the eighth chapter.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ninth",
+              "word": "ninth",
+              "sentence": "The textbook numbers its chapters in order; chapter 2 is the ninth chapter.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ten",
+              "word": "ten",
+              "sentence": "The textbook numbers its chapters in order; chapter 2 is the ten chapter.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "second_sense_ordinal"
+          ]
+        },
+        {
+          "index": 1,
+          "cloze": "Only one runner finished ahead of Mei, so she finished in ____ place.",
+          "translation": "只有一名选手比小梅先到达终点，所以她获得了第二名。",
+          "observation": "Exactly one runner finishing ahead entails second place. Eighth and ninth contradict that fact; ten is not the ordinal for this slot.",
+          "substitutions": [
+            {
+              "id": "second_sense_ordinal",
+              "word": "second",
+              "sentence": "Only one runner finished ahead of Mei, so she finished in second place.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "eighth",
+              "word": "eighth",
+              "sentence": "Only one runner finished ahead of Mei, so she finished in eighth place.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ninth",
+              "word": "ninth",
+              "sentence": "Only one runner finished ahead of Mei, so she finished in ninth place.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ten",
+              "word": "ten",
+              "sentence": "Only one runner finished ahead of Mei, so she finished in ten place.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "second_sense_ordinal"
+          ]
+        },
+        {
+          "index": 2,
+          "cloze": "In this numbered list, the ____ item follows item one and precedes item three.",
+          "translation": "在这份编号列表中，第二项位于第一项之后、第三项之前。",
+          "observation": "In the specified numbered list, the position after item one and before item three is second, not eighth or ninth; ten is not this ordinal.",
+          "substitutions": [
+            {
+              "id": "second_sense_ordinal",
+              "word": "second",
+              "sentence": "In this numbered list, the second item follows item one and precedes item three.",
+              "ordinaryFit": true
+            },
+            {
+              "id": "eighth",
+              "word": "eighth",
+              "sentence": "In this numbered list, the eighth item follows item one and precedes item three.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ninth",
+              "word": "ninth",
+              "sentence": "In this numbered list, the ninth item follows item one and precedes item three.",
+              "ordinaryFit": false
+            },
+            {
+              "id": "ten",
+              "word": "ten",
+              "sentence": "In this numbered list, the ten item follows item one and precedes item three.",
+              "ordinaryFit": false
+            }
+          ],
+          "chosen": [
+            "second_sense_ordinal"
+          ]
+        }
+      ]
+    }
+  ],
+  "proposal": {
+    "file": "content/proposals/homograph-second-final-20261203.json",
+    "sha256": "44d6b61458de95ec2546e6d9aae6cad5d534f27c8ceddd1e1cb13d3a8c03fda4"
+  },
+  "method": "Direct editorial exact-substitution examination of all four displayed words in all three final contexts; no model call and no human publication approval."
+}

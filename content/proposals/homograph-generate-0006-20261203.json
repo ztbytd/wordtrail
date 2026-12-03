@@ -1,0 +1,251 @@
+[
+  {
+    "id": "host_sense_multitude",
+    "word": "host",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/həʊst/",
+      "us": "/hoʊst/"
+    },
+    "forms": [
+      "hosts"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "host_sense_multitude",
+        "pos": "n.",
+        "meaning": "一大群",
+        "contexts": [
+          {
+            "cloze": "A ____ of volunteers filled the square, numbering well over five hundred.",
+            "translation": "一大群志愿者挤满了广场，人数远远超过五百。",
+            "level": 1
+          },
+          {
+            "cloze": "The update introduced a whole ____ of errors, with hundreds appearing in the first test.",
+            "translation": "这次更新引入了大量错误，第一次测试就出现了数百个。",
+            "level": 2
+          },
+          {
+            "cloze": "A ____ of golden daffodils covered the hillside, thousands blooming together.",
+            "translation": "一大片金色水仙花覆盖着山坡，成千上万朵一起绽放。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rarity",
+          "repression",
+          "initiative"
+        ],
+        "collocations": [
+          "a host of people",
+          "a whole host of problems",
+          "a host of possibilities"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "implement_sense_tool",
+    "word": "implement",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈɪm.plɪ.mənt/",
+      "us": "/ˈɪm.plə.mənt/"
+    },
+    "forms": [
+      "implements"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "implement_sense_tool",
+        "pos": "n.",
+        "meaning": "工具",
+        "contexts": [
+          {
+            "cloze": "This gardening ____ has a wooden handle and a steel blade for cutting weeds.",
+            "translation": "这件园艺工具有木柄和用于割除杂草的钢制刀片。",
+            "level": 1
+          },
+          {
+            "cloze": "Choose a small digging ____ with a pointed metal head to loosen soil by hand.",
+            "translation": "选一件带尖金属头的小型挖掘工具，用手操作来松土。",
+            "level": 2
+          },
+          {
+            "cloze": "The farmer sharpened the curved blade of his harvesting ____ before cutting wheat by hand.",
+            "translation": "农民在手工割麦前，磨利了收割工具的弯曲刀片。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "television",
+          "pinch",
+          "initiative"
+        ],
+        "collocations": [
+          "a gardening implement",
+          "an agricultural implement",
+          "a sharp implement"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "invalid_sense_not_valid",
+    "word": "invalid",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɪnˈvæl.ɪd/",
+      "us": "/ɪnˈvæl.ɪd/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "invalid_sense_not_valid",
+        "pos": "adj.",
+        "meaning": "无效的",
+        "contexts": [
+          {
+            "cloze": "Under the rules, this unsigned contract is legally ____ and cannot bind either party.",
+            "translation": "根据规定，这份未签字的合同在法律上无效，不能约束任何一方。",
+            "level": 1
+          },
+          {
+            "cloze": "The ticket is ____ for admission because its printed expiry date was yesterday.",
+            "translation": "这张票不能用于入场，因为票面上印的有效期截止日期是昨天。",
+            "level": 2
+          },
+          {
+            "cloze": "Once officially revoked, this permit becomes legally ____ and no longer authorizes construction.",
+            "translation": "一经正式撤销，这张许可证便在法律上失效，不再授权施工。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "powerful",
+          "spectacular",
+          "noisy"
+        ],
+        "collocations": [
+          "an invalid ticket",
+          "an invalid contract",
+          "an invalid permit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jam_sense_traffic",
+    "word": "jam",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/dʒæm/",
+      "us": "/dʒæm/"
+    },
+    "forms": [
+      "jams"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "jam_sense_traffic",
+        "pos": "n.",
+        "meaning": "交通堵塞",
+        "contexts": [
+          {
+            "cloze": "A traffic ____ stretched for miles, with every vehicle stationary across all three lanes.",
+            "translation": "交通堵塞绵延数英里，三条车道上的每辆车都停着不动。",
+            "level": 1
+          },
+          {
+            "cloze": "Our bus was trapped in a motorway ____, surrounded by cars unable to move.",
+            "translation": "我们的公交车困在高速公路的交通堵塞中，周围都是动弹不得的汽车。",
+            "level": 2
+          },
+          {
+            "cloze": "The crash caused a massive ____ at the junction, leaving vehicles stuck bumper to bumper.",
+            "translation": "撞车事故导致路口严重堵车，车辆首尾相接，无法前进。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "orientation",
+          "tempo",
+          "rarity"
+        ],
+        "collocations": [
+          "a traffic jam",
+          "stuck in a jam",
+          "a massive jam"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jar_sense_jolt",
+    "word": "jar",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/dʒɑː(r)/",
+      "us": "/dʒɑːr/"
+    },
+    "forms": [
+      "jars",
+      "jarred",
+      "jarring"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "jar_sense_jolt",
+        "pos": "v.",
+        "meaning": "使震动",
+        "contexts": [
+          {
+            "cloze": "Even without heat or friction, abrupt braking can ____ your neck with a sudden forward snap.",
+            "translation": "即使没有热量或摩擦，突然刹车也会使你的颈部猛地向前一甩，受到震动。",
+            "level": 1
+          },
+          {
+            "cloze": "Sharp road bumps can ____ your spine through the seat, without producing heat or friction.",
+            "translation": "路面剧烈的颠簸会通过座椅使你的脊柱受到震动，而不会产生热量或摩擦。",
+            "level": 2
+          },
+          {
+            "cloze": "A padded hammer can ____ the frame with one sudden blow, without heat or friction.",
+            "translation": "一把带软垫的锤子可以通过突然的一击使框架震动，而不产生热量或摩擦。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "burn",
+          "imprison",
+          "detect"
+        ],
+        "collocations": [
+          "jar your spine",
+          "jar your neck",
+          "jar the frame"
+        ]
+      }
+    ]
+  }
+]

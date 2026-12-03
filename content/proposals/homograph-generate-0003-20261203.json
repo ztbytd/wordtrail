@@ -1,0 +1,258 @@
+[
+  {
+    "id": "contract_sense_shrink",
+    "word": "contract",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/kənˈtrækt/",
+      "us": "/kənˈtrækt/"
+    },
+    "forms": [
+      "contracts",
+      "contracted",
+      "contracting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "contract_sense_shrink",
+        "pos": "v.",
+        "meaning": "收缩；缩小",
+        "contexts": [
+          {
+            "cloze": "When cooled, these metal rods ____ and become shorter without losing material.",
+            "translation": "这些金属棒冷却时会收缩，在不损失材料的情况下变短。",
+            "level": 1
+          },
+          {
+            "cloze": "Rubber bands ____ back to their original length when you stop stretching them.",
+            "translation": "当你停止拉伸橡皮筋时，它们会收缩回原来的长度。",
+            "level": 2
+          },
+          {
+            "cloze": "These muscle fibers ____ during movement, pulling their ends closer together.",
+            "translation": "这些肌纤维在运动时收缩，使两端相互靠近。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "assemble",
+          "remove",
+          "instal"
+        ],
+        "collocations": [
+          "contract when cooled",
+          "muscles contract",
+          "contract to their original size"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "converse_sense_talk",
+    "word": "converse",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/kənˈvɜːs/",
+      "us": "/kənˈvɝːs/"
+    },
+    "forms": [
+      "converses",
+      "conversed",
+      "conversing"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "converse_sense_talk",
+        "pos": "v.",
+        "meaning": "交谈",
+        "contexts": [
+          {
+            "cloze": "We ____ with our neighbors in Spanish, exchanging news about the village.",
+            "translation": "我们用西班牙语与邻居交谈，交流村里的消息。",
+            "level": 1
+          },
+          {
+            "cloze": "You can ____ with distant friends by video, speaking and listening in turn.",
+            "translation": "你可以通过视频与远方的朋友交谈，轮流说话和倾听。",
+            "level": 2
+          },
+          {
+            "cloze": "They ____ about the novel for an hour, each explaining a different interpretation.",
+            "translation": "他们围绕这部小说交谈一个小时，各自阐述不同的解读。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "comprehend",
+          "recognize",
+          "thank"
+        ],
+        "collocations": [
+          "converse with friends",
+          "converse about books",
+          "converse in English"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "court_sense_sports",
+    "word": "court",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/kɔːt/",
+      "us": "/kɔːrt/"
+    },
+    "forms": [
+      "courts"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "court_sense_sports",
+        "pos": "n.",
+        "meaning": "球场",
+        "contexts": [
+          {
+            "cloze": "The tennis ____ has a net across its middle and painted boundary lines.",
+            "translation": "这个网球场中间横着一张球网，地面上画有边界线。",
+            "level": 1
+          },
+          {
+            "cloze": "Players shoot at hoops at opposite ends of the rectangular basketball ____.",
+            "translation": "球员朝长方形篮球场两端的篮筐投篮。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ was marked with tennis sidelines, and its central net divided the playing area.",
+            "translation": "这个球场画有网球边线，中央的球网将比赛区域分隔开来。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "countryside",
+          "preliminary",
+          "speaker"
+        ],
+        "collocations": [
+          "tennis court",
+          "basketball court",
+          "court surface"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "date_sense_fruit",
+    "word": "date",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/deɪt/",
+      "us": "/deɪt/"
+    },
+    "forms": [
+      "dates"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "date_sense_fruit",
+        "pos": "n.",
+        "meaning": "椰枣",
+        "contexts": [
+          {
+            "cloze": "Each ____ contains a hard stone surrounded by sweet, sticky brown flesh.",
+            "translation": "每颗椰枣都有一个硬核，周围包着香甜黏软的褐色果肉。",
+            "level": 1
+          },
+          {
+            "cloze": "A ripe ____ grows on a palm tree and has sweet, chewy flesh.",
+            "translation": "成熟的椰枣长在棕榈树上，果肉香甜而有嚼劲。",
+            "level": 2
+          },
+          {
+            "cloze": "Split the ____ lengthwise and remove its stone before chopping the sticky flesh.",
+            "translation": "把这颗椰枣纵向剖开并去核，然后切碎黏软的果肉。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "breakfast",
+          "predecessor",
+          "speaker"
+        ],
+        "collocations": [
+          "a ripe date",
+          "a dried date",
+          "date palm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deal_sense_handle",
+    "word": "deal",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/diːl/",
+      "us": "/diːl/"
+    },
+    "forms": [
+      "deals",
+      "dealt",
+      "dealing"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "deal_sense_handle",
+        "pos": "v.",
+        "meaning": "处理；应对",
+        "contexts": [
+          {
+            "cloze": "We must ____ with the leaking pipe by sealing the crack before water spreads.",
+            "translation": "我们必须在水蔓延之前封住裂缝，处理水管漏水的问题。",
+            "level": 1
+          },
+          {
+            "cloze": "Please ____ with each customer complaint by investigating it and offering a practical solution.",
+            "translation": "请调查每一项顾客投诉并提出切实可行的解决办法，以此处理投诉。",
+            "level": 2
+          },
+          {
+            "cloze": "To ____ with the equipment shortage, we will share tools and stagger work shifts.",
+            "translation": "为了应对设备短缺，我们将共用工具并错开工作班次。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "account~2",
+          "remove",
+          "comprehend"
+        ],
+        "collocations": [
+          "deal with a problem",
+          "deal with complaints",
+          "deal with a shortage"
+        ]
+      }
+    ]
+  }
+]

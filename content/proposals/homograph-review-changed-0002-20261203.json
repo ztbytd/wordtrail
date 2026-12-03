@@ -1,0 +1,154 @@
+[
+  {
+    "id": "fly_sense_air",
+    "word": "fly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/flaɪ/",
+      "us": "/flaɪ/"
+    },
+    "forms": [
+      "flies",
+      "flew",
+      "flown",
+      "flying"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "fly_sense_air",
+        "pos": "v.",
+        "meaning": "飞；飞行",
+        "contexts": [
+          {
+            "cloze": "Swallows ____ from tree to tree on beating wings, never touching the ground.",
+            "translation": "燕子拍打着翅膀从一棵树飞到另一棵树，始终不落地。",
+            "level": 1
+          },
+          {
+            "cloze": "A glider must ____ forward through the air for its wings to generate lift.",
+            "translation": "滑翔机必须在空气中向前飞行，机翼才能产生升力。",
+            "level": 2
+          },
+          {
+            "cloze": "Bats can ____ through the air on leathery wings, unlike mice that run along the ground.",
+            "translation": "蝙蝠能靠皮质翅膀在空中飞行，不像老鼠那样沿着地面奔跑。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "linger",
+          "connect",
+          "merge"
+        ],
+        "collocations": [
+          "fly through the air",
+          "fly overhead",
+          "fly above the clouds"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "post_sense_mail",
+    "word": "post",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pəʊst/",
+      "us": "/poʊst/"
+    },
+    "forms": [
+      "posts",
+      "posted",
+      "posting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "post_sense_mail",
+        "pos": "v.",
+        "meaning": "邮寄",
+        "contexts": [
+          {
+            "cloze": "In Britain, people ____ letters first-class using stamps rather than sending them electronically.",
+            "translation": "在英国，人们贴上邮票，用一等邮件邮寄信件，而不是通过电子方式发送。",
+            "level": 1
+          },
+          {
+            "cloze": "Please ____ this postcard to my home address; the stamp covers delivery.",
+            "translation": "请把这张明信片邮寄到我家；这枚邮票已支付邮资。",
+            "level": 2
+          },
+          {
+            "cloze": "We will ____ your parcel by registered mail, so a postal worker will deliver it.",
+            "translation": "我们会以挂号邮件邮寄你的包裹，因此会由邮政工作人员投递。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "vaccinate",
+          "translate",
+          "expel"
+        ],
+        "collocations": [
+          "post a letter",
+          "post a parcel",
+          "post something first-class"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "second_sense_ordinal",
+    "word": "second",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsekənd/",
+      "us": "/ˈsekənd/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "second_sense_ordinal",
+        "pos": "num.",
+        "meaning": "第二",
+        "contexts": [
+          {
+            "cloze": "Read the ____ chapter, immediately after the first and before the third.",
+            "translation": "阅读第二章，它紧接第一章，位于第三章之前。",
+            "level": 1
+          },
+          {
+            "cloze": "Only one runner finished ahead of Mei, so she finished in ____ place.",
+            "translation": "只有一名选手比小梅先到达终点，所以她获得了第二名。",
+            "level": 2
+          },
+          {
+            "cloze": "In this numbered list, the ____ item follows item one and precedes item three.",
+            "translation": "在这份编号列表中，第二项位于第一项之后、第三项之前。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "eighth",
+          "ninth",
+          "ten"
+        ],
+        "collocations": [
+          "second place",
+          "the second chapter",
+          "the second floor"
+        ]
+      }
+    ]
+  }
+]

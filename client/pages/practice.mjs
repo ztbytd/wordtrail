@@ -2,13 +2,14 @@
 import {practiceProgress} from '../../shared/practice.mjs';
 import {questionChoices} from '../../shared/presentation.mjs';
 import {lessonsFor,grade} from '../../shared/core.mjs';
+import {pronunciationText} from '../../shared/pronunciation.mjs';
 export function createPracticePages(ctx){
 const {C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,openWord,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton}=ctx;
 function intro(){
  const ids=[...new Set(s.run.queue.map(q=>q.wordId))],lesson=lessons.value.find(l=>l.id===s.run.lessonId);
  return [dashboardHeader('本课词汇',exitRun,h('span',{class:'dashboard-meta'},ids.length+' 词')),
   h('div',{class:'intro-heading'},[h('h2',lesson?.title||'认识新词'),h('p',lesson?.unitName||book.value.name)]),
-  h('div',{class:'preview-word-list'},ids.map(id=>{const word=C.words[id];return h('div',{class:'preview-word'},[h('div',[h('strong',word.word),h('p',word.meaning)]),button(icon('audio',20),()=>say(word.word),{'aria-label':'朗读'+word.word,class:'word-audio-button app-button'})]);})),
+  h('div',{class:'preview-word-list'},ids.map(id=>{const word=C.words[id];return h('div',{class:'preview-word'},[h('div',[h('strong',word.word),h('p',word.meaning)]),button(icon('audio',20),()=>say(pronunciationText(word)),{'aria-label':'朗读'+word.word,class:'word-audio-button app-button'})]);})),
   s.audioError?h('p',{class:'inline-warning'},s.audioError):null,
   h('div',{class:'dashboard-bottom-action'},[primary('开始练习',()=>{s.run.preview=false;persistLocal();resetQuestion();go('exercise',{replace:true});})])
  ];
@@ -18,17 +19,19 @@ function exercise(){
  const record=s.events.find(e=>e.id===s.run.id+':a'+s.run.index);
  const correct=record?.correct&&!record?.skipped,skipped=record?.skipped;
  const progress=practiceProgress(s.run,s.events);
- const instruction={meaning:'选择正确释义',context:'选择合适的单词',spelling:'拼写单词',listening:'选择你听到的单词'}[q.skill];
+ const spoken=pronunciationText(q),sentenceAudio=spoken!==q.word;
+ const instruction=q.skill==='listening'&&sentenceAudio?'听句子，选出对应的单词':{meaning:'选择正确释义',context:'选择合适的单词',spelling:'拼写单词',listening:'选择你听到的单词'}[q.skill];
  let prompt;
  if(q.skill==='meaning')prompt=h('div',{class:'word-prompt'},[
   h('h1',{class:'practice-word'},q.word),h('div',{class:'word-pronunciation'},[
-   button([icon('audio',17),'朗读'],()=>say(q.word),{class:'pronunciation-chip app-button','aria-label':'朗读'+q.word}),
-   button([icon('audio',17),'慢速'],()=>say(q.word,.65),{class:'pronunciation-chip app-button','aria-label':'慢速朗读'+q.word})
+   button([icon('audio',17),'朗读'],()=>say(spoken),{class:'pronunciation-chip app-button','aria-label':'朗读'+q.word}),
+   button([icon('audio',17),'慢速'],()=>say(spoken,.65),{class:'pronunciation-chip app-button','aria-label':'慢速朗读'+q.word})
   ]),s.audioError?h('p',{class:'practice-audio-error'},s.audioError):null
  ]);
  else if(q.skill==='listening')prompt=h('div',{class:'practice-audio'},[
-  button(icon('audio',38),()=>say(q.word,.85,true),{class:'practice-speaker app-button','aria-label':s.playing?'正在播放':'播放单词'}),
-  button([icon('audio',17),'慢速播放'],()=>say(q.word,.65,true),{class:'pronunciation-chip app-button','aria-label':'慢速播放'}),
+  sentenceAudio?h('p',{class:'spelling-meaning'},q.meaning):null,
+  button(icon('audio',38),()=>say(spoken,.85,true),{class:'practice-speaker app-button','aria-label':s.playing?'正在播放':sentenceAudio?'播放句子':'播放单词'}),
+  button([icon('audio',17),'慢速播放'],()=>say(spoken,.65,true),{class:'pronunciation-chip app-button','aria-label':'慢速播放'}),
   s.audioError?h('p',{class:'practice-audio-error'},s.audioError):null
  ]);
  else{const parts=q.cloze.split('____');prompt=h('div',{class:'practice-sentence'},[h('p',{class:'w2-sentence'},[parts[0],h('em','____'),parts[1]]),q.skill==='spelling'?h('p',{class:'spelling-meaning'},q.meaning):null]);}
@@ -74,7 +77,7 @@ function summary(){
   stats.skipped?h('p',{class:'result-listening-note'},stats.skipped+' 道听力留待下次练习'):null
  ]),!placement&&wordIds.length?h('section',{class:'result-words','aria-label':'本次单词'},[
   sectionTitle(run.kind==='lesson'?'本课单词':'本次单词',h('span',{class:'dashboard-meta'},missed.size?missed.size+' 个答错过':wordIds.length+' 词')),
-  h('div',{class:'preview-word-list'},wordIds.map(id=>{const word=C.words[id];return h('div',{class:'preview-word'},[button(h('span',{class:'preview-word-copy'},[h('strong',[word.word,missed.has(id)?h('span',{class:'weak-word-label'},'答错过'):null]),h('span',{class:'preview-word-meaning'},word.meaning)]),()=>openWord(id),{class:'review-word-detail app-button','aria-label':'查看'+word.word}),button(icon('audio',20),()=>say(word.word),{'aria-label':'朗读'+word.word,class:'word-audio-button app-button'})]);}))
+  h('div',{class:'preview-word-list'},wordIds.map(id=>{const word=C.words[id];return h('div',{class:'preview-word'},[button(h('span',{class:'preview-word-copy'},[h('strong',[word.word,missed.has(id)?h('span',{class:'weak-word-label'},'答错过'):null]),h('span',{class:'preview-word-meaning'},word.meaning)]),()=>openWord(id),{class:'review-word-detail app-button','aria-label':'查看'+word.word}),button(icon('audio',20),()=>say(pronunciationText(word)),{'aria-label':'朗读'+word.word,class:'word-audio-button app-button'})]);}))
  ]):null,h('div',{class:'dashboard-bottom-action'},[primary(placement?'开始学习':challenge?'返回课程':'完成',()=>go(challenge?'courses':'home'))])];
 }
 return {intro,exercise,summary};
