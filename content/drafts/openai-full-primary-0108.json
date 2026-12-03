@@ -98,8 +98,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈseɪfɡɑːrd/",
-      "uk": "/ˈseɪfɡɑːd/"
+      "uk": "/ˈseɪfɡɑːd/",
+      "us": "/ˈseɪfɡɑːrd/"
     },
     "forms": [
       "safeguards"
@@ -109,7 +109,7 @@
       {
         "id": "safeguard",
         "pos": "n.",
-        "meaning": "保卫",
+        "meaning": "保护措施",
         "contexts": [
           {
             "cloze": "The automatic cutoff is a ____ against overheating, stopping the motor above safe temperatures.",
@@ -118,7 +118,7 @@
           },
           {
             "cloze": "The locked cover provides a ____ against accidental contact by physically enclosing the spinning blade.",
-            "translation": "锁住的护罩通过将旋转的刀片包围起来，提供防止意外接触的保护。",
+            "translation": "锁住的护罩通过包住旋转的刀片，提供防止意外接触的保护措施。",
             "level": 2
           },
           {
@@ -128,9 +128,9 @@
           }
         ],
         "distractors": [
-          "grant",
-          "tip",
-          "freedom"
+          "platform",
+          "signature",
+          "property"
         ],
         "collocations": [
           "a safeguard against harm",
@@ -470,8 +470,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsɑːrkæzəm/",
-      "uk": "/ˈsɑːkæzəm/"
+      "uk": "/ˈsɑːkæzəm/",
+      "us": "/ˈsɑːrkæzəm/"
     },
     "kind": "word",
     "senses": [
@@ -497,9 +497,9 @@
           }
         ],
         "distractors": [
-          "reputation",
-          "status",
-          "genius"
+          "respect",
+          "flow",
+          "angle"
         ],
         "collocations": [
           "heavy sarcasm",
@@ -515,8 +515,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsætaɪr/",
-      "uk": "/ˈsætaɪə/"
+      "uk": "/ˈsætaɪə/",
+      "us": "/ˈsætaɪr/"
     },
     "forms": [
       "satires"
@@ -529,25 +529,25 @@
         "meaning": "讽刺文学",
         "contexts": [
           {
-            "cloze": "The novel is political ____, exposing corrupt leaders through fictional comedy rather than reporting facts.",
-            "translation": "这部小说属于政治讽刺文学，通过虚构的喜剧揭露腐败领导人，而非报道事实。",
+            "cloze": "This prose novel is political ____, ridiculing corruption through comic exaggeration rather than lyrical imagery.",
+            "translation": "这部散文体小说属于政治讽刺文学，通过滑稽的夸张而非抒情意象嘲讽腐败。",
             "level": 1
           },
           {
-            "cloze": "She writes ____, using invented comic characters to expose society's hypocrisy.",
-            "translation": "她创作讽刺文学，利用虚构的滑稽人物揭露社会的虚伪。",
+            "cloze": "She writes ____ in ordinary prose, using ridiculous fictional officials to expose corruption, never composing poems.",
+            "translation": "她用普通散文创作讽刺文学，利用荒唐的虚构官员揭露腐败，从不写诗。",
             "level": 2
           },
           {
-            "cloze": "We shelve ____ beside fiction because these humorous books criticize human folly.",
-            "translation": "我们把讽刺文学放在小说旁边，因为这些幽默的书籍批判人类的愚行。",
+            "cloze": "The library classifies this comic prose novel as ____, since its exaggerated politicians expose corruption.",
+            "translation": "图书馆将这部滑稽的散文体小说归为讽刺文学，因为其中夸张的政客形象揭露了腐败。",
             "level": 3
           }
         ],
         "distractors": [
-          "reputation",
-          "genius",
-          "majority"
+          "poetry",
+          "respect",
+          "flow"
         ],
         "collocations": [
           "political satire",
@@ -938,44 +938,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsekjələr/",
-      "uk": "/ˈsekjələ/"
+      "uk": "/ˈsekjələ/",
+      "us": "/ˈsekjələr/"
     },
-    "forms": [
-      "seculars"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "secular",
-        "pos": "n.",
-        "meaning": "修道院外的教士",
+        "pos": "adj.",
+        "meaning": "世俗的",
         "contexts": [
           {
-            "cloze": "A ____ is a parish cleric, not a member of a religious order.",
-            "translation": "修道院外的教士是堂区神职人员，而不是修会成员。",
+            "cloze": "Here, ____ education means teaching outside religious authority, without religious instruction as its foundation.",
+            "translation": "这里，世俗教育指不受宗教权威管辖、也不以宗教教导为基础的教育。",
             "level": 1
           },
           {
-            "cloze": "Unlike a monk, a ____ serves as clergy without belonging to a monastic order.",
-            "translation": "与修士不同，修道院外的教士担任神职，但不隶属于修道会。",
+            "cloze": "We describe the ceremony as ____ specifically because it involves neither worship nor religious authority.",
+            "translation": "我们把这场仪式称为世俗仪式，具体是因为它既不涉及宗教崇拜，也不涉及宗教权威。",
             "level": 2
           },
           {
-            "cloze": "Church records distinguish a ____, a nonmonastic cleric, from members of religious orders.",
-            "translation": "教会记录将修道院外的教士，即不隶属修道会的神职人员，与修会成员区分开来。",
+            "cloze": "The song is ____ rather than sacred: its subject is everyday love, and it serves no religious purpose.",
+            "translation": "这首歌是世俗歌曲而非圣乐：它的主题是日常爱情，也不服务于宗教目的。",
             "level": 3
           }
         ],
         "distractors": [
-          "actor",
-          "identity",
-          "technique"
+          "academic",
+          "global",
+          "exclusive"
         ],
         "collocations": [
-          "seculars and regulars",
-          "a secular of the diocese",
-          "the parish secular"
+          "secular society",
+          "secular education",
+          "secular music"
         ]
       }
     ]
@@ -1082,8 +1079,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsɑːrdʒənt/",
-      "uk": "/ˈsɑːdʒənt/"
+      "uk": "/ˈsɑːdʒənt/",
+      "us": "/ˈsɑːrdʒənt/"
     },
     "forms": [
       "sergeants"
@@ -1112,9 +1109,9 @@
           }
         ],
         "distractors": [
-          "actor",
-          "leadership",
-          "function"
+          "branch",
+          "signature",
+          "expression"
         ],
         "collocations": [
           "police sergeant",

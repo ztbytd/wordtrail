@@ -1,0 +1,48 @@
+[
+  {
+    "id": "stressful",
+    "word": "stressful",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈstres.fəl/",
+      "us": "/ˈstres.fəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "stressful",
+        "pos": "adj.",
+        "meaning": "令人紧张的",
+        "contexts": [
+          {
+            "cloze": "What made the interview ____ was its relentless pressure and constant threat of failure.",
+            "translation": "这场面试之所以令人紧张，是因为持续不断的压力和随时可能失败的威胁。",
+            "level": 1
+          },
+          {
+            "cloze": "The commute is ____ because constant near misses demand vigilance and leave no chance to relax.",
+            "translation": "这段通勤路程令人紧张，因为接连险些发生的事故让人必须保持警惕，丝毫不能放松。",
+            "level": 2
+          },
+          {
+            "cloze": "Deadlines make this job ____ by creating intense pressure and keeping workers constantly worried.",
+            "translation": "截止期限带来巨大压力，让员工一直忧心忡忡，使这份工作令人紧张。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "temporary",
+          "remote",
+          "economic"
+        ],
+        "collocations": [
+          "a stressful job",
+          "a stressful situation",
+          "a stressful experience",
+          "a stressful day"
+        ]
+      }
+    ]
+  }
+]

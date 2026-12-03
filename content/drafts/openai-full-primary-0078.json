@@ -101,8 +101,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/təˈnaɪt/",
-      "uk": "/təˈnaɪt/"
+      "uk": "/təˈnaɪt/",
+      "us": "/təˈnaɪt/"
     },
     "kind": "word",
     "senses": [
@@ -128,9 +128,9 @@
           }
         ],
         "distractors": [
-          "context",
-          "maintenance",
-          "finance"
+          "responsibility",
+          "confidence",
+          "theory"
         ],
         "collocations": [
           "plans for tonight",
@@ -671,8 +671,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/taʊn/",
-      "uk": "/taʊn/"
+      "uk": "/taʊn/",
+      "us": "/taʊn/"
     },
     "forms": [
       "towns"
@@ -701,9 +701,9 @@
           }
         ],
         "distractors": [
-          "zone",
-          "generation",
-          "membership"
+          "core",
+          "context",
+          "series"
         ],
         "collocations": [
           "a small town",
@@ -719,8 +719,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/tɔɪ/",
-      "uk": "/tɔɪ/"
+      "uk": "/tɔɪ/",
+      "us": "/tɔɪ/"
     },
     "forms": [
       "toys"
@@ -738,8 +738,8 @@
             "level": 1
           },
           {
-            "cloze": "The stuffed ____ looks like a bear but contains cotton instead of living organs.",
-            "translation": "这个毛绒玩具看起来像熊，但里面装的是棉花，而不是活体器官。",
+            "cloze": "The stuffed ____ is a plaything shaped like a bear, with cotton filling.",
+            "translation": "这个毛绒玩具是熊形的玩耍用品，里面填着棉花。",
             "level": 2
           },
           {
@@ -749,9 +749,9 @@
           }
         ],
         "distractors": [
-          "construction",
-          "trace",
-          "application"
+          "pipe",
+          "core",
+          "index"
         ],
         "collocations": [
           "soft toy",
@@ -767,8 +767,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/træk/",
-      "uk": "/træk/"
+      "uk": "/træk/",
+      "us": "/træk/"
     },
     "forms": [
       "tracks"
@@ -781,25 +781,25 @@
         "meaning": "轨迹",
         "contexts": [
           {
-            "cloze": "The hurricane's predicted ____ shows its future positions, not damage already left behind.",
-            "translation": "飓风的预测轨迹显示它未来的位置，而不是已经留下的破坏。",
+            "cloze": "The radar plots the plane's ____ as a single curved line joining its successive positions.",
+            "translation": "雷达将飞机的轨迹绘制成一条连接其连续位置的曲线。",
             "level": 1
           },
           {
-            "cloze": "Engineers calculated the satellite's future ____ around Earth before launching it into space.",
-            "translation": "工程师在将卫星发射升空之前，计算了它未来绕地球运行的轨迹。",
+            "cloze": "On this map, the hurricane's ____ connects its hourly positions, revealing where it moved.",
+            "translation": "在这张地图上，飓风的轨迹连接了它每小时的位置，显示出它移动的路线。",
             "level": 2
           },
           {
-            "cloze": "The missile's projected ____ ends offshore, indicating where it will fly rather than past movement.",
-            "translation": "导弹的预计轨迹终止于近海，表示它将飞经的路线，而非过去的运动。",
+            "cloze": "The satellite's ____ forms a closed curve around Earth, tracing its movement rather than its origin.",
+            "translation": "卫星的轨迹形成一条环绕地球的闭合曲线，描绘的是它的运动，而非它的起源。",
             "level": 3
           }
         ],
         "distractors": [
-          "trace",
-          "trail",
-          "concern"
+          "chain",
+          "distribution",
+          "channel"
         ],
         "collocations": [
           "predicted track",
@@ -1097,8 +1097,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/træm/",
-      "uk": "/træm/"
+      "uk": "/træm/",
+      "us": "/træm/"
     },
     "forms": [
       "trams"
@@ -1108,33 +1108,33 @@
       {
         "id": "tram",
         "pos": "n.",
-        "meaning": "电车轨道",
+        "meaning": "有轨电车",
         "contexts": [
           {
-            "cloze": "Workers laid the ____ across the street, creating a permanent rail route for electric cars.",
-            "translation": "工人们铺设电车轨道穿过街道，为有轨电车修建了一条固定的轨道线路。",
+            "cloze": "The ____ carried forty passengers along street rails, drawing electricity from overhead wires.",
+            "translation": "那辆有轨电车沿街道轨道运载四十名乘客，从架空电线获取电力。",
             "level": 1
           },
           {
-            "cloze": "The ____ consists of steel rails embedded in paving, not the vehicles using them.",
-            "translation": "电车轨道由嵌入路面的钢轨组成，并非在上面行驶的车辆。",
+            "cloze": "We boarded the ____ at the street stop; its wheels ran on rails.",
+            "translation": "我们在街边车站登上了有轨电车，它的车轮沿轨道行驶。",
             "level": 2
           },
           {
-            "cloze": "Road repairs exposed the disused ____, with its parallel rails still buried beneath the asphalt.",
-            "translation": "道路维修使废弃的电车轨道显露出来，其平行的钢轨此前仍埋在沥青下面。",
+            "cloze": "Unlike a bus, a ____ follows street rails and receives electricity through an overhead wire.",
+            "translation": "与公共汽车不同，有轨电车沿街道轨道行驶，并通过架空电线获取电力。",
             "level": 3
           }
         ],
         "distractors": [
-          "chain",
-          "item",
-          "variety"
+          "frame",
+          "certificate",
+          "pattern"
         ],
         "collocations": [
-          "lay a tram",
-          "a disused tram",
-          "the old tram"
+          "take a tram",
+          "board a tram",
+          "travel by tram"
         ]
       }
     ]

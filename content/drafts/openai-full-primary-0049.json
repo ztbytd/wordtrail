@@ -380,40 +380,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈnaʊədeɪz/",
-      "uk": "/ˈnaʊədeɪz/"
+      "uk": "/ˈnaʊ.ə.deɪz/",
+      "us": "/ˈnaʊ.ə.deɪz/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "nowadays",
-        "pos": "n.",
-        "meaning": "现在",
+        "pos": "adv.",
+        "meaning": "现今",
         "contexts": [
           {
-            "cloze": "The timeline stretches from ancient times to ____, ending with events happening today.",
-            "translation": "这条时间线从古代延伸到现在，以今天正在发生的事件结束。",
+            "cloze": "People used to pay only cash; ____ they all pay by card, without a single exception.",
+            "translation": "人们过去只用现金付款；现今他们全都刷卡付款，无一例外。",
             "level": 1
           },
           {
-            "cloze": "The exhibition compares farming centuries ago with ____, when tractors replace horses.",
-            "translation": "展览把几个世纪前的农业与现在作比较，如今拖拉机取代了马匹。",
+            "cloze": "Letters once took weeks; ____ messages arrive instantly, with delivery times measured in milliseconds.",
+            "translation": "信件过去要花数周才能送达；现今消息即时送达，传送时间以毫秒计。",
             "level": 2
           },
           {
-            "cloze": "The contrast between yesterday and ____ reveals how daily life changes over time.",
-            "translation": "过去与现在的对比揭示了日常生活如何随时间变化。",
+            "cloze": "This village formerly had no electricity; ____ every home has power, as today's inspection confirms.",
+            "translation": "这个村庄以前没有电；现今家家户户都通了电，今天的检查也证实了这一点。",
             "level": 3
           }
         ],
         "distractors": [
-          "credit",
-          "definition",
-          "volume"
+          "hardly",
+          "likewise",
+          "over"
         ],
         "collocations": [
-          "from then to nowadays",
-          "between the past and nowadays"
+          "people nowadays",
+          "common nowadays",
+          "widely used nowadays"
         ]
       }
     ]
@@ -520,8 +521,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/nɝːs/",
-      "uk": "/nɜːs/"
+      "uk": "/nɜːs/",
+      "us": "/nɝːs/"
     },
     "forms": [
       "nurses"
@@ -534,30 +535,30 @@
         "meaning": "护士",
         "contexts": [
           {
-            "cloze": "The registered ____ administered prescribed injections as part of routine bedside nursing care.",
-            "translation": "这位注册护士按照处方注射药物，这是日常床旁护理的一部分。",
+            "cloze": "The registered ____ administered prescribed injections and monitored patients' vital signs throughout the night.",
+            "translation": "这位注册护士按照处方注射药物，并整夜监测患者的生命体征。",
             "level": 1
           },
           {
-            "cloze": "To qualify as a registered ____, applicants must complete an approved nursing program.",
-            "translation": "要取得注册护士资格，申请人必须完成获认可的护理课程。",
+            "cloze": "To qualify as a registered ____, applicants must complete clinical training and pass a licensing examination.",
+            "translation": "要取得注册护士资格，申请人必须完成临床培训并通过执照考试。",
             "level": 2
           },
           {
-            "cloze": "The community ____ provides nursing care at home, including dressing patients' surgical wounds.",
-            "translation": "这位社区护士提供居家护理，包括为患者的手术伤口换药。",
+            "cloze": "The community ____ changes patients' wound dressings at home and administers medication prescribed by doctors.",
+            "translation": "这位社区护士上门为患者更换伤口敷料，并按照医生的处方给药。",
             "level": 3
           }
         ],
         "distractors": [
-          "detective",
-          "union",
-          "reputation"
+          "chef",
+          "episode",
+          "crisis"
         ],
         "collocations": [
           "registered nurse",
           "community nurse",
-          "nurse training"
+          "a hospital nurse"
         ]
       }
     ]
@@ -994,8 +995,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɔːfɪs/",
-      "uk": "/ˈɒfɪs/"
+      "uk": "/ˈɒfɪs/",
+      "us": "/ˈɔːfɪs/"
     },
     "forms": [
       "offices"
@@ -1024,9 +1025,9 @@
           }
         ],
         "distractors": [
-          "chamber",
-          "channel",
-          "range"
+          "atmosphere",
+          "episode",
+          "debate"
         ],
         "collocations": [
           "an office desk",
@@ -1138,41 +1139,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/oʊld/",
-      "uk": "/əʊld/"
+      "uk": "/əʊld/",
+      "us": "/oʊld/"
     },
+    "forms": [
+      "older",
+      "oldest"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "old",
-        "pos": "n.",
-        "meaning": "以前；昔日（用于固定表达）",
+        "pos": "adj.",
+        "meaning": "老的",
         "contexts": [
           {
-            "cloze": "In days of ____, travelers rode horses because cars had not yet been invented.",
-            "translation": "昔日，旅行者骑马出行，因为那时还没有发明汽车。",
+            "cloze": "Today I turn ninety years ____, exactly nine decades after my birth.",
+            "translation": "今天我满九十岁了，距离我出生正好九十年。",
             "level": 1
           },
           {
-            "cloze": "The knights of ____ wore armor and fought centuries before modern armies existed.",
-            "translation": "昔日的骑士身披盔甲作战，比现代军队的出现早了几个世纪。",
+            "cloze": "I am eighty years ____; my birth certificate records a birth eight decades ago.",
+            "translation": "我八十岁了；我的出生证明记载的出生时间是八十年前。",
             "level": 2
           },
           {
-            "cloze": "As of ____, villagers still gather here for the same ancient spring festival.",
-            "translation": "村民们仍像从前一样，聚集在这里庆祝那个古老的春季节日。",
+            "cloze": "At our school reunion, I am seventy years ____, born seven decades ago.",
+            "translation": "在我们的同学聚会上，我七十岁了，出生于七十年前。",
             "level": 3
           }
         ],
         "distractors": [
-          "origin",
-          "scale",
-          "error"
+          "odd",
+          "tough",
+          "senior"
         ],
         "collocations": [
-          "of old",
-          "days of old",
-          "as of old"
+          "an old person",
+          "an old friend",
+          "grow old"
         ]
       }
     ]

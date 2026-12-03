@@ -855,8 +855,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/kənˈtɪnjuː/",
-      "uk": "/kənˈtɪnjuː/"
+      "uk": "/kənˈtɪnjuː/",
+      "us": "/kənˈtɪnjuː/"
     },
     "forms": [
       "continues",
@@ -871,25 +871,25 @@
         "meaning": "继续",
         "contexts": [
           {
-            "cloze": "Please ____ reading from where you stopped, without starting the chapter again.",
+            "cloze": "Please ____ to read from where you stopped, without starting the chapter again.",
             "translation": "请从停下的地方继续阅读，不要重新开始这一章。",
             "level": 1
           },
           {
-            "cloze": "Despite the light rain, we can ____ playing because the court is still safe.",
+            "cloze": "Despite the light rain, we can ____ to play because the court is still safe.",
             "translation": "尽管下着小雨，我们仍然可以继续打球，因为球场依然安全。",
             "level": 2
           },
           {
-            "cloze": "After lunch, the builders will ____ working on the same unfinished wall.",
+            "cloze": "After lunch, the builders will ____ to work on the same unfinished wall.",
             "translation": "午饭后，建筑工人们将继续修建那堵尚未完工的墙。",
             "level": 3
           }
         ],
         "distractors": [
-          "respond",
-          "exist",
-          "slip"
+          "replace",
+          "permit",
+          "shift"
         ],
         "collocations": [
           "continue reading",
@@ -1105,8 +1105,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/koʊp/",
-      "uk": "/kəʊp/"
+      "uk": "/kəʊp/",
+      "us": "/koʊp/"
     },
     "forms": [
       "copes",
@@ -1118,32 +1118,33 @@
       {
         "id": "cope",
         "pos": "v.",
-        "meaning": "竞争（古旧用法）",
+        "meaning": "应对",
         "contexts": [
           {
-            "cloze": "Using the archaic verb for compete, knights ____ with rival champions for the tournament prize.",
-            "translation": "用这个表示竞争的古旧动词来说，骑士们与劲敌竞争，争夺比武大会的奖品。",
+            "cloze": "To ____ with exam stress, I take short breaks and tackle one question at a time.",
+            "translation": "为了应对考试压力，我会短暂休息，并且一次只处理一道题。",
             "level": 1
           },
           {
-            "cloze": "In this old account, merchants ____ with competitors for trade, meaning they vie for customers.",
-            "translation": "在这篇旧时的记述中，商人与对手竞争生意，也就是争夺顾客。",
+            "cloze": "Our team can ____ with twice the usual workload by dividing tasks without missing deadlines.",
+            "translation": "我们团队可以通过分配任务来应对平时两倍的工作量，而且不耽误截止期限。",
             "level": 2
           },
           {
-            "cloze": "Here, wrestlers ____ with opponents for victory; the verb means compete, not manage difficulties.",
-            "translation": "这里，摔跤手与对手竞争以求获胜；这个动词表示竞争，而不是应付困难。",
+            "cloze": "She learned to ____ with chronic pain through breathing exercises, so everyday tasks became manageable.",
+            "translation": "她通过呼吸练习学会了应对慢性疼痛，因此能够处理日常事务了。",
             "level": 3
           }
         ],
         "distractors": [
-          "ignore",
-          "admit",
-          "launch"
+          "crack",
+          "submit",
+          "register"
         ],
         "collocations": [
-          "cope with a rival",
-          "cope with an opponent"
+          "cope with stress",
+          "cope with a heavy workload",
+          "cope with chronic pain"
         ]
       }
     ]

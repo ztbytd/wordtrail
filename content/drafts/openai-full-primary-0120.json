@@ -245,8 +245,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmoʊtərbaɪk/",
-      "uk": "/ˈməʊtəbaɪk/"
+      "uk": "/ˈməʊtəbaɪk/",
+      "us": "/ˈmoʊtərbaɪk/"
     },
     "forms": [
       "motorbikes"
@@ -256,33 +256,33 @@
       {
         "id": "motorbike",
         "pos": "n.",
-        "meaning": "机动脚踏两用车",
+        "meaning": "摩托车",
         "contexts": [
           {
-            "cloze": "You can pedal this ____ home if its small engine stops.",
-            "translation": "如果小发动机停止运转，你可以踩着踏板把这辆机动脚踏两用车骑回家。",
+            "cloze": "She rode her ____ uphill, its engine powering the two wheels.",
+            "translation": "她骑着摩托车上坡，发动机驱动着两个车轮。",
             "level": 1
           },
           {
-            "cloze": "She rode her ____ uphill, pedalling until its small engine started.",
-            "translation": "她骑着机动脚踏两用车上坡，踩动踏板，直到小发动机启动。",
+            "cloze": "He parked his ____ beside the car and switched off its engine.",
+            "translation": "他把摩托车停在汽车旁边，关掉了发动机。",
             "level": 2
           },
           {
-            "cloze": "This two-wheeled ____ lets riders switch between pedal power and a small petrol engine.",
-            "translation": "这辆两轮机动脚踏两用车让骑车人可以在脚踏驱动和小型汽油发动机驱动之间切换。",
+            "cloze": "This ____ has handlebars instead of a steering wheel and an engine beneath its seat.",
+            "translation": "这辆摩托车有车把而没有方向盘，座位下方装着发动机。",
             "level": 3
           }
         ],
         "distractors": [
-          "frame",
-          "signal",
-          "performance"
+          "property",
+          "adventure",
+          "disaster"
         ],
         "collocations": [
           "ride a motorbike",
-          "pedal a motorbike",
-          "a motorbike engine"
+          "a motorbike engine",
+          "park a motorbike"
         ]
       }
     ]
@@ -435,8 +435,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈneɪbər/",
-      "uk": "/ˈneɪbə/"
+      "uk": "/ˈneɪbə/",
+      "us": "/ˈneɪbər/"
     },
     "forms": [
       "neighbours"
@@ -465,9 +465,9 @@
           }
         ],
         "distractors": [
-          "youth",
-          "frame",
-          "performance"
+          "intelligence",
+          "aircraft",
+          "request"
         ],
         "collocations": [
           "a next-door neighbour",
@@ -483,8 +483,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈneɪbərhʊd/",
-      "uk": "/ˈneɪbəhʊd/"
+      "uk": "/ˈneɪbəhʊd/",
+      "us": "/ˈneɪbərhʊd/"
     },
     "kind": "word",
     "senses": [
@@ -494,30 +494,29 @@
         "meaning": "邻接",
         "contexts": [
           {
-            "cloze": "The cottages stand in close ____, sharing a wall rather than facing across a field.",
-            "translation": "这些小屋紧密邻接，共用一面墙，而不是隔着田野相望。",
+            "cloze": "The cottages stand in close ____ to one another, sharing a boundary wall.",
+            "translation": "这些小屋彼此紧密邻接，共用一面界墙。",
             "level": 1
           },
           {
-            "cloze": "The ____ of the two gardens is clear: they touch along one shared boundary.",
-            "translation": "这两座花园显然彼此邻接：它们沿着一条共同的边界相连。",
+            "cloze": "The two gardens lie in immediate ____ to each other, meeting along a shared boundary.",
+            "translation": "这两座花园直接邻接，沿着一条共同的边界相连。",
             "level": 2
           },
           {
-            "cloze": "These buildings stand in immediate ____, their outer walls almost touching each other.",
-            "translation": "这些建筑物紧密邻接，外墙几乎碰在一起。",
+            "cloze": "The hospital stands in immediate ____ to the station; their buildings share a boundary wall.",
+            "translation": "医院与车站直接邻接，两者的建筑物共用一面界墙。",
             "level": 3
           }
         ],
         "distractors": [
-          "exit",
-          "addition",
-          "basis"
+          "process",
+          "event",
+          "reaction"
         ],
         "collocations": [
-          "close neighbourhood",
-          "immediate neighbourhood",
-          "in close neighbourhood"
+          "in close neighbourhood to",
+          "in immediate neighbourhood to"
         ]
       }
     ]
@@ -720,41 +719,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈoʊvərweɪt/",
-      "uk": "/ˈəʊvəweɪt/"
+      "uk": "/ˌəʊvəˈweɪt/",
+      "us": "/ˌoʊvərˈweɪt/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "overweight",
-        "pos": "n.",
-        "meaning": "超过重量",
+        "pos": "adj.",
+        "meaning": "超重的",
         "contexts": [
           {
-            "cloze": "The airline charges for ____ by the kilogram whenever baggage exceeds its weight allowance.",
-            "translation": "每当行李超过限重时，航空公司就按公斤收取超重部分的费用。",
+            "cloze": "At ninety kilograms, I am ten kilograms ____ for my height.",
+            "translation": "我的体重是九十公斤，按我的身高来看超重了十公斤。",
             "level": 1
           },
           {
-            "cloze": "The truck carried three tonnes of ____, weighing thirteen tonnes against a ten-tonne limit.",
-            "translation": "这辆卡车限重十吨，实际重十三吨，超重了三吨。",
+            "cloze": "The wrestler is two kilograms ____ and must lose weight before tomorrow's weigh-in.",
+            "translation": "这名摔跤运动员超重两公斤，必须在明天称重前减重。",
             "level": 2
           },
           {
-            "cloze": "Postage included a fee for ____, calculated from the grams exceeding the parcel's weight limit.",
-            "translation": "邮费包含超重费，按包裹超过限重的克数计算。",
+            "cloze": "The patient is five kilograms ____, not underweight, according to the clinic's healthy weight chart.",
+            "translation": "根据诊所的健康体重表，这名患者超重五公斤，而不是体重不足。",
             "level": 3
           }
         ],
         "distractors": [
-          "majority",
-          "fund",
-          "access"
+          "appropriate",
+          "extreme",
+          "stable"
         ],
         "collocations": [
-          "baggage overweight",
-          "charges for overweight",
-          "kilograms of overweight"
+          "be overweight",
+          "slightly overweight",
+          "overweight patients"
         ]
       }
     ]

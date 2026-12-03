@@ -671,39 +671,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/rɪˈtaɪr/",
-      "uk": "/rɪˈtaɪə/"
+      "uk": "/rɪˈtaɪə/",
+      "us": "/rɪˈtaɪr/"
     },
+    "forms": [
+      "retires",
+      "retired",
+      "retiring"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "retire",
-        "pos": "n.",
-        "meaning": "隐居（已废弃的名词用法）",
+        "pos": "v.",
+        "meaning": "退休",
         "contexts": [
           {
-            "cloze": "The poem uses the now-obsolete noun ____ for withdrawal from society into solitude.",
-            "translation": "这首诗用如今已废弃的这个名词，表示离开社会生活、独自隐居。",
+            "cloze": "My aunt will ____ from teaching at sixty and never take another paid job.",
+            "translation": "我的姑姑将于六十岁时从教学岗位退休，此后不再从事任何有薪工作。",
             "level": 1
           },
           {
-            "cloze": "A historical dictionary labels ____ an obsolete noun meaning retirement into secluded life.",
-            "translation": "一本历史词典将这个词标为已废弃的名词，意思是退隐独居。",
+            "cloze": "After a long career, I plan to ____ from employment and live on my pension.",
+            "translation": "经历漫长的职业生涯后，我计划退休，靠养老金生活。",
             "level": 2
           },
           {
-            "cloze": "The obsolete noun ____ describes withdrawal into seclusion in this nineteenth-century biography.",
-            "translation": "在这部十九世纪的传记中，这个已废弃的名词描述的是退隐独居。",
+            "cloze": "At pension age, you can ____ from your career instead of continuing to work.",
+            "translation": "到了领取养老金的年龄，你可以结束职业生涯退休，而不是继续工作。",
             "level": 3
           }
         ],
         "distractors": [
-          "privacy",
-          "atmosphere",
-          "justice"
+          "charge",
+          "reserve",
+          "explore"
         ],
         "collocations": [
-          "in retire"
+          "retire from teaching",
+          "retire at sixty",
+          "retire early"
         ]
       }
     ]
@@ -906,44 +913,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/rɪˈvaɪz/",
-      "uk": "/rɪˈvaɪz/"
+      "uk": "/rɪˈvaɪz/",
+      "us": "/rɪˈvaɪz/"
     },
     "forms": [
-      "revises"
+      "revises",
+      "revised",
+      "revising"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "revise",
-        "pos": "n.",
-        "meaning": "校订",
+        "pos": "v.",
+        "meaning": "修正",
         "contexts": [
           {
-            "cloze": "The editor's final ____ of the article corrected punctuation while preserving every fact and quotation.",
-            "translation": "编辑对文章的最后一次校订纠正了标点，同时保留了每项事实和每处引文。",
+            "cloze": "To ____ a draft is to change its wording, not simply verify its accuracy.",
+            "translation": "修正文稿就是修改其措辞，而不只是核实其准确性。",
             "level": 1
           },
           {
-            "cloze": "Before printing, a careful ____ of the chapter removed spelling errors without adding any new material.",
-            "translation": "印刷前，对这一章的一次仔细校订消除了拼写错误，没有增添任何新内容。",
+            "cloze": "Please ____ the paragraph by replacing its inaccurate date with the correct one.",
+            "translation": "请修正这一段，把其中不准确的日期替换为正确的日期。",
             "level": 2
           },
           {
-            "cloze": "The author's ____ of the bibliography fixed incorrect dates and standardized the formatting of each citation.",
-            "translation": "作者对参考书目的校订纠正了错误的日期，并统一了每条引文的格式。",
+            "cloze": "Please ____ the schedule, not verify it: replace noon with midnight as the departure time.",
+            "translation": "请修正时刻表，而不是核实它：把出发时间从中午改为午夜。",
             "level": 3
           }
         ],
         "distractors": [
-          "response",
-          "payment",
-          "finance"
+          "identify",
+          "define",
+          "confirm"
         ],
         "collocations": [
-          "a final revise",
-          "a careful revise",
-          "a revise of the text"
+          "revise a draft",
+          "revise a plan",
+          "revise a schedule"
         ]
       }
     ]
@@ -954,8 +963,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/rɪˈwɔrd/",
-      "uk": "/rɪˈwɔːd/"
+      "uk": "/rɪˈwɔːd/",
+      "us": "/rɪˈwɔːrd/"
     },
     "forms": [
       "rewards"
@@ -969,12 +978,12 @@
         "contexts": [
           {
             "cloze": "The promised ____ was five hundred dollars, payable to whoever returned the missing dog.",
-            "translation": "承诺的报酬是五百美元，付给找到并送回走失狗的人。",
+            "translation": "承诺的报酬是五百美元，付给送回走失的狗的人。",
             "level": 1
           },
           {
-            "cloze": "She claimed the cash ____ after returning the stolen painting to its owner.",
-            "translation": "她把失窃的画归还给主人后，领取了现金报酬。",
+            "cloze": "She claimed the cash ____ offered specifically for returning the stolen painting to its owner.",
+            "translation": "她领取了专门为将失窃画作归还给主人而提供的现金报酬。",
             "level": 2
           },
           {
@@ -984,9 +993,9 @@
           }
         ],
         "distractors": [
-          "rate",
-          "proposal",
-          "phase"
+          "debt",
+          "justice",
+          "protection"
         ],
         "collocations": [
           "a cash reward",

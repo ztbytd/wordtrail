@@ -5,8 +5,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈelboʊ/",
-      "uk": "/ˈelbəʊ/"
+      "uk": "/ˈelbəʊ/",
+      "us": "/ˈelboʊ/"
     },
     "forms": [
       "elbows"
@@ -35,9 +35,9 @@
           }
         ],
         "distractors": [
-          "temple",
-          "angle",
-          "harm"
+          "diamond",
+          "tank",
+          "technique"
         ],
         "collocations": [
           "bend your elbow",
@@ -101,41 +101,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪˈlekt/",
-      "uk": "/ɪˈlekt/"
+      "uk": "/ɪˈlekt/",
+      "us": "/ɪˈlekt/"
     },
+    "forms": [
+      "elects",
+      "elected",
+      "electing"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "elect",
-        "pos": "n.",
-        "meaning": "当选人",
+        "pos": "v.",
+        "meaning": "选举",
         "contexts": [
           {
-            "cloze": "The ____ have won their elections but have not yet formally taken office.",
-            "translation": "这些当选人已经赢得选举，但尚未正式就职。",
+            "cloze": "Members ____ a chair by secret ballot, giving the winner authority to lead meetings.",
+            "translation": "成员通过无记名投票选举主席，赋予获胜者主持会议的权力。",
             "level": 1
           },
           {
-            "cloze": "After the final vote count, the ____ prepared for inauguration while defeated candidates went home.",
-            "translation": "最终计票结束后，当选人开始准备就职典礼，落选的候选人则回家了。",
+            "cloze": "Voters ____ one candidate as mayor; the winner takes office after the ballots are counted.",
+            "translation": "选民选举一位候选人担任市长；获胜者在选票清点完毕后就职。",
             "level": 2
           },
           {
-            "cloze": "Unlike those merely nominated, the ____ have already been chosen by voters to hold office.",
-            "translation": "与仅获提名的人不同，当选人已经由选民选出，将担任公职。",
+            "cloze": "To fill the vacant office, members ____ a treasurer by casting votes for competing candidates.",
+            "translation": "为填补空缺职位，成员向相互竞争的候选人投票，选举一位财务主管。",
             "level": 3
           }
         ],
         "distractors": [
-          "candidate",
-          "executive",
-          "conflict"
+          "release",
+          "associate",
+          "permit"
         ],
         "collocations": [
-          "the newly elect",
-          "the elect take office",
-          "the elect await inauguration"
+          "elect a president",
+          "elect someone as chair",
+          "elect someone to office"
         ]
       }
     ]
@@ -290,8 +295,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈembəsi/",
-      "uk": "/ˈembəsi/"
+      "uk": "/ˈembəsi/",
+      "us": "/ˈembəsi/"
     },
     "forms": [
       "embassies"
@@ -309,8 +314,8 @@
             "level": 1
           },
           {
-            "cloze": "After losing my passport abroad, I contacted my country's ____ for emergency travel documents.",
-            "translation": "在国外丢失护照后，我联系了本国大使馆，申请紧急旅行证件。",
+            "cloze": "My country's ____ in this foreign capital issues replacement passports to citizens abroad.",
+            "translation": "本国设在这座外国首都的大使馆为海外公民补发护照。",
             "level": 2
           },
           {
@@ -320,9 +325,9 @@
           }
         ],
         "distractors": [
-          "base",
-          "media",
-          "investment"
+          "crew",
+          "collection",
+          "frame"
         ],
         "collocations": [
           "a foreign embassy",
@@ -338,8 +343,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪmˈbreɪs/",
-      "uk": "/ɪmˈbreɪs/"
+      "uk": "/ɪmˈbreɪs/",
+      "us": "/ɪmˈbreɪs/"
     },
     "forms": [
       "embraces"
@@ -357,20 +362,20 @@
             "level": 1
           },
           {
-            "cloze": "Their farewell ____ lasted until they finally let go of each other.",
-            "translation": "他们告别时的拥抱一直持续到彼此终于松开双手。",
+            "cloze": "Their farewell ____ brought their bodies close, with their arms wrapped around each other.",
+            "translation": "他们告别时相拥，身体贴近，双臂环抱着彼此。",
             "level": 2
           },
           {
-            "cloze": "He held his crying friend in a comforting ____ without saying anything.",
-            "translation": "他安慰地拥抱着哭泣的朋友，一句话也没有说。",
+            "cloze": "He comforted his friend with an ____, holding them close with both arms.",
+            "translation": "他用一个拥抱安慰朋友，双臂将朋友紧紧搂住。",
             "level": 3
           }
         ],
         "distractors": [
-          "happiness",
-          "drama",
-          "base"
+          "pipe",
+          "leather",
+          "frame"
         ],
         "collocations": [
           "a warm embrace",
@@ -812,41 +817,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪˈnʌf/",
-      "uk": "/ɪˈnʌf/"
+      "uk": "/ɪˈnʌf/",
+      "us": "/ɪˈnʌf/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "enough",
-        "pos": "n.",
-        "meaning": "充足",
+        "pos": "adv.",
+        "meaning": "足够",
         "contexts": [
           {
-            "cloze": "We have ____ of these chairs for every guest to sit.",
-            "translation": "我们有充足的这种椅子，能让每位客人都有座位。",
+            "cloze": "At eighteen, she is old ____ to vote; the minimum voting age is eighteen.",
+            "translation": "她十八岁了，已达到可以投票的年龄；最低投票年龄是十八岁。",
             "level": 1
           },
           {
-            "cloze": "I have had ____ to eat and cannot manage another bite.",
-            "translation": "我已经吃饱了，一口也吃不下了。",
+            "cloze": "The shelf is wide ____ for this box: both measure exactly thirty centimeters across.",
+            "translation": "这个架子的宽度足够放下这个盒子：两者的宽度都恰好是三十厘米。",
             "level": 2
           },
           {
-            "cloze": "She packed ____ for three nights, not merely one afternoon.",
-            "translation": "她收拾的东西足够用三个晚上，而不只是一个下午。",
+            "cloze": "This rope is long ____ to span six meters; it measures exactly six meters.",
+            "translation": "这根绳子足够长，能横跨六米；它的长度恰好是六米。",
             "level": 3
           }
         ],
         "distractors": [
-          "harm",
-          "fortune",
-          "channel"
+          "hardly",
+          "extremely",
+          "ultimately"
         ],
         "collocations": [
-          "have enough",
-          "more than enough",
-          "enough for everyone"
+          "old enough to vote",
+          "wide enough for",
+          "long enough to reach"
         ]
       }
     ]
@@ -1153,8 +1158,8 @@
         "meaning": "时代",
         "contexts": [
           {
-            "cloze": "The steam engine helped define an ____ of factories, railways, and rapid industrial growth.",
-            "translation": "蒸汽机帮助塑造了一个以工厂、铁路和工业快速发展为特征的时代。",
+            "cloze": "An ____ is a long historical period, often marked by a particular civilization or technology.",
+            "translation": "时代是一段较长的历史时期，通常以某种文明或技术为特征。",
             "level": 1
           },
           {

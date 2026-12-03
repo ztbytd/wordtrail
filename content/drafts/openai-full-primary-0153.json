@@ -365,40 +365,40 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/kənˈsɪdərəbəl/",
-      "uk": "/kənˈsɪdərəbəl/"
+      "uk": "/kənˈsɪdərəbl/",
+      "us": "/kənˈsɪdərəbl/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "considerable",
         "pos": "adj.",
-        "meaning": "相当的；相当大的",
+        "meaning": "相当的",
         "contexts": [
           {
-            "cloze": "The two estimates differ by a ____ amount, not merely a penny but several thousand dollars.",
-            "translation": "这两个估价相差相当大，不只是区区一分钱，而是几千美元。",
+            "cloze": "The permanent height difference is ____: one tower is twice the height of the other.",
+            "translation": "两座塔的高度差是固定的，而且相当大：其中一座的高度是另一座的两倍。",
             "level": 1
           },
           {
-            "cloze": "Unlike his inexperienced assistant, he has ____ experience, having performed surgery for thirty years.",
-            "translation": "与缺乏经验的助手不同，他做了三十年手术，拥有相当丰富的经验。",
+            "cloze": "The permanent price increase is ____, not a tiny fluctuation: the subscription now costs three times more.",
+            "translation": "订阅价格的永久涨幅相当大，并非微小波动：现在的订阅费用比原来高出三倍。",
             "level": 2
           },
           {
-            "cloze": "There is a ____ difference in height: one tower is twice as tall as the other.",
-            "translation": "两座塔的高度有相当大的差距：其中一座是另一座的两倍高。",
+            "cloze": "The permanent damage was ____: the fire destroyed nearly the entire building, leaving only one wall.",
+            "translation": "永久性的损毁相当严重：大火几乎烧毁了整栋建筑，只留下一面墙。",
             "level": 3
           }
         ],
         "distractors": [
-          "classic",
-          "visual",
-          "equal"
+          "equal",
+          "temporary",
+          "remote"
         ],
         "collocations": [
           "considerable effort",
-          "considerable experience",
+          "considerable damage",
           "a considerable difference"
         ]
       }
@@ -545,8 +545,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/kənˈviːniənt/",
-      "uk": "/kənˈviːniənt/"
+      "uk": "/kənˈviːniənt/",
+      "us": "/kənˈviːniənt/"
     },
     "kind": "word",
     "senses": [
@@ -561,7 +561,7 @@
             "level": 1
           },
           {
-            "cloze": "This clinic is ____ to campus; students can walk there between classes without taking a bus.",
+            "cloze": "This clinic is ____ to campus; a student can walk there between classes without taking a bus.",
             "translation": "这家诊所离校园很近，就诊很方便，学生课间步行就能到，不必乘公共汽车。",
             "level": 2
           },
@@ -572,9 +572,9 @@
           }
         ],
         "distractors": [
-          "significant",
-          "minor",
-          "decent"
+          "practical",
+          "temporary",
+          "remote"
         ],
         "collocations": [
           "a convenient location",

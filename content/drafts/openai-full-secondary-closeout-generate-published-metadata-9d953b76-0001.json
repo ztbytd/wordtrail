@@ -452,9 +452,9 @@
           }
         ],
         "distractors": [
-          "favor",
-          "direction",
-          "option"
+          "option",
+          "fault",
+          "property"
         ],
         "collocations": [
           "feel pleasure",
@@ -1025,38 +1025,43 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/ˌsiːniˈɒrəti/",
-      "us": "/siːˈnjɔːrəti/"
+      "uk": "/ˌsiː.niˈɒr.ə.ti/",
+      "us": "/siːˈnjɔːr.ə.t̬i/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "seniority",
         "pos": "n.",
-        "meaning": "参考义“长辈”有误：此词不是指人的名词，不能据此编写真实的该义例句或搭配。所列语境仅提示这一限制，不教授其他义项。",
+        "meaning": "资历（由服务年限形成的资格或优先权）",
         "contexts": [
           {
-            "cloze": "The nine-letter noun ____ begins with 'senior', but it cannot mean an older relative.",
-            "translation": "空缺处的九字母名词以表示年长的词开头，但不能表示年长的亲属。",
+            "cloze": "Our union measures ____ in years of service, not job performance.",
+            "translation": "我们工会按服务年限而非工作表现来衡量资历。",
             "level": 1
           },
           {
-            "cloze": "Do not use ____ for an elder: its '-ity' ending marks an abstract noun.",
-            "translation": "不要用空缺处的词称呼长辈：它的词尾表明它是抽象名词。",
+            "cloze": "Holiday priority follows ____, calculated from hiring dates rather than performance reviews.",
+            "translation": "休假的优先权按资历确定，资历根据入职日期而非绩效评估计算。",
             "level": 2
           },
           {
-            "cloze": "Although ____ contains 'senior', its abstract noun ending prevents using it as a person's title.",
-            "translation": "虽然空缺处的词包含表示年长的词，但它的抽象名词词尾使它不能用作对人的称谓。",
+            "cloze": "Transferred workers retain their ____, so their previous service still counts toward promotion priority.",
+            "translation": "调岗的员工保留原有资历，因此他们此前的服务年限仍计入晋升优先权的考量。",
             "level": 3
           }
         ],
         "distractors": [
-          "therapy",
-          "trick",
-          "basis"
+          "feedback",
+          "process",
+          "command"
         ],
-        "collocations": []
+        "collocations": [
+          "years of seniority",
+          "retain seniority",
+          "seniority rights",
+          "based on seniority"
+        ]
       }
     ]
   },

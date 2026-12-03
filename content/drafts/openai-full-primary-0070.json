@@ -245,44 +245,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/sper/",
-      "uk": "/speə/"
+      "uk": "/speə/",
+      "us": "/sper/"
     },
-    "forms": [
-      "spares"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "spare",
-        "pos": "n.",
-        "meaning": "剩余",
+        "pos": "adj.",
+        "meaning": "备用的",
         "contexts": [
           {
-            "cloze": "With twelve chairs and eleven guests, we had one ____ left after everyone sat down.",
-            "translation": "十二把椅子坐了十一位客人，大家落座后还剩一把。",
+            "cloze": "A ____ battery means an extra battery reserved for replacing the one normally used.",
+            "translation": "备用电池指额外留存、用于替换平时使用的那块电池的电池。",
             "level": 1
           },
           {
-            "cloze": "Each child received a pencil, and the teacher handed the remaining ____ to me.",
-            "translation": "每个孩子都领到了一支铅笔，老师把剩下的一支给了我。",
+            "cloze": "We call this key ____ because it is an extra copy reserved for replacing the original.",
+            "translation": "我们称这把钥匙为备用钥匙，因为它是留作替换原钥匙的额外配钥匙。",
             "level": 2
           },
           {
-            "cloze": "Nine buttons filled eight holes, leaving one ____ unused on the sewing table.",
-            "translation": "九颗纽扣装满八个扣位，剩下的一颗没用，留在缝纫台上。",
+            "cloze": "Here, ____ describes a tire kept in reserve, not the main one currently fitted.",
+            "translation": "这里，备用的描述的是留存待用的轮胎，而不是目前装着的主要轮胎。",
             "level": 3
           }
         ],
         "distractors": [
-          "credit",
-          "profit",
-          "income"
+          "prime",
+          "significant",
+          "legal"
         ],
         "collocations": [
-          "one spare left",
-          "a spare left over",
-          "a few spares"
+          "a spare key",
+          "a spare tire",
+          "spare parts"
         ]
       }
     ]
@@ -389,44 +386,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈspɛʃəl/",
-      "uk": "/ˈspeʃəl/"
+      "uk": "/ˈspeʃəl/",
+      "us": "/ˈspeʃəl/"
     },
-    "forms": [
-      "specials"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "special",
-        "pos": "n.",
-        "meaning": "专辑",
+        "pos": "adj.",
+        "meaning": "特别的",
         "contexts": [
           {
-            "cloze": "The channel aired a one-hour music ____ featuring performances recorded especially for Christmas.",
-            "translation": "该频道播出了一部一小时的音乐专辑，收录了专为圣诞节录制的表演。",
+            "cloze": "This tool is ____ to this task; its custom shape makes it unsuitable for ordinary jobs.",
+            "translation": "这件工具是专用于这项任务的；其定制形状使它不适合普通工作。",
             "level": 1
           },
           {
-            "cloze": "This television ____ collects the singer's concert highlights into one ninety-minute broadcast.",
-            "translation": "这部电视专辑将那位歌手的演唱会精华汇集成一次九十分钟的播出内容。",
+            "cloze": "These customs are ____ to this village, unlike traditions shared across the whole region.",
+            "translation": "这些习俗是这个村子特有的，不同于整个地区共有的传统。",
             "level": 2
           },
           {
-            "cloze": "Unlike the weekly series, this documentary ____ aired once and covered the entire expedition.",
-            "translation": "与每周播出的系列节目不同，这部纪录专辑只播出一次，涵盖了整次探险。",
+            "cloze": "By '____ equipment,' we mean equipment designed for a particular purpose rather than general use.",
+            "translation": "我们所说的特殊设备，是指为某种特定用途而非一般用途设计的设备。",
             "level": 3
           }
         ],
         "distractors": [
-          "expression",
-          "operator",
-          "income"
+          "economic",
+          "marine",
+          "joint"
         ],
         "collocations": [
-          "a television special",
-          "a music special",
-          "a documentary special"
+          "special equipment",
+          "a special occasion",
+          "special permission"
         ]
       }
     ]
@@ -437,44 +431,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/spəˈsɪfɪk/",
-      "uk": "/spəˈsɪfɪk/"
+      "uk": "/spəˈsɪfɪk/",
+      "us": "/spəˈsɪfɪk/"
     },
-    "forms": [
-      "specifics"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "specific",
-        "pos": "n.",
-        "meaning": "特效药",
+        "pos": "adj.",
+        "meaning": "具体的",
         "contexts": [
           {
-            "cloze": "Doctors once regarded quinine as a ____ for malaria, not a universal cure.",
-            "translation": "医生曾把奎宁视为疟疾的特效药，而不是包治百病的药。",
+            "cloze": "The instruction is ____ about quantity, naming exactly one gram rather than merely saying 'some'.",
+            "translation": "这条说明对用量写得很具体，明确写出一克，而不只是说一些。",
             "level": 1
           },
           {
-            "cloze": "This drug is a ____ for one infection, not a treatment for every disease.",
-            "translation": "这种药是针对某一种感染的特效药，而非治疗所有疾病的药物。",
+            "cloze": "Please be ____ about the location: give a street address, not just a city.",
+            "translation": "请把地点说具体，给出街道地址，而不只是城市名称。",
             "level": 2
           },
           {
-            "cloze": "The laboratory seeks a ____ that kills this parasite without treating unrelated infections.",
-            "translation": "实验室正在寻找一种能杀死这种寄生虫、但不治疗其他无关感染的特效药。",
+            "cloze": "Her description is ____ about timing: it gives the exact minute, not merely 'later'.",
+            "translation": "她的描述把时间说得很具体，给出了确切的分钟数，而不只是说稍后。",
             "level": 3
           }
         ],
         "distractors": [
-          "profit",
-          "philosophy",
-          "relationship"
+          "central",
+          "prime",
+          "multiple"
         ],
         "collocations": [
-          "a specific for malaria",
-          "an effective specific",
-          "seek a specific"
+          "specific information",
+          "a specific instruction",
+          "be specific about"
         ]
       }
     ]

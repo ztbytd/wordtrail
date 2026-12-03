@@ -338,8 +338,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmɝːdɚ/",
-      "uk": "/ˈmɜːdə/"
+      "uk": "/ˈmɜːdə/",
+      "us": "/ˈmɝːdɚ/"
     },
     "forms": [
       "murders"
@@ -362,15 +362,15 @@
             "level": 2
           },
           {
-            "cloze": "Investigators established ____ after finding proof that the victim had been deliberately poisoned to death.",
-            "translation": "调查人员找到受害者被蓄意毒杀的证据后，认定这是谋杀。",
+            "cloze": "Intentionally poisoning someone to death is ____, not an accidental killing.",
+            "translation": "故意下毒致人死亡是谋杀，而非意外致死。",
             "level": 3
           }
         ],
         "distractors": [
-          "responsibility",
-          "adventure",
-          "investment"
+          "trial",
+          "debate",
+          "response"
         ],
         "collocations": [
           "commit murder",
@@ -434,8 +434,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmʌʃruːm/",
-      "uk": "/ˈmʌʃruːm/"
+      "uk": "/ˈmʌʃruːm/",
+      "us": "/ˈmʌʃruːm/"
     },
     "forms": [
       "mushrooms"
@@ -445,33 +445,33 @@
       {
         "id": "mushroom",
         "pos": "n.",
-        "meaning": "蘑菇形物",
+        "meaning": "蘑菇",
         "contexts": [
           {
-            "cloze": "The explosion produced a ____ of smoke, with a rounded cap above a narrow stem.",
-            "translation": "爆炸产生了一团蘑菇形烟雾，圆顶下方连着细长的烟柱。",
+            "cloze": "This ____ is a fungus with a fleshy cap and a stalk, not a plant.",
+            "translation": "这朵蘑菇是有肉质菌盖和菌柄的真菌，不是植物。",
             "level": 1
           },
           {
-            "cloze": "The fountain formed a ____ of water, its domed top spreading over a narrow column.",
-            "translation": "喷泉形成了蘑菇形水幕，穹顶般的顶部在细长水柱上方展开。",
+            "cloze": "Slice the edible ____ for soup, using both its cap and its stem.",
+            "translation": "把这朵可食用的蘑菇切片煮汤，菌盖和菌柄都用上。",
             "level": 2
           },
           {
-            "cloze": "The sculptor carved a wooden ____, complete with a broad cap and slender stem.",
-            "translation": "雕塑家刻了一件木制蘑菇形物，有宽大的伞盖和细长的柄。",
+            "cloze": "Look beneath the ____ cap to see the gills where this fungus produces spores.",
+            "translation": "看看蘑菇菌盖的下面，观察这种真菌产生孢子的菌褶。",
             "level": 3
           }
         ],
         "distractors": [
-          "base",
-          "dust",
-          "chart"
+          "gene",
+          "virus",
+          "reporter"
         ],
         "collocations": [
-          "a mushroom of smoke",
-          "a mushroom of water",
-          "a mushroom of cloud"
+          "an edible mushroom",
+          "a wild mushroom",
+          "mushroom soup"
         ]
       }
     ]
@@ -482,8 +482,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmjuːzɪk/",
-      "uk": "/ˈmjuːzɪk/"
+      "uk": "/ˈmjuːzɪk/",
+      "us": "/ˈmjuːzɪk/"
     },
     "kind": "word",
     "senses": [
@@ -493,25 +493,25 @@
         "meaning": "音乐",
         "contexts": [
           {
-            "cloze": "The violinist played instrumental ____, with melody and rhythm but no lyrics.",
-            "translation": "小提琴手演奏了器乐音乐，有旋律和节奏，但没有歌词。",
+            "cloze": "____ is the art of arranging sounds into melodies and rhythms, not merely producing one note.",
+            "translation": "音乐是将声音组织成旋律和节奏的艺术，而不只是发出一个音符。",
             "level": 1
           },
           {
-            "cloze": "We listened to live ____, hearing melodies rather than spoken conversation.",
-            "translation": "我们聆听现场音乐，听到的是旋律，而不是交谈声。",
+            "cloze": "Composers write ____ for orchestras to perform, arranging notes into melodies rather than sentences.",
+            "translation": "作曲家为管弦乐团创作音乐，将音符组织成旋律，而不是句子。",
             "level": 2
           },
           {
-            "cloze": "The orchestra's ____ filled the hall with melodies played on strings and brass.",
-            "translation": "管弦乐团的音乐响彻大厅，弦乐器和铜管乐器奏出动人的旋律。",
+            "cloze": "We studied ____ by singing scales and learning how notes form melodies and chords.",
+            "translation": "我们通过唱音阶并学习音符如何构成旋律与和弦来学习音乐。",
             "level": 3
           }
         ],
         "distractors": [
-          "series",
-          "construction",
-          "application"
+          "poetry",
+          "passion",
+          "transport"
         ],
         "collocations": [
           "listen to music",
@@ -527,8 +527,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/mʌst/",
-      "uk": "/mʌst/"
+      "uk": "/mʌst/",
+      "us": "/mʌst/"
     },
     "forms": [
       "musts"
@@ -538,11 +538,11 @@
       {
         "id": "must",
         "pos": "n.",
-        "meaning": "必须",
+        "meaning": "必须；必需的事物",
         "contexts": [
           {
-            "cloze": "A helmet is a ____ here: every cyclist must wear one.",
-            "translation": "头盔在这里是必须佩戴的装备：每位骑车人都得戴。",
+            "cloze": "A helmet is a ____ here: every cyclist is required to wear one.",
+            "translation": "在这里，头盔是必需装备：每位骑车人都必须佩戴。",
             "level": 1
           },
           {
@@ -552,14 +552,14 @@
           },
           {
             "cloze": "Clean drinking water is a ____ for survival, not a luxury.",
-            "translation": "清洁饮用水是生存所必须的，而不是奢侈品。",
+            "translation": "清洁饮用水是生存的必需品，而不是奢侈品。",
             "level": 3
           }
         ],
         "distractors": [
-          "limit",
-          "application",
-          "rental"
+          "credit",
+          "entrance",
+          "description"
         ],
         "collocations": [
           "an absolute must",
@@ -1004,8 +1004,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈneɪvi/",
-      "uk": "/ˈneɪvi/"
+      "uk": "/ˈneɪvi/",
+      "us": "/ˈneɪvi/"
     },
     "forms": [
       "navies"
@@ -1023,8 +1023,8 @@
             "level": 1
           },
           {
-            "cloze": "She joined the ____, choosing the sea service instead of the army or air force.",
-            "translation": "她加入了海军，选择了海上军种，而不是陆军或空军。",
+            "cloze": "She joined the ____, the sea branch of the armed forces, to serve aboard warships.",
+            "translation": "她加入了海军这一武装力量中的海上军种，在军舰上服役。",
             "level": 2
           },
           {
@@ -1034,9 +1034,9 @@
           }
         ],
         "distractors": [
-          "command",
-          "draft",
-          "construction"
+          "administration",
+          "entrance",
+          "description"
         ],
         "collocations": [
           "join the navy",

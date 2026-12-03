@@ -53,8 +53,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ðoʊz/",
-      "uk": "/ðəʊz/"
+      "uk": "/ðəʊz/",
+      "us": "/ðoʊz/"
     },
     "kind": "word",
     "senses": [
@@ -64,18 +64,18 @@
         "meaning": "那些",
         "contexts": [
           {
-            "cloze": "These cups are here, but ____ two cups are on the far shelf.",
-            "translation": "这些杯子在这里，而那些杯子有两个，放在远处的架子上。",
+            "cloze": "We own exactly three cups: this cup here and ____ cups on the far shelf.",
+            "translation": "我们总共只有三个杯子：这里的这个杯子，以及远处架子上的那些杯子。",
             "level": 1
           },
           {
-            "cloze": "Please fetch ____ three chairs across the hall, not these chairs beside me.",
-            "translation": "请把大厅另一头的那三把椅子搬来，不是我身边的这些椅子。",
+            "cloze": "We have just four chairs: one beside me and ____ chairs across the hall.",
+            "translation": "我们只有四把椅子：一把在我身旁，其余那些在大厅另一头。",
             "level": 2
           },
           {
-            "cloze": "I mean ____ four houses on the distant hill, not these houses beside us.",
-            "translation": "我指的是远处山上的那四栋房子，不是我们旁边的这些房子。",
+            "cloze": "The village has only five houses: this house here and ____ houses on the distant hill.",
+            "translation": "村里只有五栋房子：这里的这栋房子，以及远处山上的那些房子。",
             "level": 3
           }
         ],
@@ -98,8 +98,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ðoʊ/",
-      "uk": "/ðəʊ/"
+      "uk": "/ðəʊ/",
+      "us": "/ðoʊ/"
     },
     "kind": "word",
     "senses": [
@@ -109,25 +109,25 @@
         "meaning": "然而",
         "contexts": [
           {
-            "cloze": "This number looks odd; it is actually divisible by two, ____.",
-            "translation": "这个数看起来像奇数，然而它实际上能被二整除。",
+            "cloze": "Four is always divisible by four; two never is, ____.",
+            "translation": "四总能被四整除；然而，二永远不能。",
             "level": 1
           },
           {
-            "cloze": "The fraction looks complicated; it equals exactly one, ____.",
-            "translation": "这个分数看起来很复杂，然而它的值恰好等于一。",
+            "cloze": "Every positive number has a reciprocal; zero never does, ____.",
+            "translation": "每个正数都有倒数；然而，零永远没有倒数。",
             "level": 2
           },
           {
-            "cloze": "February can feel endless; it is the shortest month, ____.",
-            "translation": "二月可能让人觉得漫长无比，然而它是一年中最短的月份。",
+            "cloze": "Every square has four sides; no triangle ever does, ____.",
+            "translation": "每个正方形都有四条边；然而，任何三角形都不可能有四条边。",
             "level": 3
           }
         ],
         "distractors": [
           "first",
-          "partly",
-          "furthermore"
+          "already",
+          "partly"
         ],
         "collocations": []
       }

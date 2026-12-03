@@ -5,8 +5,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈeks reɪ/",
-      "uk": "/ˈeks reɪ/"
+      "uk": "/ˈeks reɪ/",
+      "us": "/ˈeks reɪ/"
     },
     "forms": [
       "x-rays",
@@ -24,7 +24,7 @@
         "contexts": [
           {
             "cloze": "To reveal hidden fractures, technicians ____ wrists using penetrating radiation.",
-            "translation": "为了发现隐蔽的骨折，技术人员利用具有穿透力的辐射对手腕进行X射线检查。",
+            "translation": "为了发现隐蔽的骨折，技术人员利用具有穿透力的X射线检查手腕。",
             "level": 1
           },
           {
@@ -34,14 +34,14 @@
           },
           {
             "cloze": "Airport inspectors ____ closed suitcases, using radiation to display their hidden contents.",
-            "translation": "机场安检人员用X射线检查合着的行李箱，利用辐射显示箱内隐藏的物品。",
+            "translation": "机场安检人员用X射线检查未打开的行李箱，利用射线显示箱内隐藏的物品。",
             "level": 3
           }
         ],
         "distractors": [
+          "remove",
           "replace",
-          "reduce",
-          "protect"
+          "purchase"
         ],
         "collocations": [
           "x-ray a wrist",

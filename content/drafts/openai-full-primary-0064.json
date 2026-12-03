@@ -293,8 +293,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/skɑr/",
-      "uk": "/skɑː/"
+      "uk": "/skɑː/",
+      "us": "/skɑr/"
     },
     "forms": [
       "scars"
@@ -323,9 +323,9 @@
           }
         ],
         "distractors": [
-          "growth",
-          "element",
-          "core"
+          "protection",
+          "estate",
+          "debt"
         ],
         "collocations": [
           "leave a scar",
@@ -434,8 +434,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/siːn/",
-      "uk": "/siːn/"
+      "uk": "/siːn/",
+      "us": "/siːn/"
     },
     "forms": [
       "scenes"
@@ -445,7 +445,7 @@
       {
         "id": "scene",
         "pos": "n.",
-        "meaning": "场",
+        "meaning": "场（戏剧中一幕内的一个段落）",
         "contexts": [
           {
             "cloze": "Each ____ in this play is a subdivision of an act, with its own setting.",
@@ -453,25 +453,25 @@
             "level": 1
           },
           {
-            "cloze": "The director shouted 'Cut!' after filming the final ____, where the detective reveals the murderer.",
-            "translation": "拍完侦探揭露凶手的最后一场戏后，导演喊了停。",
+            "cloze": "The script labels this section 'Act Two, ____ One'; it ends when the curtain falls.",
+            "translation": "剧本将这一部分标为第二幕第一场，落幕时这一场结束。",
             "level": 2
           },
           {
-            "cloze": "For this ____, the actors rehearse one continuous episode set in the castle kitchen.",
-            "translation": "为了排练这一场戏，演员们练习了一段发生在城堡厨房里的连续情节。",
+            "cloze": "In this script, each ____ is numbered within an act and ends with a blackout.",
+            "translation": "在这个剧本中，每一场都在所属的一幕内编号，并以灯光熄灭结束。",
             "level": 3
           }
         ],
         "distractors": [
-          "description",
-          "element",
+          "edition",
+          "poetry",
           "core"
         ],
         "collocations": [
           "the opening scene",
-          "film a scene",
-          "rehearse a scene"
+          "rehearse a scene",
+          "a scene in a play"
         ]
       }
     ]
@@ -530,8 +530,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/skoʊp/",
-      "uk": "/skəʊp/"
+      "uk": "/skəʊp/",
+      "us": "/skoʊp/"
     },
     "forms": [
       "scopes"
@@ -544,30 +544,30 @@
         "meaning": "范围",
         "contexts": [
           {
-            "cloze": "The study's ____ covers three coastal cities, excluding all inland areas from investigation.",
-            "translation": "这项研究的范围涵盖三个沿海城市，所有内陆地区均不在调查之列。",
+            "cloze": "The study is limited in ____ to coastal cities; its findings do not cover inland areas.",
+            "translation": "这项研究的范围仅限于沿海城市，其研究结果不涵盖内陆地区。",
             "level": 1
           },
           {
-            "cloze": "Questions about salaries fall outside our ____; this review examines safety procedures only.",
-            "translation": "薪资问题不在我们的审查范围内；此次审查只涉及安全规程。",
+            "cloze": "This review is narrow in ____: it examines safety procedures, not salaries or working hours.",
+            "translation": "此次审查的范围很窄：只检查安全规程，不涉及薪资或工作时间。",
             "level": 2
           },
           {
-            "cloze": "We narrowed the project's ____ from all marine life to coral species alone.",
-            "translation": "我们把项目范围从所有海洋生物缩小到仅限珊瑚物种。",
+            "cloze": "The ____ of this inquiry means its coverage, not how long the investigation lasts.",
+            "translation": "这次调查的范围指的是它涵盖的内容，而不是调查持续的时间。",
             "level": 3
           }
         ],
         "distractors": [
-          "fortune",
-          "discount",
-          "grant"
+          "issue",
+          "proposal",
+          "length"
         ],
         "collocations": [
-          "within the scope",
-          "outside the scope",
-          "narrow the scope"
+          "within the scope of",
+          "limited in scope",
+          "the scope of a study"
         ]
       }
     ]
@@ -578,8 +578,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/skɔr/",
-      "uk": "/skɔː/"
+      "uk": "/skɔː/",
+      "us": "/skɔr/"
     },
     "forms": [
       "scores"
@@ -589,11 +589,11 @@
       {
         "id": "score",
         "pos": "n.",
-        "meaning": "得分；比分",
+        "meaning": "得分",
         "contexts": [
           {
-            "cloze": "The final ____ was three goals to two, giving the visitors a narrow victory.",
-            "translation": "最终比分是三比二，客队险胜。",
+            "cloze": "His game ____ rose from ten points to twelve after he earned two more points.",
+            "translation": "他又获得两分后，比赛得分从十分升到了十二分。",
             "level": 1
           },
           {
@@ -602,20 +602,20 @@
             "level": 2
           },
           {
-            "cloze": "The scoreboard showed a ____ of zero to zero, with neither team having scored.",
-            "translation": "记分牌显示比分为零比零，两队都尚未得分。",
+            "cloze": "The displayed ____ was zero points for each team, so the match remained tied.",
+            "translation": "显示的得分是两队各零分，因此比赛仍是平局。",
             "level": 3
           }
         ],
         "distractors": [
-          "fortune",
-          "injury",
-          "discount"
+          "length",
+          "draft",
+          "proposal"
         ],
         "collocations": [
           "a high score",
-          "the final score",
-          "an exam score"
+          "an exam score",
+          "a perfect score"
         ]
       }
     ]

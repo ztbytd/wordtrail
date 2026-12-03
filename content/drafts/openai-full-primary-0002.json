@@ -614,8 +614,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈbæk.ʌp/",
-      "uk": "/ˈbæk.ʌp/"
+      "uk": "/ˈbækʌp/",
+      "us": "/ˈbækʌp/"
     },
     "forms": [
       "backups"
@@ -625,33 +625,33 @@
       {
         "id": "backup",
         "pos": "n.",
-        "meaning": "倒车",
+        "meaning": "备份",
         "contexts": [
           {
-            "cloze": "The car's ____ was a backward movement, not a turn or a stop.",
-            "translation": "汽车的倒车是向后移动，而不是转弯或停车。",
+            "cloze": "Create a ____ of the folder, keeping an identical copy on a separate drive.",
+            "translation": "为这个文件夹创建备份，在另一个驱动器上保留完全相同的副本。",
             "level": 1
           },
           {
-            "cloze": "During the truck's ____, it traveled backward toward the loading dock.",
-            "translation": "卡车倒车时，向后驶向装卸平台。",
+            "cloze": "Use the ____ to restore the missing file; it contains a copy of the original.",
+            "translation": "使用备份恢复丢失的文件；其中保存着原文件的副本。",
             "level": 2
           },
           {
-            "cloze": "The bus completed a slow ____, moving rearward out of the narrow driveway.",
-            "translation": "公共汽车缓慢完成了一次倒车，向后驶出了狭窄的车道。",
+            "cloze": "Keep yesterday's database ____ unchanged so its copied data remains available for recovery.",
+            "translation": "保持昨天的数据库备份不变，以便其中复制的数据仍可用于恢复。",
             "level": 3
           }
         ],
         "distractors": [
-          "command",
-          "distribution",
-          "storage"
+          "virus",
+          "insurance",
+          "guarantee"
         ],
         "collocations": [
-          "a slow backup",
-          "a careful backup",
-          "a straight backup"
+          "create a backup",
+          "restore from a backup",
+          "a backup copy"
         ]
       }
     ]
@@ -755,8 +755,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/bæɡ/",
-      "uk": "/bæɡ/"
+      "uk": "/bæɡ/",
+      "us": "/bæɡ/"
     },
     "forms": [
       "bags"
@@ -780,14 +780,14 @@
           },
           {
             "cloze": "This cloth ____ folds flat when you finish carrying your shopping.",
-            "translation": "这个布袋装完买来的东西后可以折平。",
+            "translation": "用这个布袋提完买来的东西后，可以把它折平。",
             "level": 3
           }
         ],
         "distractors": [
-          "bone",
-          "chamber",
-          "executive"
+          "column",
+          "merchant",
+          "request"
         ],
         "collocations": [
           "a paper bag",

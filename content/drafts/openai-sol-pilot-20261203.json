@@ -17,11 +17,11 @@
       {
         "id": "basket",
         "pos": "n.",
-        "meaning": "篮子",
+        "meaning": "篮",
         "contexts": [
           {
             "cloze": "She carried apples in a woven ____ with handles, sides, and a closed bottom.",
-            "translation": "她用一个编织篮子装苹果，篮子有提手、侧壁和封闭的底部。",
+            "translation": "她用一个有提手、侧壁和封闭底部的编织篮子装苹果。",
             "level": 1
           },
           {
@@ -36,9 +36,9 @@
           }
         ],
         "distractors": [
-          "tank",
-          "pipe",
-          "sheet"
+          "scale",
+          "engine",
+          "corporation"
         ],
         "collocations": [
           "a wicker basket",
@@ -70,7 +70,7 @@
         "contexts": [
           {
             "cloze": "The lamp hangs from the ____, the flat surface closing the top of this room.",
-            "translation": "灯悬挂在天花板上，天花板是封住这个房间顶部的平面。",
+            "translation": "灯悬挂在天花板上，天花板是封住房间顶部的平面。",
             "level": 1
           },
           {
@@ -86,8 +86,8 @@
         ],
         "distractors": [
           "counter",
-          "platform",
-          "column"
+          "branch",
+          "region"
         ],
         "collocations": [
           "a high ceiling",
@@ -115,28 +115,28 @@
       {
         "id": "elephant",
         "pos": "n.",
-        "meaning": "大象",
+        "meaning": "象",
         "contexts": [
           {
             "cloze": "The ____ used its long trunk to lift a branch while standing on four huge legs.",
-            "translation": "这头大象站在四条粗大的腿上，用长鼻子举起了一根树枝。",
+            "translation": "这头象站在四条粗大的腿上，用长鼻子举起了一根树枝。",
             "level": 1
           },
           {
             "cloze": "We watched the ____ spray water from its long trunk over its enormous body.",
-            "translation": "我们看着这头大象从长鼻子里喷出水，洒在它庞大的身躯上。",
+            "translation": "我们看着这头象从长鼻子里喷出水，洒在它庞大的身躯上。",
             "level": 2
           },
           {
-            "cloze": "The keeper checked the ____ for injuries around its tusks.",
-            "translation": "饲养员检查了这头大象的象牙周围是否有伤。",
+            "cloze": "The keeper checked the ____ for injuries around its tusks and along its long trunk.",
+            "translation": "饲养员检查了这头象的象牙周围和长鼻子上是否有伤。",
             "level": 3
           }
         ],
         "distractors": [
-          "actor",
-          "chef",
-          "merchant"
+          "branch",
+          "counter",
+          "facility"
         ],
         "collocations": [
           "an elephant herd",
@@ -180,9 +180,9 @@
           }
         ],
         "distractors": [
-          "protein",
-          "fuel",
-          "leather"
+          "apartment",
+          "target",
+          "range"
         ],
         "collocations": [
           "wheat flour",
@@ -229,9 +229,9 @@
           }
         ],
         "distractors": [
-          "clinic",
-          "studio",
-          "temple"
+          "apartment",
+          "target",
+          "presentation"
         ],
         "collocations": [
           "a car factory",
@@ -261,28 +261,28 @@
       {
         "id": "borrow",
         "pos": "v.",
-        "meaning": "借入；借用",
+        "meaning": "借用",
         "contexts": [
           {
-            "cloze": "May I ____ your ladder for free and return it this afternoon?",
-            "translation": "我可以免费借用你的梯子，今天下午归还吗？",
+            "cloze": "May I ____ your ladder rather than rent it, and return it this afternoon?",
+            "translation": "我可以借用而不是租用你的梯子，今天下午归还吗？",
             "level": 1
           },
           {
-            "cloze": "Can I ____ your umbrella for free and return it when the rain stops?",
-            "translation": "我可以免费借用你的伞，雨停后归还吗？",
+            "cloze": "Can I ____ your umbrella, not rent it, and give it back after the rain?",
+            "translation": "我可以借用而不是租用你的伞，雨停后归还吗？",
             "level": 2
           },
           {
-            "cloze": "We can ____ the club's tent without paying, provided we return it after camping.",
-            "translation": "我们可以免费借用俱乐部的帐篷，前提是露营后归还。",
+            "cloze": "We can ____ the club's tent, not rent it, if we return it after camping.",
+            "translation": "只要露营后归还，我们就可以借用而不是租用俱乐部的帐篷。",
             "level": 3
           }
         ],
         "distractors": [
-          "purchase",
-          "define",
-          "quote"
+          "hire",
+          "recognize",
+          "blame"
         ],
         "collocations": [
           "borrow a ladder",

@@ -381,24 +381,24 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈseldəm/",
-      "uk": "/ˈseldəm/"
+      "uk": "/ˈsel.dəm/",
+      "us": "/ˈsel.dəm/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "seldom",
-        "pos": "adj.",
-        "meaning": "不常的（参考词性有误：此义实际作副词，表示“不常”）",
+        "pos": "adv.",
+        "meaning": "很少",
         "contexts": [
           {
-            "cloze": "Unlike daily commuters, we ____ take this train—only once every few years.",
-            "translation": "与每天通勤的人不同，我们不常乘坐这趟列车，每隔几年才坐一次。",
+            "cloze": "Unlike daily commuters, we take this train so ____ that years pass between journeys.",
+            "translation": "与每天通勤的人不同，我们很少乘坐这趟列车，两次乘车往往相隔数年。",
             "level": 1
           },
           {
-            "cloze": "Despite owning an oven, they ____ bake bread, perhaps twice a year.",
-            "translation": "尽管有烤箱，他们却不常烤面包，大概一年只烤两次。",
+            "cloze": "They bake bread so ____—only twice a year—that their oven usually sits unused.",
+            "translation": "他们很少烤面包，一年只烤两次，所以烤箱通常闲置着。",
             "level": 2
           },
           {
@@ -408,9 +408,9 @@
           }
         ],
         "distractors": [
-          "relevant",
-          "tough",
-          "alternative"
+          "hence",
+          "shortly",
+          "namely"
         ],
         "collocations": [
           "seldom seen",
@@ -471,8 +471,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsɪriəs/",
-      "uk": "/ˈsɪəriəs/"
+      "uk": "/ˈsɪəriəs/",
+      "us": "/ˈsɪriəs/"
     },
     "kind": "word",
     "senses": [
@@ -487,20 +487,20 @@
             "level": 1
           },
           {
-            "cloze": "The ceremony was ____ in tone: solemn rather than playful, with no joking.",
-            "translation": "仪式的基调是严肃的，庄重而非轻松嬉闹，没有人开玩笑。",
+            "cloze": "A ____ tone, meaning solemn and free of joking, suits this formal remembrance ceremony.",
+            "translation": "严肃的语气，也就是庄重而不带玩笑的语气，适合这场正式的纪念仪式。",
             "level": 2
           },
           {
-            "cloze": "Please be ____ about this discussion; treat it solemnly instead of making jokes.",
-            "translation": "请严肃对待这次讨论，认真交流，不要开玩笑。",
+            "cloze": "In this discussion, being ____ means treating the subject solemnly and refusing to joke.",
+            "translation": "在这次讨论中，保持严肃意味着郑重对待这个话题，不开玩笑。",
             "level": 3
           }
         ],
         "distractors": [
-          "alert",
-          "romantic",
-          "mental"
+          "reasonable",
+          "odd",
+          "senior"
         ],
         "collocations": [
           "a serious expression",
@@ -937,8 +937,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈslendər/",
-      "uk": "/ˈslendə/"
+      "uk": "/ˈslendə/",
+      "us": "/ˈslendər/"
     },
     "forms": [
       "slenderer",
@@ -952,25 +952,25 @@
         "meaning": "苗条的",
         "contexts": [
           {
-            "cloze": "The dancer is ____ in build, with a narrow waist and thin arms.",
-            "translation": "这位舞者身材苗条，腰细，手臂也细。",
+            "cloze": "The tailor describes this build as ____: that means slim, narrow, and not stocky.",
+            "translation": "裁缝把这种身材描述为苗条，也就是纤瘦、窄细而不粗壮。",
             "level": 1
           },
           {
-            "cloze": "His body is ____ rather than stocky, with long limbs and little body fat.",
-            "translation": "他的身材苗条而非粗壮，四肢修长，体脂很少。",
+            "cloze": "In this portrait, ____ describes the sitter's slim figure and narrow waist, not a broad build.",
+            "translation": "在这幅肖像中，苗条描述的是画中人纤瘦的体形和细腰，而非宽壮的身材。",
             "level": 2
           },
           {
-            "cloze": "She is ____ rather than broad, with a narrow waist and delicate limbs.",
-            "translation": "她身材苗条而不宽壮，腰细，四肢纤细。",
+            "cloze": "For this dancer, ____ describes a slim body with delicate limbs, rather than a stocky physique.",
+            "translation": "对这位舞者而言，苗条描述的是纤瘦的身体和纤细的四肢，而非粗壮的体格。",
             "level": 3
           }
         ],
         "distractors": [
-          "broad",
-          "minimum",
-          "likely"
+          "massive",
+          "senior",
+          "odd"
         ],
         "collocations": [
           "a slender figure",
@@ -986,8 +986,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/slɪm/",
-      "uk": "/slɪm/"
+      "uk": "/slɪm/",
+      "us": "/slɪm/"
     },
     "forms": [
       "slimmer",
@@ -1001,25 +1001,25 @@
         "meaning": "瘦的",
         "contexts": [
           {
-            "cloze": "He is ____ in build, not broad, with little fat around his waist.",
-            "translation": "他体型偏瘦，并不宽壮，腰部脂肪很少。",
+            "cloze": "In a body description, ____ means thin and lean, not large or unusually striking.",
+            "translation": "描述体型时，瘦的指身体纤细、脂肪少，而不是体型庞大或格外引人注目。",
             "level": 1
           },
           {
-            "cloze": "Her body is ____ rather than bulky, with narrow hips and little fat.",
-            "translation": "她身材偏瘦而不粗壮，胯部窄，脂肪少。",
+            "cloze": "Calling a waist ____ means it is narrow with little fat, not broad or unusually shaped.",
+            "translation": "说腰部瘦，是指腰细、脂肪少，而不是腰围宽大或形状奇特。",
             "level": 2
           },
           {
-            "cloze": "She remains ____ around the waist, with no excess fat beneath her fitted shirt.",
-            "translation": "她的腰部依然很瘦，合身的衬衫下没有多余的脂肪。",
+            "cloze": "A ____ figure is, by definition, slender rather than bulky, regardless of how distinctive it looks.",
+            "translation": "瘦的身材按定义是纤细而非粗壮的，与外形是否独特无关。",
             "level": 3
           }
         ],
         "distractors": [
-          "broad",
-          "essential",
-          "minimum"
+          "massive",
+          "unique",
+          "dramatic"
         ],
         "collocations": [
           "a slim figure",

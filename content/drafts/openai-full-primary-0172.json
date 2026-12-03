@@ -459,8 +459,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌremɪˈnɪsənt/",
-      "uk": "/ˌremɪˈnɪsənt/"
+      "uk": "/ˌremɪˈnɪsənt/",
+      "us": "/ˌremɪˈnɪsənt/"
     },
     "kind": "word",
     "senses": [
@@ -470,30 +470,30 @@
         "meaning": "回忆的",
         "contexts": [
           {
-            "cloze": "She sounded ____ rather than forward-looking, dwelling on childhood memories instead of future plans.",
-            "translation": "她的语气充满回忆而非展望，念念不忘的是童年往事，而不是未来计划。",
+            "cloze": "His tone grew warmly ____ as he fondly recalled schooldays and described his childhood friends.",
+            "translation": "他深情地回想学生时代、描述童年好友时，语气渐渐充满温暖的回忆。",
             "level": 1
           },
           {
-            "cloze": "His tone grew ____ as he fondly recalled schooldays and described his childhood friends.",
-            "translation": "他深情地回想学生时代、描述童年好友时，语气渐渐充满了回忆。",
+            "cloze": "Grandma became happily ____ about her youth, affectionately recounting adventures she had shared with friends.",
+            "translation": "奶奶愉快地回忆起自己的青春，满怀深情地讲述曾与朋友共同经历的冒险。",
             "level": 2
           },
           {
-            "cloze": "In a ____ mood, Grandma looked back on her youth and recounted long-forgotten adventures.",
-            "translation": "奶奶沉浸在回忆的情绪中，回顾自己的青春，讲述早已淡忘的冒险经历。",
+            "cloze": "Over old photographs, she grew gently ____, lovingly recalling family holidays from long ago.",
+            "translation": "看着老照片，她温柔地沉浸在回忆中，满怀爱意地回想很久以前的家庭假期。",
             "level": 3
           }
         ],
         "distractors": [
-          "rare",
-          "immediate",
-          "alternative"
+          "instant",
+          "junior",
+          "acid"
         ],
         "collocations": [
           "a reminiscent mood",
           "a reminiscent tone",
-          "sound reminiscent"
+          "grow reminiscent"
         ]
       }
     ]
@@ -683,41 +683,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈroʊteɪt/",
-      "uk": "/ˈrəʊteɪt/"
+      "uk": "/rəʊˈteɪt/",
+      "us": "/ˈroʊ.teɪt/"
     },
+    "forms": [
+      "rotates",
+      "rotated",
+      "rotating"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "rotate",
-        "pos": "adj.",
-        "meaning": "辐状的",
+        "pos": "v.",
+        "meaning": "旋转",
         "contexts": [
           {
-            "cloze": "Botanists use ____ to mean wheel-shaped, with petals spreading outward from a short central tube.",
-            "translation": "植物学家用辐状的表示形似车轮，花瓣从中央的短筒向外展开。",
+            "cloze": "Use the handle to ____ the wheel clockwise around its fixed central axle.",
+            "translation": "用手柄让轮子绕固定的中心轴顺时针旋转。",
             "level": 1
           },
           {
-            "cloze": "The diagram labels this corolla ____, meaning flat and circular, with lobes radiating like spokes.",
-            "translation": "图中将这个花冠标为辐状的，意思是扁平而圆，裂片像轮辐一样向外伸展。",
+            "cloze": "To increase the volume, ____ the round knob clockwise through a quarter turn.",
+            "translation": "要调高音量，就把圆形旋钮顺时针旋转四分之一圈。",
             "level": 2
           },
           {
-            "cloze": "In this flower description, ____ denotes a wheel-like corolla, not a long tubular one.",
-            "translation": "在这段花朵描述中，辐状的指花冠形似车轮，而非长筒状。",
+            "cloze": "Gently ____ the globe around its tilted axis until your country comes into view.",
+            "translation": "轻轻转动地球仪，让它绕倾斜的轴旋转，直到你的国家出现在眼前。",
             "level": 3
           }
         ],
         "distractors": [
-          "complex",
-          "joint",
-          "permanent"
+          "purchase",
+          "update",
+          "affect"
         ],
         "collocations": [
-          "rotate corolla",
-          "rotate flower",
-          "rotate form"
+          "rotate clockwise",
+          "rotate around an axis",
+          "rotate a wheel"
         ]
       }
     ]
@@ -863,41 +868,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈseɡrɪɡət/",
-      "uk": "/ˈseɡrɪɡət/"
+      "uk": "/ˈseɡ.rɪ.ɡeɪt/",
+      "us": "/ˈseɡ.rə.ɡeɪt/"
     },
+    "forms": [
+      "segregates",
+      "segregated",
+      "segregating"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "segregate",
-        "pos": "adj.",
-        "meaning": "分离的（罕见形容词用法）",
+        "pos": "v.",
+        "meaning": "使隔离",
         "contexts": [
           {
-            "cloze": "In this older text, ____ means separate, with each group kept apart from the others.",
-            "translation": "在这篇较早的文本中，分离的表示各自独立，每个群体都与其他群体隔开。",
+            "cloze": "The discriminatory rules ____ children into separate classrooms by race, preventing them from learning together.",
+            "translation": "这些歧视性规定按种族把儿童隔离在不同教室里，不让他们一起学习。",
             "level": 1
           },
           {
-            "cloze": "The historian uses ____ to mean physically separate, describing communities occupying different, isolated settlements.",
-            "translation": "这位历史学家用分离的表示空间上彼此隔开，描述居住在不同孤立聚落中的群体。",
+            "cloze": "Officials must not ____ residents into separate districts by ethnicity or forbid contact between groups.",
+            "translation": "官员不得按族群把居民隔离在不同地区，也不得禁止群体之间接触。",
             "level": 2
           },
           {
-            "cloze": "Here, ____ explicitly means existing apart: the two populations remain isolated rather than forming one group.",
-            "translation": "这里，分离的明确表示分开存在：两个种群保持隔离，而不是形成一个群体。",
+            "cloze": "These policies ____ prisoners into separate cell blocks by religion, keeping the groups apart.",
+            "translation": "这些政策按宗教信仰把囚犯隔离在不同监区，使各群体彼此分开。",
             "level": 3
           }
         ],
         "distractors": [
-          "joint",
-          "global",
-          "complex"
+          "quote",
+          "update",
+          "affect"
         ],
         "collocations": [
-          "segregate group",
-          "segregate population",
-          "segregate community"
+          "segregate people by race",
+          "segregate prisoners",
+          "segregate students by religion"
         ]
       }
     ]
@@ -957,8 +967,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ʃruːd/",
-      "uk": "/ʃruːd/"
+      "uk": "/ʃruːd/",
+      "us": "/ʃruːd/"
     },
     "forms": [
       "shrewder",
@@ -972,25 +982,25 @@
         "meaning": "精明的",
         "contexts": [
           {
-            "cloze": "She was ____ enough to detect the hidden fee and negotiate its removal.",
-            "translation": "她很精明，识破了隐藏收费，还通过协商免除了这笔费用。",
+            "cloze": "She was ____ at detecting hidden fees and negotiating their removal before signing.",
+            "translation": "她善于精明地识别隐藏收费，并在签字前通过协商免除这些费用。",
             "level": 1
           },
           {
             "cloze": "He proved ____ at bargaining, spotting the seller's urgency and securing a substantial discount.",
-            "translation": "他很善于精明地讨价还价，看出卖家急于出手，便争取到了很大的折扣。",
+            "translation": "他在讨价还价时表现得很精明，看出卖家急于出手，争取到了很大的折扣。",
             "level": 2
           },
           {
-            "cloze": "Her ____ business judgment exposed the inflated valuation before she committed any money.",
-            "translation": "她精明的商业判断使她在投入任何资金之前就识破了虚高的估值。",
+            "cloze": "Her adviser was ____ at valuing businesses, detecting inflated forecasts before recommending any investment.",
+            "translation": "她的顾问在企业估值方面很精明，在提出任何投资建议之前就识破了夸大的预测。",
             "level": 3
           }
         ],
         "distractors": [
-          "amateur",
-          "current",
-          "rare"
+          "instant",
+          "junior",
+          "visual"
         ],
         "collocations": [
           "shrewd judgment",
@@ -1104,33 +1114,33 @@
       {
         "id": "stark",
         "pos": "adj.",
-        "meaning": "僵硬的",
+        "meaning": "严酷而无法回避的（事实或现实）",
         "contexts": [
           {
-            "cloze": "The corpse lay ____ on the slab, its joints locked by rigor mortis.",
-            "translation": "尸体僵硬地躺在石台上，关节因尸僵而无法活动。",
+            "cloze": "The ____ reality is that these starving children will die without food, whatever we wish.",
+            "translation": "严酷的现实是，无论我们多么希望情况不同，这些饥饿的孩子没有食物就会死去。",
             "level": 1
           },
           {
-            "cloze": "The rabbit's body was ____ after freezing overnight, its legs rigid and unbending.",
-            "translation": "兔子的尸体冻了一夜后变得僵硬，四肢硬得无法弯曲。",
+            "cloze": "The ____ fact was that bankruptcy would close the factory and leave every worker unemployed.",
+            "translation": "严酷的事实是，破产将使工厂关闭，让每一位工人都失业。",
             "level": 2
           },
           {
-            "cloze": "They found the climber ____ with cold, his frozen limbs impossible to bend.",
-            "translation": "他们发现那名登山者已经冻僵，冻硬的四肢无法弯曲。",
+            "cloze": "They confronted the ____ truth that no rescue could arrive before their oxygen ran out.",
+            "translation": "他们面对着这个严酷的事实：在氧气耗尽之前，不可能有救援到达。",
             "level": 3
           }
         ],
         "distractors": [
-          "amateur",
-          "current",
-          "previous"
+          "ideal",
+          "romantic",
+          "fancy"
         ],
         "collocations": [
-          "stark with cold",
-          "lie stark",
-          "a stark corpse"
+          "stark reality",
+          "a stark truth",
+          "a stark fact"
         ]
       }
     ]

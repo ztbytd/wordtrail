@@ -5,44 +5,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/stɝːn/",
-      "uk": "/stɜːn/"
+      "uk": "/stɜːn/",
+      "us": "/stɝːn/"
     },
     "forms": [
-      "sterns"
+      "sterner",
+      "sternest"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "stern",
-        "pos": "n.",
-        "meaning": "尾部",
+        "pos": "adj.",
+        "meaning": "严厉的",
         "contexts": [
           {
-            "cloze": "The ____ is the ship's rear end, whereas the bow is its front.",
-            "translation": "船尾是船的后端，而船头是船的前端。",
+            "cloze": "Her usual warning was ____: plain, unemotional, and strict about allowing no exceptions.",
+            "translation": "她像往常一样发出了严厉的警告：措辞朴实，不带感情色彩，并严格要求不许有任何例外。",
             "level": 1
           },
           {
-            "cloze": "A wave struck the ____, the back of the boat opposite its pointed bow.",
-            "translation": "一个浪头打中了船尾，也就是与尖尖的船头相对的船后部。",
+            "cloze": "His usual expression was ____: unemotional and unsmiling, conveying strict disapproval without theatrical gestures.",
+            "translation": "他像往常一样表情严厉：不带感情，也没有笑容，不用夸张的动作就传达出严肃的反对态度。",
             "level": 2
           },
           {
-            "cloze": "From the ____, our boat's rear end, we watched its wake stretch behind us.",
-            "translation": "我们站在船尾，也就是船的后端，看着航迹向身后延伸。",
+            "cloze": "The routine reprimand sounded ____: plain and unemotional, but firmly insisting on immediate obedience.",
+            "translation": "这次例行训斥听起来很严厉：措辞朴实，不带感情色彩，却坚决要求立即服从。",
             "level": 3
           }
         ],
         "distractors": [
-          "chamber",
-          "access",
-          "resistance"
+          "emotional",
+          "fancy",
+          "rare"
         ],
         "collocations": [
-          "at the stern",
-          "the ship's stern",
-          "from bow to stern"
+          "a stern warning",
+          "a stern expression",
+          "a stern reprimand"
         ]
       }
     ]
@@ -293,8 +294,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/streɪ/",
-      "uk": "/streɪ/"
+      "uk": "/streɪ/",
+      "us": "/streɪ/"
     },
     "forms": [
       "strays"
@@ -323,9 +324,9 @@
           }
         ],
         "distractors": [
-          "witness",
-          "property",
-          "presence"
+          "bone",
+          "image",
+          "base"
         ],
         "collocations": [
           "a wandering stray",
@@ -866,8 +867,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌsuːpərɪnˈtendənt/",
-      "uk": "/ˌsuːpərɪnˈtendənt/"
+      "uk": "/ˌsuːpərɪnˈtendənt/",
+      "us": "/ˌsuːpərɪnˈtendənt/"
     },
     "forms": [
       "superintendents"
@@ -880,30 +881,30 @@
         "meaning": "监督人",
         "contexts": [
           {
-            "cloze": "The site ____ supervises construction crews and has authority to stop unsafe work.",
-            "translation": "工地监督人负责监督施工队，并有权叫停不安全的作业。",
+            "cloze": "The district ____ is its chief school administrator, supervising principals under the school board's direction.",
+            "translation": "学区监督人是该学区的教育行政主管，在教育委员会的指导下监督各校校长。",
             "level": 1
           },
           {
-            "cloze": "As building ____, she supervises maintenance workers and checks that repairs meet safety standards.",
-            "translation": "作为大楼监督人，她监督维修人员，并检查维修是否符合安全标准。",
+            "cloze": "The construction ____ oversees all crews as chief site supervisor, rather than operating equipment.",
+            "translation": "施工监督人作为工地的总负责人监督所有施工队，而不是操作设备。",
             "level": 2
           },
           {
-            "cloze": "The factory ____ supervises production workers and ensures that daily operations follow safety rules.",
-            "translation": "工厂监督人负责监督生产工人，并确保日常作业遵守安全规定。",
+            "cloze": "The resident building ____ supervises maintenance staff and handles tenants' repairs, rather than operating telephone switchboards.",
+            "translation": "驻楼监督人监督维修人员并处理租户的维修事宜，而不是操作电话交换台。",
             "level": 3
           }
         ],
         "distractors": [
-          "corporation",
-          "analysis",
-          "software"
+          "investigation",
+          "performance",
+          "session"
         ],
         "collocations": [
-          "site superintendent",
-          "building superintendent",
-          "factory superintendent"
+          "school superintendent",
+          "construction superintendent",
+          "building superintendent"
         ]
       }
     ]
@@ -1007,8 +1008,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/swɑːmp/",
-      "uk": "/swɒmp/"
+      "uk": "/swɒmp/",
+      "us": "/swɑːmp/"
     },
     "forms": [
       "swamps"
@@ -1026,20 +1027,20 @@
             "level": 1
           },
           {
-            "cloze": "Unlike the dry woodland, this ____ has standing water surrounding its cypress trees.",
-            "translation": "与干燥的林地不同，这片沼泽里的柏树周围有积水。",
+            "cloze": "Unlike dry woodland, a ____ is wetland where trees grow in permanently waterlogged soil.",
+            "translation": "与干燥的林地不同，沼泽是树木生长在长期积水土壤中的湿地。",
             "level": 2
           },
           {
-            "cloze": "Draining the ____ destroyed a wetland habitat where trees had grown in shallow water.",
-            "translation": "排干这片沼泽破坏了一处树木曾生长在浅水中的湿地栖息地。",
+            "cloze": "Draining the ____ exposed waterlogged soil beneath its trees, eliminating this wooded wetland.",
+            "translation": "排干这片沼泽使树下浸满水的土壤露了出来，也使这片林木湿地消失了。",
             "level": 3
           }
         ],
         "distractors": [
-          "entrance",
-          "option",
-          "budget"
+          "castle",
+          "connection",
+          "direction"
         ],
         "collocations": [
           "a cypress swamp",
@@ -1055,8 +1056,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/swɑːp/",
-      "uk": "/swɒp/"
+      "uk": "/swɒp/",
+      "us": "/swɑːp/"
     },
     "forms": [
       "swaps"
@@ -1066,28 +1067,28 @@
       {
         "id": "swap",
         "pos": "n.",
-        "meaning": "以货易货；物物交换",
+        "meaning": "以货易货",
         "contexts": [
           {
-            "cloze": "We arranged a straight ____: my bicycle for your guitar, with no money involved.",
-            "translation": "我们商定直接以货易货：用我的自行车换你的吉他，不涉及金钱。",
+            "cloze": "A ____ is an exchange of goods for other goods, without any money changing hands.",
+            "translation": "以货易货是用货物交换其他货物，不涉及任何金钱往来。",
             "level": 1
           },
           {
-            "cloze": "The ____ involved exchanging our spare vegetables for their eggs rather than paying cash.",
-            "translation": "这次物物交换是用我们多余的蔬菜换他们的鸡蛋，而不是支付现金。",
+            "cloze": "In a straight ____, I give you my bicycle and receive your guitar instead of money.",
+            "translation": "在一次直接的以货易货中，我把自行车给你，得到的是你的吉他而不是钱。",
             "level": 2
           },
           {
             "cloze": "Each child traded one toy for another in a ____, without buying or selling anything.",
-            "translation": "每个孩子都通过物物交换，用一件玩具换另一件，没有任何买卖。",
+            "translation": "每个孩子都通过以货易货，用一件玩具换另一件，没有任何买卖。",
             "level": 3
           }
         ],
         "distractors": [
-          "budget",
-          "option",
-          "presentation"
+          "union",
+          "connection",
+          "employment"
         ],
         "collocations": [
           "a straight swap",

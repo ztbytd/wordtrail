@@ -143,9 +143,6 @@
       "uk": "/ˈbeɪbi ˌbuːmə/",
       "us": "/ˈbeɪbi ˌbuːmər/"
     },
-    "forms": [
-      "baby boomers"
-    ],
     "kind": "phrase",
     "senses": [
       {
@@ -154,25 +151,25 @@
         "meaning": "婴儿潮时期出生的人",
         "contexts": [
           {
-            "cloze": "A ____ is someone born during a population surge, not someone who merely studies it.",
-            "translation": "婴儿潮时期出生的人是在出生人口激增期间出生的人，而不是仅仅研究这种现象的人。",
+            "cloze": "A ____ is someone born during the birth surge following the Second World War.",
+            "translation": "婴儿潮时期出生的人是指在第二次世界大战后的出生高峰期出生的人。",
             "level": 1
           },
           {
-            "cloze": "The interviewee is a ____, born during the local birth surge rather than before it.",
-            "translation": "受访者是婴儿潮时期出生的人，出生于当地出生人口激增期间，而非此前。",
+            "cloze": "The interviewee is a ____, born during the postwar birth surge rather than before it.",
+            "translation": "受访者是婴儿潮时期出生的人，出生于战后的出生高峰期，而非此前。",
             "level": 2
           },
           {
-            "cloze": "As a ____, this respondent belongs to a generation defined by unusually high birth rates.",
-            "translation": "作为婴儿潮时期出生的人，这位受访者属于以出生率异常高为特征的一代。",
+            "cloze": "As a ____, this respondent belongs to the postwar generation defined by unusually high birth rates.",
+            "translation": "作为婴儿潮时期出生的人，这位受访者属于战后以出生率异常高为特征的一代。",
             "level": 3
           }
         ],
         "distractors": [
-          "gene",
-          "connection",
-          "column"
+          "anniversary",
+          "castle",
+          "satellite"
         ],
         "collocations": [
           "a baby boomer",
@@ -329,8 +326,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/ˈbæŋkrʌptsi/",
-      "us": "/ˈbæŋkrʌptsi/"
+      "uk": "/ˈbæŋ.krəpt.si/",
+      "us": "/ˈbæŋ.krəpt.si/"
     },
     "forms": [
       "bankruptcies"
@@ -340,32 +337,33 @@
       {
         "id": "bankruptcy",
         "pos": "n.",
-        "meaning": "参考释义有误：该词表示“破产”，不表示“破产者”。无法按所给指人义编写真实用例；以下草稿明确采用正确的“破产”义，需先更正参考释义。",
+        "meaning": "破产",
         "contexts": [
           {
-            "cloze": "The company filed for ____ in court because it could not repay its creditors.",
-            "translation": "这家公司因无法偿还债权人的债务而向法院申请破产。",
+            "cloze": "Unable to repay its debts, the company must declare ____ rather than seek another loan.",
+            "translation": "由于无力偿还债务，这家公司必须宣布破产，而不是再申请一笔贷款。",
             "level": 1
           },
           {
-            "cloze": "After declaring ____, the debtor's assets were sold under court supervision to repay creditors.",
-            "translation": "宣布破产后，债务人的资产在法院监督下被出售，以偿还债权人。",
+            "cloze": "A declaration of ____ confirmed his insolvency and began the court-supervised distribution of his assets.",
+            "translation": "破产宣告确认了他无力偿债，并启动了由法院监督的资产分配程序。",
             "level": 2
           },
           {
-            "cloze": "The court declared the firm in ____, legally recognizing its inability to repay outstanding debts.",
-            "translation": "法院宣布这家公司处于破产状态，依法认定其无力偿还未清偿的债务。",
+            "cloze": "She had to declare ____ after medical bills left her unable to repay her creditors.",
+            "translation": "医疗账单使她无力向债权人偿还债务，她不得不宣布破产。",
             "level": 3
           }
         ],
         "distractors": [
-          "property",
-          "limit",
-          "chapter"
+          "administration",
+          "protection",
+          "addition"
         ],
         "collocations": [
-          "file for bankruptcy",
           "declare bankruptcy",
+          "file for bankruptcy",
+          "face bankruptcy",
           "bankruptcy proceedings"
         ]
       }
@@ -913,15 +911,15 @@
             "level": 2
           },
           {
-            "cloze": "The catalogue uses '____' for a scene from Scripture, not for its artistic value.",
-            "translation": "这份目录用“圣经的”来标明场景取自圣经，而不是说明其艺术价值。",
+            "cloze": "The label '____' identifies Scripture as the source, not the medium or musical accompaniment.",
+            "translation": "“圣经的”这个标签表明来源是圣经，而非指表现媒介或音乐伴奏。",
             "level": 3
           }
         ],
         "distractors": [
-          "familiar",
-          "external",
-          "precious"
+          "visual",
+          "musical",
+          "chief"
         ],
         "collocations": [
           "Biblical passage",

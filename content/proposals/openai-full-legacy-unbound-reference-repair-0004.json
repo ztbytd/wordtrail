@@ -1,0 +1,141 @@
+[
+  {
+    "id": "before",
+    "word": "before",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/bɪˈfɔː/",
+      "us": "/bɪˈfɔːr/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "before",
+        "pos": "prep.",
+        "meaning": "在…之前",
+        "contexts": [
+          {
+            "cloze": "The day ____ Friday is Thursday; Friday follows it without any intervening day.",
+            "translation": "星期五之前的那一天是星期四；星期四过后紧接着就是星期五，中间不隔一天。",
+            "level": 1
+          },
+          {
+            "cloze": "The month ____ May is April, which ends just as May begins.",
+            "translation": "五月之前的那个月是四月，四月一结束，五月就开始了。",
+            "level": 2
+          },
+          {
+            "cloze": "The year ____ 2000 was 1999; adding one to its number gives 2000.",
+            "translation": "2000年之前的那一年是1999年；把这个年份的数字加一，就得到2000。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "by",
+          "till",
+          "upon"
+        ],
+        "collocations": [
+          "the day before Friday",
+          "the month before May",
+          "the year before 2000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beforehand",
+    "word": "beforehand",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/bɪˈfɔːhænd/",
+      "us": "/bɪˈfɔːrhænd/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "beforehand",
+        "pos": "adv.",
+        "meaning": "预先；事先",
+        "contexts": [
+          {
+            "cloze": "The exam was Friday; we received the instructions two days ____, on Wednesday.",
+            "translation": "考试在星期五；我们提前两天，也就是星期三，就收到了考试说明。",
+            "level": 1
+          },
+          {
+            "cloze": "Dinner starts at eight; prepare the sauce an hour ____, so it is ready by seven.",
+            "translation": "晚餐八点开始；请提前一小时准备好酱汁，确保七点前就备好。",
+            "level": 2
+          },
+          {
+            "cloze": "The flight departs at noon; arrive two hours ____, at ten, to complete check-in before departure.",
+            "translation": "航班中午起飞；请提前两小时，也就是十点到达，以便在起飞前办好登机手续。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "afterwards",
+          "eventually",
+          "ever"
+        ],
+        "collocations": [
+          "tell sb beforehand",
+          "pay beforehand",
+          "prepare beforehand",
+          "a week beforehand"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beyond",
+    "word": "beyond",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/bɪˈjɒnd/",
+      "us": "/bɪˈjɑːnd/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "beyond",
+        "pos": "prep.",
+        "meaning": "超出；非…所能及",
+        "contexts": [
+          {
+            "cloze": "The fee was ____ what I could afford: $900, against my absolute limit of $600.",
+            "translation": "这笔费用超出了我的支付能力：需要九百美元，而我最多只能支付六百美元。",
+            "level": 1
+          },
+          {
+            "cloze": "With every support shattered, the bridge was ____ repair; rebuilding was the only option.",
+            "translation": "所有支撑结构都已碎裂，这座桥已无法修复，唯一的选择就是重建。",
+            "level": 2
+          },
+          {
+            "cloze": "The proof was ____ my understanding: I knew none of its symbols and understood no steps.",
+            "translation": "这个证明超出了我的理解能力：其中的符号我一个都不认识，推导步骤也一步都看不懂。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "by",
+          "from",
+          "on"
+        ],
+        "collocations": [
+          "beyond doubt",
+          "beyond control",
+          "beyond repair"
+        ]
+      }
+    ]
+  }
+]

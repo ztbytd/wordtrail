@@ -1,0 +1,602 @@
+{
+  "schema": 1,
+  "kind": "full-vocabulary-draft-closeout",
+  "createdAt": "2026-12-03T12:47:51.464Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "languageQaApproved": false,
+  "formalSourceCoverageApproved": false,
+  "deployed": false,
+  "model": "gpt-6.1-sol",
+  "globalMaxConcurrentBatches": 10,
+  "batchSizeLimit": 5,
+  "draftGenerationCompleteForEnumeratedSources": true,
+  "counts": {
+    "draft": {
+      "entries": 7489,
+      "uniqueEntryIds": 7489,
+      "normalizedDisplayedHeadwords": 7485,
+      "senses": 7499,
+      "contexts": 22497,
+      "distinctExactEnglishClozes": 22496,
+      "kinds": {
+        "word": 7459,
+        "phrase": 11,
+        "abbreviation": 19
+      }
+    },
+    "published": {
+      "entries": 575,
+      "uniqueEntryIds": 575,
+      "normalizedDisplayedHeadwords": 575,
+      "senses": 575,
+      "contexts": 1650,
+      "distinctExactEnglishClozes": 1650,
+      "kinds": {
+        "word": 575
+      }
+    },
+    "combined": {
+      "entries": 8064,
+      "uniqueEntryIds": 8064,
+      "normalizedDisplayedHeadwords": 8060,
+      "senses": 8074,
+      "contexts": 24147,
+      "distinctExactEnglishClozes": 24146,
+      "kinds": {
+        "word": 8034,
+        "phrase": 11,
+        "abbreviation": 19
+      }
+    }
+  },
+  "scope": {
+    "primary": {
+      "total": 5587,
+      "contentPresent": 5587,
+      "missing": 0
+    },
+    "family": {
+      "production": 2282,
+      "additional": 6,
+      "contentPresent": 2288,
+      "missing": 0
+    },
+    "commonMeaningCorrections": {
+      "original": 111,
+      "additional": 32,
+      "satisfied": 143,
+      "explicitHashBoundMeaningEquivalences": 15
+    }
+  },
+  "merge": {
+    "requested": 1192,
+    "changed": 1192,
+    "alreadyApplied": 0,
+    "filesChanged": 324,
+    "idempotentAlreadyApplied": 1192,
+    "sourceIssues": 0,
+    "unreachable": 0,
+    "conflicts": 0
+  },
+  "dependencies": {
+    "fullGraphClosed": true,
+    "draftGraphClosed": true,
+    "publishedSenses": 575,
+    "terminalPublishedSenses": 575,
+    "draftEntries": 7489,
+    "draftSenses": 7499,
+    "closedSenses": 8074,
+    "pendingSenses": 0,
+    "draftClosedSenses": 7499,
+    "draftPendingSenses": 0,
+    "missingDependencies": 0,
+    "legacyOnlyMissing": 0,
+    "draftMissingDependencies": 0,
+    "invalidEntries": 0,
+    "issues": 0,
+    "bindingsChecked": 7479,
+    "bindingsMissing": 10,
+    "bindingsStale": 0,
+    "bindingsInvalid": 0,
+    "labelBindingsChecked": false,
+    "labelSourceHoldIds": [
+      "abuse",
+      "accommodate",
+      "account",
+      "ache",
+      "act",
+      "address",
+      "anchor",
+      "award",
+      "balance",
+      "blank"
+    ]
+  },
+  "editorialHolds": {
+    "legacyMultiSenseLabelBindings": {
+      "entries": 10,
+      "sensesPreserved": 20,
+      "ids": [
+        "abuse",
+        "accommodate",
+        "account",
+        "ache",
+        "act",
+        "address",
+        "anchor",
+        "award",
+        "balance",
+        "blank"
+      ]
+    },
+    "usage": [
+      "according",
+      "retarded"
+    ],
+    "humanReviewRequiredForAllNewDrafts": true
+  },
+  "historicalSourceDiagnostic": {
+    "diagnostic": {
+      "path": ".local/vocabulary-openai/sol-editorial-binding-source-plan-20261203.json",
+      "reason": "Approved Sol source file SHA mismatch: content/drafts/openai-sol-pilot-20261203.json"
+    },
+    "classification": "Superseded and unused editorial snapshot. All six current entries have independent completed-state published-bank bindings; the old whole-file SHA remains verifiable in the pre-merge archive.",
+    "currentPaidBindings": [
+      {
+        "id": "basket",
+        "historicalEditorialHash": "f1a332cace097f909e36aa4cb1a28f536fbad6861219f984f282e1daee5eeda8",
+        "currentHash": "615f27da892078ed9112af4c496f8708961bb07d7a4f7bf5251eaaa14fd890ca",
+        "currentEvidence": {
+          "kind": "completed-state-published-bank",
+          "state": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/0006/state.json",
+            "sha256": "68ee2022bb00374a388caccb5d62ee0327cad42165568b6494f208faa02460b0",
+            "recordId": "1",
+            "status": "complete"
+          },
+          "responseTransports": {
+            "generate": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            },
+            "review": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            }
+          },
+          "manifest": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/manifest.json",
+            "sha256": "060c8de2b392d0dd9219291b5126600dc0a18e8b696843febbda9a75faa180cc",
+            "targetIndex": 125
+          },
+          "publishedBank": {
+            "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+            "sha256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+            "wordsPayloadHash": "981747228f2687c7c142e7a1ff02d98ee07150ff8228dd9d6129f67f6c84bfbe"
+          },
+          "fingerprint": {
+            "stored": "1895f58370c4516f3eaa40e38e6fe11dadbb386215ffe10b79cdadc8593f5c28",
+            "computed": "1895f58370c4516f3eaa40e38e6fe11dadbb386215ffe10b79cdadc8593f5c28",
+            "scope": "Binds parsed input and bank.words payload; not proof of historical raw bank bytes."
+          },
+          "localChecks": {
+            "entryHash": "615f27da892078ed9112af4c496f8708961bb07d7a4f7bf5251eaaa14fd890ca",
+            "ok": true,
+            "errors": [],
+            "candidateSourcesHash": null
+          },
+          "sourceClaimsIndependentlyVerified": false,
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "languageQaChecked": false
+        }
+      },
+      {
+        "id": "ceiling",
+        "historicalEditorialHash": "0b2c3a9a0235bc794f5b22b3c1ac9d9b8b85051bcfea6a8272436aeea58a9442",
+        "currentHash": "bb85c2065e79a478b8e347e0f004acbac5d277887b0110c1255793aa3e72c885",
+        "currentEvidence": {
+          "kind": "completed-state-published-bank",
+          "state": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/0007/state.json",
+            "sha256": "ded79cd022f38321d33461f6fd50cc5b4c6ebf1057a6476f64c7bb2f97973be9",
+            "recordId": "4",
+            "status": "complete"
+          },
+          "responseTransports": {
+            "generate": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            },
+            "review": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            }
+          },
+          "manifest": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/manifest.json",
+            "sha256": "060c8de2b392d0dd9219291b5126600dc0a18e8b696843febbda9a75faa180cc",
+            "targetIndex": 168
+          },
+          "publishedBank": {
+            "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+            "sha256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+            "wordsPayloadHash": "981747228f2687c7c142e7a1ff02d98ee07150ff8228dd9d6129f67f6c84bfbe"
+          },
+          "fingerprint": {
+            "stored": "a30ad83a933c53a6505f21f8d1dd6bd10c501b84d6544e96c33aa04189d35f70",
+            "computed": "a30ad83a933c53a6505f21f8d1dd6bd10c501b84d6544e96c33aa04189d35f70",
+            "scope": "Binds parsed input and bank.words payload; not proof of historical raw bank bytes."
+          },
+          "localChecks": {
+            "entryHash": "bb85c2065e79a478b8e347e0f004acbac5d277887b0110c1255793aa3e72c885",
+            "ok": true,
+            "errors": [],
+            "candidateSourcesHash": null
+          },
+          "sourceClaimsIndependentlyVerified": false,
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "languageQaChecked": false
+        }
+      },
+      {
+        "id": "elephant",
+        "historicalEditorialHash": "ff63de548960ec9fdcac70609d02af07b649d0db850134cea7c02afe93085c20",
+        "currentHash": "22bee4eded24168f8b0b082ab3ad1f608cdb294dad5ea3014e0abfd73da1696e",
+        "currentEvidence": {
+          "kind": "completed-state-published-bank",
+          "state": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/0007/state.json",
+            "sha256": "ded79cd022f38321d33461f6fd50cc5b4c6ebf1057a6476f64c7bb2f97973be9",
+            "recordId": "4",
+            "status": "complete"
+          },
+          "responseTransports": {
+            "generate": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            },
+            "review": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            }
+          },
+          "manifest": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/manifest.json",
+            "sha256": "060c8de2b392d0dd9219291b5126600dc0a18e8b696843febbda9a75faa180cc",
+            "targetIndex": 169
+          },
+          "publishedBank": {
+            "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+            "sha256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+            "wordsPayloadHash": "981747228f2687c7c142e7a1ff02d98ee07150ff8228dd9d6129f67f6c84bfbe"
+          },
+          "fingerprint": {
+            "stored": "a30ad83a933c53a6505f21f8d1dd6bd10c501b84d6544e96c33aa04189d35f70",
+            "computed": "a30ad83a933c53a6505f21f8d1dd6bd10c501b84d6544e96c33aa04189d35f70",
+            "scope": "Binds parsed input and bank.words payload; not proof of historical raw bank bytes."
+          },
+          "localChecks": {
+            "entryHash": "22bee4eded24168f8b0b082ab3ad1f608cdb294dad5ea3014e0abfd73da1696e",
+            "ok": true,
+            "errors": [],
+            "candidateSourcesHash": null
+          },
+          "sourceClaimsIndependentlyVerified": false,
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "languageQaChecked": false
+        }
+      },
+      {
+        "id": "flour",
+        "historicalEditorialHash": "c889a5f6928a8140728e5847dfdb90eba43eb1144613f1ab5044219d16629847",
+        "currentHash": "38b4a8b2b923cd1506370ab43eb733e2664138da9d65c801419d710c6b7db5ea",
+        "currentEvidence": {
+          "kind": "completed-state-published-bank",
+          "state": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/0007/state.json",
+            "sha256": "ded79cd022f38321d33461f6fd50cc5b4c6ebf1057a6476f64c7bb2f97973be9",
+            "recordId": "5",
+            "status": "complete"
+          },
+          "responseTransports": {
+            "generate": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            },
+            "review": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            }
+          },
+          "manifest": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/manifest.json",
+            "sha256": "060c8de2b392d0dd9219291b5126600dc0a18e8b696843febbda9a75faa180cc",
+            "targetIndex": 171
+          },
+          "publishedBank": {
+            "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+            "sha256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+            "wordsPayloadHash": "981747228f2687c7c142e7a1ff02d98ee07150ff8228dd9d6129f67f6c84bfbe"
+          },
+          "fingerprint": {
+            "stored": "a30ad83a933c53a6505f21f8d1dd6bd10c501b84d6544e96c33aa04189d35f70",
+            "computed": "a30ad83a933c53a6505f21f8d1dd6bd10c501b84d6544e96c33aa04189d35f70",
+            "scope": "Binds parsed input and bank.words payload; not proof of historical raw bank bytes."
+          },
+          "localChecks": {
+            "entryHash": "38b4a8b2b923cd1506370ab43eb733e2664138da9d65c801419d710c6b7db5ea",
+            "ok": true,
+            "errors": [],
+            "candidateSourcesHash": null
+          },
+          "sourceClaimsIndependentlyVerified": false,
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "languageQaChecked": false
+        }
+      },
+      {
+        "id": "factory",
+        "historicalEditorialHash": "9cafcccd19d3cf30d957caed8f8ccbc5a47092225e8e8847a4d498d225eba680",
+        "currentHash": "f1aec183d66cd2c03936d4dc41996761fd2cbe86b4f0c52409e563c94609f043",
+        "currentEvidence": {
+          "kind": "completed-state-published-bank",
+          "state": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/0007/state.json",
+            "sha256": "ded79cd022f38321d33461f6fd50cc5b4c6ebf1057a6476f64c7bb2f97973be9",
+            "recordId": "5",
+            "status": "complete"
+          },
+          "responseTransports": {
+            "generate": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            },
+            "review": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            }
+          },
+          "manifest": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/manifest.json",
+            "sha256": "060c8de2b392d0dd9219291b5126600dc0a18e8b696843febbda9a75faa180cc",
+            "targetIndex": 170
+          },
+          "publishedBank": {
+            "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+            "sha256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+            "wordsPayloadHash": "981747228f2687c7c142e7a1ff02d98ee07150ff8228dd9d6129f67f6c84bfbe"
+          },
+          "fingerprint": {
+            "stored": "a30ad83a933c53a6505f21f8d1dd6bd10c501b84d6544e96c33aa04189d35f70",
+            "computed": "a30ad83a933c53a6505f21f8d1dd6bd10c501b84d6544e96c33aa04189d35f70",
+            "scope": "Binds parsed input and bank.words payload; not proof of historical raw bank bytes."
+          },
+          "localChecks": {
+            "entryHash": "f1aec183d66cd2c03936d4dc41996761fd2cbe86b4f0c52409e563c94609f043",
+            "ok": true,
+            "errors": [],
+            "candidateSourcesHash": null
+          },
+          "sourceClaimsIndependentlyVerified": false,
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "languageQaChecked": false
+        }
+      },
+      {
+        "id": "borrow",
+        "historicalEditorialHash": "7aba59a93c6c991b83b1e6ad376ece2cfd9762efd74d25677be867cfde1f6660",
+        "currentHash": "f54197c788a156f9e310ac8119f692b39e273384f55de59bdc6a1fedde8f9e84",
+        "currentEvidence": {
+          "kind": "completed-state-published-bank",
+          "state": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/0007/state.json",
+            "sha256": "ded79cd022f38321d33461f6fd50cc5b4c6ebf1057a6476f64c7bb2f97973be9",
+            "recordId": "4",
+            "status": "complete"
+          },
+          "responseTransports": {
+            "generate": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            },
+            "review": {
+              "responseSaved": true,
+              "status": "legacy-phase-source-not-recorded",
+              "transport": null,
+              "inferenceFromCurrentStateTransport": false
+            }
+          },
+          "manifest": {
+            "path": ".local/vocabulary-openai/full-20261203/secondary/legacy-repair/manifest.json",
+            "sha256": "060c8de2b392d0dd9219291b5126600dc0a18e8b696843febbda9a75faa180cc",
+            "targetIndex": 167
+          },
+          "publishedBank": {
+            "path": ".local/vocabulary-openai/full-20261203/published-bank.json",
+            "sha256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c",
+            "wordsPayloadHash": "981747228f2687c7c142e7a1ff02d98ee07150ff8228dd9d6129f67f6c84bfbe"
+          },
+          "fingerprint": {
+            "stored": "a30ad83a933c53a6505f21f8d1dd6bd10c501b84d6544e96c33aa04189d35f70",
+            "computed": "a30ad83a933c53a6505f21f8d1dd6bd10c501b84d6544e96c33aa04189d35f70",
+            "scope": "Binds parsed input and bank.words payload; not proof of historical raw bank bytes."
+          },
+          "localChecks": {
+            "entryHash": "f54197c788a156f9e310ac8119f692b39e273384f55de59bdc6a1fedde8f9e84",
+            "ok": true,
+            "errors": [],
+            "candidateSourcesHash": null
+          },
+          "sourceClaimsIndependentlyVerified": false,
+          "humanReviewed": false,
+          "publicationApproved": false,
+          "languageQaChecked": false
+        }
+      }
+    ]
+  },
+  "sourceHolds": {
+    "pendingScopes": [
+      {
+        "id": "gd-upgrade-public-english-2027",
+        "bookId": "gd-upgrade",
+        "sourceId": "hvet-english-2021",
+        "status": "pending",
+        "referenceScopeId": "hvet-english-2021"
+      }
+    ],
+    "scopeWarnings": [
+      "cet4-2016: source declared count has an unresolved discrepancy",
+      "cet6-full-2016: source declared count has an unresolved discrepancy",
+      "cet6-increment-2016: source declared count has an unresolved discrepancy",
+      "gd-upgrade-public-english-2027: examination scope is pending; reference data is provisional",
+      "cet-english-2016: extracted headword rows differ from the source declaration by -41"
+    ],
+    "questionablePrintedForms": [
+      "Celcius",
+      "sobre"
+    ],
+    "questionableFormsPresentInActual": [],
+    "numberedPhysicalRowsPending": 154,
+    "numberedHeadwordGroupsPending": 75,
+    "allPrintedSensesClaimedCovered": false
+  },
+  "refusalScan": {
+    "outsideHoldFailures": 0,
+    "heldFlags": [
+      {
+        "id": "according",
+        "field": "context",
+        "context": 2,
+        "text": "In archaic usage, an ____ voice is harmonious in agreement, not merely real or possible."
+      }
+    ]
+  },
+  "validation": {
+    "tests": 751,
+    "passed": 751,
+    "failed": 0,
+    "buildPassed": true,
+    "contentValidationPassed": true,
+    "sourceMetadata32Matched": 32,
+    "invalidEntries": 0
+  },
+  "evidence": [
+    {
+      "file": "content/quality/openai-full-final-draft-revision-merge-20261203.json",
+      "sha256": "b8db3714c346e4d3fff1c33bda63420fabcdbb250bd6f0ed82e17aea62d9f379"
+    },
+    {
+      "file": "content/quality/final-common-metadata-source-guard-20261203.json",
+      "sha256": "3348620edd9698574c14b126e1034d99c452a80654e70395c0471db2f61dc6af"
+    },
+    {
+      "file": "content/quality/final-canonical-editorial-holds-guard-20261203.json",
+      "sha256": "065e624f19e1c8744d596adb6083282cbb043b5e759d8a33703f4276b72a52f6"
+    },
+    {
+      "file": "content/quality/common-final-corrections-blind-sample-20261203.json",
+      "sha256": "bfc5f6db168f96a63e06784d8cd087787f6567da7fce817dd964c1f07f2bdf6d"
+    },
+    {
+      "file": "content/quality/common-final-corrections-stressful-replacement-20261203.json",
+      "sha256": "c08fd2ef727eb92480e1b468140e44f52bbafac5bcceea757e7c3edd6d1f27aa"
+    },
+    {
+      "file": "content/quality/legacy-unbound-final-metadata-source-guard-20261203.json",
+      "sha256": "129602c2673aef48fed58d7ca48f4d90c411e23603db0814e966267afb923b6a"
+    },
+    {
+      "file": ".local/final-corpus-aftermerge-20261203-final/report.json",
+      "sha256": "3c381d781ee532a1fb081e1f93c86f8fa272776e7a37674eeb018d09622c4f12"
+    },
+    {
+      "file": ".local/final-bindings-after-merge-20261203-final/bindings.json",
+      "sha256": "a610a96fcbedc4e69674d55bc76ff4a1b1fcd339d1d6a4693bf19d572fcd2284"
+    },
+    {
+      "file": ".local/final-bindings-after-merge-20261203-final/dependency-audit.json",
+      "sha256": "824c0b36478c7cf24c091e861162854d10c586794ba41d07c871a2c76715219d"
+    },
+    {
+      "file": ".local/vocabulary-openai/numbered-can-routing-resolution-final-20261203.json",
+      "sha256": "567df037118857b6650780933b0bad1c9a45622959bbb9d246a960f1e70b5653"
+    },
+    {
+      "file": ".local/vocabulary-openai/secondary-settled-proof-20261203-final2.json",
+      "sha256": "56bbf9c217c41ec76d14be914a5d19c2c33dcbd6ba7a262f3272abe6efa34465"
+    },
+    {
+      "file": ".local/vocabulary-openai/draft-revision-final-20261203-final2/manifest.json",
+      "sha256": "46329a2b2427dc6e7cce885f72d7a0c247894329415c20e7b43c49377651ea66"
+    },
+    {
+      "file": ".local/vocabulary-openai/draft-revision-final-20261203-final2/postapply-idempotency.json",
+      "sha256": "04fa69670a2faf8f576dcddd5333572487b41ecd60c9d27b867d96b68643da97"
+    },
+    {
+      "file": ".local/vocabulary-openai/common-additional-thirtytwo-targets-20261203.json",
+      "sha256": "c0183ee71870df307c290fb1f56ceece00cecd83d30985a4e37ec37da63afc0d"
+    },
+    {
+      "file": "content/quality/additional-common-meaning-equivalences-20261203.json",
+      "sha256": "d74768d3a20daeece11cca72dda15981dfc5b35d58f473d641c400f7a73d28e4"
+    },
+    {
+      "file": ".local/vocabulary-openai/legacy-unbound-33-preflight-20261203/legacyMultiSenseLabelBindingHolds.json",
+      "sha256": "93cbb24e0a52dfe5a92dcf401ef0dd145e65ff0bff018ea7cbbeb8f45f832f9a"
+    },
+    {
+      "file": ".local/vocabulary-closeout-final-tests.log",
+      "sha256": "091ab24b869c340300d6993d899c365180a74e61193b79f72ab4a4d1b433f753"
+    },
+    {
+      "file": ".local/vocabulary-closeout-build.log",
+      "sha256": "b13e0f2d0113582998e133f4ceeed461cb2b5206a10a96c5300d372d1b31c80e"
+    },
+    {
+      "file": ".local/vocabulary-closeout-content-validation.log",
+      "sha256": "244597c63e7000d9b7dd11a071d4c26bd2ee42e2c8dbf2a229bf1d915b757374"
+    }
+  ],
+  "preMergeBackup": {
+    "archive": "C:\\Users\\super\\Documents\\Codex\\2026-11-24\\w\\outputs\\wordtrail-openai-full-all-4370-20261203-final-before-merge.zip",
+    "entries": 1959,
+    "sha256": "df6aaae87b6d0163b8a6db9a07577089aec200d8f03473237fdd8d2c85823451",
+    "processed": 4370
+  },
+  "limits": [
+    "Generation and structural closure are complete only for the enumerated source targets; this is not human approval, a formal exam scope certification, or permission to publish.",
+    "Ten retained legacy multisense drafts have no explicit original label-source binding. Two additional usage cases remain held.",
+    "The original CET declaration/extraction discrepancy and Guangdong exam-specific scope pending status remain unresolved.",
+    "Model reviews and the independent small sample do not establish a whole-corpus English error rate or guarantee."
+  ]
+}

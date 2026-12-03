@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "stage": "common-extra-fixture-retry",
+  "chunk": "0001",
+  "manifestHash": "13af9369463c0baa42ac1c7f8c0c65b82571ead947082e18d61a048ce8fd0d51",
+  "stateHash": "1c1b312a40ae92e08e00ba622646413b722fafd566368c7f4b350009e7dd04bc",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "fixture",
+      "entryHash": "15f3eaa3f84ed82cf0e5ce7ee6cb75ae78d402382ba9d237d71e3cc3875099c0",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01969",
+          "parentHeadword": "fix",
+          "relatedIndex": 1,
+          "page": 62,
+          "pdfPage": 67,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01969:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01969:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01969:related:01",
+          "sourceHeadword": "fixture",
+          "raw": "fixture",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "fixture"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01969",
+          "parentHeadword": "fix",
+          "relatedIndex": 1,
+          "page": 62,
+          "pdfPage": 67,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01969:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01969:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:01969:related:01",
+          "sourceHeadword": "fixture",
+          "raw": "fixture",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "fixture"
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

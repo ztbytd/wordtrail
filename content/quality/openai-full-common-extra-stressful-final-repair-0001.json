@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "stage": "common-extra-stressful-final-repair",
+  "chunk": "0001",
+  "manifestHash": "b65e31252a11242fd7073e4d056658b84195febddc8f2b5e25deaab3bc240270",
+  "stateHash": "450d134996390c67803350bc3391cb3ced3bc5938b9587e8bfee2a8fea30ee9d",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "stressful",
+      "entryHash": "06db53a9315a14ad02b4d1b206f0ba1ca9588c1763e6067143dae34a85fa22d2",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:04608",
+          "parentHeadword": "stress",
+          "relatedIndex": 0,
+          "page": 125,
+          "pdfPage": 130,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04608:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04608:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04608:related:00",
+          "sourceHeadword": "stressful",
+          "raw": "stressful",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "stressful"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:04608",
+          "parentHeadword": "stress",
+          "relatedIndex": 0,
+          "page": 125,
+          "pdfPage": 130,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04608:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04608:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04608:related:00",
+          "sourceHeadword": "stressful",
+          "raw": "stressful",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "stressful"
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

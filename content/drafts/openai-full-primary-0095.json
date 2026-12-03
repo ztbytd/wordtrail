@@ -146,8 +146,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪˈstiːm/",
-      "uk": "/ɪˈstiːm/"
+      "uk": "/ɪˈstiːm/",
+      "us": "/ɪˈstiːm/"
     },
     "kind": "word",
     "senses": [
@@ -168,14 +168,14 @@
           },
           {
             "cloze": "Their ____ for the judge was respectful admiration for her integrity, not enthusiasm for her celebrity.",
-            "translation": "他们对这位法官的尊敬源于对她正直品格的敬佩，而不是对她名气的追捧。",
+            "translation": "他们对这位法官的尊敬是对她正直品格的敬佩，而不是对她名气的追捧。",
             "level": 3
           }
         ],
         "distractors": [
-          "passion",
-          "mode",
-          "variety"
+          "guarantee",
+          "alarm",
+          "generation"
         ],
         "collocations": [
           "hold someone in high esteem",
@@ -284,44 +284,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪɡˈzempt/",
-      "uk": "/ɪɡˈzempt/"
+      "uk": "/ɪɡˈzempt/",
+      "us": "/ɪɡˈzempt/"
     },
     "forms": [
-      "exempts"
+      "exempts",
+      "exempted",
+      "exempting"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "exempt",
-        "pos": "n.",
-        "meaning": "免税者",
+        "pos": "v.",
+        "meaning": "豁免",
         "contexts": [
           {
-            "cloze": "In tax law, an ____ means someone legally excused from paying a particular tax.",
-            "translation": "在税法中，免税者指依法获准不缴纳某项税款的人。",
+            "cloze": "The school can ____ injured pupils from sports lessons, so attendance is no longer required.",
+            "translation": "学校可以豁免受伤学生的体育课出勤义务，因此他们不再需要上体育课。",
             "level": 1
           },
           {
-            "cloze": "The tax code calls someone excused from taxation an ____, rather than an ordinary taxpayer.",
-            "translation": "这部税法把获准免于纳税的人称为免税者，而不是普通纳税人。",
+            "cloze": "The law will ____ low earners from this tax, allowing them to pay nothing.",
+            "translation": "这项法律将豁免低收入者缴纳这项税款的义务，使他们无需缴纳任何这项税款。",
             "level": 2
           },
           {
-            "cloze": "As an ____, this taxpayer owes no tax because the law specifically excludes them.",
-            "translation": "作为免税者，这名纳税人无需缴税，因为法律明确将其排除在征税范围之外。",
+            "cloze": "These rules ____ volunteers from compulsory training; everyone else must attend.",
+            "translation": "这些规定豁免志愿者参加强制培训的义务，其他人都必须参加。",
             "level": 3
           }
         ],
         "distractors": [
-          "judge",
-          "personnel",
-          "target"
+          "blame",
+          "charge",
+          "suspect"
         ],
         "collocations": [
-          "an exempt from taxation",
-          "status as an exempt",
-          "listed as an exempt"
+          "exempt someone from tax",
+          "exempt pupils from exams",
+          "exempt someone from duty"
         ]
       }
     ]
@@ -620,8 +622,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈfæʃɪst/",
-      "uk": "/ˈfæʃɪst/"
+      "uk": "/ˈfæʃɪst/",
+      "us": "/ˈfæʃɪst/"
     },
     "forms": [
       "fascists"
@@ -634,25 +636,25 @@
         "meaning": "法西斯主义者",
         "contexts": [
           {
-            "cloze": "An admirer of Mussolini, the ____ demanded dictatorship and the destruction of democratic opposition.",
-            "translation": "这名法西斯主义者崇拜墨索里尼，要求实行独裁并摧毁民主反对力量。",
+            "cloze": "By definition, a ____ is a person who supports fascism and opposes democratic government.",
+            "translation": "按定义，法西斯主义者是支持法西斯主义并反对民主政体的人。",
             "level": 1
           },
           {
-            "cloze": "The ____ rejected democracy and supported a violent nationalist dictatorship led by one supreme leader.",
-            "translation": "这名法西斯主义者拒绝民主，支持由一位最高领袖领导的暴力民族主义独裁统治。",
+            "cloze": "Calling himself a ____, he endorsed Mussolini's ideology and rejected multiparty democracy.",
+            "translation": "他自称法西斯主义者，赞同墨索里尼的意识形态，并反对多党民主制。",
             "level": 2
           },
           {
-            "cloze": "As a committed ____, he joined Mussolini's movement and campaigned against parliamentary democracy.",
-            "translation": "作为一名坚定的法西斯主义者，他加入了墨索里尼的运动，并开展反对议会民主的活动。",
+            "cloze": "She described him as a ____ because he personally advocated fascism and authoritarian nationalist rule.",
+            "translation": "她称他为法西斯主义者，因为他本人鼓吹法西斯主义和民族主义威权统治。",
             "level": 3
           }
         ],
         "distractors": [
-          "vision",
-          "contract",
-          "finance"
+          "council",
+          "generation",
+          "analysis"
         ],
         "collocations": [
           "a committed fascist",
@@ -1145,8 +1147,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/foʊ/",
-      "uk": "/fəʊ/"
+      "uk": "/fəʊ/",
+      "us": "/foʊ/"
     },
     "forms": [
       "foes"
@@ -1159,25 +1161,25 @@
         "meaning": "仇敌",
         "contexts": [
           {
-            "cloze": "The captured ____ was a single enemy soldier, not a friendly visitor.",
-            "translation": "被俘的仇敌是一名敌军士兵，而不是友好的访客。",
+            "cloze": "A ____ is an enemy who opposes you, not a trader who sells you goods.",
+            "translation": "仇敌是与你对抗的敌人，而不是向你出售商品的商人。",
             "level": 1
           },
           {
-            "cloze": "She recognized her ____ as the assassin who had repeatedly tried to murder her.",
-            "translation": "她认出了自己的仇敌，正是那个曾多次企图谋杀她的刺客。",
+            "cloze": "The noun ____ denotes an enemy, not a commercial seller or a warning of danger.",
+            "translation": "仇敌这个名词指敌人，而不是商品销售者或危险警报。",
             "level": 2
           },
           {
-            "cloze": "Once my closest friend, he became my bitter ____ after vowing to kill me.",
-            "translation": "他曾是我最亲密的朋友，却在发誓要杀我之后成了我的死敌。",
+            "cloze": "Calling someone your ____ expresses hostility toward an enemy, not a business relationship or a promise.",
+            "translation": "称某人为你的仇敌表达的是对敌人的敌意，而不是商业关系或承诺。",
             "level": 3
           }
         ],
         "distractors": [
-          "nation",
-          "audience",
-          "bone"
+          "merchant",
+          "guarantee",
+          "alarm"
         ],
         "collocations": [
           "a bitter foe",

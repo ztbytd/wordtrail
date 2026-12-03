@@ -530,44 +530,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/θæŋk/",
-      "uk": "/θæŋk/"
+      "uk": "/θæŋk/",
+      "us": "/θæŋk/"
     },
     "forms": [
+      "thanked",
+      "thanking",
       "thanks"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "thank",
-        "pos": "n.",
-        "meaning": "谢意",
+        "pos": "v.",
+        "meaning": "感谢",
         "contexts": [
           {
-            "cloze": "Modern English normally uses plural thanks, not singular ____, to express gratitude.",
-            "translation": "现代英语表达谢意时，通常使用复数形式，而不用单数形式。",
+            "cloze": "I will ____ you for your help by saying how grateful I am.",
+            "translation": "我会说出自己有多么感激，以此感谢你的帮助。",
             "level": 1
           },
           {
-            "cloze": "The dictionary lists ____ as an old noun meaning gratitude, chiefly used in the plural.",
-            "translation": "词典将这个词列为表示谢意的旧式名词，主要使用复数形式。",
+            "cloze": "Please ____ the cook for the meal by expressing your gratitude, not by offering payment.",
+            "translation": "请表达你的感激之情，感谢厨师做的这顿饭，而不是付钱表示感谢。",
             "level": 2
           },
           {
-            "cloze": "In this historical quotation, ____ is a noun meaning gratitude rather than a command.",
-            "translation": "在这段历史引文中，这个词是表示谢意的名词，而不是命令。",
+            "cloze": "To ____ my neighbor for the gift, I wrote a note expressing my gratitude.",
+            "translation": "为了感谢邻居送的礼物，我写了一张表达感激之情的便条。",
             "level": 3
           }
         ],
         "distractors": [
-          "freedom",
-          "administration",
-          "lack"
+          "admit",
+          "cure",
+          "grab"
         ],
         "collocations": [
-          "sincere thanks",
-          "express thanks",
-          "a word of thanks"
+          "thank someone for help",
+          "thank someone warmly",
+          "thank someone in person"
         ]
       }
     ]
@@ -674,8 +676,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/θərˈmɑːmɪtər/",
-      "uk": "/θəˈmɒmɪtə/"
+      "uk": "/θəˈmɒmɪtə/",
+      "us": "/θərˈmɑːmɪtər/"
     },
     "forms": [
       "thermometers"
@@ -699,14 +701,14 @@
           },
           {
             "cloze": "Insert a cooking ____ into the meat to measure its internal temperature.",
-            "translation": "把烹饪温度计插入肉中，测量内部温度。",
+            "translation": "把烹饪温度计插入肉中，测量肉的内部温度。",
             "level": 3
           }
         ],
         "distractors": [
-          "aircraft",
-          "employee",
-          "depth"
+          "maintenance",
+          "access",
+          "identity"
         ],
         "collocations": [
           "digital thermometer",
@@ -722,8 +724,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈθiːsɪs/",
-      "uk": "/ˈθiːsɪs/"
+      "uk": "/ˈθiːsɪs/",
+      "us": "/ˈθiːsɪs/"
     },
     "forms": [
       "theses"
@@ -736,25 +738,25 @@
         "meaning": "论题",
         "contexts": [
           {
-            "cloze": "The essay's central ____ is that public transport reduces traffic, a claim supported throughout.",
-            "translation": "这篇文章的核心论题是公共交通能够缓解交通拥堵，全文都在为这一主张提供支持。",
+            "cloze": "The essay defends the ____ that public transport reduces traffic, supporting this claim with evidence.",
+            "translation": "这篇文章为公共交通能够缓解交通拥堵这一论题辩护，并用证据支持这一主张。",
             "level": 1
           },
           {
-            "cloze": "Her ____ asserts that wealth cannot guarantee happiness, and each paragraph supplies evidence for that claim.",
-            "translation": "她的论题主张财富不能保证幸福，每一段都为这一主张提供证据。",
+            "cloze": "She advances the ____ that wealth cannot guarantee happiness, then provides evidence for that claim.",
+            "translation": "她提出财富不能保证幸福这一论题，然后提供证据支持这一主张。",
             "level": 2
           },
           {
-            "cloze": "During the debate, his ____ was that homework improves learning, a position his opponent challenged.",
-            "translation": "辩论中，他的论题是家庭作业能促进学习，对手对这一立场提出了质疑。",
+            "cloze": "He defended the ____ that homework improves learning, answering objections to this central claim.",
+            "translation": "他为家庭作业能促进学习这一论题辩护，回应了针对这一核心主张的反对意见。",
             "level": 3
           }
         ],
         "distractors": [
-          "reaction",
-          "growth",
-          "process"
+          "distribution",
+          "context",
+          "network"
         ],
         "collocations": [
           "a central thesis",

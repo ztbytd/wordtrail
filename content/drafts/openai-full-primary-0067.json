@@ -5,8 +5,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ʃrʌɡ/",
-      "uk": "/ʃrʌɡ/"
+      "uk": "/ʃrʌɡ/",
+      "us": "/ʃrʌɡ/"
     },
     "forms": [
       "shrugs"
@@ -24,8 +24,8 @@
             "level": 1
           },
           {
-            "cloze": "She answered with a ____, lifting her shoulders instead of admitting her uncertainty aloud.",
-            "translation": "她耸肩作答，抬起双肩，而没有开口承认自己不确定。",
+            "cloze": "Her silent ____ consisted of briefly raising both shoulders to show uncertainty.",
+            "translation": "她无声地耸了耸肩，短暂抬起双肩来表示不确定。",
             "level": 2
           },
           {
@@ -35,9 +35,9 @@
           }
         ],
         "distractors": [
-          "error",
-          "issue",
-          "contest"
+          "effect",
+          "request",
+          "item"
         ],
         "collocations": [
           "give a shrug",
@@ -53,41 +53,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ʃʌt/",
-      "uk": "/ʃʌt/"
+      "uk": "/ʃʌt/",
+      "us": "/ʃʌt/"
     },
+    "forms": [
+      "shuts",
+      "shutting"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "shut",
-        "pos": "n.",
-        "meaning": "关闭（词性需修订：现代常用英语中，不能用此词作普通名词表达该义；因此不编造例句。）",
+        "pos": "v.",
+        "meaning": "关上",
         "contexts": [
           {
-            "cloze": "His ____ raised both shoulders briefly, silently expressing that he had no idea.",
-            "translation": "他短暂地耸起双肩，无声地表示自己毫不知情。",
+            "cloze": "To block the cold draft, ____ the window until its opening is completely sealed.",
+            "translation": "为了挡住冷风，把窗户关上，直到窗口完全封严。",
             "level": 1
           },
           {
-            "cloze": "She answered with a ____, lifting her shoulders instead of admitting her uncertainty aloud.",
-            "translation": "她耸肩作答，抬起双肩，而没有开口承认自己不确定。",
+            "cloze": "Please ____ the door by pushing it fully closed, leaving no gap.",
+            "translation": "请把门推到完全闭合的位置，将门关上，不留缝隙。",
             "level": 2
           },
           {
-            "cloze": "A ____ is a brief upward movement of the shoulders that can express indifference.",
-            "translation": "耸肩是双肩短暂向上抬起的动作，可以表示不在乎。",
+            "cloze": "You can ____ this open gate by pushing it closed until the latch clicks.",
+            "translation": "你可以把这扇开着的大门推到闭合的位置，直到门闩咔嗒扣住，从而关上大门。",
             "level": 3
           }
         ],
         "distractors": [
-          "error",
-          "issue",
-          "contest"
+          "crack",
+          "grab",
+          "delay"
         ],
         "collocations": [
-          "give a shrug",
-          "a slight shrug",
-          "a helpless shrug"
+          "shut the door",
+          "shut the window",
+          "shut the gate"
         ]
       }
     ]
@@ -146,44 +150,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ʃaɪ/",
-      "uk": "/ʃaɪ/"
+      "uk": "/ʃaɪ/",
+      "us": "/ʃaɪ/"
     },
     "forms": [
-      "shies"
+      "shyer",
+      "shyest"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "shy",
-        "pos": "n.",
-        "meaning": "惊跳",
+        "pos": "adj.",
+        "meaning": "羞怯的",
         "contexts": [
           {
-            "cloze": "The mare gave a sudden ____, jumping sideways when the plastic bag fluttered.",
-            "translation": "塑料袋飘动时，那匹母马突然受惊，向侧面一跳。",
+            "cloze": "By ____, I mean nervous about meeting someone, not upset or inexperienced.",
+            "translation": "我说的羞怯，是指见人时紧张，而不是心情难过或缺乏经验。",
             "level": 1
           },
           {
-            "cloze": "With a frightened ____, the horse sprang sideways away from the opening umbrella.",
-            "translation": "那匹马惊恐地一跳，向侧面躲开正在撑开的雨伞。",
+            "cloze": "Though calm and experienced, he is too socially ____ to introduce himself to a stranger.",
+            "translation": "尽管他沉着且有经验，却在社交上太羞怯，不敢向陌生人介绍自己。",
             "level": 2
           },
           {
-            "cloze": "The pony gave a ____ at the snapping flag, springing sideways beneath its rider.",
-            "translation": "旗子噼啪作响，骑手胯下的小马受惊向侧面一跳。",
+            "cloze": "She describes herself as ____: not easily upset, just nervous about talking to someone unfamiliar.",
+            "translation": "她形容自己很羞怯，并不是容易情绪激动，只是和不熟悉的人说话时会紧张。",
             "level": 3
           }
         ],
         "distractors": [
-          "error",
-          "issue",
-          "judge"
+          "emotional",
+          "decent",
+          "raw"
         ],
         "collocations": [
-          "a sudden shy",
-          "a frightened shy",
-          "give a shy"
+          "a shy person",
+          "shy around strangers",
+          "too shy to speak"
         ]
       }
     ]
@@ -239,8 +244,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/saɪd/",
-      "uk": "/saɪd/"
+      "uk": "/saɪd/",
+      "us": "/saɪd/"
     },
     "forms": [
       "sides"
@@ -253,30 +258,30 @@
         "meaning": "旁边",
         "contexts": [
           {
-            "cloze": "The twins sat side by ____ on the sofa, their shoulders touching.",
-            "translation": "这对双胞胎并排坐在沙发上，肩膀挨着肩膀。",
+            "cloze": "She stood at my ____, close enough for our shoulders to touch.",
+            "translation": "她站在我旁边，近得我们的肩膀都能碰到。",
             "level": 1
           },
           {
-            "cloze": "We walked side by ____, rather than one behind the other, along the narrow path.",
-            "translation": "我们沿着狭窄的小路并肩行走，而不是一前一后地走。",
+            "cloze": "Walk by my ____, beside me rather than behind me.",
+            "translation": "走在我旁边，和我并肩，而不是跟在我后面。",
             "level": 2
           },
           {
-            "cloze": "The two hospital beds stood side by ____, with only a curtain separating them.",
-            "translation": "两张病床并排放着，中间只隔着一道帘子。",
+            "cloze": "The nurse stayed at his ____, within reach of his hand.",
+            "translation": "护士一直待在他旁边，就在他伸手可及的地方。",
             "level": 3
           }
         ],
         "distractors": [
-          "length",
-          "entry",
-          "exit"
+          "port",
+          "status",
+          "resistance"
         ],
         "collocations": [
           "by my side",
           "at her side",
-          "side by side"
+          "stay by someone's side"
         ]
       }
     ]
@@ -431,8 +436,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsaɪtˌsiːɪŋ/",
-      "uk": "/ˈsaɪtˌsiːɪŋ/"
+      "uk": "/ˈsaɪtˌsiːɪŋ/",
+      "us": "/ˈsaɪtˌsiːɪŋ/"
     },
     "kind": "word",
     "senses": [
@@ -442,25 +447,25 @@
         "meaning": "观光",
         "contexts": [
           {
-            "cloze": "By ____ I mean touring famous places for pleasure, not buying souvenirs.",
-            "translation": "我说的观光是指为了游玩而游览名胜，不是购买纪念品。",
+            "cloze": "The tourists went ____ by bus, stopping to photograph historic landmarks.",
+            "translation": "游客们乘巴士去观光，途中停下来拍摄历史地标。",
             "level": 1
           },
           {
-            "cloze": "Our afternoon of ____ involved touring historic monuments, not entering competitions or discussing issues.",
-            "translation": "我们下午的观光活动包括游览历史古迹，而不是参加比赛或讨论问题。",
+            "cloze": "After the conference, we did some ____, touring the city's famous temples.",
+            "translation": "会议结束后，我们去观光，游览了这座城市的著名寺庙。",
             "level": 2
           },
           {
-            "cloze": "The bus tour offered ____ only: viewing famous landmarks, with no shopping or business meetings.",
-            "translation": "这趟巴士游只提供观光活动：游览著名地标，不安排购物或商务会议。",
+            "cloze": "We spent the morning ____ in Rome, visiting ancient ruins with a guide.",
+            "translation": "我们上午在罗马观光，跟着导游参观古代遗址。",
             "level": 3
           }
         ],
         "distractors": [
-          "entry",
-          "debate",
-          "luxury"
+          "luxury",
+          "trial",
+          "mood"
         ],
         "collocations": [
           "go sightseeing",
@@ -851,8 +856,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/sɝː/",
-      "uk": "/sɜː/"
+      "uk": "/sɜː/",
+      "us": "/sɝː/"
     },
     "forms": [
       "sirs"
@@ -870,8 +875,8 @@
             "level": 1
           },
           {
-            "cloze": "\"Excuse me, ____, is this your coat?\" she asked the unfamiliar man.",
-            "translation": "她问那位陌生男子：“打扰了，先生，这是您的外套吗？”",
+            "cloze": "Excuse me, ____, are you the gentleman who left this coat here?",
+            "translation": "打扰了，先生，您是把这件外套落在这里的那位男士吗？",
             "level": 2
           },
           {
@@ -881,9 +886,9 @@
           }
         ],
         "distractors": [
-          "direction",
-          "request",
-          "favor"
+          "status",
+          "reputation",
+          "brand"
         ],
         "collocations": [
           "yes, sir",

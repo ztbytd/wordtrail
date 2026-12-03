@@ -142,8 +142,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/meɪ/",
-      "uk": "/meɪ/"
+      "uk": "/meɪ/",
+      "us": "/meɪ/"
     },
     "kind": "word",
     "senses": [
@@ -153,24 +153,24 @@
         "meaning": "可能",
         "contexts": [
           {
-            "cloze": "Although extremely unlikely, the dormant volcano ____ have erupted yesterday; scientists cannot yet exclude that possibility.",
-            "translation": "虽然可能性极低，但这座休眠火山昨天可能喷发过；科学家目前还无法排除这种可能。",
+            "cloze": "Although neither expected nor likely, the volcano ____ have erupted yesterday; nobody knows whether it did.",
+            "translation": "虽然事先没有人预料到，而且可能性也不大，但这座火山昨天可能喷发过；没有人知道究竟是否发生过喷发。",
             "level": 1
           },
           {
-            "cloze": "The faint signal ____ have come from space last night, although that remains unlikely and unconfirmed.",
-            "translation": "昨晚那个微弱的信号可能来自太空，不过这种可能性不大，而且尚未得到证实。",
+            "cloze": "Despite being unexpected and improbable, the signal ____ have come from space yesterday; its origin remains unknown.",
+            "translation": "尽管出乎意料且可能性很小，昨天的信号仍可能来自太空；其来源尚不清楚。",
             "level": 2
           },
           {
-            "cloze": "A brief frost ____ have occurred here last night, although meteorologists consider that unlikely and unproven.",
-            "translation": "昨晚这里可能短暂出现过霜冻，不过气象学家认为这种可能性不大，也尚无证据证实。",
+            "cloze": "An unexpected frost ____ have occurred here last night, but it remains an unlikely, unverified possibility.",
+            "translation": "昨晚这里可能出现过一场意料之外的霜冻，但这仍只是一种可能性很小、未经证实的情况。",
             "level": 3
           }
         ],
         "distractors": [
+          "can",
           "ought_to",
-          "should",
           "shall"
         ],
         "collocations": [

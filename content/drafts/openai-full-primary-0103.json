@@ -431,41 +431,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/oʊˈpeɪk/",
-      "uk": "/əʊˈpeɪk/"
+      "uk": "/əʊˈpeɪk/",
+      "us": "/oʊˈpeɪk/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "opaque",
-        "pos": "n.",
-        "meaning": "不透明物",
+        "pos": "adj.",
+        "meaning": "不透明的",
         "contexts": [
           {
-            "cloze": "Photographers apply ____ to negatives; this coating blocks light completely during printing.",
-            "translation": "摄影师将不透明物涂在底片上；这层涂料在印相时会完全遮光。",
+            "cloze": "This glass is ____ rather than transparent: it blocks light and prevents any view through it.",
+            "translation": "这块玻璃是不透明的，而非透明的：它挡住光线，让人完全无法透过它看东西。",
             "level": 1
           },
           {
-            "cloze": "To stop light passing through scratched film, brush ____ directly over the damaged area.",
-            "translation": "为防止光线穿过有划痕的胶片，要将不透明物直接刷在受损区域上。",
+            "cloze": "Classify the plastic as ____: no light passes through, and the object behind it remains invisible.",
+            "translation": "把这种塑料归为不透明的材料：光线完全无法穿透，后面的物体也看不见。",
             "level": 2
           },
           {
-            "cloze": "Unlike transparent retouching dye, ____ makes a photographic negative completely lightproof wherever applied.",
-            "translation": "与透明修片染料不同，不透明物会使摄影底片上所有涂抹到的地方完全不透光。",
+            "cloze": "Here, ____ fabric means light-blocking material through which you cannot see, not merely dark cloth.",
+            "translation": "这里，不透明的织物指能遮光且无法透视的材料，而不只是深色布料。",
             "level": 3
           }
         ],
         "distractors": [
-          "option",
-          "label",
-          "impact"
+          "constant",
+          "equal",
+          "exclusive"
         ],
         "collocations": [
-          "photographic opaque",
-          "apply opaque",
-          "a coat of opaque"
+          "opaque glass",
+          "opaque plastic",
+          "opaque fabric"
         ]
       }
     ]
@@ -476,8 +476,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɑːptɪməm/",
-      "uk": "/ˈɒptɪməm/"
+      "uk": "/ˈɒptɪməm/",
+      "us": "/ˈɑːptɪməm/"
     },
     "forms": [
       "optima",
@@ -496,8 +496,8 @@
             "level": 1
           },
           {
-            "cloze": "The ____ for germination combines steady warmth and moisture, producing the highest success rate.",
-            "translation": "发芽的最适条件是持续温暖且湿润，这样发芽成功率最高。",
+            "cloze": "For germination, the ____ is sixty percent humidity; wetter or drier air reduces success.",
+            "translation": "发芽的最适条件是百分之六十的湿度；空气更湿或更干都会降低发芽成功率。",
             "level": 2
           },
           {
@@ -507,9 +507,9 @@
           }
         ],
         "distractors": [
-          "format",
-          "context",
-          "error"
+          "mode",
+          "version",
+          "desire"
         ],
         "collocations": [
           "the optimum for growth",
@@ -1101,8 +1101,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/pænt/",
-      "uk": "/pænt/"
+      "uk": "/pænt/",
+      "us": "/pænt/"
     },
     "forms": [
       "pants"
@@ -1132,8 +1132,8 @@
         ],
         "distractors": [
           "muscle",
-          "technique",
-          "request"
+          "recovery",
+          "happiness"
         ],
         "collocations": [
           "a short pant",

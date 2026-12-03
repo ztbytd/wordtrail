@@ -293,44 +293,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/pɔr/",
-      "uk": "/pɔː/"
+      "uk": "/pɔː/",
+      "us": "/pɔːr/"
     },
     "forms": [
-      "pours"
+      "pours",
+      "poured",
+      "pouring"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "pour",
-        "pos": "n.",
-        "meaning": "流出",
+        "pos": "v.",
+        "meaning": "倒",
         "contexts": [
           {
-            "cloze": "A steady ____ of water streamed from the jug into the basin.",
-            "translation": "水从壶里持续流出，注入盆中。",
+            "cloze": "Tilt the jug and ____ its water into the basin in a steady stream.",
+            "translation": "倾斜水壶，把里面的水以稳定的水流倒入盆中。",
             "level": 1
           },
           {
-            "cloze": "The bartender stopped the ____ when the flowing juice reached the rim.",
-            "translation": "流出的果汁达到杯沿时，调酒师停止了倾倒。",
+            "cloze": "Please ____ milk from the carton into my cup without spilling any.",
+            "translation": "请把纸盒里的牛奶倒进我的杯子里，一点也不要洒出来。",
             "level": 2
           },
           {
-            "cloze": "A slow ____ from the bottle produced a thin, unbroken stream.",
-            "translation": "液体从瓶中缓缓流出，形成一股纤细而连续的水流。",
+            "cloze": "To empty the bottle, ____ its juice into the glass through a funnel.",
+            "translation": "要倒空瓶子，就通过漏斗把里面的果汁倒进玻璃杯。",
             "level": 3
           }
         ],
         "distractors": [
-          "alarm",
-          "contest",
-          "limit"
+          "charge",
+          "reserve",
+          "crack"
         ],
         "collocations": [
-          "a steady pour",
-          "a slow pour",
-          "a continuous pour"
+          "pour water",
+          "pour into a cup",
+          "pour from a bottle"
         ]
       }
     ]
@@ -1007,44 +1009,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈpraɪmeri/",
-      "uk": "/ˈpraɪməri/"
+      "uk": "/ˈpraɪməri/",
+      "us": "/ˈpraɪmeri/"
     },
-    "forms": [
-      "primaries"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "primary",
-        "pos": "n.",
-        "meaning": "最主要者",
+        "pos": "adj.",
+        "meaning": "主要的；首要的",
         "contexts": [
           {
-            "cloze": "In this binary system, the more massive star is the ____, not the secondary.",
-            "translation": "在这个双星系统中，质量较大的恒星是主星，而不是伴星。",
+            "cloze": "Our ____ concern means our foremost concern, not a matter of secondary importance.",
+            "translation": "我们首要的关切指我们最重要的关切，而不是次要的事情。",
             "level": 1
           },
           {
-            "cloze": "The diagram labels the principal component the ____ and its subordinate counterpart the secondary.",
-            "translation": "图中将最主要的部件标为主体，将从属的对应部件标为次体。",
+            "cloze": "The ____ purpose is, by definition, the most important aim, not a secondary benefit.",
+            "translation": "首要目的按定义就是最重要的目标，而不是次要的益处。",
             "level": 2
           },
           {
-            "cloze": "Here, ____ means the principal member of a group, as opposed to a secondary.",
-            "translation": "这里，最主要者指群体中的首要成员，与次要成员相对。",
+            "cloze": "A ____ responsibility means a duty that ranks first in importance, ahead of any secondary obligation.",
+            "translation": "首要责任指在重要性上排名第一、优先于任何次要义务的职责。",
             "level": 3
           }
         ],
         "distractors": [
-          "selection",
-          "branch",
-          "aircraft"
+          "upper",
+          "minimum",
+          "tough"
         ],
         "collocations": [
-          "the primary and secondary",
-          "designated primary",
-          "dominant primary"
+          "primary concern",
+          "primary purpose",
+          "primary responsibility"
         ]
       }
     ]

@@ -674,8 +674,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkrɑnɪkəl/",
-      "uk": "/ˈkrɒnɪkəl/"
+      "uk": "/ˈkrɒnɪkəl/",
+      "us": "/ˈkrɑːnɪkəl/"
     },
     "forms": [
       "chronicles"
@@ -688,30 +688,30 @@
         "meaning": "年代记",
         "contexts": [
           {
-            "cloze": "The medieval ____ records the abbey's history year by year, beginning with its foundation.",
-            "translation": "这部中世纪年代记从修道院建立之时起，逐年记录其历史。",
+            "cloze": "A ____ is a complete historical record with yearly entries, not one chapter or event.",
+            "translation": "年代记是按年记事的完整历史记录，而不是单独一个章节或事件。",
             "level": 1
           },
           {
-            "cloze": "Arranged by date rather than topic, this ____ recounts three centuries of royal events.",
-            "translation": "这部年代记按日期而非主题编排，记述了三个世纪的王室大事。",
+            "cloze": "The monk's ____ is a standalone historical volume, recording the abbey's events year by year.",
+            "translation": "这位修士的年代记是一部独立成册的历史著作，逐年记录修道院的事件。",
             "level": 2
           },
           {
-            "cloze": "Historians consulted a handwritten ____, whose annual entries describe successive rulers and their wars.",
-            "translation": "历史学家查阅了一部手写年代记，其中逐年的条目记述了历任统治者及其战争。",
+            "cloze": "This ____ constitutes an entire written history, organized year by year rather than chapter by topic.",
+            "translation": "这部年代记构成一部完整的书面历史，按年份编排，而不是按主题分章。",
             "level": 3
           }
         ],
         "distractors": [
-          "reporter",
-          "credit",
-          "location"
+          "guarantee",
+          "frame",
+          "argument"
         ],
         "collocations": [
-          "medieval chronicle",
-          "historical chronicle",
-          "royal chronicle"
+          "a medieval chronicle",
+          "a historical chronicle",
+          "a royal chronicle"
         ]
       }
     ]
@@ -722,8 +722,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/tʃʌŋk/",
-      "uk": "/tʃʌŋk/"
+      "uk": "/tʃʌŋk/",
+      "us": "/tʃʌŋk/"
     },
     "forms": [
       "chunks"
@@ -737,24 +737,24 @@
         "contexts": [
           {
             "cloze": "Here, a ____ means a thick piece of chocolate, not a fine shaving.",
-            "translation": "这里指的是一大块厚实的巧克力，而不是细薄的巧克力屑。",
+            "translation": "这里，大块指厚实的一块巧克力，而不是细薄的巧克力屑。",
             "level": 1
           },
           {
             "cloze": "A large, solid piece of broken ice is called a ____, not a flake.",
-            "translation": "一块又大又结实的碎冰称为大块冰，而不是冰屑。",
+            "translation": "一块又大又结实的碎冰称为大块冰，而不是薄薄的冰片。",
             "level": 2
           },
           {
             "cloze": "When describing stone, a ____ means a large solid lump, rather than loose grit.",
-            "translation": "描述石头时，这个词指一大块坚实的石块，而不是松散的砂砾。",
+            "translation": "描述石头时，大块指一块又大又坚实的石头，而不是松散的砂砾。",
             "level": 3
           }
         ],
         "distractors": [
-          "sample",
-          "majority",
-          "tank"
+          "diamond",
+          "chapter",
+          "episode"
         ],
         "collocations": [
           "a chunk of cheese",
@@ -818,8 +818,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/klæn/",
-      "uk": "/klæn/"
+      "uk": "/klæn/",
+      "us": "/klæn/"
     },
     "forms": [
       "clans"
@@ -832,25 +832,25 @@
         "meaning": "氏族",
         "contexts": [
           {
-            "cloze": "The ____ consists of related families who trace their descent to one ancestor.",
-            "translation": "这个氏族由有亲缘关系的家庭组成，他们都追溯到同一位祖先。",
+            "cloze": "A ____ is a hereditary kinship group comprising families descended from a common ancestor.",
+            "translation": "氏族是由源自共同祖先的多个家庭组成的世袭亲属群体。",
             "level": 1
           },
           {
-            "cloze": "Membership in this ____ comes through ancestry, with relatives belonging across many generations.",
-            "translation": "这个氏族的成员身份由血统决定，亲属关系延续了许多代。",
+            "cloze": "Born into the ____, she inherited membership through ancestry rather than joining a local association.",
+            "translation": "她出生时就属于这个氏族，成员身份源于血统，而不是通过加入地方协会获得。",
             "level": 2
           },
           {
-            "cloze": "Each family in the ____ shares a surname inherited from their common ancestor.",
-            "translation": "这个氏族中的每个家庭都使用从共同祖先那里传下来的姓氏。",
+            "cloze": "The ____ traces its bloodline to one ancestor and includes several generations of related families.",
+            "translation": "这个氏族的血统可追溯到同一位祖先，包括几代有亲缘关系的家庭。",
             "level": 3
           }
         ],
         "distractors": [
-          "agency",
-          "majority",
-          "brand"
+          "audience",
+          "chapter",
+          "distribution"
         ],
         "collocations": [
           "a Scottish clan",
@@ -1007,44 +1007,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/klentʃ/",
-      "uk": "/klentʃ/"
+      "uk": "/klentʃ/",
+      "us": "/klentʃ/"
     },
     "forms": [
-      "clenches"
+      "clenches",
+      "clenched",
+      "clenching"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "clench",
-        "pos": "n.",
-        "meaning": "牢牢抓住；紧握",
+        "pos": "v.",
+        "meaning": "紧握",
         "contexts": [
           {
-            "cloze": "A ____ is a forceful grip made by closing the hand tightly.",
-            "translation": "紧握是把手紧紧合拢而形成的有力抓握。",
+            "cloze": "To ____ your fist, curl your fingers tightly into your palm.",
+            "translation": "要握紧拳头，就把手指紧紧蜷进掌心。",
             "level": 1
           },
           {
-            "cloze": "Her ____ tightened around the rope, her fingers pressing hard into her palm.",
-            "translation": "她把绳子握得更紧，手指用力压进掌心。",
+            "cloze": "Keep your fingers pressed against your palms when you ____ both hands into fists.",
+            "translation": "把双手握成拳头时，让手指紧压着掌心。",
             "level": 2
           },
           {
-            "cloze": "He released his ____ by opening his tightly curled fingers one by one.",
-            "translation": "他逐一伸开紧紧蜷曲的手指，松开了紧握。",
+            "cloze": "During this exercise, ____ your hand tightly, then uncurl your fingers to open it.",
+            "translation": "做这个练习时，先紧紧握住手掌，再伸直手指，把手张开。",
             "level": 3
           }
         ],
         "distractors": [
-          "frame",
-          "limit",
-          "leather"
+          "crack",
+          "contain",
+          "apply"
         ],
         "collocations": [
-          "a tight clench",
-          "release a clench",
-          "a clench of the hand"
+          "clench your fist",
+          "clench both fists",
+          "clench your hands"
         ]
       }
     ]

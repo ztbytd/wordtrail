@@ -5,8 +5,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsteɪtsmən/",
-      "uk": "/ˈsteɪtsmən/"
+      "uk": "/ˈsteɪtsmən/",
+      "us": "/ˈsteɪtsmən/"
     },
     "forms": [
       "statesmen"
@@ -35,9 +35,9 @@
           }
         ],
         "distractors": [
-          "editor",
-          "committee",
-          "presence"
+          "favor",
+          "response",
+          "network"
         ],
         "collocations": [
           "a respected statesman",
@@ -335,44 +335,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/stiːp/",
-      "uk": "/stiːp/"
+      "uk": "/stiːp/",
+      "us": "/stiːp/"
     },
     "forms": [
-      "steeps"
+      "steeper",
+      "steepest"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "steep",
-        "pos": "n.",
-        "meaning": "浸渍",
+        "pos": "adj.",
+        "meaning": "陡峭的",
         "contexts": [
           {
-            "cloze": "Give the tea a three-minute ____ in hot water before removing the leaves.",
-            "translation": "把茶叶放在热水中浸泡三分钟，然后捞出茶叶。",
+            "cloze": "The narrow, solid rock slope is ____: it rises eighty metres over twenty horizontal metres.",
+            "translation": "这段狭窄而坚实的岩石坡面很陡峭：水平距离二十米，高度就上升了八十米。",
             "level": 1
           },
           {
-            "cloze": "After a long ____ in water, the dried beans soften enough to cook.",
-            "translation": "经过长时间的清水浸泡，干豆子变软，可以烹煮了。",
+            "cloze": "This narrow hillside of solid bedrock is ____, with an eighty-degree incline rather than a gentle gradient.",
+            "translation": "这面由坚实基岩构成的狭窄山坡很陡峭，倾角达到八十度，而非平缓的坡度。",
             "level": 2
           },
           {
-            "cloze": "A brief ____ in vinegar softens the onion and gives it a tangy flavor.",
-            "translation": "在醋中短暂浸泡能使洋葱变软，并赋予它酸爽的味道。",
+            "cloze": "The narrow, solid granite path is ____: its sharp upward angle makes climbing necessary.",
+            "translation": "这条狭窄而坚实的花岗岩小路很陡峭：它向上急斜，必须攀爬才能通过。",
             "level": 3
           }
         ],
         "distractors": [
-          "contest",
-          "contract",
-          "demand"
+          "broad",
+          "loose",
+          "equal"
         ],
         "collocations": [
-          "a brief steep",
-          "a long steep",
-          "a steep in water"
+          "a steep slope",
+          "a steep hillside",
+          "a steep climb"
         ]
       }
     ]
@@ -1100,8 +1101,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/striːt/",
-      "uk": "/striːt/"
+      "uk": "/striːt/",
+      "us": "/striːt/"
     },
     "forms": [
       "streets"
@@ -1130,9 +1131,9 @@
           }
         ],
         "distractors": [
-          "chain",
-          "castle",
-          "neighborhood"
+          "tank",
+          "combination",
+          "bone"
         ],
         "collocations": [
           "cross the street",

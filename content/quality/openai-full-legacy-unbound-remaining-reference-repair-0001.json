@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "stage": "legacy-unbound-remaining-reference-repair",
+  "chunk": "0001",
+  "manifestHash": "9c5d797a3b6162214610fb7f796a89d4f36049d9dee434639868849f2fd48fec",
+  "stateHash": "218c75e305d55dac9efe2269eb3b8e6a873b79e4a64fecfa830813d7f0a9a4e3",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "ago",
+      "entryHash": "0f5c536893ba68ffd85ac4bcbd09b03cae65627712b02e152c90eed526da8325",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00111",
+          "bookId": "cet4",
+          "raw": "ago",
+          "homograph": null,
+          "page": 18,
+          "pdfPage": 23,
+          "grade": "cet4"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00111",
+          "bookId": "cet6",
+          "raw": "ago",
+          "homograph": null,
+          "page": 18,
+          "pdfPage": 23,
+          "grade": "cet4"
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00068",
+          "bookId": "gd-upgrade",
+          "raw": "ago",
+          "homograph": null,
+          "page": 21,
+          "pdfPage": 23,
+          "grade": "entry"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "anew",
+      "entryHash": "5b274d8fc89a07199e51e9cc3b08a21641a20fe955471806d54c7ecabd6985d2",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00196",
+          "bookId": "cet4",
+          "raw": "anew",
+          "homograph": null,
+          "page": 20,
+          "pdfPage": 25,
+          "grade": "cet4"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00196",
+          "bookId": "cet6",
+          "raw": "anew",
+          "homograph": null,
+          "page": 20,
+          "pdfPage": 25,
+          "grade": "cet4"
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

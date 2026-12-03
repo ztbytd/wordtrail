@@ -293,8 +293,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/flæt/",
-      "uk": "/flæt/"
+      "uk": "/flæt/",
+      "us": "/flæt/"
     },
     "forms": [
       "flatter",
@@ -308,25 +308,25 @@
         "meaning": "平坦的",
         "contexts": [
           {
-            "cloze": "The tabletop is perfectly ____, with every point at the same height.",
-            "translation": "桌面完全平坦，各处都处于同一高度。",
+            "cloze": "The tabletop is perfectly ____, meaning every point lies in the same horizontal plane.",
+            "translation": "桌面完全平坦，也就是说，每一点都位于同一水平面上。",
             "level": 1
           },
           {
-            "cloze": "Unlike the surrounding hills, this field is ____, with no slopes or bumps.",
-            "translation": "与周围的山丘不同，这片田地很平坦，没有斜坡或凸起。",
+            "cloze": "We describe ground as ____ when its surface is level, without any slopes or bumps.",
+            "translation": "地面表面平整，没有任何斜坡或凸起时，我们就说它是平坦的。",
             "level": 2
           },
           {
-            "cloze": "We need ____ ground, level enough to keep the tent from tilting.",
-            "translation": "我们需要平坦的地面，要足够平整，帐篷才不会倾斜。",
+            "cloze": "This board is ____, not curved: a ruler touches its surface evenly from end to end.",
+            "translation": "这块木板是平坦的，而不是弯曲的：直尺从一端到另一端都均匀贴合板面。",
             "level": 3
           }
         ],
         "distractors": [
-          "actual",
-          "effective",
-          "official"
+          "central",
+          "external",
+          "raw"
         ],
         "collocations": [
           "flat surface",

@@ -1,0 +1,3620 @@
+{
+  "schema": 1,
+  "kind": "agent-common-extra21-source-review",
+  "frozen": true,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "sourceEvidence": [
+    {
+      "file": "content/quality/common-extra-nine-source-review-20261203.json",
+      "sha256": "15f6b6e52cee53e3d93db9234b150738b9a70a16f5b5ab2e3c267532af3573b8"
+    },
+    {
+      "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+      "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+    },
+    {
+      "file": ".local/vocabulary-openai/common-extra-final-work-bundle-20261203.json",
+      "sha256": "24451a891af063bc01e9485654a765f085be7ce05a056b1c5898ff00b4dd0325"
+    }
+  ],
+  "items": [
+    {
+      "id": "gut",
+      "word": "gut",
+      "pos": "n.",
+      "meaning": "肠道",
+      "targetHash": "aff4b4cd31f4b7ce5074b98612c9db7de0a19f242a56584de510a06e74c572e9",
+      "target": {
+        "id": "gut",
+        "word": "gut",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:02251",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02251",
+            "raw": "gut",
+            "headword": "gut",
+            "page": 69,
+            "pdfPage": 74,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02251",
+              "raw": "gut",
+              "headword": "gut",
+              "page": 69,
+              "pdfPage": 74,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:02251",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02251",
+            "raw": "gut",
+            "headword": "gut",
+            "page": 69,
+            "pdfPage": 74,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02251",
+              "raw": "gut",
+              "headword": "gut",
+              "page": 69,
+              "pdfPage": 74,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "gut",
+          "word": "gut",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02251"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02251"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "gʌt",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 剧情, 内容, 内脏, 肚子, 海峡, 勇气",
+            "vt. 取出内脏, 毁坏...的内部"
+          ],
+          "referenceDefinition": "n. a narrow channel or strait\\nv. empty completely; destroy the inside of\\nv. remove the guts of",
+          "referencePos": "",
+          "forms": [
+            "gutted",
+            "gutting",
+            "guts"
+          ],
+          "tags": [
+            "ky"
+          ],
+          "frequency": {
+            "bnc": 6465,
+            "frq": 4297
+          }
+        },
+        "pos": "n.",
+        "meaning": "肠道",
+        "hint": "n. 肠道；meaning字段必须逐字使用此短标签。",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "肠道",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "肠道"
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS n., IPA {\"uk\":\"/ɡʌt/\",\"us\":\"/ɡʌt/\"}, genuine forms [\"guts\"]. Do not inherit metadata for the wrong old POS or meaning. ",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-nine-source-review-20261203.json",
+            "sha256": "15f6b6e52cee53e3d93db9234b150738b9a70a16f5b5ab2e3c267532af3573b8"
+          },
+          "phonetic": {
+            "uk": "/ɡʌt/",
+            "us": "/ɡʌt/"
+          },
+          "forms": [
+            "guts"
+          ],
+          "formsEvidence": "Regular plural of the countable noun; Oxford also explicitly displays guts in anatomical plural use.",
+          "sources": [
+            "https://dictionary.cambridge.org/us/dictionary/english/gut?topic=the-digestive-system",
+            "https://www.oxfordlearnersdictionaries.com/us/definition/english/gut_1"
+          ],
+          "notes": "Teach the intestinal sense; do not mix courage, instinct, belly, verb gut, or story/plot senses.",
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/gut?topic=the-digestive-system",
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/gut_1"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "insight",
+      "word": "insight",
+      "pos": "n.",
+      "meaning": "洞察力",
+      "targetHash": "e45c6e012bf4c80c78f3fbcc37cb502b69d9c92edc03192a4bcb16edcda291dd",
+      "target": {
+        "id": "insight",
+        "word": "insight",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:02567",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02567",
+            "raw": "insight",
+            "headword": "insight",
+            "page": 77,
+            "pdfPage": 82,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02567",
+              "raw": "insight",
+              "headword": "insight",
+              "page": 77,
+              "pdfPage": 82,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:02567",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02567",
+            "raw": "insight",
+            "headword": "insight",
+            "page": 77,
+            "pdfPage": 82,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02567",
+              "raw": "insight",
+              "headword": "insight",
+              "page": 77,
+              "pdfPage": 82,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "hvet-english-2021",
+            "sourceId": "hvet-english-2021",
+            "bookId": "gd-upgrade",
+            "entryId": "hvet-english-2021:01391",
+            "scopeStatus": "extracted",
+            "id": "hvet-english-2021:01391",
+            "raw": "**insight",
+            "headword": "insight",
+            "page": 39,
+            "pdfPage": 41,
+            "grade": "extension",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "hvet-english-2021:01391",
+              "raw": "**insight",
+              "headword": "insight",
+              "page": 39,
+              "pdfPage": 41,
+              "grade": "extension",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "insight",
+          "word": "insight",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02567"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02567"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01391"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'insait",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 察看, 洞察力, 见识",
+            "[医] 自知力, 洞察, 顿悟"
+          ],
+          "referenceDefinition": "n. a feeling of understanding\\nn. the clear (and often sudden) understanding of a complex situation\\nn. grasping the inner nature of things intuitively",
+          "referencePos": "",
+          "forms": [
+            "insights"
+          ],
+          "tags": [
+            "cet4",
+            "cet6",
+            "ky",
+            "toefl",
+            "ielts"
+          ],
+          "frequency": {
+            "bnc": 3302,
+            "frq": 2840
+          }
+        },
+        "pos": "n.",
+        "meaning": "洞察力",
+        "hint": "n. 洞察力；meaning字段必须逐字使用此短标签。",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "洞察力",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "洞察力"
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS n., IPA {\"uk\":\"/ˈɪn.saɪt/\",\"us\":\"/ˈɪn.saɪt/\"}, genuine forms [\"insights\"]. Do not inherit metadata for the wrong old POS or meaning. ",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-nine-source-review-20261203.json",
+            "sha256": "15f6b6e52cee53e3d93db9234b150738b9a70a16f5b5ab2e3c267532af3573b8"
+          },
+          "phonetic": {
+            "uk": "/ˈɪn.saɪt/",
+            "us": "/ˈɪn.saɪt/"
+          },
+          "forms": [
+            "insights"
+          ],
+          "formsEvidence": "Regular countable plural, also visible as insights in the dictionary entry; the ability reading is uncountable.",
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/insight?a=american-english",
+            "https://dictionary.cambridge.org/pronunciation/english/insight"
+          ],
+          "notes": "Use deep understanding, not mere looking/checking. Do not force the uncountable ability reading into a plural noun slot.",
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/insight?a=american-english",
+        "https://dictionary.cambridge.org/pronunciation/english/insight"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "oversight",
+      "word": "oversight",
+      "pos": "n.",
+      "meaning": "疏忽",
+      "targetHash": "55d54171d9c06c03fa5aab655cbf83194315d81ed59e84688f86f5055384e13d",
+      "target": {
+        "id": "oversight",
+        "word": "oversight",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:03409",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:03409",
+            "raw": "oversight",
+            "headword": "oversight",
+            "page": 97,
+            "pdfPage": 102,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:03409",
+              "raw": "oversight",
+              "headword": "oversight",
+              "page": 97,
+              "pdfPage": 102,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:03409",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:03409",
+            "raw": "oversight",
+            "headword": "oversight",
+            "page": 97,
+            "pdfPage": 102,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:03409",
+              "raw": "oversight",
+              "headword": "oversight",
+              "page": 97,
+              "pdfPage": 102,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "oversight",
+          "word": "oversight",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03409"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03409"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'әuvәsait",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 勘漏, 失察, 失败, 照料",
+            "[经] 监督权"
+          ],
+          "referenceDefinition": "n. an unintentional omission resulting from failure to notice something\\nn. a mistake resulting from inattention",
+          "referencePos": "",
+          "forms": [
+            "oversights",
+            "oversighted"
+          ],
+          "tags": [
+            "toefl",
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 14508,
+            "frq": 6063
+          }
+        },
+        "pos": "n.",
+        "meaning": "疏忽",
+        "hint": "n. 疏忽；meaning字段必须逐字使用此短标签。",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "疏忽",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "疏忽"
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS n., IPA {\"uk\":\"/ˈəʊ.və.saɪt/\",\"us\":\"/ˈoʊ.vɚ.saɪt/\"}, genuine forms [\"oversights\"]. Do not inherit metadata for the wrong old POS or meaning. ",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-nine-source-review-20261203.json",
+            "sha256": "15f6b6e52cee53e3d93db9234b150738b9a70a16f5b5ab2e3c267532af3573b8"
+          },
+          "phonetic": {
+            "uk": "/ˈəʊ.və.saɪt/",
+            "us": "/ˈoʊ.vɚ.saɪt/"
+          },
+          "forms": [
+            "oversights"
+          ],
+          "formsEvidence": "Regular plural of the countable mistake sense; Cambridge entry explicitly shows oversights.",
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/oversight",
+            "https://www.oxfordlearnersdictionaries.com/us/definition/english/oversight"
+          ],
+          "notes": "Select 疏忽 consistently, not 监督 or an errata-list meaning. Use missed detail/forgotten action cues.",
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/oversight",
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/oversight"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "coup",
+      "word": "coup",
+      "pos": "n.",
+      "meaning": "政变",
+      "targetHash": "b9f60f5939c75e3e61aca170116bf4df2f43b2560a55681c0a429e14494400aa",
+      "target": {
+        "id": "coup",
+        "word": "coup",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:01186",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:01186",
+            "raw": "★coup",
+            "headword": "coup",
+            "page": 44,
+            "pdfPage": 49,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:01186",
+              "raw": "★coup",
+              "headword": "coup",
+              "page": 44,
+              "pdfPage": 49,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-increment-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:01186",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:01186",
+            "raw": "★coup",
+            "headword": "coup",
+            "page": 44,
+            "pdfPage": 49,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:01186",
+              "raw": "★coup",
+              "headword": "coup",
+              "page": 44,
+              "pdfPage": 49,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "coup",
+          "word": "coup",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:01186"
+            },
+            {
+              "scopeId": "cet6-increment-2016",
+              "entryId": "cet-english-2016:01186"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'ku:",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 砰然的一击, 妙计, 出乎意料的行动, 政变",
+            "[医] 发作, 中, 击"
+          ],
+          "referenceDefinition": "n. a brilliant and notable success",
+          "referencePos": "",
+          "forms": [
+            "coups",
+            "couped"
+          ],
+          "tags": [
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 3894,
+            "frq": 4514
+          }
+        },
+        "pos": "n.",
+        "meaning": "政变",
+        "hint": "n. 政变；meaning字段必须逐字使用此短标签。",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "政变",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "政变"
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS n., IPA {\"uk\":\"/kuː/\",\"us\":\"/kuː/\"}, genuine forms [\"coups\"]. Do not inherit metadata for the wrong old POS or meaning. ",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-nine-source-review-20261203.json",
+            "sha256": "15f6b6e52cee53e3d93db9234b150738b9a70a16f5b5ab2e3c267532af3573b8"
+          },
+          "phonetic": {
+            "uk": "/kuː/",
+            "us": "/kuː/"
+          },
+          "forms": [
+            "coups"
+          ],
+          "formsEvidence": "Oxford explicitly gives plural coups pronounced /kuːz/.",
+          "sources": [
+            "https://www.oxfordlearnersdictionaries.com/us/definition/english/coup",
+            "https://dictionary.cambridge.org/dictionary/english/coup"
+          ],
+          "notes": "Preserve the lemma coup; do not make the fragment d’état an independent alternative or replace the lemma with a composed phrase.",
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/coup",
+        "https://dictionary.cambridge.org/dictionary/english/coup"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "cope",
+      "word": "cope",
+      "pos": "v.",
+      "meaning": "应对",
+      "targetHash": "d362c69ab5e5291263348f48b72edcdbcb603ba520d0b10fc3dbb617dbf70c4a",
+      "target": {
+        "id": "cope",
+        "word": "cope",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:01143",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:01143",
+            "raw": "cope",
+            "headword": "cope",
+            "page": 43,
+            "pdfPage": 48,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:01143",
+              "raw": "cope",
+              "headword": "cope",
+              "page": 43,
+              "pdfPage": 48,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:01143",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:01143",
+            "raw": "cope",
+            "headword": "cope",
+            "page": 43,
+            "pdfPage": 48,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:01143",
+              "raw": "cope",
+              "headword": "cope",
+              "page": 43,
+              "pdfPage": 48,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "cope",
+          "word": "cope",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:01143"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:01143"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "kәup",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "vi. 竞争, 应付",
+            "n. 长袍"
+          ],
+          "referenceDefinition": "n. a long cloak; worn by a priest or bishop on ceremonial occasions\\nv. come to terms with",
+          "referencePos": "",
+          "forms": [
+            "coping",
+            "coped",
+            "copes"
+          ],
+          "tags": [
+            "cet4",
+            "cet6",
+            "ky",
+            "toefl"
+          ],
+          "frequency": {
+            "bnc": 1779,
+            "frq": 3198
+          }
+        },
+        "pos": "v.",
+        "meaning": "应对",
+        "hint": "v. 应对；meaning字段必须逐字使用此短标签。",
+        "referenceSelection": {
+          "pos": "v.",
+          "meaning": "应对",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "应对"
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS v., IPA {\"uk\":\"/kəʊp/\",\"us\":\"/koʊp/\"}, genuine forms [\"copes\",\"coped\",\"coping\"]. Do not inherit metadata for the wrong old POS or meaning. ",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-nine-source-review-20261203.json",
+            "sha256": "15f6b6e52cee53e3d93db9234b150738b9a70a16f5b5ab2e3c267532af3573b8"
+          },
+          "phonetic": {
+            "uk": "/kəʊp/",
+            "us": "/koʊp/"
+          },
+          "forms": [
+            "copes",
+            "coped",
+            "coping"
+          ],
+          "formsEvidence": "Oxford Verb Forms explicitly lists copes, coped (past and participle), coping.",
+          "sources": [
+            "https://www.oxfordlearnersdictionaries.com/us/definition/english/cope_1",
+            "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/cope_1",
+            "https://dictionary.cambridge.org/dictionary/english/coped"
+          ],
+          "notes": "Keep ordinary cope with + problem, or independent cope; do not write a direct object without with. Do not teach obsolete compete/fight readings.",
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/cope_1",
+        "https://www.oxfordlearnersdictionaries.com/us/definition/american_english/cope_1",
+        "https://dictionary.cambridge.org/dictionary/english/coped"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "seldom",
+      "word": "seldom",
+      "pos": "adv.",
+      "meaning": "很少",
+      "targetHash": "c3e4e145dced08547a9bde79445577f6ab5a8f9112e68465b314b37273003a35",
+      "target": {
+        "id": "seldom",
+        "word": "seldom",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:04212",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:04212",
+            "raw": "seldom",
+            "headword": "seldom",
+            "page": 116,
+            "pdfPage": 121,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:04212",
+              "raw": "seldom",
+              "headword": "seldom",
+              "page": 116,
+              "pdfPage": 121,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:04212",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:04212",
+            "raw": "seldom",
+            "headword": "seldom",
+            "page": 116,
+            "pdfPage": 121,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:04212",
+              "raw": "seldom",
+              "headword": "seldom",
+              "page": 116,
+              "pdfPage": 121,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "hvet-english-2021",
+            "sourceId": "hvet-english-2021",
+            "bookId": "gd-upgrade",
+            "entryId": "hvet-english-2021:02327",
+            "scopeStatus": "extracted",
+            "id": "hvet-english-2021:02327",
+            "raw": "seldom",
+            "headword": "seldom",
+            "page": 51,
+            "pdfPage": 53,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "hvet-english-2021:02327",
+              "raw": "seldom",
+              "headword": "seldom",
+              "page": 51,
+              "pdfPage": 53,
+              "grade": "entry",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "seldom",
+          "word": "seldom",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04212"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04212"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02327"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'seldәm",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "a. 不常的, 稀少的",
+            "adv. 很少, 不常"
+          ],
+          "referenceDefinition": "r not often",
+          "referencePos": "",
+          "forms": [],
+          "tags": [
+            "zk",
+            "gk",
+            "cet4",
+            "cet6",
+            "ky",
+            "toefl"
+          ],
+          "frequency": {
+            "bnc": 4326,
+            "frq": 4878
+          }
+        },
+        "pos": "adv.",
+        "meaning": "很少",
+        "hint": "adv. 很少；meaning字段必须逐字使用此短标签。",
+        "referenceSelection": {
+          "pos": "adv.",
+          "meaning": "很少",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "很少"
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS adv., IPA {\"uk\":\"/ˈsel.dəm/\",\"us\":\"/ˈsel.dəm/\"}, genuine forms []. Do not inherit metadata for the wrong old POS or meaning. ",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-nine-source-review-20261203.json",
+            "sha256": "15f6b6e52cee53e3d93db9234b150738b9a70a16f5b5ab2e3c267532af3573b8"
+          },
+          "phonetic": {
+            "uk": "/ˈsel.dəm/",
+            "us": "/ˈsel.dəm/"
+          },
+          "forms": [],
+          "formsEvidence": "Adverb target; no noun plural or verb inflections apply.",
+          "sources": [
+            "https://www.oxfordlearnersdictionaries.com/us/definition/english/seldom",
+            "https://dictionary.cambridge.org/pronunciation/english/seldom"
+          ],
+          "notes": "Use ordinary frequency adverb positions. Avoid adjective slots or teaching seldom as a property of a noun.",
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/seldom",
+        "https://dictionary.cambridge.org/pronunciation/english/seldom"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "well-being",
+      "word": "well-being",
+      "pos": "n.",
+      "meaning": "健康与幸福",
+      "targetHash": "218ff131bc97f41b34b335b18edb2f0f2377e22febbcd722b29d6bc7d4a8b6ba",
+      "target": {
+        "id": "well-being",
+        "word": "well-being",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:05254",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:05254",
+            "raw": "wellＧbeing",
+            "headword": "well-being",
+            "page": 141,
+            "pdfPage": 146,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:05254",
+              "raw": "wellＧbeing",
+              "headword": "well-being",
+              "page": 141,
+              "pdfPage": 146,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:05254",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:05254",
+            "raw": "wellＧbeing",
+            "headword": "well-being",
+            "page": 141,
+            "pdfPage": 146,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:05254",
+              "raw": "wellＧbeing",
+              "headword": "well-being",
+              "page": 141,
+              "pdfPage": 146,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "well-being",
+          "word": "well-being",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:05254"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05254"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'welbiiŋ",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "a. 安宁的, 康乐的"
+          ],
+          "referenceDefinition": "n a contented state of being happy and healthy and prosperous",
+          "referencePos": "",
+          "forms": [],
+          "tags": [
+            "toefl"
+          ],
+          "frequency": {
+            "bnc": null,
+            "frq": null
+          }
+        },
+        "pos": "n.",
+        "meaning": "健康与幸福",
+        "hint": "n. 健康与幸福；meaning字段必须逐字使用此短标签。",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "健康与幸福",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "健康与幸福"
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS n., IPA {\"uk\":\"/ˈwel biːɪŋ/\",\"us\":\"/ˈwel biːɪŋ/\"}, genuine forms []. Do not inherit metadata for the wrong old POS or meaning. ",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-nine-source-review-20261203.json",
+            "sha256": "15f6b6e52cee53e3d93db9234b150738b9a70a16f5b5ab2e3c267532af3573b8"
+          },
+          "phonetic": {
+            "uk": "/ˈwel biːɪŋ/",
+            "us": "/ˈwel biːɪŋ/"
+          },
+          "forms": [],
+          "formsEvidence": "Both selected dictionary entries label it uncountable; no plural is proposed.",
+          "sources": [
+            "https://www.oxfordlearnersdictionaries.com/definition/english/well-being",
+            "https://dictionary.cambridge.org/dictionary/english/well-being"
+          ],
+          "notes": "This is a noun, not an adjective meaning calm. Keep source identity spelling/variants unchanged; this report does not create a wellbeing alias.",
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/definition/english/well-being",
+        "https://dictionary.cambridge.org/dictionary/english/well-being"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "hardy",
+      "word": "hardy",
+      "pos": "adj.",
+      "meaning": "强健的",
+      "targetHash": "f9c00f0076392fb2ee22bb5921396a64d0a43a08d39ac78da6543f033b7fd575",
+      "target": {
+        "id": "hardy",
+        "word": "hardy",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:02286",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02286",
+            "raw": "★hardy",
+            "headword": "hardy",
+            "page": 70,
+            "pdfPage": 75,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02286",
+              "raw": "★hardy",
+              "headword": "hardy",
+              "page": 70,
+              "pdfPage": 75,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-increment-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:02286",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02286",
+            "raw": "★hardy",
+            "headword": "hardy",
+            "page": 70,
+            "pdfPage": 75,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02286",
+              "raw": "★hardy",
+              "headword": "hardy",
+              "page": 70,
+              "pdfPage": 75,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "hardy",
+          "word": "hardy",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02286"
+            },
+            {
+              "scopeId": "cet6-increment-2016",
+              "entryId": "cet-english-2016:02286"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'hɑ:di",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "a. 难的, 艰苦的, 坚硬的, 勇敢的",
+            "adv. 努力地, 辛苦地, 坚硬地"
+          ],
+          "referenceDefinition": "n. United States slapstick comedian who played the pompous and overbearing member of the Laurel and Hardy duo who made many films (1892-1957)\\nn. English novelist and poet (1840-1928)\\ns. having rugged physical strength; inured to fatigue or hardships\\ns. able to survive under unfavorable weather conditions",
+          "referencePos": "",
+          "forms": [
+            "hardier",
+            "hardiest"
+          ],
+          "tags": [
+            "cet6",
+            "toefl",
+            "ielts",
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 7183,
+            "frq": 10388
+          }
+        },
+        "pos": "adj.",
+        "meaning": "强健的",
+        "hint": "adj. 强健的；meaning字段必须逐字使用此短标签。",
+        "referenceSelection": {
+          "pos": "adj.",
+          "meaning": "强健的",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "强健的"
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS adj., IPA {\"uk\":\"/ˈhɑːdi/\",\"us\":\"/ˈhɑːrdi/\"}, genuine forms [\"hardier\",\"hardiest\"]. Do not inherit metadata for the wrong old POS or meaning. ",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-nine-source-review-20261203.json",
+            "sha256": "15f6b6e52cee53e3d93db9234b150738b9a70a16f5b5ab2e3c267532af3573b8"
+          },
+          "phonetic": {
+            "uk": "/ˈhɑːdi/",
+            "us": "/ˈhɑːrdi/"
+          },
+          "forms": [
+            "hardier",
+            "hardiest"
+          ],
+          "formsEvidence": "Oxford explicitly lists comparative hardier and superlative hardiest.",
+          "sources": [
+            "https://www.oxfordlearnersdictionaries.com/us/definition/english/hardy",
+            "https://dictionary.cambridge.org/pronunciation/english/hardy"
+          ],
+          "notes": "Use ability to withstand harsh weather/conditions as the English cues. The chosen general gloss is 强健的, rather than silently replacing it with hard/difficult.",
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://www.oxfordlearnersdictionaries.com/us/definition/english/hardy",
+        "https://dictionary.cambridge.org/pronunciation/english/hardy"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "teen",
+      "word": "teen",
+      "pos": "n.",
+      "meaning": "青少年",
+      "targetHash": "bd1c8e170b657781f1e4eb547b47a062f37071e5259fb261eaf1136f40a2864b",
+      "target": {
+        "id": "teen",
+        "word": "teen",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:04780",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:04780",
+            "raw": "teen",
+            "headword": "teen",
+            "page": 129,
+            "pdfPage": 134,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:04780",
+              "raw": "teen",
+              "headword": "teen",
+              "page": 129,
+              "pdfPage": 134,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:04780",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:04780",
+            "raw": "teen",
+            "headword": "teen",
+            "page": 129,
+            "pdfPage": 134,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:04780",
+              "raw": "teen",
+              "headword": "teen",
+              "page": 129,
+              "pdfPage": 134,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "teen",
+          "word": "teen",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04780"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04780"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "ti:n",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 愤怒, 悲哀"
+          ],
+          "referenceDefinition": "n a juvenile between the onset of puberty and maturity\\ns being of the age 13 through 19",
+          "referencePos": "",
+          "forms": [
+            "teens"
+          ],
+          "tags": [],
+          "frequency": {
+            "bnc": 8464,
+            "frq": 2620
+          }
+        },
+        "pos": "n.",
+        "meaning": "青少年",
+        "hint": "n. 青少年；meaning字段必须逐字使用此短标签。",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "青少年",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "青少年"
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS n., IPA {\"uk\":\"/tiːn/\",\"us\":\"/tiːn/\"}, genuine forms [\"teens\"]. Do not inherit metadata for the wrong old POS or meaning. ",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-nine-source-review-20261203.json",
+            "sha256": "15f6b6e52cee53e3d93db9234b150738b9a70a16f5b5ab2e3c267532af3573b8"
+          },
+          "phonetic": {
+            "uk": "/tiːn/",
+            "us": "/tiːn/"
+          },
+          "forms": [
+            "teens"
+          ],
+          "formsEvidence": "Regular plural of the countable person noun (editorial grammatical derivation), not the distinct plural-age-period expression in one’s teens.",
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/teen",
+            "https://dictionary.cambridge.org/us/dictionary/english/teenager"
+          ],
+          "notes": "Teach the person noun, not anger or attributive teen. Clarify thirteen-to-nineteen age range without adding an age-based distractor ambiguity.",
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/teen",
+        "https://dictionary.cambridge.org/us/dictionary/english/teenager"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "installment",
+      "word": "installment",
+      "pos": "n.",
+      "meaning": "分期付款",
+      "targetHash": "3ae025e35ad6b7fbd21ec0774138881aa81a8be65673c693e4334f1205b47e82",
+      "target": {
+        "id": "installment",
+        "word": "installment",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:02572",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02572",
+            "raw": "instal(l)ment",
+            "headword": "instalment",
+            "page": 77,
+            "pdfPage": 82,
+            "grade": "cet4",
+            "variants": [
+              "installment"
+            ],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02572",
+              "raw": "instal(l)ment",
+              "headword": "instalment",
+              "page": 77,
+              "pdfPage": 82,
+              "grade": "cet4",
+              "variants": [
+                "installment"
+              ],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:02572",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02572",
+            "raw": "instal(l)ment",
+            "headword": "instalment",
+            "page": 77,
+            "pdfPage": 82,
+            "grade": "cet4",
+            "variants": [
+              "installment"
+            ],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02572",
+              "raw": "instal(l)ment",
+              "headword": "instalment",
+              "page": 77,
+              "pdfPage": 82,
+              "grade": "cet4",
+              "variants": [
+                "installment"
+              ],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "installment",
+          "word": "installment",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02572"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02572"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "in'stɒ:lmәnt",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 就职, 装设, 分期付款",
+            "[经] 分期付款"
+          ],
+          "referenceDefinition": "n. a payment of part of a debt; usually paid at regular intervals\\nn. a part of a published serial",
+          "referencePos": "",
+          "forms": [
+            "installments"
+          ],
+          "tags": [
+            "cet6",
+            "ky",
+            "toefl",
+            "gre"
+          ],
+          "frequency": {
+            "bnc": null,
+            "frq": 10234
+          }
+        },
+        "pos": "n.",
+        "meaning": "分期付款",
+        "hint": "n. 分期付款；meaning字段必须逐字使用此短标签。n. 分期付款；只教分期付款中的一期款项；不教就职仪式，也不混入连载的一集。 Recheck second-syllable stress and noun plural installments. Preserve existing identity/variants; instalment is a British spelling, not a new sense or permission to change variants. Do not copy install verb forms.",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "分期付款",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "n. 分期付款；只教分期付款中的一期款项；不教就职仪式，也不混入连载的一集。 Recheck second-syllable stress and noun plural installments. Preserve existing identity/variants; instalment is a British spelling, not a new sense or permission to change variants. Do not copy install verb forms."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS n., IPA {\"uk\":\"/ɪnˈstɔːl.mənt/\",\"us\":\"/ɪnˈstɑːl.mənt/\"}, genuine forms [\"installments\"]. Do not inherit metadata for the wrong old POS or meaning. n. 分期付款；只教分期付款中的一期款项；不教就职仪式，也不混入连载的一集。 Recheck second-syllable stress and noun plural installments. Preserve existing identity/variants; instalment is a British spelling, not a new sense or permission to change variants. Do not copy install verb forms.",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/ɪnˈstɔːl.mənt/",
+            "us": "/ɪnˈstɑːl.mənt/"
+          },
+          "forms": [
+            "installments"
+          ],
+          "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/dictionary/english/installment",
+              "excerpt": "one of a number of payments",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/installment",
+          "excerpt": "one of a number of payments",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "electrician",
+      "word": "electrician",
+      "pos": "n.",
+      "meaning": "电工",
+      "targetHash": "fb97b61eb1fb3f8e0cf81f7a2a8537c1d79059a90ddf9afeb3f50b543be7c493",
+      "target": {
+        "id": "electrician",
+        "word": "electrician",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "parentEntryId": "cet-english-2016:01661",
+            "parentHeadword": "electricity",
+            "relatedIndex": 1,
+            "page": 55,
+            "pdfPage": 60,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:01661:related:01",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:01661:related:1",
+            "sourceFamilyEntryId": "cet-english-2016:01661:related:01",
+            "sourceHeadword": "electrician",
+            "raw": "electrician",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "electrician"
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:01661",
+            "parentHeadword": "electricity",
+            "relatedIndex": 1,
+            "page": 55,
+            "pdfPage": 60,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:01661:related:01",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:01661:related:1",
+            "sourceFamilyEntryId": "cet-english-2016:01661:related:01",
+            "sourceHeadword": "electrician",
+            "raw": "electrician",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "electrician"
+          }
+        ],
+        "reference": {
+          "id": "electrician",
+          "word": "electrician",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:01661",
+              "relationship": "related-candidate",
+              "relatedIndex": 1,
+              "parentHeadword": "electricity"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:01661",
+              "relationship": "related-candidate",
+              "relatedIndex": 1,
+              "parentHeadword": "electricity"
+            }
+          ],
+          "pronunciation": {
+            "ipa": ".ilek'triʃәn",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 电学家, 电气技师, 电工",
+            "[化] 电工; 电气工人"
+          ],
+          "referenceDefinition": "n. a person who installs or repairs electrical or telephone lines",
+          "referencePos": "",
+          "forms": [
+            "electricians"
+          ],
+          "tags": [
+            "cet6",
+            "ky",
+            "ielts"
+          ],
+          "frequency": {
+            "bnc": 11372,
+            "frq": 13255
+          }
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "pos": "n.",
+        "meaning": "电工",
+        "hint": "n. 电工；meaning字段必须逐字使用此短标签。n. 电工；只教安装、检查或维修电线和电气设备的职业；不教电学研究者的旧义。 Recheck occupational noun meaning, stress on -trish-, and regular plural electricians. Do not copy electric/electrical meanings or invent a physicist sense.",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "电工",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "n. 电工；只教安装、检查或维修电线和电气设备的职业；不教电学研究者的旧义。 Recheck occupational noun meaning, stress on -trish-, and regular plural electricians. Do not copy electric/electrical meanings or invent a physicist sense."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS n., IPA {\"uk\":\"/ˌel.ɪkˈtrɪʃ.ən/\",\"us\":\"/ɪˌlekˈtrɪʃ.ən/\"}, genuine forms [\"electricians\"]. Do not inherit metadata for the wrong old POS or meaning. n. 电工；只教安装、检查或维修电线和电气设备的职业；不教电学研究者的旧义。 Recheck occupational noun meaning, stress on -trish-, and regular plural electricians. Do not copy electric/electrical meanings or invent a physicist sense.",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/ˌel.ɪkˈtrɪʃ.ən/",
+            "us": "/ɪˌlekˈtrɪʃ.ən/"
+          },
+          "forms": [
+            "electricians"
+          ],
+          "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/dictionary/english/electrician",
+              "excerpt": "a person who puts in, checks, and repairs electrical wires and electrical equipment",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/electrician",
+          "excerpt": "a person who puts in, checks, and repairs electrical wires and electrical equipment",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "fatality",
+      "word": "fatality",
+      "pos": "n.",
+      "meaning": "（事故或暴力事件中的）死亡",
+      "targetHash": "a219833d4c67035e6802e40c6f479a3056b4945db1104b957e88bdb04eeea6c5",
+      "target": {
+        "id": "fatality",
+        "word": "fatality",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "parentEntryId": "cet-english-2016:01904",
+            "parentHeadword": "fatal",
+            "relatedIndex": 0,
+            "page": 61,
+            "pdfPage": 66,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:01904:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:01904:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:01904:related:00",
+            "sourceHeadword": "fatality",
+            "raw": "fatality",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "fatality"
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:01904",
+            "parentHeadword": "fatal",
+            "relatedIndex": 0,
+            "page": 61,
+            "pdfPage": 66,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:01904:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:01904:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:01904:related:00",
+            "sourceHeadword": "fatality",
+            "raw": "fatality",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "fatality"
+          }
+        ],
+        "reference": {
+          "id": "fatality",
+          "word": "fatality",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:01904",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "fatal"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:01904",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "fatal"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "fә'tæliti",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 不幸, 厄运, 致命性, 死亡者, 厄运, 天命"
+          ],
+          "referenceDefinition": "n. a death resulting from an accident or a disaster\\nn. the quality of being able to cause death or fatal disasters",
+          "referencePos": "",
+          "forms": [
+            "fatalities"
+          ],
+          "tags": [],
+          "frequency": {
+            "bnc": 14481,
+            "frq": 9771
+          }
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "pos": "n.",
+        "meaning": "（事故或暴力事件中的）死亡",
+        "hint": "n. （事故或暴力事件中的）死亡；meaning字段必须逐字使用此短标签。n. （事故或暴力事件中的）死亡；只教死亡这一可数事件义；须有死亡事实，不把普通不幸、受伤或非致命事故当成fatality。 Recheck count noun and y-to-ies plural fatalities. Use the Cambridge Advanced Learner IPA shown here; Oxford/American sources also record a US first-vowel variant /feɪ-/, so do not declare it an error. Do not use fatal adjective forms.",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "（事故或暴力事件中的）死亡",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "n. （事故或暴力事件中的）死亡；只教死亡这一可数事件义；须有死亡事实，不把普通不幸、受伤或非致命事故当成fatality。 Recheck count noun and y-to-ies plural fatalities. Use the Cambridge Advanced Learner IPA shown here; Oxford/American sources also record a US first-vowel variant /feɪ-/, so do not declare it an error. Do not use fatal adjective forms."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS n., IPA {\"uk\":\"/fəˈtæl.ə.ti/\",\"us\":\"/fəˈtæl.ə.t̬i/\"}, genuine forms [\"fatalities\"]. Do not inherit metadata for the wrong old POS or meaning. n. （事故或暴力事件中的）死亡；只教死亡这一可数事件义；须有死亡事实，不把普通不幸、受伤或非致命事故当成fatality。 Recheck count noun and y-to-ies plural fatalities. Use the Cambridge Advanced Learner IPA shown here; Oxford/American sources also record a US first-vowel variant /feɪ-/, so do not declare it an error. Do not use fatal adjective forms.",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/fəˈtæl.ə.ti/",
+            "us": "/fəˈtæl.ə.t̬i/"
+          },
+          "forms": [
+            "fatalities"
+          ],
+          "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/dictionary/english/fatality",
+              "excerpt": "a death caused by an accident or by violence",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            },
+            {
+              "publisher": "Oxford University Press",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/fatality",
+              "excerpt": "plural fatalities",
+              "supports": "Death count noun and irregular written plural.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/fatality",
+          "excerpt": "a death caused by an accident or by violence",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/fatality",
+          "excerpt": "plural fatalities",
+          "supports": "Death count noun and irregular written plural.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "fixture",
+      "word": "fixture",
+      "pos": "n.",
+      "meaning": "固定装置",
+      "targetHash": "a1cef4c5934b487c5be7a9112dfc23e246ad7bed3c8b71d954d8c9e46fa74bd2",
+      "target": {
+        "id": "fixture",
+        "word": "fixture",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "parentEntryId": "cet-english-2016:01969",
+            "parentHeadword": "fix",
+            "relatedIndex": 1,
+            "page": 62,
+            "pdfPage": 67,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:01969:related:01",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:01969:related:1",
+            "sourceFamilyEntryId": "cet-english-2016:01969:related:01",
+            "sourceHeadword": "fixture",
+            "raw": "fixture",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "fixture"
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:01969",
+            "parentHeadword": "fix",
+            "relatedIndex": 1,
+            "page": 62,
+            "pdfPage": 67,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:01969:related:01",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:01969:related:1",
+            "sourceFamilyEntryId": "cet-english-2016:01969:related:01",
+            "sourceHeadword": "fixture",
+            "raw": "fixture",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "fixture"
+          }
+        ],
+        "reference": {
+          "id": "fixture",
+          "word": "fixture",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:01969",
+              "relationship": "related-candidate",
+              "relatedIndex": 1,
+              "parentHeadword": "fix"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:01969",
+              "relationship": "related-candidate",
+              "relatedIndex": 1,
+              "parentHeadword": "fix"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'fikstʃә",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 固定(状态), 固定物, 设备",
+            "[计] 夹具"
+          ],
+          "referenceDefinition": "n. an object firmly fixed in place (especially in a household)",
+          "referencePos": "",
+          "forms": [
+            "fixtures",
+            "fixturing"
+          ],
+          "tags": [
+            "cet6",
+            "ky",
+            "toefl",
+            "ielts"
+          ],
+          "frequency": {
+            "bnc": 6192,
+            "frq": 7036
+          }
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "pos": "n.",
+        "meaning": "固定装置",
+        "hint": "n. 固定装置；meaning字段必须逐字使用此短标签。n. 固定装置；只教建筑物中固定安装的装置，如灯具、浴室设备；不教固定这一行为、赛程或常驻人物的比喻义。 Recheck fixed-object count noun and regular plural fixtures. Forms must not be fix/fixed/fixing. UK optional linking r is represented as (r).",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "固定装置",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "n. 固定装置；只教建筑物中固定安装的装置，如灯具、浴室设备；不教固定这一行为、赛程或常驻人物的比喻义。 Recheck fixed-object count noun and regular plural fixtures. Forms must not be fix/fixed/fixing. UK optional linking r is represented as (r)."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS n., IPA {\"uk\":\"/ˈfɪks.tʃə(r)/\",\"us\":\"/ˈfɪks.tʃɚ/\"}, genuine forms [\"fixtures\"]. Do not inherit metadata for the wrong old POS or meaning. n. 固定装置；只教建筑物中固定安装的装置，如灯具、浴室设备；不教固定这一行为、赛程或常驻人物的比喻义。 Recheck fixed-object count noun and regular plural fixtures. Forms must not be fix/fixed/fixing. UK optional linking r is represented as (r).",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/ˈfɪks.tʃə(r)/",
+            "us": "/ˈfɪks.tʃɚ/"
+          },
+          "forms": [
+            "fixtures"
+          ],
+          "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/us/dictionary/english/fixture",
+              "excerpt": "a piece of equipment that stays attached to a house or other building",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/fixture",
+          "excerpt": "a piece of equipment that stays attached to a house or other building",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "marital",
+      "word": "marital",
+      "pos": "adj.",
+      "meaning": "婚姻的",
+      "targetHash": "91ce4c38c718cb0fed3f4e849d3dfa35842414a17d9700b302b981b05d792eb4",
+      "target": {
+        "id": "marital",
+        "word": "marital",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "parentEntryId": "cet-english-2016:02962",
+            "parentHeadword": "marry",
+            "relatedIndex": 1,
+            "page": 86,
+            "pdfPage": 91,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:02962:related:01",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:02962:related:1",
+            "sourceFamilyEntryId": "cet-english-2016:02962:related:01",
+            "sourceHeadword": "marital",
+            "raw": "marital",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "marital"
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:02962",
+            "parentHeadword": "marry",
+            "relatedIndex": 1,
+            "page": 86,
+            "pdfPage": 91,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:02962:related:01",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:02962:related:1",
+            "sourceFamilyEntryId": "cet-english-2016:02962:related:01",
+            "sourceHeadword": "marital",
+            "raw": "marital",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "marital"
+          }
+        ],
+        "reference": {
+          "id": "marital",
+          "word": "marital",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02962",
+              "relationship": "related-candidate",
+              "relatedIndex": 1,
+              "parentHeadword": "marry"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02962",
+              "relationship": "related-candidate",
+              "relatedIndex": 1,
+              "parentHeadword": "marry"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'mæritәl",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "a. 丈夫的, 婚姻的, 夫妇间的",
+            "[医] 婚姻的"
+          ],
+          "referenceDefinition": "a. of or relating to the state of marriage",
+          "referencePos": "",
+          "forms": [],
+          "tags": [
+            "ky",
+            "toefl",
+            "ielts",
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 6890,
+            "frq": 6246
+          }
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "pos": "adj.",
+        "meaning": "婚姻的",
+        "hint": "adj. 婚姻的；meaning字段必须逐字使用此短标签。adj. 婚姻的；只教与婚姻有关，如婚姻状况、婚姻问题；不限定为丈夫的。 Recheck adjective IPA and stress. forms=[] for this relational adjective; do not copy marry/married/marriages or add more/most phrases as inflections.",
+        "referenceSelection": {
+          "pos": "adj.",
+          "meaning": "婚姻的",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "adj. 婚姻的；只教与婚姻有关，如婚姻状况、婚姻问题；不限定为丈夫的。 Recheck adjective IPA and stress. forms=[] for this relational adjective; do not copy marry/married/marriages or add more/most phrases as inflections."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS adj., IPA {\"uk\":\"/ˈmær.ɪ.təl/\",\"us\":\"/ˈmer.ɪ.t̬əl/\"}, genuine forms []. Do not inherit metadata for the wrong old POS or meaning. adj. 婚姻的；只教与婚姻有关，如婚姻状况、婚姻问题；不限定为丈夫的。 Recheck adjective IPA and stress. forms=[] for this relational adjective; do not copy marry/married/marriages or add more/most phrases as inflections.",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/ˈmær.ɪ.təl/",
+            "us": "/ˈmer.ɪ.t̬əl/"
+          },
+          "forms": [],
+          "formsEvidence": "Empty forms is a selected-sense editorial choice for a relational adjective, adverb or preposition; not a claim that related words do not exist.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/dictionary/english/marital",
+              "excerpt": "connected with marriage",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/marital",
+          "excerpt": "connected with marriage",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "projector",
+      "word": "projector",
+      "pos": "n.",
+      "meaning": "投影仪",
+      "targetHash": "26f8940c257dec6a69226fcefbf6a95d5eb52c5b9866019fd43b8eccec5b7880",
+      "target": {
+        "id": "projector",
+        "word": "projector",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "parentEntryId": "cet-english-2016:03769",
+            "parentHeadword": "project",
+            "relatedIndex": 0,
+            "page": 105,
+            "pdfPage": 110,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:03769:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:03769:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:03769:related:00",
+            "sourceHeadword": "projector",
+            "raw": "projector",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "projector"
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:03769",
+            "parentHeadword": "project",
+            "relatedIndex": 0,
+            "page": 105,
+            "pdfPage": 110,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:03769:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:03769:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:03769:related:00",
+            "sourceHeadword": "projector",
+            "raw": "projector",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "projector"
+          }
+        ],
+        "reference": {
+          "id": "projector",
+          "word": "projector",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03769",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "project"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03769",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "project"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "prә'dʒektә",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 计划人, 发起人, 规划人, 放映机, 映画器, 幻灯机, 幻灯, 探照灯, 发射器",
+            "[计] 投影仪"
+          ],
+          "referenceDefinition": "n. an optical device for projecting a beam of light\\nn. an optical instrument that projects an enlarged image onto a screen",
+          "referencePos": "",
+          "forms": [
+            "projectors"
+          ],
+          "tags": [
+            "cet6",
+            "ky",
+            "toefl",
+            "ielts",
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 15105,
+            "frq": 10289
+          }
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "pos": "n.",
+        "meaning": "投影仪",
+        "hint": "n. 投影仪；meaning字段必须逐字使用此短标签。n. 投影仪；只教把图像投射到幕布或表面的设备；不教计划人、提出计划者。 Recheck second-syllable stress and count noun plural projectors. Do not copy project verb forms or apply noun project first-syllable stress.",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "投影仪",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "n. 投影仪；只教把图像投射到幕布或表面的设备；不教计划人、提出计划者。 Recheck second-syllable stress and count noun plural projectors. Do not copy project verb forms or apply noun project first-syllable stress."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS n., IPA {\"uk\":\"/prəˈdʒek.tə(r)/\",\"us\":\"/prəˈdʒek.tɚ/\"}, genuine forms [\"projectors\"]. Do not inherit metadata for the wrong old POS or meaning. n. 投影仪；只教把图像投射到幕布或表面的设备；不教计划人、提出计划者。 Recheck second-syllable stress and count noun plural projectors. Do not copy project verb forms or apply noun project first-syllable stress.",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/prəˈdʒek.tə(r)/",
+            "us": "/prəˈdʒek.tɚ/"
+          },
+          "forms": [
+            "projectors"
+          ],
+          "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/dictionary/english/projector",
+              "excerpt": "a device for showing films or images on a screen or other surface",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/projector",
+          "excerpt": "a device for showing films or images on a screen or other surface",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "regulatory",
+      "word": "regulatory",
+      "pos": "adj.",
+      "meaning": "监管的",
+      "targetHash": "d135bb910e32daa29ac51cf4e4af18b3959ccc31a9e573995ef51296f9ba5714",
+      "target": {
+        "id": "regulatory",
+        "word": "regulatory",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "parentEntryId": "cet-english-2016:03948",
+            "parentHeadword": "regulate",
+            "relatedIndex": 1,
+            "page": 109,
+            "pdfPage": 114,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:03948:related:01",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:03948:related:1",
+            "sourceFamilyEntryId": "cet-english-2016:03948:related:01",
+            "sourceHeadword": "regulatory",
+            "raw": "regulatory",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "regulatory"
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:03948",
+            "parentHeadword": "regulate",
+            "relatedIndex": 1,
+            "page": 109,
+            "pdfPage": 114,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:03948:related:01",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:03948:related:1",
+            "sourceFamilyEntryId": "cet-english-2016:03948:related:01",
+            "sourceHeadword": "regulatory",
+            "raw": "regulatory",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "regulatory"
+          }
+        ],
+        "reference": {
+          "id": "regulatory",
+          "word": "regulatory",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03948",
+              "relationship": "related-candidate",
+              "relatedIndex": 1,
+              "parentHeadword": "regulate"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03948",
+              "relationship": "related-candidate",
+              "relatedIndex": 1,
+              "parentHeadword": "regulate"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'regjulәtәri",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "a. 受控制的, 统制的, 调整的",
+            "[经] 规则的"
+          ],
+          "referenceDefinition": "s restricting according to rules or principles",
+          "referencePos": "",
+          "forms": [],
+          "tags": [
+            "toefl"
+          ],
+          "frequency": {
+            "bnc": 5206,
+            "frq": 3939
+          }
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "pos": "adj.",
+        "meaning": "监管的",
+        "hint": "adj. 监管的；meaning字段必须逐字使用此短标签。adj. 监管的；只教监管或法规相关，如监管机构、监管标准；不是被控制的，不写供给释义错误或拒绝造句的说明。 Recheck adjective meaning and UK/US IPA separately: Cambridge Advanced Learner gives UK /ˌreɡ.jəˈleɪ.tər.i/ and US /ˈreɡ.jə.lə.tɔːr.i/. Cambridge Business also records another UK pronunciation; these recommendations are not exclusive accent rules. forms=[]; do not copy regulate verb forms.",
+        "referenceSelection": {
+          "pos": "adj.",
+          "meaning": "监管的",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "adj. 监管的；只教监管或法规相关，如监管机构、监管标准；不是被控制的，不写供给释义错误或拒绝造句的说明。 Recheck adjective meaning and UK/US IPA separately: Cambridge Advanced Learner gives UK /ˌreɡ.jəˈleɪ.tər.i/ and US /ˈreɡ.jə.lə.tɔːr.i/. Cambridge Business also records another UK pronunciation; these recommendations are not exclusive accent rules. forms=[]; do not copy regulate verb forms."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS adj., IPA {\"uk\":\"/ˌreɡ.jəˈleɪ.tər.i/\",\"us\":\"/ˈreɡ.jə.lə.tɔːr.i/\"}, genuine forms []. Do not inherit metadata for the wrong old POS or meaning. adj. 监管的；只教监管或法规相关，如监管机构、监管标准；不是被控制的，不写供给释义错误或拒绝造句的说明。 Recheck adjective meaning and UK/US IPA separately: Cambridge Advanced Learner gives UK /ˌreɡ.jəˈleɪ.tər.i/ and US /ˈreɡ.jə.lə.tɔːr.i/. Cambridge Business also records another UK pronunciation; these recommendations are not exclusive accent rules. forms=[]; do not copy regulate verb forms.",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/ˌreɡ.jəˈleɪ.tər.i/",
+            "us": "/ˈreɡ.jə.lə.tɔːr.i/"
+          },
+          "forms": [],
+          "formsEvidence": "Empty forms is a selected-sense editorial choice for a relational adjective, adverb or preposition; not a claim that related words do not exist.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/dictionary/english/regulatory",
+              "excerpt": "controlling",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            },
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/pronunciation/english/regulatory",
+              "excerpt": "",
+              "supports": "UK and US pronunciation; UK Advanced Learner and Business transcriptions differ.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/regulatory",
+          "excerpt": "controlling",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/regulatory",
+          "excerpt": "",
+          "supports": "UK and US pronunciation; UK Advanced Learner and Business transcriptions differ.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "metabolic",
+      "word": "metabolic",
+      "pos": "adj.",
+      "meaning": "新陈代谢的",
+      "targetHash": "831176f2a6ba978d1d4de848d1f84e116e446842e5b44e11ffd68d65d636c155",
+      "target": {
+        "id": "metabolic",
+        "word": "metabolic",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:03034",
+            "parentHeadword": "metabolism",
+            "relatedIndex": 0,
+            "page": 88,
+            "pdfPage": 93,
+            "grade": "cet6",
+            "entryId": "cet-english-2016:03034:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:03034:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:03034:related:00",
+            "sourceHeadword": "metabolic",
+            "raw": "metabolic",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "metabolic"
+          },
+          {
+            "scopeId": "cet6-increment-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:03034",
+            "parentHeadword": "metabolism",
+            "relatedIndex": 0,
+            "page": 88,
+            "pdfPage": 93,
+            "grade": "cet6",
+            "entryId": "cet-english-2016:03034:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:03034:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:03034:related:00",
+            "sourceHeadword": "metabolic",
+            "raw": "metabolic",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "metabolic"
+          }
+        ],
+        "reference": {
+          "id": "metabolic",
+          "word": "metabolic",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03034",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "metabolism"
+            },
+            {
+              "scopeId": "cet6-increment-2016",
+              "entryId": "cet-english-2016:03034",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "metabolism"
+            }
+          ],
+          "pronunciation": {
+            "ipa": ".metә'bɒlik",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "a. 变化的, 变形的, 新陈代谢的",
+            "[医] [新陈]代谢的"
+          ],
+          "referenceDefinition": "a. of or relating to metabolism\\na. undergoing metamorphosis",
+          "referencePos": "",
+          "forms": [],
+          "tags": [
+            "cet6",
+            "toefl"
+          ],
+          "frequency": {
+            "bnc": 10858,
+            "frq": 10967
+          }
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "pos": "adj.",
+        "meaning": "新陈代谢的",
+        "hint": "adj. 新陈代谢的；meaning字段必须逐字使用此短标签。adj. 新陈代谢的；只教新陈代谢相关，如代谢速率或代谢过程；不是任何一般变化，也不写参考释义需限定的元语言句。 Recheck stress on -bol- and British /ɒ/ versus American /ɑː/. forms=[] for the non-gradable biology/medical adjective; do not copy metabolize verb inflections or metabolism noun plural.",
+        "referenceSelection": {
+          "pos": "adj.",
+          "meaning": "新陈代谢的",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "adj. 新陈代谢的；只教新陈代谢相关，如代谢速率或代谢过程；不是任何一般变化，也不写参考释义需限定的元语言句。 Recheck stress on -bol- and British /ɒ/ versus American /ɑː/. forms=[] for the non-gradable biology/medical adjective; do not copy metabolize verb inflections or metabolism noun plural."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS adj., IPA {\"uk\":\"/met.əˈbɒl.ɪk/\",\"us\":\"/met̬.əˈbɑː.lɪk/\"}, genuine forms []. Do not inherit metadata for the wrong old POS or meaning. adj. 新陈代谢的；只教新陈代谢相关，如代谢速率或代谢过程；不是任何一般变化，也不写参考释义需限定的元语言句。 Recheck stress on -bol- and British /ɒ/ versus American /ɑː/. forms=[] for the non-gradable biology/medical adjective; do not copy metabolize verb inflections or metabolism noun plural.",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/met.əˈbɒl.ɪk/",
+            "us": "/met̬.əˈbɑː.lɪk/"
+          },
+          "forms": [],
+          "formsEvidence": "Empty forms is a selected-sense editorial choice for a relational adjective, adverb or preposition; not a claim that related words do not exist.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/dictionary/english/metabolic",
+              "excerpt": "relating to metabolism",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/metabolic",
+          "excerpt": "relating to metabolism",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "gather",
+      "word": "gather",
+      "pos": "v.",
+      "meaning": "聚集",
+      "targetHash": "7ddb34cf2e34c5fe58496c45b5e463eccd4956468a1ede2003f493805b8df4d3",
+      "target": {
+        "id": "gather",
+        "word": "gather",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:02132",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02132",
+            "raw": "gather",
+            "headword": "gather",
+            "page": 66,
+            "pdfPage": 71,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02132",
+              "raw": "gather",
+              "headword": "gather",
+              "page": 66,
+              "pdfPage": 71,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:02132",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:02132",
+            "raw": "gather",
+            "headword": "gather",
+            "page": 66,
+            "pdfPage": 71,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:02132",
+              "raw": "gather",
+              "headword": "gather",
+              "page": 66,
+              "pdfPage": 71,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "hvet-english-2021",
+            "sourceId": "hvet-english-2021",
+            "bookId": "gd-upgrade",
+            "entryId": "hvet-english-2021:01147",
+            "scopeStatus": "extracted",
+            "id": "hvet-english-2021:01147",
+            "raw": "gather",
+            "headword": "gather",
+            "page": 35,
+            "pdfPage": 37,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "hvet-english-2021:01147",
+              "raw": "gather",
+              "headword": "gather",
+              "page": 35,
+              "pdfPage": 37,
+              "grade": "entry",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "gather",
+          "word": "gather",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02132"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02132"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01147"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'gæðә",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 集合, 聚集",
+            "vi. 聚集, 集合, 渐增",
+            "vt. 使聚集, 搜集, 积聚"
+          ],
+          "referenceDefinition": "n. sewing consisting of small folds or puckers made by pulling tight a thread in a line of stitching\\nn. the act of gathering something\\nv. assemble or get together\\nv. conclude from evidence",
+          "referencePos": "",
+          "forms": [
+            "gathered",
+            "gathering",
+            "gathers"
+          ],
+          "tags": [
+            "gk",
+            "cet4",
+            "cet6",
+            "ky"
+          ],
+          "frequency": {
+            "bnc": 1778,
+            "frq": 1347
+          }
+        },
+        "pos": "v.",
+        "meaning": "聚集",
+        "hint": "v. 聚集；meaning字段必须逐字使用此短标签。v. 聚集；只教人或动物聚集到一起，可用不及物或使人聚集的及物结构；不教罕见集合名词、布褶、推断或资料收集义。 Recheck the verb rather than noun identity of the teaching sense. Regular forms gathers, gathered (past and participle, one surface form), gathering. Keep voiced /ð/ and first-syllable stress.",
+        "referenceSelection": {
+          "pos": "v.",
+          "meaning": "聚集",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "v. 聚集；只教人或动物聚集到一起，可用不及物或使人聚集的及物结构；不教罕见集合名词、布褶、推断或资料收集义。 Recheck the verb rather than noun identity of the teaching sense. Regular forms gathers, gathered (past and participle, one surface form), gathering. Keep voiced /ð/ and first-syllable stress."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS v., IPA {\"uk\":\"/ˈɡæð.ə(r)/\",\"us\":\"/ˈɡæð.ɚ/\"}, genuine forms [\"gathers\",\"gathered\",\"gathering\"]. Do not inherit metadata for the wrong old POS or meaning. v. 聚集；只教人或动物聚集到一起，可用不及物或使人聚集的及物结构；不教罕见集合名词、布褶、推断或资料收集义。 Recheck the verb rather than noun identity of the teaching sense. Regular forms gathers, gathered (past and participle, one surface form), gathering. Keep voiced /ð/ and first-syllable stress.",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/ˈɡæð.ə(r)/",
+            "us": "/ˈɡæð.ɚ/"
+          },
+          "forms": [
+            "gathers",
+            "gathered",
+            "gathering"
+          ],
+          "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/dictionary/english/gather",
+              "excerpt": "they come together in a group",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            },
+            {
+              "publisher": "Oxford University Press",
+              "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/gather",
+              "excerpt": "gathers",
+              "supports": "Modern come/bring-together verb sense and full verb forms gathered/gathering.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/gather",
+          "excerpt": "they come together in a group",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/gather",
+          "excerpt": "gathers",
+          "supports": "Modern come/bring-together verb sense and full verb forms gathered/gathering.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "geographically",
+      "word": "geographically",
+      "pos": "adv.",
+      "meaning": "从地理上",
+      "targetHash": "58fe42601f04fc4dccb70e39bf614710d3633144b6b8cfb30a87c36c88c79f94",
+      "target": {
+        "id": "geographically",
+        "word": "geographically",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "parentEntryId": "cet-english-2016:02148",
+            "parentHeadword": "geography",
+            "relatedIndex": 1,
+            "page": 67,
+            "pdfPage": 72,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:02148:related:01",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:02148:related:1",
+            "sourceFamilyEntryId": "cet-english-2016:02148:related:01",
+            "sourceHeadword": "geographically",
+            "raw": "geographically",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "geographically"
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:02148",
+            "parentHeadword": "geography",
+            "relatedIndex": 1,
+            "page": 67,
+            "pdfPage": 72,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:02148:related:01",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:02148:related:1",
+            "sourceFamilyEntryId": "cet-english-2016:02148:related:01",
+            "sourceHeadword": "geographically",
+            "raw": "geographically",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "geographically"
+          }
+        ],
+        "reference": {
+          "id": "geographically",
+          "word": "geographically",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02148",
+              "relationship": "related-candidate",
+              "relatedIndex": 1,
+              "parentHeadword": "geography"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02148",
+              "relationship": "related-candidate",
+              "relatedIndex": 1,
+              "parentHeadword": "geography"
+            }
+          ],
+          "pronunciation": null,
+          "referenceMeanings": [
+            "[计] 自通地"
+          ],
+          "referenceDefinition": "r. with respect to geography",
+          "referencePos": "",
+          "forms": [],
+          "tags": [],
+          "frequency": {
+            "bnc": 11905,
+            "frq": 11601
+          }
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "pos": "adv.",
+        "meaning": "从地理上",
+        "hint": "adv. 从地理上；meaning字段必须逐字使用此短标签。adv. 从地理上；只教地理位置或地域特征方面；自通地不是可用中文义，不教未核实的计算机释义。 Recheck adverb spelling and primary stress on graph. forms=[]; do not add geographic/geographical as inflections and do not add more/most phrases. IPA normalizes the Cambridge optional schwa display to an explicit schwa.",
+        "referenceSelection": {
+          "pos": "adv.",
+          "meaning": "从地理上",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "adv. 从地理上；只教地理位置或地域特征方面；自通地不是可用中文义，不教未核实的计算机释义。 Recheck adverb spelling and primary stress on graph. forms=[]; do not add geographic/geographical as inflections and do not add more/most phrases. IPA normalizes the Cambridge optional schwa display to an explicit schwa."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS adv., IPA {\"uk\":\"/ˌdʒi.əˈɡræf.ɪ.kəl.i/\",\"us\":\"/ˌdʒi.əˈɡræf.ɪ.kəl.i/\"}, genuine forms []. Do not inherit metadata for the wrong old POS or meaning. adv. 从地理上；只教地理位置或地域特征方面；自通地不是可用中文义，不教未核实的计算机释义。 Recheck adverb spelling and primary stress on graph. forms=[]; do not add geographic/geographical as inflections and do not add more/most phrases. IPA normalizes the Cambridge optional schwa display to an explicit schwa.",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/",
+            "us": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/"
+          },
+          "forms": [],
+          "formsEvidence": "Empty forms is a selected-sense editorial choice for a relational adjective, adverb or preposition; not a claim that related words do not exist.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/us/dictionary/english/geographically",
+              "excerpt": "in a way that relates to geography",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            },
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/pronunciation/english/geographically",
+              "excerpt": "",
+              "supports": "UK/US adverb pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/geographically",
+          "excerpt": "in a way that relates to geography",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/geographically",
+          "excerpt": "",
+          "supports": "UK/US adverb pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "despite",
+      "word": "despite",
+      "pos": "prep.",
+      "meaning": "尽管",
+      "targetHash": "d5b21e8e40db93b151261e91c39dfca2c2b3900791b84371a966e58823d010ec",
+      "target": {
+        "id": "despite",
+        "word": "despite",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:01406",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:01406",
+            "raw": "despite",
+            "headword": "despite",
+            "page": 49,
+            "pdfPage": 54,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:01406",
+              "raw": "despite",
+              "headword": "despite",
+              "page": 49,
+              "pdfPage": 54,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:01406",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:01406",
+            "raw": "despite",
+            "headword": "despite",
+            "page": 49,
+            "pdfPage": 54,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:01406",
+              "raw": "despite",
+              "headword": "despite",
+              "page": 49,
+              "pdfPage": 54,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "hvet-english-2021",
+            "sourceId": "hvet-english-2021",
+            "bookId": "gd-upgrade",
+            "entryId": "hvet-english-2021:00757",
+            "scopeStatus": "extracted",
+            "id": "hvet-english-2021:00757",
+            "raw": "despite",
+            "headword": "despite",
+            "page": 30,
+            "pdfPage": 32,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "hvet-english-2021:00757",
+              "raw": "despite",
+              "headword": "despite",
+              "page": 30,
+              "pdfPage": 32,
+              "grade": "entry",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "despite",
+          "word": "despite",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:01406"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:01406"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00757"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "di'spait",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 轻视, 憎恨",
+            "prep. 虽然, 尽管"
+          ],
+          "referenceDefinition": "n. contemptuous disregard",
+          "referencePos": "",
+          "forms": [],
+          "tags": [
+            "cet4",
+            "cet6",
+            "ky"
+          ],
+          "frequency": {
+            "bnc": 686,
+            "frq": 742
+          }
+        },
+        "pos": "prep.",
+        "meaning": "尽管",
+        "hint": "prep. 尽管；meaning字段必须逐字使用此短标签。prep. 尽管；只教现代介词尽管；后接名词、代词或动名词，可用despite the fact that，不直接接完整限定从句，不加of。 Recheck change from obsolete noun to modern preposition. forms=[]; no despites/despited/despiting for the selected sense. Keep two syllables and second-syllable stress.",
+        "referenceSelection": {
+          "pos": "prep.",
+          "meaning": "尽管",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "prep. 尽管；只教现代介词尽管；后接名词、代词或动名词，可用despite the fact that，不直接接完整限定从句，不加of。 Recheck change from obsolete noun to modern preposition. forms=[]; no despites/despited/despiting for the selected sense. Keep two syllables and second-syllable stress."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS prep., IPA {\"uk\":\"/dɪˈspaɪt/\",\"us\":\"/dɪˈspaɪt/\"}, genuine forms []. Do not inherit metadata for the wrong old POS or meaning. prep. 尽管；只教现代介词尽管；后接名词、代词或动名词，可用despite the fact that，不直接接完整限定从句，不加of。 Recheck change from obsolete noun to modern preposition. forms=[]; no despites/despited/despiting for the selected sense. Keep two syllables and second-syllable stress.",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/dɪˈspaɪt/",
+            "us": "/dɪˈspaɪt/"
+          },
+          "forms": [],
+          "formsEvidence": "Empty forms is a selected-sense editorial choice for a relational adjective, adverb or preposition; not a claim that related words do not exist.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/dictionary/english/despite",
+              "excerpt": "not prevented by",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            },
+            {
+              "publisher": "Oxford University Press",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/despite",
+              "excerpt": "preposition",
+              "supports": "Modern POS and noun/gerund complement; etymology separately explains old contempt noun.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/despite",
+          "excerpt": "not prevented by",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/despite",
+          "excerpt": "preposition",
+          "supports": "Modern POS and noun/gerund complement; etymology separately explains old contempt noun.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "mock",
+      "word": "mock",
+      "pos": "v.",
+      "meaning": "嘲笑",
+      "targetHash": "7f1f551b6daf2e5f4d19fe1ffab41ed078cb3d2231ea7c997c4096c2dd98b53d",
+      "target": {
+        "id": "mock",
+        "word": "mock",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:03097",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:03097",
+            "raw": "★mock",
+            "headword": "mock",
+            "page": 89,
+            "pdfPage": 94,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:03097",
+              "raw": "★mock",
+              "headword": "mock",
+              "page": 89,
+              "pdfPage": 94,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-increment-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:03097",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:03097",
+            "raw": "★mock",
+            "headword": "mock",
+            "page": 89,
+            "pdfPage": 94,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:03097",
+              "raw": "★mock",
+              "headword": "mock",
+              "page": 89,
+              "pdfPage": 94,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "mock",
+          "word": "mock",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03097"
+            },
+            {
+              "scopeId": "cet6-increment-2016",
+              "entryId": "cet-english-2016:03097"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "mɒk",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 嘲笑, 戏弄, 模仿",
+            "a. 假的, 伪造的, 模拟的",
+            "adv. 虚伪地",
+            "vt. 嘲弄, 模仿, 使失望, 欺骗, 挫败",
+            "vi. 嘲弄"
+          ],
+          "referenceDefinition": "n. the act of mocking or ridiculing\\nv. treat with contempt\\nv. imitate with mockery and derision\\ns. constituting a copy or imitation of something",
+          "referencePos": "",
+          "forms": [
+            "mocked",
+            "mocking",
+            "mocks"
+          ],
+          "tags": [
+            "cet6",
+            "ky",
+            "toefl",
+            "ielts",
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 8031,
+            "frq": 7541
+          }
+        },
+        "pos": "v.",
+        "meaning": "嘲笑",
+        "hint": "v. 嘲笑；meaning字段必须逐字使用此短标签。v. 嘲笑；只教不友善地嘲笑人的动词义；不混入模拟的形容词或模拟考试名词。 Recheck modern verb POS, UK/US vowel and forms mocks, mocked, mocking (no doubled k). Do not keep rare noun POS merely because the old Chinese gloss said ridicule.",
+        "referenceSelection": {
+          "pos": "v.",
+          "meaning": "嘲笑",
+          "method": "agent-primary-source-final-extra21",
+          "evidence": "v. 嘲笑；只教不友善地嘲笑人的动词义；不混入模拟的形容词或模拟考试名词。 Recheck modern verb POS, UK/US vowel and forms mocks, mocked, mocking (no doubled k). Do not keep rare noun POS merely because the old Chinese gloss said ridicule."
+        },
+        "generationNotes": "Teach the reviewed ordinary sense, not the wrong/obsolete source sense. Replace metalinguistic warning/refusal non-exercises with genuine ordinary cloze exercises. sense.meaning MUST equal target.meaning exactly; explanations and nuance belong in hint/notes/collocations.",
+        "metadataRecheckInstructions": "Recheck selected POS v., IPA {\"uk\":\"/mɒk/\",\"us\":\"/mɑːk/\"}, genuine forms [\"mocks\",\"mocked\",\"mocking\"]. Do not inherit metadata for the wrong old POS or meaning. v. 嘲笑；只教不友善地嘲笑人的动词义；不混入模拟的形容词或模拟考试名词。 Recheck modern verb POS, UK/US vowel and forms mocks, mocked, mocking (no doubled k). Do not keep rare noun POS merely because the old Chinese gloss said ridicule.",
+        "metadataReview": {
+          "kind": "agent-final-extra21-source-review",
+          "sourceReport": {
+            "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+            "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+          },
+          "phonetic": {
+            "uk": "/mɒk/",
+            "us": "/mɑːk/"
+          },
+          "forms": [
+            "mocks",
+            "mocked",
+            "mocking"
+          ],
+          "formsEvidence": "Selected-sense regular noun/verb inflections; listed surface forms are grammatical morphology recommendations, not spelling variants.",
+          "sources": [
+            {
+              "publisher": "Cambridge University Press",
+              "url": "https://dictionary.cambridge.org/dictionary/english/mock?q=mock_2",
+              "excerpt": "to laugh at someone",
+              "supports": "Modern selected POS/meaning and headword pronunciation.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            },
+            {
+              "publisher": "Oxford University Press",
+              "url": "https://www.oxfordlearnersdictionaries.com/definition/english/mock_1",
+              "excerpt": "mocked",
+              "supports": "Modern ridicule verb and full verb forms mocks/mocked/mocking.",
+              "checkedAt": "2026-12-03T12:17:39.590Z",
+              "access": "Primary dictionary content returned by the web tool",
+              "pageRawBytesArchived": false
+            }
+          ],
+          "notes": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/mock?q=mock_2",
+          "excerpt": "to laugh at someone",
+          "supports": "Modern selected POS/meaning and headword pronunciation.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/mock_1",
+          "excerpt": "mocked",
+          "supports": "Modern ridicule verb and full verb forms mocks/mocked/mocking.",
+          "checkedAt": "2026-12-03T12:17:39.590Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "sourceChainProofStatus": "The frozen work bundle binds the actual selected/canonical source hashes. Detailed normalized/state-chain verification is a separate following proof, not dictionary approval."
+}

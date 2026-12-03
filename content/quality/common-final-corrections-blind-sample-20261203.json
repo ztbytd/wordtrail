@@ -1,0 +1,2300 @@
+{
+  "schema": 1,
+  "kind": "agent-language-review-fixed-final-correction-sample",
+  "frozen": true,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "languageQaApproved": false,
+  "paidApiCalls": 0,
+  "createdAt": "2026-12-03T12:41:26.487Z",
+  "sampleMethod": {
+    "seed": "common-final-corrections-blind-sample-20261203-v1",
+    "description": "Fixed SHA256 rank within POS strata: 2 n +2 adj +1 v from accepted source32 excluding repair/ref buckets; all3 reference terms; stressful retry and fixture retry (oversee only if fixture unavailable). Each source is the most recently updated exact accepted common-extra state. English first-pass payload contains only cloze, opaque IDs and randomized word choices.",
+    "selectionFrozenBeforeAdditionalStressfulReplacement": true,
+    "englishFirstPass": {
+      "input": {
+        "file": ".local/common-final-corrections-sample-20261203-blind.json",
+        "sha256": "0515bb58e3353dddf1f688c3def019c8aed457b377971b69d1bf62abd2bc4940"
+      },
+      "answerKeysChineseMeaningsAndTranslationsWithheld": true,
+      "opaqueChoiceOrder": "SHA256-deterministic randomized per context",
+      "limits": "A reader can infer the likely target from English. This is an agent cloze review, not a human or independently recruited participant experiment."
+    }
+  },
+  "sourceSnapshot": {
+    "file": ".local/common-final-corrections-sample-20261203-source.json",
+    "sha256": "d73e402cfce7a60ee48129ad977616fbc8fee8dedbda2a3228c774b73b80b253",
+    "targetSource": {
+      "file": ".local/vocabulary-openai/common-additional-thirtytwo-targets-20261203.json",
+      "sha256": "c0183ee71870df307c290fb1f56ceece00cecd83d30985a4e37ec37da63afc0d"
+    },
+    "publishedBank": {
+      "file": ".local/vocabulary-openai/full-20261203/published-bank.json",
+      "sha256": "5334fa6ee4f001b4056be30941c244bd3520f723455ce392298a9682ad99d53c"
+    },
+    "sampledFiles": [
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/0002/state.json",
+        "sha256": "53310426039de34693e0cc07553b57ec2736ac6aec5b978addd18f07afecb0f6",
+        "recordId": "1"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/manifest.json",
+        "sha256": "7ce3b8b801dbd61bac23996b3d171d8dcd2277bf44449df38c131864c743eaf4"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/0001/state.json",
+        "sha256": "f3738cffc955bc09a9865f1884f85d06bf91014eb9dcd6059ce9171b974f0b2a",
+        "recordId": "3"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/manifest.json",
+        "sha256": "e5276754f06a150c7668a30397945da69bd55de05e7a2ac1ff4613bd4f171fac"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/0003/state.json",
+        "sha256": "bce3fd79e62f21c3deae43414f5fdc58e5e848bab2b3a9450f47b99cd680d694",
+        "recordId": "5"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-six-repair/0002/state.json",
+        "sha256": "c12513919ca000628be629ffd7ea253efe7c6bd955e7842a3169d030b7ed1bf8",
+        "recordId": "1"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-six-repair/manifest.json",
+        "sha256": "35bdb2cb4677f9fa7312f445cb8a9512eb1c5440de41874d15b6a5bdbc83f091"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "3"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/manifest.json",
+        "sha256": "c2d898aa69506a48bbfc49834b4842f391d6fd0b57e46031533fe9cbb31b16ae"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-stressful-retry/0001/state.json",
+        "sha256": "fd77f1dac75b1c0e6a06145840871a01322a811307da64803788e0d675d9a544",
+        "recordId": "1"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-stressful-retry/manifest.json",
+        "sha256": "4c61534b4b73ba1dc6587dc8949b452747241b70b70a925c7a610e626033f6f4"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-fixture-retry/0001/state.json",
+        "sha256": "b3f03f862c8fe6de68dec08f74cb1555e92a051245f5743809b17163107d8999",
+        "recordId": "1"
+      },
+      {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-fixture-retry/manifest.json",
+        "sha256": "3413609859cfb57f10589a9f3ef63567d3da5a7bc8b3b1d758772b2dea9f9a1b"
+      }
+    ],
+    "sourceBytesStableOnRecheck": true
+  },
+  "counts": {
+    "words": 10,
+    "nvaStratifiedWords": 5,
+    "referenceWords": 3,
+    "acceptedRetryWords": 2,
+    "contexts": 30,
+    "exactSubstitutions": 120,
+    "actionablePotentialMultipleAnswerContexts": 1,
+    "uncontestedHighConfidenceDefectContexts": 0,
+    "obviousNewMeaningOrPOSErrors": 0,
+    "obviousNewIPAOrFormsErrors": 0,
+    "obviousTranslationErrors": 0
+  },
+  "sample": [
+    {
+      "id": "well-being",
+      "entryHash": "6e006f06f30e3fe92ce54a7ca1d260437dcec6f4e35b96574cc58ad704a24967",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/0002/state.json",
+        "sha256": "53310426039de34693e0cc07553b57ec2736ac6aec5b978addd18f07afecb0f6",
+        "recordId": "1"
+      },
+      "sourceManifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/manifest.json",
+        "sha256": "7ce3b8b801dbd61bac23996b3d171d8dcd2277bf44449df38c131864c743eaf4"
+      },
+      "stage": "common-extra-final-nva-repair",
+      "pos": "n.",
+      "meaning": "健康与幸福",
+      "phonetic": {
+        "uk": "/ˈwel biːɪŋ/",
+        "us": "/ˈwel biːɪŋ/"
+      },
+      "forms": null,
+      "metadataAssessment": "Matches the independently reviewed ordinary source32 sense/POS. No obvious IPA, forms or translation error found; optional missing forms is not asserted to be a dictionary inflection table.",
+      "contextsChecked": 3,
+      "substitutionsChecked": 12
+    },
+    {
+      "id": "seniority",
+      "entryHash": "2eda77b9d1d753fdfcf8336ce35ef81f94338decfd0b69106aec72cf5dcd5bc2",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/0001/state.json",
+        "sha256": "f3738cffc955bc09a9865f1884f85d06bf91014eb9dcd6059ce9171b974f0b2a",
+        "recordId": "5"
+      },
+      "sourceManifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/manifest.json",
+        "sha256": "e5276754f06a150c7668a30397945da69bd55de05e7a2ac1ff4613bd4f171fac"
+      },
+      "stage": "common-extra-five-repair",
+      "pos": "n.",
+      "meaning": "资历（由服务年限形成的资格或优先权）",
+      "phonetic": {
+        "uk": "/ˌsiː.niˈɒr.ə.ti/",
+        "us": "/siːˈnjɔːr.ə.t̬i/"
+      },
+      "forms": null,
+      "metadataAssessment": "Matches the independently reviewed ordinary source32 sense/POS. No obvious IPA, forms or translation error found; optional missing forms is not asserted to be a dictionary inflection table.",
+      "contextsChecked": 3,
+      "substitutionsChecked": 12
+    },
+    {
+      "id": "regulatory",
+      "entryHash": "f5f95994ebf7fc78fc23ebd073039aeeec458f689c7c5da57113883360ff24dc",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/0003/state.json",
+        "sha256": "bce3fd79e62f21c3deae43414f5fdc58e5e848bab2b3a9450f47b99cd680d694",
+        "recordId": "5"
+      },
+      "sourceManifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/manifest.json",
+        "sha256": "7ce3b8b801dbd61bac23996b3d171d8dcd2277bf44449df38c131864c743eaf4"
+      },
+      "stage": "common-extra-final-nva-repair",
+      "pos": "adj.",
+      "meaning": "监管的",
+      "phonetic": {
+        "uk": "/ˌreɡ.jəˈleɪ.tər.i/",
+        "us": "/ˈreɡ.jə.lə.tɔːr.i/"
+      },
+      "forms": null,
+      "metadataAssessment": "Matches the independently reviewed ordinary source32 sense/POS. No obvious IPA, forms or translation error found; optional missing forms is not asserted to be a dictionary inflection table.",
+      "contextsChecked": 3,
+      "substitutionsChecked": 12
+    },
+    {
+      "id": "spinal",
+      "entryHash": "c230aca339fbb29b8ff2b2e81880157391bbdea2b8246cdb0062eb41491f13b6",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/0001/state.json",
+        "sha256": "f3738cffc955bc09a9865f1884f85d06bf91014eb9dcd6059ce9171b974f0b2a",
+        "recordId": "3"
+      },
+      "sourceManifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/manifest.json",
+        "sha256": "e5276754f06a150c7668a30397945da69bd55de05e7a2ac1ff4613bd4f171fac"
+      },
+      "stage": "common-extra-five-repair",
+      "pos": "adj.",
+      "meaning": "脊柱的",
+      "phonetic": {
+        "uk": "/ˈspaɪ.nəl/",
+        "us": "/ˈspaɪ.nəl/"
+      },
+      "forms": null,
+      "metadataAssessment": "Matches the independently reviewed ordinary source32 sense/POS. No obvious IPA, forms or translation error found; optional missing forms is not asserted to be a dictionary inflection table.",
+      "contextsChecked": 3,
+      "substitutionsChecked": 12
+    },
+    {
+      "id": "terminate",
+      "entryHash": "38d10bb6fe5cb283009ca20246fc845bd86ddf98355e82701d9bb6d3f186e38d",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-six-repair/0002/state.json",
+        "sha256": "c12513919ca000628be629ffd7ea253efe7c6bd955e7842a3169d030b7ed1bf8",
+        "recordId": "1"
+      },
+      "sourceManifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-six-repair/manifest.json",
+        "sha256": "35bdb2cb4677f9fa7312f445cb8a9512eb1c5440de41874d15b6a5bdbc83f091"
+      },
+      "stage": "common-extra-six-repair",
+      "pos": "v.",
+      "meaning": "终止；使结束",
+      "phonetic": {
+        "uk": "/ˈtɜː.mɪ.neɪt/",
+        "us": "/ˈtɝː.mə.neɪt/"
+      },
+      "forms": [
+        "terminates",
+        "terminated",
+        "terminating"
+      ],
+      "metadataAssessment": "Matches the independently reviewed ordinary source32 sense/POS. No obvious IPA, forms or translation error found; optional missing forms is not asserted to be a dictionary inflection table.",
+      "contextsChecked": 3,
+      "substitutionsChecked": 12
+    },
+    {
+      "id": "seldom",
+      "entryHash": "758de2d6bd312fdc0b8d03aa7d26ed3c65b2d3e7cdaea8166c75174005149798",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "1"
+      },
+      "sourceManifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/manifest.json",
+        "sha256": "c2d898aa69506a48bbfc49834b4842f391d6fd0b57e46031533fe9cbb31b16ae"
+      },
+      "stage": "common-extra-final-reference-repair",
+      "pos": "adv.",
+      "meaning": "很少",
+      "phonetic": {
+        "uk": "/ˈsel.dəm/",
+        "us": "/ˈsel.dəm/"
+      },
+      "forms": null,
+      "metadataAssessment": "Matches the independently reviewed ordinary source32 sense/POS. No obvious IPA, forms or translation error found; optional missing forms is not asserted to be a dictionary inflection table.",
+      "contextsChecked": 3,
+      "substitutionsChecked": 12
+    },
+    {
+      "id": "geographically",
+      "entryHash": "33164149e7952cfdecbbc10066802291d6cd67accc9678ba921579f041d24e7a",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "2"
+      },
+      "sourceManifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/manifest.json",
+        "sha256": "c2d898aa69506a48bbfc49834b4842f391d6fd0b57e46031533fe9cbb31b16ae"
+      },
+      "stage": "common-extra-final-reference-repair",
+      "pos": "adv.",
+      "meaning": "从地理上",
+      "phonetic": {
+        "uk": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/",
+        "us": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/"
+      },
+      "forms": null,
+      "metadataAssessment": "Matches the independently reviewed ordinary source32 sense/POS. No obvious IPA, forms or translation error found; optional missing forms is not asserted to be a dictionary inflection table.",
+      "contextsChecked": 3,
+      "substitutionsChecked": 12
+    },
+    {
+      "id": "despite",
+      "entryHash": "923a5952a5fd0125692501d78c5940759f8ddb25a9c6a27592e606ac0beb9149",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "3"
+      },
+      "sourceManifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/manifest.json",
+        "sha256": "c2d898aa69506a48bbfc49834b4842f391d6fd0b57e46031533fe9cbb31b16ae"
+      },
+      "stage": "common-extra-final-reference-repair",
+      "pos": "prep.",
+      "meaning": "尽管",
+      "phonetic": {
+        "uk": "/dɪˈspaɪt/",
+        "us": "/dɪˈspaɪt/"
+      },
+      "forms": null,
+      "metadataAssessment": "Matches the independently reviewed ordinary source32 sense/POS. No obvious IPA, forms or translation error found; optional missing forms is not asserted to be a dictionary inflection table.",
+      "contextsChecked": 3,
+      "substitutionsChecked": 12
+    },
+    {
+      "id": "stressful",
+      "entryHash": "ce2f1df4d2b6750041f24b7dd73c105bb85c99ca007ec5fcffd1da6040c2cd00",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-stressful-retry/0001/state.json",
+        "sha256": "fd77f1dac75b1c0e6a06145840871a01322a811307da64803788e0d675d9a544",
+        "recordId": "1"
+      },
+      "sourceManifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-stressful-retry/manifest.json",
+        "sha256": "4c61534b4b73ba1dc6587dc8949b452747241b70b70a925c7a610e626033f6f4"
+      },
+      "stage": "common-extra-stressful-retry",
+      "pos": "adj.",
+      "meaning": "令人紧张的",
+      "phonetic": {
+        "uk": "/ˈstres.fəl/",
+        "us": "/ˈstres.fəl/"
+      },
+      "forms": null,
+      "metadataAssessment": "Matches the independently reviewed ordinary source32 sense/POS. No obvious IPA, forms or translation error found; optional missing forms is not asserted to be a dictionary inflection table.",
+      "contextsChecked": 3,
+      "substitutionsChecked": 12
+    },
+    {
+      "id": "fixture",
+      "entryHash": "15f3eaa3f84ed82cf0e5ce7ee6cb75ae78d402382ba9d237d71e3cc3875099c0",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-fixture-retry/0001/state.json",
+        "sha256": "b3f03f862c8fe6de68dec08f74cb1555e92a051245f5743809b17163107d8999",
+        "recordId": "1"
+      },
+      "sourceManifest": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-fixture-retry/manifest.json",
+        "sha256": "3413609859cfb57f10589a9f3ef63567d3da5a7bc8b3b1d758772b2dea9f9a1b"
+      },
+      "stage": "common-extra-fixture-retry",
+      "pos": "n.",
+      "meaning": "固定装置",
+      "phonetic": {
+        "uk": "/ˈfɪks.tʃə(r)/",
+        "us": "/ˈfɪks.tʃɚ/"
+      },
+      "forms": [
+        "fixtures"
+      ],
+      "metadataAssessment": "Matches the independently reviewed ordinary source32 sense/POS. No obvious IPA, forms or translation error found; optional missing forms is not asserted to be a dictionary inflection table.",
+      "contextsChecked": 3,
+      "substitutionsChecked": 12
+    }
+  ],
+  "rows": [
+    {
+      "id": "r_588a3f85b98b",
+      "entryId": "well-being",
+      "entryHash": "6e006f06f30e3fe92ce54a7ca1d260437dcec6f4e35b96574cc58ad704a24967",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/0002/state.json",
+        "sha256": "53310426039de34693e0cc07553b57ec2736ac6aec5b978addd18f07afecb0f6",
+        "recordId": "1"
+      },
+      "context": 1,
+      "cloze": "The survey measures personal ____, meaning how healthy and happy each person feels.",
+      "translation": "这项调查衡量个人的健康与幸福，即每个人感觉自己有多健康、多幸福。",
+      "expectedChoiceId": "o_83651a21319f",
+      "ordinaryChoiceIds": [
+        "o_83651a21319f"
+      ],
+      "substitutions": [
+        {
+          "id": "o_83651a21319f",
+          "senseId": "well-being",
+          "word": "well-being",
+          "filled": "The survey measures personal well-being, meaning how healthy and happy each person feels.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "A personal state explicitly defined as health and happiness.",
+          "isTarget": true
+        },
+        {
+          "id": "o_df5d0ed6c33a",
+          "senseId": "organization",
+          "word": "organization",
+          "filled": "The survey measures personal organization, meaning how healthy and happy each person feels.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Planning/order is not the stated health-and-happiness definition.",
+          "isTarget": false
+        },
+        {
+          "id": "o_85620e6d83e7",
+          "senseId": "finance",
+          "word": "finance",
+          "filled": "The survey measures personal finance, meaning how healthy and happy each person feels.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Money or financial management is not what the English health/contentment definition measures.",
+          "isTarget": false
+        },
+        {
+          "id": "o_7c59a3ed4fb6",
+          "senseId": "relationship",
+          "word": "relationship",
+          "filled": "The survey measures personal relationship, meaning how healthy and happy each person feels.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "The sentence defines an individual condition, not a connection between specified people or things.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_563689db24ce",
+      "entryId": "well-being",
+      "entryHash": "6e006f06f30e3fe92ce54a7ca1d260437dcec6f4e35b96574cc58ad704a24967",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/0002/state.json",
+        "sha256": "53310426039de34693e0cc07553b57ec2736ac6aec5b978addd18f07afecb0f6",
+        "recordId": "1"
+      },
+      "context": 2,
+      "cloze": "A peaceful night's sleep and regular meals support physical and mental ____.",
+      "translation": "安稳的夜间睡眠和规律的饮食有助于身心健康与幸福。",
+      "expectedChoiceId": "o_cb0e43309776",
+      "ordinaryChoiceIds": [
+        "o_cb0e43309776"
+      ],
+      "substitutions": [
+        {
+          "id": "o_24e282e16964",
+          "senseId": "relationship",
+          "word": "relationship",
+          "filled": "A peaceful night's sleep and regular meals support physical and mental relationship.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "The sentence defines an individual condition, not a connection between specified people or things.",
+          "isTarget": false
+        },
+        {
+          "id": "o_7c07db981980",
+          "senseId": "organization",
+          "word": "organization",
+          "filled": "A peaceful night's sleep and regular meals support physical and mental organization.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Physical and mental organization would need an unstated theoretical sense; it is not the ordinary result named here.",
+          "isTarget": false
+        },
+        {
+          "id": "o_9ddf02fb7382",
+          "senseId": "finance",
+          "word": "finance",
+          "filled": "A peaceful night's sleep and regular meals support physical and mental finance.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Money or financial management is not what the English health/contentment definition measures.",
+          "isTarget": false
+        },
+        {
+          "id": "o_cb0e43309776",
+          "senseId": "well-being",
+          "word": "well-being",
+          "filled": "A peaceful night's sleep and regular meals support physical and mental well-being.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Sleep and regular meals support this bodily and emotional state.",
+          "isTarget": true
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_3809aac75592",
+      "entryId": "well-being",
+      "entryHash": "6e006f06f30e3fe92ce54a7ca1d260437dcec6f4e35b96574cc58ad704a24967",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/0002/state.json",
+        "sha256": "53310426039de34693e0cc07553b57ec2736ac6aec5b978addd18f07afecb0f6",
+        "recordId": "1"
+      },
+      "context": 3,
+      "cloze": "The clinic assesses patients' ____ as a state of physical health and emotional contentment.",
+      "translation": "这家诊所从身体健康和情感满足的状态来评估患者的健康与幸福。",
+      "expectedChoiceId": "o_d89a83040d51",
+      "ordinaryChoiceIds": [
+        "o_d89a83040d51"
+      ],
+      "substitutions": [
+        {
+          "id": "o_cef23010a5b7",
+          "senseId": "organization",
+          "word": "organization",
+          "filled": "The clinic assesses patients' organization as a state of physical health and emotional contentment.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "An organized plan or group is not a patient health/contentment state.",
+          "isTarget": false
+        },
+        {
+          "id": "o_6085442d0192",
+          "senseId": "finance",
+          "word": "finance",
+          "filled": "The clinic assesses patients' finance as a state of physical health and emotional contentment.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Money or financial management is not what the English health/contentment definition measures.",
+          "isTarget": false
+        },
+        {
+          "id": "o_181348434b59",
+          "senseId": "relationship",
+          "word": "relationship",
+          "filled": "The clinic assesses patients' relationship as a state of physical health and emotional contentment.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "The sentence defines an individual condition, not a connection between specified people or things.",
+          "isTarget": false
+        },
+        {
+          "id": "o_d89a83040d51",
+          "senseId": "well-being",
+          "word": "well-being",
+          "filled": "The clinic assesses patients' well-being as a state of physical health and emotional contentment.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "The sentence expressly defines an individual health/contentment state.",
+          "isTarget": true
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_276149a3c8df",
+      "entryId": "seniority",
+      "entryHash": "2eda77b9d1d753fdfcf8336ce35ef81f94338decfd0b69106aec72cf5dcd5bc2",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/0001/state.json",
+        "sha256": "f3738cffc955bc09a9865f1884f85d06bf91014eb9dcd6059ce9171b974f0b2a",
+        "recordId": "5"
+      },
+      "context": 1,
+      "cloze": "Our union measures ____ in years of service, not job performance.",
+      "translation": "我们工会按服务年限而非工作表现来衡量资历。",
+      "expectedChoiceId": "o_253148e66a49",
+      "ordinaryChoiceIds": [
+        "o_253148e66a49"
+      ],
+      "substitutions": [
+        {
+          "id": "o_aced687fc726",
+          "senseId": "command",
+          "word": "command",
+          "filled": "Our union measures command in years of service, not job performance.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Authority or an order is not, by itself, the employment tenure measured or retained here.",
+          "isTarget": false
+        },
+        {
+          "id": "o_d4d5c6cdd33b",
+          "senseId": "process",
+          "word": "process",
+          "filled": "Our union measures process in years of service, not job performance.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "No particular activity or procedure is named; an unspecified process does not supply the stated service-date/tenure quantity.",
+          "isTarget": false
+        },
+        {
+          "id": "o_89a77cf5762d",
+          "senseId": "feedback",
+          "word": "feedback",
+          "filled": "Our union measures feedback in years of service, not job performance.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "An evaluation or response is not length of service, expressly contrasted with performance.",
+          "isTarget": false
+        },
+        {
+          "id": "o_253148e66a49",
+          "senseId": "seniority",
+          "word": "seniority",
+          "filled": "Our union measures seniority in years of service, not job performance.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Years of service directly measure employment tenure.",
+          "isTarget": true
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_c2a32dee473e",
+      "entryId": "seniority",
+      "entryHash": "2eda77b9d1d753fdfcf8336ce35ef81f94338decfd0b69106aec72cf5dcd5bc2",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/0001/state.json",
+        "sha256": "f3738cffc955bc09a9865f1884f85d06bf91014eb9dcd6059ce9171b974f0b2a",
+        "recordId": "5"
+      },
+      "context": 2,
+      "cloze": "Holiday priority follows ____, calculated from hiring dates rather than performance reviews.",
+      "translation": "休假的优先权按资历确定，资历根据入职日期而非绩效评估计算。",
+      "expectedChoiceId": "o_dc632f453947",
+      "ordinaryChoiceIds": [
+        "o_dc632f453947"
+      ],
+      "substitutions": [
+        {
+          "id": "o_01af8bf40896",
+          "senseId": "command",
+          "word": "command",
+          "filled": "Holiday priority follows command, calculated from hiring dates rather than performance reviews.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Authority or an order is not, by itself, the employment tenure measured or retained here.",
+          "isTarget": false
+        },
+        {
+          "id": "o_e65cf0e76551",
+          "senseId": "process",
+          "word": "process",
+          "filled": "Holiday priority follows process, calculated from hiring dates rather than performance reviews.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "No particular activity or procedure is named; an unspecified process does not supply the stated service-date/tenure quantity.",
+          "isTarget": false
+        },
+        {
+          "id": "o_dc632f453947",
+          "senseId": "seniority",
+          "word": "seniority",
+          "filled": "Holiday priority follows seniority, calculated from hiring dates rather than performance reviews.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Hiring dates calculate tenure-based priority.",
+          "isTarget": true
+        },
+        {
+          "id": "o_40fd22d5368a",
+          "senseId": "feedback",
+          "word": "feedback",
+          "filled": "Holiday priority follows feedback, calculated from hiring dates rather than performance reviews.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "A hiring-date calculation is not a performance response or evaluation.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_d2a1b2199ffa",
+      "entryId": "seniority",
+      "entryHash": "2eda77b9d1d753fdfcf8336ce35ef81f94338decfd0b69106aec72cf5dcd5bc2",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/0001/state.json",
+        "sha256": "f3738cffc955bc09a9865f1884f85d06bf91014eb9dcd6059ce9171b974f0b2a",
+        "recordId": "5"
+      },
+      "context": 3,
+      "cloze": "Transferred workers retain their ____, so their previous service still counts toward promotion priority.",
+      "translation": "调岗的员工保留原有资历，因此他们此前的服务年限仍计入晋升优先权的考量。",
+      "expectedChoiceId": "o_0c063e09a1a4",
+      "ordinaryChoiceIds": [
+        "o_0c063e09a1a4"
+      ],
+      "substitutions": [
+        {
+          "id": "o_5733bffcc26e",
+          "senseId": "feedback",
+          "word": "feedback",
+          "filled": "Transferred workers retain their feedback, so their previous service still counts toward promotion priority.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Retaining feedback would not alone preserve tenure credit; that causal policy would have to be added.",
+          "isTarget": false
+        },
+        {
+          "id": "o_713b5710794c",
+          "senseId": "process",
+          "word": "process",
+          "filled": "Transferred workers retain their process, so their previous service still counts toward promotion priority.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "No particular activity or procedure is named; an unspecified process does not supply the stated service-date/tenure quantity.",
+          "isTarget": false
+        },
+        {
+          "id": "o_0c063e09a1a4",
+          "senseId": "seniority",
+          "word": "seniority",
+          "filled": "Transferred workers retain their seniority, so their previous service still counts toward promotion priority.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Retained previous service provides tenure credit for promotion.",
+          "isTarget": true
+        },
+        {
+          "id": "o_23c483276dcd",
+          "senseId": "command",
+          "word": "command",
+          "filled": "Transferred workers retain their command, so their previous service still counts toward promotion priority.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Authority or an order is not, by itself, the employment tenure measured or retained here.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_14c2bbfc88b0",
+      "entryId": "regulatory",
+      "entryHash": "f5f95994ebf7fc78fc23ebd073039aeeec458f689c7c5da57113883360ff24dc",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/0003/state.json",
+        "sha256": "bce3fd79e62f21c3deae43414f5fdc58e5e848bab2b3a9450f47b99cd680d694",
+        "recordId": "5"
+      },
+      "context": 1,
+      "cloze": "Routine and simple, this inspection is ____ in nature: it checks compliance and enforces food law.",
+      "translation": "这项例行检查简单易行，具有监管性质：它检查合规情况并执行食品法规。",
+      "expectedChoiceId": "o_1a98994c749a",
+      "ordinaryChoiceIds": [
+        "o_1a98994c749a"
+      ],
+      "substitutions": [
+        {
+          "id": "o_396e59431540",
+          "senseId": "maximum",
+          "word": "maximum",
+          "filled": "Routine and simple, this inspection is maximum in nature: it checks compliance and enforces food law.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Maximum does not form a natural description of the nature or purpose of this legal-compliance procedure.",
+          "isTarget": false
+        },
+        {
+          "id": "o_1a98994c749a",
+          "senseId": "regulatory",
+          "word": "regulatory",
+          "filled": "Routine and simple, this inspection is regulatory in nature: it checks compliance and enforces food law.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Compliance checks and enforcement are regulatory functions.",
+          "isTarget": true
+        },
+        {
+          "id": "o_a2ff024bdced",
+          "senseId": "complex",
+          "word": "complex",
+          "filled": "Routine and simple, this inspection is complex in nature: it checks compliance and enforces food law.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Simple explicitly conflicts with complex for the described inspection.",
+          "isTarget": false
+        },
+        {
+          "id": "o_f06684604627",
+          "senseId": "rare",
+          "word": "rare",
+          "filled": "Routine and simple, this inspection is rare in nature: it checks compliance and enforces food law.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Routine/simple inspection does not establish a rare nature; rare in nature is not the ordinary description supplied by the compliance clause.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_8d9619a23bee",
+      "entryId": "regulatory",
+      "entryHash": "f5f95994ebf7fc78fc23ebd073039aeeec458f689c7c5da57113883360ff24dc",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/0003/state.json",
+        "sha256": "bce3fd79e62f21c3deae43414f5fdc58e5e848bab2b3a9450f47b99cd680d694",
+        "recordId": "5"
+      },
+      "context": 2,
+      "cloze": "Entirely ____ in purpose, this standard, straightforward procedure verifies legal compliance before granting a drug licence.",
+      "translation": "这套标准而简便的程序完全出于监管目的，在颁发药品许可证之前核实是否符合法律要求。",
+      "expectedChoiceId": "o_0398f12048e1",
+      "ordinaryChoiceIds": [
+        "o_0398f12048e1"
+      ],
+      "substitutions": [
+        {
+          "id": "o_72206a29973b",
+          "senseId": "maximum",
+          "word": "maximum",
+          "filled": "Entirely maximum in purpose, this standard, straightforward procedure verifies legal compliance before granting a drug licence.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Maximum does not form a natural description of the nature or purpose of this legal-compliance procedure.",
+          "isTarget": false
+        },
+        {
+          "id": "o_0398f12048e1",
+          "senseId": "regulatory",
+          "word": "regulatory",
+          "filled": "Entirely regulatory in purpose, this standard, straightforward procedure verifies legal compliance before granting a drug licence.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "The stated purpose is verifying legal compliance before licensing.",
+          "isTarget": true
+        },
+        {
+          "id": "o_b844b219a78e",
+          "senseId": "rare",
+          "word": "rare",
+          "filled": "Entirely rare in purpose, this standard, straightforward procedure verifies legal compliance before granting a drug licence.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Rarity does not describe the stated purpose, and entirely rare in purpose is not idiomatic.",
+          "isTarget": false
+        },
+        {
+          "id": "o_cedf12a5c7e5",
+          "senseId": "complex",
+          "word": "complex",
+          "filled": "Entirely complex in purpose, this standard, straightforward procedure verifies legal compliance before granting a drug licence.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Complex in purpose is not an ordinary reading of this single, stated compliance purpose; an unstated extra set of objectives would be needed.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_b477acc5fc36",
+      "entryId": "regulatory",
+      "entryHash": "f5f95994ebf7fc78fc23ebd073039aeeec458f689c7c5da57113883360ff24dc",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-nva-repair/0003/state.json",
+        "sha256": "bce3fd79e62f21c3deae43414f5fdc58e5e848bab2b3a9450f47b99cd680d694",
+        "recordId": "5"
+      },
+      "context": 3,
+      "cloze": "This routine, uncomplicated review is ____ in nature: it checks whether the bank obeys reporting laws.",
+      "translation": "这项常规审查并不复杂，具有监管性质：它检查该银行是否遵守有关报告义务的法律。",
+      "expectedChoiceId": "o_6fc5efb9712f",
+      "ordinaryChoiceIds": [
+        "o_6fc5efb9712f"
+      ],
+      "substitutions": [
+        {
+          "id": "o_6fc5efb9712f",
+          "senseId": "regulatory",
+          "word": "regulatory",
+          "filled": "This routine, uncomplicated review is regulatory in nature: it checks whether the bank obeys reporting laws.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Checking obedience to reporting law is a regulatory function.",
+          "isTarget": true
+        },
+        {
+          "id": "o_03eedbda32c8",
+          "senseId": "maximum",
+          "word": "maximum",
+          "filled": "This routine, uncomplicated review is maximum in nature: it checks whether the bank obeys reporting laws.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Maximum does not form a natural description of the nature or purpose of this legal-compliance procedure.",
+          "isTarget": false
+        },
+        {
+          "id": "o_06f93e6ba4f9",
+          "senseId": "complex",
+          "word": "complex",
+          "filled": "This routine, uncomplicated review is complex in nature: it checks whether the bank obeys reporting laws.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Uncomplicated explicitly conflicts with complex for the described review.",
+          "isTarget": false
+        },
+        {
+          "id": "o_e730cfae6825",
+          "senseId": "rare",
+          "word": "rare",
+          "filled": "This routine, uncomplicated review is rare in nature: it checks whether the bank obeys reporting laws.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "The routine review is not naturally described as rare in nature.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_f563d85c4e62",
+      "entryId": "spinal",
+      "entryHash": "c230aca339fbb29b8ff2b2e81880157391bbdea2b8246cdb0062eb41491f13b6",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/0001/state.json",
+        "sha256": "f3738cffc955bc09a9865f1884f85d06bf91014eb9dcd6059ce9171b974f0b2a",
+        "recordId": "3"
+      },
+      "context": 1,
+      "cloze": "The ____ column consists of vertebrae and supports the back, rather than the chest.",
+      "translation": "脊柱由椎骨组成，支撑的是背部，而不是胸部。",
+      "expectedChoiceId": "o_30d8b570db5c",
+      "ordinaryChoiceIds": [
+        "o_30d8b570db5c"
+      ],
+      "substitutions": [
+        {
+          "id": "o_2c3d93f9ab72",
+          "senseId": "pure",
+          "word": "pure",
+          "filled": "The pure column consists of vertebrae and supports the back, rather than the chest.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Pure column does not identify the vertebral structure described.",
+          "isTarget": false
+        },
+        {
+          "id": "o_30d8b570db5c",
+          "senseId": "spinal",
+          "word": "spinal",
+          "filled": "The spinal column consists of vertebrae and supports the back, rather than the chest.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Spinal column is the vertebral structure described in the English sentence.",
+          "isTarget": true
+        },
+        {
+          "id": "o_61fc2c9407eb",
+          "senseId": "equal",
+          "word": "equal",
+          "filled": "The equal column consists of vertebrae and supports the back, rather than the chest.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "No equal counterpart or comparison is specified for the anatomical column.",
+          "isTarget": false
+        },
+        {
+          "id": "o_2fb44729e0fe",
+          "senseId": "accurate",
+          "word": "accurate",
+          "filled": "The accurate column consists of vertebrae and supports the back, rather than the chest.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "An anatomical column is not naturally accurate; no model or depiction is specified.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_b7a8de046be9",
+      "entryId": "spinal",
+      "entryHash": "c230aca339fbb29b8ff2b2e81880157391bbdea2b8246cdb0062eb41491f13b6",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/0001/state.json",
+        "sha256": "f3738cffc955bc09a9865f1884f85d06bf91014eb9dcd6059ce9171b974f0b2a",
+        "recordId": "3"
+      },
+      "context": 2,
+      "cloze": "The ____ cord lies inside the backbone and carries signals between brain and body.",
+      "translation": "脊髓位于脊柱内部，在大脑与身体之间传递信号。",
+      "expectedChoiceId": "o_e48e67ff4769",
+      "ordinaryChoiceIds": [
+        "o_e48e67ff4769"
+      ],
+      "substitutions": [
+        {
+          "id": "o_589910e27e70",
+          "senseId": "equal",
+          "word": "equal",
+          "filled": "The equal cord lies inside the backbone and carries signals between brain and body.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "No equal counterpart is specified for the cord.",
+          "isTarget": false
+        },
+        {
+          "id": "o_b8731b688118",
+          "senseId": "pure",
+          "word": "pure",
+          "filled": "The pure cord lies inside the backbone and carries signals between brain and body.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Pure cord is not an ordinary anatomical name here; supplying cord blood or another head noun would change the sentence.",
+          "isTarget": false
+        },
+        {
+          "id": "o_e48e67ff4769",
+          "senseId": "spinal",
+          "word": "spinal",
+          "filled": "The spinal cord lies inside the backbone and carries signals between brain and body.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Spinal cord is the cord inside the backbone connecting brain/body signals.",
+          "isTarget": true
+        },
+        {
+          "id": "o_fc43e23a0e74",
+          "senseId": "accurate",
+          "word": "accurate",
+          "filled": "The accurate cord lies inside the backbone and carries signals between brain and body.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "An anatomical cord is not a description, measurement or prediction to which accurate applies.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_bf6330ffbf30",
+      "entryId": "spinal",
+      "entryHash": "c230aca339fbb29b8ff2b2e81880157391bbdea2b8246cdb0062eb41491f13b6",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-five-repair/0001/state.json",
+        "sha256": "f3738cffc955bc09a9865f1884f85d06bf91014eb9dcd6059ce9171b974f0b2a",
+        "recordId": "3"
+      },
+      "context": 3,
+      "cloze": "A ____ nerve emerges between vertebrae, carrying signals from the cord to the body.",
+      "translation": "一条脊神经从椎骨之间穿出，将信号从脊髓传向身体。",
+      "expectedChoiceId": "o_c78d92009608",
+      "ordinaryChoiceIds": [
+        "o_c78d92009608"
+      ],
+      "substitutions": [
+        {
+          "id": "o_c78d92009608",
+          "senseId": "spinal",
+          "word": "spinal",
+          "filled": "A spinal nerve emerges between vertebrae, carrying signals from the cord to the body.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Spinal nerve is the nerve emerging between vertebrae.",
+          "isTarget": true
+        },
+        {
+          "id": "o_d6253647d219",
+          "senseId": "accurate",
+          "word": "accurate",
+          "filled": "A accurate nerve emerges between vertebrae, carrying signals from the cord to the body.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "A accurate nerve has the wrong article and lacks a measurement/depiction sense.",
+          "isTarget": false
+        },
+        {
+          "id": "o_37954f549f48",
+          "senseId": "pure",
+          "word": "pure",
+          "filled": "A pure nerve emerges between vertebrae, carrying signals from the cord to the body.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "A pure nerve needs an unstated technical subtype such as motor/sensory; that modifier cannot be silently added.",
+          "isTarget": false
+        },
+        {
+          "id": "o_126c55812652",
+          "senseId": "equal",
+          "word": "equal",
+          "filled": "A equal nerve emerges between vertebrae, carrying signals from the cord to the body.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "A equal nerve also has the wrong indefinite article, and no equality comparison is supplied.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_039ccfe0b18f",
+      "entryId": "terminate",
+      "entryHash": "38d10bb6fe5cb283009ca20246fc845bd86ddf98355e82701d9bb6d3f186e38d",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-six-repair/0002/state.json",
+        "sha256": "c12513919ca000628be629ffd7ea253efe7c6bd955e7842a3169d030b7ed1bf8",
+        "recordId": "1"
+      },
+      "context": 1,
+      "cloze": "Please ____ the contract outright, leaving it void rather than assigning it or signing a replacement.",
+      "translation": "请直接终止这份合同，使其失效，而不是转让合同或另签一份替代合同。",
+      "expectedChoiceId": "o_8333290a8ffa",
+      "ordinaryChoiceIds": [
+        "o_8333290a8ffa"
+      ],
+      "substitutions": [
+        {
+          "id": "o_d16477b05613",
+          "senseId": "replace",
+          "word": "replace",
+          "filled": "Please replace the contract outright, leaving it void rather than assigning it or signing a replacement.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "The sentence explicitly rules out signing or launching a replacement, or starting another call.",
+          "isTarget": false
+        },
+        {
+          "id": "o_db97afbd661e",
+          "senseId": "survive",
+          "word": "survive",
+          "filled": "Please survive the contract outright, leaving it void rather than assigning it or signing a replacement.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "This would make the speaker outlast or endure the object; it does not naturally produce the stated deliberate ending result.",
+          "isTarget": false
+        },
+        {
+          "id": "o_3da7dd98ac18",
+          "senseId": "transfer",
+          "word": "transfer",
+          "filled": "Please transfer the contract outright, leaving it void rather than assigning it or signing a replacement.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "The sentence expressly excludes assigning, redirecting or moving the same object.",
+          "isTarget": false
+        },
+        {
+          "id": "o_8333290a8ffa",
+          "senseId": "terminate",
+          "word": "terminate",
+          "filled": "Please terminate the contract outright, leaving it void rather than assigning it or signing a replacement.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Ending the contract matches leaving it without effect, contrasted with assignment/replacement.",
+          "isTarget": true
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_7f4d5c33e170",
+      "entryId": "terminate",
+      "entryHash": "38d10bb6fe5cb283009ca20246fc845bd86ddf98355e82701d9bb6d3f186e38d",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-six-repair/0002/state.json",
+        "sha256": "c12513919ca000628be629ffd7ea253efe7c6bd955e7842a3169d030b7ed1bf8",
+        "recordId": "1"
+      },
+      "context": 2,
+      "cloze": "Press this button to ____ the call immediately, not redirect it or start another one.",
+      "translation": "按这个按钮立即终止通话，而不是转接通话或发起另一次通话。",
+      "expectedChoiceId": "o_dee52737b06e",
+      "ordinaryChoiceIds": [
+        "o_dee52737b06e"
+      ],
+      "substitutions": [
+        {
+          "id": "o_dee52737b06e",
+          "senseId": "terminate",
+          "word": "terminate",
+          "filled": "Press this button to terminate the call immediately, not redirect it or start another one.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Ending the call matches the explicit contrast with redirecting or another call.",
+          "isTarget": true
+        },
+        {
+          "id": "o_789cf42a8ad3",
+          "senseId": "survive",
+          "word": "survive",
+          "filled": "Press this button to survive the call immediately, not redirect it or start another one.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "This would make the speaker outlast or endure the object; it does not naturally produce the stated deliberate ending result.",
+          "isTarget": false
+        },
+        {
+          "id": "o_f8de7d9ca051",
+          "senseId": "replace",
+          "word": "replace",
+          "filled": "Press this button to replace the call immediately, not redirect it or start another one.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "The sentence explicitly rules out signing or launching a replacement, or starting another call.",
+          "isTarget": false
+        },
+        {
+          "id": "o_2275af897be5",
+          "senseId": "transfer",
+          "word": "transfer",
+          "filled": "Press this button to transfer the call immediately, not redirect it or start another one.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "The sentence expressly excludes assigning, redirecting or moving the same object.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_51971b0d37f3",
+      "entryId": "terminate",
+      "entryHash": "38d10bb6fe5cb283009ca20246fc845bd86ddf98355e82701d9bb6d3f186e38d",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-six-repair/0002/state.json",
+        "sha256": "c12513919ca000628be629ffd7ea253efe7c6bd955e7842a3169d030b7ed1bf8",
+        "recordId": "1"
+      },
+      "context": 3,
+      "cloze": "You can ____ the running process by killing it, without moving it or launching a replacement.",
+      "translation": "你可以通过强制结束正在运行的进程来终止它，而不必移动它或启动替代进程。",
+      "expectedChoiceId": "o_db5d320ca233",
+      "ordinaryChoiceIds": [
+        "o_db5d320ca233"
+      ],
+      "substitutions": [
+        {
+          "id": "o_aaf7f609c095",
+          "senseId": "replace",
+          "word": "replace",
+          "filled": "You can replace the running process by killing it, without moving it or launching a replacement.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "The sentence explicitly rules out signing or launching a replacement, or starting another call.",
+          "isTarget": false
+        },
+        {
+          "id": "o_3dc9919491ef",
+          "senseId": "transfer",
+          "word": "transfer",
+          "filled": "You can transfer the running process by killing it, without moving it or launching a replacement.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "The sentence expressly excludes assigning, redirecting or moving the same object.",
+          "isTarget": false
+        },
+        {
+          "id": "o_db5d320ca233",
+          "senseId": "terminate",
+          "word": "terminate",
+          "filled": "You can terminate the running process by killing it, without moving it or launching a replacement.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Killing a running process is ending it, with movement/replacement expressly excluded.",
+          "isTarget": true
+        },
+        {
+          "id": "o_2277eda6079c",
+          "senseId": "survive",
+          "word": "survive",
+          "filled": "You can survive the running process by killing it, without moving it or launching a replacement.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "This would make the speaker outlast or endure the object; it does not naturally produce the stated deliberate ending result.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_281c65713844",
+      "entryId": "seldom",
+      "entryHash": "758de2d6bd312fdc0b8d03aa7d26ed3c65b2d3e7cdaea8166c75174005149798",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "1"
+      },
+      "context": 1,
+      "cloze": "Unlike daily commuters, we take this train so ____ that years pass between journeys.",
+      "translation": "与每天通勤的人不同，我们很少乘坐这趟列车，两次乘车往往相隔数年。",
+      "expectedChoiceId": "o_bed6354bac8f",
+      "ordinaryChoiceIds": [
+        "o_bed6354bac8f"
+      ],
+      "substitutions": [
+        {
+          "id": "o_b83578a75015",
+          "senseId": "shortly",
+          "word": "shortly",
+          "filled": "Unlike daily commuters, we take this train so shortly that years pass between journeys.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Shortly expresses soon or briefly, not the sparse recurrence explicitly quantified here.",
+          "isTarget": false
+        },
+        {
+          "id": "o_b36cef3d9575",
+          "senseId": "namely",
+          "word": "namely",
+          "filled": "Unlike daily commuters, we take this train so namely that years pass between journeys.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "So namely is not a degree/frequency construction and cannot fill this slot.",
+          "isTarget": false
+        },
+        {
+          "id": "o_02a1442ec498",
+          "senseId": "hence",
+          "word": "hence",
+          "filled": "Unlike daily commuters, we take this train so hence that years pass between journeys.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Hence is an inferential connector, not a degree-modifiable frequency adverb after so.",
+          "isTarget": false
+        },
+        {
+          "id": "o_bed6354bac8f",
+          "senseId": "seldom",
+          "word": "seldom",
+          "filled": "Unlike daily commuters, we take this train so seldom that years pass between journeys.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Years between journeys directly states low frequency.",
+          "isTarget": true
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_fc9b46842de7",
+      "entryId": "seldom",
+      "entryHash": "758de2d6bd312fdc0b8d03aa7d26ed3c65b2d3e7cdaea8166c75174005149798",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "1"
+      },
+      "context": 2,
+      "cloze": "They bake bread so ____—only twice a year—that their oven usually sits unused.",
+      "translation": "他们很少烤面包，一年只烤两次，所以烤箱通常闲置着。",
+      "expectedChoiceId": "o_e0a8836ee35f",
+      "ordinaryChoiceIds": [
+        "o_e0a8836ee35f"
+      ],
+      "substitutions": [
+        {
+          "id": "o_96da87e860b6",
+          "senseId": "namely",
+          "word": "namely",
+          "filled": "They bake bread so namely—only twice a year—that their oven usually sits unused.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "So namely is not a degree/frequency construction and cannot fill this slot.",
+          "isTarget": false
+        },
+        {
+          "id": "o_2cca771491fc",
+          "senseId": "hence",
+          "word": "hence",
+          "filled": "They bake bread so hence—only twice a year—that their oven usually sits unused.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Hence is an inferential connector, not a degree-modifiable frequency adverb after so.",
+          "isTarget": false
+        },
+        {
+          "id": "o_921129696001",
+          "senseId": "shortly",
+          "word": "shortly",
+          "filled": "They bake bread so shortly—only twice a year—that their oven usually sits unused.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Shortly expresses soon or briefly, not the sparse recurrence explicitly quantified here.",
+          "isTarget": false
+        },
+        {
+          "id": "o_e0a8836ee35f",
+          "senseId": "seldom",
+          "word": "seldom",
+          "filled": "They bake bread so seldom—only twice a year—that their oven usually sits unused.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Only twice a year directly states low frequency.",
+          "isTarget": true
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_322748a626b2",
+      "entryId": "seldom",
+      "entryHash": "758de2d6bd312fdc0b8d03aa7d26ed3c65b2d3e7cdaea8166c75174005149798",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "1"
+      },
+      "context": 3,
+      "cloze": "Snow falls here so ____ that decades can pass between two snowfalls.",
+      "translation": "这里很少下雪，两次降雪之间可能相隔几十年。",
+      "expectedChoiceId": "o_6d11a18da600",
+      "ordinaryChoiceIds": [
+        "o_6d11a18da600"
+      ],
+      "substitutions": [
+        {
+          "id": "o_fd3a62201b77",
+          "senseId": "hence",
+          "word": "hence",
+          "filled": "Snow falls here so hence that decades can pass between two snowfalls.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Hence is an inferential connector, not a degree-modifiable frequency adverb after so.",
+          "isTarget": false
+        },
+        {
+          "id": "o_6d11a18da600",
+          "senseId": "seldom",
+          "word": "seldom",
+          "filled": "Snow falls here so seldom that decades can pass between two snowfalls.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Decades between snowfalls directly states low frequency.",
+          "isTarget": true
+        },
+        {
+          "id": "o_3c6d173d0d50",
+          "senseId": "shortly",
+          "word": "shortly",
+          "filled": "Snow falls here so shortly that decades can pass between two snowfalls.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Shortly expresses soon or briefly, not the sparse recurrence explicitly quantified here.",
+          "isTarget": false
+        },
+        {
+          "id": "o_c35d923dc3f9",
+          "senseId": "namely",
+          "word": "namely",
+          "filled": "Snow falls here so namely that decades can pass between two snowfalls.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "So namely is not a degree/frequency construction and cannot fill this slot.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_e60c3d0bb8a7",
+      "entryId": "geographically",
+      "entryHash": "33164149e7952cfdecbbc10066802291d6cd67accc9678ba921579f041d24e7a",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "2"
+      },
+      "context": 1,
+      "cloze": "____ speaking, Turkey spans Europe and Asia, although it is a single country.",
+      "translation": "从地理上说，土耳其横跨欧洲和亚洲，尽管它是一个国家。",
+      "expectedChoiceId": "o_f68746c13c2b",
+      "ordinaryChoiceIds": [
+        "o_f68746c13c2b"
+      ],
+      "substitutions": [
+        {
+          "id": "o_c04622d6a9f4",
+          "senseId": "sometimes",
+          "word": "sometimes",
+          "filled": "sometimes speaking, Turkey spans Europe and Asia, although it is a single country.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Sometimes speaking is not the aspect-frame idiom and would make the non-speaking country/villages its subject.",
+          "isTarget": false
+        },
+        {
+          "id": "o_f68746c13c2b",
+          "senseId": "geographically",
+          "word": "geographically",
+          "filled": "geographically speaking, Turkey spans Europe and Asia, although it is a single country.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "A physical location across continents supplies the geographical frame.",
+          "isTarget": true
+        },
+        {
+          "id": "o_50e2c3eefb2e",
+          "senseId": "never",
+          "word": "never",
+          "filled": "never speaking, Turkey spans Europe and Asia, although it is a single country.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Never speaking would make a dangling speech/activity clause, not the required aspect frame.",
+          "isTarget": false
+        },
+        {
+          "id": "o_986f4e3ec22d",
+          "senseId": "undoubtedly",
+          "word": "undoubtedly",
+          "filled": "undoubtedly speaking, Turkey spans Europe and Asia, although it is a single country.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Undoubtedly speaking is not an ordinary discourse-frame idiom; undoubtedly alone could modify a clause but the fixed word speaking remains.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_535b406ed63c",
+      "entryId": "geographically",
+      "entryHash": "33164149e7952cfdecbbc10066802291d6cd67accc9678ba921579f041d24e7a",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "2"
+      },
+      "context": 2,
+      "cloze": "____ speaking, these villages are neighbours, only two kilometres apart despite belonging to different countries.",
+      "translation": "从地理上说，这些村庄彼此相邻，仅相距两公里，尽管它们分属不同国家。",
+      "expectedChoiceId": "o_ae91e8bd5c67",
+      "ordinaryChoiceIds": [
+        "o_ae91e8bd5c67"
+      ],
+      "substitutions": [
+        {
+          "id": "o_fb8ad1c184fe",
+          "senseId": "sometimes",
+          "word": "sometimes",
+          "filled": "sometimes speaking, these villages are neighbours, only two kilometres apart despite belonging to different countries.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Sometimes speaking is not the aspect-frame idiom and would make the non-speaking country/villages its subject.",
+          "isTarget": false
+        },
+        {
+          "id": "o_e49c5094d18a",
+          "senseId": "undoubtedly",
+          "word": "undoubtedly",
+          "filled": "undoubtedly speaking, these villages are neighbours, only two kilometres apart despite belonging to different countries.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Undoubtedly speaking is not an ordinary discourse-frame idiom; undoubtedly alone could modify a clause but the fixed word speaking remains.",
+          "isTarget": false
+        },
+        {
+          "id": "o_2c34cb7f6489",
+          "senseId": "never",
+          "word": "never",
+          "filled": "never speaking, these villages are neighbours, only two kilometres apart despite belonging to different countries.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Never speaking would make a dangling speech/activity clause, not the required aspect frame.",
+          "isTarget": false
+        },
+        {
+          "id": "o_ae91e8bd5c67",
+          "senseId": "geographically",
+          "word": "geographically",
+          "filled": "geographically speaking, these villages are neighbours, only two kilometres apart despite belonging to different countries.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Physical distance versus political borders supplies the geographical frame.",
+          "isTarget": true
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_8d21ad070b67",
+      "entryId": "geographically",
+      "entryHash": "33164149e7952cfdecbbc10066802291d6cd67accc9678ba921579f041d24e7a",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "2"
+      },
+      "context": 3,
+      "cloze": "____ speaking, Greenland is part of North America, although it is politically linked to Denmark.",
+      "translation": "从地理上说，格陵兰岛属于北美洲，尽管它在政治上与丹麦相联系。",
+      "expectedChoiceId": "o_7c6b5063b9b2",
+      "ordinaryChoiceIds": [
+        "o_7c6b5063b9b2"
+      ],
+      "substitutions": [
+        {
+          "id": "o_7c6b5063b9b2",
+          "senseId": "geographically",
+          "word": "geographically",
+          "filled": "geographically speaking, Greenland is part of North America, although it is politically linked to Denmark.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Continental position versus political association supplies the geographical frame.",
+          "isTarget": true
+        },
+        {
+          "id": "o_1e480c875758",
+          "senseId": "never",
+          "word": "never",
+          "filled": "never speaking, Greenland is part of North America, although it is politically linked to Denmark.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Never speaking would make a dangling speech/activity clause, not the required aspect frame.",
+          "isTarget": false
+        },
+        {
+          "id": "o_c6ba3e3b33db",
+          "senseId": "sometimes",
+          "word": "sometimes",
+          "filled": "sometimes speaking, Greenland is part of North America, although it is politically linked to Denmark.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Sometimes speaking is not the aspect-frame idiom and would make the non-speaking country/villages its subject.",
+          "isTarget": false
+        },
+        {
+          "id": "o_3445655d2301",
+          "senseId": "undoubtedly",
+          "word": "undoubtedly",
+          "filled": "undoubtedly speaking, Greenland is part of North America, although it is politically linked to Denmark.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Undoubtedly speaking is not an ordinary discourse-frame idiom; undoubtedly alone could modify a clause but the fixed word speaking remains.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_d85cf3ca5a1f",
+      "entryId": "despite",
+      "entryHash": "923a5952a5fd0125692501d78c5940759f8ddb25a9c6a27592e606ac0beb9149",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "3"
+      },
+      "context": 1,
+      "cloze": "She still finished the marathon ____ having broken her toe, although every step was painful.",
+      "translation": "尽管脚趾骨折，每走一步都很疼，她还是跑完了马拉松。",
+      "expectedChoiceId": "o_ab3bc879f140",
+      "ordinaryChoiceIds": [
+        "o_ab3bc879f140"
+      ],
+      "substitutions": [
+        {
+          "id": "o_ab3bc879f140",
+          "senseId": "despite",
+          "word": "despite",
+          "filled": "She still finished the marathon despite having broken her toe, although every step was painful.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Finishing despite an injury is the explicit concessive relation.",
+          "isTarget": true
+        },
+        {
+          "id": "o_fee0c230fd65",
+          "senseId": "during",
+          "word": "during",
+          "filled": "She still finished the marathon during having broken her toe, although every step was painful.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "During having broken her toe is not an ordinary temporal noun-phrase construction, and a completed injury is not an ongoing interval.",
+          "isTarget": false
+        },
+        {
+          "id": "o_315d1d702547",
+          "senseId": "amidst",
+          "word": "amidst",
+          "filled": "She still finished the marathon amidst having broken her toe, although every step was painful.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Amidst having broken her toe is not the ordinary setting/complement combination for this completed injury.",
+          "isTarget": false
+        },
+        {
+          "id": "o_3bd7c3db65bd",
+          "senseId": "under",
+          "word": "under",
+          "filled": "She still finished the marathon under having broken her toe, although every step was painful.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Under having broken her toe is not an idiomatic preposition/complement pairing.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_4be7bccdb87a",
+      "entryId": "despite",
+      "entryHash": "923a5952a5fd0125692501d78c5940759f8ddb25a9c6a27592e606ac0beb9149",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "3"
+      },
+      "context": 2,
+      "cloze": "He read the entire book ____ the fact that he was blind; raised dots guided him.",
+      "translation": "尽管双目失明，他还是靠触摸凸起的盲文圆点读完了整本书。",
+      "expectedChoiceId": "o_035289be074c",
+      "ordinaryChoiceIds": [
+        "o_035289be074c"
+      ],
+      "substitutions": [
+        {
+          "id": "o_eb6b86927cb4",
+          "senseId": "during",
+          "word": "during",
+          "filled": "He read the entire book during the fact that he was blind; raised dots guided him.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "During the fact that is not an English temporal construction.",
+          "isTarget": false
+        },
+        {
+          "id": "o_035289be074c",
+          "senseId": "despite",
+          "word": "despite",
+          "filled": "He read the entire book despite the fact that he was blind; raised dots guided him.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Raised dots explain how reading occurred despite blindness.",
+          "isTarget": true
+        },
+        {
+          "id": "o_98d7f8832e41",
+          "senseId": "under",
+          "word": "under",
+          "filled": "He read the entire book under the fact that he was blind; raised dots guided him.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Under the fact that is not an ordinary English construction.",
+          "isTarget": false
+        },
+        {
+          "id": "o_819cfa03ac55",
+          "senseId": "amidst",
+          "word": "amidst",
+          "filled": "He read the entire book amidst the fact that he was blind; raised dots guided him.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Amidst the fact that is not an ordinary surrounding-situation noun phrase.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_a907da5b684e",
+      "entryId": "despite",
+      "entryHash": "923a5952a5fd0125692501d78c5940759f8ddb25a9c6a27592e606ac0beb9149",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-final-reference-repair/0001/state.json",
+        "sha256": "930216056f0965c7ab20df26146d5d5dc1686b83b1be7161189e59dcf927af6b",
+        "recordId": "3"
+      },
+      "context": 3,
+      "cloze": "The indoor plant flourished ____ never receiving sunlight; a special lamp supplied all its light.",
+      "translation": "尽管从未照到阳光，这株室内植物仍长得很茂盛；它所需的光照全部来自一盏特制的灯。",
+      "expectedChoiceId": "o_4f645732b02e",
+      "ordinaryChoiceIds": [
+        "o_4f645732b02e"
+      ],
+      "substitutions": [
+        {
+          "id": "o_4f645732b02e",
+          "senseId": "despite",
+          "word": "despite",
+          "filled": "The indoor plant flourished despite never receiving sunlight; a special lamp supplied all its light.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "A special lamp explains flourishing despite the stated lack of sunlight.",
+          "isTarget": true
+        },
+        {
+          "id": "o_c7d9b21dd7dd",
+          "senseId": "during",
+          "word": "during",
+          "filled": "The indoor plant flourished during never receiving sunlight; a special lamp supplied all its light.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "During never receiving sunlight is not the ordinary interval construction after during.",
+          "isTarget": false
+        },
+        {
+          "id": "o_8cfc9a7b7031",
+          "senseId": "under",
+          "word": "under",
+          "filled": "The indoor plant flourished under never receiving sunlight; a special lamp supplied all its light.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Under never receiving sunlight is not an ordinary condition phrase as written.",
+          "isTarget": false
+        },
+        {
+          "id": "o_f26a069493bd",
+          "senseId": "amidst",
+          "word": "amidst",
+          "filled": "The indoor plant flourished amidst never receiving sunlight; a special lamp supplied all its light.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Amidst never receiving sunlight is not an ordinary surrounding-event formulation; a different nominal phrase would have to be supplied.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_324d6a680e2b",
+      "entryId": "stressful",
+      "entryHash": "ce2f1df4d2b6750041f24b7dd73c105bb85c99ca007ec5fcffd1da6040c2cd00",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-stressful-retry/0001/state.json",
+        "sha256": "fd77f1dac75b1c0e6a06145840871a01322a811307da64803788e0d675d9a544",
+        "recordId": "1"
+      },
+      "context": 1,
+      "cloze": "What made the interview ____ was its relentless pressure and constant threat of failure.",
+      "translation": "这场面试之所以令人紧张，是因为持续不断的压力和随时可能失败的威胁。",
+      "expectedChoiceId": "o_d792fdf9f05f",
+      "ordinaryChoiceIds": [
+        "o_38339a98f285",
+        "o_d792fdf9f05f"
+      ],
+      "substitutions": [
+        {
+          "id": "o_38339a98f285",
+          "senseId": "curious",
+          "word": "curious",
+          "filled": "What made the interview curious was its relentless pressure and constant threat of failure.",
+          "ordinaryNaturalReading": true,
+          "confidence": "disputed-medium",
+          "reason": "Curious also commonly means odd/strange. The explicitly threatening, unusually high-pressure interview permits an evaluative odd-interview reading; independent reviewers disagree on how ordinary it is.",
+          "isTarget": false
+        },
+        {
+          "id": "o_d792fdf9f05f",
+          "senseId": "stressful",
+          "word": "stressful",
+          "filled": "What made the interview stressful was its relentless pressure and constant threat of failure.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Relentless pressure and threat of failure directly make the interview stressful.",
+          "isTarget": true
+        },
+        {
+          "id": "o_8b2f16743a57",
+          "senseId": "remote",
+          "word": "remote",
+          "filled": "What made the interview remote was its relentless pressure and constant threat of failure.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Pressure does not state that the interview is distant or online.",
+          "isTarget": false
+        },
+        {
+          "id": "o_b3e0ee2a4bd5",
+          "senseId": "temporary",
+          "word": "temporary",
+          "filled": "What made the interview temporary was its relentless pressure and constant threat of failure.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Pressure and worry do not themselves specify a limited duration; an unstated contract/turnover story would be needed.",
+          "isTarget": false
+        }
+      ],
+      "decision": "actionable-potential-multiple-answer",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_912e9e570fc9",
+      "entryId": "stressful",
+      "entryHash": "ce2f1df4d2b6750041f24b7dd73c105bb85c99ca007ec5fcffd1da6040c2cd00",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-stressful-retry/0001/state.json",
+        "sha256": "fd77f1dac75b1c0e6a06145840871a01322a811307da64803788e0d675d9a544",
+        "recordId": "1"
+      },
+      "context": 2,
+      "cloze": "The commute is ____ because constant near misses demand vigilance and leave no chance to relax.",
+      "translation": "这段通勤路程令人紧张，因为接连险些发生的事故让人必须保持警惕，丝毫不能放松。",
+      "expectedChoiceId": "o_fda1cacb5b92",
+      "ordinaryChoiceIds": [
+        "o_fda1cacb5b92"
+      ],
+      "substitutions": [
+        {
+          "id": "o_7370e6a6d1eb",
+          "senseId": "curious",
+          "word": "curious",
+          "filled": "The commute is curious because constant near misses demand vigilance and leave no chance to relax.",
+          "ordinaryNaturalReading": false,
+          "confidence": "medium",
+          "reason": "Curious commute is less natural here: vigilance and inability to relax explain stress, without independently describing an odd feature. Treating it as odd would add an evaluation beyond the given causal description.",
+          "isTarget": false
+        },
+        {
+          "id": "o_668dbc95ff6d",
+          "senseId": "temporary",
+          "word": "temporary",
+          "filled": "The commute is temporary because constant near misses demand vigilance and leave no chance to relax.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Pressure and worry do not themselves specify a limited duration; an unstated contract/turnover story would be needed.",
+          "isTarget": false
+        },
+        {
+          "id": "o_e3b122d593c6",
+          "senseId": "remote",
+          "word": "remote",
+          "filled": "The commute is remote because constant near misses demand vigilance and leave no chance to relax.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Near misses and vigilance do not explain physical distance or online work.",
+          "isTarget": false
+        },
+        {
+          "id": "o_fda1cacb5b92",
+          "senseId": "stressful",
+          "word": "stressful",
+          "filled": "The commute is stressful because constant near misses demand vigilance and leave no chance to relax.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Repeated near misses require vigilance and prevent relaxation.",
+          "isTarget": true
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_772294b5c3b1",
+      "entryId": "stressful",
+      "entryHash": "ce2f1df4d2b6750041f24b7dd73c105bb85c99ca007ec5fcffd1da6040c2cd00",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-stressful-retry/0001/state.json",
+        "sha256": "fd77f1dac75b1c0e6a06145840871a01322a811307da64803788e0d675d9a544",
+        "recordId": "1"
+      },
+      "context": 3,
+      "cloze": "Deadlines make this job ____ by creating intense pressure and keeping workers constantly worried.",
+      "translation": "截止期限带来巨大压力，让员工一直忧心忡忡，使这份工作令人紧张。",
+      "expectedChoiceId": "o_18fbed6e4886",
+      "ordinaryChoiceIds": [
+        "o_18fbed6e4886"
+      ],
+      "substitutions": [
+        {
+          "id": "o_8793f6e92003",
+          "senseId": "curious",
+          "word": "curious",
+          "filled": "Deadlines make this job curious by creating intense pressure and keeping workers constantly worried.",
+          "ordinaryNaturalReading": false,
+          "confidence": "medium",
+          "reason": "Creating pressure/worry is an ordinary deadline effect, not a stated oddity in the job; curious is strained in this causal construction.",
+          "isTarget": false
+        },
+        {
+          "id": "o_2f5bdbc389a5",
+          "senseId": "temporary",
+          "word": "temporary",
+          "filled": "Deadlines make this job temporary by creating intense pressure and keeping workers constantly worried.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Pressure and worry do not themselves specify a limited duration; an unstated contract/turnover story would be needed.",
+          "isTarget": false
+        },
+        {
+          "id": "o_2778d0779039",
+          "senseId": "remote",
+          "word": "remote",
+          "filled": "Deadlines make this job remote by creating intense pressure and keeping workers constantly worried.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Deadlines creating worry do not make a job remote.",
+          "isTarget": false
+        },
+        {
+          "id": "o_18fbed6e4886",
+          "senseId": "stressful",
+          "word": "stressful",
+          "filled": "Deadlines make this job stressful by creating intense pressure and keeping workers constantly worried.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "Intense pressure and constant worry directly make the job stressful.",
+          "isTarget": true
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_24a6103cb466",
+      "entryId": "fixture",
+      "entryHash": "15f3eaa3f84ed82cf0e5ce7ee6cb75ae78d402382ba9d237d71e3cc3875099c0",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-fixture-retry/0001/state.json",
+        "sha256": "b3f03f862c8fe6de68dec08f74cb1555e92a051245f5743809b17163107d8999",
+        "recordId": "1"
+      },
+      "context": 1,
+      "cloze": "The electrician replaced the light ____, unscrewing its mounting plate and disconnecting its permanent wiring.",
+      "translation": "电工拧下灯具的安装板并断开其固定接线，更换了这个灯具。",
+      "expectedChoiceId": "o_11cefcfb7abf",
+      "ordinaryChoiceIds": [
+        "o_11cefcfb7abf"
+      ],
+      "substitutions": [
+        {
+          "id": "o_97a40d1cb0e1",
+          "senseId": "sample",
+          "word": "sample",
+          "filled": "The electrician replaced the light sample, unscrewing its mounting plate and disconnecting its permanent wiring.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "A light sample normally concerns light/material rather than a wired fitting; a device-sample class would need to be supplied.",
+          "isTarget": false
+        },
+        {
+          "id": "o_ad38c5248566",
+          "senseId": "payment",
+          "word": "payment",
+          "filled": "The electrician replaced the light payment, unscrewing its mounting plate and disconnecting its permanent wiring.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "An amount or act of paying cannot have the described physical installation.",
+          "isTarget": false
+        },
+        {
+          "id": "o_91f70c0131d7",
+          "senseId": "campus",
+          "word": "campus",
+          "filled": "The electrician replaced the light campus, unscrewing its mounting plate and disconnecting its permanent wiring.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "A campus is a place/site, not a small wired or plumbed component inside a wall.",
+          "isTarget": false
+        },
+        {
+          "id": "o_11cefcfb7abf",
+          "senseId": "fixture",
+          "word": "fixture",
+          "filled": "The electrician replaced the light fixture, unscrewing its mounting plate and disconnecting its permanent wiring.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "A permanently wired light fitting has the stated mounting plate.",
+          "isTarget": true
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_f019bf0651fe",
+      "entryId": "fixture",
+      "entryHash": "15f3eaa3f84ed82cf0e5ce7ee6cb75ae78d402382ba9d237d71e3cc3875099c0",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-fixture-retry/0001/state.json",
+        "sha256": "b3f03f862c8fe6de68dec08f74cb1555e92a051245f5743809b17163107d8999",
+        "recordId": "1"
+      },
+      "context": 2,
+      "cloze": "The bathroom ____ is bolted to the wall and connected directly to the building's water pipes.",
+      "translation": "这件浴室固定装置用螺栓固定在墙上，并直接连接到楼内的水管。",
+      "expectedChoiceId": "o_f6907f3cd726",
+      "ordinaryChoiceIds": [
+        "o_f6907f3cd726"
+      ],
+      "substitutions": [
+        {
+          "id": "o_f6907f3cd726",
+          "senseId": "fixture",
+          "word": "fixture",
+          "filled": "The bathroom fixture is bolted to the wall and connected directly to the building's water pipes.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "A wall-fixed plumbing fitting has the stated bolts and water connection.",
+          "isTarget": true
+        },
+        {
+          "id": "o_3d59441ae95c",
+          "senseId": "sample",
+          "word": "sample",
+          "filled": "The bathroom sample is bolted to the wall and connected directly to the building's water pipes.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "A bathroom sample would need an unstated category such as a sample plumbing unit/display; it is not an independent ordinary item name here.",
+          "isTarget": false
+        },
+        {
+          "id": "o_9fff478f4d3b",
+          "senseId": "campus",
+          "word": "campus",
+          "filled": "The bathroom campus is bolted to the wall and connected directly to the building's water pipes.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "A campus is a place/site, not a small wired or plumbed component inside a wall.",
+          "isTarget": false
+        },
+        {
+          "id": "o_2384dbd0e4ef",
+          "senseId": "payment",
+          "word": "payment",
+          "filled": "The bathroom payment is bolted to the wall and connected directly to the building's water pipes.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "An amount or act of paying cannot have the described physical installation.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    },
+    {
+      "id": "r_dbf633f591d7",
+      "entryId": "fixture",
+      "entryHash": "15f3eaa3f84ed82cf0e5ce7ee6cb75ae78d402382ba9d237d71e3cc3875099c0",
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-extra-fixture-retry/0001/state.json",
+        "sha256": "b3f03f862c8fe6de68dec08f74cb1555e92a051245f5743809b17163107d8999",
+        "recordId": "1"
+      },
+      "context": 3,
+      "cloze": "This electrical ____ is recessed into the wall and supplies power through two sockets.",
+      "translation": "这个电气固定装置嵌在墙内，通过两个插座供电。",
+      "expectedChoiceId": "o_5e5650143468",
+      "ordinaryChoiceIds": [
+        "o_5e5650143468"
+      ],
+      "substitutions": [
+        {
+          "id": "o_5e5650143468",
+          "senseId": "fixture",
+          "word": "fixture",
+          "filled": "This electrical fixture is recessed into the wall and supplies power through two sockets.",
+          "ordinaryNaturalReading": true,
+          "confidence": "high",
+          "reason": "A recessed socket fitting supplies electrical power as described.",
+          "isTarget": true
+        },
+        {
+          "id": "o_2261604c25bc",
+          "senseId": "payment",
+          "word": "payment",
+          "filled": "This electrical payment is recessed into the wall and supplies power through two sockets.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "An amount or act of paying cannot have the described physical installation.",
+          "isTarget": false
+        },
+        {
+          "id": "o_22782b60e028",
+          "senseId": "sample",
+          "word": "sample",
+          "filled": "This electrical sample is recessed into the wall and supplies power through two sockets.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "Electrical sample is not the ordinary name for this installed component. A sample of a specified socket/device in a display or test needs unstated sample-category/background information.",
+          "isTarget": false
+        },
+        {
+          "id": "o_c863e094c429",
+          "senseId": "campus",
+          "word": "campus",
+          "filled": "This electrical campus is recessed into the wall and supplies power through two sockets.",
+          "ordinaryNaturalReading": false,
+          "confidence": "high",
+          "reason": "A campus is a place/site, not a small wired or plumbed component inside a wall.",
+          "isTarget": false
+        }
+      ],
+      "decision": "target-only-ordinary-reading",
+      "highConfidenceUncontestedFailure": false,
+      "translationAssessment": "Accurate for the intended common-sense target reading; Chinese was not used to reject an English alternative."
+    }
+  ],
+  "actionableFindings": [
+    {
+      "entryId": "stressful",
+      "entryHash": "ce2f1df4d2b6750041f24b7dd73c105bb85c99ca007ec5fcffd1da6040c2cd00",
+      "context": 1,
+      "rowId": "r_324d6a680e2b",
+      "cloze": "What made the interview ____ was its relentless pressure and constant threat of failure.",
+      "alternate": {
+        "id": "o_38339a98f285",
+        "senseId": "curious",
+        "word": "curious",
+        "filled": "What made the interview curious was its relentless pressure and constant threat of failure.",
+        "ordinaryNaturalReading": true,
+        "confidence": "disputed-medium",
+        "reason": "Curious also commonly means odd/strange. The explicitly threatening, unusually high-pressure interview permits an evaluative odd-interview reading; independent reviewers disagree on how ordinary it is.",
+        "isTarget": false
+      },
+      "classification": "actionable-edge-case-potential-multiple-answer",
+      "strictConfidence": "Disputed ordinary-reading boundary; do not label unanimous high-confidence failure or unanimous pass.",
+      "independentOpinions": [
+        {
+          "reviewer": "parent independent agent review",
+          "judgement": "Curious=odd is an ordinary possible reading of the unusually pressured interview; no sentence fact excludes it.",
+          "humanReviewed": false
+        },
+        {
+          "reviewer": "second independent agent review",
+          "judgement": "Grammatical/understandable but pressure alone does not make odd the ordinary independent reading; pragmatic boundary, not a high-confidence alternate.",
+          "humanReviewed": false
+        }
+      ],
+      "decision": "A targeted replacement was explicitly requested. Preserve this old sample/hash evidence; any new accepted replacement requires a separate hash-bound language check."
+    }
+  ],
+  "boundaryChecks": [
+    {
+      "entryId": "fixture",
+      "entryHash": "15f3eaa3f84ed82cf0e5ce7ee6cb75ae78d402382ba9d237d71e3cc3875099c0",
+      "context": 3,
+      "alternate": "sample",
+      "decision": "Not a confirmed ordinary second answer. Independent second reading agreed that a device-sample category/display/test background would have to be added.",
+      "humanReviewed": false
+    },
+    {
+      "entryId": "stressful",
+      "contexts": [
+        2,
+        3
+      ],
+      "alternate": "curious",
+      "decision": "Considered but not counted as a confirmed additional defect; the odd-reading causal relation is more strained than C1."
+    }
+  ],
+  "metadataSourceReviews": [
+    {
+      "file": "content/quality/common-extra-six-source-review-20261203.json",
+      "sha256": "64202ae2edb7e65b0507a64fefe995ec12a3b010ebf040d3edfd9994dc18069a"
+    },
+    {
+      "file": "content/quality/common-extra-five-source-review-20261203.json",
+      "sha256": "2a50f52d8d30faf17a89fda7acac4b9b67cf66dcd7d21c754edad4c29cc76680"
+    },
+    {
+      "file": "content/quality/common-extra-nine-source-review-20261203.json",
+      "sha256": "15f6b6e52cee53e3d93db9234b150738b9a70a16f5b5ab2e3c267532af3573b8"
+    },
+    {
+      "file": "content/quality/common-extra-twelve-source-review-20261203.json",
+      "sha256": "632384b498e7463377aa2d220ca2e6f9ae9821a57cc96fc76f6bfdcad1f4d0e0"
+    }
+  ],
+  "limits": [
+    "This deterministic, stratified small sample is not random population estimation, an overall error rate, a whole-corpus quality guarantee or publication approval.",
+    "Every matrix entry uses literal target/distractor substitution. Less preferred ordinary readings were considered; Chinese labels, translations and target hints were not exclusion evidence.",
+    "No omitted head noun, invented background story, rare sense or target-driven paraphrase was supplied to rescue a distractor.",
+    "Historical machine acceptance is a source-state fact, not language approval. The actionable stressful edge case remains visible despite prior paid QA.",
+    "The sample remains bound to the original 10 accepted hashes even if a later stressful replacement is accepted. No review is transferred to a new hash automatically."
+  ]
+}

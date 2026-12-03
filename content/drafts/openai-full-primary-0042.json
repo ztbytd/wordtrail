@@ -290,8 +290,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈloʊɡoʊ/",
-      "uk": "/ˈləʊɡəʊ/"
+      "uk": "/ˈləʊ.ɡəʊ/",
+      "us": "/ˈloʊ.ɡoʊ/"
     },
     "forms": [
       "logos"
@@ -301,33 +301,33 @@
       {
         "id": "logo",
         "pos": "n.",
-        "meaning": "连合活字",
+        "meaning": "标志（代表公司或组织的图形或符号）",
         "contexts": [
           {
-            "cloze": "A ____ is a single piece of printing type bearing several letters, not just one.",
-            "translation": "连合活字是一块带有多个字母而非单个字母的印刷活字。",
+            "cloze": "The company's ____ is a red bird printed beside its name on every package.",
+            "translation": "这家公司的标志是一只红鸟，印在每个包装上的公司名称旁边。",
             "level": 1
           },
           {
-            "cloze": "Unlike separate letter types, a ____ combines several letters on one cast metal block.",
-            "translation": "与单独的字母活字不同，连合活字把多个字母合铸在一块金属上。",
+            "cloze": "Our club's ____ combines its initials with a shield to identify the organization.",
+            "translation": "我们俱乐部的标志将名称首字母与盾牌图案结合起来，用于识别该组织。",
             "level": 2
           },
           {
-            "cloze": "The compositor selected a ____: several letters cast as one piece of printing type.",
-            "translation": "排字工选取了一块连合活字，即将多个字母铸成一体的印刷活字。",
+            "cloze": "Customers recognize the brand by its ____, a blue circle containing a white star.",
+            "translation": "顾客通过这个品牌的标志来识别它，那是一个内有白色星星的蓝色圆圈。",
             "level": 3
           }
         ],
         "distractors": [
-          "stock",
-          "base",
-          "connection"
+          "reputation",
+          "membership",
+          "option"
         ],
         "collocations": [
-          "cast a logo",
-          "set a logo",
-          "a metal logo"
+          "company logo",
+          "brand logo",
+          "design a logo"
         ]
       }
     ]
@@ -1142,8 +1142,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/meɪd/",
-      "uk": "/meɪd/"
+      "uk": "/meɪd/",
+      "us": "/meɪd/"
     },
     "forms": [
       "maids"
@@ -1156,13 +1156,13 @@
         "meaning": "少女",
         "contexts": [
           {
-            "cloze": "In the old ballad, the ____ is an unmarried girl, not a household servant.",
-            "translation": "在这首古老的民谣中，少女指的是未婚女孩，而不是家中的女仆。",
+            "cloze": "The ballad uses ____ to mean a young unmarried girl, rather than a servant.",
+            "translation": "这首民谣用少女一词指年轻未婚的女孩，而非仆人。",
             "level": 1
           },
           {
-            "cloze": "The fairy tale calls its young unmarried heroine a ____, meaning girl rather than servant.",
-            "translation": "这个童话称年轻未婚的女主人公为少女，指的是女孩而不是女仆。",
+            "cloze": "The fairy tale uses ____ as an archaic synonym for girl, not for servant.",
+            "translation": "这个童话使用少女一词作为女孩的旧式同义词，而非仆人的同义词。",
             "level": 2
           },
           {
@@ -1172,9 +1172,9 @@
           }
         ],
         "distractors": [
-          "merchant",
-          "poetry",
-          "philosophy"
+          "lawyer",
+          "option",
+          "element"
         ],
         "collocations": [
           "a fair maid",

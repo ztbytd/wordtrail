@@ -149,8 +149,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmaɪndset/",
-      "uk": "/ˈmaɪndset/"
+      "uk": "/ˈmaɪndset/",
+      "us": "/ˈmaɪndset/"
     },
     "forms": [
       "mindsets"
@@ -160,28 +160,28 @@
       {
         "id": "mindset",
         "pos": "n.",
-        "meaning": "心态；习惯性的思考方式",
+        "meaning": "心态",
         "contexts": [
           {
-            "cloze": "A growth ____ treats ability as changeable through practice, rather than permanently fixed at birth.",
-            "translation": "成长型心态认为能力可以通过练习改变，而不是出生时就永久固定的。",
+            "cloze": "A ____ is a habitual way of thinking, not a study, uprising, or warning signal.",
+            "translation": "心态是一种习惯性的思考方式，不是研究、起义或警报。",
             "level": 1
           },
           {
-            "cloze": "Her competitive ____ shaped how she thought: every conversation became a contest to win.",
-            "translation": "她争强好胜的心态影响了她的思考方式：每次谈话都成了必须获胜的比赛。",
+            "cloze": "A growth ____ means habitually viewing abilities as developable, not conducting research or overthrowing governments.",
+            "translation": "成长型心态意味着习惯性地认为能力可以培养，而不是开展研究或推翻政府。",
             "level": 2
           },
           {
-            "cloze": "Changing your ____ means changing habitual thought patterns, not simply experiencing a different mood.",
-            "translation": "改变心态意味着改变习惯性的思维模式，而不只是体验一种不同的情绪。",
+            "cloze": "Your ____ is your habitual way of thinking, not the conclusions of a particular study.",
+            "translation": "你的心态是你习惯性的思考方式，而不是某项研究的结论。",
             "level": 3
           }
         ],
         "distractors": [
-          "happiness",
-          "approval",
-          "poetry"
+          "analysis",
+          "revolution",
+          "alarm"
         ],
         "collocations": [
           "a growth mindset",
@@ -389,41 +389,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/mɑːk/",
-      "uk": "/mɒk/"
+      "uk": "/mɒk/",
+      "us": "/mɑːk/"
     },
+    "forms": [
+      "mocks",
+      "mocked",
+      "mocking"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "mock",
-        "pos": "n.",
+        "pos": "v.",
         "meaning": "嘲笑",
         "contexts": [
           {
-            "cloze": "His supposed compliment was a cruel ____, meant to ridicule her accent.",
-            "translation": "他那句所谓的赞美其实是恶意的嘲笑，意在讥讽她的口音。",
+            "cloze": "They ____ him by copying his stutter with sneers, turning his speech difficulty into a joke.",
+            "translation": "他们满脸讥笑地模仿他的口吃来嘲笑他，把他的言语障碍当作笑话。",
             "level": 1
           },
           {
-            "cloze": "Their praise was only a ____, delivered with sneers instead of genuine admiration.",
-            "translation": "他们的赞扬不过是嘲笑，伴随的是冷笑，而不是真心的赞赏。",
+            "cloze": "Don't ____ her for mispronouncing words; cruel laughter at her mistakes only humiliates her.",
+            "translation": "不要因为她读错词而嘲笑她；恶意取笑她的错误只会让她蒙羞。",
             "level": 2
           },
           {
-            "cloze": "His laughter expressed nothing but ____, ridiculing the frightened child instead of offering comfort.",
-            "translation": "他的笑声只流露出嘲笑，讥讽那个受惊的孩子，而没有给予安慰。",
+            "cloze": "Some classmates ____ him with insulting nicknames about his appearance, making him the butt of their jokes.",
+            "translation": "一些同学用针对他外貌的侮辱性绰号嘲笑他，让他成为他们取笑的对象。",
             "level": 3
           }
         ],
         "distractors": [
-          "title",
-          "tax",
-          "management"
+          "assist",
+          "hire",
+          "suspect"
         ],
         "collocations": [
-          "a cruel mock",
-          "in mock",
-          "a bitter mock"
+          "mock someone's accent",
+          "mock someone for a mistake",
+          "cruelly mock someone"
         ]
       }
     ]
@@ -718,8 +723,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmɔːrtəl/",
-      "uk": "/ˈmɔːtəl/"
+      "uk": "/ˈmɔːtəl/",
+      "us": "/ˈmɔːrtəl/"
     },
     "forms": [
       "mortals"
@@ -729,33 +734,33 @@
       {
         "id": "mortal",
         "pos": "n.",
-        "meaning": "生物",
+        "meaning": "生物（此处限指终将死亡的人，即凡人）",
         "contexts": [
           {
-            "cloze": "Unlike an immortal god, a ____ is a living being destined to die.",
-            "translation": "与永生的神不同，生物是终将死亡的生命。",
+            "cloze": "A ____ is any human destined to die, regardless of occupation or achievements.",
+            "translation": "生物在这里指任何终将死亡的人，无论其职业或成就如何。",
             "level": 1
           },
           {
-            "cloze": "Every ____ needs nourishment to stay alive and must eventually face death.",
-            "translation": "每个生物都需要养分来维持生命，而且终究必须面对死亡。",
+            "cloze": "A ____ need not investigate crimes or teach; being human and subject to death is enough.",
+            "translation": "生物在这里不必调查犯罪或教书；只要是终将死亡的人就够了。",
             "level": 2
           },
           {
-            "cloze": "Even the strongest ____ has a limited lifespan, unlike the deathless gods.",
-            "translation": "即使最强壮的生物也有有限的寿命，不像那些不死的神。",
+            "cloze": "The noun ____ identifies a human as subject to death, not as holding a particular job.",
+            "translation": "生物这个名词在这里表明一个人终将死亡，而不是表明其从事某种特定工作。",
             "level": 3
           }
         ],
         "distractors": [
-          "tank",
-          "castle",
-          "universe"
+          "detective",
+          "professor",
+          "device"
         ],
         "collocations": [
           "a mere mortal",
           "an ordinary mortal",
-          "every mortal"
+          "a fellow mortal"
         ]
       }
     ]
@@ -815,44 +820,47 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/maʊ/",
-      "uk": "/maʊ/"
+      "uk": "/məʊ/",
+      "us": "/moʊ/"
     },
     "forms": [
-      "mows"
+      "mows",
+      "mowed",
+      "mown",
+      "mowing"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "mow",
-        "pos": "n.",
-        "meaning": "草堆",
+        "pos": "v.",
+        "meaning": "割草",
         "contexts": [
           {
-            "cloze": "The ____ was a tall stack of dried grass, ready for winter feeding.",
-            "translation": "那是一座高高的干草堆，备着在冬天喂牲畜。",
+            "cloze": "Use the mower to ____ the lawn, leaving the grass three centimeters tall.",
+            "translation": "用割草机修剪草坪，把草留到三厘米高。",
             "level": 1
           },
           {
-            "cloze": "We dismantled the ____ forkful by forkful, carrying its hay to the hungry cattle.",
-            "translation": "我们一叉一叉地拆开草堆，把其中的干草送去喂饥饿的牛。",
+            "cloze": "We need to ____ the overgrown grass with rotating blades, not pull out its roots.",
+            "translation": "我们需要用旋转的刀片割掉长得过高的草，而不是把草连根拔起。",
             "level": 2
           },
           {
-            "cloze": "The farmer piled dried hay into a ____, forming one compact stack for storage.",
-            "translation": "农民把干草垒成草堆，堆得紧实，便于储存。",
+            "cloze": "Please ____ the lawn in straight rows, cutting every blade of grass to equal height.",
+            "translation": "请沿着笔直的行列修剪草坪，把每片草叶都剪到相同的高度。",
             "level": 3
           }
         ],
         "distractors": [
-          "tank",
-          "castle",
-          "software"
+          "crack",
+          "apply",
+          "charge"
         ],
         "collocations": [
-          "a mow of hay",
-          "a hay mow",
-          "a large mow"
+          "mow the lawn",
+          "mow the grass",
+          "mow a field"
         ]
       }
     ]
@@ -863,8 +871,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmʌltətuːd/",
-      "uk": "/ˈmʌltɪtjuːd/"
+      "uk": "/ˈmʌltɪtjuːd/",
+      "us": "/ˈmʌltətuːd/"
     },
     "forms": [
       "multitudes"
@@ -882,8 +890,8 @@
             "level": 1
           },
           {
-            "cloze": "The ____ outside numbered thousands, packed shoulder to shoulder along the street.",
-            "translation": "外面的人群有数千人，沿街肩并肩地挤在一起。",
+            "cloze": "The survey recorded a ____ of distinct complaints, over six hundred rather than just a few.",
+            "translation": "这项调查记录了大量不同的投诉，超过六百条，而非仅仅几条。",
             "level": 2
           },
           {
@@ -893,14 +901,14 @@
           }
         ],
         "distractors": [
-          "tradition",
-          "session",
-          "priority"
+          "version",
+          "connection",
+          "desire"
         ],
         "collocations": [
           "a multitude of people",
           "a multitude of questions",
-          "a vast multitude"
+          "a multitude of reasons"
         ]
       }
     ]
@@ -1054,8 +1062,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈnɪkneɪm/",
-      "uk": "/ˈnɪkneɪm/"
+      "uk": "/ˈnɪkneɪm/",
+      "us": "/ˈnɪkneɪm/"
     },
     "forms": [
       "nicknames"
@@ -1084,9 +1092,9 @@
           }
         ],
         "distractors": [
-          "guide",
-          "edition",
-          "section"
+          "mode",
+          "version",
+          "connection"
         ],
         "collocations": [
           "give someone a nickname",

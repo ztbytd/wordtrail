@@ -143,8 +143,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/ɪˌlekˈtrɪʃən/",
-      "us": "/ɪˌlekˈtrɪʃən/"
+      "uk": "/ˌel.ɪkˈtrɪʃ.ən/",
+      "us": "/ɪˌlekˈtrɪʃ.ən/"
     },
     "forms": [
       "electricians"
@@ -154,33 +154,33 @@
       {
         "id": "electrician",
         "pos": "n.",
-        "meaning": "电学家（旧义，指研究电学的专家）",
+        "meaning": "电工",
         "contexts": [
           {
-            "cloze": "The historical term ____ denotes a researcher of electricity, not today's wiring technician.",
-            "translation": "历史用语电学家指研究电学的人，而非如今安装电线的技师。",
+            "cloze": "The ____ traced the faulty wiring and replaced the damaged socket.",
+            "translation": "电工查出了有故障的线路，并更换了损坏的插座。",
             "level": 1
           },
           {
-            "cloze": "An old biography uses ____ for an investigator of electrical phenomena, not a modern wiring installer.",
-            "translation": "一本旧传记用电学家称呼研究电现象的人，而非现代的电线安装工。",
+            "cloze": "We hired an ____ to install wiring and connect our new oven.",
+            "translation": "我们雇了一名电工来安装电线，并给我们的新烤箱接电。",
             "level": 2
           },
           {
-            "cloze": "In historical writing, ____ can mean a scientist studying electricity rather than someone fitting electrical wiring.",
-            "translation": "在历史文献中，电学家可以指研究电学的科学家，而非安装电线的人。",
+            "cloze": "The ____ tested each circuit with a meter before declaring the wiring safe.",
+            "translation": "电工用仪表测试了每条电路，然后才宣布线路安全。",
             "level": 3
           }
         ],
         "distractors": [
-          "citizen",
-          "network",
-          "performance"
+          "maintenance",
+          "property",
+          "satellite"
         ],
         "collocations": [
-          "an early electrician",
-          "an eighteenth-century electrician",
-          "a learned electrician"
+          "a qualified electrician",
+          "hire an electrician",
+          "an apprentice electrician"
         ]
       }
     ]
@@ -436,8 +436,8 @@
         "meaning": "困难",
         "contexts": [
           {
-            "cloze": "The merchant's financial ____ left debts unpaid; the problem was insolvency, not personal shame.",
-            "translation": "这位商人的经济困难使债务未能偿还；问题在于无力偿债，而非个人羞耻。",
+            "cloze": "Financial ____ left the merchant unable to pay debts, without causing any personal shame.",
+            "translation": "经济困难使这位商人无力偿债，但并未引起任何个人羞耻感。",
             "level": 1
           },
           {
@@ -452,9 +452,9 @@
           }
         ],
         "distractors": [
-          "administration",
-          "justice",
-          "guarantee"
+          "issue",
+          "mode",
+          "signal"
         ],
         "collocations": [
           "financial embarrassment",
@@ -946,8 +946,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/ˈend.ləs/",
-      "us": "/ˈend.ləs/"
+      "uk": "/ˈendləs/",
+      "us": "/ˈendləs/"
     },
     "kind": "word",
     "senses": [
@@ -957,30 +957,30 @@
         "meaning": "不停的",
         "contexts": [
           {
-            "cloze": "Far from occasional, the noise seems ____, continuing all day without a single pause.",
-            "translation": "那噪声并非偶尔出现，而是似乎不停地持续着，整天没有片刻停歇。",
+            "cloze": "Here ____ means continuing without a pause, not simply happening many times.",
+            "translation": "这里，不停的指持续而没有停顿，并非仅仅发生多次。",
             "level": 1
           },
           {
-            "cloze": "The ____ ringing never stops, leaving no interval of silence between one sound and the next.",
-            "translation": "那不停的铃声从未停止，前后声响之间没有一刻安静。",
+            "cloze": "Use ____ to describe uninterrupted knocking, not several separate knocks with silence between them.",
+            "translation": "用不停的来描述持续不断的敲击声，而不是中间有安静间隔的几次独立敲击。",
             "level": 2
           },
           {
-            "cloze": "We call the knocking ____ because it continues without stopping, not even for a moment.",
-            "translation": "我们说那敲击声不停，是因为它持续不断，甚至一刻也不停止。",
+            "cloze": "By ____ noise, we mean noise that never stops, rather than noise with occasional pauses.",
+            "translation": "我们所说的不停的噪声，是指从不停止的噪声，而不是偶尔有停顿的噪声。",
             "level": 3
           }
         ],
         "distractors": [
-          "minimum",
-          "historical",
-          "overall"
+          "multiple",
+          "unknown",
+          "decent"
         ],
         "collocations": [
           "endless noise",
-          "endless interruption",
-          "an endless wait"
+          "endless ringing",
+          "endless knocking"
         ]
       }
     ]

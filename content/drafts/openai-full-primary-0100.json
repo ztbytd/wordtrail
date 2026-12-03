@@ -293,8 +293,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/luːˈtenənt/",
-      "uk": "/lefˈtenənt/"
+      "uk": "/lefˈtenənt/",
+      "us": "/luːˈtenənt/"
     },
     "forms": [
       "lieutenants"
@@ -307,8 +307,8 @@
         "meaning": "中尉",
         "contexts": [
           {
-            "cloze": "In the army, a ____ holds the rank between second lieutenant and captain.",
-            "translation": "在陆军中，中尉的军衔介于少尉和上尉之间。",
+            "cloze": "In the army, a ____ ranks immediately below captain and above the lowest commissioned officer.",
+            "translation": "在陆军中，中尉的军衔紧低于上尉，高于最低级别的委任军官。",
             "level": 1
           },
           {
@@ -323,9 +323,9 @@
           }
         ],
         "distractors": [
-          "agency",
-          "merchant",
-          "candidate"
+          "expert",
+          "edition",
+          "concept"
         ],
         "collocations": [
           "an army lieutenant",
@@ -1088,8 +1088,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/laʊndʒ/",
-      "uk": "/laʊndʒ/"
+      "uk": "/laʊndʒ/",
+      "us": "/laʊndʒ/"
     },
     "forms": [
       "lounges"
@@ -1099,33 +1099,33 @@
       {
         "id": "lounge",
         "pos": "n.",
-        "meaning": "闲逛",
+        "meaning": "休息室",
         "contexts": [
           {
-            "cloze": "Our evening ____ was an aimless stroll along the beach, with no destination.",
-            "translation": "我们傍晚的闲逛就是沿着海滩漫无目的地散步，没有目的地。",
+            "cloze": "The airport ____ is a quiet waiting room with sofas for passengers.",
+            "translation": "机场休息室是一间安静的候机房间，里面有供旅客使用的沙发。",
             "level": 1
           },
           {
-            "cloze": "He took a slow ____ through town, walking idly rather than running errands.",
-            "translation": "他在镇上慢悠悠地闲逛，随意走走，而不是奔忙办事。",
+            "cloze": "The hotel ____ is a shared sitting room, not a bedroom for overnight guests.",
+            "translation": "酒店休息室是供人共用的起居空间，不是供住客过夜的卧室。",
             "level": 2
           },
           {
-            "cloze": "Their riverside ____ meant strolling for pleasure, not hurrying toward any particular destination.",
-            "translation": "他们在河边闲逛是为了享受散步的乐趣，而不是匆忙赶往某个特定地点。",
+            "cloze": "Please wait in the departure ____, the airport room with armchairs beside the boarding gates.",
+            "translation": "请在候机休息室等候，就是登机口旁那间配有扶手椅的机场房间。",
             "level": 3
           }
         ],
         "distractors": [
-          "access",
-          "scale",
-          "argument"
+          "base",
+          "audience",
+          "atmosphere"
         ],
         "collocations": [
-          "a leisurely lounge",
-          "an afternoon lounge",
-          "a lounge along the beach"
+          "airport lounge",
+          "departure lounge",
+          "hotel lounge"
         ]
       }
     ]

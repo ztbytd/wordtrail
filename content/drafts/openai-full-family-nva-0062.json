@@ -154,8 +154,8 @@
         "meaning": "统计的",
         "contexts": [
           {
-            "cloze": "The term '____ analysis' means examining numerical data using methods such as probability calculations.",
-            "translation": "统计分析这一术语指运用概率计算等方法研究数值数据。",
+            "cloze": "By definition, ____ inference uses sample data to estimate population parameters.",
+            "translation": "根据定义，统计推断利用样本数据来估计总体参数。",
             "level": 1
           },
           {
@@ -170,13 +170,13 @@
           }
         ],
         "distractors": [
-          "official",
-          "overall",
-          "minor"
+          "equal",
+          "familiar",
+          "individual"
         ],
         "collocations": [
           "statistical analysis",
-          "statistical data",
+          "statistical inference",
           "statistical significance"
         ]
       }
@@ -267,9 +267,9 @@
           }
         ],
         "distractors": [
-          "draft",
-          "archive",
-          "item"
+          "crew",
+          "frame",
+          "division"
         ],
         "collocations": [
           "a paddle steamer",
@@ -360,15 +360,15 @@
             "level": 2
           },
           {
-            "cloze": "Freezing can ____ rubber, making a flexible seal hard and difficult to bend.",
-            "translation": "冷冻会使橡胶变硬，让原本柔韧的密封圈变得坚硬而难以弯曲。",
+            "cloze": "Freezing can ____ rubber, increasing its rigidity without splitting it or changing its position.",
+            "translation": "冷冻会使橡胶变硬，增加其硬挺程度，而不会使它裂开或改变它的位置。",
             "level": 3
           }
         ],
         "distractors": [
-          "transfer",
           "grab",
-          "charge"
+          "shift",
+          "crack"
         ],
         "collocations": [
           "stiffen the fabric",
@@ -607,9 +607,9 @@
           }
         ],
         "distractors": [
-          "crisis",
-          "disaster",
-          "possibility"
+          "division",
+          "assistance",
+          "crew"
         ],
         "collocations": [
           "a temporary stoppage",
@@ -783,25 +783,25 @@
         "meaning": "战略的",
         "contexts": [
           {
-            "cloze": "The plan is ____ rather than tactical, addressing the entire war instead of one battle.",
-            "translation": "这项计划是战略性的，而非战术性的，针对整场战争而非一场战斗。",
+            "cloze": "In military terminology, ____ describes planning for an entire war rather than one battle.",
+            "translation": "在军事术语中，战略的描述的是针对整场战争而非单场战斗的规划。",
             "level": 1
           },
           {
-            "cloze": "These goals are ____ rather than tactical: they concern our direction over the next decade.",
-            "translation": "这些目标是战略性的，而非战术性的：它们关乎我们未来十年的发展方向。",
+            "cloze": "In business planning, ____ means concerned with long-term direction rather than everyday operations.",
+            "translation": "在商业规划中，战略的意味着关注长期方向，而非日常运营。",
             "level": 2
           },
           {
-            "cloze": "At the ____ level, commanders plan entire campaigns rather than individual battlefield movements.",
-            "translation": "在战略层面，指挥官规划整个战役，而不是个别战场行动。",
+            "cloze": "For transport policy, ____ describes network-wide planning rather than decisions about individual traffic signals.",
+            "translation": "在交通政策中，战略的描述的是全路网的规划，而非关于个别交通信号灯的决策。",
             "level": 3
           }
         ],
         "distractors": [
-          "minimum",
-          "overall",
-          "individual"
+          "mature",
+          "brilliant",
+          "decent"
         ],
         "collocations": [
           "strategic planning",
@@ -817,38 +817,43 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/ˈstresfəl/",
-      "us": "/ˈstresfəl/"
+      "uk": "/ˈstres.fəl/",
+      "us": "/ˈstres.fəl/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "stressful",
         "pos": "adj.",
-        "meaning": "参考释义有误：“着重”不是该形容词的有效词义。遵照不教授其他义项的要求，本条不另教其他含义。以下三句仅为纠错说明，并非该义练习；所列干扰项仅保留所需结构，不构成有效选项。需先修正参考释义。",
+        "meaning": "令人紧张的",
         "contexts": [
           {
-            "cloze": "The gloss 'emphasize' wrongly treats ____ as a verb rather than an adjective.",
-            "translation": "“着重”这一释义错误地把该词当作动词，而不是形容词。",
+            "cloze": "What made the interview ____ was its relentless pressure and constant threat of failure.",
+            "translation": "这场面试之所以令人紧张，是因为持续不断的压力和随时可能失败的威胁。",
             "level": 1
           },
           {
-            "cloze": "Do not use ____ for 'place emphasis on'; that verb phrase needs another word.",
-            "translation": "不要用该词表达“着重于”；这个动词短语需要用另一个词来表达。",
+            "cloze": "The commute is ____ because constant near misses demand vigilance and leave no chance to relax.",
+            "translation": "这段通勤路程令人紧张，因为接连险些发生的事故让人必须保持警惕，丝毫不能放松。",
             "level": 2
           },
           {
-            "cloze": "The supplied meaning for ____ needs correction before a valid vocabulary exercise can be written.",
-            "translation": "必须先修正该词所提供的释义，才能编写有效的词汇练习。",
+            "cloze": "Deadlines make this job ____ by creating intense pressure and keeping workers constantly worried.",
+            "translation": "截止期限带来巨大压力，让员工一直忧心忡忡，使这份工作令人紧张。",
             "level": 3
           }
         ],
         "distractors": [
-          "complex",
-          "obvious",
-          "initial"
+          "temporary",
+          "remote",
+          "economic"
         ],
-        "collocations": []
+        "collocations": [
+          "a stressful job",
+          "a stressful situation",
+          "a stressful experience",
+          "a stressful day"
+        ]
       }
     ]
   },
@@ -869,25 +874,25 @@
         "meaning": "醒目的",
         "contexts": [
           {
-            "cloze": "The tiny brooch is visually ____, its single scarlet gem standing out against plain black fabric.",
-            "translation": "这枚小胸针在视觉上十分醒目，唯一的一颗猩红色宝石在纯黑布料的映衬下格外突出。",
+            "cloze": "Calling a poster visually ____ means its appearance stands out and immediately attracts attention.",
+            "translation": "说一张海报在视觉上醒目，意味着它的外观突出，能立即吸引注意。",
             "level": 1
           },
           {
-            "cloze": "The simple white dot looks ____ against the black background, immediately drawing the viewer's eye.",
-            "translation": "这个简单的白点在黑色背景上显得十分醒目，立即吸引了观看者的目光。",
+            "cloze": "A ____ contrast, in visual description, is one that stands out and catches the eye.",
+            "translation": "在视觉描述中，醒目的对比是指突出且引人注目的对比。",
             "level": 2
           },
           {
-            "cloze": "Her tiny silver pin looks ____ on plain red cloth, catching everyone's eye despite its simple design.",
-            "translation": "她的小银别针在纯红色布料上显得十分醒目，虽然设计简单，却吸引了所有人的目光。",
+            "cloze": "Describing an entrance as visually ____ means it attracts notice rather than blending into its surroundings.",
+            "translation": "把入口描述为视觉上醒目，意味着它引人注意，而不是融入周围环境。",
             "level": 3
           }
         ],
         "distractors": [
-          "complex",
-          "massive",
-          "physical"
+          "loose",
+          "manual",
+          "equal"
         ],
         "collocations": [
           "a striking appearance",

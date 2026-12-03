@@ -101,44 +101,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ʃɑrp/",
-      "uk": "/ʃɑːp/"
+      "uk": "/ʃɑːp/",
+      "us": "/ʃɑːrp/"
     },
     "forms": [
-      "sharps"
+      "sharper",
+      "sharpest"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "sharp",
-        "pos": "n.",
-        "meaning": "升高半音的音",
+        "pos": "adj.",
+        "meaning": "锋利的",
         "contexts": [
           {
-            "cloze": "The pianist played a ____, raising that note by exactly one semitone.",
-            "translation": "钢琴家弹了一个升音，将那个音恰好升高了半音。",
+            "cloze": "The blade is ____ enough to slice tomatoes without crushing their soft flesh.",
+            "translation": "这把刀的刀刃足够锋利，切番茄时不会压烂柔软的果肉。",
             "level": 1
           },
           {
-            "cloze": "The singer sang a ____ instead of the natural, raising the pitch one semitone.",
-            "translation": "歌手唱的是升音而不是本位音，将音高升高了半音。",
+            "cloze": "Unlike the blunt scissors, these are ____ and cut thick cloth with little effort.",
+            "translation": "与那把钝剪刀不同，这把剪刀很锋利，不怎么费力就能剪开厚布。",
             "level": 2
           },
           {
-            "cloze": "On this piano, C ____ sounds one semitone above C natural.",
-            "translation": "在这架钢琴上，升哆比本位哆高半音。",
+            "cloze": "The knife became ____ after grinding, cutting cleanly through paper instead of tearing it.",
+            "translation": "这把刀磨过后变得锋利，能利落地切开纸张，而不是将其扯破。",
             "level": 3
           }
         ],
         "distractors": [
-          "trace",
-          "vision",
-          "literature"
+          "significant",
+          "alternative",
+          "joint"
         ],
         "collocations": [
-          "C sharp",
-          "F sharp",
-          "play a sharp"
+          "a sharp knife",
+          "a sharp blade",
+          "a sharp edge"
         ]
       }
     ]
@@ -437,8 +438,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ʃuːt/",
-      "uk": "/ʃuːt/"
+      "uk": "/ʃuːt/",
+      "us": "/ʃuːt/"
     },
     "forms": [
       "shoots"
@@ -451,25 +452,25 @@
         "meaning": "射击",
         "contexts": [
           {
-            "cloze": "The club held a clay pigeon ____ where competitors fired shotguns at flying targets.",
-            "translation": "俱乐部举办了一场飞碟射击活动，参赛者用霰弹枪射击飞行中的靶子。",
+            "cloze": "We held a noncompetitive clay pigeon ____, firing shotguns at flying targets.",
+            "translation": "我们举办了一场非竞赛性质的飞碟射击活动，用霰弹枪射击飞行中的靶子。",
             "level": 1
           },
           {
-            "cloze": "At the rifle ____, each competitor fired ten rounds at a paper target.",
-            "translation": "在步枪射击比赛中，每位参赛者都朝纸靶打了十发子弹。",
+            "cloze": "At our noncompetitive rifle ____, everyone fired at paper targets without keeping scores.",
+            "translation": "在我们非竞赛性质的步枪射击活动中，大家都朝纸靶开枪，不记录分数。",
             "level": 2
           },
           {
-            "cloze": "The charity ____ was a target shooting contest, with prizes for the most accurate gunfire.",
-            "translation": "这场慈善射击活动是一场打靶比赛，射击最准的人可以获奖。",
+            "cloze": "The club's recreational ____ involved firing rifles at targets, with no competition or prizes.",
+            "translation": "俱乐部的休闲射击活动是用步枪打靶，不设竞赛，也没有奖品。",
             "level": 3
           }
         ],
         "distractors": [
-          "phase",
-          "expert",
-          "option"
+          "contest",
+          "request",
+          "item"
         ],
         "collocations": [
           "a clay pigeon shoot",
@@ -485,8 +486,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ʃaʊt/",
-      "uk": "/ʃaʊt/"
+      "uk": "/ʃaʊt/",
+      "us": "/ʃaʊt/"
     },
     "forms": [
       "shouts"
@@ -499,25 +500,25 @@
         "meaning": "呼喊",
         "contexts": [
           {
-            "cloze": "A ____ of 'Help!' rang out, loud enough to reach the distant farmhouse.",
-            "translation": "一声“救命”的呼喊响起，声音大得连远处的农舍都能听见。",
+            "cloze": "A ____ burst from her throat, a wordless cry of joy rather than an appeal.",
+            "translation": "她喉间迸出一声呼喊，那是无言的欢呼，而非求助。",
             "level": 1
           },
           {
-            "cloze": "She gave a ____ at the top of her lungs to warn the swimmers.",
-            "translation": "她扯着嗓子发出一声呼喊，警告那些游泳的人。",
+            "cloze": "She gave a ____ at the top of her lungs, cheering rather than asking for anything.",
+            "translation": "她扯着嗓子发出一声呼喊，是在欢呼，而不是提出任何请求。",
             "level": 2
           },
           {
-            "cloze": "His sudden ____ of 'Stop!' echoed down the hallway and drowned out our conversation.",
-            "translation": "他突然大喊一声“停下”，声音在走廊里回荡，盖过了我们的谈话声。",
+            "cloze": "His sudden ____ of triumph echoed down the hallway and drowned out our conversation.",
+            "translation": "他突然发出一声胜利的呼喊，声音在走廊里回荡，盖过了我们的谈话声。",
             "level": 3
           }
         ],
         "distractors": [
-          "content",
-          "delivery",
-          "relief"
+          "request",
+          "title",
+          "contest"
         ],
         "collocations": [
           "a loud shout",
@@ -677,41 +678,47 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ʃrɪŋk/",
-      "uk": "/ʃrɪŋk/"
+      "uk": "/ʃrɪŋk/",
+      "us": "/ʃrɪŋk/"
     },
+    "forms": [
+      "shrank",
+      "shrunk",
+      "shrinking",
+      "shrinks"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "shrink",
-        "pos": "n.",
+        "pos": "v.",
         "meaning": "收缩",
         "contexts": [
           {
-            "cloze": "The cotton's ____ was a ten-percent reduction in length after its first hot wash.",
-            "translation": "这块棉布首次用热水洗涤后发生了收缩，长度减少了百分之十。",
+            "cloze": "This cotton shirt can ____ in hot water, becoming ten percent shorter without tearing.",
+            "translation": "这件棉衬衫遇到热水可能会收缩，长度缩短百分之十，但不会撕裂。",
             "level": 1
           },
           {
-            "cloze": "We measured the cloth's ____ by comparing its length before and after hot washing.",
-            "translation": "我们比较了布料用热水洗涤前后的长度，以测量其收缩程度。",
+            "cloze": "When cooled, this metal ring will ____ in diameter rather than expand.",
+            "translation": "冷却时，这个金属环的直径会收缩，而不是膨胀。",
             "level": 2
           },
           {
-            "cloze": "The measured ____ was two centimeters: the heated plastic strip had become shorter.",
-            "translation": "测得的收缩量为两厘米：加热后的塑料条变短了。",
+            "cloze": "Heat makes this plastic strip ____ from ten centimeters to eight without breaking.",
+            "translation": "加热使这根塑料条从十厘米收缩到八厘米，但不会断裂。",
             "level": 3
           }
         ],
         "distractors": [
-          "concept",
-          "link",
-          "relief"
+          "crack",
+          "cure",
+          "contain"
         ],
         "collocations": [
-          "fabric shrink",
-          "shrink allowance",
-          "percentage shrink"
+          "shrink in size",
+          "shrink in hot water",
+          "shrink by ten percent"
         ]
       }
     ]

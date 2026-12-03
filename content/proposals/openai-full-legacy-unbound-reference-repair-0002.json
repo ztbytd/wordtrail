@@ -1,0 +1,188 @@
+[
+  {
+    "id": "along",
+    "word": "along",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈlɒŋ/",
+      "us": "/əˈlɔːŋ/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "along",
+        "pos": "prep.",
+        "meaning": "沿着；顺着",
+        "contexts": [
+          {
+            "cloze": "The path runs ____ the river, parallel to the water and entirely on its dry bank.",
+            "translation": "这条小路沿着河流延伸，与水面平行，全程位于干燥的河岸上。",
+            "level": 1
+          },
+          {
+            "cloze": "The fence extends ____ the canal, parallel to the water on dry land, never getting closer.",
+            "translation": "围栏沿着运河在干燥的陆地上延伸，与水面平行，始终没有向水边靠近。",
+            "level": 2
+          },
+          {
+            "cloze": "The cable lies ____ the coast, following its bends on land rather than heading towards the sea.",
+            "translation": "电缆沿着海岸铺设，在陆地上随着岸线弯曲，而不是朝大海延伸。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "towards",
+          "in",
+          "after"
+        ],
+        "collocations": [
+          "along the river",
+          "along the street",
+          "along the coast",
+          "walk along"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alongside",
+    "word": "alongside",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˌlɒŋˈsaɪd/",
+      "us": "/əˈlɔːŋˌsaɪd/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "alongside",
+        "pos": "prep.",
+        "meaning": "在…旁边；与…一起",
+        "contexts": [
+          {
+            "cloze": "The portrait hung ____ the mirror, outside its frame, with their top edges exactly level.",
+            "translation": "肖像画挂在镜子旁边、镜框之外，两者的顶边完全齐平。",
+            "level": 1
+          },
+          {
+            "cloze": "The boat floated ____ the pier, beside its outer edge with both decks equally high.",
+            "translation": "船浮在码头旁边，紧挨着码头外沿，船的甲板与码头平台一样高。",
+            "level": 2
+          },
+          {
+            "cloze": "The suitcase stood ____ the cabinet, outside it, with both resting on the same level floor.",
+            "translation": "行李箱立在柜子旁边而非柜内，两者都放在同一块平坦的地面上。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "in",
+          "below",
+          "beneath"
+        ],
+        "collocations": [
+          "alongside sb/sth",
+          "work alongside",
+          "walk alongside"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "also",
+    "word": "also",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈɔːlsəʊ/",
+      "us": "/ˈɔːlsoʊ/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "also",
+        "pos": "adv.",
+        "meaning": "也；还",
+        "contexts": [
+          {
+            "cloze": "By definition, a square is not only a rectangle but ____ a rhombus.",
+            "translation": "根据定义，正方形不仅是长方形，也是菱形。",
+            "level": 1
+          },
+          {
+            "cloze": "Two is not only even but ____ prime; both properties hold permanently.",
+            "translation": "二不仅是偶数，也是质数；这两种性质始终成立。",
+            "level": 2
+          },
+          {
+            "cloze": "By definition, one minute is not only sixty seconds but ____ one sixtieth of an hour.",
+            "translation": "根据定义，一分钟不仅是六十秒，也是一个小时的六十分之一。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "eventually",
+          "afterward",
+          "shortly"
+        ],
+        "collocations": [
+          "also known as",
+          "and also",
+          "not only ... but also"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "altogether",
+    "word": "altogether",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌɔːltəˈɡeðə/",
+      "us": "/ˌɔːltəˈɡeðər/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "altogether",
+        "pos": "adv.",
+        "meaning": "完全地；总而言之",
+        "contexts": [
+          {
+            "cloze": "By definition, mutually exclusive events are ____ incompatible: they can never occur together.",
+            "translation": "根据定义，互斥事件完全不相容：它们绝不可能同时发生。",
+            "level": 1
+          },
+          {
+            "cloze": "In arithmetic, zero and one are ____ distinct values, never equal under any circumstances.",
+            "translation": "在算术中，零和一是完全不同的数值，在任何情况下都不相等。",
+            "level": 2
+          },
+          {
+            "cloze": "An opaque screen is, by definition, ____ nontransparent: no light passes through it.",
+            "translation": "根据定义，不透光的屏障完全不透明：没有光能穿过它。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "gradually",
+          "soon",
+          "eventually"
+        ],
+        "collocations": [
+          "altogether different",
+          "altogether incompatible",
+          "not altogether",
+          "altogether too"
+        ]
+      }
+    ]
+  }
+]

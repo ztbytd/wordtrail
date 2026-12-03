@@ -770,8 +770,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈstæɡɚ/",
-      "uk": "/ˈstæɡə/"
+      "uk": "/ˈstæɡə/",
+      "us": "/ˈstæɡɚ/"
     },
     "forms": [
       "staggers"
@@ -784,25 +784,25 @@
         "meaning": "蹒跚",
         "contexts": [
           {
-            "cloze": "His drunken ____ involved lurching sideways and nearly falling with every step.",
-            "translation": "他醉后步履蹒跚，身体向侧面摇晃，每走一步都差点跌倒。",
+            "cloze": "His drunken ____ was an unsteady walk, with sideways lurches and frequent loss of balance.",
+            "translation": "他醉后的蹒跚是一种不稳的步态，身体向两侧摇晃，还频频失去平衡。",
             "level": 1
           },
           {
             "cloze": "The dizzy man's ____ was an unsteady walk, not a smooth, balanced stride.",
-            "translation": "那个头晕的男子步履蹒跚，走得摇摇晃晃，而非平稳从容。",
+            "translation": "那个头晕男子的蹒跚是一种摇摇晃晃的步态，而非平稳的步伐。",
             "level": 2
           },
           {
-            "cloze": "After spinning, her ____ consisted of lurching steps rather than steady forward movement.",
-            "translation": "转圈后，她步履蹒跚，迈出的步子摇摇晃晃，无法稳步向前。",
+            "cloze": "After spinning, she walked with a ____, lurching sideways instead of keeping her balance.",
+            "translation": "转圈后，她走路步履蹒跚，身体向侧面摇晃，无法保持平衡。",
             "level": 3
           }
         ],
         "distractors": [
-          "cycle",
-          "distribution",
-          "session"
+          "event",
+          "function",
+          "schedule"
         ],
         "collocations": [
           "a drunken stagger",
@@ -1148,8 +1148,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsteriətaɪp/",
-      "uk": "/ˈsteriətaɪp/"
+      "uk": "/ˈster.i.ə.taɪp/",
+      "us": "/ˈster.i.ə.taɪp/"
     },
     "forms": [
       "stereotypes"
@@ -1159,33 +1159,33 @@
       {
         "id": "stereotype",
         "pos": "n.",
-        "meaning": "铅版",
+        "meaning": "刻板印象",
         "contexts": [
           {
-            "cloze": "The printer cast a ____ from molten lead to reproduce an entire page.",
-            "translation": "印刷工用熔化的铅铸成一块铅版，用来复制整页内容。",
+            "cloze": "Calling every artist lazy reinforces a ____, a fixed generalization that ignores individual differences.",
+            "translation": "把每个艺术家都说成懒惰，会强化一种忽视个体差异的固定概括，也就是刻板印象。",
             "level": 1
           },
           {
-            "cloze": "This ____ is a solid printing plate cast from a mold of the original type.",
-            "translation": "这块铅版是利用原活字版的模子铸成的实心印版。",
+            "cloze": "A ____ is a fixed group image, not a sequence or an individual mistake.",
+            "translation": "刻板印象是对群体的固定看法，而不是一个系列或某个个别错误。",
             "level": 2
           },
           {
-            "cloze": "The curved ____ fits the printing cylinder and carries raised letters cast in lead.",
-            "translation": "这块弧形铅版与印刷滚筒贴合，版面带有用铅铸成的凸起字母。",
+            "cloze": "Treating every teenager as irresponsible expresses a ____, an oversimplified belief about a whole group.",
+            "translation": "把每个青少年都看作不负责任的人，表达了一种刻板印象，也就是对整个群体过度简化的看法。",
             "level": 3
           }
         ],
         "distractors": [
-          "aircraft",
-          "entry",
-          "protection"
+          "signal",
+          "series",
+          "error"
         ],
         "collocations": [
-          "cast a stereotype",
-          "a lead stereotype",
-          "a curved stereotype"
+          "a gender stereotype",
+          "reinforce a stereotype",
+          "challenge a stereotype"
         ]
       }
     ]

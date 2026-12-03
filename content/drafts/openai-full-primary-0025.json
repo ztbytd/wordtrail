@@ -530,44 +530,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/feɪnt/",
-      "uk": "/feɪnt/"
+      "uk": "/feɪnt/",
+      "us": "/feɪnt/"
     },
     "forms": [
-      "faints"
+      "fainter",
+      "faintest"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "faint",
-        "pos": "n.",
-        "meaning": "昏厥",
+        "pos": "adj.",
+        "meaning": "微弱的",
         "contexts": [
           {
-            "cloze": "She collapsed in a ____ from the heat and regained consciousness moments later.",
-            "translation": "她因高温昏厥倒地，片刻后恢复了意识。",
+            "cloze": "A sound too weak to hear clearly is described as ____, regardless of its accuracy.",
+            "translation": "弱得难以听清的声音被描述为微弱的，这与其准确性无关。",
             "level": 1
           },
           {
-            "cloze": "The nurse described his brief loss of consciousness as a ____.",
-            "translation": "护士将他短暂失去意识的情况描述为一次昏厥。",
+            "cloze": "Here, ____ describes the lamp's barely visible glow, not its precision, quality, or highest possible output.",
+            "translation": "这里，微弱的描述灯光暗得几乎看不见，而不是其精确程度、品质或最大可能输出。",
             "level": 2
           },
           {
-            "cloze": "He fell into a ____ at the sight of blood and quickly regained consciousness.",
-            "translation": "他一见到血就昏厥了，但很快恢复了意识。",
+            "cloze": "Calling a whisper ____ describes barely detectable volume, rather than accuracy, excellence, or an upper limit.",
+            "translation": "把耳语称为微弱的，描述的是几乎察觉不到的音量，而不是准确性、卓越程度或上限。",
             "level": 3
           }
         ],
         "distractors": [
-          "function",
-          "payment",
-          "presentation"
+          "accurate",
+          "superior",
+          "maximum"
         ],
         "collocations": [
-          "in a faint",
-          "fall into a faint",
-          "recover from a faint"
+          "a faint sound",
+          "a faint glow",
+          "a faint whisper"
         ]
       }
     ]
@@ -608,7 +609,7 @@
           }
         ],
         "distractors": [
-          "professor",
+          "satellite",
           "desert",
           "fantasy"
         ],
@@ -1052,8 +1053,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈfæʃən/",
-      "uk": "/ˈfæʃən/"
+      "uk": "/ˈfæʃən/",
+      "us": "/ˈfæʃən/"
     },
     "forms": [
       "fashions"
@@ -1071,20 +1072,20 @@
             "level": 1
           },
           {
-            "cloze": "She follows the latest ____ in clothing, buying whatever styles are currently popular.",
-            "translation": "她追随最新的服装流行趋势，时下流行什么款式就买什么。",
+            "cloze": "That hairstyle went out of ____ when people stopped considering it stylish, not because it was impractical.",
+            "translation": "那种发型不再流行，是因为人们不再觉得它时髦，而不是因为它不实用。",
             "level": 2
           },
           {
-            "cloze": "In the seventies, orange wallpaper was in ____ rather than considered old-fashioned.",
-            "translation": "在七十年代，橙色壁纸很流行，并不被认为老土。",
+            "cloze": "In the seventies, orange wallpaper was in ____ rather than considered outdated.",
+            "translation": "在七十年代，橙色壁纸很流行，并不被认为过时。",
             "level": 3
           }
         ],
         "distractors": [
-          "selection",
-          "phase",
-          "version"
+          "revolution",
+          "identity",
+          "debate"
         ],
         "collocations": [
           "in fashion",

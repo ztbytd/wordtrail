@@ -1,0 +1,47 @@
+[
+  {
+    "id": "marital",
+    "word": "marital",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈmær.ɪ.təl/",
+      "us": "/ˈmer.ɪ.t̬əl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "marital",
+        "pos": "adj.",
+        "meaning": "婚姻的",
+        "contexts": [
+          {
+            "cloze": "Please state your ____ status as single or married, not your age or occupation.",
+            "translation": "请填写您的婚姻状况，注明未婚或已婚，而不是年龄或职业。",
+            "level": 1
+          },
+          {
+            "cloze": "Here, ____ property means wealth acquired during marriage, excluding anything owned before the wedding.",
+            "translation": "在这里，婚姻财产指婚姻存续期间取得的财富，不包括婚前拥有的任何财产。",
+            "level": 2
+          },
+          {
+            "cloze": "The certificate records a ____ relationship: a legal union through marriage, not a blood tie.",
+            "translation": "这份证书记录的是婚姻关系，即通过结婚形成的合法结合，而非血缘关系。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "senior",
+          "stable",
+          "innocent"
+        ],
+        "collocations": [
+          "marital status",
+          "marital property",
+          "marital relationship"
+        ]
+      }
+    ]
+  }
+]

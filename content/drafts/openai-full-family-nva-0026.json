@@ -5,41 +5,44 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/ˈfɪkstʃə/",
-      "us": "/ˈfɪkstʃɚ/"
+      "uk": "/ˈfɪks.tʃə(r)/",
+      "us": "/ˈfɪks.tʃɚ/"
     },
+    "forms": [
+      "fixtures"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "fixture",
         "pos": "n.",
-        "meaning": "固定（指固定的行为或状态，旧用）",
+        "meaning": "固定装置",
         "contexts": [
           {
-            "cloze": "In this older text, ____ means firm attachment, not the object being attached.",
-            "translation": "在这篇旧文中，固定指牢固连接的状态，而不是被连接的物体。",
+            "cloze": "The electrician replaced the light ____, unscrewing its mounting plate and disconnecting its permanent wiring.",
+            "translation": "电工拧下灯具的安装板并断开其固定接线，更换了这个灯具。",
             "level": 1
           },
           {
-            "cloze": "The old manual uses ____ for securing a post firmly in the ground.",
-            "translation": "这本旧手册用固定一词表示将柱子牢牢安置在地中的行为。",
+            "cloze": "The bathroom ____ is bolted to the wall and connected directly to the building's water pipes.",
+            "translation": "这件浴室固定装置用螺栓固定在墙上，并直接连接到楼内的水管。",
             "level": 2
           },
           {
-            "cloze": "Here, ____ describes a state of being fixed, rather than a scheduled match.",
-            "translation": "这里，固定描述的是被固定住的状态，而不是安排好的比赛。",
+            "cloze": "This electrical ____ is recessed into the wall and supplies power through two sockets.",
+            "translation": "这个电气固定装置嵌在墙内，通过两个插座供电。",
             "level": 3
           }
         ],
         "distractors": [
-          "storage",
-          "management",
-          "fault"
+          "sample",
+          "campus",
+          "payment"
         ],
         "collocations": [
-          "state of fixture",
-          "firm fixture",
-          "fixture in place"
+          "light fixture",
+          "bathroom fixture",
+          "electrical fixture"
         ]
       }
     ]
@@ -144,7 +147,7 @@
     "version": 1,
     "phonetic": {
       "uk": "/ˌfleksəˈbɪləti/",
-      "us": "/ˌflɛksəˈbɪləti/"
+      "us": "/ˌfleksəˈbɪləti/"
     },
     "kind": "word",
     "senses": [
@@ -170,9 +173,9 @@
           }
         ],
         "distractors": [
-          "version",
-          "fault",
-          "storage"
+          "economy",
+          "tone",
+          "presence"
         ],
         "collocations": [
           "material flexibility",
@@ -465,8 +468,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/ˈfɒr.ə.nə/",
-      "us": "/ˈfɔːr.ə.nɚ/"
+      "uk": "/ˈfɒrənə/",
+      "us": "/ˈfɔːrənɚ/"
     },
     "forms": [
       "foreigners"
@@ -484,7 +487,7 @@
             "level": 1
           },
           {
-            "cloze": "The visa instructions define a ____ as someone who is not a citizen of this country.",
+            "cloze": "The visa notice defines a ____ as someone who is not a citizen of this country.",
             "translation": "签证须知将外国人定义为不具有本国国籍的人。",
             "level": 2
           },
@@ -495,9 +498,9 @@
           }
         ],
         "distractors": [
-          "threat",
-          "link",
-          "basis"
+          "candidate",
+          "guide",
+          "presence"
         ],
         "collocations": [
           "a foreigner living abroad",
@@ -704,8 +707,8 @@
         "meaning": "容易被忘的",
         "contexts": [
           {
-            "cloze": "A ____ melody is easy to forget rather than likely to linger in memory.",
-            "translation": "容易被忘的旋律很容易从记忆中消失，而不会久久萦绕心头。",
+            "cloze": "A ____ melody is, by definition, easy to forget rather than likely to linger in memory.",
+            "translation": "根据定义，容易被忘的旋律很容易从记忆中消失，而不会久久萦绕心头。",
             "level": 1
           },
           {
@@ -714,15 +717,15 @@
             "level": 2
           },
           {
-            "cloze": "A ____ performance soon slips from memory instead of remaining vivid long afterward.",
-            "translation": "容易被忘的表演很快就会从记忆中淡去，而不会在很久之后仍然历历在目。",
+            "cloze": "Describing a performance as ____ means it soon slips from memory instead of remaining vivid.",
+            "translation": "把一场表演描述为容易被忘，意味着它很快就会从记忆中淡去，而不会依然历历在目。",
             "level": 3
           }
         ],
         "distractors": [
-          "obvious",
-          "anonymous",
-          "ideal"
+          "emotional",
+          "significant",
+          "sensitive"
         ],
         "collocations": [
           "a forgettable film",

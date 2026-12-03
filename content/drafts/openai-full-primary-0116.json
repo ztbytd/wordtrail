@@ -5,8 +5,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈzɪɡzæɡ/",
-      "uk": "/ˈzɪɡzæɡ/"
+      "uk": "/ˈzɪɡzæɡ/",
+      "us": "/ˈzɪɡzæɡ/"
     },
     "forms": [
       "zigzags"
@@ -19,25 +19,25 @@
         "meaning": "曲折线条",
         "contexts": [
           {
-            "cloze": "Draw a ____, a continuous line of alternating sharp left and right turns.",
-            "translation": "画一条曲折线条，也就是一条连续向左、向右交替急转的线。",
+            "cloze": "In geometry, a ____ is defined as a line with alternating sharp turns, never branching.",
+            "translation": "在几何学中，曲折线条被定义为交替急转且不分叉的线。",
             "level": 1
           },
           {
-            "cloze": "The mountain road forms a ____, repeatedly changing direction at sharp angles across the map.",
-            "translation": "这条山路在地图上形成一条曲折线条，不断以锐角改变方向。",
+            "cloze": "The lightning symbol uses a ____ shape: connected straight strokes that turn alternately left and right.",
+            "translation": "这个闪电符号采用曲折线条的形状：相连的直线笔画交替向左、向右转折。",
             "level": 2
           },
           {
-            "cloze": "For the lightning symbol, draw a ____ with alternating sharp corners rather than curves.",
-            "translation": "画闪电符号时，要画一条带有交替尖角而非弧线的曲折线条。",
+            "cloze": "On this map, \"____\" means a line of alternating sharp turns, not a fork or area.",
+            "translation": "在这张地图上，“曲折线条”指交替急转的线，而不是分叉或区域。",
             "level": 3
           }
         ],
         "distractors": [
-          "section",
-          "tone",
-          "injury"
+          "draft",
+          "branch",
+          "region"
         ],
         "collocations": [
           "draw a zigzag",
@@ -53,8 +53,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/zɪp/",
-      "uk": "/zɪp/"
+      "uk": "/zɪp/",
+      "us": "/zɪp/"
     },
     "forms": [
       "zips"
@@ -64,33 +64,33 @@
       {
         "id": "zip",
         "pos": "n.",
-        "meaning": "尖啸声",
+        "meaning": "拉链",
         "contexts": [
           {
-            "cloze": "The arrow passed with a ____, a brief whizz caused by its rapid movement.",
-            "translation": "箭飞过时发出一声尖啸，那是快速运动造成的短促呼啸声。",
+            "cloze": "Pull the ____ upward to interlock its teeth and close the jacket.",
+            "translation": "向上拉动拉链，让链齿咬合，把夹克合上。",
             "level": 1
           },
           {
-            "cloze": "We heard the bullet's ____, a sharp whizz through the air before it struck the wall.",
-            "translation": "子弹击中墙壁之前，我们听到了它划破空气的尖啸声。",
+            "cloze": "The bag's ____ has two rows of teeth that separate when you move its slider backward.",
+            "translation": "这个包的拉链有两排链齿，向后移动滑块时，链齿就会分开。",
             "level": 2
           },
           {
-            "cloze": "The comic represented the speeding bullet's ____ with a three-letter word imitating its whizz.",
-            "translation": "漫画用一个由三个字母组成的拟声词来表现飞驰子弹的尖啸声。",
+            "cloze": "Replace the broken ____ with another toothed fastener, not a row of buttons.",
+            "translation": "用另一个带齿的扣合装置更换坏掉的拉链，而不是换成一排纽扣。",
             "level": 3
           }
         ],
         "distractors": [
-          "tone",
-          "behavior",
-          "injury"
+          "detail",
+          "combination",
+          "sequence"
         ],
         "collocations": [
-          "a sharp zip",
-          "the zip of a bullet",
-          "with a zip"
+          "a metal zip",
+          "a broken zip",
+          "undo a zip"
         ]
       }
     ]
@@ -485,44 +485,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌɑːtəˈmætɪk/",
-      "uk": "/ˌɔːtəˈmætɪk/"
+      "uk": "/ˌɔːtəˈmætɪk/",
+      "us": "/ˌɑːtəˈmætɪk/"
     },
-    "forms": [
-      "automatics"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "automatic",
-        "pos": "n.",
-        "meaning": "自动手枪",
+        "pos": "adj.",
+        "meaning": "自动的",
         "contexts": [
           {
-            "cloze": "He loaded the ____ with pistol cartridges, then released its safety catch.",
-            "translation": "他给自动手枪装上手枪子弹，然后打开了保险。",
+            "cloze": "The manual calls this operation '____': a sensor starts it, and no operator controls it.",
+            "translation": "手册将这种运行方式称为“自动的”：它由传感器启动，无需操作员控制。",
             "level": 1
           },
           {
-            "cloze": "Unlike a revolver, this ____ feeds cartridges from a magazine inside its grip.",
-            "translation": "与左轮手枪不同，这把自动手枪通过握把内的弹匣供弹。",
+            "cloze": "Here, '____' means self-operating: the machine completes each cycle without step-by-step human control.",
+            "translation": "这里，“自动的”指自行运行的：机器无需人工逐步控制就能完成每个循环。",
             "level": 2
           },
           {
-            "cloze": "She holstered her ____ after removing its magazine and checking the chamber.",
-            "translation": "她卸下弹匣并检查弹膛后，把自动手枪放回了枪套。",
+            "cloze": "This door is classified as ____ rather than manual; its sensor controls opening without human help.",
+            "translation": "这扇门被归为自动门而非手动门；其传感器无需人工协助就能控制开门。",
             "level": 3
           }
         ],
         "distractors": [
-          "fuel",
-          "chart",
-          "foundation"
+          "constant",
+          "temporary",
+          "decent"
         ],
         "collocations": [
-          "a loaded automatic",
-          "carry an automatic",
-          "fire an automatic"
+          "automatic door",
+          "automatic control",
+          "automatic operation"
         ]
       }
     ]

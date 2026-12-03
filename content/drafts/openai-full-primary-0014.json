@@ -101,8 +101,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkɑːnsəntreɪt/",
-      "uk": "/ˈkɒnsəntreɪt/"
+      "uk": "/ˈkɒnsəntreɪt/",
+      "us": "/ˈkɑːnsəntreɪt/"
     },
     "forms": [
       "concentrates"
@@ -112,28 +112,28 @@
       {
         "id": "concentrate",
         "pos": "n.",
-        "meaning": "浓缩",
+        "meaning": "浓缩物",
         "contexts": [
           {
-            "cloze": "This orange juice is made from ____, with water added before bottling.",
-            "translation": "这款橙汁由浓缩原汁制成，在装瓶前加水调配。",
+            "cloze": "This orange juice is made from ____, with the removed water added back before bottling.",
+            "translation": "这款橙汁由浓缩物制成，装瓶前会把去除的水重新加回去。",
             "level": 1
           },
           {
-            "cloze": "Dilute one spoonful of the cleaning ____ in a bucket of water.",
-            "translation": "将一勺浓缩清洁液倒入一桶水中稀释。",
+            "cloze": "Dilute one spoonful of the cleaning ____ in water; it is too strong for direct use.",
+            "translation": "将一勺清洁浓缩液用水稀释；它的浓度太高，不能直接使用。",
             "level": 2
           },
           {
             "cloze": "The factory removes water from tomato juice to produce a thick ____.",
-            "translation": "这家工厂去除番茄汁中的水分，制成黏稠的浓缩原料。",
+            "translation": "这家工厂去除番茄汁中的水分，制成黏稠的浓缩物。",
             "level": 3
           }
         ],
         "distractors": [
-          "campus",
-          "disaster",
-          "presence"
+          "hardware",
+          "budget",
+          "media"
         ],
         "collocations": [
           "juice concentrate",
@@ -197,44 +197,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkɑːŋkriːt/",
-      "uk": "/ˈkɒŋkriːt/"
+      "uk": "/ˈkɒŋkriːt/",
+      "us": "/ˈkɑːŋkriːt/"
     },
-    "forms": [
-      "concretes"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "concrete",
         "pos": "n.",
-        "meaning": "凝结物",
+        "meaning": "混凝土",
         "contexts": [
           {
-            "cloze": "Removing the solvent from the jasmine extract leaves a waxy ____ used in perfumery.",
-            "translation": "去除茉莉花提取液中的溶剂后，会留下用于制香的蜡状凝结物。",
+            "cloze": "Make ____ by mixing cement, sand, gravel, and water; pour it before it hardens.",
+            "translation": "将水泥、沙子、碎石和水混合制成混凝土；在它硬化前浇筑。",
             "level": 1
           },
           {
-            "cloze": "The perfumer dissolved the rose ____ in alcohol to separate fragrant oils from wax.",
-            "translation": "调香师将玫瑰凝结物溶于酒精，以便将芳香油与蜡分离。",
+            "cloze": "Pour wet ____ into the foundation mold, then let this cement mixture harden.",
+            "translation": "把湿混凝土倒入地基模具，然后让这种水泥混合物硬化。",
             "level": 2
           },
           {
-            "cloze": "Keep this waxy floral ____ sealed tightly to preserve its fragrance before perfume production.",
-            "translation": "在制作香水之前，请将这种蜡状花香凝结物密封保存，以保留其香气。",
+            "cloze": "Reinforce the ____ with steel so the hardened cement mixture can resist tension better.",
+            "translation": "用钢材加固混凝土，使这种硬化的水泥混合物能更好地承受拉力。",
             "level": 3
           }
         ],
         "distractors": [
-          "campus",
-          "sequence",
-          "fate"
+          "gene",
+          "virus",
+          "guarantee"
         ],
         "collocations": [
-          "rose concrete",
-          "jasmine concrete",
-          "a waxy concrete"
+          "pour concrete",
+          "reinforced concrete",
+          "a concrete floor"
         ]
       }
     ]
@@ -905,8 +902,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkɑːntrəvɜːrsi/",
-      "uk": "/ˈkɒntrəvɜːsi/"
+      "uk": "/ˈkɒntrəvɜːsi/",
+      "us": "/ˈkɑːntrəvɝːsi/"
     },
     "forms": [
       "controversies"
@@ -919,25 +916,25 @@
         "meaning": "论争",
         "contexts": [
           {
-            "cloze": "The vaccine becomes a public ____ as scientists openly debate its safety.",
-            "translation": "科学家公开辩论这种疫苗的安全性，使其成为公众论争的话题。",
+            "cloze": "The ____ over vaccination is a public dispute, with experts arguing for and against compulsory vaccination.",
+            "translation": "围绕疫苗接种的论争是一场公开争论，专家们就强制接种疫苗各抒赞成与反对的意见。",
             "level": 1
           },
           {
-            "cloze": "A ____ erupts over the statue, with historians publicly arguing whether it should remain.",
-            "translation": "围绕这座雕像爆发了论争，历史学家公开争论是否应该保留它。",
+            "cloze": "A ____ erupts over the statue, with historians publicly debating opposing views about its removal.",
+            "translation": "围绕这座雕像爆发了论争，历史学家就移除雕像的对立观点展开公开辩论。",
             "level": 2
           },
           {
-            "cloze": "The newspaper covers the ____ over cloning, presenting opposing arguments about whether it is ethical.",
-            "translation": "这家报纸报道了围绕克隆的论争，呈现了关于其是否合乎伦理的对立论点。",
+            "cloze": "The newspaper covers a ____ between supporters and opponents of cloning, each publicly challenging the other's arguments.",
+            "translation": "这家报纸报道了克隆支持者与反对者之间的一场论争，双方各自公开质疑对方的论点。",
             "level": 3
           }
         ],
         "distractors": [
-          "tradition",
-          "passion",
-          "drama"
+          "failure",
+          "reputation",
+          "definition"
         ],
         "collocations": [
           "spark controversy",

@@ -53,8 +53,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɛseɪ/",
-      "uk": "/ˈeseɪ/"
+      "uk": "/ˈeseɪ/",
+      "us": "/ˈeseɪ/"
     },
     "forms": [
       "essays"
@@ -67,25 +67,25 @@
         "meaning": "随笔",
         "contexts": [
           {
-            "cloze": "In her personal ____, she reflects on childhood summers rather than arguing a formal thesis.",
-            "translation": "在她的个人随笔中，她回味童年的夏日，而非论证一个正式的命题。",
+            "cloze": "Unlike an analysis, her ____ is a single informal prose piece sharing childhood memories.",
+            "translation": "与分析不同，她的随笔是一篇分享童年回忆的非正式散文。",
             "level": 1
           },
           {
-            "cloze": "His humorous ____ about city life blends personal memories with gentle observations.",
-            "translation": "他那篇关于城市生活的幽默随笔，将个人回忆与温和的观察融为一体。",
+            "cloze": "His humorous ____ is one informal prose composition about city memories, not an analysis.",
+            "translation": "他那篇幽默的随笔是一篇讲述城市回忆的非正式散文，而不是分析。",
             "level": 2
           },
           {
-            "cloze": "The collection opens with a reflective ____ on friendship, written in warm, conversational prose.",
-            "translation": "这本文集以一篇思考友谊的随笔开篇，文笔亲切，宛如交谈。",
+            "cloze": "The book opens with one reflective ____, a personal prose composition rather than an analysis.",
+            "translation": "这本书以一篇沉思性的随笔开篇，那是个人散文，而不是分析。",
             "level": 3
           }
         ],
         "distractors": [
-          "selection",
-          "format",
-          "trial"
+          "analysis",
+          "collection",
+          "frame"
         ],
         "collocations": [
           "a personal essay",
@@ -293,8 +293,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/iːv/",
-      "uk": "/iːv/"
+      "uk": "/iːv/",
+      "us": "/iːv/"
     },
     "forms": [
       "eves"
@@ -317,20 +317,20 @@
             "level": 2
           },
           {
-            "cloze": "Christmas ____ falls on December twenty-fourth, the day before Christmas.",
-            "translation": "圣诞节前夕是十二月二十四日，也就是圣诞节的前一天。",
+            "cloze": "The ____ of the election is the preceding day, not voting day itself.",
+            "translation": "选举前夕是投票日的前一天，而不是投票日当天。",
             "level": 3
           }
         ],
         "distractors": [
-          "contest",
-          "surgery",
-          "drama"
+          "series",
+          "reaction",
+          "neighborhood"
         ],
         "collocations": [
-          "Christmas Eve",
           "on the eve of",
-          "the eve of the wedding"
+          "the eve of the wedding",
+          "the eve of the election"
         ]
       }
     ]
@@ -389,8 +389,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈiːvəl/",
-      "uk": "/ˈiːvəl/"
+      "uk": "/ˈiːvəl/",
+      "us": "/ˈiːvəl/"
     },
     "kind": "word",
     "senses": [
@@ -405,20 +405,20 @@
             "level": 1
           },
           {
-            "cloze": "The hero represents goodness, while the villain represents pure ____.",
-            "translation": "英雄代表善良，而反派代表纯粹的邪恶。",
+            "cloze": "In this fable, goodness and ____ are moral opposites, represented by kindness and cruelty.",
+            "translation": "在这则寓言中，善良与残忍分别代表道德上相互对立的善与邪恶。",
             "level": 2
           },
           {
-            "cloze": "Their religion teaches that kindness can overcome ____ without hatred or violence.",
-            "translation": "他们的宗教教导人们，善良无需借助仇恨或暴力便能战胜邪恶。",
+            "cloze": "Their religion calls moral wickedness ____, contrasting it with goodness rather than bad luck.",
+            "translation": "他们的宗教将道德上的恶称为邪恶，并将其与善而非厄运相对照。",
             "level": 3
           }
         ],
         "distractors": [
-          "injury",
-          "drama",
-          "surgery"
+          "reaction",
+          "mass",
+          "series"
         ],
         "collocations": [
           "pure evil",
@@ -623,8 +623,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪkˈskɝː.ʒən/",
-      "uk": "/ɪkˈskɜː.ʃən/"
+      "uk": "/ɪkˈskɜːʃən/",
+      "us": "/ɪkˈskɝːʒən/"
     },
     "forms": [
       "excursions"
@@ -653,9 +653,9 @@
           }
         ],
         "distractors": [
-          "foundation",
-          "column",
-          "organization"
+          "session",
+          "emergency",
+          "explanation"
         ],
         "collocations": [
           "a walking excursion",
@@ -761,8 +761,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪɡˈzɪbɪt/",
-      "uk": "/ɪɡˈzɪbɪt/"
+      "uk": "/ɪɡˈzɪbɪt/",
+      "us": "/ɪɡˈzɪbɪt/"
     },
     "forms": [
       "exhibits"
@@ -772,33 +772,33 @@
       {
         "id": "exhibit",
         "pos": "n.",
-        "meaning": "显示",
+        "meaning": "显示（较少见的名词义，指展示或表现的行为）",
         "contexts": [
           {
-            "cloze": "His clenched fists were a visible ____ of the anger he tried to hide.",
-            "translation": "他紧握的双拳明显显示出他试图掩饰的愤怒。",
+            "cloze": "In this uncommon noun usage, ____ means an act of showing, not a displayed object.",
+            "translation": "在这个不常见的名词用法中，显示指展示的行为，而不是被展示的物品。",
             "level": 1
           },
           {
-            "cloze": "Her trembling hands were an involuntary ____ of fear before the interview.",
-            "translation": "面试前，她颤抖的双手不由自主地显示出恐惧。",
+            "cloze": "Here, ____ denotes showing a feeling outwardly, not explaining why that feeling exists.",
+            "translation": "这里，显示指将某种感情表现出来，而不是解释这种感情为何存在。",
             "level": 2
           },
           {
-            "cloze": "The peacock's courtship dance is a spectacular ____ of its colorful feathers.",
-            "translation": "孔雀的求偶舞是对其绚丽羽毛的精彩显示。",
+            "cloze": "The noun ____ names the act of displaying something, rather than the thing displayed.",
+            "translation": "这个名词表示显示某物的行为，而不是所显示的东西。",
             "level": 3
           }
         ],
         "distractors": [
-          "philosophy",
-          "responsibility",
-          "error"
+          "definition",
+          "explanation",
+          "image"
         ],
         "collocations": [
-          "an exhibit of emotion",
           "an exhibit of strength",
-          "an exhibit of courage"
+          "an exhibit of courage",
+          "an exhibit of feeling"
         ]
       }
     ]

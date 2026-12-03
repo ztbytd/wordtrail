@@ -521,44 +521,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪl/",
-      "uk": "/ɪl/"
+      "uk": "/ɪl/",
+      "us": "/ɪl/"
     },
     "forms": [
-      "ills"
+      "worse",
+      "worst"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "ill",
-        "pos": "n.",
-        "meaning": "疾病",
+        "pos": "adj.",
+        "meaning": "生病的",
         "contexts": [
           {
-            "cloze": "Scurvy is an ____ caused by vitamin deficiency, with bleeding gums as a symptom.",
-            "translation": "坏血病是一种由维生素缺乏引起的疾病，症状之一是牙龈出血。",
+            "cloze": "He is ____ with influenza, not healthy, and needs medical treatment for his fever.",
+            "translation": "他得了流感，身体并不健康，发烧需要接受治疗。",
             "level": 1
           },
           {
-            "cloze": "Doctors identified his ____ as measles after examining the rash and confirming the infection.",
-            "translation": "医生检查皮疹并确认感染后，确定他患的疾病是麻疹。",
+            "cloze": "Feeling ____ rather than well, I have a fever and must rest in bed.",
+            "translation": "我感觉身体不适，而不是状态良好，正在发烧，必须卧床休息。",
             "level": 2
           },
           {
-            "cloze": "Smallpox was once a deadly ____, causing fever and a characteristic rash across the body.",
-            "translation": "天花曾是一种致命疾病，会引起发热和遍布全身的特征性皮疹。",
+            "cloze": "She became ____ with measles; the infection caused a rash and required medical care.",
+            "translation": "她患上了麻疹，这种感染引起了皮疹，需要接受医疗护理。",
             "level": 3
           }
         ],
         "distractors": [
-          "behavior",
-          "limit",
-          "priority"
+          "unknown",
+          "dramatic",
+          "secure"
         ],
         "collocations": [
-          "a bodily ill",
-          "a physical ill",
-          "cure an ill"
+          "feel ill",
+          "become ill",
+          "seriously ill"
         ]
       }
     ]
@@ -953,43 +954,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌɪndɪˈspensəbəl/",
-      "uk": "/ˌɪndɪˈspensəbəl/"
+      "uk": "/ˌɪn.dɪˈspen.sə.bəl/",
+      "us": "/ˌɪn.dɪˈspen.sə.bəl/"
     },
-    "forms": [
-      "indispensables"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "indispensable",
-        "pos": "n.",
-        "meaning": "不可缺少之物",
+        "pos": "adj.",
+        "meaning": "不可缺少的",
         "contexts": [
           {
-            "cloze": "Clean drinking water is an ____, something no human can survive without.",
-            "translation": "清洁的饮用水是不可缺少之物，任何人都无法离开它生存。",
+            "cloze": "Oxygen is ____ to human survival: without it, the body cannot stay alive.",
+            "translation": "氧气对人类生存不可或缺，没有氧气，身体就无法存活。",
             "level": 1
           },
           {
-            "cloze": "In this recipe, yeast is an ____, required for rising rather than optional flavoring.",
-            "translation": "在这个配方中，酵母是不可缺少之物，是发酵所必需的，而非可有可无的调味料。",
+            "cloze": "Yeast is ____ to this bread recipe; without it, the dough cannot rise.",
+            "translation": "酵母在这个面包配方中不可或缺，没有酵母，面团就无法发起来。",
             "level": 2
           },
           {
-            "cloze": "For safe climbing here, a rope is an ____, not an optional accessory.",
-            "translation": "要在这里安全攀登，绳索是不可缺少之物，而非可有可无的配件。",
+            "cloze": "A rope is ____ to completing this climb; without one, reaching the summit is impossible.",
+            "translation": "要完成这次攀登，绳索不可或缺，没有绳索就不可能登顶。",
             "level": 3
           }
         ],
         "distractors": [
-          "mission",
-          "crystal",
-          "virus"
+          "economic",
+          "secure",
+          "ultimate"
         ],
         "collocations": [
-          "an indispensable for survival",
-          "a daily indispensable"
+          "indispensable to survival",
+          "an indispensable tool",
+          "absolutely indispensable"
         ]
       }
     ]
@@ -1093,41 +1092,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɪnfənət/",
-      "uk": "/ˈɪnfɪnət/"
+      "uk": "/ˈɪn.fɪ.nət/",
+      "us": "/ˈɪn.fə.nət/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "infinite",
-        "pos": "n.",
-        "meaning": "无限",
+        "pos": "adj.",
+        "meaning": "无限的",
         "contexts": [
           {
-            "cloze": "In mathematics, the ____ has no endpoint and exceeds every finite quantity.",
-            "translation": "在数学中，无限没有终点，并且超越任何有限的量。",
+            "cloze": "By definition, an ____ sequence never ends and has no final term.",
+            "translation": "根据定义，无限序列永不结束，也没有最后一项。",
             "level": 1
           },
           {
-            "cloze": "The philosopher contrasted the finite with the ____, which has no limits whatsoever.",
-            "translation": "这位哲学家将有限与无限作对比，后者完全没有界限。",
+            "cloze": "This line is ____ in length: it extends forever, with no endpoint.",
+            "translation": "这条直线的长度是无限的，它永远延伸，没有端点。",
             "level": 2
           },
           {
-            "cloze": "The painting evokes the ____: endless space stretching beyond every imaginable boundary.",
-            "translation": "这幅画唤起了无限之感：无尽的空间延伸到一切可以想象的边界之外。",
+            "cloze": "There is an ____ number of integers: counting never ends, and no integer is the largest.",
+            "translation": "整数的数量是无限的，永远数不完，也不存在最大的整数。",
             "level": 3
           }
         ],
         "distractors": [
-          "episode",
-          "definition",
-          "failure"
+          "unknown",
+          "annual",
+          "ultimate"
         ],
         "collocations": [
-          "the finite and the infinite",
-          "the concept of the infinite",
-          "contemplate the infinite"
+          "an infinite sequence",
+          "infinite space",
+          "an infinite number"
         ]
       }
     ]

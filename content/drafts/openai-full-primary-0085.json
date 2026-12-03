@@ -524,8 +524,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈwɝːi/",
-      "uk": "/ˈwʌri/"
+      "uk": "/ˈwʌri/",
+      "us": "/ˈwɝːi/"
     },
     "forms": [
       "worries"
@@ -543,8 +543,8 @@
             "level": 1
           },
           {
-            "cloze": "Constant ____ about possible accidents kept him anxious, although everyone was safely home.",
-            "translation": "虽然所有人都已平安到家，他仍不断担心可能发生的事故，焦虑不安。",
+            "cloze": "Consumed by ____ about imagined dangers, she could not stop thinking that something terrible might happen.",
+            "translation": "她满心担心想象中的危险，不停地想着可能会发生可怕的事情。",
             "level": 2
           },
           {
@@ -554,9 +554,9 @@
           }
         ],
         "distractors": [
-          "luxury",
-          "literature",
-          "finance"
+          "therapy",
+          "bond",
+          "session"
         ],
         "collocations": [
           "constant worry",
@@ -752,44 +752,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈwɝːði/",
-      "uk": "/ˈwɜːði/"
+      "uk": "/ˈwɜːði/",
+      "us": "/ˈwɝːði/"
     },
     "forms": [
-      "worthies"
+      "worthier",
+      "worthiest"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "worthy",
-        "pos": "n.",
-        "meaning": "杰出人物",
+        "pos": "adj.",
+        "meaning": "值得的",
         "contexts": [
           {
-            "cloze": "At dinner, I sat beside a local ____, a resident celebrated for founding the hospital.",
-            "translation": "晚餐时，我坐在一位当地杰出人物旁边，这位居民因创办那家医院而备受赞誉。",
+            "cloze": "Consider this brave act ____ of praise: saving a life certainly deserves public recognition.",
+            "translation": "请认为这一勇敢举动值得赞扬：救人一命当然应当得到公众认可。",
             "level": 1
           },
           {
-            "cloze": "The newspaper profiled a town ____, a distinguished resident honored for decades of public service.",
-            "translation": "报纸专访了一位镇上的杰出人物，这位杰出居民因数十年的公共服务而受到表彰。",
+            "cloze": "Judge this careful study ____ of attention, since its discovery can prevent a serious illness.",
+            "translation": "请认为这项严谨的研究值得关注，因为其发现能够预防一种严重疾病。",
             "level": 2
           },
           {
-            "cloze": "A village ____, widely respected for saving the school, officially opened the new library.",
-            "translation": "一位因挽救学校而广受尊敬的村中杰出人物为新图书馆正式揭幕。",
+            "cloze": "Call such honesty ____ of respect: returning the lost money deserves admiration, not suspicion.",
+            "translation": "请说这样的诚实值得尊重：归还遗失的钱财应当受到赞赏，而不是怀疑。",
             "level": 3
           }
         ],
         "distractors": [
-          "crown",
-          "media",
-          "campus"
+          "average",
+          "rare",
+          "powerful"
         ],
         "collocations": [
-          "a local worthy",
-          "a village worthy",
-          "a town worthy"
+          "worthy of praise",
+          "worthy of respect",
+          "worthy of attention"
         ]
       }
     ]

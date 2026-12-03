@@ -194,8 +194,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/kɔːr/",
-      "uk": "/kɔː/"
+      "uk": "/kɔː/",
+      "us": "/kɔːr/"
     },
     "kind": "word",
     "senses": [
@@ -205,25 +205,25 @@
         "meaning": "军",
         "contexts": [
           {
-            "cloze": "The general commands a ____, a military formation containing several divisions.",
-            "translation": "这位将军指挥一个军，这是由几个师组成的军事编制单位。",
+            "cloze": "The general commands a ____, an army formation above division level but below army level.",
+            "translation": "这位将军指挥一个军，这是高于师级、低于集团军级的陆军编制单位。",
             "level": 1
           },
           {
-            "cloze": "Three army divisions combined to form a single ____ under one commander.",
-            "translation": "三个陆军师合编为一个军，由一名指挥官统一指挥。",
+            "cloze": "Three army divisions combined to form a single ____, the military echelon directly above a division.",
+            "translation": "三个陆军师合编为一个军，军是直接高于师的军事层级。",
             "level": 2
           },
           {
-            "cloze": "This army ____ includes two infantry divisions and one armored division.",
-            "translation": "这个陆军军级单位包括两个步兵师和一个装甲师。",
+            "cloze": "This army ____ comprises three divisions and occupies the command level immediately below a field army.",
+            "translation": "这个陆军军级单位由三个师组成，在指挥层级上直属集团军之下。",
             "level": 3
           }
         ],
         "distractors": [
-          "chef",
-          "advance",
-          "destination"
+          "satellite",
+          "resistance",
+          "failure"
         ],
         "collocations": [
           "an army corps",

@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "stage": "common-extra-final-nva-repair",
+  "chunk": "0004",
+  "manifestHash": "e2940354048fd2b6c0b01b7f9b37b046108087c59644d22e6ee4853c5a3f456a",
+  "stateHash": "b4e211bd63a6bb687035ee92a47f52c779b2351eb250322aba1489fe0dad6640",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "metabolic",
+      "entryHash": "23bfd05d9ff9e6ff62788825d23c0fbe71200b42c46435fae18eacb60d87c154",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03034",
+          "parentHeadword": "metabolism",
+          "relatedIndex": 0,
+          "page": 88,
+          "pdfPage": 93,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:03034:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03034:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03034:related:00",
+          "sourceHeadword": "metabolic",
+          "raw": "metabolic",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "metabolic"
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03034",
+          "parentHeadword": "metabolism",
+          "relatedIndex": 0,
+          "page": 88,
+          "pdfPage": 93,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:03034:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03034:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03034:related:00",
+          "sourceHeadword": "metabolic",
+          "raw": "metabolic",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "metabolic"
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "gather",
+      "entryHash": "073a5c7183b2bbb2aefdabe632e1d940512a69c84edaebc6b3b450506f103f85",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:02132",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:02132",
+          "raw": "gather",
+          "headword": "gather",
+          "page": 66,
+          "pdfPage": 71,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:02132",
+            "raw": "gather",
+            "headword": "gather",
+            "page": 66,
+            "pdfPage": 71,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:02132",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:02132",
+          "raw": "gather",
+          "headword": "gather",
+          "page": 66,
+          "pdfPage": 71,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:02132",
+            "raw": "gather",
+            "headword": "gather",
+            "page": 66,
+            "pdfPage": 71,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:01147",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:01147",
+          "raw": "gather",
+          "headword": "gather",
+          "page": 35,
+          "pdfPage": 37,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:01147",
+            "raw": "gather",
+            "headword": "gather",
+            "page": 35,
+            "pdfPage": 37,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "mock",
+      "entryHash": "12d6e707a81807f9422ebfd7dec2a32c44942089ddb275553525f9089dfd75e5",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:03097",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:03097",
+          "raw": "★mock",
+          "headword": "mock",
+          "page": 89,
+          "pdfPage": 94,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:03097",
+            "raw": "★mock",
+            "headword": "mock",
+            "page": 89,
+            "pdfPage": 94,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:03097",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:03097",
+          "raw": "★mock",
+          "headword": "mock",
+          "page": 89,
+          "pdfPage": 94,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:03097",
+            "raw": "★mock",
+            "headword": "mock",
+            "page": 89,
+            "pdfPage": 94,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

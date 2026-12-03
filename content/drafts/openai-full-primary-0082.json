@@ -483,8 +483,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/voʊt/",
-      "uk": "/vəʊt/"
+      "uk": "/vəʊt/",
+      "us": "/voʊt/"
     },
     "forms": [
       "votes"
@@ -513,9 +513,9 @@
           }
         ],
         "distractors": [
-          "division",
-          "direction",
-          "document"
+          "conflict",
+          "fantasy",
+          "theory"
         ],
         "collocations": [
           "cast a vote",
@@ -867,44 +867,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/wɑnt/",
-      "uk": "/wɒnt/"
+      "uk": "/wɒnt/",
+      "us": "/wɑːnt/"
     },
     "forms": [
-      "wants"
+      "wanted",
+      "wants",
+      "wanting"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "want",
-        "pos": "n.",
-        "meaning": "需要的东西",
+        "pos": "v.",
+        "meaning": "想要",
         "contexts": [
           {
-            "cloze": "A warm coat was his only unmet ____ during the freezing winter.",
-            "translation": "在那个严寒的冬天，一件暖和的外套是他唯一尚未得到的必需品。",
+            "cloze": "I ____ to buy that coat because I would love to own it.",
+            "translation": "我想要买那件外套，因为我很希望拥有它。",
             "level": 1
           },
           {
-            "cloze": "Her only ____ was clean drinking water, not another luxury.",
-            "translation": "她唯一需要的东西是干净的饮用水，而不是又一件奢侈品。",
+            "cloze": "Do you ____ to join me, or would you prefer to stay here?",
+            "translation": "你想要和我一起去，还是更愿意留在这里？",
             "level": 2
           },
           {
-            "cloze": "We treated a winter coat as a basic ____, not a luxury.",
-            "translation": "我们把冬衣看作基本必需品，而不是奢侈品。",
+            "cloze": "I do not ____ to leave yet; I would prefer to stay longer.",
+            "translation": "我现在还不想离开，我更愿意再待久一点。",
             "level": 3
           }
         ],
         "distractors": [
-          "privacy",
-          "origin",
-          "debate"
+          "admit",
+          "confirm",
+          "delay"
         ],
         "collocations": [
-          "a basic want",
-          "an unmet want",
-          "meet a want"
+          "want a drink",
+          "want to leave",
+          "want to buy something"
         ]
       }
     ]
@@ -1059,8 +1061,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈwerhaʊs/",
-      "uk": "/ˈweəhaʊs/"
+      "uk": "/ˈweəhaʊs/",
+      "us": "/ˈwerhaʊs/"
     },
     "forms": [
       "warehouses"
@@ -1089,9 +1091,9 @@
           }
         ],
         "distractors": [
-          "destination",
-          "wire",
-          "client"
+          "item",
+          "leather",
+          "professor"
         ],
         "collocations": [
           "distribution warehouse",

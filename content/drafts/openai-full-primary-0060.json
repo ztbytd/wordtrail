@@ -389,41 +389,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈredi/",
-      "uk": "/ˈredi/"
+      "uk": "/ˈredi/",
+      "us": "/ˈredi/"
     },
+    "forms": [
+      "readier",
+      "readiest"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "ready",
-        "pos": "n.",
-        "meaning": "预备好的状态",
+        "pos": "adj.",
+        "meaning": "准备好的",
         "contexts": [
           {
-            "cloze": "The firefighters waited with hoses at the ____, prepared to spray water immediately.",
-            "translation": "消防员们拿着水带等候，随时准备立即喷水。",
+            "cloze": "With every bag packed, I am ____ to leave; no preparation remains.",
+            "translation": "每个包都装好了，我已准备好出发，无须再做准备。",
             "level": 1
           },
           {
-            "cloze": "She kept her camera at the ____, prepared to photograph any passing bird.",
-            "translation": "她让相机随时处于准备就绪的状态，准备拍下任何飞过的鸟。",
+            "cloze": "The soup is fully cooked and ____ to serve; no further preparation is necessary.",
+            "translation": "汤已完全煮好，可以上桌了，无须再做任何准备。",
             "level": 2
           },
           {
-            "cloze": "The goalkeeper stood at the ____, waiting to dive as soon as anyone shot.",
-            "translation": "守门员站着严阵以待，等着一有人射门就立即扑救。",
+            "cloze": "Having completed every rehearsal, the orchestra is ____ to begin as soon as you signal.",
+            "translation": "管弦乐团已完成所有排练，准备就绪，只要你发出信号就能开始。",
             "level": 3
           }
         ],
         "distractors": [
-          "economy",
-          "career",
-          "behavior"
+          "instant",
+          "raw",
+          "decent"
         ],
         "collocations": [
-          "at the ready",
-          "keep something at the ready",
-          "stand at the ready"
+          "ready to leave",
+          "ready for action",
+          "get ready"
         ]
       }
     ]
@@ -482,8 +486,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/rɪr/",
-      "uk": "/rɪə/"
+      "uk": "/rɪə/",
+      "us": "/rɪr/"
     },
     "forms": [
       "rears"
@@ -496,25 +500,25 @@
         "meaning": "后面",
         "contexts": [
           {
-            "cloze": "The truck's ____ is its back end, opposite the cab at the front.",
-            "translation": "卡车的后面就是车尾，与前面的驾驶室相对。",
+            "cloze": "The truck's ____ is its entire back end, not merely a door or opening.",
+            "translation": "卡车的后面指整个后部，而不仅仅是一扇门或一个开口。",
             "level": 1
           },
           {
-            "cloze": "Passengers enter at the front of the bus and exit at the ____, behind the last row.",
-            "translation": "乘客从公交车前面上车，从最后一排后方的后面下车。",
+            "cloze": "The building's ____ is the side opposite its front, not an entrance or doorway.",
+            "translation": "建筑的后面是与正面相对的一面，并不是指入口或门口。",
             "level": 2
           },
           {
-            "cloze": "The building's ____ faces the alley, directly opposite its front entrance on the main street.",
-            "translation": "这栋楼的后面朝向小巷，与大街上的正门方向相反。",
+            "cloze": "At the ____ of the queue, you stand behind everyone else, farthest from the front.",
+            "translation": "在队伍的后面，你站在其他所有人后方，离队伍最前端最远。",
             "level": 3
           }
         ],
         "distractors": [
-          "archive",
-          "resort",
-          "tip"
+          "exit",
+          "agency",
+          "selection"
         ],
         "collocations": [
           "at the rear",
@@ -626,8 +630,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/rɪˈsepʃən/",
-      "uk": "/rɪˈsepʃən/"
+      "uk": "/rɪˈsepʃən/",
+      "us": "/rɪˈsepʃən/"
     },
     "forms": [
       "receptions"
@@ -640,13 +644,13 @@
         "meaning": "接待",
         "contexts": [
           {
-            "cloze": "The guests' ____ by hotel staff involved greeting them and helping with their coats.",
-            "translation": "酒店员工对客人的接待包括问候客人并帮他们拿外套。",
+            "cloze": "The guests received a friendly ____: hotel staff greeted them warmly and offered help with coats.",
+            "translation": "客人受到了友好的接待：酒店员工热情地问候他们，并提出帮忙拿外套。",
             "level": 1
           },
           {
-            "cloze": "Their ____ at the embassy consisted of welcoming handshakes and introductions, not a formal party.",
-            "translation": "他们在大使馆受到的接待包括握手欢迎和相互介绍，而非正式宴会。",
+            "cloze": "Their ____ at the embassy was warm: staff welcomed them with smiles rather than processing paperwork.",
+            "translation": "他们在大使馆受到的接待很热情：工作人员微笑欢迎他们，而不是办理文书手续。",
             "level": 2
           },
           {
@@ -656,9 +660,9 @@
           }
         ],
         "distractors": [
-          "tone",
-          "tradition",
-          "image"
+          "procedure",
+          "agency",
+          "selection"
         ],
         "collocations": [
           "a warm reception",
@@ -815,8 +819,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/rɪˈkruːt/",
-      "uk": "/rɪˈkruːt/"
+      "uk": "/rɪˈkruːt/",
+      "us": "/rɪˈkruːt/"
     },
     "forms": [
       "recruits"
@@ -829,25 +833,25 @@
         "meaning": "新兵",
         "contexts": [
           {
-            "cloze": "The ____ had just enlisted and was learning to salute during his first army lesson.",
-            "translation": "这名新兵刚刚入伍，正在第一堂军队课程上学习敬礼。",
+            "cloze": "A ____ is a newly enlisted soldier, not someone still applying to join the army.",
+            "translation": "新兵是刚刚入伍的士兵，而不是仍在申请参军的人。",
             "level": 1
           },
           {
-            "cloze": "The sergeant taught the inexperienced ____ how to wear his new army uniform correctly.",
-            "translation": "中士教这名没有经验的新兵如何正确穿着新军装。",
+            "cloze": "For the clue 'newly enlisted soldier,' write ____; the answer has seven letters.",
+            "translation": "根据“刚入伍的士兵”这一提示，填入表示新兵的单词；答案有七个字母。",
             "level": 2
           },
           {
-            "cloze": "As a new army ____, he began basic training with no previous military experience.",
-            "translation": "作为一名陆军新兵，他开始了基础训练，此前没有任何军事经验。",
+            "cloze": "Our military glossary defines ____ as a soldier who has just enlisted and needs initial training.",
+            "translation": "我们的军事词汇表将新兵定义为刚刚入伍、需要接受初步训练的士兵。",
             "level": 3
           }
         ],
         "distractors": [
-          "chamber",
-          "estate",
-          "addition"
+          "citizen",
+          "client",
+          "process"
         ],
         "collocations": [
           "army recruit",
@@ -1100,44 +1104,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈriːdʒekt/",
-      "uk": "/ˈriːdʒekt/"
+      "uk": "/rɪˈdʒekt/",
+      "us": "/rɪˈdʒekt/"
     },
     "forms": [
-      "rejects"
+      "rejects",
+      "rejected",
+      "rejecting"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "reject",
-        "pos": "n.",
-        "meaning": "被拒之人",
+        "pos": "v.",
+        "meaning": "拒绝",
         "contexts": [
           {
-            "cloze": "An audition ____ is an unsuccessful candidate, not a performer chosen for the show.",
-            "translation": "试演中的被拒之人是落选者，而不是获选参演的表演者。",
+            "cloze": "To ____ an offer is to refuse it, not accept it.",
+            "translation": "拒绝一项提议就是不接受它，而不是接受它。",
             "level": 1
           },
           {
-            "cloze": "The club branded him a ____, meaning a person denied membership rather than welcomed.",
-            "translation": "俱乐部给他贴上被拒之人的标签，意思是他被拒绝入会，而非受到欢迎。",
+            "cloze": "We must ____ this offer outright, not accept or approve it.",
+            "translation": "我们必须断然拒绝这项提议，而不是接受或批准它。",
             "level": 2
           },
           {
-            "cloze": "The school bully used '____' to mean an unwanted person, not an accepted classmate.",
-            "translation": "校园恶霸用被拒之人一词指不受欢迎的人，而不是被接纳的同学。",
+            "cloze": "You can ____ the parcel by refusing to accept it from the courier.",
+            "translation": "你可以通过拒绝从快递员手中接收包裹来拒收它。",
             "level": 3
           }
         ],
         "distractors": [
-          "guide",
-          "panel",
-          "corporation"
+          "identify",
+          "confirm",
+          "gain"
         ],
         "collocations": [
-          "an audition reject",
-          "a social reject",
-          "feel like a reject"
+          "reject an offer",
+          "reject an application",
+          "reject a damaged item"
         ]
       }
     ]

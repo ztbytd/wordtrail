@@ -139,29 +139,29 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/ˌdʒiː.əˈɡræf.ɪ.kəl.i/",
-      "us": "/ˌdʒiː.əˈɡræf.ɪ.kəl.i/"
+      "uk": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/",
+      "us": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "geographically",
         "pos": "adv.",
-        "meaning": "自通地",
+        "meaning": "从地理上",
         "contexts": [
           {
-            "cloze": "The usual meaning of \"____\" concerns geography; the supplied computing gloss remains unverified.",
-            "translation": "这个词通常表示从地理角度而言；所提供的计算机领域释义“自通地”尚未得到核实。",
+            "cloze": "____ speaking, Turkey spans Europe and Asia, although it is a single country.",
+            "translation": "从地理上说，土耳其横跨欧洲和亚洲，尽管它是一个国家。",
             "level": 1
           },
           {
-            "cloze": "\"____\" describes location rather than frequency; the supplied Chinese label appears mismatched.",
-            "translation": "这个词描述地理位置，而非发生频率；所提供的中文释义“自通地”似乎与之不符。",
+            "cloze": "____ speaking, these villages are neighbours, only two kilometres apart despite belonging to different countries.",
+            "translation": "从地理上说，这些村庄彼此相邻，仅相距两公里，尽管它们分属不同国家。",
             "level": 2
           },
           {
-            "cloze": "\"____\" concerns spatial distribution rather than certainty; the proposed computing sense needs verification.",
-            "translation": "这个词涉及地理空间分布，而非确定程度；所提出的计算机领域义项“自通地”需要核实。",
+            "cloze": "____ speaking, Greenland is part of North America, although it is politically linked to Denmark.",
+            "translation": "从地理上说，格陵兰岛属于北美洲，尽管它在政治上与丹麦相联系。",
             "level": 3
           }
         ],
@@ -170,7 +170,11 @@
           "never",
           "undoubtedly"
         ],
-        "collocations": []
+        "collocations": [
+          "geographically speaking",
+          "geographically close",
+          "geographically isolated"
+        ]
       }
     ]
   },

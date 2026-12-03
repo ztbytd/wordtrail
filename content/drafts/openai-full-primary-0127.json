@@ -255,8 +255,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌdɪsəˈɡriː/",
-      "uk": "/ˌdɪsəˈɡriː/"
+      "uk": "/ˌdɪsəˈɡriː/",
+      "us": "/ˌdɪsəˈɡriː/"
     },
     "forms": [
       "disagrees",
@@ -287,9 +287,9 @@
           }
         ],
         "distractors": [
-          "register",
-          "quote",
-          "charge"
+          "blame",
+          "replace",
+          "ensure"
         ],
         "collocations": [
           "figures disagree",
@@ -455,8 +455,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/dɪˈskɑrd/",
-      "uk": "/dɪˈskɑːd/"
+      "uk": "/dɪˈskɑːd/",
+      "us": "/dɪˈskɑːrd/"
     },
     "forms": [
       "discards",
@@ -471,25 +471,25 @@
         "meaning": "丢弃",
         "contexts": [
           {
-            "cloze": "Please ____ the cracked plate in the trash; it is beyond repair.",
-            "translation": "请把这个有裂纹的盘子丢进垃圾桶；它已经无法修复了。",
+            "cloze": "Please ____ the broken plate by throwing it away permanently, not by buying a replacement.",
+            "translation": "请把这个破盘子彻底扔掉，而不是买一个新的来替换它。",
             "level": 1
           },
           {
-            "cloze": "Editors often ____ unnecessary sentences rather than keep them in the final draft.",
-            "translation": "编辑常常舍弃不必要的句子，而不是把它们保留在定稿中。",
+            "cloze": "Editors ____ unnecessary sentences, deleting them completely rather than rewriting them or inserting new ones.",
+            "translation": "编辑会丢弃不必要的句子，将其完全删除，而不是改写或插入新句子。",
             "level": 2
           },
           {
-            "cloze": "For safety, ____ expired medicine as waste rather than save it for later.",
-            "translation": "为安全起见，应将过期药品作为废物丢弃，而不是留待以后使用。",
+            "cloze": "____ expired medicine by throwing it away, not by measuring doses or buying a replacement.",
+            "translation": "将过期药品扔掉，而不是测量剂量或购买替代药品。",
             "level": 3
           }
         ],
         "distractors": [
-          "register",
-          "quote",
-          "launch"
+          "crack",
+          "replace",
+          "measure"
         ],
         "collocations": [
           "discard unwanted items",

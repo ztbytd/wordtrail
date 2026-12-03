@@ -53,8 +53,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/θrɪft/",
-      "uk": "/θrɪft/"
+      "uk": "/θrɪft/",
+      "us": "/θrɪft/"
     },
     "kind": "word",
     "senses": [
@@ -64,25 +64,25 @@
         "meaning": "节约",
         "contexts": [
           {
-            "cloze": "By practicing ____, meaning avoiding wasteful spending, she stretched her small food budget.",
-            "translation": "她践行节约，也就是避免浪费性开支，让有限的伙食预算更经用。",
+            "cloze": "By practicing ____, or frugality, she avoided wasteful spending and stretched her small food budget.",
+            "translation": "她践行节约，也就是节俭，避免浪费性开支，让有限的伙食预算更经用。",
             "level": 1
           },
           {
-            "cloze": "The household valued ____: economical living through careful spending rather than needless consumption.",
-            "translation": "这家人崇尚节约：精打细算地生活，而不是进行不必要的消费。",
+            "cloze": "The household valued ____, meaning frugality in spending, rather than needless consumption.",
+            "translation": "这家人崇尚节约，也就是在开支上节俭，而不是进行不必要的消费。",
             "level": 2
           },
           {
-            "cloze": "Their campaign promoted ____, explicitly defined as saving resources and money instead of wasting them.",
-            "translation": "他们的宣传活动提倡节约，并明确将其定义为节省资源和金钱而非浪费。",
+            "cloze": "Their campaign promoted ____, defining it as frugality: conserving resources instead of wasting them.",
+            "translation": "他们的宣传活动提倡节约，将其定义为节俭：节省资源，而不是浪费资源。",
             "level": 3
           }
         ],
         "distractors": [
-          "concern",
-          "responsibility",
-          "error"
+          "management",
+          "maintenance",
+          "debt"
         ],
         "collocations": [
           "practice thrift",
@@ -624,44 +624,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈtrænʃənt/",
-      "uk": "/ˈtrænziənt/"
+      "uk": "/ˈtrænziənt/",
+      "us": "/ˈtrænʃənt/"
     },
-    "forms": [
-      "transients"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "transient",
-        "pos": "n.",
-        "meaning": "瞬",
+        "pos": "adj.",
+        "meaning": "短暂的",
         "contexts": [
           {
-            "cloze": "The oscilloscope captured a brief electrical ____, a voltage spike lasting only microseconds.",
-            "translation": "示波器捕捉到了一个短暂的电瞬变，即仅持续数微秒的电压尖峰。",
+            "cloze": "The flash is ____ rather than lasting: it vanishes almost instantly and leaves no continuing glow.",
+            "translation": "这道闪光是短暂的，而非持久的：它几乎瞬间消失，也没有留下持续的亮光。",
             "level": 1
           },
           {
-            "cloze": "A lightning strike produced a ____, sending a momentary voltage surge through the circuit.",
-            "translation": "一次雷击产生了一个瞬变，使一股短暂的电压浪涌通过电路。",
+            "cloze": "Here, ____ discomfort means a sensation that lasts only a moment and then disappears completely.",
+            "translation": "这里，短暂的不适指一种只持续片刻、随后便完全消失的感觉。",
             "level": 2
           },
           {
-            "cloze": "The engineer suppressed a switching ____ that briefly raised the voltage before it returned to normal.",
-            "translation": "工程师抑制了一个开关瞬变，该瞬变使电压短暂升高后恢复正常。",
+            "cloze": "Describe the mist as ____ in duration: it forms briefly, then disappears within a minute.",
+            "translation": "就持续时间而言，这片薄雾是短暂的：它短时间形成，随后在一分钟内消失。",
             "level": 3
           }
         ],
         "distractors": [
-          "feedback",
-          "origin",
-          "budget"
+          "constant",
+          "global",
+          "equal"
         ],
         "collocations": [
-          "an electrical transient",
-          "a switching transient",
-          "a voltage transient"
+          "transient effect",
+          "transient discomfort",
+          "transient phenomenon"
         ]
       }
     ]

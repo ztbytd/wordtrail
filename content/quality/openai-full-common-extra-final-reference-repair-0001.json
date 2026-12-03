@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "stage": "common-extra-final-reference-repair",
+  "chunk": "0001",
+  "manifestHash": "b1474527ccb76670d3ccfcb0bd39067a5df23313ba14dca3410006f8045a3238",
+  "stateHash": "aeeb1c771239ca210ad832a638e7c964c465425ad8f00c18e259ff08f0b99f3e",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "seldom",
+      "entryHash": "758de2d6bd312fdc0b8d03aa7d26ed3c65b2d3e7cdaea8166c75174005149798",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:04212",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04212",
+          "raw": "seldom",
+          "headword": "seldom",
+          "page": 116,
+          "pdfPage": 121,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04212",
+            "raw": "seldom",
+            "headword": "seldom",
+            "page": 116,
+            "pdfPage": 121,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:04212",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04212",
+          "raw": "seldom",
+          "headword": "seldom",
+          "page": 116,
+          "pdfPage": 121,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04212",
+            "raw": "seldom",
+            "headword": "seldom",
+            "page": 116,
+            "pdfPage": 121,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02327",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02327",
+          "raw": "seldom",
+          "headword": "seldom",
+          "page": 51,
+          "pdfPage": 53,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02327",
+            "raw": "seldom",
+            "headword": "seldom",
+            "page": 51,
+            "pdfPage": 53,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "geographically",
+      "entryHash": "33164149e7952cfdecbbc10066802291d6cd67accc9678ba921579f041d24e7a",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:02148",
+          "parentHeadword": "geography",
+          "relatedIndex": 1,
+          "page": 67,
+          "pdfPage": 72,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02148:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02148:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:02148:related:01",
+          "sourceHeadword": "geographically",
+          "raw": "geographically",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "geographically"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:02148",
+          "parentHeadword": "geography",
+          "relatedIndex": 1,
+          "page": 67,
+          "pdfPage": 72,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02148:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02148:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:02148:related:01",
+          "sourceHeadword": "geographically",
+          "raw": "geographically",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "geographically"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "despite",
+      "entryHash": "923a5952a5fd0125692501d78c5940759f8ddb25a9c6a27592e606ac0beb9149",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:01406",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:01406",
+          "raw": "despite",
+          "headword": "despite",
+          "page": 49,
+          "pdfPage": 54,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:01406",
+            "raw": "despite",
+            "headword": "despite",
+            "page": 49,
+            "pdfPage": 54,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:01406",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:01406",
+          "raw": "despite",
+          "headword": "despite",
+          "page": 49,
+          "pdfPage": 54,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:01406",
+            "raw": "despite",
+            "headword": "despite",
+            "page": 49,
+            "pdfPage": 54,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:00757",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:00757",
+          "raw": "despite",
+          "headword": "despite",
+          "page": 30,
+          "pdfPage": 32,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:00757",
+            "raw": "despite",
+            "headword": "despite",
+            "page": 30,
+            "pdfPage": 32,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

@@ -5,41 +5,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/fʊl/",
-      "uk": "/fʊl/"
+      "uk": "/fʊl/",
+      "us": "/fʊl/"
     },
+    "forms": [
+      "fuller",
+      "fullest"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "full",
-        "pos": "n.",
-        "meaning": "全部",
+        "pos": "adj.",
+        "meaning": "充满的",
         "contexts": [
           {
-            "cloze": "Please pay the bill in ____, leaving no unpaid balance.",
-            "translation": "请全额支付账单，不要留下任何未付款项。",
+            "cloze": "This cup must be ____ to the brim; one extra drop will overflow.",
+            "translation": "这个杯子一定已经满到杯口了；再多一滴就会溢出来。",
             "level": 1
           },
           {
-            "cloze": "The final report appears below in ____, with not a single sentence omitted.",
-            "translation": "最终报告全文刊载于下，没有省略任何一句话。",
+            "cloze": "Leave the tank ____ of fuel, with no empty space below the cap.",
+            "translation": "让油箱装满燃料，箱盖下方不要留有空隙。",
             "level": 2
           },
           {
-            "cloze": "The witness's exact statement was read in ____, without shortening or omissions.",
-            "translation": "证人的原话被完整宣读，没有缩减或遗漏。",
+            "cloze": "Keep the jar ____ to the top; leave no room for another bean.",
+            "translation": "让罐子一直满到顶端，连再放一颗豆子的空间都不要留。",
             "level": 3
           }
         ],
         "distractors": [
-          "edition",
-          "option",
-          "selection"
+          "giant",
+          "minimum",
+          "effective"
         ],
         "collocations": [
-          "in full",
-          "pay in full",
-          "reproduce in full"
+          "full to the brim",
+          "full of fuel",
+          "a full jar"
         ]
       }
     ]
@@ -239,8 +243,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈfɝːnɪs/",
-      "uk": "/ˈfɜːnɪs/"
+      "uk": "/ˈfɜːnɪs/",
+      "us": "/ˈfɝːnɪs/"
     },
     "forms": [
       "furnaces"
@@ -263,15 +267,15 @@
             "level": 2
           },
           {
-            "cloze": "Flames inside the ____ are visible through its small glass window.",
-            "translation": "透过火炉的小玻璃窗可以看到里面的火焰。",
+            "cloze": "The ____ heats the house by burning fuel inside its sealed metal chamber.",
+            "translation": "这个火炉在密闭的金属炉膛内燃烧燃料，为房子供暖。",
             "level": 3
           }
         ],
         "distractors": [
-          "sheet",
-          "property",
-          "selection"
+          "platform",
+          "foundation",
+          "archive"
         ],
         "collocations": [
           "gas furnace",
@@ -287,8 +291,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈfɝːnɪtʃɚ/",
-      "uk": "/ˈfɜːnɪtʃə/"
+      "uk": "/ˈfɜːnɪtʃə/",
+      "us": "/ˈfɝːnɪtʃɚ/"
     },
     "kind": "word",
     "senses": [
@@ -298,8 +302,8 @@
         "meaning": "家具",
         "contexts": [
           {
-            "cloze": "The ____ includes a wooden table, four chairs, and a sofa.",
-            "translation": "这些家具包括一张木桌、四把椅子和一张沙发。",
+            "cloze": "We bought three pieces of ____, namely a table and two chairs.",
+            "translation": "我们买了三件家具，即一张桌子和两把椅子。",
             "level": 1
           },
           {
@@ -314,9 +318,9 @@
           }
         ],
         "distractors": [
-          "sheet",
-          "property",
-          "maintenance"
+          "platform",
+          "foundation",
+          "destination"
         ],
         "collocations": [
           "wooden furniture",
@@ -1091,44 +1095,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɡæðər/",
-      "uk": "/ˈɡæðə/"
+      "uk": "/ˈɡæð.ə(r)/",
+      "us": "/ˈɡæð.ɚ/"
     },
     "forms": [
-      "gathers"
+      "gathers",
+      "gathered",
+      "gathering"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "gather",
-        "pos": "n.",
-        "meaning": "集合",
+        "pos": "v.",
+        "meaning": "聚集",
         "contexts": [
           {
-            "cloze": "The autumn ____ brings scattered sheep together before they leave the mountain pastures.",
-            "translation": "秋季的集合让分散的羊聚到一起，然后离开山地牧场。",
+            "cloze": "At the bell, students ____ in a circle rather than remain at separate desks.",
+            "translation": "铃声响起时，学生们聚成一圈，而不是留在各自的课桌旁。",
             "level": 1
           },
           {
-            "cloze": "During the annual ____, shepherds assemble their flocks in one large enclosure.",
-            "translation": "在每年一次的集合期间，牧羊人把各自的羊群聚到一个大围栏里。",
+            "cloze": "Before migrating, the geese ____ together on the lake, forming one large flock.",
+            "translation": "迁徙前，鹅在湖面上聚集在一起，形成一个大群。",
             "level": 2
           },
           {
-            "cloze": "This year's ____ brought hundreds of sheep down from the hills for shearing.",
-            "translation": "今年的集合把数百只羊从山上赶下来剪毛。",
+            "cloze": "We ____ around one table for dinner instead of eating in separate rooms.",
+            "translation": "我们聚在同一张桌子旁吃晚饭，而不是在不同的房间里吃。",
             "level": 3
           }
         ],
         "distractors": [
-          "desire",
-          "approval",
-          "technique"
+          "deliver",
+          "rescue",
+          "release"
         ],
         "collocations": [
-          "the autumn gather",
-          "the annual gather",
-          "a sheep gather"
+          "gather together",
+          "gather in a circle",
+          "gather around the table"
         ]
       }
     ]

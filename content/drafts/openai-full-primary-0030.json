@@ -101,41 +101,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈdʒenərəl/",
-      "uk": "/ˈdʒenərəl/"
+      "uk": "/ˈdʒenərəl/",
+      "us": "/ˈdʒenərəl/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "general",
-        "pos": "n.",
-        "meaning": "一般",
+        "pos": "adj.",
+        "meaning": "一般的",
         "contexts": [
           {
-            "cloze": "By comparing individual cases, we can move from the particular to the ____.",
-            "translation": "通过比较个别案例，我们可以从个别上升到一般。",
+            "cloze": "Give a ____ description, meaning a broad outline rather than an account of any specific case.",
+            "translation": "请作一般性的描述，也就是概述大意，而不是叙述任何具体案例。",
             "level": 1
           },
           {
-            "cloze": "Her argument starts with the ____ before turning to individual examples.",
-            "translation": "她的论证从一般入手，然后转向个别例子。",
+            "cloze": "By ____ advice, I mean guidance applicable to everyone, not a recommendation for one particular person.",
+            "translation": "我所说的一般性建议，是指适用于所有人的指导，而不是针对某个特定个人的建议。",
             "level": 2
           },
           {
-            "cloze": "In philosophy, the ____ applies broadly rather than to one particular case.",
-            "translation": "在哲学中，一般具有广泛的适用性，而非仅适用于某个个别情况。",
+            "cloze": "Use ____ in the sense of broadly applicable, as opposed to specific to one particular situation.",
+            "translation": "使用表示普遍适用的“一般的”，与只适用于某个特定情境的意思相对。",
             "level": 3
           }
         ],
         "distractors": [
-          "response",
-          "growth",
-          "midnight"
+          "average",
+          "rare",
+          "extreme"
         ],
         "collocations": [
-          "the general and the particular",
-          "from the particular to the general",
-          "from the general to the particular"
+          "a general description",
+          "general advice",
+          "a general principle"
         ]
       }
     ]
@@ -255,13 +255,13 @@
             "level": 1
           },
           {
-            "cloze": "Our ____ textbook describes Earth's layers, from its crust to its core.",
-            "translation": "我们的地质学教科书介绍了地球从地壳到地核的各个圈层。",
+            "cloze": "The Earth science called ____ investigates rocks, minerals, and the planet's long history.",
+            "translation": "地质学这门地球科学研究岩石、矿物和地球漫长的历史。",
             "level": 2
           },
           {
-            "cloze": "She chose ____ as her major because she wanted to study volcanoes and minerals.",
-            "translation": "她选择地质学作为专业，因为她想研究火山和矿物。",
+            "cloze": "Her degree is in ____, the scientific study of Earth's rocks and their history.",
+            "translation": "她获得的是地质学学位；这门科学研究地球的岩石及其历史。",
             "level": 3
           }
         ],
@@ -300,13 +300,13 @@
             "level": 1
           },
           {
-            "cloze": "Today's ____ lesson explains why a triangle's angles add up to 180 degrees.",
-            "translation": "今天的几何学课解释三角形的内角和为什么是一百八十度。",
+            "cloze": "Our textbook defines ____ as the mathematical study of shapes, angles, and space.",
+            "translation": "我们的课本将几何学定义为研究形状、角度和空间的数学学科。",
             "level": 2
           },
           {
-            "cloze": "The ____ exam asked us to prove that two triangles were congruent.",
-            "translation": "几何学考试要求我们证明两个三角形全等。",
+            "cloze": "We used ____, the mathematics of shapes, to prove that two triangles were congruent.",
+            "translation": "我们运用研究形状的数学学科——几何学，证明两个三角形全等。",
             "level": 3
           }
         ],

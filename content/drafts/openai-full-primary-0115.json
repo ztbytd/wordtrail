@@ -290,8 +290,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/vɔɪd/",
-      "uk": "/vɔɪd/"
+      "uk": "/vɔɪd/",
+      "us": "/vɔɪd/"
     },
     "forms": [
       "voids"
@@ -320,14 +320,14 @@
           }
         ],
         "distractors": [
-          "demand",
-          "dawn",
-          "trial"
+          "debate",
+          "anniversary",
+          "insurance"
         ],
         "collocations": [
           "an emotional void",
           "fill a void",
-          "a sense of void"
+          "an inner void"
         ]
       }
     ]
@@ -338,8 +338,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈvaʊtʃɚ/",
-      "uk": "/ˈvaʊtʃə/"
+      "uk": "/ˈvaʊtʃə/",
+      "us": "/ˈvaʊtʃɚ/"
     },
     "forms": [
       "vouchers"
@@ -349,33 +349,33 @@
       {
         "id": "voucher",
         "pos": "n.",
-        "meaning": "证人（为他人作证或担保的人）",
+        "meaning": "凭证",
         "contexts": [
           {
-            "cloze": "Our ____ personally attested to the applicant's honesty; this witness was neither a lawyer nor an editor.",
-            "translation": "我们的证人亲自证明了申请人的诚实；这位证人既不是律师，也不是编辑。",
+            "cloze": "Present this prepaid meal ____ at the counter instead of cash to claim your lunch.",
+            "translation": "在柜台出示这张预付餐费凭证，即可领取午餐，无须支付现金。",
             "level": 1
           },
           {
-            "cloze": "The ____ guaranteed the merchant's trustworthiness as a witness, not as a lawyer or editor.",
-            "translation": "这位证人以作证者的身份担保商人值得信赖，而不是以律师或编辑的身份。",
+            "cloze": "The accountant needs a payment ____ documenting the amount paid and authorizing that specific expense.",
+            "translation": "会计需要一张支付凭证，记录已付金额并批准该项具体支出。",
             "level": 2
           },
           {
-            "cloze": "A ____ confirmed my account from personal knowledge; this witness was neither a lawyer nor an editor.",
-            "translation": "一位证人根据亲身了解证实了我的陈述；这位证人既不是律师，也不是编辑。",
+            "cloze": "Exchange this ____ for ten pounds of groceries; its printed value covers payment, not admission.",
+            "translation": "用这张凭证换取价值十英镑的食品杂货；票面金额用于支付货款，而非入场。",
             "level": 3
           }
         ],
         "distractors": [
-          "lawyer",
-          "editor",
-          "network"
+          "journal",
+          "income",
+          "detail"
         ],
         "collocations": [
-          "act as a voucher",
-          "a voucher for someone's honesty",
-          "a trustworthy voucher"
+          "a payment voucher",
+          "a meal voucher",
+          "redeem a voucher"
         ]
       }
     ]
@@ -530,8 +530,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈwɔrənti/",
-      "uk": "/ˈwɒrənti/"
+      "uk": "/ˈwɒr.ən.ti/",
+      "us": "/ˈwɔːr.ən.t̬i/"
     },
     "forms": [
       "warranties"
@@ -541,33 +541,33 @@
       {
         "id": "warranty",
         "pos": "n.",
-        "meaning": "正当理由",
+        "meaning": "保修保证：在规定期限内免费维修或更换有缺陷产品的承诺",
         "contexts": [
           {
-            "cloze": "Personal dislike is no ____ for punishment; only proven misconduct can justify disciplinary action.",
-            "translation": "个人厌恶不是惩罚的正当理由；只有证实的不当行为才能成为处分的依据。",
+            "cloze": "The faulty kettle is still under ____, so the manufacturer must repair it free.",
+            "translation": "这个出了故障的水壶仍在保修期内，因此制造商必须免费维修。",
             "level": 1
           },
           {
-            "cloze": "Mere suspicion provides no ____ for accusations; evidence, not guesswork, supplies a legitimate reason.",
-            "translation": "仅凭怀疑并不能为指控提供正当理由；证据而非猜测才能提供合理依据。",
+            "cloze": "The laptop's two-year ____ obliges its manufacturer to replace defective components at no charge.",
+            "translation": "这台笔记本电脑的两年保修保证要求制造商免费更换有缺陷的部件。",
             "level": 2
           },
           {
-            "cloze": "A minor disagreement offers no ____ for violence; it cannot justify attacking another person.",
-            "translation": "小小的分歧不能成为诉诸暴力的正当理由，不能使攻击他人的行为变得合理。",
+            "cloze": "Opening the sealed casing voids the ____, ending the manufacturer's promise of free repairs.",
+            "translation": "打开密封外壳会使保修保证失效，制造商免费维修的承诺也随之终止。",
             "level": 3
           }
         ],
         "distractors": [
-          "selection",
-          "tone",
-          "fortune"
+          "tradition",
+          "option",
+          "selection"
         ],
         "collocations": [
-          "no warranty for",
-          "without warranty",
-          "sufficient warranty for"
+          "under warranty",
+          "a two-year warranty",
+          "void the warranty"
         ]
       }
     ]
@@ -674,8 +674,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/wɔrf/",
-      "uk": "/wɔːf/"
+      "uk": "/wɔːf/",
+      "us": "/wɔːrf/"
     },
     "forms": [
       "wharves",
@@ -689,8 +689,8 @@
         "meaning": "码头",
         "contexts": [
           {
-            "cloze": "On harbor maps, ____ specifically denotes a waterside loading platform rather than the entire port facility.",
-            "translation": "在港口地图上，码头专指水边的装卸平台，而不是整个港口设施。",
+            "cloze": "A ____ is a fixed waterside platform for loading ships, not the surrounding harbor.",
+            "translation": "码头是水边供船舶装货的固定平台，而非周围的整个港口。",
             "level": 1
           },
           {
@@ -705,9 +705,9 @@
           }
         ],
         "distractors": [
-          "facility",
-          "chamber",
-          "input"
+          "mass",
+          "diamond",
+          "operator"
         ],
         "collocations": [
           "a cargo wharf",
@@ -909,8 +909,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/wɪtʃ/",
-      "uk": "/wɪtʃ/"
+      "uk": "/wɪtʃ/",
+      "us": "/wɪtʃ/"
     },
     "forms": [
       "witches"
@@ -933,15 +933,15 @@
             "level": 2
           },
           {
-            "cloze": "The story calls its spell-casting woman a ____, not a university teacher or an ordinary villager.",
-            "translation": "这个故事把其中会施法的女人称为巫婆，而不是大学教师或普通村民。",
+            "cloze": "In folklore, the term ____ denotes a woman believed to practise magic and cast spells.",
+            "translation": "在民间传说中，巫婆一词指被认为会使用魔法和施放咒语的女人。",
             "level": 3
           }
         ],
         "distractors": [
-          "professor",
-          "personnel",
-          "disaster"
+          "executive",
+          "branch",
+          "mass"
         ],
         "collocations": [
           "an evil witch",

@@ -197,41 +197,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/duː/",
-      "uk": "/djuː/"
+      "uk": "/djuː/",
+      "us": "/duː/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "due",
-        "pos": "n.",
-        "meaning": "应得的东西",
+        "pos": "adj.",
+        "meaning": "到期的",
         "contexts": [
           {
-            "cloze": "Give the inventor their ____ by acknowledging who created the device.",
-            "translation": "承认这台装置是谁创造的，给予发明者应得的认可。",
+            "cloze": "The rent falls ____ today; the lease requires payment before midnight.",
+            "translation": "租金今天到期；租约要求在午夜前付款。",
             "level": 1
           },
           {
-            "cloze": "The worker demanded their ____: full payment for every hour worked.",
-            "translation": "这名工人要求得到应得的报酬：每个工时都应全额付酬。",
+            "cloze": "The bill is ____ for payment on Friday, exactly thirty days after issue.",
+            "translation": "这笔账款于星期五到期应付，正好是账单开出后三十天。",
             "level": 2
           },
           {
-            "cloze": "Even critics must give the winner their ____ for such exceptional skill.",
-            "translation": "面对如此卓越的技艺，即使是批评者也必须给予获胜者应得的肯定。",
+            "cloze": "Under this contract, '____' means payable now because the specified payment date has arrived.",
+            "translation": "在这份合同中，“到期的”指由于规定的付款日期已到而现在应付的。",
             "level": 3
           }
         ],
         "distractors": [
-          "fund",
-          "failure",
-          "edition"
+          "actual",
+          "temporary",
+          "decent"
         ],
         "collocations": [
-          "give someone their due",
-          "get one's due",
-          "receive one's due"
+          "payment due",
+          "the amount due",
+          "due for payment"
         ]
       }
     ]
@@ -442,21 +442,21 @@
       {
         "id": "dye",
         "pos": "n.",
-        "meaning": "颜料",
+        "meaning": "染料",
         "contexts": [
           {
             "cloze": "The blue ____ soaked into the cotton, permanently changing its color.",
-            "translation": "蓝色颜料渗入棉布，永久改变了它的颜色。",
+            "translation": "蓝色染料渗入棉布，永久改变了它的颜色。",
             "level": 1
           },
           {
             "cloze": "Wear gloves because this fabric ____ can stain your skin.",
-            "translation": "请戴手套，因为这种织物颜料会使皮肤染色。",
+            "translation": "请戴手套，因为这种织物染料会使皮肤染色。",
             "level": 2
           },
           {
             "cloze": "She dissolved the powdered ____ in water before coloring the wool.",
-            "translation": "她先将粉状颜料溶于水，再给羊毛上色。",
+            "translation": "她先将粉状染料溶于水，再给羊毛上色。",
             "level": 3
           }
         ],
@@ -479,8 +479,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈdaɪnəsti/",
-      "uk": "/ˈdɪnəsti/"
+      "uk": "/ˈdɪnəsti/",
+      "us": "/ˈdaɪnəsti/"
     },
     "forms": [
       "dynasties"
@@ -493,25 +493,25 @@
         "meaning": "朝代",
         "contexts": [
           {
-            "cloze": "This ____ began when a new ruling family took control of the empire.",
-            "translation": "这个朝代始于一个新的统治家族掌控帝国之时。",
+            "cloze": "A ____ is a succession of hereditary rulers from one family, not a single reign.",
+            "translation": "朝代是同一家族的统治者世袭相承的统治时期，而不是一位君主的在位时期。",
             "level": 1
           },
           {
-            "cloze": "Successive emperors of this ____ passed the throne from father to son.",
-            "translation": "这个朝代的历任皇帝将皇位由父亲传给儿子。",
+            "cloze": "Historians divide imperial history into periods; each family's hereditary reign forms a separate ____.",
+            "translation": "历史学家将帝制历史划分为不同时期，每个家族世袭统治的时期构成一个独立的朝代。",
             "level": 2
           },
           {
-            "cloze": "The last emperor's defeat brought the three-hundred-year ____ to an end.",
-            "translation": "末代皇帝的战败结束了这个延续三百年的朝代。",
+            "cloze": "The vase dates from the Ming ____, the era of emperors from the Zhu family.",
+            "translation": "这只花瓶出自明朝，也就是朱氏家族的皇帝统治的时代。",
             "level": 3
           }
         ],
         "distractors": [
-          "drama",
-          "category",
-          "contest"
+          "network",
+          "bond",
+          "pattern"
         ],
         "collocations": [
           "the Ming dynasty",
@@ -623,41 +623,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɝːnɪst/",
-      "uk": "/ˈɜːnɪst/"
+      "uk": "/ˈɜːnɪst/",
+      "us": "/ˈɝːnɪst/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "earnest",
-        "pos": "n.",
-        "meaning": "定金",
+        "pos": "adj.",
+        "meaning": "认真的",
         "contexts": [
           {
-            "cloze": "The buyer paid ____ in cash, a deposit deducted from the agreed purchase price.",
-            "translation": "买方用现金支付了定金，这笔款项会从商定的购买价格中扣除。",
+            "cloze": "Be ____ about your promise: mean every word, and do not joke.",
+            "translation": "认真对待你的承诺：每个字都要出自真心，不要开玩笑。",
             "level": 1
           },
           {
-            "cloze": "The seller received ____ as an advance payment, not merely a written promise.",
-            "translation": "卖方收到的是作为预付款的定金，而不仅仅是一份书面承诺。",
+            "cloze": "You sound ____ about learning pottery, not playful; you genuinely intend to master the craft.",
+            "translation": "听起来你对学习陶艺是认真的，不是在闹着玩；你确实打算掌握这门手艺。",
             "level": 2
           },
           {
-            "cloze": "The contract required cash as ____ before the buyer could pay the remaining purchase price.",
-            "translation": "合同要求买方先以现金支付定金，然后才能支付剩余购款。",
+            "cloze": "Are you ____ about this proposal, or joking without any intention of following through?",
+            "translation": "你对这个提议是认真的，还是只在开玩笑，根本不打算付诸行动？",
             "level": 3
           }
         ],
         "distractors": [
-          "credit",
-          "guarantee",
-          "luxury"
+          "likely",
+          "effective",
+          "significant"
         ],
         "collocations": [
-          "pay earnest",
-          "receive earnest",
-          "cash as earnest"
+          "an earnest attitude",
+          "an earnest promise",
+          "earnest about your work"
         ]
       }
     ]

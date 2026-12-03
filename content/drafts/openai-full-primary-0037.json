@@ -98,38 +98,47 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪˈnɪʃiət/",
-      "uk": "/ɪˈnɪʃiət/"
+      "uk": "/ɪˈnɪʃ.i.eɪt/",
+      "us": "/ɪˈnɪʃ.i.eɪt/"
     },
+    "forms": [
+      "initiated",
+      "initiating",
+      "initiates"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "initiate",
-        "pos": "n.",
-        "meaning": "入会（该词无此名词义，无法据此编写练习）",
+        "pos": "v.",
+        "meaning": "开始",
         "contexts": [
           {
-            "cloze": "An ____ is someone newly admitted to a group, not the admission ceremony itself.",
-            "translation": "新入会者是刚被团体接纳的人，而不是入会仪式本身。",
+            "cloze": "Press this button to ____ the washing cycle; the machine will begin, not stop or wait.",
+            "translation": "按这个按钮启动洗涤程序，机器就会开始运行，而不是停止或等待。",
             "level": 1
           },
           {
-            "cloze": "Each ____ receives a membership card after joining the society for the first time.",
-            "translation": "每位新入会者首次加入该社团后都会收到会员卡。",
+            "cloze": "To ____ the discussion, ask the opening question and get the conversation started.",
+            "translation": "要开始讨论，就提出开场问题，让交谈开始。",
             "level": 2
           },
           {
-            "cloze": "The senior members teach every ____ the rules after welcoming them into the club.",
-            "translation": "资深会员欢迎每位新入会者加入俱乐部后，会向他们讲解规则。",
+            "cloze": "To ____ a chain reaction, trigger its first event rather than wait for it to happen.",
+            "translation": "要启动连锁反应，就触发它的第一个环节，而不是等待它自行发生。",
             "level": 3
           }
         ],
         "distractors": [
-          "lawyer",
-          "relationship",
-          "facility"
+          "determine",
+          "quit",
+          "delay"
         ],
-        "collocations": []
+        "collocations": [
+          "initiate a discussion",
+          "initiate a process",
+          "initiate a chain reaction"
+        ]
       }
     ]
   },
@@ -376,38 +385,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɪnsaɪt/",
-      "uk": "/ˈɪnsaɪt/"
+      "uk": "/ˈɪn.saɪt/",
+      "us": "/ˈɪn.saɪt/"
     },
+    "forms": [
+      "insights"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "insight",
         "pos": "n.",
-        "meaning": "察看（该参考义不符合此词的现代常用名词用法，无法据此提供准确、自然的例句。）",
+        "meaning": "洞察力",
         "contexts": [
           {
-            "cloze": "The researcher gained a profound ____ into the cause of the phenomenon.",
-            "translation": "研究人员对这一现象的原因有了深刻的察看。",
+            "cloze": "Her experience gave her ____ into why patients hid their fears behind jokes.",
+            "translation": "她的经历赋予她洞察力，让她明白病人为何用玩笑掩饰恐惧。",
             "level": 1
           },
           {
-            "cloze": "Her experience gave her unique ____ into the challenges faced by the community.",
-            "translation": "她的经历让她对社区面临的挑战有了独特的察看。",
+            "cloze": "His ____ into human motives helped him recognize the jealousy beneath her praise.",
+            "translation": "他对人类动机的洞察力帮助他识别出她的赞美背后隐藏的嫉妒。",
             "level": 2
           },
           {
-            "cloze": "The book offers valuable ____ into the history of the region.",
-            "translation": "这本书提供了对该地区历史的宝贵察看。",
+            "cloze": "With remarkable ____ into children's thinking, the teacher understood the reasoning behind their mistakes.",
+            "translation": "凭借对儿童思维的非凡洞察力，这位老师理解了他们犯错背后的推理过程。",
             "level": 3
           }
         ],
         "distractors": [
-          "passion",
-          "process",
-          "presence"
+          "reference",
+          "trick",
+          "comfort"
         ],
-        "collocations": []
+        "collocations": [
+          "insight into human nature",
+          "remarkable insight",
+          "show insight"
+        ]
       }
     ]
   },
@@ -464,8 +480,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɪnstɪŋkt/",
-      "uk": "/ˈɪnstɪŋkt/"
+      "uk": "/ˈɪnstɪŋkt/",
+      "us": "/ˈɪnstɪŋkt/"
     },
     "forms": [
       "instincts"
@@ -478,25 +494,25 @@
         "meaning": "本能",
         "contexts": [
           {
-            "cloze": "A newborn's sucking ____ is inborn, not learned through practice.",
-            "translation": "新生儿的吸吮本能是与生俱来的，并非通过练习学会的。",
+            "cloze": "A newborn's sucking ____ is an automatic urge, present from birth without training.",
+            "translation": "新生儿的吸吮本能是一种自发的冲动，与生俱来，无须训练。",
             "level": 1
           },
           {
-            "cloze": "The spider spins its first web by ____, although no spider has taught it.",
-            "translation": "蜘蛛凭本能织出第一张网，尽管没有蜘蛛教过它。",
+            "cloze": "The spider spins its first web by ____, following an inherited pattern without instruction.",
+            "translation": "蜘蛛凭本能织出第一张网，遵循遗传的模式，无须指导。",
             "level": 2
           },
           {
-            "cloze": "Newly hatched turtles crawl toward the sea by ____, without being shown the way.",
-            "translation": "刚孵化的海龟凭本能爬向大海，无须谁给它们带路。",
+            "cloze": "Newly hatched turtles find the sea by ____, an innate drive rather than learned knowledge.",
+            "translation": "刚孵化的海龟凭本能找到大海，靠的是先天的驱动力，而非后天学到的知识。",
             "level": 3
           }
         ],
         "distractors": [
-          "dawn",
-          "context",
-          "injury"
+          "commitment",
+          "depth",
+          "administration"
         ],
         "collocations": [
           "natural instinct",
@@ -797,8 +813,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌɪntəˈlektʃuəl/",
-      "uk": "/ˌɪntəˈlektʃuəl/"
+      "uk": "/ˌɪntəˈlektʃuəl/",
+      "us": "/ˌɪntəˈlektʃuəl/"
     },
     "forms": [
       "intellectuals"
@@ -808,28 +824,28 @@
       {
         "id": "intellectual",
         "pos": "n.",
-        "meaning": "有知识者",
+        "meaning": "知识分子（从事思想或智力活动的人）",
         "contexts": [
           {
-            "cloze": "The ____ was a widely read thinker who wrote essays on philosophy and culture.",
-            "translation": "这位知识分子是一位博览群书的思想者，撰写有关哲学与文化的文章。",
+            "cloze": "The term ____ denotes a thinker engaged in scholarly debate, not someone defined by shopping.",
+            "translation": "知识分子一词指参与学术辩论的思想者，而非以购物行为来界定的人。",
             "level": 1
           },
           {
-            "cloze": "As an ____, she earned respect for her learned essays and thoughtful public debates.",
-            "translation": "作为一名知识分子，她凭借学识渊博的文章和深思熟虑的公开辩论赢得了尊重。",
+            "cloze": "An ____ makes a vocation of critical thought and contributes to philosophical debate.",
+            "translation": "知识分子以批判性思考为业，并参与哲学辩论。",
             "level": 2
           },
           {
-            "cloze": "That ____ devoted his life to studying ideas and explaining complex arguments to ordinary readers.",
-            "translation": "那位知识分子毕生致力于研究思想，并向普通读者解释复杂的论证。",
+            "cloze": "As an ____, she develops social theories and publishes scholarly critiques of contemporary culture.",
+            "translation": "作为一名知识分子，她提出社会理论，并发表对当代文化的学术批评。",
             "level": 3
           }
         ],
         "distractors": [
-          "theory",
-          "chapter",
-          "clinic"
+          "consumer",
+          "foundation",
+          "element"
         ],
         "collocations": [
           "public intellectual",
@@ -941,44 +957,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌɪntɚˈmiːdiət/",
-      "uk": "/ˌɪntəˈmiːdiət/"
+      "uk": "/ˌɪn.təˈmiː.di.ət/",
+      "us": "/ˌɪn.t̬ɚˈmiː.di.ət/"
     },
-    "forms": [
-      "intermediates"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "intermediate",
-        "pos": "n.",
-        "meaning": "中间物",
+        "pos": "adj.",
+        "meaning": "中级的",
         "contexts": [
           {
-            "cloze": "An ____ forms from the reactant, then reacts further to produce the final compound.",
-            "translation": "一种中间物由反应物生成，然后继续反应，产生最终的化合物。",
+            "cloze": "This course is ____ in difficulty: above beginner level but below advanced level.",
+            "translation": "这门课程的难度属于中级，高于初级，但低于高级。",
             "level": 1
           },
           {
-            "cloze": "The chemist isolated an ____, a temporary compound consumed in the reaction's next step.",
-            "translation": "化学家分离出了一种中间物，即在下一步反应中被消耗的暂时性化合物。",
+            "cloze": "Choose the ____ level, meaning neither beginner nor advanced, but the stage between them.",
+            "translation": "选择中级水平，也就是既不是初级也不是高级，而是介于两者之间的阶段。",
             "level": 2
           },
           {
-            "cloze": "Unlike the final product, an ____ undergoes another chemical change before the reaction finishes.",
-            "translation": "与最终产物不同，中间物在反应结束前还会经历另一次化学变化。",
+            "cloze": "An ____ learner has moved beyond basic study but is not yet at an advanced level.",
+            "translation": "中级学习者已经超越基础学习阶段，但尚未达到高级水平。",
             "level": 3
           }
         ],
         "distractors": [
-          "trial",
-          "channel",
-          "loan"
+          "dramatic",
+          "annual",
+          "ultimate"
         ],
         "collocations": [
-          "reaction intermediate",
-          "chemical intermediate",
-          "unstable intermediate"
+          "intermediate level",
+          "an intermediate course",
+          "an intermediate learner"
         ]
       }
     ]
@@ -1037,8 +1050,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɪntɚvjuː/",
-      "uk": "/ˈɪntəvjuː/"
+      "uk": "/ˈɪntəvjuː/",
+      "us": "/ˈɪntɚvjuː/"
     },
     "forms": [
       "interviews"
@@ -1067,9 +1080,9 @@
           }
         ],
         "distractors": [
-          "trial",
-          "detective",
-          "channel"
+          "administration",
+          "union",
+          "payment"
         ],
         "collocations": [
           "job interview",
@@ -1130,8 +1143,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈaɪrəni/",
-      "uk": "/ˈaɪrəni/"
+      "uk": "/ˈaɪrəni/",
+      "us": "/ˈaɪrəni/"
     },
     "kind": "word",
     "senses": [
@@ -1151,15 +1164,15 @@
             "level": 2
           },
           {
-            "cloze": "Her praise was actually ____: she said “brilliant” to mean “stupid.”",
+            "cloze": "Her praise was actually ____: she said “brilliant” but meant “stupid”.",
             "translation": "她的赞美其实是反语：她说的是“聪明”，表达的却是“愚蠢”。",
             "level": 3
           }
         ],
         "distractors": [
-          "guarantee",
-          "threat",
-          "trial"
+          "commitment",
+          "depth",
+          "rate"
         ],
         "collocations": [
           "verbal irony",

@@ -150,8 +150,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkærɪdʒ/",
-      "uk": "/ˈkærɪdʒ/"
+      "uk": "/ˈkærɪdʒ/",
+      "us": "/ˈkærɪdʒ/"
     },
     "forms": [
       "carriages"
@@ -164,8 +164,8 @@
         "meaning": "马车",
         "contexts": [
           {
-            "cloze": "Two horses pulled the ____ along the cobbled street.",
-            "translation": "两匹马拉着马车沿鹅卵石街道前行。",
+            "cloze": "Two horses pulled the four-wheeled ____ while passengers sat inside.",
+            "translation": "两匹马拉着四轮马车，乘客坐在车内。",
             "level": 1
           },
           {
@@ -180,9 +180,9 @@
           }
         ],
         "distractors": [
-          "aircraft",
-          "chain",
-          "protection"
+          "journal",
+          "event",
+          "trial"
         ],
         "collocations": [
           "horse-drawn carriage",
@@ -294,44 +294,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkæri/",
-      "uk": "/ˈkæri/"
+      "uk": "/ˈkæri/",
+      "us": "/ˈkæri/"
     },
     "forms": [
-      "carries"
+      "carries",
+      "carried",
+      "carrying"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "carry",
-        "pos": "n.",
-        "meaning": "进位",
+        "pos": "v.",
+        "meaning": "携带",
         "contexts": [
           {
-            "cloze": "The teacher wrote a small ____ above the tens column after adding nine and seven.",
-            "translation": "老师把九和七相加后，在十位那一列上方写了一个小小的进位。",
+            "cloze": "I always ____ my passport in my inside pocket while travelling abroad.",
+            "translation": "在国外旅行时，我总是把护照随身带在内侧口袋里。",
             "level": 1
           },
           {
-            "cloze": "Adding two and three produces no ____, since their sum stays below ten.",
-            "translation": "二加三不产生进位，因为它们的和小于十。",
+            "cloze": "I must ____ this suitcase by its handle because its wheels are broken.",
+            "translation": "我必须握着提手提这个手提箱，因为它的轮子坏了。",
             "level": 2
           },
           {
-            "cloze": "When eight plus six makes fourteen, the ____ represents one extra ten.",
-            "translation": "八加六得十四时，进位表示多出的一个十。",
+            "cloze": "We ____ our water bottles in backpacks so our hands stay free during hikes.",
+            "translation": "徒步时，我们把水瓶带在背包里，这样就能腾出双手。",
             "level": 3
           }
         ],
         "distractors": [
-          "pattern",
-          "schedule",
-          "responsibility"
+          "capture",
+          "launch",
+          "purchase"
         ],
         "collocations": [
-          "a carry of one",
-          "generate a carry",
-          "no carry"
+          "carry a suitcase",
+          "carry a passport",
+          "carry something by hand"
         ]
       }
     ]
@@ -342,8 +344,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/kɑrt/",
-      "uk": "/kɑːt/"
+      "uk": "/kɑːt/",
+      "us": "/kɑrt/"
     },
     "forms": [
       "carts"
@@ -356,25 +358,25 @@
         "meaning": "二轮运货马车",
         "contexts": [
           {
-            "cloze": "The horse pulled a wooden ____ with two wheels along the muddy road.",
-            "translation": "马拉着一辆木制的二轮运货马车，沿着泥泞的道路前行。",
+            "cloze": "The horse pulled a two-wheeled ____, a simple vehicle loaded with hay.",
+            "translation": "马拉着一辆二轮运货马车，这种简易车辆上装满了干草。",
             "level": 1
           },
           {
-            "cloze": "They loaded hay onto a two-wheeled ____ and harnessed a horse to it.",
-            "translation": "他们把干草装上一辆二轮运货马车，并给它套上了一匹马。",
+            "cloze": "They loaded hay into a ____, a two-wheeled farm vehicle pulled by a horse.",
+            "translation": "他们把干草装进一辆二轮运货马车，这是一种由马拉动的两轮农用车辆。",
             "level": 2
           },
           {
-            "cloze": "Unlike a wagon with four wheels, this ____ has two and is horse-drawn.",
-            "translation": "与四轮货车不同，这辆运货马车有两个轮子，由马拉动。",
+            "cloze": "Unlike a four-wheeled wagon, a ____ is a two-wheeled vehicle traditionally pulled by a horse.",
+            "translation": "与四轮货车不同，二轮运货马车是一种传统上由马拉动的两轮车辆。",
             "level": 3
           }
         ],
         "distractors": [
-          "motor",
-          "platform",
-          "luxury"
+          "frame",
+          "image",
+          "length"
         ],
         "collocations": [
           "horse-drawn cart",
@@ -548,13 +550,13 @@
         "meaning": "演员阵容",
         "contexts": [
           {
-            "cloze": "The entire ____ returned to the stage and bowed after the play.",
-            "translation": "话剧结束后，全体演员回到舞台上鞠躬。",
+            "cloze": "The play's ____ includes every actor, from its leading star to performers with one spoken line.",
+            "translation": "这出戏的演员阵容包括每一位演员，从主演到只有一句台词的表演者。",
             "level": 1
           },
           {
-            "cloze": "Every member of the ____ memorized lines before rehearsals began.",
-            "translation": "排练开始前，演员阵容中的每位成员都背熟了台词。",
+            "cloze": "The director's ____ list pairs each actor with the character they play.",
+            "translation": "导演的演员阵容名单逐一列出每位演员及其扮演的角色。",
             "level": 2
           },
           {
@@ -564,7 +566,7 @@
           }
         ],
         "distractors": [
-          "union",
+          "audience",
           "image",
           "sequence"
         ],
@@ -596,25 +598,25 @@
         "meaning": "猫",
         "contexts": [
           {
-            "cloze": "The ____ purred softly while I stroked its fur.",
-            "translation": "我抚摸着猫的毛，它轻轻地发出呼噜声。",
+            "cloze": "The ____ purred softly and flexed its retractable claws while I stroked its fur.",
+            "translation": "我抚摸这只猫的毛时，它轻轻打着呼噜，还伸展着可以收回的爪子。",
             "level": 1
           },
           {
-            "cloze": "Our ____ caught a mouse and carried it into the kitchen.",
-            "translation": "我们家的猫捉到一只老鼠，把它叼进了厨房。",
+            "cloze": "Our furry ____ meowed before carrying a mouse into the kitchen.",
+            "translation": "我们那只毛茸茸的猫叫了一声，然后把一只老鼠叼进了厨房。",
             "level": 2
           },
           {
-            "cloze": "The hungry ____ meowed beside its empty food bowl.",
-            "translation": "那只饥饿的猫在空食碗旁喵喵叫。",
+            "cloze": "The ____ rubbed its whiskers against my hand and began to meow.",
+            "translation": "这只猫用胡须蹭着我的手，然后喵喵叫了起来。",
             "level": 3
           }
         ],
         "distractors": [
-          "image",
-          "property",
-          "sheet"
+          "dog",
+          "bird",
+          "horse"
         ],
         "collocations": [
           "pet cat",
@@ -771,8 +773,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkɔːʃən/",
-      "uk": "/ˈkɔːʃən/"
+      "uk": "/ˈkɔːʃən/",
+      "us": "/ˈkɔːʃən/"
     },
     "kind": "word",
     "senses": [
@@ -798,9 +800,9 @@
           }
         ],
         "distractors": [
-          "respect",
-          "tone",
-          "presentation"
+          "concept",
+          "mode",
+          "image"
         ],
         "collocations": [
           "with caution",
@@ -864,41 +866,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/siːs/",
-      "uk": "/siːs/"
+      "uk": "/siːs/",
+      "us": "/siːs/"
     },
+    "forms": [
+      "ceases",
+      "ceased",
+      "ceasing"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "cease",
-        "pos": "n.",
-        "meaning": "停止（用于短语，无休止地）",
+        "pos": "v.",
+        "meaning": "停止",
         "contexts": [
           {
-            "cloze": "The rain fell without ____ for days, never pausing even briefly.",
-            "translation": "雨连续下了好几天，连片刻都没有停过。",
+            "cloze": "Under the agreement, both armies must ____ firing and leave their guns silent.",
+            "translation": "根据协议，双方军队都必须停止射击，让枪炮不再发声。",
             "level": 1
           },
           {
-            "cloze": "They worked without ____ through the night, taking no breaks at all.",
-            "translation": "他们一整夜不停地工作，完全没有休息。",
+            "cloze": "The factory will ____ operating permanently on Friday; no production will continue after closure.",
+            "translation": "这家工厂将在星期五永久停止运营；关闭后将不再进行任何生产。",
             "level": 2
           },
           {
-            "cloze": "The alarm rang without ____ until someone finally disconnected its battery.",
-            "translation": "警报一直响个不停，直到终于有人断开了它的电池。",
+            "cloze": "The dripping should ____ completely after this repair, leaving the floor dry and silent.",
+            "translation": "这次修理之后，滴水应该会完全停止，地板将保持干燥，也不再有滴水声。",
             "level": 3
           }
         ],
         "distractors": [
-          "respect",
-          "draft",
-          "presentation"
+          "transfer",
+          "launch",
+          "charge"
         ],
         "collocations": [
-          "without cease",
-          "work without cease",
-          "rain without cease"
+          "cease firing",
+          "cease operating",
+          "cease production"
         ]
       }
     ]

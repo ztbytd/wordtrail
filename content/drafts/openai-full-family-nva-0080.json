@@ -74,20 +74,20 @@
             "level": 2
           },
           {
-            "cloze": "A physically ____ substance makes tissue sore or inflamed, even without causing an allergic reaction.",
-            "translation": "对身体有刺激性的物质即使不引起过敏反应，也会使组织疼痛或发炎。",
+            "cloze": "Calling a cream ____ to skin means it causes soreness, not that it contains synthetic ingredients.",
+            "translation": "说一种乳霜对皮肤有刺激性，是指它会引起疼痛，而不是指它含有合成成分。",
             "level": 3
           }
         ],
         "distractors": [
-          "internal",
-          "industrial",
-          "relevant"
+          "chemical",
+          "electrical",
+          "responsible"
         ],
         "collocations": [
           "irritating to the eyes",
           "irritating fumes",
-          "irritating substance"
+          "an irritating substance"
         ]
       }
     ]
@@ -716,9 +716,9 @@
           }
         ],
         "distractors": [
-          "element",
-          "episode",
-          "fault"
+          "process",
+          "respect",
+          "debt"
         ],
         "collocations": [
           "an outward manifestation",
@@ -1064,15 +1064,15 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/ˌmetəˈbɒlɪk/",
-      "us": "/ˌmetəˈbɑːlɪk/"
+      "uk": "/met.əˈbɒl.ɪk/",
+      "us": "/met̬.əˈbɑː.lɪk/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "metabolic",
         "pos": "adj.",
-        "meaning": "变化的（该参考释义需限定为生物体内的新陈代谢变化；不能泛指一般变化）",
+        "meaning": "新陈代谢的",
         "contexts": [
           {
             "cloze": "Basal ____ rate measures energy use at rest within a living body, not machine output.",
@@ -1080,25 +1080,25 @@
             "level": 1
           },
           {
-            "cloze": "A ____ pathway links enzyme-controlled chemical reactions within living cells, rather than components in an electrical circuit.",
-            "translation": "代谢途径连接活细胞内由酶控制的化学反应，而不是电路中的元件。",
+            "cloze": "A ____ pathway links enzyme-controlled chemical reactions that convert nutrients into energy inside living cells.",
+            "translation": "代谢途径将活细胞内由酶控制、把营养物质转化为能量的化学反应联系起来。",
             "level": 2
           },
           {
-            "cloze": "The term ____ describes the body's chemical conversion of nutrients, not factory production or electrical signal processing.",
-            "translation": "代谢这一术语描述身体对营养物质的化学转化，而不是工厂生产或电信号处理。",
+            "cloze": "The patient's ____ disorder prevents an enzyme from breaking down nutrients, causing toxic substances to accumulate.",
+            "translation": "这位患者的代谢紊乱使一种酶无法分解营养物质，导致有毒物质积累。",
             "level": 3
           }
         ],
         "distractors": [
-          "industrial",
-          "electronic",
-          "rough"
+          "economic",
+          "electrical",
+          "practical"
         ],
         "collocations": [
-          "metabolic changes",
-          "metabolic rate",
-          "a metabolic pathway"
+          "basal metabolic rate",
+          "metabolic pathway",
+          "metabolic disorder"
         ]
       }
     ]

@@ -335,38 +335,42 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌoʊvərˈnaɪt/",
-      "uk": "/ˌəʊvəˈnaɪt/"
+      "uk": "/ˌəʊvəˈnaɪt/",
+      "us": "/ˌoʊvɚˈnaɪt/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "overnight",
-        "pos": "n.",
-        "meaning": "参考义项需核对：“前一天晚上”不是该词的常见名词义，无法据此编写符合要求的练习。",
+        "pos": "adv.",
+        "meaning": "整夜",
         "contexts": [
           {
-            "cloze": "By ____ the candle had burned down; this means the evening before, not a stay.",
-            "translation": "到前一天晚上，蜡烛已经烧短了；这里指前一晚，而不是住宿。",
+            "cloze": "Let the beans soak ____, meaning all night rather than just a few minutes.",
+            "translation": "让豆子浸泡整夜，也就是泡一整个晚上，而不是只泡几分钟。",
             "level": 1
           },
           {
-            "cloze": "He arrived on the ____ of the feast, meaning its preceding evening rather than morning.",
-            "translation": "他在宴会前一天晚上到达，指的是此前的傍晚而不是早晨。",
+            "cloze": "The guard worked ____, meaning continuously from sunset until sunrise, not during daylight.",
+            "translation": "这名警卫整夜工作，也就是从日落一直工作到日出，而不是在白天工作。",
             "level": 2
           },
           {
-            "cloze": "The diary dates the visit to ____: the previous evening, not a hotel's nightly booking.",
-            "translation": "日记把拜访时间记为前一天晚上，指前一个傍晚，而不是旅馆的一晚预订。",
+            "cloze": "Keep the heater running ____, that is, through the entire night, switching it off at dawn.",
+            "translation": "让暖气整夜开着，也就是整个夜间都保持运行，到黎明时再关掉。",
             "level": 3
           }
         ],
         "distractors": [
-          "reference",
-          "section",
-          "atmosphere"
+          "shortly",
+          "hitherto",
+          "now"
         ],
-        "collocations": []
+        "collocations": [
+          "soak overnight",
+          "work overnight",
+          "stay overnight"
+        ]
       }
     ]
   },
@@ -376,36 +380,39 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈoʊvərsaɪt/",
-      "uk": "/ˈəʊvəsaɪt/"
+      "uk": "/ˈəʊ.və.saɪt/",
+      "us": "/ˈoʊ.vɚ.saɪt/"
     },
+    "forms": [
+      "oversights"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "oversight",
         "pos": "n.",
-        "meaning": "参考义项需核对：“勘漏”与该词的常见名词义不对应，无法在不更改指定释义的情况下编写准确练习。",
+        "meaning": "疏忽",
         "contexts": [
           {
             "cloze": "The missing comma was an ____: an accidental omission, not a deliberate editorial choice.",
-            "translation": "漏掉的逗号是一处勘漏：这是无意的遗漏，而不是编辑有意作出的选择。",
+            "translation": "漏掉逗号是一次疏忽：这是无意的遗漏，而不是编辑有意作出的选择。",
             "level": 1
           },
           {
             "cloze": "Leaving her name off the list was an ____, since everyone invited should appear.",
-            "translation": "名单漏掉她的名字是一处勘漏，因为所有受邀者都应该列在上面。",
+            "translation": "名单漏掉她的名字是一次疏忽，因为所有受邀者都应该列在上面。",
             "level": 2
           },
           {
             "cloze": "An ____ left one page unnumbered; the printer had simply forgotten that page.",
-            "translation": "一处勘漏使一页没有页码；印刷者只是忘记了那一页。",
+            "translation": "一次疏忽导致一页没有页码；印刷工只是忘了那一页。",
             "level": 3
           }
         ],
         "distractors": [
-          "damage",
-          "title",
-          "reference"
+          "identity",
+          "tone",
+          "therapy"
         ],
         "collocations": [
           "an accidental oversight",
@@ -700,8 +707,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/pæk/",
-      "uk": "/pæk/"
+      "uk": "/pæk/",
+      "us": "/pæk/"
     },
     "forms": [
       "packs"
@@ -719,8 +726,8 @@
             "level": 1
           },
           {
-            "cloze": "This ____ consists entirely of folded blankets bound tightly with string.",
-            "translation": "这个包裹完全由用绳子紧紧捆在一起的折叠毯子组成。",
+            "cloze": "I untied the ____ and unwrapped its paper covering to take out the clothes.",
+            "translation": "我解开包裹，拆掉外面的包装纸，取出衣服。",
             "level": 2
           },
           {
@@ -730,9 +737,9 @@
           }
         ],
         "distractors": [
-          "device",
-          "crew",
-          "flash"
+          "diamond",
+          "pattern",
+          "format"
         ],
         "collocations": [
           "a small pack",
@@ -844,8 +851,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/pæd/",
-      "uk": "/pæd/"
+      "uk": "/pæd/",
+      "us": "/pæd/"
     },
     "forms": [
       "pads"
@@ -859,7 +866,7 @@
         "contexts": [
           {
             "cloze": "The ____ was simply cotton compressed into a soft square to fill the hollow.",
-            "translation": "填补用的软垫只是压成柔软方块的棉花，用来填满凹处。",
+            "translation": "这块用于填补的垫料只是压成柔软方块的棉花，用来填满凹处。",
             "level": 1
           },
           {
@@ -874,9 +881,9 @@
           }
         ],
         "distractors": [
-          "device",
-          "addition",
-          "flash"
+          "branch",
+          "foundation",
+          "apartment"
         ],
         "collocations": [
           "a foam pad",
@@ -937,8 +944,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/peɪdʒ/",
-      "uk": "/peɪdʒ/"
+      "uk": "/peɪdʒ/",
+      "us": "/peɪdʒ/"
     },
     "forms": [
       "pages"
@@ -961,15 +968,15 @@
             "level": 2
           },
           {
-            "cloze": "Write your name at the top of the ____, directly above its printed page number.",
+            "cloze": "Write your name at the top of the ____, directly above its printed number.",
             "translation": "在这一页的顶端写上你的名字，就写在印好的页码正上方。",
             "level": 3
           }
         ],
         "distractors": [
-          "advance",
-          "delivery",
-          "candidate"
+          "expression",
+          "brand",
+          "incident"
         ],
         "collocations": [
           "turn a page",

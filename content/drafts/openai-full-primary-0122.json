@@ -386,8 +386,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈveriəbəl/",
-      "uk": "/ˈveəriəbəl/"
+      "uk": "/ˈveəriəbəl/",
+      "us": "/ˈveriəbəl/"
     },
     "forms": [
       "variables"
@@ -397,33 +397,33 @@
       {
         "id": "variable",
         "pos": "n.",
-        "meaning": "易变的事物",
+        "meaning": "变量（数学中可取不同数值的量）",
         "contexts": [
           {
-            "cloze": "Fuel cost is a ____ in our budget, rising and falling with market prices.",
-            "translation": "燃料成本是我们预算中的一个易变因素，会随市场价格涨跌。",
+            "cloze": "In algebra, a ____ represents a number whose value can change, unlike a constant.",
+            "translation": "在代数中，变量表示数值可以变化的数，与常量不同。",
             "level": 1
           },
           {
-            "cloze": "Travel time remains a ____ because traffic changes unpredictably from one morning to another.",
-            "translation": "出行时间仍是一个易变因素，因为每天早晨的交通状况都变化莫测。",
+            "cloze": "This equation contains one ____; replacing its letter with six makes both sides equal.",
+            "translation": "这个方程含有一个变量，用六替换代表它的字母后，等式两边相等。",
             "level": 2
           },
           {
-            "cloze": "Crop yield is a ____ rather than a fixed quantity, changing with rainfall.",
-            "translation": "作物产量是一个易变因素，而非固定的数量，会随降雨量变化。",
+            "cloze": "In this formula, the ____ can take any real value, while the constant stays fixed.",
+            "translation": "在这个公式中，变量可以取任意实数值，而常量保持不变。",
             "level": 3
           }
         ],
         "distractors": [
-          "explanation",
-          "description",
-          "access"
+          "trial",
+          "variety",
+          "foundation"
         ],
         "collocations": [
-          "an important variable",
-          "an unpredictable variable",
-          "a key variable"
+          "an independent variable",
+          "a dependent variable",
+          "the value of a variable"
         ]
       }
     ]
@@ -512,7 +512,7 @@
           }
         ],
         "distractors": [
-          "operator",
+          "chef",
           "actor",
           "counter"
         ],
@@ -701,7 +701,7 @@
           }
         ],
         "distractors": [
-          "process",
+          "contest",
           "collection",
           "finance"
         ],

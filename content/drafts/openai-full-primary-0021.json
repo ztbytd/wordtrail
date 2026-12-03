@@ -242,8 +242,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/dɑt/",
-      "uk": "/dɒt/"
+      "uk": "/dɒt/",
+      "us": "/dɑt/"
     },
     "forms": [
       "dots"
@@ -256,8 +256,8 @@
         "meaning": "点",
         "contexts": [
           {
-            "cloze": "Place a ____ above the lowercase letter i, not a long stroke.",
-            "translation": "在小写字母艾的上方加一个点，而不是一道长笔画。",
+            "cloze": "Place a tiny round ____ above the line, not a long stroke.",
+            "translation": "在横线上方画一个小圆点，而不是一道长笔画。",
             "level": 1
           },
           {
@@ -272,13 +272,13 @@
           }
         ],
         "distractors": [
-          "region",
-          "neighborhood",
-          "movement"
+          "index",
+          "scale",
+          "pipe"
         ],
         "collocations": [
           "a small dot",
-          "a decimal dot",
+          "a black dot",
           "a dot of ink"
         ]
       }
@@ -311,8 +311,8 @@
             "level": 2
           },
           {
-            "cloze": "They promised me ____: two tickets instead of one, at no extra cost.",
-            "translation": "他们答应给我两倍的票：两张而不是一张，而且不额外收费。",
+            "cloze": "I was paid ____, exactly twice the amount I had originally requested.",
+            "translation": "我拿到的报酬是我原先要求金额的两倍。",
             "level": 3
           }
         ],
@@ -431,41 +431,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌdaʊnˈstɛrz/",
-      "uk": "/ˌdaʊnˈsteəz/"
+      "uk": "/ˌdaʊnˈsteəz/",
+      "us": "/ˌdaʊnˈsterz/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "downstairs",
-        "pos": "n.",
-        "meaning": "楼下",
+        "pos": "adv.",
+        "meaning": "在楼下",
         "contexts": [
           {
-            "cloze": "The ____ and upstairs are connected by a single indoor staircase.",
-            "translation": "楼下和楼上由一道室内楼梯相连。",
+            "cloze": "The kitchen is one floor ____, directly beneath this upstairs bedroom.",
+            "translation": "厨房在楼下一层，就在楼上这间卧室的正下方。",
             "level": 1
           },
           {
-            "cloze": "We rent only the ____; another family lives on the floor directly above us.",
-            "translation": "我们只租了楼下；另一家人住在我们正上方的楼层。",
+            "cloze": "My room is two floors ____, directly below yours in the same building.",
+            "translation": "我的房间在楼下两层，在同一栋楼里，位于你房间的正下方。",
             "level": 2
           },
           {
-            "cloze": "The ____ has two rooms, directly beneath the two bedrooms upstairs.",
-            "translation": "楼下有两个房间，就在楼上两间卧室的正下方。",
+            "cloze": "Our neighbors live directly ____ from us, beneath our apartment rather than beside it.",
+            "translation": "我们的邻居就住在我们楼下，在我们公寓的正下方，而不是旁边。",
             "level": 3
           }
         ],
         "distractors": [
-          "region",
-          "neighborhood",
-          "academy"
+          "behind",
+          "apart",
+          "atop"
         ],
         "collocations": [
-          "the whole downstairs",
-          "the downstairs of the house",
-          "rent the downstairs"
+          "be downstairs",
+          "wait downstairs",
+          "live downstairs"
         ]
       }
     ]
@@ -476,8 +476,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌdaʊnˈtaʊn/",
-      "uk": "/ˌdaʊnˈtaʊn/"
+      "uk": "/ˌdaʊnˈtaʊn/",
+      "us": "/ˌdaʊnˈtaʊn/"
     },
     "forms": [
       "downtowns"
@@ -495,8 +495,8 @@
             "level": 1
           },
           {
-            "cloze": "Unlike the suburbs, the ____ occupies the city's busy commercial center.",
-            "translation": "与郊区不同，市中心区位于城市繁忙的商业中心。",
+            "cloze": "The ____ is the city's central commercial district, not its residential outskirts.",
+            "translation": "市中心区是城市中心的商业区域，而不是外围的住宅区。",
             "level": 2
           },
           {
@@ -506,9 +506,9 @@
           }
         ],
         "distractors": [
-          "trail",
-          "corporation",
-          "limit"
+          "network",
+          "column",
+          "addition"
         ],
         "collocations": [
           "a busy downtown",
@@ -1046,8 +1046,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/draɪv/",
-      "uk": "/draɪv/"
+      "uk": "/draɪv/",
+      "us": "/draɪv/"
     },
     "forms": [
       "drives"
@@ -1057,7 +1057,7 @@
       {
         "id": "drive",
         "pos": "n.",
-        "meaning": "驾车；驾车出行",
+        "meaning": "驾车",
         "contexts": [
           {
             "cloze": "The hospital is a ten-minute ____ away if you take the car.",
@@ -1076,9 +1076,9 @@
           }
         ],
         "distractors": [
-          "adventure",
-          "highway",
-          "location"
+          "surgery",
+          "pattern",
+          "addition"
         ],
         "collocations": [
           "go for a drive",

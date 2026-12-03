@@ -101,8 +101,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/raʊnd/",
-      "uk": "/raʊnd/"
+      "uk": "/raʊnd/",
+      "us": "/raʊnd/"
     },
     "forms": [
       "rounds"
@@ -112,7 +112,7 @@
       {
         "id": "round",
         "pos": "n.",
-        "meaning": "圆",
+        "meaning": "圆；圆形的一块",
         "contexts": [
           {
             "cloze": "She shaped the dough into a flat ____, making its edge perfectly circular.",
@@ -120,25 +120,25 @@
             "level": 1
           },
           {
-            "cloze": "Arrange the stones in a ____, each equally distant from the center.",
-            "translation": "把石头摆成一个圆，让每块石头到圆心的距离相等。",
+            "cloze": "Use a circular cutter to cut a ____ of pastry, not a square.",
+            "translation": "用圆形切模切出一块圆形酥皮，而不是方形酥皮。",
             "level": 2
           },
           {
-            "cloze": "The dancers stood in a ____, joining hands to complete the circle.",
-            "translation": "舞者们站成一个圆，手拉着手围成完整的圆圈。",
+            "cloze": "In baking, a ____ means a circular piece of dough, not its supporting bottom surface.",
+            "translation": "在烘焙中，圆指一块圆形面团，而不是其起支撑作用的底面。",
             "level": 3
           }
         ],
         "distractors": [
-          "signal",
-          "application",
-          "performance"
+          "budget",
+          "division",
+          "format"
         ],
         "collocations": [
           "a flat round",
           "a round of dough",
-          "stand in a round"
+          "a round of pastry"
         ]
       }
     ]
@@ -149,8 +149,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/raʊz/",
-      "uk": "/raʊz/"
+      "uk": "/raʊz/",
+      "us": "/raʊz/"
     },
     "forms": [
       "rouses"
@@ -160,33 +160,32 @@
       {
         "id": "rouse",
         "pos": "n.",
-        "meaning": "觉醒",
+        "meaning": "觉醒（罕见旧式名词义，并非现代常用表达；以下仅展示这一受限用法）",
         "contexts": [
           {
-            "cloze": "His ____ from deep sleep was gradual; he opened his eyes and stretched.",
-            "translation": "他从沉睡中慢慢醒来，睁开眼睛，伸了个懒腰。",
+            "cloze": "In this archaic account, his ____ from sleep marks the return of consciousness.",
+            "translation": "在这篇使用古旧措辞的记述中，他从睡梦中的觉醒标志着意识的恢复。",
             "level": 1
           },
           {
-            "cloze": "The baby's ____ from sleep began with a yawn and ended her nap.",
-            "translation": "女婴打了个哈欠，从睡梦中醒来，结束了小睡。",
+            "cloze": "The old tale describes a ____ from slumber: closed eyes open, and the sleeper becomes conscious.",
+            "translation": "这则古老的故事描述了从睡梦中的觉醒：闭着的眼睛睁开，睡着的人恢复了意识。",
             "level": 2
           },
           {
-            "cloze": "At dawn, her ____ from slumber brought her back to full consciousness.",
-            "translation": "黎明时，她从睡梦中醒来，恢复了完全清醒的状态。",
+            "cloze": "Here, the rare noun '____' means awakening from sleep, not a dream experienced while asleep.",
+            "translation": "这里，这个罕见名词指从睡梦中的觉醒，而不是睡着时做的梦。",
             "level": 3
           }
         ],
         "distractors": [
-          "lack",
-          "advance",
-          "feedback"
+          "existence",
+          "possibility",
+          "career"
         ],
         "collocations": [
           "a rouse from sleep",
-          "a gradual rouse",
-          "a gentle rouse"
+          "a rouse from slumber"
         ]
       }
     ]
@@ -293,44 +292,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈrɔɪəl/",
-      "uk": "/ˈrɔɪəl/"
+      "uk": "/ˈrɔɪəl/",
+      "us": "/ˈrɔɪəl/"
     },
-    "forms": [
-      "royals"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "royal",
-        "pos": "n.",
-        "meaning": "王室",
+        "pos": "adj.",
+        "meaning": "皇家的",
         "contexts": [
           {
-            "cloze": "A ____ belongs to a king's family by birth, not through professional training.",
-            "translation": "王室成员凭出身属于国王的家族，而不是通过职业培训获得这一身份。",
+            "cloze": "The family is ____ by descent: its head inherits the crown.",
+            "translation": "这个家族因血统而属于王室，家族首领继承王位。",
             "level": 1
           },
           {
-            "cloze": "Unlike an elected president, a ____ inherits status through membership in a ruling family.",
-            "translation": "与民选总统一样的情况不同，王室成员凭统治家族成员的身份继承地位。",
+            "cloze": "Only the monarch can grant ____ assent, the formal approval of a law.",
+            "translation": "只有君主才能给予御准，即对法律的正式批准。",
             "level": 2
           },
           {
-            "cloze": "Hereditary membership in the monarchy makes someone a ____, regardless of any professional qualifications.",
-            "translation": "君主家族的世袭成员身份使一个人成为王室成员，与任何职业资格无关。",
+            "cloze": "The seal is ____ rather than governmental: it identifies the monarch personally.",
+            "translation": "这枚印章属于皇家而非政府，标明的是君主本人的身份。",
             "level": 3
           }
         ],
         "distractors": [
-          "expert",
-          "target",
-          "loan"
+          "central",
+          "prime",
+          "decent"
         ],
         "collocations": [
-          "a young royal",
-          "a senior royal",
-          "a visiting royal"
+          "royal family",
+          "royal palace",
+          "royal assent"
         ]
       }
     ]

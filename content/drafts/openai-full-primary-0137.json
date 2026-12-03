@@ -354,8 +354,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/rɑːb/",
-      "uk": "/rɒb/"
+      "uk": "/rɒb/",
+      "us": "/rɑːb/"
     },
     "forms": [
       "robs",
@@ -371,7 +371,7 @@
         "contexts": [
           {
             "cloze": "The masked thief tried to ____ the cashier of cash by threatening her with a knife.",
-            "translation": "蒙面窃贼试图用刀威胁收银员，抢走她手里的现金。",
+            "translation": "蒙面窃贼试图用刀威胁收银员，抢走她的现金。",
             "level": 1
           },
           {
@@ -380,15 +380,15 @@
             "level": 2
           },
           {
-            "cloze": "A burglar may ____ a house while its owner sleeps, taking jewelry without permission.",
-            "translation": "入室窃贼可能趁房主睡觉时盗窃住宅，擅自拿走珠宝。",
+            "cloze": "Armed thieves may ____ train passengers of their jewelry, forcing them to surrender it at gunpoint.",
+            "translation": "持械窃贼可能用枪威逼火车乘客交出珠宝，从而抢走他们的珠宝。",
             "level": 3
           }
         ],
         "distractors": [
-          "assume",
-          "deserve",
-          "appreciate"
+          "release",
+          "purchase",
+          "earn"
         ],
         "collocations": [
           "rob a bank",
@@ -855,14 +855,14 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/soʊ/",
-      "uk": "/səʊ/"
+      "uk": "/səʊ/",
+      "us": "/soʊ/"
     },
     "forms": [
       "sews",
-      "sewing",
       "sewed",
-      "sewn"
+      "sewn",
+      "sewing"
     ],
     "kind": "word",
     "senses": [
@@ -889,8 +889,8 @@
         ],
         "distractors": [
           "purchase",
-          "replace",
-          "load"
+          "submit",
+          "release"
         ],
         "collocations": [
           "sew a seam",

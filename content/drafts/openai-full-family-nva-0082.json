@@ -53,7 +53,7 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/ˌpætriˈɒtɪk/",
+      "uk": "/ˌpæt riˈɒtɪk/",
       "us": "/ˌpeɪtriˈɑːtɪk/"
     },
     "kind": "word",
@@ -64,25 +64,25 @@
         "meaning": "爱国的",
         "contexts": [
           {
-            "cloze": "Her speech was fiercely ____, celebrating her homeland and urging loyalty to its flag.",
-            "translation": "她的演讲充满强烈的爱国情怀，赞颂祖国并号召人们忠于国旗。",
+            "cloze": "Calling a song ____ identifies national devotion as its theme, not its musical style or familiarity.",
+            "translation": "称一首歌为爱国歌曲，是在指出它以忠于国家为主题，而不是说明其音乐风格或熟悉程度。",
             "level": 1
-          },
-          {
-            "cloze": "Calling the anthem ____, he explained that its lyrics express love for our country.",
-            "translation": "他说这首颂歌是爱国的，并解释说歌词表达了对我们国家的热爱。",
-            "level": 2
           },
           {
             "cloze": "Here, a ____ citizen means someone devoted to their country, not merely polite to others.",
             "translation": "这里，爱国的公民指的是忠于自己国家的人，而不仅仅是待人有礼貌的人。",
+            "level": 2
+          },
+          {
+            "cloze": "Describing a speech as ____ means it expresses love of country, not that it is historically important.",
+            "translation": "说一篇演讲是爱国的，是指它表达了对祖国的热爱，而不是说它具有历史重要性。",
             "level": 3
           }
         ],
         "distractors": [
-          "civil",
-          "mature",
-          "permanent"
+          "musical",
+          "classic",
+          "unknown"
         ],
         "collocations": [
           "patriotic songs",
@@ -307,20 +307,20 @@
             "level": 1
           },
           {
-            "cloze": "Museums aim to ____ traditional crafts, ensuring their continued existence rather than merely describing them.",
-            "translation": "博物馆旨在使传统工艺永存，确保它们继续存在，而不只是描述它们。",
+            "cloze": "To ____ traditional crafts means to ensure their survival, not merely recognize or remember them.",
+            "translation": "使传统工艺永存，意味着确保它们延续下去，而不仅仅是辨认或记住它们。",
             "level": 2
           },
           {
-            "cloze": "These archives will ____ her legacy, keeping it alive long after everyone who knew her has died.",
-            "translation": "这些档案将使她留下的精神遗产永存，在所有认识她的人去世后仍让它延续。",
+            "cloze": "To ____ a legacy is to make it endure indefinitely, not simply remember its creator.",
+            "translation": "使一份遗产永存，就是让它永久延续，而不只是记住它的创造者。",
             "level": 3
           }
         ],
         "distractors": [
-          "define",
-          "remove",
-          "settle"
+          "identify",
+          "recall",
+          "determine"
         ],
         "collocations": [
           "perpetuate a tradition",
@@ -501,9 +501,9 @@
           }
         ],
         "distractors": [
-          "guilty",
-          "odd",
-          "typical"
+          "sensitive",
+          "accurate",
+          "ideal"
         ],
         "collocations": [
           "preoccupied with worry",

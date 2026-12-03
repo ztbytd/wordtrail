@@ -101,8 +101,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/θrʌst/",
-      "uk": "/θrʌst/"
+      "uk": "/θrʌst/",
+      "us": "/θrʌst/"
     },
     "forms": [
       "thrusts"
@@ -116,7 +116,7 @@
         "contexts": [
           {
             "cloze": "In fencing, a ____ is a straight stabbing attack, not a sideways cut.",
-            "translation": "在击剑中，直刺是向前刺出的进攻，而不是向侧面劈砍。",
+            "translation": "在击剑中，一刺是直向刺出的进攻，而不是向侧面劈砍。",
             "level": 1
           },
           {
@@ -131,9 +131,9 @@
           }
         ],
         "distractors": [
-          "cycle",
-          "episode",
-          "combination"
+          "maintenance",
+          "access",
+          "distribution"
         ],
         "collocations": [
           "a sword thrust",
@@ -386,44 +386,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈtaɪdi/",
-      "uk": "/ˈtaɪdi/"
+      "uk": "/ˈtaɪdi/",
+      "us": "/ˈtaɪdi/"
     },
     "forms": [
-      "tidies"
+      "tidier",
+      "tidiest"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "tidy",
-        "pos": "n.",
-        "meaning": "椅子的背罩",
+        "pos": "adj.",
+        "meaning": "整齐的",
         "contexts": [
           {
-            "cloze": "A lace ____ covers the chair's back, protecting its upholstery from hair oil.",
-            "translation": "一个蕾丝椅背罩盖在椅背上，保护椅面的软包织物不沾上发油。",
+            "cloze": "In this description, '____' means neatly arranged, with nothing scattered or out of place.",
+            "translation": "在这段描述中，“整齐的”指摆放有序的，没有东西散落或放错位置。",
             "level": 1
           },
           {
-            "cloze": "She draped a crocheted ____ over the armchair's back to keep the fabric clean.",
-            "translation": "她把一个钩织的椅背罩搭在扶手椅背上，让面料保持干净。",
+            "cloze": "The room is ____ in the sense of orderly: everything is in its proper place.",
+            "translation": "这个房间很整齐，说的是井然有序：每样东西都放在适当的位置。",
             "level": 2
           },
           {
-            "cloze": "The chair's removable ____ catches hair grease and can be washed separately from the upholstery.",
-            "translation": "这把椅子可拆卸的椅背罩能挡住头发上的油脂，并可与软包织物分开清洗。",
+            "cloze": "Calling this cupboard '____' describes its neat arrangement, not its quality; nothing is jumbled inside.",
+            "translation": "称这个橱柜“整齐”是在描述其内部摆放有序，而非质量好坏；里面没有东西杂乱堆放。",
             "level": 3
           }
         ],
         "distractors": [
-          "pipe",
-          "construction",
-          "estate"
+          "decent",
+          "horrible",
+          "constant"
         ],
         "collocations": [
-          "a lace tidy",
-          "a crocheted tidy",
-          "a chair tidy"
+          "tidy room",
+          "tidy desk",
+          "keep tidy"
         ]
       }
     ]

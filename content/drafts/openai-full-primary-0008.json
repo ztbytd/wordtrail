@@ -29,8 +29,8 @@
             "level": 2
           },
           {
-            "cloze": "Our desk ____ displays today's date above a small grid of this month's dates.",
-            "translation": "我们的台历在本月日期的小方格表上方显示今天的日期。",
+            "cloze": "Our desk ____ has twelve monthly pages, and we turn one each month.",
+            "translation": "我们的台历有十二张月历页，每个月翻过一张。",
             "level": 3
           }
         ],
@@ -120,13 +120,13 @@
             "level": 1
           },
           {
-            "cloze": "She cupped her hands around her mouth to make her ____ louder.",
-            "translation": "她把双手拢在嘴边，让自己的呼叫声更响亮。",
+            "cloze": "Her loud ____ of 'Help!' brought rescuers running toward the sound.",
+            "translation": "她高声呼叫“救命！”，引得救援人员循声赶来。",
             "level": 2
           },
           {
-            "cloze": "His repeated ____ of my name finally woke me from sleep.",
-            "translation": "他反复呼叫我的名字，终于把我从睡梦中叫醒了。",
+            "cloze": "His ____ of 'Tom!' was a one-word shout to summon me across the street.",
+            "translation": "他呼叫一声“汤姆！”，隔着街喊我过去。",
             "level": 3
           }
         ],
@@ -527,44 +527,48 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkænsəl/",
-      "uk": "/ˈkænsəl/"
+      "uk": "/ˈkænsəl/",
+      "us": "/ˈkænsəl/"
     },
     "forms": [
-      "cancels"
+      "cancels",
+      "canceled",
+      "cancelled",
+      "canceling",
+      "cancelling"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "cancel",
-        "pos": "n.",
+        "pos": "v.",
         "meaning": "取消",
         "contexts": [
           {
-            "cloze": "We had a last-minute ____, so your appointment can move to noon.",
-            "translation": "有人在最后一刻取消了预约，所以你的预约可以改到中午。",
+            "cloze": "Please ____ my appointment entirely; I no longer need treatment or want another date.",
+            "translation": "请彻底取消我的预约；我不再需要治疗，也不想另约日期。",
             "level": 1
           },
           {
-            "cloze": "The restaurant offered us a table after a last-minute ____ freed one.",
-            "translation": "有人在最后一刻取消预订，空出了一张桌子，餐厅便将它安排给了我们。",
+            "cloze": "We must ____ tonight's concert, not reschedule it; all ticket holders will receive refunds.",
+            "translation": "我们必须取消今晚的音乐会，而不是改期；所有持票者都将获得退款。",
             "level": 2
           },
           {
-            "cloze": "A guest's ____ meant the hotel suddenly had a room available tonight.",
-            "translation": "一位客人取消了预订，这意味着酒店今晚突然有了一间空房。",
+            "cloze": "Please ____ my unshipped order so nothing is delivered and my payment is returned.",
+            "translation": "请取消我尚未发货的订单，不要寄出任何东西，并退还我的付款。",
             "level": 3
           }
         ],
         "distractors": [
-          "origin",
-          "chapter",
-          "concept"
+          "transfer",
+          "recommend",
+          "launch"
         ],
         "collocations": [
-          "a last-minute cancel",
-          "a late cancel",
-          "a customer cancel"
+          "cancel an appointment",
+          "cancel a concert",
+          "cancel an order"
         ]
       }
     ]
@@ -1007,8 +1011,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkɑrbən/",
-      "uk": "/ˈkɑːbən/"
+      "uk": "/ˈkɑːbən/",
+      "us": "/ˈkɑrbən/"
     },
     "kind": "word",
     "senses": [
@@ -1028,15 +1032,15 @@
             "level": 2
           },
           {
-            "cloze": "Plants absorb ____ from atmospheric carbon dioxide during photosynthesis.",
-            "translation": "植物在光合作用过程中从大气中的二氧化碳里吸收碳。",
+            "cloze": "The element ____ has atomic number six and occurs naturally in graphite.",
+            "translation": "碳元素的原子序数为六，天然存在于石墨中。",
             "level": 3
           }
         ],
         "distractors": [
-          "collection",
-          "panel",
-          "wire"
+          "journal",
+          "combination",
+          "addition"
         ],
         "collocations": [
           "carbon atom",
@@ -1100,8 +1104,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkɑrdbɔrd/",
-      "uk": "/ˈkɑːdbɔːd/"
+      "uk": "/ˈkɑːdbɔːd/",
+      "us": "/ˈkɑrdbɔrd/"
     },
     "kind": "word",
     "senses": [
@@ -1127,9 +1131,9 @@
           }
         ],
         "distractors": [
-          "highway",
-          "panel",
-          "wire"
+          "option",
+          "combination",
+          "commitment"
         ],
         "collocations": [
           "cardboard box",

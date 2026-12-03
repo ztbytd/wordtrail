@@ -1,0 +1,279 @@
+{
+  "schema": 1,
+  "kind": "agent-primary-dictionary-common-sense-review",
+  "frozen": true,
+  "createdAt": "2026-12-03T12:10:14.279Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "published": false,
+  "paidModelApiCalls": 0,
+  "canonicalReplacementApproved": false,
+  "sourceFilesEdited": false,
+  "sourceEvidence": [
+    {
+      "file": ".local/vocabulary-openai/metalinguistic-interim-scan-20261203.json",
+      "sha256": "ab88a3e65c8de95d2c6fffb0736281063e8f1b57ebc2c2797094695e7a0d5132",
+      "scope": "Read-only proposed merged view. Its entry hashes identify that view, not a claim that they are current canonical hashes."
+    }
+  ],
+  "scope": "Five additional explicit sense/POS recommendations. Preserve the frozen extra-six report, original common111, dictionaries/sourceRefs, current drafts and all saved model states. Practice/root separately bind full targets and latest draft lineage.",
+  "items": [
+    {
+      "id": "affection",
+      "word": "affection",
+      "pos": "n.",
+      "meaning": "喜爱",
+      "phonetic": {
+        "uk": "/əˈfek.ʃən/",
+        "us": "/əˈfek.ʃən/"
+      },
+      "forms": [],
+      "englishSourceSummary": "A feeling of liking, love or fondness for a person, place or thing; teach ordinary warm attachment rather than the obsolete influence sense.",
+      "hint": "n. 喜爱；对人或事物的温暖爱意、喜欢和关心。只教现代感情义，不教影响的旧义，也不写解释词形、旧用或供给错误释义的元语言句。",
+      "metadataRecheckInstructions": "Recheck noun meaning and second-syllable stress. Store forms=[] for this ordinary uncountable/singular feeling sense. Affections is a real plural/formal-or-literary expression for feelings of love, not a misspelling; it is not required for this selected narrow sense. Do not copy affect verb forms or teach affection as influence.",
+      "formsEvidence": "Cambridge marks the ordinary feeling sense U or S; Oxford separately marks affections plural, formal or literary. Empty forms is a selected-sense choice.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/affection",
+          "excerpt": "a feeling of liking",
+          "supports": "Common feeling noun and UK/US IPA; uncountable/singular usage.",
+          "checkedAt": "2026-12-03T12:10:14.279Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/affection",
+          "excerpt": "[uncountable, singular]",
+          "supports": "Common loving attachment sense; separately labelled plural affections.",
+          "checkedAt": "2026-12-03T12:10:14.279Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "entryHash": "34a7014cfe70386c9db9f01bed977c1743e134f9952bacd497fe98061c38c03c",
+          "pos": "n.",
+          "meaning": "影响（已废弃的旧义）",
+          "context": 3,
+          "cloze": "Read ____ here as an obsolete word for influence, not as a feeling of love."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "stressful",
+      "word": "stressful",
+      "pos": "adj.",
+      "meaning": "令人紧张的",
+      "phonetic": {
+        "uk": "/ˈstres.fəl/",
+        "us": "/ˈstres.fəl/"
+      },
+      "forms": [],
+      "englishSourceSummary": "Causing worry, nervousness or psychological pressure; the situation causes the feeling rather than simply being an act of emphasizing.",
+      "hint": "adj. 令人紧张的；造成担忧或心理压力的。用活动、处境或工作给人带来压力的事实造句，不教着重，也不把它混成经历压力的stressed。",
+      "metadataRecheckInstructions": "Keep the causing adjective with first-syllable stress and /fəl/ ending. Store forms=[]; more stressful/most stressful are comparison phrases, and stressfully is a separate derivative. Do not import stress verb inflections or return a refusal/metadata warning instead of actual contexts.",
+      "formsEvidence": "The target is an adjective; there is no required single-word inflection for this selected sense.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/stressful",
+          "excerpt": "making you feel worried and nervous",
+          "supports": "Modern causing-adjective meaning and UK/US pronunciation.",
+          "checkedAt": "2026-12-03T12:10:14.279Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/stressful",
+          "excerpt": "/ˈstres.fəl/",
+          "supports": "Pronunciation of both varieties, optional schwa expanded.",
+          "checkedAt": "2026-12-03T12:10:14.279Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "entryHash": "85b4833937d395d9a64c95f569ceaa083429065a443b9cac4fab2d82e4540783",
+          "pos": "adj.",
+          "meaning": "释义有误：“着重”不是该形容词的有效词义，不能据此编写正确的目标义练习。未擅自改教其他义项；以下仅为元语言说明，不是有效的目标义填空练习。干扰项仅按结构列出，搭配暂不提供。请先修正参考释义。",
+          "context": 2,
+          "cloze": "Although ____ ends in 'ful', its supplied gloss incorrectly describes an act of emphasizing."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "spinal",
+      "word": "spinal",
+      "pos": "adj.",
+      "meaning": "脊柱的",
+      "phonetic": {
+        "uk": "/ˈspaɪ.nəl/",
+        "us": "/ˈspaɪ.nəl/"
+      },
+      "forms": [],
+      "englishSourceSummary": "Of or relating to the spine down the center of the back; teach the anatomical adjective rather than a needle-related reading.",
+      "hint": "adj. 脊柱的；与背部脊柱有关的。只教该解剖部位关系义，不教针的，不把元数据核查提示充当学习句。",
+      "metadataRecheckInstructions": "Keep the adjective with /aɪ/ and first-syllable stress. Store forms=[]; Cambridge labels the adjective not gradable, so do not manufacture spinaler/spinalest or plural spinals for this sense. Do not copy spine noun plurals or a specialized noun use.",
+      "formsEvidence": "Cambridge Academic Content Dictionary marks spinal adjective not gradable; the selected adjective has no plural.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/spinal",
+          "excerpt": "of the spine",
+          "supports": "Common anatomical adjective, not-gradable label and UK/US IPA.",
+          "checkedAt": "2026-12-03T12:10:14.279Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/spinal",
+          "excerpt": "/ˈspaɪ.nəl/",
+          "supports": "Pronunciation of both varieties, optional schwa expanded.",
+          "checkedAt": "2026-12-03T12:10:14.279Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "entryHash": "760d9bc1193820f2fca8cb5e0309177d4e015eed6693363745694915ff3ada13",
+          "pos": "adj.",
+          "meaning": "所供释义为“针的”，但无法确认为该词的常见义，不能据此编造例句。以下仅为释义核查提示，并非该义的词汇练习；需先核对可靠词典中的确切义项。",
+          "context": 1,
+          "cloze": "The six-letter adjective ____ has an unverified needle-related gloss; this is a metadata warning, not practice."
+        },
+        {
+          "entryHash": "760d9bc1193820f2fca8cb5e0309177d4e015eed6693363745694915ff3ada13",
+          "pos": "adj.",
+          "meaning": "所供释义为“针的”，但无法确认为该词的常见义，不能据此编造例句。以下仅为释义核查提示，并非该义的词汇练习；需先核对可靠词典中的确切义项。",
+          "context": 3,
+          "cloze": "For ____, the six-letter adjective ending in nal, verify the needle-related gloss before writing practice."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "warranty",
+      "word": "warranty",
+      "pos": "n.",
+      "meaning": "保修保证",
+      "phonetic": {
+        "uk": "/ˈwɒr.ən.ti/",
+        "us": "/ˈwɔːr.ən.t̬i/"
+      },
+      "forms": [
+        "warranties"
+      ],
+      "englishSourceSummary": "A promise to repair or replace a purchased product if it develops a fault within a stated period; teach the modern product-guarantee sense.",
+      "hint": "n. 保修保证；产品在规定期限内出现故障时，由售方或厂家承诺维修或更换。只教常用产品保修义，不教正当理由的旧用，也不混同逮捕令warrant。",
+      "metadataRecheckInstructions": "Recheck first-syllable stress, UK /ɒ/ and supported US /ɔːr/ pronunciation, and y-to-ies plural warranties. Warranty can be countable for a promise and uncountable in under warranty. Do not write warrantys or copy warrant verb forms. No statement here supplies legal advice or asserts identical warranty rights across jurisdictions.",
+      "formsEvidence": "Cambridge Business English explicitly lists plural warranties and C/U use.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/warranty",
+          "excerpt": "repair or replace a product",
+          "supports": "Product guarantee noun, plural warranties and UK/US IPA.",
+          "checkedAt": "2026-12-03T12:10:14.279Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/warranty",
+          "excerpt": "/ˈwɒr.ən.ti/",
+          "supports": "UK/US pronunciation, optional schwa expanded.",
+          "checkedAt": "2026-12-03T12:10:14.279Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "entryHash": "f108c4e7b5c9d9aa72572081ca64567d38f624f196f801584e655dd8acd56d3c",
+          "pos": "n.",
+          "meaning": "正当理由（旧用）",
+          "context": 1,
+          "cloze": "In older usage, ____ means justification for an action, not a guarantee covering repairs."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "seniority",
+      "word": "seniority",
+      "pos": "n.",
+      "meaning": "资历",
+      "phonetic": {
+        "uk": "/ˌsiː.niˈɒr.ə.ti/",
+        "us": "/siːˈnjɔːr.ə.t̬i/"
+      },
+      "forms": [],
+      "englishSourceSummary": "Length of service in an organization and the advantage or standing gained from it; teach work tenure rather than a noun denoting an older relative.",
+      "hint": "n. 资历；在某单位任职年限形成的资历、优先地位或待遇。只教工作年资义，不用长辈指人的错误释义，也不把高龄本身当唯一判断。",
+      "metadataRecheckInstructions": "Keep the abstract uncountable noun and recheck the different supported UK/US syllable patterns and stress. Store forms=[] for the selected tenure sense; do not blindly copy seniorities from a broad reference or senior noun plurals. Use English work-tenure facts, not letter counts or a claim that the supplied gloss cannot be taught.",
+      "formsEvidence": "Cambridge and Oxford mark seniority uncountable for the selected work-tenure sense.",
+      "sources": [
+        {
+          "publisher": "Cambridge University Press",
+          "url": "https://dictionary.cambridge.org/dictionary/english/seniority",
+          "excerpt": "working for a company for a long time",
+          "supports": "Work-tenure advantage sense, uncountable label and UK/US IPA.",
+          "checkedAt": "2026-12-03T12:10:14.279Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        },
+        {
+          "publisher": "Oxford University Press",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/seniority",
+          "excerpt": "the length of time you have worked there",
+          "supports": "Work-tenure sense and uncountable label.",
+          "checkedAt": "2026-12-03T12:10:14.279Z",
+          "access": "Primary dictionary content returned by the web tool",
+          "pageRawBytesArchived": false
+        }
+      ],
+      "plannedViewObservation": [
+        {
+          "entryHash": "07207a8ac08f930c770971a0235fcaa0ae9469efa3ba24c712e182932bc067f0",
+          "pos": "n.",
+          "meaning": "参考义“长辈”有误：此词不是指人的名词，不能据此编写真实的该义例句或搭配。所列语境仅提示这一限制，不教授其他义项。",
+          "context": 1,
+          "cloze": "The nine-letter noun ____ begins with 'senior', but it cannot mean an older relative."
+        }
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "recommendationCount": 5,
+  "babyBoomerIdentityNote": {
+    "instructionSource": "Latest root instruction",
+    "actualKindReportedByRoot": "phrase",
+    "formsToRetain": [],
+    "preserveExistingIdentity": true,
+    "note": "Keep the actual kind=phrase and already frozen forms=[] unchanged. This supersedes only the earlier extra-six supplemental recommendation to retain kind=word; do not edit the frozen extra-six artifact."
+  },
+  "sourceAuthentication": {
+    "primaryDictionaryContentRead": true,
+    "fullPageRawByteHashesClaimed": false
+  },
+  "integrationRules": [
+    "Do not add a future target-file SHA to this report; Practice can create a separate exact-target-hash selection review without circular bindings.",
+    "Preserve imported reference facts and sourceRefs; put the supported correction in selected teaching fields and metadata notes.",
+    "The planned-view observations are flags for repair, not human review or publication approval.",
+    "Only actual accepted and hash-bound later content can become a selected merge endpoint."
+  ]
+}

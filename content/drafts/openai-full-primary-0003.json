@@ -149,8 +149,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈbeɪsmənt/",
-      "uk": "/ˈbeɪsmənt/"
+      "uk": "/ˈbeɪsmənt/",
+      "us": "/ˈbeɪsmənt/"
     },
     "forms": [
       "basements"
@@ -163,25 +163,25 @@
         "meaning": "地下室",
         "contexts": [
           {
-            "cloze": "The house has a ____ directly beneath its ground floor.",
-            "translation": "这栋房子的一楼正下方有一个地下室。",
+            "cloze": "The house has a spacious ____ beneath its ground floor, with stairs leading into it.",
+            "translation": "这栋房子的底层下面有一个宽敞的地下室，有楼梯通往里面。",
             "level": 1
           },
           {
-            "cloze": "Floodwater filled the ____, but every room above ground stayed dry.",
-            "translation": "洪水灌满了地下室，但地面以上的每个房间都保持干燥。",
+            "cloze": "Floodwater filled the downstairs ____, submerging its windows just below ground level.",
+            "translation": "洪水灌满了楼下的地下室，淹没了它位于地面下方不远处的窗户。",
             "level": 2
           },
           {
-            "cloze": "The elevator's lowest button takes residents down to the ____.",
-            "translation": "电梯最下面的按钮可以让住户下到地下室。",
+            "cloze": "The elevator takes residents into the ____, a storage room entirely below ground.",
+            "translation": "电梯把住户送进地下室，那是一间完全位于地下的储藏室。",
             "level": 3
           }
         ],
         "distractors": [
-          "highway",
-          "basis",
-          "lack"
+          "column",
+          "merchant",
+          "organization"
         ],
         "collocations": [
           "a basement window",
@@ -884,8 +884,8 @@
             "level": 2
           },
           {
-            "cloze": "The plumber sent a ____ requesting payment for yesterday's pipe repairs.",
-            "translation": "水管工寄来一张帐单，要求支付昨天修理水管的费用。",
+            "cloze": "After dessert, we asked the waiter for the ____ and paid before leaving.",
+            "translation": "吃完甜点后，我们向服务员要了帐单，并在离开前付了款。",
             "level": 3
           }
         ],
@@ -956,8 +956,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/baɪˈɑːɡrəfi/",
-      "uk": "/baɪˈɒɡrəfi/"
+      "uk": "/baɪˈɒɡrəfi/",
+      "us": "/baɪˈɑːɡrəfi/"
     },
     "forms": [
       "biographies"
@@ -970,25 +970,25 @@
         "meaning": "传记",
         "contexts": [
           {
-            "cloze": "This ____ recounts the scientist's entire life, from childhood to death.",
-            "translation": "这本传记讲述了这位科学家从童年到去世的完整人生。",
+            "cloze": "By definition, a ____ is a nonfiction account of someone's life written by another person.",
+            "translation": "按照定义，传记是由他人撰写的、记述某人生平的非虚构作品。",
             "level": 1
           },
           {
-            "cloze": "She wrote a ____ about her grandfather, tracing his life through family letters.",
-            "translation": "她写了一本关于祖父的传记，通过家书追溯他的一生。",
+            "cloze": "The library classifies this book as a ____: another writer documents the scientist's life from birth onward.",
+            "translation": "图书馆将这本书归为传记：另一位作者记录了这位科学家从出生开始的人生经历。",
             "level": 2
           },
           {
-            "cloze": "Unlike an autobiography, a ____ describes a life other than the author's own.",
-            "translation": "与自传不同，传记描述的是作者本人以外的某个人的一生。",
+            "cloze": "Unlike an autobiography, a ____ by definition tells someone else's life story, not the author's own.",
+            "translation": "与自传不同，按照定义，传记讲述的是他人的人生故事，而非作者本人的人生故事。",
             "level": 3
           }
         ],
         "distractors": [
-          "selection",
-          "stock",
-          "trail"
+          "column",
+          "angle",
+          "detail"
         ],
         "collocations": [
           "write a biography",
@@ -1034,9 +1034,9 @@
           }
         ],
         "distractors": [
-          "judge",
-          "stock",
-          "hardware"
+          "dog",
+          "cat",
+          "horse"
         ],
         "collocations": [
           "a wild bird",

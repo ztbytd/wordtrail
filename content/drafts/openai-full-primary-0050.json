@@ -431,8 +431,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɔːrkəstrə/",
-      "uk": "/ˈɔːkɪstrə/"
+      "uk": "/ˈɔːkɪstrə/",
+      "us": "/ˈɔːrkəstrə/"
     },
     "forms": [
       "orchestras"
@@ -445,13 +445,13 @@
         "meaning": "管弦乐队",
         "contexts": [
           {
-            "cloze": "The ____ combined strings, woodwinds, brass, and percussion under a single conductor.",
-            "translation": "这支管弦乐队在一位指挥的带领下，将弦乐、木管、铜管和打击乐融合在一起。",
+            "cloze": "The ____ consists of string, woodwind, brass, and percussion players led by a conductor.",
+            "translation": "这支管弦乐队由弦乐、木管、铜管和打击乐演奏者组成，由一位指挥带领。",
             "level": 1
           },
           {
-            "cloze": "Our ____ performed the symphony live, with violinists seated beside the cellists.",
-            "translation": "我们的管弦乐队现场演奏了这部交响曲，小提琴手坐在大提琴手旁边。",
+            "cloze": "The ____ has eighty musicians and performs symphonies under a conductor.",
+            "translation": "这支管弦乐队有八十名乐手，在一位指挥的带领下演奏交响曲。",
             "level": 2
           },
           {
@@ -461,9 +461,9 @@
           }
         ],
         "distractors": [
-          "hardware",
-          "resort",
-          "chart"
+          "operator",
+          "client",
+          "citizen"
         ],
         "collocations": [
           "a symphony orchestra",
@@ -575,8 +575,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɔːrɡən/",
-      "uk": "/ˈɔːɡən/"
+      "uk": "/ˈɔːɡən/",
+      "us": "/ˈɔːrɡən/"
     },
     "forms": [
       "organs"
@@ -605,9 +605,9 @@
           }
         ],
         "distractors": [
-          "session",
-          "pattern",
-          "rate"
+          "poetry",
+          "certificate",
+          "assistance"
         ],
         "collocations": [
           "play the organ",
@@ -911,44 +911,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈaʊtˌɡoʊɪŋ/",
-      "uk": "/ˈaʊtˌɡəʊɪŋ/"
+      "uk": "/ˈaʊtˌɡəʊ.ɪŋ/",
+      "us": "/ˈaʊtˌɡoʊ.ɪŋ/"
     },
-    "forms": [
-      "outgoings"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "outgoing",
-        "pos": "n.",
-        "meaning": "外出",
+        "pos": "adj.",
+        "meaning": "即将离职的",
         "contexts": [
           {
-            "cloze": "Each ____ meant leaving the house, not returning to it.",
-            "translation": "每次外出都意味着离开房子，而不是回到房子里。",
+            "cloze": "The term '____ president' means the president still serving but about to leave office.",
+            "translation": "“即将离任的总统”这个说法指仍在任职但马上就要离职的总统。",
             "level": 1
           },
           {
-            "cloze": "The journal recorded every ____ from home, including brief walks and shopping trips.",
-            "translation": "日记记录了每次离家外出，包括短暂散步和出门购物。",
+            "cloze": "An '____ mayor' is a mayor finishing a term, not one who has already left office.",
+            "translation": "“即将离任的市长”指任期即将结束的市长，而不是已经离职的市长。",
             "level": 2
           },
           {
-            "cloze": "The guard logged each ____ through the gate, recording departures separately from arrivals.",
-            "translation": "守卫登记了每次经过大门的外出，将离开和抵达分开记录。",
+            "cloze": "Here, '____ director' describes the current director whose departure and replacement are imminent.",
+            "translation": "这里，“即将离任的主任”描述的是马上就要离职并由他人接替的现任主任。",
             "level": 3
           }
         ],
         "distractors": [
-          "length",
-          "insurance",
-          "comfort"
+          "previous",
+          "sensitive",
+          "essential"
         ],
         "collocations": [
-          "outgoing from home",
-          "each outgoing",
-          "daily outgoing"
+          "the outgoing president",
+          "the outgoing mayor",
+          "the outgoing director"
         ]
       }
     ]

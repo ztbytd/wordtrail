@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "stage": "secondary-closeout-repair-ref-12c762ac9be5-plain-fb1848d4",
+  "chunk": "0001",
+  "manifestHash": "d8cd566d29f545a76538a3bd59a96c36eaf99efd3c64e50fa7c1d7800e2fe33b",
+  "stateHash": "54f252e38b7a3e59c5f813db72a65fea137a90b96211cf2918c745c598259364",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "whereby",
+      "entryHash": "bbc73514c04924aae7849dd283d1fcf47e7afe5bbdbe0e0acac66b407c39556f",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:05268",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05268",
+          "raw": "★whereby",
+          "headword": "whereby",
+          "page": 141,
+          "pdfPage": 146,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05268",
+            "raw": "★whereby",
+            "headword": "whereby",
+            "page": 141,
+            "pdfPage": 146,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:05268",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05268",
+          "raw": "★whereby",
+          "headword": "whereby",
+          "page": 141,
+          "pdfPage": 146,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05268",
+            "raw": "★whereby",
+            "headword": "whereby",
+            "page": 141,
+            "pdfPage": 146,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

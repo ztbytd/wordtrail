@@ -1,0 +1,188 @@
+[
+  {
+    "id": "affection",
+    "word": "affection",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈfek.ʃən/",
+      "us": "/əˈfek.ʃən/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "affection",
+        "pos": "n.",
+        "meaning": "喜爱",
+        "contexts": [
+          {
+            "cloze": "She felt deep ____ for her friend and loved spending time with her.",
+            "translation": "她对朋友怀有深深的喜爱，也很喜欢和她共度时光。",
+            "level": 1
+          },
+          {
+            "cloze": "He expressed his ____ for his daughter through loving hugs and tender kisses.",
+            "translation": "他通过充满爱意的拥抱和温柔的亲吻，表达对女儿的喜爱。",
+            "level": 2
+          },
+          {
+            "cloze": "Though they often disagreed, their ____ for each other remained warm and loving.",
+            "translation": "尽管他们经常意见不合，彼此之间的喜爱依然温暖而充满爱意。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "employment",
+          "application",
+          "contract"
+        ],
+        "collocations": [
+          "feel affection for someone",
+          "show affection",
+          "deep affection"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spinal",
+    "word": "spinal",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈspaɪ.nəl/",
+      "us": "/ˈspaɪ.nəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "spinal",
+        "pos": "adj.",
+        "meaning": "脊柱的",
+        "contexts": [
+          {
+            "cloze": "The ____ column consists of vertebrae and supports the back, rather than the chest.",
+            "translation": "脊柱由椎骨组成，支撑的是背部，而不是胸部。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ cord lies inside the backbone and carries signals between brain and body.",
+            "translation": "脊髓位于脊柱内部，在大脑与身体之间传递信号。",
+            "level": 2
+          },
+          {
+            "cloze": "A ____ nerve emerges between vertebrae, carrying signals from the cord to the body.",
+            "translation": "一条脊神经从椎骨之间穿出，将信号从脊髓传向身体。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "accurate",
+          "equal",
+          "pure"
+        ],
+        "collocations": [
+          "spinal column",
+          "spinal cord",
+          "spinal nerve",
+          "spinal injury"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "warranty",
+    "word": "warranty",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈwɒr.ən.ti/",
+      "us": "/ˈwɔːr.ən.t̬i/"
+    },
+    "forms": [
+      "warranties"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "warranty",
+        "pos": "n.",
+        "meaning": "保修保证：在规定期限内免费维修或更换有缺陷产品的承诺",
+        "contexts": [
+          {
+            "cloze": "The faulty kettle is still under ____, so the manufacturer must repair it free.",
+            "translation": "这个出了故障的水壶仍在保修期内，因此制造商必须免费维修。",
+            "level": 1
+          },
+          {
+            "cloze": "The laptop's two-year ____ obliges its manufacturer to replace defective components at no charge.",
+            "translation": "这台笔记本电脑的两年保修保证要求制造商免费更换有缺陷的部件。",
+            "level": 2
+          },
+          {
+            "cloze": "Opening the sealed casing voids the ____, ending the manufacturer's promise of free repairs.",
+            "translation": "打开密封外壳会使保修保证失效，制造商免费维修的承诺也随之终止。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tradition",
+          "option",
+          "selection"
+        ],
+        "collocations": [
+          "under warranty",
+          "a two-year warranty",
+          "void the warranty"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "seniority",
+    "word": "seniority",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌsiː.niˈɒr.ə.ti/",
+      "us": "/siːˈnjɔːr.ə.t̬i/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "seniority",
+        "pos": "n.",
+        "meaning": "资历（由服务年限形成的资格或优先权）",
+        "contexts": [
+          {
+            "cloze": "Our union measures ____ in years of service, not job performance.",
+            "translation": "我们工会按服务年限而非工作表现来衡量资历。",
+            "level": 1
+          },
+          {
+            "cloze": "Holiday priority follows ____, calculated from hiring dates rather than performance reviews.",
+            "translation": "休假的优先权按资历确定，资历根据入职日期而非绩效评估计算。",
+            "level": 2
+          },
+          {
+            "cloze": "Transferred workers retain their ____, so their previous service still counts toward promotion priority.",
+            "translation": "调岗的员工保留原有资历，因此他们此前的服务年限仍计入晋升优先权的考量。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "feedback",
+          "process",
+          "command"
+        ],
+        "collocations": [
+          "years of seniority",
+          "retain seniority",
+          "seniority rights",
+          "based on seniority"
+        ]
+      }
+    ]
+  }
+]

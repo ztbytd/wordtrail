@@ -355,8 +355,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈdedɪkeɪt/",
-      "uk": "/ˈdedɪkeɪt/"
+      "uk": "/ˈdedɪkeɪt/",
+      "us": "/ˈdedɪkeɪt/"
     },
     "forms": [
       "dedicates",
@@ -387,9 +387,9 @@
           }
         ],
         "distractors": [
-          "submit",
-          "transfer",
-          "advertise"
+          "reserve",
+          "deliver",
+          "split"
         ],
         "collocations": [
           "dedicate time to",
@@ -405,8 +405,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/dɪˈduːs/",
-      "uk": "/dɪˈdjuːs/"
+      "uk": "/dɪˈdjuːs/",
+      "us": "/dɪˈduːs/"
     },
     "forms": [
       "deduces",
@@ -421,25 +421,25 @@
         "meaning": "推论",
         "contexts": [
           {
-            "cloze": "From these footprints, we can ____ the animal's size without ever having seen the animal.",
-            "translation": "根据这些脚印，即使从未见过这只动物，我们也能推断出它的体型。",
+            "cloze": "From these fresh horseshoe prints, we can ____ that a horse passed here, although nobody saw it.",
+            "translation": "根据这些新鲜的马蹄铁印，我们可以推论有一匹马经过这里，尽管没有人看见它。",
             "level": 1
           },
           {
-            "cloze": "Without opening the sealed box, we can ____ its contents from the distinctive rattling sound.",
-            "translation": "不用打开密封的盒子，我们就能根据独特的咔嗒声推断出里面的东西。",
+            "cloze": "From the sealed box's distinctive ticking, we can ____ that it contains a clock without opening it.",
+            "translation": "根据密封盒子里独特的滴答声，我们不用打开盒子就能推论里面有一个钟。",
             "level": 2
           },
           {
-            "cloze": "Using only angle measurements, students can ____ the tower's height without measuring it directly.",
-            "translation": "学生仅凭角度测量结果就能推算出塔的高度，无须直接测量塔高。",
+            "cloze": "From three equal corresponding sides, students can ____ that these triangles are congruent without measuring angles.",
+            "translation": "根据三组对应边分别相等，学生无须测量角度就能推论这两个三角形全等。",
             "level": 3
           }
         ],
         "distractors": [
-          "recall",
-          "capture",
-          "submit"
+          "quote",
+          "permit",
+          "affect"
         ],
         "collocations": [
           "deduce from evidence",
@@ -655,8 +655,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/dɪˈnoʊt/",
-      "uk": "/dɪˈnəʊt/"
+      "uk": "/dɪˈnəʊt/",
+      "us": "/dɪˈnoʊt/"
     },
     "forms": [
       "denotes",
@@ -668,7 +668,7 @@
       {
         "id": "denote",
         "pos": "v.",
-        "meaning": "指示；表示",
+        "meaning": "指示",
         "contexts": [
           {
             "cloze": "In this equation, the minus signs ____ subtraction, not addition.",
@@ -687,9 +687,9 @@
           }
         ],
         "distractors": [
-          "submit",
-          "ensure",
-          "transfer"
+          "remove",
+          "update",
+          "capture"
         ],
         "collocations": [
           "denote subtraction",

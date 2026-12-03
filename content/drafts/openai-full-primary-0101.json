@@ -191,8 +191,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmælɪs/",
-      "uk": "/ˈmælɪs/"
+      "uk": "/ˈmælɪs/",
+      "us": "/ˈmælɪs/"
     },
     "kind": "word",
     "senses": [
@@ -218,9 +218,9 @@
           }
         ],
         "distractors": [
-          "desire",
-          "philosophy",
-          "luxury"
+          "movement",
+          "debate",
+          "draft"
         ],
         "collocations": [
           "bear no malice",
@@ -329,8 +329,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmænɪfest/",
-      "uk": "/ˈmænɪfest/"
+      "uk": "/ˈmænɪfest/",
+      "us": "/ˈmænɪfest/"
     },
     "forms": [
       "manifests"
@@ -353,15 +353,15 @@
             "level": 2
           },
           {
-            "cloze": "Insurers call the vessel's complete official cargo register a ____, not a general description.",
-            "translation": "保险公司把船舶完整的正式货物登记表称为载货单，而不是一般性说明。",
+            "cloze": "Insurers call the vessel's complete official cargo register a ____, not a preliminary inventory.",
+            "translation": "保险公司把船舶完整的正式货物登记表称为载货单，而不是初步清单。",
             "level": 3
           }
         ],
         "distractors": [
           "draft",
-          "label",
-          "description"
+          "media",
+          "debate"
         ],
         "collocations": [
           "cargo manifest",
@@ -425,8 +425,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmænjəskrɪpt/",
-      "uk": "/ˈmænjʊskrɪpt/"
+      "uk": "/ˈmænjʊskrɪpt/",
+      "us": "/ˈmænjəskrɪpt/"
     },
     "forms": [
       "manuscripts"
@@ -455,9 +455,9 @@
           }
         ],
         "distractors": [
-          "concept",
-          "label",
-          "description"
+          "media",
+          "debate",
+          "movement"
         ],
         "collocations": [
           "original manuscript",
@@ -1085,44 +1085,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌmetrəˈpɑːlɪtən/",
-      "uk": "/ˌmetrəˈpɒlɪtən/"
+      "uk": "/ˌmetrəˈpɒlɪtən/",
+      "us": "/ˌmetrəˈpɑːlɪtən/"
     },
-    "forms": [
-      "metropolitans"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "metropolitan",
-        "pos": "n.",
-        "meaning": "大都市居民",
+        "pos": "adj.",
+        "meaning": "大都市的",
         "contexts": [
           {
-            "cloze": "A ____ is a city dweller, specifically someone whose home is in a major urban center.",
-            "translation": "大都市居民是城市居住者，具体指居住在大型城市中心的人。",
+            "cloze": "Define a ____ area by its central city and suburban belt, not administrative autonomy or quality.",
+            "translation": "根据中心城市及其郊区地带界定都市区，而不是根据行政自主权或品质。",
             "level": 1
           },
           {
-            "cloze": "As a lifelong ____, he has always lived in a major city, never a rural village.",
-            "translation": "作为一名终身居住在大都市的人，他一直住在大城市，从未住过乡村。",
+            "cloze": "Use ____ to mean relating to a major city, not autonomous, short-lived, or better.",
+            "translation": "用大都市的表示与大城市有关，而不是自主的、短暂的或更好的。",
             "level": 2
           },
           {
-            "cloze": "This ____ lives in central London and counts as a city resident, not a rural one.",
-            "translation": "这位大都市居民住在伦敦市中心，属于城市居民，而不是乡村居民。",
+            "cloze": "Explain ____ transport as transport serving a major city and its suburbs, regardless of duration or quality.",
+            "translation": "将大都市交通解释为服务于大城市及其郊区的交通，与持续时间或品质无关。",
             "level": 3
           }
         ],
         "distractors": [
-          "temple",
-          "desire",
-          "trick"
+          "independent",
+          "temporary",
+          "superior"
         ],
         "collocations": [
-          "a lifelong metropolitan",
-          "a wealthy metropolitan",
-          "a sophisticated metropolitan"
+          "metropolitan area",
+          "metropolitan region",
+          "metropolitan transport"
         ]
       }
     ]

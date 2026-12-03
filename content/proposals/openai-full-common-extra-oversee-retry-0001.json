@@ -1,0 +1,53 @@
+[
+  {
+    "id": "oversee",
+    "word": "oversee",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌəʊ.vəˈsiː/",
+      "us": "/ˌoʊ.vɚˈsiː/"
+    },
+    "forms": [
+      "oversees",
+      "oversaw",
+      "overseen",
+      "overseeing"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "oversee",
+        "pos": "v.",
+        "meaning": "监督",
+        "contexts": [
+          {
+            "cloze": "I ____ ongoing repairs, checking each step rather than deciding what work is needed.",
+            "translation": "我监督正在进行的维修，检查每个步骤，而不是决定需要做什么工作。",
+            "level": 1
+          },
+          {
+            "cloze": "You must ____ the examination, watching candidates throughout to prevent cheating.",
+            "translation": "你必须监督考试，全程留意考生，防止作弊。",
+            "level": 2
+          },
+          {
+            "cloze": "We ____ trainees during practical exercises, correcting their mistakes but neither employing nor relocating them.",
+            "translation": "我们在实操练习期间监督学员，纠正他们的错误，但既不雇用他们，也不调动他们。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hire",
+          "determine",
+          "transfer"
+        ],
+        "collocations": [
+          "oversee daily operations",
+          "oversee construction work",
+          "oversee a project"
+        ]
+      }
+    ]
+  }
+]

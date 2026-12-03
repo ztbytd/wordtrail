@@ -191,8 +191,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈfɔːrtnaɪt/",
-      "uk": "/ˈfɔːtnaɪt/"
+      "uk": "/ˈfɔːtnaɪt/",
+      "us": "/ˈfɔːrtnaɪt/"
     },
     "forms": [
       "fortnights"
@@ -221,9 +221,9 @@
           }
         ],
         "distractors": [
-          "sequence",
-          "origin",
-          "zone"
+          "technique",
+          "version",
+          "failure"
         ],
         "collocations": [
           "for a fortnight",
@@ -569,8 +569,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/fjuːz/",
-      "uk": "/fjuːz/"
+      "uk": "/fjuːz/",
+      "us": "/fjuːz/"
     },
     "forms": [
       "fuses"
@@ -583,25 +583,25 @@
         "meaning": "保险丝",
         "contexts": [
           {
-            "cloze": "The ____ contains a thin wire that melts when excessive current flows.",
-            "translation": "保险丝内有一根细金属丝，电流过大时就会熔断。",
+            "cloze": "A ____ encloses a sacrificial wire that melts under excessive current to protect the circuit.",
+            "translation": "保险丝内封装着一根用于熔断的金属丝，电流过大时会熔化以保护电路。",
             "level": 1
           },
           {
-            "cloze": "A blown ____ stops the electrical current because its internal wire has melted.",
-            "translation": "烧断的保险丝会切断电流，因为内部的金属丝已经熔断。",
+            "cloze": "A blown ____ is a safety cartridge with a melted element, not a resettable switch.",
+            "translation": "烧断的保险丝是内部熔体已经熔化的筒式安全元件，不是可以复位的开关。",
             "level": 2
           },
           {
-            "cloze": "Replace the ____ with one rated at five amps to protect the circuit.",
-            "translation": "换上一根额定电流为五安培的保险丝来保护电路。",
+            "cloze": "Fit a ____ rated at five amps; its sacrificial element breaks the circuit during overloads.",
+            "translation": "装上一根额定电流为五安培的保险丝；过载时，其熔体会熔断并切断电路。",
             "level": 3
           }
         ],
         "distractors": [
-          "counter",
-          "certificate",
-          "property"
+          "wire",
+          "diamond",
+          "failure"
         ],
         "collocations": [
           "a blown fuse",

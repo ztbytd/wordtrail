@@ -149,8 +149,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌkoʊəˈlɪʃən/",
-      "uk": "/ˌkəʊəˈlɪʃən/"
+      "uk": "/ˌkəʊəˈlɪʃən/",
+      "us": "/ˌkoʊəˈlɪʃən/"
     },
     "forms": [
       "coalitions"
@@ -168,8 +168,8 @@
             "level": 1
           },
           {
-            "cloze": "This ____ unites three rival parties under one shared election agreement.",
-            "translation": "这个结合体通过一份共同的选举协议将三个相互竞争的政党联合起来。",
+            "cloze": "This ____ is an alliance of three rival parties, each retaining its own leader.",
+            "translation": "这个结合体由三个相互竞争的政党结盟而成，各党都保留自己的领导人。",
             "level": 2
           },
           {
@@ -179,14 +179,14 @@
           }
         ],
         "distractors": [
-          "conflict",
-          "youth",
-          "transport"
+          "personnel",
+          "definition",
+          "profile"
         ],
         "collocations": [
           "form a coalition",
           "join a coalition",
-          "coalition government"
+          "a coalition of charities"
         ]
       }
     ]
@@ -386,8 +386,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkɝːnəl/",
-      "uk": "/ˈkɜːnəl/"
+      "uk": "/ˈkɜːnəl/",
+      "us": "/ˈkɝːnəl/"
     },
     "forms": [
       "colonels"
@@ -400,8 +400,8 @@
         "meaning": "陆军上校",
         "contexts": [
           {
-            "cloze": "His army promotion made him a ____, exactly one rank above lieutenant colonel.",
-            "translation": "这次陆军晋升使他成为上校，军衔恰好比中校高一级。",
+            "cloze": "His army promotion made him a ____, exactly one rank below brigadier general.",
+            "translation": "这次陆军晋升使他成为上校，军衔恰好比准将低一级。",
             "level": 1
           },
           {
@@ -410,15 +410,15 @@
             "level": 2
           },
           {
-            "cloze": "The army badge identifies its wearer as a ____, ranking directly above lieutenant colonel.",
-            "translation": "这枚陆军徽章表明佩戴者是上校，军衔比中校高一级。",
+            "cloze": "In the American army, a ____ wears a silver eagle and ranks immediately below brigadier general.",
+            "translation": "美国陆军上校佩戴银鹰徽章，军衔比准将低一级。",
             "level": 3
           }
         ],
         "distractors": [
-          "witness",
-          "status",
-          "confidence"
+          "core",
+          "personnel",
+          "profile"
         ],
         "collocations": [
           "army colonel",
@@ -815,8 +815,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/kənˈsiːt/",
-      "uk": "/kənˈsiːt/"
+      "uk": "/kənˈsiːt/",
+      "us": "/kənˈsiːt/"
     },
     "kind": "word",
     "senses": [
@@ -842,9 +842,9 @@
           }
         ],
         "distractors": [
-          "scale",
-          "income",
-          "existence"
+          "core",
+          "combination",
+          "definition"
         ],
         "collocations": [
           "sheer conceit",
@@ -860,43 +860,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/kənˈkɝːənt/",
-      "uk": "/kənˈkʌrənt/"
+      "uk": "/kənˈkʌrənt/",
+      "us": "/kənˈkɝːənt/"
     },
-    "forms": [
-      "concurrents"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "concurrent",
-        "pos": "n.",
-        "meaning": "同时发生的事件",
+        "pos": "adj.",
+        "meaning": "同时发生的",
         "contexts": [
           {
-            "cloze": "An event occurring at the same time as another is called a ____.",
-            "translation": "与另一事件在同一时间发生的事件，称为同时发生的事件。",
+            "cloze": "The concert is ____ with the lecture: both start at noon, not one after another.",
+            "translation": "音乐会与讲座同时举行：两者都在中午开始，而不是先后开始。",
             "level": 1
           },
           {
-            "cloze": "The earthquake was a ____ of the eclipse, both events beginning at precisely noon.",
-            "translation": "这场地震是与日食同时发生的事件，两者都在正午准时开始。",
+            "cloze": "Call the repair ____ with the inspection, meaning that both happen simultaneously rather than successively.",
+            "translation": "请说维修与检查同时进行，意思是两者同时发生，而不是先后发生。",
             "level": 2
           },
           {
-            "cloze": "The historian classified the simultaneous earthquake as a ____ of the eclipse.",
-            "translation": "这位历史学家将那场同时发生的地震归为与日食同时发生的事件。",
+            "cloze": "Here, ____ describes timing: the interview and broadcast happen together, not at separate moments.",
+            "translation": "这里，“同时发生的”描述时间关系：采访和播出同时进行，而不是发生在不同的时刻。",
             "level": 3
           }
         ],
         "distractors": [
-          "organization",
-          "scale",
-          "connection"
+          "entire",
+          "average",
+          "extreme"
         ],
         "collocations": [
-          "a concurrent event's concurrent",
-          "a concurrent of the eclipse"
+          "concurrent activity",
+          "concurrent treatment",
+          "concurrent with"
         ]
       }
     ]
@@ -955,8 +953,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/kənˌfedəˈreɪʃən/",
-      "uk": "/kənˌfedəˈreɪʃən/"
+      "uk": "/kənˌfedəˈreɪʃən/",
+      "us": "/kənˌfedəˈreɪʃən/"
     },
     "forms": [
       "confederations"
@@ -969,8 +967,8 @@
         "meaning": "同盟",
         "contexts": [
           {
-            "cloze": "Each member state in the ____ retains sovereignty while cooperating under a shared treaty.",
-            "translation": "这个同盟中的每个成员国都保留主权，同时依据共同条约开展合作。",
+            "cloze": "Each sovereign member of the ____ keeps its own army; the alliance has no central government.",
+            "translation": "这个同盟的每个主权成员都保留自己的军队；该同盟没有中央政府。",
             "level": 1
           },
           {
@@ -979,15 +977,15 @@
             "level": 2
           },
           {
-            "cloze": "The treaty established a ____ of sovereign republics, each retaining its own constitution.",
-            "translation": "该条约建立了一个由主权共和国组成的同盟，各国均保留自己的宪法。",
+            "cloze": "The ____ is an alliance of sovereign republics, not a single country with provincial governments.",
+            "translation": "这个同盟是由主权共和国组成的联盟，而不是一个设有省级政府的单一国家。",
             "level": 3
           }
         ],
         "distractors": [
-          "chain",
-          "crown",
-          "youth"
+          "guarantee",
+          "frame",
+          "candidate"
         ],
         "collocations": [
           "form a confederation",

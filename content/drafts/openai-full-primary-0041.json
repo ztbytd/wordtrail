@@ -53,41 +53,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/les/",
-      "uk": "/les/"
+      "uk": "/les/",
+      "us": "/les/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "less",
-        "pos": "n.",
+        "pos": "adv.",
         "meaning": "较少",
         "contexts": [
           {
-            "cloze": "At the market, she paid ____ than ten dollars; her total was only six.",
-            "translation": "在市场上，她付的钱不到十美元，总共只花了六美元。",
+            "cloze": "She calls ____ often than before: once a week instead of every day.",
+            "translation": "她打电话的频率比以前低了：以前每天打，现在每周打一次。",
             "level": 1
           },
           {
-            "cloze": "The recipe requires ____ than one cup of milk; half a cup is sufficient.",
-            "translation": "这份食谱需要的牛奶不到一杯，半杯就够了。",
+            "cloze": "Please speak ____ loudly than before; your voice must drop from a shout to a whisper.",
+            "translation": "请比刚才小声些说话；你必须把喊叫声降为耳语声。",
             "level": 2
           },
           {
-            "cloze": "The journey took ____ than an hour; we arrived in forty minutes.",
-            "translation": "这段旅程用时不到一小时，我们四十分钟就到了。",
+            "cloze": "These days, I walk ____ quickly than before, taking twice as long over the same distance.",
+            "translation": "这些天，我走路比以前慢了，同样的路程要花以前两倍的时间。",
             "level": 3
           }
         ],
         "distractors": [
-          "tax",
-          "stock",
-          "injury"
+          "very",
+          "partly",
+          "now"
         ],
         "collocations": [
-          "less than half",
-          "much less",
-          "a little less"
+          "less often",
+          "less loudly",
+          "less quickly"
         ]
       }
     ]
@@ -98,8 +98,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈlesən/",
-      "uk": "/ˈlesən/"
+      "uk": "/ˈlesən/",
+      "us": "/ˈlesən/"
     },
     "forms": [
       "lessons"
@@ -117,8 +117,8 @@
             "level": 1
           },
           {
-            "cloze": "Today's swimming ____ is a teaching session devoted to floating and basic strokes.",
-            "translation": "今天的游泳课是一节专门教授漂浮和基本泳姿的课。",
+            "cloze": "Today's swimming ____ is a class for beginners, not a medical treatment.",
+            "translation": "今天的游泳课是面向初学者的课程，不是医疗治疗。",
             "level": 2
           },
           {
@@ -128,9 +128,9 @@
           }
         ],
         "distractors": [
-          "adventure",
-          "injury",
-          "destination"
+          "procedure",
+          "therapy",
+          "presence"
         ],
         "collocations": [
           "a swimming lesson",
@@ -482,8 +482,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/laɪf/",
-      "uk": "/laɪf/"
+      "uk": "/laɪf/",
+      "us": "/laɪf/"
     },
     "forms": [
       "lives"
@@ -496,30 +496,30 @@
         "meaning": "生活",
         "contexts": [
           {
-            "cloze": "Daily ____ means the ordinary routines of living, including meals, sleep, work, and leisure.",
-            "translation": "日常生活指平常的生活活动，包括吃饭、睡觉、工作和休闲。",
+            "cloze": "Daily ____ means someone's whole way of living, not just work or medical treatment.",
+            "translation": "日常生活指一个人整体的生活方式，而不只是工作或医疗治疗。",
             "level": 1
           },
           {
-            "cloze": "Her autobiography describes everyday ____ at home, including childhood games and retirement hobbies.",
-            "translation": "她的自传描写了家中的日常生活，包括童年的游戏和退休后的爱好。",
+            "cloze": "She earns her living in town but leads a quiet ____ in the countryside.",
+            "translation": "她在城里谋生，却在乡下过着宁静的生活。",
             "level": 2
           },
           {
-            "cloze": "For him, city ____ means apartment living, crowded streets, and easy access to shops.",
-            "translation": "对他来说，城市生活意味着住公寓、街道拥挤，以及购物方便。",
+            "cloze": "City ____ involves living among busy streets and tall buildings, unlike living in the countryside.",
+            "translation": "城市生活意味着生活在繁忙的街道和高楼之间，与乡村生活不同。",
             "level": 3
           }
         ],
         "distractors": [
-          "employment",
-          "salary",
-          "relationship"
+          "literature",
+          "therapy",
+          "core"
         ],
         "collocations": [
           "daily life",
           "city life",
-          "family life"
+          "lead a quiet life"
         ]
       }
     ]
@@ -719,8 +719,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/laɪn/",
-      "uk": "/laɪn/"
+      "uk": "/laɪn/",
+      "us": "/laɪn/"
     },
     "forms": [
       "lines"
@@ -733,13 +733,13 @@
         "meaning": "列",
         "contexts": [
           {
-            "cloze": "People waiting for tickets formed a ____, each standing directly behind another.",
-            "translation": "等着买票的人排成一列，每个人都紧挨着站在另一个人后面。",
+            "cloze": "The waiting customers formed a single ____, standing one behind another rather than side by side.",
+            "translation": "等候的顾客排成一列，一个站在另一个后面，而不是并肩站着。",
             "level": 1
           },
           {
-            "cloze": "Please stand at the back of the ____ and wait your turn.",
-            "translation": "请站到队列末尾，等着轮到你。",
+            "cloze": "A ____ of waiting customers is a queue, with each person standing behind the next.",
+            "translation": "等候顾客排成的一列就是队列，每个人都站在前一个人后面。",
             "level": 2
           },
           {
@@ -749,9 +749,9 @@
           }
         ],
         "distractors": [
-          "membership",
-          "addition",
-          "merchant"
+          "cable",
+          "zone",
+          "stock"
         ],
         "collocations": [
           "stand in line",

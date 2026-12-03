@@ -193,8 +193,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsɑːləm/",
-      "uk": "/ˈsɒləm/"
+      "uk": "/ˈsɒləm/",
+      "us": "/ˈsɑːləm/"
     },
     "kind": "word",
     "senses": [
@@ -204,25 +204,25 @@
         "meaning": "严肃的",
         "contexts": [
           {
-            "cloze": "Her expression was ____: serious and unsmiling, but neither anxious nor watchful.",
-            "translation": "她神情严肃，毫无笑容，但既不焦虑，也没有警惕地留意四周。",
+            "cloze": "A ____ expression is, by definition, serious and unsmiling rather than theatrical or merely polite.",
+            "translation": "严肃的表情按定义是认真而不带笑容的，而不是夸张做作或仅仅出于礼貌的。",
             "level": 1
           },
           {
-            "cloze": "A ____ manner shows gravity and seriousness, not official authority or readiness for danger.",
-            "translation": "严肃的举止表现出庄重和认真，而不是官方权威或对危险的戒备。",
+            "cloze": "In descriptions of speech, ____ means grave in tone, not theatrical or open to compromise.",
+            "translation": "描述言语时，严肃的指语气庄重，而不是富于戏剧性或愿意妥协。",
             "level": 2
           },
           {
-            "cloze": "Here, ____ describes the speaker's deep seriousness, not institutional status or watchfulness.",
-            "translation": "这里，严肃的描述的是说话者十分认真的态度，而不是机构地位或警觉状态。",
+            "cloze": "Calling a ceremony ____ means its mood is deeply serious, not merely acceptable or theatrically exciting.",
+            "translation": "说仪式严肃，是指其气氛十分庄重，而不是仅仅还算像样或像戏剧般激动人心。",
             "level": 3
           }
         ],
         "distractors": [
-          "official",
-          "alert",
-          "mental"
+          "dramatic",
+          "decent",
+          "reasonable"
         ],
         "collocations": [
           "a solemn expression",
@@ -238,41 +238,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsʌmtaɪm/",
-      "uk": "/ˈsʌmtaɪm/"
+      "uk": "/ˈsʌmtaɪm/",
+      "us": "/ˈsʌmtaɪm/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "sometime",
-        "pos": "adj.",
-        "meaning": "以前的",
+        "pos": "adv.",
+        "meaning": "某个时候",
         "contexts": [
           {
-            "cloze": "A ____ monarch is a former ruler, not the person currently on the throne.",
-            "translation": "以前的君主指曾经的统治者，而不是目前在位的人。",
+            "cloze": "Please schedule our only meeting for ____ next week; any day will do.",
+            "translation": "请把我们唯一的一次会议安排在下周的某个时候；哪天都行。",
             "level": 1
           },
           {
-            "cloze": "In this memoir, '____ teacher' means former teacher, not someone still teaching.",
-            "translation": "在这本回忆录中，“以前的教师”指曾经当过教师的人，而非仍在任教的人。",
+            "cloze": "The launch is set for ____ in May, but the exact date remains undecided.",
+            "translation": "发布活动定于五月的某个时候举行，但具体日期尚未确定。",
             "level": 2
           },
           {
-            "cloze": "The phrase '____ owner' identifies a previous owner, not whoever owns the shop now.",
-            "translation": "“以前的店主”这一说法指先前的店主，而不是现在拥有这家店的人。",
+            "cloze": "We must arrange the single delivery for ____ tomorrow, at an hour you choose.",
+            "translation": "我们必须把这唯一的一次送货安排在明天的某个时候，具体几点由你来选。",
             "level": 3
           }
         ],
         "distractors": [
-          "joint",
-          "central",
-          "significant"
+          "henceforth",
+          "ultimately",
+          "rarely"
         ],
         "collocations": [
-          "a sometime teacher",
-          "a sometime owner",
-          "a sometime president"
+          "sometime next week",
+          "sometime in May",
+          "sometime tomorrow"
         ]
       }
     ]
@@ -328,8 +328,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/sɔr/",
-      "uk": "/sɔː/"
+      "uk": "/sɔː/",
+      "us": "/sɔːr/"
     },
     "forms": [
       "sorer",
@@ -340,32 +340,33 @@
       {
         "id": "sore",
         "pos": "adj.",
-        "meaning": "悲伤的（多用于文学表达）",
+        "meaning": "疼痛的",
         "contexts": [
           {
-            "cloze": "He was ____ at heart, mourning his brother rather than nursing an injury.",
-            "translation": "他内心悲伤，正在悼念兄弟，而不是在养伤。",
+            "cloze": "I have a ____ throat from shouting, with pain whenever I swallow.",
+            "translation": "我因为大喊而喉咙疼痛，每次吞咽都会痛。",
             "level": 1
           },
           {
-            "cloze": "She returned from the funeral ____ at heart, filled with sorrow rather than anger.",
-            "translation": "她参加葬礼回来，内心悲伤，满怀哀愁而非愤怒。",
+            "cloze": "My feet are ____ from walking all day, and every step hurts.",
+            "translation": "我的双脚因为走了一整天而疼痛，每走一步都痛。",
             "level": 2
           },
           {
-            "cloze": "Though physically unharmed, the widower was ____ at heart as he mourned his wife.",
-            "translation": "那位鳏夫虽然身体没有受伤，却因悼念妻子而内心悲伤。",
+            "cloze": "My sunburned shoulders are so ____ that even a light touch hurts.",
+            "translation": "我晒伤的肩膀非常疼痛，连轻轻碰一下都会痛。",
             "level": 3
           }
         ],
         "distractors": [
-          "acid",
-          "classic",
-          "universal"
+          "brief",
+          "average",
+          "rare"
         ],
         "collocations": [
-          "sore at heart",
-          "a sore heart"
+          "a sore throat",
+          "sore muscles",
+          "sore feet"
         ]
       }
     ]
@@ -474,8 +475,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsplendɪd/",
-      "uk": "/ˈsplendɪd/"
+      "uk": "/ˈsplendɪd/",
+      "us": "/ˈsplendɪd/"
     },
     "kind": "word",
     "senses": [
@@ -485,30 +486,30 @@
         "meaning": "光亮的",
         "contexts": [
           {
-            "cloze": "The polished dome was ____ with reflected sunlight, glittering brightly rather than looking dull.",
-            "translation": "抛光的穹顶映着阳光，显得光亮，闪闪发光而非黯淡无光。",
+            "cloze": "In descriptions of sunlight, ____ means brilliantly shining, not merely unusual or easy to notice.",
+            "translation": "描述阳光时，光亮的指光芒耀眼，而不是仅仅与众不同或容易察觉。",
             "level": 1
           },
           {
-            "cloze": "Under the spotlight, the diamond looked ____, flashing brightly and scattering brilliant white light.",
-            "translation": "聚光灯下，钻石显得光亮，闪耀着并散射出耀眼的白光。",
+            "cloze": "Calling polished silver ____ refers to its brilliant shine, not merely satisfactory quality or unusual appearance.",
+            "translation": "说抛光的银器光亮，指的是它耀眼的光泽，而不是仅仅质量尚可或外观独特。",
             "level": 2
           },
           {
-            "cloze": "Freshly polished, the silver was ____ with reflected light, its surface gleaming like a mirror.",
-            "translation": "刚擦亮的银器映着光，显得光亮，表面像镜子一样闪耀。",
+            "cloze": "In literary description, a ____ star shines brilliantly; the adjective describes radiance, not uniqueness or visibility.",
+            "translation": "在文学描写中，光亮的星星灿烂闪耀；这个形容词描述的是光辉，而非独特性或可见程度。",
             "level": 3
           }
         ],
         "distractors": [
-          "universal",
-          "entire",
-          "loose"
+          "unique",
+          "decent",
+          "obvious"
         ],
         "collocations": [
           "splendid with sunlight",
           "splendid with reflected light",
-          "a splendid gleam"
+          "a splendid radiance"
         ]
       }
     ]
@@ -948,8 +949,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsʌbsɪkwənt/",
-      "uk": "/ˈsʌbsɪkwənt/"
+      "uk": "/ˈsʌbsɪkwənt/",
+      "us": "/ˈsʌbsɪkwənt/"
     },
     "kind": "word",
     "senses": [
@@ -975,9 +976,9 @@
           }
         ],
         "distractors": [
-          "relevant",
-          "essential",
-          "superior"
+          "internal",
+          "junior",
+          "dramatic"
         ],
         "collocations": [
           "subsequent events",
@@ -993,8 +994,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/səˈfɪʃənt/",
-      "uk": "/səˈfɪʃənt/"
+      "uk": "/səˈfɪʃənt/",
+      "us": "/səˈfɪʃənt/"
     },
     "kind": "word",
     "senses": [
@@ -1020,9 +1021,9 @@
           }
         ],
         "distractors": [
-          "essential",
-          "superior",
-          "exact"
+          "maximum",
+          "capable",
+          "dramatic"
         ],
         "collocations": [
           "sufficient evidence",

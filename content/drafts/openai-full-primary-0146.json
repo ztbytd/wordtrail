@@ -255,8 +255,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/fɔrˈtel/",
-      "uk": "/fɔːˈtel/"
+      "uk": "/fɔːˈtel/",
+      "us": "/fɔrˈtel/"
     },
     "forms": [
       "foretells",
@@ -271,25 +271,25 @@
         "meaning": "预言",
         "contexts": [
           {
-            "cloze": "Prophets claim to ____ future events through visions, predicting occurrences nobody has yet witnessed.",
-            "translation": "先知声称能通过异象预言未来事件，预告尚无人目睹的事情。",
+            "cloze": "Prophets claim to ____ what will happen tomorrow, predicting events without influencing their outcome.",
+            "translation": "先知声称能预言明天会发生什么，预测事件却不影响其结果。",
             "level": 1
           },
           {
-            "cloze": "She claims these cards ____ future marriages, revealing wedding dates before couples even meet.",
-            "translation": "她声称这些牌能预言未来的婚姻，在双方相识之前就揭示婚期。",
+            "cloze": "She claims these cards ____ when strangers will marry, predicting dates before the couples even meet.",
+            "translation": "她声称这些牌能预言陌生人何时结婚，甚至在双方相识之前就预测出婚期。",
             "level": 2
           },
           {
-            "cloze": "These dreams supposedly ____ future accidents, showing crashes weeks before the actual collisions occur.",
-            "translation": "据说这些梦能预言未来的事故，在真正发生碰撞数周前就呈现撞车场景。",
+            "cloze": "These dreams supposedly ____ which accidents will happen next year, revealing future crashes rather than causing them.",
+            "translation": "据说这些梦能预言明年会发生哪些事故，揭示未来的撞车事件，而不是造成这些事件。",
             "level": 3
           }
         ],
         "distractors": [
           "update",
-          "measure",
-          "capture"
+          "ensure",
+          "recall"
         ],
         "collocations": [
           "foretell the future",
@@ -355,8 +355,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɡɪɡəl/",
-      "uk": "/ˈɡɪɡəl/"
+      "uk": "/ˈɡɪɡəl/",
+      "us": "/ˈɡɪɡəl/"
     },
     "forms": [
       "giggles",
@@ -371,25 +371,25 @@
         "meaning": "吃吃地笑",
         "contexts": [
           {
-            "cloze": "The children ____ in short, breathy bursts of laughter when the puppet sneezes.",
-            "translation": "木偶打喷嚏时，孩子们发出一阵阵短促、带着气声的吃吃笑声。",
+            "cloze": "The children ____ at the puppet's sneeze, producing short, breathy bursts of laughter.",
+            "translation": "孩子们听到木偶打喷嚏便吃吃地笑起来，发出一阵阵短促、带着气声的笑声。",
             "level": 1
           },
           {
-            "cloze": "We try not to ____ during the ceremony, pressing our lips together to suppress little laughs.",
-            "translation": "典礼期间，我们紧抿双唇忍住一声声轻笑，尽量不吃吃地笑出声。",
+            "cloze": "We try not to ____ at the joke, pressing our lips together to suppress little laughs.",
+            "translation": "我们紧抿双唇忍住一声声轻笑，尽量不因那个笑话而吃吃地笑出声。",
             "level": 2
           },
           {
-            "cloze": "You always ____ when tickled, making a series of light, high-pitched laughing sounds.",
-            "translation": "你被挠痒痒时总会吃吃地笑，发出一连串轻快而尖细的笑声。",
+            "cloze": "You ____ at silly faces, making a series of light, high-pitched laughing sounds.",
+            "translation": "你看到鬼脸就吃吃地笑，发出一连串轻快而尖细的笑声。",
             "level": 3
           }
         ],
         "distractors": [
-          "suffer",
-          "apply",
-          "exist"
+          "explore",
+          "identify",
+          "respond"
         ],
         "collocations": [
           "giggle nervously",
@@ -705,8 +705,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪˈluːməneɪt/",
-      "uk": "/ɪˈluːmɪneɪt/"
+      "uk": "/ɪˈluːmɪneɪt/",
+      "us": "/ɪˈluːməneɪt/"
     },
     "forms": [
       "illuminates",
@@ -718,7 +718,7 @@
       {
         "id": "illuminate",
         "pos": "v.",
-        "meaning": "照明；照亮",
+        "meaning": "照明",
         "contexts": [
           {
             "cloze": "These lamps ____ the tunnel with white light, making its dark corners visible.",
@@ -737,9 +737,9 @@
           }
         ],
         "distractors": [
-          "define",
-          "advertise",
-          "remove"
+          "crack",
+          "survive",
+          "contain"
         ],
         "collocations": [
           "illuminate a room",

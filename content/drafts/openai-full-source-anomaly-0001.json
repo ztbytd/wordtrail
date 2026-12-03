@@ -5,8 +5,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsel.si.əs/",
-      "uk": "/ˈsel.si.əs/"
+      "uk": "/ˈsel.si.əs/",
+      "us": "/ˈsel.si.əs/"
     },
     "kind": "word",
     "caseSensitive": true,
@@ -18,8 +18,8 @@
         "meaning": "摄氏的",
         "contexts": [
           {
-            "cloze": "The ____ scale sets water's freezing point at zero and boiling point at one hundred.",
-            "translation": "摄氏温标把水的冰点定为零度，沸点定为一百度。",
+            "cloze": "Pure water freezes at zero degrees ____ under standard atmospheric pressure.",
+            "translation": "在标准大气压下，纯水在零摄氏度结冰。",
             "level": 1
           },
           {
@@ -28,15 +28,15 @@
             "level": 2
           },
           {
-            "cloze": "The ____ thermometer marks freezing water at zero, with each degree equal to one kelvin.",
-            "translation": "摄氏温度计将水结冰时的温度标为零度，每度的温差等于一开尔文。",
+            "cloze": "A rise of one degree ____ equals a temperature increase of one kelvin.",
+            "translation": "升高一摄氏度相当于温度升高一开尔文。",
             "level": 3
           }
         ],
         "distractors": [
-          "average",
           "initial",
-          "chemical"
+          "exact",
+          "massive"
         ],
         "collocations": [
           "the Celsius scale",

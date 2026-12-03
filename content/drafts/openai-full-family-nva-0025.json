@@ -69,25 +69,25 @@
         "meaning": "奇妙的",
         "contexts": [
           {
-            "cloze": "Although neither unusual nor one of a kind, the sunset looked ____: wonderfully beautiful and comforting.",
-            "translation": "虽然既不罕见也非独一无二，那次日落却显得奇妙无比，美丽而令人安心。",
+            "cloze": "The effortless light display was ____, a marvelous sight unlike anything we had ever seen.",
+            "translation": "那场毫不费力就呈现出来的灯光秀奇妙无比，是我们从未见过的美妙景象。",
             "level": 1
           },
           {
-            "cloze": "The familiar tune sounded ____, wonderfully magical rather than odd, despite being common and easy to play.",
-            "translation": "那首熟悉的曲子虽然常见且容易演奏，听起来却奇妙动人，充满美妙的魔力而非古怪。",
+            "cloze": "The easy journey felt ____, full of unexpected wonder rather than anything familiar.",
+            "translation": "这段轻松的旅程让人感觉奇妙无比，充满意想不到的惊喜，而非任何熟悉的体验。",
             "level": 2
           },
           {
-            "cloze": "The ordinary soap bubbles looked ____, wonderfully rainbow-colored rather than strange, and simple enough for anyone to make.",
-            "translation": "普通的肥皂泡看起来奇妙无比，闪着美丽的彩虹色而不显古怪，而且谁都能轻松制作。",
+            "cloze": "The gentle massage felt ____, wonderfully soothing in a way no ordinary massage ever had.",
+            "translation": "这次轻柔的按摩让人感觉奇妙无比，带来了普通按摩从未带来过的美妙舒适感。",
             "level": 3
           }
         ],
         "distractors": [
+          "typical",
           "tough",
-          "unique",
-          "curious"
+          "prior"
         ],
         "collocations": [
           "a fantastic sight",
@@ -159,25 +159,25 @@
         "meaning": "迷人的",
         "contexts": [
           {
-            "cloze": "The polished lecture was ____, holding everyone's attention with clear explanations that were easy to follow.",
-            "translation": "这场精心打磨的讲座十分迷人，用清晰易懂的讲解吸引了所有人的注意。",
+            "cloze": "The professional's plain, effortless demonstration was ____; its surprising detail kept me watching until the end.",
+            "translation": "这位专业人士朴实而轻松的演示十分迷人，其中令人惊奇的细节让我一直看到最后。",
             "level": 1
           },
           {
-            "cloze": "The finished documentary was ____, keeping us absorbed throughout its clear, accessible account of ocean life.",
-            "translation": "这部制作完成的纪录片十分迷人，对海洋生物清晰易懂的介绍让我们始终看得入神。",
+            "cloze": "Professionally produced yet visually plain, the easy documentary was ____: I couldn't stop watching.",
+            "translation": "这部纪录片制作专业，画面却很朴素，内容浅显而迷人，让我看得停不下来。",
             "level": 2
           },
           {
-            "cloze": "The carefully edited story was ____, effortlessly capturing our attention with vivid characters and simple language.",
-            "translation": "这个经过仔细编辑的故事十分迷人，用生动的人物和简单的语言轻松吸引了我们的注意。",
+            "cloze": "The expert's plain, accessible explanation was ____; it held my attention without requiring any effort.",
+            "translation": "这位专家朴实易懂的讲解十分迷人，毫不费力地吸引住了我的注意力。",
             "level": 3
           }
         ],
         "distractors": [
+          "amateur",
           "tough",
-          "capable",
-          "raw"
+          "fancy"
         ],
         "collocations": [
           "a fascinating story",
@@ -286,8 +286,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/fəˈtæləti/",
-      "us": "/fəˈtæləti/"
+      "uk": "/fəˈtæl.ə.ti/",
+      "us": "/fəˈtæl.ə.t̬i/"
     },
     "forms": [
       "fatalities"
@@ -297,33 +297,33 @@
       {
         "id": "fatality",
         "pos": "n.",
-        "meaning": "不幸（文学性旧用，并非现代常用义）",
+        "meaning": "（事故或暴力事件中的）死亡",
         "contexts": [
           {
-            "cloze": "By some strange ____, chance alone ruined the wedding; nobody deliberately caused the disaster.",
-            "translation": "由于某种奇怪的不幸，纯粹的偶然毁掉了婚礼；没有人故意造成这场灾难。",
+            "cloze": "The crash caused one ____: one passenger died, while everyone else survived.",
+            "translation": "这次撞车事故造成一人死亡：一名乘客丧生，其余所有人都幸存了下来。",
             "level": 1
           },
           {
-            "cloze": "An inexplicable ____ haunted the farm: chance, not poor farming, repeatedly brought disastrous harvests.",
-            "translation": "一种难以解释的不幸笼罩着农场：接连的灾难性收成源于偶然，而非耕作不善。",
+            "cloze": "Police recorded the shooting as a ____ because the victim died from the gunshot wound.",
+            "translation": "警方将这起枪击案记为一起死亡事件，因为受害者因枪伤死亡。",
             "level": 2
           },
           {
-            "cloze": "Through sheer ____, not navigational error, unforeseen bad luck repeatedly wrecked the captain's carefully planned voyages.",
-            "translation": "纯粹由于不幸，而非航行失误，意想不到的坏运气一再破坏船长精心规划的航程。",
+            "cloze": "One worker died in the explosion, making this the factory's first ____ in twenty years.",
+            "translation": "一名工人在爆炸中死亡，使这成为该工厂二十年来的首起死亡事件。",
             "level": 3
           }
         ],
         "distractors": [
-          "genius",
-          "possibility",
-          "flow"
+          "category",
+          "identity",
+          "image"
         ],
         "collocations": [
-          "a strange fatality",
-          "by some fatality",
-          "an inexplicable fatality"
+          "a road fatality",
+          "a workplace fatality",
+          "prevent a fatality"
         ]
       }
     ]

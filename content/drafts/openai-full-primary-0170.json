@@ -320,41 +320,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɪnvɝːt/",
-      "uk": "/ˈɪnvɜːt/"
+      "uk": "/ɪnˈvɜːt/",
+      "us": "/ɪnˈvɝːt/"
     },
+    "forms": [
+      "inverts",
+      "inverted",
+      "inverting"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "invert",
-        "pos": "adj.",
-        "meaning": "转化的",
+        "pos": "v.",
+        "meaning": "使颠倒",
         "contexts": [
           {
-            "cloze": "Chemists call sugar ____ when sucrose hydrolysis produces a mixture of glucose and fructose.",
-            "translation": "当蔗糖水解产生葡萄糖和果糖的混合物时，化学家就把所得的糖称为转化糖。",
+            "cloze": "To drain it through its mouth, ____ the jar over the sink, opening downward.",
+            "translation": "要让里面的液体从瓶口流出，就把罐子倒置在水槽上方，开口朝下。",
             "level": 1
           },
           {
-            "cloze": "In this recipe, ____ sugar means sucrose already split into glucose and fructose for smoother icing.",
-            "translation": "在这份食谱中，转化糖指已分解成葡萄糖和果糖的蔗糖，用来使糖霜更细腻。",
+            "cloze": "To ____ a list means reversing its order, making the last item first.",
+            "translation": "将列表颠倒，就是把排列顺序反过来，让最后一项排在最前面。",
             "level": 2
           },
           {
-            "cloze": "On syrup labels, ____ means sucrose has split into glucose and fructose, reversing optical rotation.",
-            "translation": "糖浆标签上的转化一词表示蔗糖已分解成葡萄糖和果糖，使旋光方向发生逆转。",
+            "cloze": "To ____ this triangle, turn it upside down so its upward point faces downward.",
+            "translation": "要把这个三角形颠倒，就将它上下翻转，让原本朝上的尖角朝下。",
             "level": 3
           }
         ],
         "distractors": [
-          "average",
-          "typical",
-          "false"
+          "purchase",
+          "quote",
+          "deserve"
         ],
         "collocations": [
-          "invert sugar",
-          "invert syrup",
-          "invert sugar solution"
+          "invert a jar",
+          "invert the order",
+          "invert a triangle"
         ]
       }
     ]
@@ -459,8 +464,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/dʒuːˈdɪʃəl/",
-      "uk": "/dʒuːˈdɪʃəl/"
+      "uk": "/dʒuːˈdɪʃəl/",
+      "us": "/dʒuːˈdɪʃəl/"
     },
     "kind": "word",
     "senses": [
@@ -470,25 +475,25 @@
         "meaning": "法庭的",
         "contexts": [
           {
-            "cloze": "The review was ____ rather than parliamentary: a court examined whether the law violated the constitution.",
-            "translation": "这次审查属于法庭审查而非议会审查：法院审查了该法律是否违反宪法。",
+            "cloze": "Here, ____ means belonging to a court, not occurring within an organization, being useful, or showing intelligence.",
+            "translation": "这里，法庭的表示属于法庭，而非发生在某个组织内部、具有实用性或表现出智慧。",
             "level": 1
           },
           {
-            "cloze": "A ____ hearing takes place before a judge, unlike an internal meeting chaired by company managers.",
-            "translation": "法庭听证在法官面前进行，不同于由公司经理主持的内部会议。",
+            "cloze": "Calling the hearing ____ identifies its court affiliation, not its internal status, usefulness, or intellectual quality.",
+            "translation": "称这场听证为法庭的听证，表明其法庭归属，而非其内部性质、实用性或智力水平。",
             "level": 2
           },
           {
-            "cloze": "The order was ____ rather than administrative, issued by a court after the judge heard both sides.",
-            "translation": "这道命令属于法庭命令而非行政命令，由法院在法官听取双方意见后签发。",
+            "cloze": "The order is labelled ____ specifically to indicate court origin, not organizational location, practical benefit, or cleverness.",
+            "translation": "这道命令被标为法庭的命令，专门用来表明其来自法庭，而非组织位置、实际益处或聪明程度。",
             "level": 3
           }
         ],
         "distractors": [
-          "fancy",
-          "grand",
-          "dramatic"
+          "internal",
+          "practical",
+          "intelligent"
         ],
         "collocations": [
           "judicial review",
@@ -594,8 +599,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/lɪˈdʒɪtəmət/",
-      "uk": "/lɪˈdʒɪtəmət/"
+      "uk": "/lɪˈdʒɪtəmət/",
+      "us": "/lɪˈdʒɪtəmət/"
     },
     "kind": "word",
     "senses": [
@@ -605,25 +610,25 @@
         "meaning": "合法的",
         "contexts": [
           {
-            "cloze": "Being ____ means being lawful, not necessarily being official or endorsed by the government.",
-            "translation": "合法意味着符合法律，并不一定意味着属于官方或得到政府认可。",
+            "cloze": "Here, ____ trade means lawfully permitted trade, not trade described as organizational, useful, or valuable.",
+            "translation": "这里，合法贸易指法律允许的贸易，而非被描述为组织内部的、实用的或宝贵的贸易。",
             "level": 1
           },
           {
-            "cloze": "A ____ business operates within the law; an illegal business breaks it, whatever its official status.",
-            "translation": "合法企业依法经营；非法企业则违反法律，无论其官方地位如何。",
+            "cloze": "Calling this business ____ asserts statutory compliance, not organizational location, practical usefulness, or exceptional value.",
+            "translation": "称这家企业合法，断言的是其符合法律规定，而非其组织位置、实际用途或非凡价值。",
             "level": 2
           },
           {
-            "cloze": "By definition, ____ trade complies with the law, excluding smuggling and other transactions prohibited by statute.",
-            "translation": "按定义，合法贸易符合法律，不包括走私及其他被成文法禁止的交易。",
+            "cloze": "This transaction is ____ solely regarding legal permission, regardless of its internal status, usefulness, or value.",
+            "translation": "这笔交易仅就法律许可而言是合法的，与其内部性质、实用性或价值无关。",
             "level": 3
           }
         ],
         "distractors": [
-          "official",
-          "grand",
-          "dramatic"
+          "internal",
+          "practical",
+          "precious"
         ],
         "collocations": [
           "legitimate business",
@@ -639,8 +644,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈliːniənt/",
-      "uk": "/ˈliːniənt/"
+      "uk": "/ˈliːniənt/",
+      "us": "/ˈliːniənt/"
     },
     "kind": "word",
     "senses": [
@@ -666,9 +671,9 @@
           }
         ],
         "distractors": [
-          "fancy",
-          "pure",
-          "brief"
+          "rough",
+          "exclusive",
+          "permanent"
         ],
         "collocations": [
           "lenient judge",

@@ -507,46 +507,44 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈstætʃuː/",
-      "uk": "/ˈstætʃuː/"
+      "uk": "/ˈstætʃ.uː/",
+      "us": "/ˈstætʃ.uː/"
     },
     "forms": [
-      "statues",
-      "statued",
-      "statuing"
+      "statues"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "statue",
-        "pos": "v.",
-        "meaning": "以雕像装饰",
+        "pos": "n.",
+        "meaning": "雕像",
         "contexts": [
           {
-            "cloze": "To decorate the niches, sculptors will ____ the facade with carved figures of ancient heroes.",
-            "translation": "为了装饰壁龛，雕刻师们将用古代英雄的雕像装饰建筑正面。",
+            "cloze": "The sculptor carved a ____ of a horse from a single marble block.",
+            "translation": "雕刻家用一整块大理石雕成了一座马的雕像。",
             "level": 1
           },
           {
-            "cloze": "Patrons hired sculptors to ____ the courtyard, filling its empty pedestals with marble figures.",
-            "translation": "赞助人雇用雕刻师以雕像装饰庭院，在空置的基座上安放大理石人像。",
+            "cloze": "This bronze ____ depicts a soldier and stands on a stone pedestal.",
+            "translation": "这座青铜雕像刻画了一名士兵，矗立在石制基座上。",
             "level": 2
           },
           {
-            "cloze": "They plan to ____ the garden by adorning it with life-sized figures carved from stone.",
-            "translation": "计划用真人大小的石雕人像来装饰花园。",
+            "cloze": "Workers cleaned the stone ____ of a lion, carefully brushing its carved mane.",
+            "translation": "工人们清洗了那座狮子石雕，小心地刷洗它雕刻而成的鬃毛。",
             "level": 3
           }
         ],
         "distractors": [
-          "apply",
-          "transfer",
-          "quote"
+          "chef",
+          "angle",
+          "property"
         ],
         "collocations": [
-          "statue a garden",
-          "statue a courtyard",
-          "statue with marble figures"
+          "a bronze statue",
+          "a marble statue",
+          "a statue of a lion"
         ]
       }
     ]
@@ -859,8 +857,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/sʌk/",
-      "uk": "/sʌk/"
+      "uk": "/sʌk/",
+      "us": "/sʌk/"
     },
     "forms": [
       "sucks",
@@ -875,25 +873,25 @@
         "meaning": "吸",
         "contexts": [
           {
-            "cloze": "To drink through a straw, ____ juice upward by lowering the pressure inside your mouth.",
-            "translation": "用吸管喝果汁时，通过降低口腔内的压力把果汁向上吸。",
+            "cloze": "To drink through a straw, ____ on it until juice rises into your mouth.",
+            "translation": "用吸管喝果汁时，含住吸管吸，直到果汁升入口中。",
             "level": 1
           },
           {
-            "cloze": "The vacuum must ____ dust inward through its nozzle using air pressure, not blow it outward.",
-            "translation": "吸尘器必须利用气压把灰尘从吸嘴吸进去，而不是向外吹。",
+            "cloze": "The vacuum must ____ up dust through its nozzle, drawing air inward rather than blowing outward.",
+            "translation": "吸尘器必须通过吸嘴吸起灰尘，将空气向内吸，而不是向外吹。",
             "level": 2
           },
           {
-            "cloze": "A mosquito can ____ blood through its mouthparts by creating suction, without biting off flesh.",
-            "translation": "蚊子能通过口器产生吸力来吸血，而不用咬下一块肉。",
+            "cloze": "A mosquito must ____ in blood through its mouthparts using suction, rather than chew flesh.",
+            "translation": "蚊子必须利用吸力通过口器吸入血液，而不是咀嚼肉。",
             "level": 3
           }
         ],
         "distractors": [
-          "replace",
-          "release",
-          "gain"
+          "admit",
+          "recognize",
+          "rescue"
         ],
         "collocations": [
           "suck through a straw",
@@ -959,8 +957,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsuːpɚvaɪz/",
-      "uk": "/ˈsuːpəvaɪz/"
+      "uk": "/ˈsuːpəvaɪz/",
+      "us": "/ˈsuːpɚvaɪz/"
     },
     "forms": [
       "supervises",
@@ -991,9 +989,9 @@
           }
         ],
         "distractors": [
-          "replace",
-          "delay",
-          "advertise"
+          "commit",
+          "confirm",
+          "quit"
         ],
         "collocations": [
           "supervise staff",
@@ -1109,8 +1107,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/səˈraʊnd/",
-      "uk": "/səˈraʊnd/"
+      "uk": "/səˈraʊnd/",
+      "us": "/səˈraʊnd/"
     },
     "forms": [
       "surrounds",
@@ -1141,9 +1139,9 @@
           }
         ],
         "distractors": [
-          "define",
-          "respond",
-          "quit"
+          "admit",
+          "confirm",
+          "struggle"
         ],
         "collocations": [
           "surround a building",
@@ -1209,8 +1207,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/swer/",
-      "uk": "/sweə/"
+      "uk": "/sweə/",
+      "us": "/swer/"
     },
     "forms": [
       "swears",
@@ -1227,24 +1225,24 @@
         "contexts": [
           {
             "cloze": "Witnesses must ____ to tell the truth, making a solemn promise before giving evidence.",
-            "translation": "证人作证前必须郑重发誓如实陈述。",
+            "translation": "证人在作证前必须发誓如实陈述，作出郑重承诺。",
             "level": 1
           },
           {
-            "cloze": "With my hand on the Bible, I ____ that my testimony is true.",
-            "translation": "我把手放在《圣经》上，发誓我的证词属实。",
+            "cloze": "With my hand on the Bible, I ____ to tell only the truth.",
+            "translation": "我把手放在《圣经》上，发誓只说实话。",
             "level": 2
           },
           {
-            "cloze": "I am willing to ____ under oath that I personally witnessed the accident.",
-            "translation": "我愿意宣誓保证，我亲眼目睹了那场事故。",
+            "cloze": "In court, I will ____ on the Bible to tell the truth, making a binding promise.",
+            "translation": "在法庭上，我将手按《圣经》发誓如实陈述，作出有约束力的承诺。",
             "level": 3
           }
         ],
         "distractors": [
-          "commit",
-          "quit",
-          "settle"
+          "submit",
+          "recommend",
+          "admit"
         ],
         "collocations": [
           "swear an oath",

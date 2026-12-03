@@ -520,8 +520,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈhaɪ.laɪt/",
-      "uk": "/ˈhaɪ.laɪt/"
+      "uk": "/ˈhaɪlaɪt/",
+      "us": "/ˈhaɪlaɪt/"
     },
     "forms": [
       "highlights"
@@ -531,28 +531,28 @@
       {
         "id": "highlight",
         "pos": "n.",
-        "meaning": "加亮区",
+        "meaning": "加亮区；画面或物体表面最明亮的区域",
         "contexts": [
           {
-            "cloze": "In shading, a ____ is the brightest patch where light reflects directly toward the viewer.",
-            "translation": "在明暗绘画中，加亮区是光线直接反射向观看者时形成的最亮区域。",
+            "cloze": "In painting terminology, a ____ means a concentrated patch of maximum brightness, not a shadow.",
+            "translation": "在绘画术语中，加亮区指亮度最高的集中区域，而不是阴影。",
             "level": 1
           },
           {
-            "cloze": "The painter added a white ____ to show light reflecting off the apple's shiny skin.",
-            "translation": "画家添加了一块白色加亮区，表现苹果光滑表皮反射的光。",
+            "cloze": "Photographers use ____ to mean a surface's brightest reflected patch, contrasting with shadow.",
+            "translation": "摄影师用加亮区来指物体表面反光最亮的区域，与阴影相对。",
             "level": 2
           },
           {
-            "cloze": "Leave the ____ unpainted so the white paper represents the strongest reflection on the glass.",
-            "translation": "把加亮区留白，让白纸表现玻璃上最强的反光。",
+            "cloze": "In pencil shading, ____ names the lightest patch, often left as bare paper rather than darkened.",
+            "translation": "在铅笔明暗画法中，加亮区指最亮的区域，通常保留纸张本色而不涂暗。",
             "level": 3
           }
         ],
         "distractors": [
-          "section",
-          "exit",
-          "concept"
+          "column",
+          "angle",
+          "reaction"
         ],
         "collocations": [
           "a bright highlight",
@@ -757,8 +757,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈhɪstəri/",
-      "uk": "/ˈhɪstəri/"
+      "uk": "/ˈhɪstəri/",
+      "us": "/ˈhɪstəri/"
     },
     "forms": [
       "histories"
@@ -771,25 +771,25 @@
         "meaning": "历史",
         "contexts": [
           {
-            "cloze": "Our ____ teacher explains past events, from ancient wars to the rise of modern nations.",
-            "translation": "我们的历史老师讲解过去的事件，从古代战争到现代国家的兴起。",
+            "cloze": "Our textbook defines ____ as the study of past events, including ancient wars and political revolutions.",
+            "translation": "我们的教科书将历史定义为对过去事件的研究，包括古代战争和政治革命。",
             "level": 1
           },
           {
-            "cloze": "In ____ class, we study how people lived centuries ago and why their societies changed.",
-            "translation": "在历史课上，我们研究几个世纪前人们如何生活，以及他们的社会为何发生变化。",
+            "cloze": "In ____ class, we compare ancient records to explain why the Roman Empire collapsed.",
+            "translation": "在历史课上，我们比较古代文献，以解释罗马帝国为何崩溃。",
             "level": 2
           },
           {
-            "cloze": "The museum teaches local ____ through displays showing how this town developed over several centuries.",
-            "translation": "这座博物馆通过展示小镇几个世纪以来的发展过程，介绍当地历史。",
+            "cloze": "The museum presents the town's entire ____, covering its founding, wars, industries, and political changes.",
+            "translation": "这座博物馆呈现小镇的完整历史，涵盖其建立、战争、产业和政治变迁。",
             "level": 3
           }
         ],
         "distractors": [
-          "investigation",
-          "foundation",
-          "certificate"
+          "tradition",
+          "childhood",
+          "session"
         ],
         "collocations": [
           "ancient history",

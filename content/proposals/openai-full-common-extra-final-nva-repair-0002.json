@@ -1,0 +1,240 @@
+[
+  {
+    "id": "well-being",
+    "word": "well-being",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈwel biːɪŋ/",
+      "us": "/ˈwel biːɪŋ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "well-being",
+        "pos": "n.",
+        "meaning": "健康与幸福",
+        "contexts": [
+          {
+            "cloze": "The survey measures personal ____, meaning how healthy and happy each person feels.",
+            "translation": "这项调查衡量个人的健康与幸福，即每个人感觉自己有多健康、多幸福。",
+            "level": 1
+          },
+          {
+            "cloze": "A peaceful night's sleep and regular meals support physical and mental ____.",
+            "translation": "安稳的夜间睡眠和规律的饮食有助于身心健康与幸福。",
+            "level": 2
+          },
+          {
+            "cloze": "The clinic assesses patients' ____ as a state of physical health and emotional contentment.",
+            "translation": "这家诊所从身体健康和情感满足的状态来评估患者的健康与幸福。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "organization",
+          "finance",
+          "relationship"
+        ],
+        "collocations": [
+          "physical well-being",
+          "emotional well-being",
+          "overall well-being"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hardy",
+    "word": "hardy",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈhɑːdi/",
+      "us": "/ˈhɑːrdi/"
+    },
+    "forms": [
+      "hardier",
+      "hardiest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hardy",
+        "pos": "adj.",
+        "meaning": "强健的",
+        "contexts": [
+          {
+            "cloze": "This shrub is ____ enough to survive frost and grow in poor soil.",
+            "translation": "这种灌木很强健，既能抵御霜冻，又能在贫瘠的土壤中生长。",
+            "level": 1
+          },
+          {
+            "cloze": "The goat is ____ enough to endure mountain winters without shelter or extra feed.",
+            "translation": "这只山羊很强健，即使没有遮蔽处或额外饲料，也能熬过山里的冬天。",
+            "level": 2
+          },
+          {
+            "cloze": "The hiker is ____ enough to withstand freezing wind and keep walking without becoming ill.",
+            "translation": "这位徒步者体魄强健，能够抵御刺骨的寒风并继续行走而不生病。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "effective",
+          "precious",
+          "horrible"
+        ],
+        "collocations": [
+          "a hardy plant",
+          "a hardy animal",
+          "a hardy hiker"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "teen",
+    "word": "teen",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/tiːn/",
+      "us": "/tiːn/"
+    },
+    "forms": [
+      "teens"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "teen",
+        "pos": "n.",
+        "meaning": "青少年",
+        "contexts": [
+          {
+            "cloze": "The ____ is sixteen years old and attends secondary school.",
+            "translation": "这名青少年十六岁，正在上中学。",
+            "level": 1
+          },
+          {
+            "cloze": "The fourteen-year-old ____ needs a parent's signature for the school trip.",
+            "translation": "这名十四岁的青少年需要家长为学校旅行签字。",
+            "level": 2
+          },
+          {
+            "cloze": "This ____ turns nineteen tomorrow and plans to apply to university.",
+            "translation": "这名青少年明天就满十九岁了，并且打算申请大学。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "organization",
+          "phase",
+          "episode"
+        ],
+        "collocations": [
+          "a young teen",
+          "an older teen",
+          "a group of teens"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "installment",
+    "word": "installment",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɪnˈstɔːl.mənt/",
+      "us": "/ɪnˈstɑːl.mənt/"
+    },
+    "forms": [
+      "installments"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "installment",
+        "pos": "n.",
+        "meaning": "分期付款",
+        "contexts": [
+          {
+            "cloze": "I must pay one monthly ____ of fifty dollars toward the sofa's total price.",
+            "translation": "我必须每月支付五十美元的分期款，用于付清沙发的总价。",
+            "level": 1
+          },
+          {
+            "cloze": "The final ____ on our loan is due tomorrow and will clear the remaining debt.",
+            "translation": "我们贷款的最后一期款项明天到期，付清后就能还清剩余债务。",
+            "level": 2
+          },
+          {
+            "cloze": "Instead of paying all tuition upfront, I pay one ____ at the start of each term.",
+            "translation": "我不预先付清全部学费，而是在每个学期开始时支付一期分期款。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "property",
+          "failure",
+          "distribution"
+        ],
+        "collocations": [
+          "pay an installment",
+          "a monthly installment",
+          "the final installment"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "electrician",
+    "word": "electrician",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌel.ɪkˈtrɪʃ.ən/",
+      "us": "/ɪˌlekˈtrɪʃ.ən/"
+    },
+    "forms": [
+      "electricians"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "electrician",
+        "pos": "n.",
+        "meaning": "电工",
+        "contexts": [
+          {
+            "cloze": "The ____ traced the faulty wiring and replaced the damaged socket.",
+            "translation": "电工查出了有故障的线路，并更换了损坏的插座。",
+            "level": 1
+          },
+          {
+            "cloze": "We hired an ____ to install wiring and connect our new oven.",
+            "translation": "我们雇了一名电工来安装电线，并给我们的新烤箱接电。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ tested each circuit with a meter before declaring the wiring safe.",
+            "translation": "电工用仪表测试了每条电路，然后才宣布线路安全。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "maintenance",
+          "property",
+          "satellite"
+        ],
+        "collocations": [
+          "a qualified electrician",
+          "hire an electrician",
+          "an apprentice electrician"
+        ]
+      }
+    ]
+  }
+]

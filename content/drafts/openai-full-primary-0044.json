@@ -478,39 +478,40 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmiːnwaɪl/",
-      "uk": "/ˈmiːnwaɪl/"
+      "uk": "/ˈmiːnwaɪl/",
+      "us": "/ˈmiːnwaɪl/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "meanwhile",
-        "pos": "n.",
-        "meaning": "其时",
+        "pos": "adv.",
+        "meaning": "同时",
         "contexts": [
           {
-            "cloze": "The bread needs thirty minutes to bake; in the ____, prepare the salad.",
-            "translation": "面包还需要烤三十分钟；在此期间，准备沙拉。",
+            "cloze": "At noon in 1850, Anna started cooking; ____, Ben started gardening at exactly the same instant.",
+            "translation": "1850年的一天正午，安娜开始做饭；与此同时，本也在完全相同的一刻开始打理花园。",
             "level": 1
           },
           {
-            "cloze": "The ferry arrives at noon; in the ____, wait here until it docks.",
-            "translation": "渡轮中午到达；在此期间，在这里等候，直到它靠岸。",
+            "cloze": "At noon in 1920, bells rang outside; ____, a baby awoke indoors at that exact instant.",
+            "translation": "1920年的一天正午，外面的钟声响起；与此同时，屋里的一个婴儿恰好在那一刻醒来。",
             "level": 2
           },
           {
-            "cloze": "The paint needs an hour to dry; in the ____, keep everyone away.",
-            "translation": "油漆需要一小时才能干；在此期间，不要让任何人靠近。",
+            "cloze": "In 1880, one ship sank; ____, another exploded miles away at precisely the same moment.",
+            "translation": "1880年，一艘船沉没了；与此同时，几英里外的另一艘船恰好在同一时刻发生了爆炸。",
             "level": 3
           }
         ],
         "distractors": [
-          "growth",
-          "combination",
-          "scale"
+          "lately",
+          "shortly",
+          "never"
         ],
         "collocations": [
-          "in the meanwhile"
+          "meanwhile, elsewhere",
+          "meanwhile, back at home"
         ]
       }
     ]
@@ -617,8 +618,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmedəl/",
-      "uk": "/ˈmedəl/"
+      "uk": "/ˈmedəl/",
+      "us": "/ˈmedəl/"
     },
     "forms": [
       "medals"
@@ -648,8 +649,8 @@
         ],
         "distractors": [
           "scale",
-          "selection",
-          "combination"
+          "core",
+          "contract"
         ],
         "collocations": [
           "gold medal",
@@ -665,43 +666,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmedɪkəl/",
-      "uk": "/ˈmedɪkəl/"
+      "uk": "/ˈmedɪkəl/",
+      "us": "/ˈmedɪkəl/"
     },
-    "forms": [
-      "medicals"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "medical",
-        "pos": "n.",
-        "meaning": "医生",
+        "pos": "adj.",
+        "meaning": "医学的",
         "contexts": [
           {
-            "cloze": "In older British usage, a ____ means a doctor who treats patients and prescribes medicine.",
-            "translation": "在较早的英式用法中，这个词指为病人诊治并开药的医生。",
+            "cloze": "Here, ____ terminology means vocabulary about disease and treatment, not language about money or importance.",
+            "translation": "这里，医学术语指有关疾病和治疗的词汇，而不是有关金钱或重要性的用语。",
             "level": 1
           },
           {
-            "cloze": "In this old army account, a ____ means a physician treating sick and wounded soldiers.",
-            "translation": "在这篇旧时军队记述中，这个词指为伤病士兵诊治的医生。",
+            "cloze": "By ____ history, we mean a record of illness and treatment, not a country's financial past.",
+            "translation": "我们所说的病史，是指患病和治疗的记录，而不是一个国家过去的财政情况。",
             "level": 2
           },
           {
-            "cloze": "The historical novel calls the village physician a ____; diagnosing illness is his profession.",
-            "translation": "这部历史小说用这个称呼指村里的医生；诊断疾病是他的职业。",
+            "cloze": "Call the research ____ only if it concerns medicine, rather than its cost or its impact.",
+            "translation": "只有研究涉及医学时才称其为医学研究，这一称呼并非依据其成本或影响。",
             "level": 3
           }
         ],
         "distractors": [
-          "reporter",
-          "source",
-          "combination"
+          "economic",
+          "effective",
+          "significant"
         ],
         "collocations": [
-          "an army medical",
-          "a village medical"
+          "medical terminology",
+          "medical history",
+          "medical research"
         ]
       }
     ]
@@ -808,44 +807,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/miːt/",
-      "uk": "/miːt/"
+      "uk": "/miːt/",
+      "us": "/miːt/"
     },
     "forms": [
+      "met",
+      "meeting",
       "meets"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "meet",
-        "pos": "n.",
-        "meaning": "会",
+        "pos": "v.",
+        "meaning": "遇见",
         "contexts": [
           {
-            "cloze": "At the swimming ____, athletes from six clubs competed in timed races in the pool.",
-            "translation": "在游泳运动会上，来自六家俱乐部的运动员在泳池中进行了计时比赛。",
+            "cloze": "I will ____ with my new neighbor tomorrow so we can introduce ourselves in person.",
+            "translation": "我明天会和新邻居见面，以便我们当面互相介绍。",
             "level": 1
           },
           {
-            "cloze": "Our track ____ features sprint races and awards medals to the three fastest runners.",
-            "translation": "我们的田径运动会设有短跑项目，并向跑得最快的三名选手颁发奖牌。",
+            "cloze": "We plan to ____ with our old classmates for a reunion dinner on Saturday.",
+            "translation": "我们计划周六与老同学见面，一起吃顿团圆饭。",
             "level": 2
           },
           {
-            "cloze": "During the gymnastics ____, judges scored each routine before announcing the winning team.",
-            "translation": "在体操运动会期间，裁判先为每套动作评分，再宣布获胜队伍。",
+            "cloze": "You can ____ someone by chance and become friends after introducing yourselves.",
+            "translation": "你可能偶然遇见某个人，并在互相介绍后成为朋友。",
             "level": 3
           }
         ],
         "distractors": [
-          "title",
-          "territory",
-          "reporter"
+          "respond",
+          "apply",
+          "confirm"
         ],
         "collocations": [
-          "a swimming meet",
-          "a track meet",
-          "a gymnastics meet"
+          "meet a friend",
+          "meet someone by chance",
+          "meet in person"
         ]
       }
     ]
@@ -856,8 +857,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmiːtɪŋ/",
-      "uk": "/ˈmiːtɪŋ/"
+      "uk": "/ˈmiːtɪŋ/",
+      "us": "/ˈmiːtɪŋ/"
     },
     "forms": [
       "meetings"
@@ -875,20 +876,20 @@
             "level": 1
           },
           {
-            "cloze": "Please attend the budget ____ in the conference room; everyone will discuss next year's spending.",
-            "translation": "请到会议室参加预算会议，大家将讨论明年的开支。",
+            "cloze": "Please attend the ____ to debate motions and approve the minutes of our previous session.",
+            "translation": "请参加会议，辩论动议并批准我们上次会议的记录。",
             "level": 2
           },
           {
-            "cloze": "The committee's ____ lasted two hours and ended with a vote on the proposal.",
-            "translation": "委员会的会议持续了两个小时，最后对该提案进行了表决。",
+            "cloze": "The ____ was formally adjourned after members approved the minutes and voted on three motions.",
+            "translation": "成员们批准会议记录并对三项动议进行表决后，会议正式休会。",
             "level": 3
           }
         ],
         "distractors": [
-          "responsibility",
-          "version",
-          "reporter"
+          "presentation",
+          "loan",
+          "length"
         ],
         "collocations": [
           "attend a meeting",
@@ -952,44 +953,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/melt/",
-      "uk": "/melt/"
+      "uk": "/melt/",
+      "us": "/melt/"
     },
     "forms": [
-      "melts"
+      "melts",
+      "melted",
+      "melting"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "melt",
-        "pos": "n.",
+        "pos": "v.",
         "meaning": "熔化",
         "contexts": [
           {
-            "cloze": "The single transition from solid metal to liquid metal is a ____.",
-            "translation": "金属从固态变为液态的这一单次转变称为熔化。",
+            "cloze": "Solid ice will ____ into liquid water when heated sufficiently.",
+            "translation": "固态的冰受到充分加热后会熔化成液态水。",
             "level": 1
           },
           {
-            "cloze": "When candle wax becomes liquid, that one-way change of state is a ____.",
-            "translation": "当蜡烛的蜡变成液体时，这种单向的物态变化就是熔化。",
+            "cloze": "Heat the solid wax until you see it ____ into a pool of liquid.",
+            "translation": "加热固态蜡，直到你看到它熔化成一摊液体。",
             "level": 2
           },
           {
-            "cloze": "Snow changing directly into water undergoes a ____, not a repeating sequence.",
-            "translation": "雪直接变成水经历的是熔化，而不是反复循环的过程。",
+            "cloze": "In the hot pan, the solid butter will ____ and become liquid.",
+            "translation": "在热锅里，固态黄油会熔化，变成液体。",
             "level": 3
           }
         ],
         "distractors": [
-          "cycle",
-          "addition",
-          "definition"
+          "purchase",
+          "contain",
+          "remove"
         ],
         "collocations": [
-          "spring melt",
-          "snow melt",
-          "a gradual melt"
+          "melt butter",
+          "melt wax",
+          "melt into liquid"
         ]
       }
     ]

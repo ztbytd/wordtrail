@@ -1,0 +1,750 @@
+{
+  "schema": 1,
+  "kind": "agent-common-extra-five-source-review",
+  "frozen": true,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "createdAt": "2026-12-03T12:11:42.640Z",
+  "sourceEvidence": [
+    {
+      "file": ".local/vocabulary-openai/common-extra-five-source-choice-20261203-proof.json",
+      "sha256": "0176d90166ea35e0ba27ad834b471bb67af43d3b24d979d41ff741619d1ad73f"
+    },
+    {
+      "file": "content/quality/common-extra-five-source-review-20261203.json",
+      "sha256": "2a50f52d8d30faf17a89fda7acac4b9b67cf66dcd7d21c754edad4c29cc76680"
+    }
+  ],
+  "items": [
+    {
+      "id": "affection",
+      "word": "affection",
+      "pos": "n.",
+      "meaning": "喜爱",
+      "targetHash": "d9a73a97a1baec4c4ad5ec49cc8986881d2ebbdc37536ef6d21110cb45b9a56d",
+      "target": {
+        "id": "affection",
+        "word": "affection",
+        "version": 1,
+        "kind": "word",
+        "variants": [],
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "entryId": "cet-english-2016:00090",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:00090",
+            "raw": "affection",
+            "headword": "affection",
+            "page": 18,
+            "pdfPage": 23,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:00090",
+              "raw": "affection",
+              "headword": "affection",
+              "page": 18,
+              "pdfPage": 23,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:00090",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:00090",
+            "raw": "affection",
+            "headword": "affection",
+            "page": 18,
+            "pdfPage": 23,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:00090",
+              "raw": "affection",
+              "headword": "affection",
+              "page": 18,
+              "pdfPage": 23,
+              "grade": "cet4",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "affection",
+          "word": "affection",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00090"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00090"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "ә'fekʃәn",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 影响, 病, 喜爱, 情感, 倾向",
+            "[医] 疾患, 病变, 病; 感情"
+          ],
+          "referenceDefinition": "n. a positive feeling of liking",
+          "referencePos": "",
+          "forms": [
+            "affections"
+          ],
+          "tags": [
+            "gk",
+            "cet4",
+            "cet6",
+            "ky",
+            "toefl",
+            "ielts",
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 4103,
+            "frq": 5137
+          }
+        },
+        "pos": "n.",
+        "meaning": "喜爱",
+        "hint": "n. 喜爱；只教此现代常用义，重核IPA和屈折。Warm liking or love, not obsolete influence. Use the ordinary uncountable general-affection sense; formal plural affections is a distinct supported use, not required here.",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "喜爱",
+          "method": "agent-primary-source-extra-five",
+          "evidence": "Warm liking or love, not obsolete influence. Use the ordinary uncountable general-affection sense; formal plural affections is a distinct supported use, not required here."
+        },
+        "generationNotes": "Replace the wrong/obsolete supplied sense and metalinguistic non-exercises with the explicit common meaning. Give ordinary vocabulary contexts and a short Chinese meaning; never include a refusal, bank limitation, source warning or dictionary-commentary passage in the taught meaning or cloze. Warm liking or love, not obsolete influence. Use the ordinary uncountable general-affection sense; formal plural affections is a distinct supported use, not required here.",
+        "metadataRecheckInstructions": "Recheck US/UK IPA {\"uk\":\"/əˈfek.ʃən/\",\"us\":\"/əˈfek.ʃən/\"} and genuine forms [] for this selected POS/sense; do not inherit wrong old-source metadata. Warm liking or love, not obsolete influence. Use the ordinary uncountable general-affection sense; formal plural affections is a distinct supported use, not required here.",
+        "metadataReview": {
+          "kind": "agent-primary-source-extra-five",
+          "phonetic": {
+            "uk": "/əˈfek.ʃən/",
+            "us": "/əˈfek.ʃən/"
+          },
+          "forms": [],
+          "sources": [
+            "https://dictionary.cambridge.org/us/dictionary/english/affection"
+          ],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/affection"
+      ],
+      "phonetic": {
+        "uk": "/əˈfek.ʃən/",
+        "us": "/əˈfek.ʃən/"
+      },
+      "forms": [],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "stressful",
+      "word": "stressful",
+      "pos": "adj.",
+      "meaning": "令人紧张的",
+      "targetHash": "44fee23ab13d3c6abfe84554be537409b226fd2ccd6e94e3677b3ca05e8c1dca",
+      "target": {
+        "id": "stressful",
+        "word": "stressful",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "parentEntryId": "cet-english-2016:04608",
+            "parentHeadword": "stress",
+            "relatedIndex": 0,
+            "page": 125,
+            "pdfPage": 130,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:04608:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:04608:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:04608:related:00",
+            "sourceHeadword": "stressful",
+            "raw": "stressful",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "stressful"
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:04608",
+            "parentHeadword": "stress",
+            "relatedIndex": 0,
+            "page": 125,
+            "pdfPage": 130,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:04608:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:04608:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:04608:related:00",
+            "sourceHeadword": "stressful",
+            "raw": "stressful",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "stressful"
+          }
+        ],
+        "reference": {
+          "id": "stressful",
+          "word": "stressful",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04608",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "stress"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04608",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "stress"
+            }
+          ],
+          "pronunciation": null,
+          "referenceMeanings": [
+            "a. 着重, 强调, 重读, 使受应力"
+          ],
+          "referenceDefinition": "s extremely irritating to the nerves",
+          "referencePos": "",
+          "forms": [],
+          "tags": [
+            "ielts"
+          ],
+          "frequency": {
+            "bnc": 11188,
+            "frq": 7158
+          }
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "pos": "adj.",
+        "meaning": "令人紧张的",
+        "hint": "adj. 令人紧张的；只教此现代常用义，重核IPA和屈折。Causing stress or worry, not emphasizing and not the experiencer adjective stressed.",
+        "referenceSelection": {
+          "pos": "adj.",
+          "meaning": "令人紧张的",
+          "method": "agent-primary-source-extra-five",
+          "evidence": "Causing stress or worry, not emphasizing and not the experiencer adjective stressed."
+        },
+        "generationNotes": "Replace the wrong/obsolete supplied sense and metalinguistic non-exercises with the explicit common meaning. Give ordinary vocabulary contexts and a short Chinese meaning; never include a refusal, bank limitation, source warning or dictionary-commentary passage in the taught meaning or cloze. Causing stress or worry, not emphasizing and not the experiencer adjective stressed.",
+        "metadataRecheckInstructions": "Recheck US/UK IPA {\"uk\":\"/ˈstres.fəl/\",\"us\":\"/ˈstres.fəl/\"} and genuine forms [] for this selected POS/sense; do not inherit wrong old-source metadata. Causing stress or worry, not emphasizing and not the experiencer adjective stressed.",
+        "metadataReview": {
+          "kind": "agent-primary-source-extra-five",
+          "phonetic": {
+            "uk": "/ˈstres.fəl/",
+            "us": "/ˈstres.fəl/"
+          },
+          "forms": [],
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/stressful"
+          ],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/stressful"
+      ],
+      "phonetic": {
+        "uk": "/ˈstres.fəl/",
+        "us": "/ˈstres.fəl/"
+      },
+      "forms": [],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "spinal",
+      "word": "spinal",
+      "pos": "adj.",
+      "meaning": "脊柱的",
+      "targetHash": "a8e5fbce1ab23852cd74ee055c04be2bec2bb65406744261e793384f0886e0e5",
+      "target": {
+        "id": "spinal",
+        "word": "spinal",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:04483",
+            "parentHeadword": "spine",
+            "relatedIndex": 0,
+            "page": 122,
+            "pdfPage": 127,
+            "grade": "cet6",
+            "entryId": "cet-english-2016:04483:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:04483:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:04483:related:00",
+            "sourceHeadword": "spinal",
+            "raw": "spinal",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "spinal"
+          },
+          {
+            "scopeId": "cet6-increment-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:04483",
+            "parentHeadword": "spine",
+            "relatedIndex": 0,
+            "page": 122,
+            "pdfPage": 127,
+            "grade": "cet6",
+            "entryId": "cet-english-2016:04483:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:04483:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:04483:related:00",
+            "sourceHeadword": "spinal",
+            "raw": "spinal",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "spinal"
+          }
+        ],
+        "reference": {
+          "id": "spinal",
+          "word": "spinal",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04483",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "spine"
+            },
+            {
+              "scopeId": "cet6-increment-2016",
+              "entryId": "cet-english-2016:04483",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "spine"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'spainl",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "a. 针的, 尖刺的, 尖刺状突起的, 脊骨的",
+            "[医] 棘折; 脊柱的"
+          ],
+          "referenceDefinition": "a. of or relating to the spine or spinal cord",
+          "referencePos": "",
+          "forms": [],
+          "tags": [
+            "cet6",
+            "toefl"
+          ],
+          "frequency": {
+            "bnc": 10320,
+            "frq": 7983
+          }
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "pos": "adj.",
+        "meaning": "脊柱的",
+        "hint": "adj. 脊柱的；只教此现代常用义，重核IPA和屈折。Of the spine; not needle-related.",
+        "referenceSelection": {
+          "pos": "adj.",
+          "meaning": "脊柱的",
+          "method": "agent-primary-source-extra-five",
+          "evidence": "Of the spine; not needle-related."
+        },
+        "generationNotes": "Replace the wrong/obsolete supplied sense and metalinguistic non-exercises with the explicit common meaning. Give ordinary vocabulary contexts and a short Chinese meaning; never include a refusal, bank limitation, source warning or dictionary-commentary passage in the taught meaning or cloze. Of the spine; not needle-related.",
+        "metadataRecheckInstructions": "Recheck US/UK IPA {\"uk\":\"/ˈspaɪ.nəl/\",\"us\":\"/ˈspaɪ.nəl/\"} and genuine forms [] for this selected POS/sense; do not inherit wrong old-source metadata. Of the spine; not needle-related.",
+        "metadataReview": {
+          "kind": "agent-primary-source-extra-five",
+          "phonetic": {
+            "uk": "/ˈspaɪ.nəl/",
+            "us": "/ˈspaɪ.nəl/"
+          },
+          "forms": [],
+          "sources": [
+            "https://dictionary.cambridge.org/us/dictionary/english/spinal"
+          ],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/spinal"
+      ],
+      "phonetic": {
+        "uk": "/ˈspaɪ.nəl/",
+        "us": "/ˈspaɪ.nəl/"
+      },
+      "forms": [],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "warranty",
+      "word": "warranty",
+      "pos": "n.",
+      "meaning": "保修保证",
+      "targetHash": "76e9b1508aa7791f3288af6b59e01a9a567ede11c2d51c854242a040f328d340",
+      "target": {
+        "id": "warranty",
+        "word": "warranty",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:05216",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:05216",
+            "raw": "★warranty",
+            "headword": "warranty",
+            "page": 140,
+            "pdfPage": 145,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:05216",
+              "raw": "★warranty",
+              "headword": "warranty",
+              "page": 140,
+              "pdfPage": 145,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          },
+          {
+            "scopeId": "cet6-increment-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "entryId": "cet-english-2016:05216",
+            "scopeStatus": "extracted-count-review",
+            "id": "cet-english-2016:05216",
+            "raw": "★warranty",
+            "headword": "warranty",
+            "page": 140,
+            "pdfPage": 145,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null,
+            "sourceRow": {
+              "id": "cet-english-2016:05216",
+              "raw": "★warranty",
+              "headword": "warranty",
+              "page": 140,
+              "pdfPage": 145,
+              "grade": "cet6",
+              "variants": [],
+              "homograph": null
+            }
+          }
+        ],
+        "reference": {
+          "id": "warranty",
+          "word": "warranty",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05216"
+            },
+            {
+              "scopeId": "cet6-increment-2016",
+              "entryId": "cet-english-2016:05216"
+            }
+          ],
+          "pronunciation": {
+            "ipa": "'wɒ:rәnti",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 正当理由, 授权, 担保, 保证, 根据",
+            "[经] 保单, 担保书, 保证书"
+          ],
+          "referenceDefinition": "n a written assurance that some product or service will be provided or will meet certain specifications",
+          "referencePos": "",
+          "forms": [
+            "warranties"
+          ],
+          "tags": [
+            "toefl",
+            "ielts",
+            "gre"
+          ],
+          "frequency": {
+            "bnc": 6306,
+            "frq": 9608
+          }
+        },
+        "pos": "n.",
+        "meaning": "保修保证",
+        "hint": "n. 保修保证；只教此现代常用义，重核IPA和屈折。A promise to repair or replace a defective product within a specified period, not obsolete justification.",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "保修保证",
+          "method": "agent-primary-source-extra-five",
+          "evidence": "A promise to repair or replace a defective product within a specified period, not obsolete justification."
+        },
+        "generationNotes": "Replace the wrong/obsolete supplied sense and metalinguistic non-exercises with the explicit common meaning. Give ordinary vocabulary contexts and a short Chinese meaning; never include a refusal, bank limitation, source warning or dictionary-commentary passage in the taught meaning or cloze. A promise to repair or replace a defective product within a specified period, not obsolete justification.",
+        "metadataRecheckInstructions": "Recheck US/UK IPA {\"uk\":\"/ˈwɒr.ən.ti/\",\"us\":\"/ˈwɔːr.ən.t̬i/\"} and genuine forms [\"warranties\"] for this selected POS/sense; do not inherit wrong old-source metadata. A promise to repair or replace a defective product within a specified period, not obsolete justification.",
+        "metadataReview": {
+          "kind": "agent-primary-source-extra-five",
+          "phonetic": {
+            "uk": "/ˈwɒr.ən.ti/",
+            "us": "/ˈwɔːr.ən.t̬i/"
+          },
+          "forms": [
+            "warranties"
+          ],
+          "sources": [
+            "https://dictionary.cambridge.org/us/dictionary/english/warranty"
+          ],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/warranty"
+      ],
+      "phonetic": {
+        "uk": "/ˈwɒr.ən.ti/",
+        "us": "/ˈwɔːr.ən.t̬i/"
+      },
+      "forms": [
+        "warranties"
+      ],
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "seniority",
+      "word": "seniority",
+      "pos": "n.",
+      "meaning": "资历",
+      "targetHash": "c522365ef39554d8ceee3f7a9785630fdadb3dbeef3b81353193d9e5290cbc02",
+      "target": {
+        "id": "seniority",
+        "word": "seniority",
+        "version": 1,
+        "kind": "word",
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "sourceRefs": [
+          {
+            "scopeId": "cet4-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet4",
+            "parentEntryId": "cet-english-2016:04220",
+            "parentHeadword": "senior",
+            "relatedIndex": 0,
+            "page": 116,
+            "pdfPage": 121,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:04220:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:04220:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:04220:related:00",
+            "sourceHeadword": "seniority",
+            "raw": "seniority",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "seniority"
+          },
+          {
+            "scopeId": "cet6-full-2016",
+            "sourceId": "cet-english-2016",
+            "bookId": "cet6",
+            "parentEntryId": "cet-english-2016:04220",
+            "parentHeadword": "senior",
+            "relatedIndex": 0,
+            "page": 116,
+            "pdfPage": 121,
+            "grade": "cet4",
+            "entryId": "cet-english-2016:04220:related:00",
+            "role": "family",
+            "sourceRole": "family",
+            "physicalRelatedId": "cet-english-2016:cet-english-2016:04220:related:0",
+            "sourceFamilyEntryId": "cet-english-2016:04220:related:00",
+            "sourceHeadword": "seniority",
+            "raw": "seniority",
+            "includedInFormalDenominator": false,
+            "sourceMember": "headword",
+            "selectedSpelling": "seniority"
+          }
+        ],
+        "reference": {
+          "id": "seniority",
+          "word": "seniority",
+          "kind": "word",
+          "status": "reference",
+          "source": {
+            "id": "ecdict",
+            "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+            "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+          },
+          "scopeRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04220",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "senior"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04220",
+              "relationship": "related-candidate",
+              "relatedIndex": 0,
+              "parentHeadword": "senior"
+            }
+          ],
+          "pronunciation": {
+            "ipa": ".si:ni'ɒriti",
+            "variety": "unspecified"
+          },
+          "referenceMeanings": [
+            "n. 长辈, 老资格",
+            "[经] 资历, 服务年限"
+          ],
+          "referenceDefinition": "n. higher rank than that of others especially by reason of longer service",
+          "referencePos": "",
+          "forms": [],
+          "tags": [],
+          "frequency": {
+            "bnc": 15779,
+            "frq": 14419
+          }
+        },
+        "sourceRole": "family",
+        "includedInFormalDenominator": false,
+        "pos": "n.",
+        "meaning": "资历",
+        "hint": "n. 资历；只教此现代常用义，重核IPA和屈折。Length of service and the rank or privileges arising from it; not an older relative. Use the ordinary uncountable employment sense.",
+        "referenceSelection": {
+          "pos": "n.",
+          "meaning": "资历",
+          "method": "agent-primary-source-extra-five",
+          "evidence": "Length of service and the rank or privileges arising from it; not an older relative. Use the ordinary uncountable employment sense."
+        },
+        "generationNotes": "Replace the wrong/obsolete supplied sense and metalinguistic non-exercises with the explicit common meaning. Give ordinary vocabulary contexts and a short Chinese meaning; never include a refusal, bank limitation, source warning or dictionary-commentary passage in the taught meaning or cloze. Length of service and the rank or privileges arising from it; not an older relative. Use the ordinary uncountable employment sense.",
+        "metadataRecheckInstructions": "Recheck US/UK IPA {\"uk\":\"/ˌsiː.niˈɒr.ə.ti/\",\"us\":\"/siːˈnjɔːr.ə.t̬i/\"} and genuine forms [] for this selected POS/sense; do not inherit wrong old-source metadata. Length of service and the rank or privileges arising from it; not an older relative. Use the ordinary uncountable employment sense.",
+        "metadataReview": {
+          "kind": "agent-primary-source-extra-five",
+          "phonetic": {
+            "uk": "/ˌsiː.niˈɒr.ə.ti/",
+            "us": "/siːˈnjɔːr.ə.t̬i/"
+          },
+          "forms": [],
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/seniority"
+          ],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "humanReviewed": false,
+        "publicationApproved": false
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/seniority"
+      ],
+      "phonetic": {
+        "uk": "/ˌsiː.niˈɒr.ə.ti/",
+        "us": "/siːˈnjɔːr.ə.t̬i/"
+      },
+      "forms": [],
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ]
+}

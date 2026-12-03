@@ -5,8 +5,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈtræn.skrɪpt/",
-      "uk": "/ˈtræn.skrɪpt/"
+      "uk": "/ˈtræn.skrɪpt/",
+      "us": "/ˈtræn.skrɪpt/"
     },
     "forms": [
       "transcripts"
@@ -19,25 +19,25 @@
         "meaning": "抄本",
         "contexts": [
           {
-            "cloze": "The ____ records every spoken word, including pauses, without adding any interpretation.",
-            "translation": "这份抄本记录了说出的每一个字，包括停顿，没有添加任何解读。",
+            "cloze": "The court ordered a ____ of the recording, with each speaker's exact words typed beneath timestamps.",
+            "translation": "法院要求制作这段录音的抄本，将每位发言者的原话打在时间标记下方。",
             "level": 1
           },
           {
-            "cloze": "This ____ reproduces the interview word for word rather than summarizing its meaning.",
-            "translation": "这份抄本逐字记录了访谈内容，而不是概括其大意。",
+            "cloze": "The typist produced a word-for-word ____ from the audio, marking inaudible passages with brackets.",
+            "translation": "打字员根据音频制作了逐字抄本，并用方括号标出听不清的段落。",
             "level": 2
           },
           {
-            "cloze": "Compare the ____ with the recording to check whether any spoken words were omitted.",
-            "translation": "将抄本与录音对照，检查是否遗漏了任何说过的话。",
+            "cloze": "The secretary typed a ____ of the recording, preserving the speakers' exact words rather than summarizing.",
+            "translation": "秘书打出了录音的抄本，保留了发言者的原话，而不是进行概括。",
             "level": 3
           }
         ],
         "distractors": [
-          "analysis",
-          "event",
-          "construction"
+          "source",
+          "channel",
+          "distribution"
         ],
         "collocations": [
           "a complete transcript",
@@ -191,8 +191,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈtræv.əl/",
-      "uk": "/ˈtræv.əl/"
+      "uk": "/ˈtræv.əl/",
+      "us": "/ˈtræv.əl/"
     },
     "forms": [
       "travels"
@@ -205,24 +205,24 @@
         "meaning": "旅行",
         "contexts": [
           {
-            "cloze": "Her business ____ involves visiting overseas clients, with several flights and hotel stays each month.",
-            "translation": "她的商务旅行需要拜访海外客户，每个月都要多次乘机并入住酒店。",
+            "cloze": "Business ____ means making journeys for work, not managing staff or delivering goods to customers.",
+            "translation": "商务旅行是指为了工作而出行，而不是管理员工或向客户配送货物。",
             "level": 1
           },
           {
-            "cloze": "Air ____ involves flying between places, unlike simply watching airplanes from the ground.",
-            "translation": "航空旅行需要乘飞机往返不同地方，而不只是站在地面上看飞机。",
+            "cloze": "For passengers, air ____ means making journeys by plane, not shipping goods or operating airlines.",
+            "translation": "对乘客而言，航空旅行意味着乘飞机出行，而不是运输货物或经营航空公司。",
             "level": 2
           },
           {
-            "cloze": "International ____ means journeying between countries, whether by plane, train, ship, or car.",
-            "translation": "国际旅行是指在不同国家之间出行，可以乘飞机、火车、轮船或汽车。",
+            "cloze": "International ____ means visiting another country in person, rather than sending goods or supervising overseas staff.",
+            "translation": "国际旅行意味着亲自前往另一个国家，而不是寄送货物或监督海外员工。",
             "level": 3
           }
         ],
         "distractors": [
-          "analysis",
-          "confidence",
+          "distribution",
+          "management",
           "resistance"
         ],
         "collocations": [
@@ -910,8 +910,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/truːp/",
-      "uk": "/truːp/"
+      "uk": "/truːp/",
+      "us": "/truːp/"
     },
     "forms": [
       "troops"
@@ -921,7 +921,7 @@
       {
         "id": "troop",
         "pos": "n.",
-        "meaning": "军队；一队士兵",
+        "meaning": "军队",
         "contexts": [
           {
             "cloze": "The cavalry ____ consisted of mounted soldiers, commanded by a captain rather than a civilian.",
@@ -934,15 +934,15 @@
             "level": 2
           },
           {
-            "cloze": "The commander ordered his cavalry ____ to charge, and the mounted soldiers advanced as one unit.",
-            "translation": "指挥官命令他的骑兵部队冲锋，骑马的士兵们作为一个整体向前推进。",
+            "cloze": "The cavalry ____ contains forty mounted soldiers and operates as a single military unit.",
+            "translation": "这支骑兵部队有四十名骑马的士兵，作为一个独立的军事单位行动。",
             "level": 3
           }
         ],
         "distractors": [
           "membership",
-          "investigation",
-          "fault"
+          "resistance",
+          "chef"
         ],
         "collocations": [
           "a cavalry troop",

@@ -478,25 +478,25 @@
         "meaning": "动人的",
         "contexts": [
           {
-            "cloze": "Neither ordinary nor relevant to our topic, the song can sound ____ through its heartfelt tenderness.",
-            "translation": "这首歌既不普通，也与我们的话题无关，却能凭借真挚的温柔听起来十分动人。",
+            "cloze": "Call a smile ____ to describe its heartwarming charm, not its oddness or usefulness.",
+            "translation": "用动人的形容一个微笑，是为了描述它温暖人心的魅力，而不是其古怪或实用之处。",
             "level": 1
           },
           {
-            "cloze": "Though unrelated to our discussion, the extraordinary portrait can look ____ because of its tender expression.",
-            "translation": "这幅非同寻常的肖像画虽然与我们的讨论无关，却能因其温柔的神情而显得动人。",
+            "cloze": "Here, an ____ voice means one that touches the heart through tenderness, not adult vocal development.",
+            "translation": "这里，动人的声音指的是凭借温柔打动人心的声音，而不是发育成熟的嗓音。",
             "level": 2
           },
           {
-            "cloze": "Though unrelated to our topic and far from ordinary, the tale can sound ____ in its tenderness.",
-            "translation": "这个故事虽然与我们的话题无关，而且绝不普通，却能因其温柔而听起来十分动人。",
+            "cloze": "Describe a portrait as ____ to mean emotionally touching, not strange, useful, or artistically mature.",
+            "translation": "用动人的描述一幅肖像画，是指它在情感上打动人心，而不是奇怪、实用或艺术上成熟。",
             "level": 3
           }
         ],
         "distractors": [
-          "relevant",
-          "ordinary",
-          "additional"
+          "mature",
+          "curious",
+          "practical"
         ],
         "collocations": [
           "an appealing smile",
@@ -561,7 +561,7 @@
     "version": 1,
     "phonetic": {
       "uk": "/əˈplɔːz/",
-      "us": "/əˈplɔːz/"
+      "us": "/əˈplɑːz/"
     },
     "kind": "word",
     "senses": [
@@ -571,25 +571,25 @@
         "meaning": "鼓掌",
         "contexts": [
           {
-            "cloze": "Show appreciation with ____, bringing your palms together repeatedly rather than shouting.",
-            "translation": "通过鼓掌来表达赞赏，反复拍击双掌，而不是大声喊叫。",
+            "cloze": "Define ____ as audible handclapping in appreciation, not an inner feeling or an injury.",
+            "translation": "将鼓掌定义为表达赞赏的可闻拍手声，而不是内心感受或伤害。",
             "level": 1
           },
           {
-            "cloze": "Keep the microphone on to capture the ____ as the audience claps in appreciation.",
-            "translation": "让麦克风保持开启，以录下观众为表达赞赏而鼓掌的声音。",
+            "cloze": "Give the performer a round of ____ by clapping, not by offering reassurance or easing pain.",
+            "translation": "通过拍手而不是给予安慰或减轻痛苦，向表演者送上一轮掌声。",
             "level": 2
           },
           {
-            "cloze": "Give the performer a round of ____ by clapping, not by calling out praise.",
-            "translation": "用拍手而不是高声称赞的方式，给表演者一轮鼓掌。",
+            "cloze": "Identify ____ by the rhythmic sound of handclapping and its purpose of expressing approval.",
+            "translation": "根据有节奏的拍手声及其表达赞许的目的，辨认鼓掌。",
             "level": 3
           }
         ],
         "distractors": [
-          "tone",
-          "investment",
-          "payment"
+          "confidence",
+          "relief",
+          "harm"
         ],
         "collocations": [
           "loud applause",
@@ -1019,41 +1019,38 @@
       "uk": "/əˈraʊzəl/",
       "us": "/əˈraʊzəl/"
     },
-    "forms": [
-      "arousals"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "arousal",
         "pos": "n.",
-        "meaning": "奋发",
+        "meaning": "奋发（受到激励而振作、准备行动的状态）",
         "contexts": [
           {
-            "cloze": "Psychologists call heightened motivational activation ____, not recovery from illness or fatigue.",
-            "translation": "心理学家把动机激活程度的提高称为奋发，而不是从疾病或疲劳中恢复。",
+            "cloze": "Here, ____ means becoming eager and energized to act, not examining motives or treating illness.",
+            "translation": "这里，奋发指变得热切而有干劲，准备行动，而不是分析动机或治疗疾病。",
             "level": 1
           },
           {
-            "cloze": "Before a challenging task, motivational ____ raises eagerness to act without restoring any lost ability.",
-            "translation": "在一项有挑战性的任务开始前，动机上的奋发提高了行动热情，并非恢复任何失去的能力。",
+            "cloze": "The speech produces motivational ____, a surge of energized readiness to act rather than detached reflection.",
+            "translation": "这番讲话激起了奋发之情，使人干劲充沛、跃跃欲试，而非冷静旁观。",
             "level": 2
           },
           {
-            "cloze": "The rally triggers motivational ____, energizing supporters for action rather than restoring lost health.",
-            "translation": "这场集会激起了动机上的奋发，使支持者振作起来采取行动，而不是恢复失去的健康。",
+            "cloze": "Motivational ____ is an energized psychological state, not a treatment or an appeal for help.",
+            "translation": "动机上的奋发是一种充满干劲的心理状态，而不是一种治疗或求助。",
             "level": 3
           }
         ],
         "distractors": [
-          "existence",
-          "recovery",
-          "range"
+          "therapy",
+          "analysis",
+          "request"
         ],
         "collocations": [
           "motivational arousal",
           "arousal of enthusiasm",
-          "arousal of interest"
+          "arousal of motivation"
         ]
       }
     ]

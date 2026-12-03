@@ -479,41 +479,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/nekst/",
-      "uk": "/nekst/"
+      "uk": "/nekst/",
+      "us": "/nekst/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "next",
-        "pos": "n.",
-        "meaning": "下一个",
+        "pos": "adj.",
+        "meaning": "下一个的",
         "contexts": [
           {
-            "cloze": "Serve one customer, then the ____; nobody may skip a place in line.",
-            "translation": "接待完一位顾客，再接待下一位；谁都不能插队。",
+            "cloze": "In this numbered sequence, the ____ item means the one immediately after the current item.",
+            "translation": "在这个编号序列中，下一个项目指紧接在当前项目之后的那个项目。",
             "level": 1
           },
           {
-            "cloze": "After finishing one chapter, begin the ____; keep following the book's printed order.",
-            "translation": "读完一章后，开始读下一章；始终按照书中印好的顺序阅读。",
+            "cloze": "After chapter four, the ____ chapter means chapter five, not any later chapter.",
+            "translation": "在第四章之后，下一章指第五章，而不是更后面的任何一章。",
             "level": 2
           },
           {
-            "cloze": "If you miss one bus, wait for the ____ on that same route.",
-            "translation": "如果错过一班公交车，就等同一路线的下一班。",
+            "cloze": "The ____ customer means the person immediately following the customer currently being served.",
+            "translation": "下一位顾客指紧接在目前正在接受接待的顾客之后的那个人。",
             "level": 3
           }
         ],
         "distractors": [
-          "title",
-          "contract",
-          "mission"
+          "brief",
+          "minimum",
+          "decent"
         ],
         "collocations": [
-          "the next in line",
-          "from one to the next",
-          "wait for the next"
+          "the next question",
+          "the next chapter",
+          "the next customer"
         ]
       }
     ]
@@ -1046,8 +1046,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/nɔːrm/",
-      "uk": "/nɔːm/"
+      "uk": "/nɔːm/",
+      "us": "/nɔːrm/"
     },
     "forms": [
       "norms"
@@ -1070,15 +1070,15 @@
             "level": 2
           },
           {
-            "cloze": "The report uses ____ to mean an established comparison standard, not a goal or measured result.",
-            "translation": "这份报告用基准表示既定的比较标准，而不是目标或测量结果。",
+            "cloze": "In testing, a ____ is a reference standard derived from a representative group's scores.",
+            "translation": "在测试中，基准是根据有代表性的群体的分数得出的参考标准。",
             "level": 3
           }
         ],
         "distractors": [
-          "target",
-          "performance",
-          "distribution"
+          "effect",
+          "debate",
+          "favor"
         ],
         "collocations": [
           "an established norm",

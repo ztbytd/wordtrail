@@ -291,8 +291,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɑːnər/",
-      "uk": "/ˈɒnə/"
+      "uk": "/ˈɒnə/",
+      "us": "/ˈɑːnər/"
     },
     "forms": [
       "honors"
@@ -306,12 +306,12 @@
         "contexts": [
           {
             "cloze": "Winning the prize is an ____ that recognizes excellence, not a favor requiring repayment.",
-            "translation": "获奖是对卓越表现的认可，是一种荣誉，而非需要报答的恩惠。",
+            "translation": "获奖是一项表彰卓越表现的荣誉，而非需要报答的恩惠。",
             "level": 1
           },
           {
-            "cloze": "The medal confers ____ for bravery, not preferential treatment or a useful service.",
-            "translation": "这枚奖章授予的是表彰勇敢的荣誉，而非优待或实用的服务。",
+            "cloze": "The medal confers ____ for bravery, recognizing distinguished service rather than supplying money or treatment.",
+            "translation": "这枚奖章授予表彰勇敢的荣誉，认可杰出贡献，而非提供金钱或治疗。",
             "level": 2
           },
           {
@@ -321,9 +321,9 @@
           }
         ],
         "distractors": [
-          "event",
-          "academy",
-          "favor"
+          "explanation",
+          "addition",
+          "combination"
         ],
         "collocations": [
           "a great honor",
@@ -524,10 +524,11 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪnˈstɔːl/",
-      "uk": "/ɪnˈstɔːl/"
+      "uk": "/ɪnˈstɔːl/",
+      "us": "/ɪnˈstɔːl/"
     },
     "forms": [
+      "instals",
       "installed",
       "installing"
     ],
@@ -545,7 +546,7 @@
           },
           {
             "cloze": "They will ____ him as chairman through a ceremony that officially places him in office.",
-            "translation": "他们将通过正式就职仪式任命他为主席。",
+            "translation": "他们将通过使他正式就职的仪式任命他为主席。",
             "level": 2
           },
           {
@@ -555,9 +556,9 @@
           }
         ],
         "distractors": [
-          "hire",
-          "delay",
-          "charge"
+          "remove",
+          "associate",
+          "ignore"
         ],
         "collocations": [
           "instal someone as chairman",
@@ -573,8 +574,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪnˈstɔːlmənt/",
-      "uk": "/ɪnˈstɔːlmənt/"
+      "uk": "/ɪnˈstɔːlmənt/",
+      "us": "/ɪnˈstɔːlmənt/"
     },
     "forms": [
       "instalments"
@@ -603,9 +604,9 @@
           }
         ],
         "distractors": [
-          "element",
-          "fortune",
-          "channel"
+          "grant",
+          "recovery",
+          "conflict"
         ],
         "collocations": [
           "formal instalment",
@@ -621,8 +622,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪnˈstɔːlmənt/",
-      "uk": "/ɪnˈstɔːlmənt/"
+      "uk": "/ɪnˈstɔːl.mənt/",
+      "us": "/ɪnˈstɑːl.mənt/"
     },
     "forms": [
       "installments"
@@ -632,33 +633,33 @@
       {
         "id": "installment",
         "pos": "n.",
-        "meaning": "就职",
+        "meaning": "分期付款",
         "contexts": [
           {
-            "cloze": "The abbot's ____ formally placed him in office through a ceremony of vows and blessings.",
-            "translation": "修道院院长的就职通过宣誓和祝福仪式使他正式履职。",
+            "cloze": "I must pay one monthly ____ of fifty dollars toward the sofa's total price.",
+            "translation": "我必须每月支付五十美元的分期款，用于付清沙发的总价。",
             "level": 1
           },
           {
-            "cloze": "Her ____ as mayor involved taking the oath and formally assuming the duties of office.",
-            "translation": "她就任市长包括宣誓和正式承担职务。",
+            "cloze": "The final ____ on our loan is due tomorrow and will clear the remaining debt.",
+            "translation": "我们贷款的最后一期款项明天到期，付清后就能还清剩余债务。",
             "level": 2
           },
           {
-            "cloze": "His ceremonial ____ as bishop marked his entry into office before the assembled congregation.",
-            "translation": "他的主教就职仪式在聚集的会众面前举行，标志着他正式履职。",
+            "cloze": "Instead of paying all tuition upfront, I pay one ____ at the start of each term.",
+            "translation": "我不预先付清全部学费，而是在每个学期开始时支付一期分期款。",
             "level": 3
           }
         ],
         "distractors": [
-          "element",
-          "fortune",
-          "column"
+          "property",
+          "failure",
+          "distribution"
         ],
         "collocations": [
-          "ceremonial installment",
-          "installment in office",
-          "installment as mayor"
+          "pay an installment",
+          "a monthly installment",
+          "the final installment"
         ]
       }
     ]

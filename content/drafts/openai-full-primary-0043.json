@@ -98,41 +98,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/meɪn/",
-      "uk": "/meɪn/"
+      "uk": "/meɪn/",
+      "us": "/meɪn/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "main",
-        "pos": "n.",
-        "meaning": "主要部分（用于固定短语，表示大体上）",
+        "pos": "adj.",
+        "meaning": "主要的",
         "contexts": [
           {
-            "cloze": "The repairs were, in the ____, successful, although two small leaks remained.",
-            "translation": "修理工作大体上是成功的，不过仍有两处小漏水点。",
+            "cloze": "The ____ reason means the most important explanation, not a minor contributing factor.",
+            "translation": "主要原因指最重要的解释，而不是次要的促成因素。",
             "level": 1
           },
           {
-            "cloze": "In the ____, witnesses agreed about the accident, differing only on a few minor details.",
-            "translation": "目击者对事故的描述大体上一致，只在几个次要细节上有所不同。",
+            "cloze": "Our ____ concern means our central worry, not something of secondary importance.",
+            "translation": "我们主要的担忧指我们最核心的忧虑，而不是次要的事情。",
             "level": 2
           },
           {
-            "cloze": "The figures are, in the ____, accurate, apart from three small rounding errors.",
-            "translation": "除了三处很小的舍入误差，这些数字大体上是准确的。",
+            "cloze": "The ____ task is the central assignment; every other duty is secondary to it.",
+            "translation": "主要任务是核心工作，其他每项职责都次于它。",
             "level": 3
           }
         ],
         "distractors": [
-          "assistance",
-          "payment",
-          "element"
+          "minimum",
+          "maximum",
+          "senior"
         ],
         "collocations": [
-          "in the main",
-          "in the main accurate",
-          "in the main successful"
+          "main reason",
+          "main concern",
+          "main task"
         ]
       }
     ]
@@ -191,8 +191,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmeɪnstriːm/",
-      "uk": "/ˈmeɪnstriːm/"
+      "uk": "/ˈmeɪnstriːm/",
+      "us": "/ˈmeɪnstriːm/"
     },
     "forms": [
       "mainstreams"
@@ -210,20 +210,20 @@
             "level": 1
           },
           {
-            "cloze": "The ____ represents widely accepted ideas and practices, rather than those of a small fringe.",
-            "translation": "主流代表被广泛接受的观念和做法，而不是少数边缘群体的观念和做法。",
+            "cloze": "These once-fringe beliefs have entered the ____, becoming widely accepted rather than marginal.",
+            "translation": "这些曾经处于边缘的观念已经进入主流，得到广泛接受，不再处于边缘。",
             "level": 2
           },
           {
-            "cloze": "The ____ of public opinion favors gradual reform, not the radical fringe's proposals.",
-            "translation": "公众舆论的主流支持渐进改革，而不是激进边缘群体的提议。",
+            "cloze": "Her views remain outside the ____, rejected by most voters as too radical.",
+            "translation": "她的观点仍处于主流之外，被大多数选民认为过于激进而遭到排斥。",
             "level": 3
           }
         ],
         "distractors": [
-          "reality",
-          "reference",
-          "draft"
+          "entry",
+          "growth",
+          "option"
         ],
         "collocations": [
           "enter the mainstream",
@@ -239,8 +239,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmeɪdʒər/",
-      "uk": "/ˈmeɪdʒə/"
+      "uk": "/ˈmeɪdʒə/",
+      "us": "/ˈmeɪdʒər/"
     },
     "forms": [
       "majors"
@@ -250,28 +250,28 @@
       {
         "id": "major",
         "pos": "n.",
-        "meaning": "主修课",
+        "meaning": "主修专业",
         "contexts": [
           {
             "cloze": "My ____ is chemistry, the subject I specialize in at university.",
-            "translation": "我的主修课是化学，也就是我在大学专攻的学科。",
+            "translation": "我的主修专业是化学，也就是我在大学专攻的学科。",
             "level": 1
           },
           {
             "cloze": "She chose history as her ____, not merely as an elective.",
-            "translation": "她选择历史作为主修课，而不只是选修课。",
+            "translation": "她选择历史作为主修专业，而不只是选修课。",
             "level": 2
           },
           {
-            "cloze": "On my degree form, I listed economics as my ____.",
-            "translation": "我在学位申请表上将经济学填为主修课。",
+            "cloze": "On my university form, I listed economics as my ____, my primary field of study.",
+            "translation": "我在大学的表格上将经济学填为主修专业，也就是我主要学习的领域。",
             "level": 3
           }
         ],
         "distractors": [
-          "software",
-          "context",
-          "protein"
+          "freedom",
+          "childhood",
+          "confidence"
         ],
         "collocations": [
           "choose a major",
@@ -287,8 +287,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmeɪkʌp/",
-      "uk": "/ˈmeɪkʌp/"
+      "uk": "/ˈmeɪkʌp/",
+      "us": "/ˈmeɪkʌp/"
     },
     "forms": [
       "makeups"
@@ -301,8 +301,8 @@
         "meaning": "组成",
         "contexts": [
           {
-            "cloze": "The committee's ____ is six teachers and four parents, with no other members.",
-            "translation": "委员会的组成为六名教师和四名家长，没有其他成员。",
+            "cloze": "The committee's ____ describes who its members are, not how quickly membership increases.",
+            "translation": "委员会的组成说明其成员是哪些人，而不是成员人数增加得有多快。",
             "level": 1
           },
           {
@@ -311,15 +311,15 @@
             "level": 2
           },
           {
-            "cloze": "The team's demographic ____ changed from all adults to half adults and half children.",
-            "translation": "这个团队的人口组成从全是成年人变为成年人和儿童各占一半。",
+            "cloze": "The team's demographic ____ describes its members' ages and backgrounds, not its size.",
+            "translation": "团队的人口组成说明其成员的年龄和背景，而不是团队的规模。",
             "level": 3
           }
         ],
         "distractors": [
-          "context",
-          "conflict",
-          "reality"
+          "growth",
+          "performance",
+          "location"
         ],
         "collocations": [
           "chemical makeup",
@@ -572,8 +572,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmænər/",
-      "uk": "/ˈmænə/"
+      "uk": "/ˈmænə/",
+      "us": "/ˈmænər/"
     },
     "forms": [
       "manners"
@@ -586,25 +586,25 @@
         "meaning": "样子",
         "contexts": [
           {
-            "cloze": "His apologetic ____ showed in his lowered eyes and softly spoken apology.",
-            "translation": "他低垂的目光和轻声的道歉显露出他满怀歉意的样子。",
+            "cloze": "He had an apologetic ____ about him, lowering his eyes while softly saying he was sorry.",
+            "translation": "他一副满怀歉意的样子，垂下目光，轻声说着对不起。",
             "level": 1
           },
           {
-            "cloze": "Her cheerful ____ was evident in her warm smile and lively tone.",
-            "translation": "她温暖的笑容和轻快的语调明显流露出她欢快的样子。",
+            "cloze": "She had a cheerful ____ about her, with a warm smile and a lively tone.",
+            "translation": "她一副欢快的样子，笑容温暖，语调轻快。",
             "level": 2
           },
           {
-            "cloze": "His ____ was polite rather than rude, with a gentle voice and respectful gestures.",
-            "translation": "他声音温和，举止恭敬，显得彬彬有礼，而非粗鲁无礼。",
+            "cloze": "He had a polite ____ about him, speaking gently and treating everyone with obvious respect.",
+            "translation": "他一副彬彬有礼的样子，说话温和，对每个人都表现出明显的尊重。",
             "level": 3
           }
         ],
         "distractors": [
-          "process",
-          "input",
-          "element"
+          "performance",
+          "entry",
+          "option"
         ],
         "collocations": [
           "a cheerful manner",
@@ -620,44 +620,46 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌmænjəˈfæktʃər/",
-      "uk": "/ˌmænjəˈfæktʃə/"
+      "uk": "/ˌmæn.jəˈfæk.tʃə/",
+      "us": "/ˌmæn.jəˈfæk.tʃɚ/"
     },
     "forms": [
-      "manufactures"
+      "manufactures",
+      "manufactured",
+      "manufacturing"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "manufacture",
-        "pos": "n.",
-        "meaning": "产品",
+        "pos": "v.",
+        "meaning": "制造",
         "contexts": [
           {
-            "cloze": "A porcelain cup is a ____, an article made by workers rather than nature.",
-            "translation": "瓷杯是一种产品，是工人制作的物品，而非天然之物。",
+            "cloze": "We ____ plastic bottles from raw material using factory machinery, rather than buy finished bottles.",
+            "translation": "我们用工厂机器把原材料制成塑料瓶，而不是购买成品瓶。",
             "level": 1
           },
           {
-            "cloze": "This finished ____ is a wool blanket, not the process of weaving it.",
-            "translation": "这件成品是一条羊毛毯，而不是编织它的过程。",
+            "cloze": "These machines ____ steel tools in large batches by cutting and shaping raw steel.",
+            "translation": "这些机器通过切割和塑造钢材来批量制造钢制工具。",
             "level": 2
           },
           {
-            "cloze": "The label describes this ____ as a finished steel tool produced in Sheffield.",
-            "translation": "标签将这件产品描述为谢菲尔德出产的钢制工具成品。",
+            "cloze": "To ____ ceramic tiles, factories shape and fire clay on automated production lines.",
+            "translation": "为了制造瓷砖，工厂在自动化生产线上将黏土成形并烧制。",
             "level": 3
           }
         ],
         "distractors": [
-          "element",
-          "input",
-          "transport"
+          "purchase",
+          "remove",
+          "launch"
         ],
         "collocations": [
-          "a local manufacture",
-          "a domestic manufacture",
-          "an imported manufacture"
+          "manufacture cars",
+          "manufacture steel tools",
+          "manufacture plastic bottles"
         ]
       }
     ]
@@ -716,8 +718,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmærəθɑːn/",
-      "uk": "/ˈmærəθən/"
+      "uk": "/ˈmærəθən/",
+      "us": "/ˈmærəθɑːn/"
     },
     "forms": [
       "marathons"
@@ -740,15 +742,15 @@
             "level": 2
           },
           {
-            "cloze": "The city closed roads for a ____, a running race covering forty-two point one nine five kilometers.",
-            "translation": "这座城市为一场全程四十二点一九五公里的马拉松跑步比赛封闭了道路。",
+            "cloze": "The ____ finished after runners had raced exactly 42.195 kilometers along closed city roads.",
+            "translation": "跑者沿着封闭的城市道路跑完恰好四十二点一九五公里后，这场马拉松结束了。",
             "level": 3
           }
         ],
         "distractors": [
-          "cycle",
-          "edition",
-          "existence"
+          "audience",
+          "contract",
+          "argument"
         ],
         "collocations": [
           "run a marathon",
@@ -1100,8 +1102,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/məˈsɑːʒ/",
-      "uk": "/ˈmæsɑːʒ/"
+      "uk": "/ˈmæsɑːʒ/",
+      "us": "/məˈsɑːʒ/"
     },
     "forms": [
       "massages"
@@ -1114,8 +1116,8 @@
         "meaning": "按摩",
         "contexts": [
           {
-            "cloze": "During the ____, the therapist kneaded my shoulder muscles with both hands to release tension.",
-            "translation": "按摩时，理疗师用双手揉捏我的肩部肌肉，以缓解紧张。",
+            "cloze": "The ____ consisted of kneading my shoulder muscles with both hands to release tension.",
+            "translation": "这次按摩包括用双手揉捏我的肩部肌肉，以缓解紧张。",
             "level": 1
           },
           {
@@ -1124,15 +1126,15 @@
             "level": 2
           },
           {
-            "cloze": "For this back ____, lie facedown while I rub warm oil into your muscles.",
-            "translation": "做这次背部按摩时，请俯卧，我会把温热的精油揉进你的肌肉。",
+            "cloze": "This back ____ involves hands rubbing warm oil into muscles, not needles piercing skin.",
+            "translation": "这种背部按摩是用手将温热的油揉进肌肉，而不是用针刺入皮肤。",
             "level": 3
           }
         ],
         "distractors": [
-          "recovery",
-          "temple",
-          "section"
+          "format",
+          "argument",
+          "contract"
         ],
         "collocations": [
           "a back massage",

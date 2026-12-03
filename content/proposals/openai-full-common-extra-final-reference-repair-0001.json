@@ -1,0 +1,137 @@
+[
+  {
+    "id": "seldom",
+    "word": "seldom",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsel.dəm/",
+      "us": "/ˈsel.dəm/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "seldom",
+        "pos": "adv.",
+        "meaning": "很少",
+        "contexts": [
+          {
+            "cloze": "Unlike daily commuters, we take this train so ____ that years pass between journeys.",
+            "translation": "与每天通勤的人不同，我们很少乘坐这趟列车，两次乘车往往相隔数年。",
+            "level": 1
+          },
+          {
+            "cloze": "They bake bread so ____—only twice a year—that their oven usually sits unused.",
+            "translation": "他们很少烤面包，一年只烤两次，所以烤箱通常闲置着。",
+            "level": 2
+          },
+          {
+            "cloze": "Snow falls here so ____ that decades can pass between two snowfalls.",
+            "translation": "这里很少下雪，两次降雪之间可能相隔几十年。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hence",
+          "shortly",
+          "namely"
+        ],
+        "collocations": [
+          "seldom seen",
+          "seldom used",
+          "very seldom"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geographically",
+    "word": "geographically",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/",
+      "us": "/ˌdʒi.əˈɡræf.ɪ.kəl.i/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "geographically",
+        "pos": "adv.",
+        "meaning": "从地理上",
+        "contexts": [
+          {
+            "cloze": "____ speaking, Turkey spans Europe and Asia, although it is a single country.",
+            "translation": "从地理上说，土耳其横跨欧洲和亚洲，尽管它是一个国家。",
+            "level": 1
+          },
+          {
+            "cloze": "____ speaking, these villages are neighbours, only two kilometres apart despite belonging to different countries.",
+            "translation": "从地理上说，这些村庄彼此相邻，仅相距两公里，尽管它们分属不同国家。",
+            "level": 2
+          },
+          {
+            "cloze": "____ speaking, Greenland is part of North America, although it is politically linked to Denmark.",
+            "translation": "从地理上说，格陵兰岛属于北美洲，尽管它在政治上与丹麦相联系。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "sometimes",
+          "never",
+          "undoubtedly"
+        ],
+        "collocations": [
+          "geographically speaking",
+          "geographically close",
+          "geographically isolated"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "despite",
+    "word": "despite",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/dɪˈspaɪt/",
+      "us": "/dɪˈspaɪt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "despite",
+        "pos": "prep.",
+        "meaning": "尽管",
+        "contexts": [
+          {
+            "cloze": "She still finished the marathon ____ having broken her toe, although every step was painful.",
+            "translation": "尽管脚趾骨折，每走一步都很疼，她还是跑完了马拉松。",
+            "level": 1
+          },
+          {
+            "cloze": "He read the entire book ____ the fact that he was blind; raised dots guided him.",
+            "translation": "尽管双目失明，他还是靠触摸凸起的盲文圆点读完了整本书。",
+            "level": 2
+          },
+          {
+            "cloze": "The indoor plant flourished ____ never receiving sunlight; a special lamp supplied all its light.",
+            "translation": "尽管从未照到阳光，这株室内植物仍长得很茂盛；它所需的光照全部来自一盏特制的灯。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "during",
+          "amidst",
+          "under"
+        ],
+        "collocations": [
+          "despite having difficulties",
+          "despite the fact that",
+          "despite never receiving help"
+        ]
+      }
+    ]
+  }
+]

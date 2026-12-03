@@ -239,8 +239,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/spɝː/",
-      "uk": "/spɜː/"
+      "uk": "/spɜː/",
+      "us": "/spɝː/"
     },
     "forms": [
       "spurs"
@@ -259,7 +259,7 @@
           },
           {
             "cloze": "Use the boot's ____ to urge the horse forward with a gentle heel touch.",
-            "translation": "用靴子上的马刺轻触马腹，催马前进。",
+            "translation": "用靴子上的马刺，通过脚跟的轻触催马前进。",
             "level": 2
           },
           {
@@ -269,9 +269,9 @@
           }
         ],
         "distractors": [
-          "wire",
-          "connection",
-          "pattern"
+          "archive",
+          "judge",
+          "satellite"
         ],
         "collocations": [
           "wear a spur",
@@ -287,8 +287,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/spaɪ/",
-      "uk": "/spaɪ/"
+      "uk": "/spaɪ/",
+      "us": "/spaɪ/"
     },
     "forms": [
       "spies"
@@ -317,9 +317,9 @@
           }
         ],
         "distractors": [
-          "connection",
-          "theory",
-          "resistance"
+          "corporation",
+          "contract",
+          "conflict"
         ],
         "collocations": [
           "an enemy spy",
@@ -335,8 +335,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/skwer/",
-      "uk": "/skweə/"
+      "uk": "/skweə/",
+      "us": "/skwer/"
     },
     "forms": [
       "squares"
@@ -354,8 +354,8 @@
             "level": 1
           },
           {
-            "cloze": "Label this tile's outline a ____ because all four sides match and every corner measures ninety degrees.",
-            "translation": "把这块瓷砖的轮廓标为正方形，因为四条边等长，每个角都是九十度。",
+            "cloze": "This outline is a ____: its four sides match, and every corner measures ninety degrees.",
+            "translation": "这个轮廓是正方形：它的四条边等长，每个角都是九十度。",
             "level": 2
           },
           {
@@ -365,13 +365,13 @@
           }
         ],
         "distractors": [
-          "pattern",
-          "wire",
-          "connection"
+          "tip",
+          "range",
+          "entrance"
         ],
         "collocations": [
           "draw a square",
-          "a perfect square",
+          "the sides of a square",
           "the area of a square"
         ]
       }
@@ -431,8 +431,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/stæk/",
-      "uk": "/stæk/"
+      "uk": "/stæk/",
+      "us": "/stæk/"
     },
     "forms": [
       "stacks"
@@ -456,14 +456,14 @@
           },
           {
             "cloze": "Build a vertical ____ of wooden blocks, balancing each new block on the one below.",
-            "translation": "把积木竖着堆起来，让每块新积木都平稳地放在下面那块上。",
+            "translation": "把积木竖着堆成一叠，让每块新积木都平稳地放在下面那块上。",
             "level": 3
           }
         ],
         "distractors": [
-          "pattern",
-          "wire",
-          "debt"
+          "corporation",
+          "fault",
+          "cycle"
         ],
         "collocations": [
           "a stack of books",
@@ -575,41 +575,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/steɪl/",
-      "uk": "/steɪl/"
+      "uk": "/steɪl/",
+      "us": "/steɪl/"
     },
+    "forms": [
+      "staler",
+      "stalest"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "stale",
-        "pos": "n.",
-        "meaning": "尿（古语）",
+        "pos": "adj.",
+        "meaning": "不新鲜的",
         "contexts": [
           {
-            "cloze": "The old manual called liquid waste released from a horse's bladder ____.",
-            "translation": "那本旧手册把马从膀胱排出的液体废物称为尿。",
+            "cloze": "The bread has gone ____ after a week uncovered; it is dry but still pleasant to eat.",
+            "translation": "面包没盖着放了一周，已经不新鲜了；它虽然干了，但吃起来仍然可口。",
             "level": 1
           },
           {
-            "cloze": "Before modern chemicals, dyers fermented animal ____ collected when livestock emptied their bladders.",
-            "translation": "在现代化学制剂出现之前，染匠会收集牲畜排尿时的尿液并使其发酵。",
+            "cloze": "On this freshness scale, '____' means no longer fresh after storage, not disgusting.",
+            "translation": "在这个新鲜度量表上，“不新鲜的”指存放后失去新鲜度的，而非令人作呕的。",
             "level": 2
           },
           {
-            "cloze": "The historical recipe required horse ____, the yellowish liquid passed during urination.",
-            "translation": "这份古代配方需要马尿，也就是排尿时排出的淡黄色液体。",
+            "cloze": "The loaf is described as '____', meaning hardened by storage rather than freshly baked.",
+            "translation": "这条面包被描述为“不新鲜的”，意思是因存放而变硬，并非刚烤好的。",
             "level": 3
           }
         ],
         "distractors": [
-          "electricity",
-          "harm",
-          "luxury"
+          "decent",
+          "horrible",
+          "temporary"
         ],
         "collocations": [
-          "horse stale",
-          "collect stale",
-          "fermented stale"
+          "stale bread",
+          "stale biscuit",
+          "go stale"
         ]
       }
     ]
@@ -908,8 +912,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/steɪt/",
-      "uk": "/steɪt/"
+      "uk": "/steɪt/",
+      "us": "/steɪt/"
     },
     "forms": [
       "states"
@@ -922,13 +926,13 @@
         "meaning": "州",
         "contexts": [
           {
-            "cloze": "Texas is a ____ of the United States, with Austin as its capital.",
+            "cloze": "Texas is an American ____, with Austin as its capital.",
             "translation": "得克萨斯是美国的一个州，首府为奥斯汀。",
             "level": 1
           },
           {
-            "cloze": "Each American ____ elects two senators, regardless of its population.",
-            "translation": "美国每个州无论人口多少，都选举两名参议员。",
+            "cloze": "Each American ____ elects two senators to Congress, regardless of its population.",
+            "translation": "美国每个州无论人口多少，都选举两名参议员进入国会。",
             "level": 2
           },
           {
@@ -938,9 +942,9 @@
           }
         ],
         "distractors": [
-          "chamber",
-          "channel",
-          "port"
+          "range",
+          "network",
+          "entrance"
         ],
         "collocations": [
           "a neighboring state",

@@ -437,44 +437,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈedəbəl/",
-      "uk": "/ˈedəbəl/"
+      "uk": "/ˈed.ə.bəl/",
+      "us": "/ˈed.ə.bəl/"
     },
-    "forms": [
-      "edibles"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "edible",
-        "pos": "n.",
-        "meaning": "食品",
+        "pos": "adj.",
+        "meaning": "可食用的",
         "contexts": [
           {
-            "cloze": "The chef classified the mushroom as an ____ after confirming it was safe to eat.",
-            "translation": "厨师确认这种蘑菇可以安全食用后，将其归为食品。",
+            "cloze": "The label says ____, meaning safe to eat rather than sour or better in quality.",
+            "translation": "标签上写着可食用的，意思是可以安全食用，而不是味道酸或品质更好。",
             "level": 1
           },
           {
-            "cloze": "Inside the survival kit, the only ____ was a biscuit wrapped separately from the tools.",
-            "translation": "求生包里唯一的食品是一块饼干，与工具分开包装。",
+            "cloze": "An ____ wrapper is one you can safely eat, not simply one that fits loosely.",
+            "translation": "可食用的包装纸是可以安全吃下去的包装纸，而不只是包得松的包装纸。",
             "level": 2
           },
           {
-            "cloze": "Unlike the poisonous berries nearby, this wild fruit was an ____ suitable for our lunch.",
-            "translation": "与附近有毒的浆果不同，这种野果是适合我们午餐食用的食品。",
+            "cloze": "In this mushroom guide, ____ means suitable for food, not acidic, premium, or loosely attached.",
+            "translation": "在这本蘑菇指南中，可食用的表示适合作为食物，而不是酸性的、优质的或附着松散的。",
             "level": 3
           }
         ],
         "distractors": [
-          "grant",
-          "approval",
-          "emergency"
+          "acid",
+          "superior",
+          "loose"
         ],
         "collocations": [
-          "wild edibles",
-          "a selection of edibles",
-          "a basket of edibles"
+          "edible mushroom",
+          "edible fruit",
+          "edible wrapper"
         ]
       }
     ]

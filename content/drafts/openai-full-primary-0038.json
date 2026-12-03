@@ -5,44 +5,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪˈræʃənəl/",
-      "uk": "/ɪˈræʃənəl/"
+      "uk": "/ɪˈræʃ.ən.əl/",
+      "us": "/ɪˈræʃ.ən.əl/"
     },
-    "forms": [
-      "irrationals"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "irrational",
-        "pos": "n.",
-        "meaning": "无理数",
+        "pos": "adj.",
+        "meaning": "不合理的",
         "contexts": [
           {
-            "cloze": "An ____ is a real number that cannot be expressed as a ratio of integers.",
-            "translation": "无理数是不能表示为两个整数之比的实数。",
+            "cloze": "The argument is logically ____: its conclusion contradicts its premises and cannot follow from them.",
+            "translation": "这个论证在逻辑上是不合理的：它的结论与前提相矛盾，也无法由这些前提推出。",
             "level": 1
           },
           {
-            "cloze": "Unlike a rational number, an ____ has a decimal expansion that neither terminates nor repeats.",
-            "translation": "与有理数不同，无理数的小数展开既不终止，也不循环。",
+            "cloze": "Calling this belief ____ means it defies reason, not that it demonstrates intelligence, accuracy, or superiority.",
+            "translation": "称这个信念为不合理的，意思是它违背理性，而不是说它体现了智慧、准确性或优越性。",
             "level": 2
           },
           {
-            "cloze": "The square root of two is classified as an ____, never as a ratio of integers.",
-            "translation": "二的平方根被归类为无理数，绝不可能表示为两个整数之比。",
+            "cloze": "Here, ____ describes a decision unsupported by reason and directly opposed to its own stated purpose.",
+            "translation": "这里，不合理的描述一个没有理性依据、并且直接违背其自身既定目的的决定。",
             "level": 3
           }
         ],
         "distractors": [
-          "organization",
-          "debate",
-          "response"
+          "intelligent",
+          "accurate",
+          "superior"
         ],
         "collocations": [
-          "a positive irrational",
-          "an algebraic irrational",
-          "a quadratic irrational"
+          "an irrational belief",
+          "an irrational decision",
+          "irrational behaviour"
         ]
       }
     ]
@@ -53,44 +50,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪˈreɡjələr/",
-      "uk": "/ɪˈreɡjələ/"
+      "uk": "/ɪˈreɡjələ/",
+      "us": "/ɪˈreɡjələr/"
     },
-    "forms": [
-      "irregulars"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "irregular",
-        "pos": "n.",
-        "meaning": "不规则物",
+        "pos": "adj.",
+        "meaning": "不规则的",
         "contexts": [
           {
-            "cloze": "The tile is an ____: its unequal sides prevent it forming the standard square.",
-            "translation": "这块瓷砖是不规则物：它的各边不等长，无法构成标准的正方形。",
+            "cloze": "The tile's outline is ____, neither symmetrical nor based on any repeating geometric pattern.",
+            "translation": "这块瓷砖的轮廓是不规则的，既不对称，也不基于任何重复的几何图案。",
             "level": 1
           },
           {
-            "cloze": "This pearl is an ____ because its lopsided shape differs from the spherical standard.",
-            "translation": "这颗珍珠是不规则物，因为它歪斜的形状不符合球形标准。",
+            "cloze": "Along this coast, the shoreline is ____: its curve varies without symmetry or a repeating pattern.",
+            "translation": "沿着这段海岸，海岸线是不规则的：曲线变化既不对称，也没有重复的模式。",
             "level": 2
           },
           {
-            "cloze": "The factory labels this brick an ____ because its uneven edges violate the rectangular specification.",
-            "translation": "工厂将这块砖标为不规则物，因为它参差不齐的边缘不符合长方形规格。",
+            "cloze": "The spacing is ____, with no fixed interval and no repeating arrangement along the row.",
+            "translation": "这一排的间距是不规则的，既没有固定的间隔，也没有重复的排列模式。",
             "level": 3
           }
         ],
         "distractors": [
-          "draft",
-          "input",
-          "candidate"
+          "upper",
+          "minimum",
+          "maximum"
         ],
         "collocations": [
-          "a misshapen irregular",
-          "a factory irregular",
-          "a discounted irregular"
+          "irregular shape",
+          "irregular outline",
+          "irregular spacing"
         ]
       }
     ]
@@ -335,8 +329,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/dʒiːp/",
-      "uk": "/dʒiːp/"
+      "uk": "/dʒiːp/",
+      "us": "/dʒiːp/"
     },
     "forms": [
       "jeeps"
@@ -365,9 +359,9 @@
           }
         ],
         "distractors": [
-          "target",
-          "organization",
-          "limit"
+          "certificate",
+          "button",
+          "clinic"
         ],
         "collocations": [
           "drive a jeep",
@@ -431,8 +425,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈdʒet.læɡ/",
-      "uk": "/ˈdʒet.læɡ/"
+      "uk": "/ˈdʒet.læɡ/",
+      "us": "/ˈdʒet.læɡ/"
     },
     "kind": "word",
     "senses": [
@@ -442,13 +436,13 @@
         "meaning": "时差综合症（跨时区高速飞行后生理节奏的破坏）",
         "contexts": [
           {
-            "cloze": "After crossing eight time zones by plane, his ____ kept him awake at local midnight.",
-            "translation": "乘飞机跨越八个时区后，时差综合症使他在当地午夜仍然无法入睡。",
+            "cloze": "His ____ was a temporary body-clock disorder caused by flying across eight time zones.",
+            "translation": "他的时差综合症是乘飞机跨越八个时区引起的暂时性生物钟紊乱。",
             "level": 1
           },
           {
-            "cloze": "Flying east disrupted her body clock, and ____ left her sleepy during local afternoons.",
-            "translation": "向东飞行打乱了她的生物钟，时差综合症使她在当地的下午昏昏欲睡。",
+            "cloze": "Diagnosed as ____, her postflight sleep disorder resulted from crossing six time zones overnight.",
+            "translation": "她飞行后的睡眠障碍被诊断为时差综合症，起因是一夜之间跨越了六个时区。",
             "level": 2
           },
           {
@@ -458,9 +452,9 @@
           }
         ],
         "distractors": [
-          "comfort",
-          "fortune",
-          "limit"
+          "protection",
+          "profit",
+          "youth"
         ],
         "collocations": [
           "suffer from jetlag",
@@ -620,8 +614,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/dʒoʊk/",
-      "uk": "/dʒəʊk/"
+      "uk": "/dʒəʊk/",
+      "us": "/dʒoʊk/"
     },
     "forms": [
       "jokes"
@@ -634,13 +628,13 @@
         "meaning": "笑话",
         "contexts": [
           {
-            "cloze": "He told a ____ with a clever punchline that made everyone laugh.",
-            "translation": "他讲了一个笑话，巧妙的包袱逗得大家都笑了。",
+            "cloze": "He told a ____ purely for laughs, with a punchline but no explanation or advice.",
+            "translation": "他讲了一个笑话，纯粹为了逗人发笑，有笑点，但没有解释或建议。",
             "level": 1
           },
           {
-            "cloze": "The comedian's ____ began with a setup and ended with an unexpected punchline.",
-            "translation": "那位喜剧演员的笑话先作铺垫，最后以一个出人意料的包袱收尾。",
+            "cloze": "Each ____ contains a setup and a punchline, forming a short story intended to provoke laughter.",
+            "translation": "每个笑话都有铺垫和包袱，构成一个旨在逗人发笑的小故事。",
             "level": 2
           },
           {
@@ -651,13 +645,13 @@
         ],
         "distractors": [
           "poetry",
-          "content",
-          "document"
+          "passion",
+          "assistance"
         ],
         "collocations": [
           "tell a joke",
           "a funny joke",
-          "laugh at a joke"
+          "a joke with a punchline"
         ]
       }
     ]
@@ -995,8 +989,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/kiːp/",
-      "uk": "/kiːp/"
+      "uk": "/kiːp/",
+      "us": "/kiːp/"
     },
     "kind": "word",
     "senses": [
@@ -1006,25 +1000,25 @@
         "meaning": "生计",
         "contexts": [
           {
-            "cloze": "He earns his ____ by gardening, receiving meals and a bed rather than wages.",
-            "translation": "他靠做园艺活维持生计，得到的是食宿而非工资。",
+            "cloze": "He earns his ____ by gardening for basic food and lodging, receiving no money.",
+            "translation": "他靠做园艺活维持生计，只得到基本食宿，不收取金钱。",
             "level": 1
           },
           {
-            "cloze": "She works for her ____, accepting food and lodging instead of money.",
-            "translation": "她为维持生计而工作，接受食宿而不是金钱。",
+            "cloze": "She works for her ____, receiving only necessities: plain meals and a bed, never money.",
+            "translation": "她为维持生计而工作，只得到必需的粗茶淡饭和一张床，从不收取金钱。",
             "level": 2
           },
           {
-            "cloze": "They provide his ____—three meals daily and a room—in exchange for farm work.",
-            "translation": "他们提供维持他生计的每日三餐和一间房，作为他干农活的报酬。",
+            "cloze": "They cover his ____, meaning basic food and lodging rather than wealth or unnecessary comforts.",
+            "translation": "他们负担他的生计，也就是基本食宿，而不是提供财富或非必需的舒适享受。",
             "level": 3
           }
         ],
         "distractors": [
-          "existence",
-          "apartment",
-          "fuel"
+          "fortune",
+          "luxury",
+          "resistance"
         ],
         "collocations": [
           "earn your keep",

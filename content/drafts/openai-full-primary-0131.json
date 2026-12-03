@@ -5,8 +5,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/hɪr/",
-      "uk": "/hɪə/"
+      "uk": "/hɪə/",
+      "us": "/hɪr/"
     },
     "forms": [
       "hears",
@@ -37,9 +37,9 @@
           }
         ],
         "distractors": [
-          "confirm",
-          "register",
-          "survive"
+          "associate",
+          "explore",
+          "replace"
         ],
         "collocations": [
           "hear a sound",
@@ -155,46 +155,44 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈhɑːtdɔːɡ/",
-      "uk": "/ˈhɒtdɒɡ/"
+      "uk": "/ˈhɒt.dɒɡ/",
+      "us": "/ˈhɑːt.dɔːɡ/"
     },
     "forms": [
-      "hotdogs",
-      "hotdogged",
-      "hotdogging"
+      "hotdogs"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "hotdog",
-        "pos": "v.",
-        "meaning": "卖弄",
+        "pos": "n.",
+        "meaning": "热狗",
         "contexts": [
           {
-            "cloze": "To ____ is to show off with flashy stunts rather than focus on practical results.",
-            "translation": "卖弄就是用花哨的特技炫耀自己，而不是注重实际效果。",
+            "cloze": "I ate a ____ with mustard, leaving only crumbs from its bun.",
+            "translation": "我吃了一个加芥末酱的热狗，只剩下面包屑。",
             "level": 1
           },
           {
-            "cloze": "He likes to ____ by doing unnecessary wheelies solely to impress spectators.",
-            "translation": "他喜欢做些没必要的抬前轮动作来卖弄，纯粹是为了吸引观众。",
+            "cloze": "The vendor placed a sausage inside a split bun to make my ____.",
+            "translation": "摊贩把一根香肠放进切开的面包里，做成了我的热狗。",
             "level": 2
           },
           {
-            "cloze": "Some skiers ____ for applause, adding flashy tricks that serve no purpose beyond showing off.",
-            "translation": "有些滑雪者为了赢得掌声而卖弄，加入除了炫耀之外毫无用处的花哨动作。",
+            "cloze": "She bit into her ____, tasting the warm sausage and soft bread together.",
+            "translation": "她咬了一口热狗，同时尝到了温热的香肠和松软的面包。",
             "level": 3
           }
         ],
         "distractors": [
-          "grab",
-          "survive",
-          "submit"
+          "chef",
+          "property",
+          "union"
         ],
         "collocations": [
-          "hotdog on skis",
-          "hotdog for the crowd",
-          "hotdog on a motorcycle"
+          "eat a hotdog",
+          "a hotdog bun",
+          "a hotdog stand"
         ]
       }
     ]
@@ -355,8 +353,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɪməɡreɪt/",
-      "uk": "/ˈɪmɪɡreɪt/"
+      "uk": "/ˈɪmɪɡreɪt/",
+      "us": "/ˈɪməɡreɪt/"
     },
     "forms": [
       "immigrates",
@@ -368,7 +366,7 @@
       {
         "id": "immigrate",
         "pos": "v.",
-        "meaning": "使移居入境",
+        "meaning": "使移居入境（罕见的及物用法）",
         "contexts": [
           {
             "cloze": "The colonial government planned to ____ foreign farmers into Canada as permanent new residents.",
@@ -376,25 +374,25 @@
             "level": 1
           },
           {
-            "cloze": "The settlement agency sought to ____ families from overseas, providing citizenship rather than temporary accommodation.",
-            "translation": "该定居机构力图使海外家庭移居入境，提供公民身份而非临时住所。",
+            "cloze": "In its rare transitive sense, to ____ families means to bring them into another country permanently.",
+            "translation": "在罕见的及物用法中，使家庭移居入境，就是将这些家庭带入另一个国家永久定居。",
             "level": 2
           },
           {
-            "cloze": "Officials proposed to ____ foreign workers with their households, establishing permanent communities rather than seasonal camps.",
-            "translation": "官员提议使外国工人及其家人移居入境，建立永久社区而非季节性营地。",
+            "cloze": "The scheme would ____ foreign workers into the colony as lifelong residents, not temporary visitors.",
+            "translation": "该计划将使外国工人移居这片殖民地，成为终身居民，而非临时访客。",
             "level": 3
           }
         ],
         "distractors": [
-          "cure",
           "delay",
-          "release"
+          "define",
+          "affect"
         ],
         "collocations": [
-          "immigrate settlers",
+          "immigrate settlers into a country",
           "immigrate families from abroad",
-          "immigrate workers into the country"
+          "immigrate workers into a colony"
         ]
       }
     ]
@@ -455,8 +453,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɪmˈpoʊz/",
-      "uk": "/ɪmˈpəʊz/"
+      "uk": "/ɪmˈpəʊz/",
+      "us": "/ɪmˈpoʊz/"
     },
     "forms": [
       "imposes",
@@ -471,25 +469,25 @@
         "meaning": "征（税）",
         "contexts": [
           {
-            "cloze": "To make untaxed imports taxable, legislators must ____ a duty, not verify or postpone one.",
-            "translation": "要使原本免税的进口商品变为应税商品，立法者必须征收关税，而非核实或推迟征收。",
+            "cloze": "To ____ a tax means to make payment compulsory, not describe or record an existing charge.",
+            "translation": "征税意味着强制要求缴款，而不是描述或登记一项现有收费。",
             "level": 1
           },
           {
-            "cloze": "The new law will ____ a tax immediately, creating rather than transferring the payment obligation.",
-            "translation": "新法律将立即征税，设立而非转移缴税义务。",
+            "cloze": "Lawmakers will ____ a tax on imports, requiring payment rather than merely specifying an existing charge.",
+            "translation": "立法者将对进口商品征税，要求缴款，而非仅仅明确一项现有收费。",
             "level": 2
           },
           {
-            "cloze": "Only this authority can ____ a levy, legally making previously untaxed land subject to payment.",
-            "translation": "只有这个主管机关能够征税，依法使原本免税的土地需要缴税。",
+            "cloze": "The council plans to ____ a levy on landowners, creating rather than documenting their payment obligation.",
+            "translation": "议会计划向土地所有者征税，设立而非记录他们的缴款义务。",
             "level": 3
           }
         ],
         "distractors": [
-          "shift",
-          "confirm",
-          "delay"
+          "define",
+          "delay",
+          "remove"
         ],
         "collocations": [
           "impose a tax",
@@ -955,8 +953,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɪnəveɪt/",
-      "uk": "/ˈɪnəveɪt/"
+      "uk": "/ˈɪnəveɪt/",
+      "us": "/ˈɪnəveɪt/"
     },
     "forms": [
       "innovates",
@@ -971,13 +969,13 @@
         "meaning": "改革",
         "contexts": [
           {
-            "cloze": "To replace outdated methods, laboratories must ____ by inventing entirely new testing techniques.",
-            "translation": "为了取代过时的方法，实验室必须通过发明全新的检测技术进行改革。",
+            "cloze": "To ____ is to replace established methods with new ones, not merely repeat them.",
+            "translation": "改革就是用新方法取代既有方法，而不只是重复旧方法。",
             "level": 1
           },
           {
-            "cloze": "Rather than copy existing products, we must ____ and develop something never sold before.",
-            "translation": "我们必须进行改革，开发从未销售过的产品，而不是模仿现有产品。",
+            "cloze": "Factories need to ____ by replacing traditional production methods with entirely new techniques.",
+            "translation": "工厂需要进行改革，用全新的技术取代传统生产方法。",
             "level": 2
           },
           {
@@ -988,13 +986,13 @@
         ],
         "distractors": [
           "define",
-          "recognize",
-          "contain"
+          "permit",
+          "recall"
         ],
         "collocations": [
           "innovate in education",
-          "continue to innovate",
-          "innovate successfully"
+          "innovate in manufacturing",
+          "continue to innovate"
         ]
       }
     ]

@@ -112,25 +112,25 @@
         "meaning": "制造业者",
         "contexts": [
           {
-            "cloze": "Ask the ____ to build a custom engine at its own factory, rather than resell one.",
-            "translation": "请制造业者在自己的工厂里定制一台发动机，而不是转售一台。",
+            "cloze": "Choose a ____: a company that manufactures a product, not a worker, team, or marketplace.",
+            "translation": "选择一家制造业者：一家制造产品的公司，而不是一名工人、一个团队或一个交易市场。",
             "level": 1
           },
           {
-            "cloze": "Contact the ____ directly for a replacement part made on its own production line.",
-            "translation": "直接联系制造业者，获取其自身生产线上制造的替换零件。",
+            "cloze": "By ____, I mean the company that builds the engine, not its worker, team, or sales website.",
+            "translation": "我所说的制造业者，是制造这台发动机的公司，而不是其工人、团队或销售网站。",
             "level": 2
           },
           {
-            "cloze": "Choose a ____ with its own factory to produce the appliance, not merely distribute it.",
-            "translation": "选择一家拥有自己工厂的制造业者来生产这种电器，而不只是经销它。",
+            "cloze": "Contact the ____ that owns this factory and makes the machine, not its worker, team, or marketplace.",
+            "translation": "联系拥有这座工厂并制造这台机器的制造业者，而不是其工人、团队或交易市场。",
             "level": 3
           }
         ],
         "distractors": [
-          "location",
-          "core",
-          "maintenance"
+          "employee",
+          "crew",
+          "platform"
         ],
         "collocations": [
           "car manufacturer",
@@ -255,8 +255,8 @@
             "level": 1
           },
           {
-            "cloze": "They entered into a ____ as legal spouses, exchanging vows before the registrar.",
-            "translation": "他们在登记员面前交换誓言，缔结婚姻，成为合法配偶。",
+            "cloze": "Their ____ legally united them as spouses, rather than admitting them to a club.",
+            "translation": "他们的婚姻使他们在法律上结为配偶，而不是让他们加入某个俱乐部。",
             "level": 2
           },
           {
@@ -266,9 +266,9 @@
           }
         ],
         "distractors": [
-          "connection",
-          "origin",
-          "description"
+          "membership",
+          "approval",
+          "demand"
         ],
         "collocations": [
           "enter into a marriage",
@@ -284,41 +284,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "uk": "/ˈmærɪtəl/",
-      "us": "/ˈmærɪtəl/"
+      "uk": "/ˈmær.ɪ.təl/",
+      "us": "/ˈmer.ɪ.t̬əl/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "marital",
         "pos": "adj.",
-        "meaning": "丈夫的（旧用，限此义）",
+        "meaning": "婚姻的",
         "contexts": [
           {
-            "cloze": "In this old text, ____ means belonging to a husband, specifically excluding his wife.",
-            "translation": "在这篇旧文中，这个词表示丈夫的，明确不包括妻子的。",
+            "cloze": "Please state your ____ status as single or married, not your age or occupation.",
+            "translation": "请填写您的婚姻状况，注明未婚或已婚，而不是年龄或职业。",
             "level": 1
           },
           {
-            "cloze": "The historical glossary defines ____ as relating to a husband, rather than to his wife.",
-            "translation": "这份历史词汇表将这个词定义为与丈夫有关的，而非与妻子有关的。",
+            "cloze": "Here, ____ property means wealth acquired during marriage, excluding anything owned before the wedding.",
+            "translation": "在这里，婚姻财产指婚姻存续期间取得的财富，不包括婚前拥有的任何财产。",
             "level": 2
           },
           {
-            "cloze": "Here the adjective ____ identifies the husband's rights specifically, not rights shared by both spouses.",
-            "translation": "这里的这个形容词专指丈夫的权利，而不是夫妻双方共有的权利。",
+            "cloze": "For ____ history, list each marriage and divorce, excluding all schooling and employment.",
+            "translation": "填写婚姻史时，请列出每次结婚和离婚的情况，不包括任何求学和工作经历。",
             "level": 3
           }
         ],
         "distractors": [
-          "principal",
-          "exclusive",
-          "romantic"
+          "senior",
+          "average",
+          "innocent"
         ],
         "collocations": [
-          "marital authority",
-          "marital rights",
-          "marital duties"
+          "marital status",
+          "marital property",
+          "marital history"
         ]
       }
     ]
@@ -343,25 +343,25 @@
         "meaning": "令人惊异的",
         "contexts": [
           {
-            "cloze": "The crystal looked ____ under magnification: its unexpected geometry astonished even veteran researchers.",
-            "translation": "这颗晶体在放大后显得令人惊异：它出人意料的几何形态连资深研究人员都惊叹不已。",
+            "cloze": "It seemed ____ that a tiny seed could become such an enormous tree.",
+            "translation": "一粒小小的种子竟能长成如此巨大的树，这似乎令人惊异。",
             "level": 1
           },
           {
-            "cloze": "The eclipse was ____: daylight vanished, and astonished observers watched stars appear at noon.",
-            "translation": "这次日食令人惊异：日光消失了，惊讶的观察者看着星星在正午出现。",
+            "cloze": "We found it ____ that the transparent fish revealed its beating heart.",
+            "translation": "这种透明的鱼竟能让人看见它跳动的心脏，我们觉得这令人惊异。",
             "level": 2
           },
           {
-            "cloze": "The transformation seemed ____: a dull rock revealed dazzling colors nobody had expected.",
-            "translation": "这种变化似乎令人惊异：一块暗淡的石头显露出了谁也没料到的绚丽色彩。",
+            "cloze": "How ____ that this ancient clock still keeps perfect time without any repairs!",
+            "translation": "这座古老的钟未经任何修理仍能准确计时，真令人惊异！",
             "level": 3
           }
         ],
         "distractors": [
-          "capable",
-          "principal",
-          "immediate"
+          "instant",
+          "loose",
+          "former"
         ],
         "collocations": [
           "a marvelous sight",
@@ -437,25 +437,25 @@
         "meaning": "征服",
         "contexts": [
           {
-            "cloze": "The army fought for ____ over the island, seeking conquest rather than peaceful trade.",
-            "translation": "这支军队为征服该岛而战，谋求的是征服而非和平贸易。",
+            "cloze": "The army sought ____ over the island: complete conquest, not permission to land or fair treatment.",
+            "translation": "这支军队谋求征服该岛，也就是彻底征服，而不是登陆许可或公平待遇。",
             "level": 1
           },
           {
-            "cloze": "Their struggle for ____ ended with the enemy's surrender and the occupation of its territory.",
-            "translation": "他们为征服而进行的斗争以敌人投降及其领土被占领而告终。",
+            "cloze": "Their ____ over the defeated army meant conquest, not permission or a morally fair outcome.",
+            "translation": "他们对战败军队的征服意味着将其征服，而不是获得许可或取得道义上公正的结果。",
             "level": 2
           },
           {
-            "cloze": "Here ____ means conquest through force, not the historical account describing that conquest.",
-            "translation": "这里的这个词指以武力实施的征服，而不是描述那次征服的历史记述。",
+            "cloze": "The invaders achieved ____ over the fortress by conquering its defenders, not by securing their consent.",
+            "translation": "入侵者通过征服守军而非取得其同意，实现了对要塞的征服。",
             "level": 3
           }
         ],
         "distractors": [
-          "origin",
-          "description",
-          "relief"
+          "demand",
+          "approval",
+          "justice"
         ],
         "collocations": [
           "struggle for mastery",

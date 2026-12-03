@@ -463,38 +463,47 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/dɪsˈrʌpt/",
-      "uk": "/dɪsˈrʌpt/"
+      "uk": "/dɪsˈrʌpt/",
+      "us": "/dɪsˈrʌpt/"
     },
+    "forms": [
+      "disrupts",
+      "disrupted",
+      "disrupting"
+    ],
     "kind": "word",
     "senses": [
       {
         "id": "disrupt",
-        "pos": "adj.",
-        "meaning": "分裂的（参考词性及释义待核对：该词通常用作动词，不能据此编写常用形容词义项练习。）",
+        "pos": "v.",
+        "meaning": "扰乱",
         "contexts": [
           {
-            "cloze": "Once a set of chromosomes is ____, nuclei show the segments separating instead of remaining joined.",
-            "translation": "一组染色体分裂后，在细胞核中可以看到这些片段彼此分开，不再连在一起。",
+            "cloze": "Loud drilling can ____ sleep by repeatedly waking people who are already asleep.",
+            "translation": "响亮的钻孔声会反复吵醒已经入睡的人，从而扰乱睡眠。",
             "level": 1
           },
           {
-            "cloze": "The colony became ____, breaking into isolated groups with no connection between their members.",
-            "translation": "群体分裂了，分成几个孤立的小组，组员之间彼此没有联系。",
+            "cloze": "Please do not ____ the ongoing meeting by shouting over whoever is speaking.",
+            "translation": "请不要用喊声盖过发言者的声音，扰乱正在进行的会议。",
             "level": 2
           },
           {
-            "cloze": "The rock layer was ____, split into detached pieces rather than one continuous mass.",
-            "translation": "岩层分裂了，成为彼此分离的碎块，而不是一整片连续的岩体。",
+            "cloze": "Network failures can ____ online lessons by repeatedly cutting the connection between teachers and students.",
+            "translation": "网络故障会反复切断师生之间的连接，从而扰乱线上课堂。",
             "level": 3
           }
         ],
         "distractors": [
-          "unknown",
-          "essential",
-          "appropriate"
+          "launch",
+          "replace",
+          "contain"
         ],
-        "collocations": []
+        "collocations": [
+          "disrupt sleep",
+          "disrupt a meeting",
+          "disrupt normal operations"
+        ]
       }
     ]
   },
@@ -688,8 +697,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈdræstɪk/",
-      "uk": "/ˈdræstɪk/"
+      "uk": "/ˈdræstɪk/",
+      "us": "/ˈdræstɪk/"
     },
     "kind": "word",
     "senses": [
@@ -699,30 +708,30 @@
         "meaning": "激烈的",
         "contexts": [
           {
-            "cloze": "The reforms were ____, not gradual: they replaced the entire legal system.",
-            "translation": "这些改革是激烈的，而非循序渐进的：它们取代了整个法律体系。",
+            "cloze": "The permanent, unworkable reform was ____ rather than gradual: it abolished the entire legal system overnight.",
+            "translation": "这项永久却不可行的改革是激烈的，而非循序渐进的：它在一夜之间废除了整个法律体系。",
             "level": 1
           },
           {
-            "cloze": "Closing every factory overnight was a ____ measure, far beyond any minor adjustment.",
-            "translation": "一夜之间关闭所有工厂是一项激烈的措施，远远超出了任何小幅调整的范围。",
+            "cloze": "The ____ measure was permanent but impractical: closing the only hospital overnight left everyone without care.",
+            "translation": "这项激烈的措施是永久性的，却不切实际：一夜之间关闭唯一的医院，让所有人都无法获得医疗服务。",
             "level": 2
           },
           {
-            "cloze": "The cuts were ____ in scale: almost the entire budget disappeared overnight.",
-            "translation": "削减的幅度极大：几乎全部预算都在一夜之间被砍掉了。",
+            "cloze": "The permanent budget cut was ____ and unworkable: it removed nearly all funding in one stroke.",
+            "translation": "这次永久性的预算削减是激烈而不可行的：它一下子砍掉了几乎全部资金。",
             "level": 3
           }
         ],
         "distractors": [
-          "prior",
-          "likely",
-          "prime"
+          "practical",
+          "temporary",
+          "equal"
         ],
         "collocations": [
-          "drastic measures",
-          "drastic changes",
-          "drastic cuts"
+          "a drastic measure",
+          "a drastic change",
+          "a drastic cut"
         ]
       }
     ]
@@ -733,8 +742,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/drʌŋk/",
-      "uk": "/drʌŋk/"
+      "uk": "/drʌŋk/",
+      "us": "/drʌŋk/"
     },
     "forms": [
       "drunker",
@@ -748,8 +757,8 @@
         "meaning": "喝醉了的",
         "contexts": [
           {
-            "cloze": "Too ____ to drive after six beers, she handed her keys to a friend.",
-            "translation": "喝了六杯啤酒后，她醉得无法开车，便把钥匙交给了一位朋友。",
+            "cloze": "He was ____ rather than sober: six beers had left him staggering and slurring.",
+            "translation": "他喝醉了，并不清醒：六杯啤酒下肚后，他走路踉跄，说话含糊。",
             "level": 1
           },
           {
@@ -758,15 +767,15 @@
             "level": 2
           },
           {
-            "cloze": "The officer described him as ____, citing alcohol on his breath and slurred speech.",
-            "translation": "警官指出他呼出的气带着酒味，而且说话含糊，因此称他喝醉了。",
+            "cloze": "She was ____ on wine, not merely tired; alcohol had made her speech slurred.",
+            "translation": "她是喝葡萄酒喝醉了，不只是累了；酒精让她说话含糊不清。",
             "level": 3
           }
         ],
         "distractors": [
-          "intelligent",
-          "incredible",
-          "likely"
+          "alert",
+          "brilliant",
+          "powerful"
         ],
         "collocations": [
           "get drunk",
@@ -876,8 +885,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/dʌl/",
-      "uk": "/dʌl/"
+      "uk": "/dʌl/",
+      "us": "/dʌl/"
     },
     "forms": [
       "duller",
@@ -907,9 +916,9 @@
           }
         ],
         "distractors": [
-          "fancy",
-          "digital",
-          "prime"
+          "raw",
+          "powerful",
+          "brilliant"
         ],
         "collocations": [
           "a dull knife",

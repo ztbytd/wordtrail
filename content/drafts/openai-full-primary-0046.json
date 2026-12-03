@@ -53,8 +53,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmɪsəl/",
-      "uk": "/ˈmɪsaɪl/"
+      "uk": "/ˈmɪsaɪl/",
+      "us": "/ˈmɪsəl/"
     },
     "forms": [
       "missiles"
@@ -68,7 +68,7 @@
         "contexts": [
           {
             "cloze": "The stone served as a ____, hurled by hand to strike an approaching attacker.",
-            "translation": "这块石头被当作投射物，用手掷出以击打逼近的袭击者。",
+            "translation": "这块石头被当作发射物，用手掷出以击打逼近的袭击者。",
             "level": 1
           },
           {
@@ -83,9 +83,9 @@
           }
         ],
         "distractors": [
-          "aircraft",
-          "device",
-          "scale"
+          "expert",
+          "vision",
+          "fantasy"
         ],
         "collocations": [
           "hurl a missile",
@@ -149,8 +149,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/mɪˈsteɪk/",
-      "uk": "/mɪˈsteɪk/"
+      "uk": "/mɪˈsteɪk/",
+      "us": "/mɪˈsteɪk/"
     },
     "forms": [
       "mistakes"
@@ -163,13 +163,13 @@
         "meaning": "错误",
         "contexts": [
           {
-            "cloze": "By accident, she wrote the wrong date; this unintentional ____ needed correcting before submission.",
-            "translation": "她不小心写错了日期，这个无意的错误需要在提交前改正。",
+            "cloze": "She made a spelling ____: she wrote three letters where the correct word requires four.",
+            "translation": "她犯了一个拼写错误：正确的单词需要四个字母，她却写了三个。",
             "level": 1
           },
           {
-            "cloze": "This arithmetic ____ gives five for two plus two; the correct answer is four.",
-            "translation": "这个算术错误把二加二算成了五，正确答案是四。",
+            "cloze": "Writing five as the answer to two plus two is an arithmetic ____.",
+            "translation": "把二加二的答案写成五是一个算术错误。",
             "level": 2
           },
           {
@@ -179,9 +179,9 @@
           }
         ],
         "distractors": [
-          "investigation",
-          "device",
-          "pattern"
+          "episode",
+          "fantasy",
+          "guarantee"
         ],
         "collocations": [
           "make a mistake",
@@ -244,8 +244,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/mɪks/",
-      "uk": "/mɪks/"
+      "uk": "/mɪks/",
+      "us": "/mɪks/"
     },
     "forms": [
       "mixes"
@@ -264,7 +264,7 @@
           },
           {
             "cloze": "The concrete ____ contains cement, sand, and gravel stirred together before pouring.",
-            "translation": "这种混凝土混合物含有水泥、沙子和碎石，浇筑前要搅拌均匀。",
+            "translation": "这种混凝土混合物含有水泥、沙子和碎石，浇筑前要将它们搅拌在一起。",
             "level": 2
           },
           {
@@ -274,9 +274,9 @@
           }
         ],
         "distractors": [
-          "selection",
-          "section",
-          "concept"
+          "customer",
+          "trial",
+          "response"
         ],
         "collocations": [
           "cake mix",
@@ -340,44 +340,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈmɑːdərn/",
-      "uk": "/ˈmɒdən/"
+      "uk": "/ˈmɒdən/",
+      "us": "/ˈmɑːdərn/"
     },
-    "forms": [
-      "moderns"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "modern",
-        "pos": "n.",
-        "meaning": "现代人",
+        "pos": "adj.",
+        "meaning": "现代的",
         "contexts": [
           {
-            "cloze": "Unlike an ancient Roman, a ____ lives today and uses present-day technology.",
-            "translation": "与古罗马人不同，现代人生活在当今，使用当代科技。",
+            "cloze": "In this timeline, '____' means belonging to the present, not the ancient past.",
+            "translation": "在这条时间轴上，“现代的”指属于当今的，而非古代的。",
             "level": 1
           },
           {
-            "cloze": "As a person of the present age, a ____ shares our century, not Caesar's.",
-            "translation": "作为当今时代的人，现代人与我们生活在同一个世纪，而非凯撒的时代。",
+            "cloze": "By historical period, this hospital is ____, not ancient; it opened in the twenty-first century.",
+            "translation": "按历史时期划分，这家医院是现代的，而非古代的；它于二十一世纪开业。",
             "level": 2
           },
           {
-            "cloze": "The ancient philosopher never saw electricity; a ____ can grow up using electric lights.",
-            "translation": "那位古代哲学家从未见过电，而现代人可以从小就使用电灯。",
+            "cloze": "The exhibition contrasts ancient farming with ____ farming, defined here as farming in the present.",
+            "translation": "展览将古代农业与现代农业作对比，这里的现代农业指当今的农业。",
             "level": 3
           }
         ],
         "distractors": [
-          "relationship",
-          "debate",
-          "concept"
+          "temporary",
+          "principal",
+          "constant"
         ],
         "collocations": [
-          "a typical modern",
-          "an ancient and a modern",
-          "the outlook of a modern"
+          "modern society",
+          "modern medicine",
+          "modern technology"
         ]
       }
     ]
@@ -961,8 +958,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/moʊˈtel/",
-      "uk": "/məʊˈtel/"
+      "uk": "/məʊˈtel/",
+      "us": "/moʊˈtel/"
     },
     "forms": [
       "motels"
@@ -991,9 +988,9 @@
           }
         ],
         "distractors": [
-          "academy",
-          "luxury",
-          "division"
+          "debate",
+          "reference",
+          "maintenance"
         ],
         "collocations": [
           "a roadside motel",

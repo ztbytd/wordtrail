@@ -65,7 +65,7 @@
         "contexts": [
           {
             "cloze": "The ____ is a dull pain in my stomach, not a headache.",
-            "translation": "这是胃部的隐痛，不是头痛。",
+            "translation": "这次胃痛是胃部的隐痛，不是头痛。",
             "level": 1
           },
           {
@@ -74,15 +74,15 @@
             "level": 2
           },
           {
-            "cloze": "She took medicine for her ____, hoping to ease the pain in her stomach.",
-            "translation": "她因胃痛服了药，希望缓解胃部的疼痛。",
+            "cloze": "She described her ____ as an aching sensation inside her stomach, rather than nausea.",
+            "translation": "她把自己的胃痛描述为胃里面的疼痛感，而不是恶心。",
             "level": 3
           }
         ],
         "distractors": [
-          "phase",
-          "reality",
-          "scale"
+          "muscle",
+          "item",
+          "image"
         ],
         "collocations": [
           "have a stomachache",

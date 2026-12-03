@@ -98,44 +98,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɪntɪɡrəl/",
-      "uk": "/ˈɪntɪɡrəl/"
+      "uk": "/ˈɪntɪɡrəl/",
+      "us": "/ˈɪntɪɡrəl/"
     },
-    "forms": [
-      "integrals"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "integral",
-        "pos": "n.",
-        "meaning": "整体",
+        "pos": "adj.",
+        "meaning": "不可或缺的",
         "contexts": [
           {
-            "cloze": "The assembled machine forms an ____, a complete whole composed of interdependent parts.",
-            "translation": "组装好的机器构成一个整体，由相互依存的部件组成。",
+            "cloze": "A working heart is ____ to blood circulation; without its pumping, blood cannot move around the body.",
+            "translation": "正常工作的心脏对血液循环不可或缺；没有心脏的泵送，血液就无法在全身流动。",
             "level": 1
           },
           {
-            "cloze": "Together, these interlocking components constitute an ____, not a collection of independent pieces.",
-            "translation": "这些相互咬合的部件共同构成一个整体，而非一堆独立的零件。",
+            "cloze": "The load-bearing foundation is ____ to this building's structure; removing it would make the whole building collapse.",
+            "translation": "承重地基是这栋建筑结构中不可或缺的部分；拆除它会使整栋建筑倒塌。",
             "level": 2
           },
           {
-            "cloze": "An ____ is a complete whole whose constituent parts function together.",
-            "translation": "整体是一个完整的统一体，其组成部分共同发挥作用。",
+            "cloze": "The melody is ____ to this song; remove it, and only the spoken words remain.",
+            "translation": "旋律是这首歌不可或缺的组成部分；去掉旋律，就只剩下念出来的歌词。",
             "level": 3
           }
         ],
         "distractors": [
-          "territory",
-          "profile",
-          "media"
+          "secure",
+          "legal",
+          "exact"
         ],
         "collocations": [
-          "form an integral",
-          "constitute an integral",
-          "parts of an integral"
+          "an integral part of",
+          "integral to the process",
+          "integral to the system"
         ]
       }
     ]
@@ -191,8 +188,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈɪntɚkɔːrs/",
-      "uk": "/ˈɪntəkɔːs/"
+      "uk": "/ˈɪntəkɔːs/",
+      "us": "/ˈɪntɚkɔːrs/"
     },
     "kind": "word",
     "senses": [
@@ -202,25 +199,25 @@
         "meaning": "交往",
         "contexts": [
           {
-            "cloze": "Social ____ means communication and dealings between people, not necessarily a sexual relationship.",
-            "translation": "社会交往指人与人之间的沟通和往来，并不一定涉及性关系。",
+            "cloze": "Social ____ means reciprocal communication between people, rather than personal liberty or an abstract idea.",
+            "translation": "社会交往指人与人之间的相互沟通，而非个人自由或抽象观念。",
             "level": 1
           },
           {
-            "cloze": "Their intellectual ____ consisted solely of exchanging ideas by letter, with no physical intimacy.",
-            "translation": "他们的思想交往仅限于通过书信交流观点，没有身体上的亲密接触。",
+            "cloze": "Their intellectual ____ consisted solely of exchanging ideas with each other by letter.",
+            "translation": "他们的思想交往仅限于通过书信相互交流观点。",
             "level": 2
           },
           {
-            "cloze": "Commercial ____ between the cities meant ongoing trade and communication, not a single shipment.",
-            "translation": "这些城市之间的商业交往指持续的贸易和沟通，而非单次货物运输。",
+            "cloze": "Commercial ____ here denotes mutual dealings between merchants, not their liberty to conduct business.",
+            "translation": "这里的商业交往指商人之间的相互往来，而非他们经商的自由。",
             "level": 3
           }
         ],
         "distractors": [
-          "delivery",
-          "journey",
-          "privacy"
+          "favor",
+          "freedom",
+          "concept"
         ],
         "collocations": [
           "social intercourse",

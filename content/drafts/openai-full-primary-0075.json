@@ -770,8 +770,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/tɔk/",
-      "uk": "/tɔːk/"
+      "uk": "/tɔːk/",
+      "us": "/tɔk/"
     },
     "forms": [
       "talks"
@@ -800,9 +800,9 @@
           }
         ],
         "distractors": [
-          "panel",
-          "performance",
-          "crisis"
+          "assistance",
+          "confidence",
+          "candidate"
         ],
         "collocations": [
           "have a talk",
@@ -818,44 +818,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈtændʒəbəl/",
-      "uk": "/ˈtændʒəbəl/"
+      "uk": "/ˈtændʒəbəl/",
+      "us": "/ˈtændʒəbəl/"
     },
-    "forms": [
-      "tangibles"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "tangible",
-        "pos": "n.",
-        "meaning": "可触知的东西",
+        "pos": "adj.",
+        "meaning": "有形的（有实体、可触摸的）",
         "contexts": [
           {
-            "cloze": "A ____ is a material object, such as a stone, rather than an idea.",
-            "translation": "可触知的东西是石头之类的实物，而不是一个想法。",
+            "cloze": "Calling an object ____ means it has material substance and can be touched, unlike an idea.",
+            "translation": "说一个物体是有形的，意思是它具有物质实体，可以触摸，而不像一个想法。",
             "level": 1
           },
           {
-            "cloze": "An ordinary pebble qualifies as a ____ because it has physical substance and can be touched.",
-            "translation": "一颗普通的小石子属于可触知的东西，因为它有实体，而且可以触摸。",
+            "cloze": "A ____ asset, by definition, has touchable substance, like a building rather than a copyright.",
+            "translation": "有形资产按定义具有可触摸的实体，例如建筑物，而不是版权。",
             "level": 2
           },
           {
-            "cloze": "The accountant classified the warehouse building as a ____, a physical asset rather than a right.",
-            "translation": "会计把仓库建筑归为可触知的东西，即实物资产，而非某项权利。",
+            "cloze": "Here, ____ property means property with a material body, not a legal right or an idea.",
+            "translation": "这里，有形财产指具有物质实体的财产，而不是一项法律权利或一个想法。",
             "level": 3
           }
         ],
         "distractors": [
-          "protein",
-          "panel",
-          "effect"
+          "broad",
+          "obvious",
+          "equal"
         ],
         "collocations": [
-          "tangibles and intangibles",
-          "invest in tangibles",
-          "the value of tangibles"
+          "a tangible object",
+          "a tangible asset",
+          "tangible property"
         ]
       }
     ]

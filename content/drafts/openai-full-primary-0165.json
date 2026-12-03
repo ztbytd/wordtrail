@@ -140,8 +140,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈveɪkənt/",
-      "uk": "/ˈveɪkənt/"
+      "uk": "/ˈveɪkənt/",
+      "us": "/ˈveɪkənt/"
     },
     "kind": "word",
     "senses": [
@@ -156,25 +156,25 @@
             "level": 1
           },
           {
-            "cloze": "The sign says '____': this parking space is unoccupied and available for your car.",
-            "translation": "指示牌显示“空位”：这个停车位没有车，你可以停在这里。",
+            "cloze": "'____' on this parking sign means 'unoccupied and available', not 'reserved for a particular driver'.",
+            "translation": "这块停车指示牌上的“空的”表示“未被占用，可以使用”，而不是“为某位驾驶者预留”。",
             "level": 2
           },
           {
-            "cloze": "This position is listed as ____: nobody holds the job, and applications are welcome.",
-            "translation": "这个职位被列为空缺：目前无人任职，欢迎申请。",
+            "cloze": "A '____' seat, by definition, has no occupant and is available for someone to sit on.",
+            "translation": "空的座位，顾名思义，没有人占用，可以供人就坐。",
             "level": 3
           }
         ],
         "distractors": [
-          "physical",
-          "temporary",
-          "ideal"
+          "individual",
+          "initial",
+          "odd"
         ],
         "collocations": [
           "a vacant room",
           "a vacant seat",
-          "a vacant position"
+          "a vacant parking space"
         ]
       }
     ]
@@ -892,40 +892,40 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˌwel ˈbiːɪŋ/",
-      "uk": "/ˌwel ˈbiːɪŋ/"
+      "uk": "/ˈwel biːɪŋ/",
+      "us": "/ˈwel biːɪŋ/"
     },
     "kind": "word",
     "senses": [
       {
         "id": "well-being",
-        "pos": "adj.",
-        "meaning": "参考词性与义项有误：该词是名词，不能作为表示“安宁的”的形容词使用，因此未编写此义项练习。",
+        "pos": "n.",
+        "meaning": "健康与幸福",
         "contexts": [
           {
-            "cloze": "A peaceful night's sleep and regular meals support overall ____.",
-            "translation": "安稳的睡眠和规律的饮食有助于整体健康。",
+            "cloze": "The survey measures personal ____, meaning how healthy and happy each person feels.",
+            "translation": "这项调查衡量个人的健康与幸福，即每个人感觉自己有多健康、多幸福。",
             "level": 1
           },
           {
-            "cloze": "The program focuses on children's emotional ____ through safe play.",
-            "translation": "这个项目通过安全的游戏关注儿童的情绪健康。",
+            "cloze": "A peaceful night's sleep and regular meals support physical and mental ____.",
+            "translation": "安稳的夜间睡眠和规律的饮食有助于身心健康与幸福。",
             "level": 2
           },
           {
-            "cloze": "Clean air, friendship, and rest all contribute to human ____.",
-            "translation": "清洁的空气、友谊和休息都有助于人的身心健康。",
+            "cloze": "The clinic assesses patients' ____ as a state of physical health and emotional contentment.",
+            "translation": "这家诊所从身体健康和情感满足的状态来评估患者的健康与幸福。",
             "level": 3
           }
         ],
         "distractors": [
-          "pure",
-          "obvious",
-          "electrical"
+          "organization",
+          "finance",
+          "relationship"
         ],
         "collocations": [
-          "emotional well-being",
           "physical well-being",
+          "emotional well-being",
           "overall well-being"
         ]
       }

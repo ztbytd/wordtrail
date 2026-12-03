@@ -386,44 +386,41 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/prəˈfɪʃənt/",
-      "uk": "/prəˈfɪʃənt/"
+      "uk": "/prəˈfɪʃənt/",
+      "us": "/prəˈfɪʃənt/"
     },
-    "forms": [
-      "proficients"
-    ],
     "kind": "word",
     "senses": [
       {
         "id": "proficient",
-        "pos": "n.",
-        "meaning": "高手",
+        "pos": "adj.",
+        "meaning": "熟练的",
         "contexts": [
           {
-            "cloze": "A ____ in chess is an expert player, not someone still learning the rules.",
-            "translation": "国际象棋高手是技艺精湛的棋手，而不是还在学习规则的人。",
+            "cloze": "After years of training, she is ____ at chess and can analyse a position expertly.",
+            "translation": "经过多年的训练，她下棋已很熟练，能娴熟地分析棋局。",
             "level": 1
           },
           {
-            "cloze": "Unlike a novice, a ____ has mastered the craft and works with expert skill.",
-            "translation": "与新手不同，高手已经掌握这门手艺，工作时技艺娴熟。",
+            "cloze": "He is ____ in violin technique, showing complete mastery rather than a beginner's uncertainty.",
+            "translation": "他的小提琴演奏技法很熟练，展现出完全掌握技巧的水平，而非初学者的生疏。",
             "level": 2
           },
           {
-            "cloze": "The violinist was a ____, an expert performer rather than a beginner practicing basic scales.",
-            "translation": "这位小提琴手是个高手，是技艺精湛的演奏者，而不是练习基本音阶的初学者。",
+            "cloze": "The course requires someone ____ at welding, able to produce a flawless joint without guidance.",
+            "translation": "这门课程要求参加者焊接熟练，能够在没有指导的情况下焊出完美的接头。",
             "level": 3
           }
         ],
         "distractors": [
-          "consumer",
-          "division",
-          "protection"
+          "central",
+          "emotional",
+          "raw"
         ],
         "collocations": [
-          "a proficient in chess",
-          "a proficient in music",
-          "a proficient in the art"
+          "proficient at chess",
+          "proficient in English",
+          "proficient at welding"
         ]
       }
     ]

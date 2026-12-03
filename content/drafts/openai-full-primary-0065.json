@@ -341,8 +341,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈseɡmənt/",
-      "uk": "/ˈseɡmənt/"
+      "uk": "/ˈseɡmənt/",
+      "us": "/ˈseɡmənt/"
     },
     "forms": [
       "segments"
@@ -355,8 +355,8 @@
         "meaning": "片段",
         "contexts": [
           {
-            "cloze": "We watched a thirty-second ____ of the interview, not the entire recording.",
-            "translation": "我们看了那次访谈的一个三十秒片段，而不是完整录像。",
+            "cloze": "We watched a thirty-second ____ cut from the middle of the interview, not the whole recording.",
+            "translation": "我们观看了从访谈中间截取的一个三十秒片段，而不是完整录像。",
             "level": 1
           },
           {
@@ -365,15 +365,15 @@
             "level": 2
           },
           {
-            "cloze": "This audio ____ lasts ten seconds and was extracted from a much longer recording.",
-            "translation": "这个音频片段长十秒，是从一段长得多的录音中截取的。",
+            "cloze": "Three consecutive words are missing because a two-second ____ was deleted from the middle of this recording.",
+            "translation": "由于这段录音中间一个两秒钟的片段被删除，连续三个词缺失了。",
             "level": 3
           }
         ],
         "distractors": [
-          "document",
-          "division",
-          "conflict"
+          "draft",
+          "issue",
+          "trace"
         ],
         "collocations": [
           "a short segment",
@@ -437,8 +437,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/səˈmestər/",
-      "uk": "/sɪˈmestə/"
+      "uk": "/sɪˈmestə/",
+      "us": "/səˈmestər/"
     },
     "forms": [
       "semesters"
@@ -451,8 +451,8 @@
         "meaning": "学期",
         "contexts": [
           {
-            "cloze": "Our academic year has two terms; each ____ lasts about fifteen weeks.",
-            "translation": "我们一学年有两个学期；每个学期大约持续十五周。",
+            "cloze": "Our academic year has two teaching terms; each ____ lasts about fifteen weeks.",
+            "translation": "我们一学年有两个教学学期；每个学期大约持续十五周。",
             "level": 1
           },
           {
@@ -467,9 +467,9 @@
           }
         ],
         "distractors": [
-          "career",
-          "division",
-          "conflict"
+          "category",
+          "sector",
+          "episode"
         ],
         "collocations": [
           "fall semester",
@@ -580,8 +580,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈsetbæk/",
-      "uk": "/ˈsetbæk/"
+      "uk": "/ˈsetbæk/",
+      "us": "/ˈsetbæk/"
     },
     "forms": [
       "setbacks"
@@ -610,9 +610,9 @@
           }
         ],
         "distractors": [
-          "error",
-          "signal",
-          "justice"
+          "episode",
+          "alarm",
+          "favor"
         ],
         "collocations": [
           "suffer a setback",
@@ -724,8 +724,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ʃeɪd/",
-      "uk": "/ʃeɪd/"
+      "uk": "/ʃeɪd/",
+      "us": "/ʃeɪd/"
     },
     "kind": "word",
     "senses": [
@@ -751,9 +751,9 @@
           }
         ],
         "distractors": [
-          "privacy",
-          "port",
-          "guide"
+          "profile",
+          "sector",
+          "category"
         ],
         "collocations": [
           "in the shade",
@@ -865,44 +865,45 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈʃæloʊ/",
-      "uk": "/ˈʃæləʊ/"
+      "uk": "/ˈʃæləʊ/",
+      "us": "/ˈʃæloʊ/"
     },
     "forms": [
-      "shallows"
+      "shallower",
+      "shallowest"
     ],
     "kind": "word",
     "senses": [
       {
         "id": "shallow",
-        "pos": "n.",
-        "meaning": "水浅的地方",
+        "pos": "adj.",
+        "meaning": "浅的",
         "contexts": [
           {
-            "cloze": "We crossed a sandy ____ where the river barely covered our ankles.",
-            "translation": "我们从一处沙质浅滩过了河，那里的河水刚刚没过脚踝。",
+            "cloze": "The river is ____ enough to wade across; its water barely covers my ankle.",
+            "translation": "这条河很浅，可以蹚过去；河水刚刚没过我的脚踝。",
             "level": 1
           },
           {
-            "cloze": "The boat scraped bottom in a ____, where the river was only inches deep.",
-            "translation": "船在一处浅滩擦到了河底，那里的河水只有几英寸深。",
+            "cloze": "This dish is too ____ to hold much soup, with a rim only one centimeter high.",
+            "translation": "这个盘子太浅，盛不了多少汤，盘沿只有一厘米高。",
             "level": 2
           },
           {
-            "cloze": "A rocky ____ lay offshore, with water only ankle deep above its seabed.",
-            "translation": "离岸不远有一处岩石浅滩，海床上方的水只有脚踝那么深。",
+            "cloze": "The pool is too ____ for diving, with water only knee deep.",
+            "translation": "这个水池太浅，不适合跳水，水深只到膝盖。",
             "level": 3
           }
         ],
         "distractors": [
-          "port",
-          "guide",
-          "committee"
+          "average",
+          "marine",
+          "additional"
         ],
         "collocations": [
-          "a sandy shallow",
-          "a rocky shallow",
-          "cross a shallow"
+          "shallow water",
+          "a shallow pool",
+          "a shallow dish"
         ]
       }
     ]
