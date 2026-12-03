@@ -1,0 +1,568 @@
+[
+  {
+    "id": "always",
+    "word": "always",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈɔːlweɪz/",
+      "uk": "/ˈɔːlweɪz/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "always",
+        "pos": "adv.",
+        "meaning": "总是；始终",
+        "contexts": [
+          {
+            "cloze": "She answers every call, so she ____ answers when her phone rings.",
+            "translation": "她每个来电都接，所以电话响起时她总会接听。",
+            "level": 1
+          },
+          {
+            "cloze": "This rule has no exceptions: you must ____ wear a helmet inside the laboratory.",
+            "translation": "这条规定没有例外：在实验室里必须始终戴着头盔。",
+            "level": 2
+          },
+          {
+            "cloze": "He has never missed a Sunday visit, so he ____ visits on Sundays.",
+            "translation": "他从未错过一次周日的探访，所以每逢周日他总会来访。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rarely",
+          "never",
+          "not"
+        ],
+        "collocations": [
+          "always remember",
+          "almost always",
+          "not always",
+          "always been"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "already",
+    "word": "already",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɔːlˈredɪ/",
+      "uk": "/ɔːlˈredɪ/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "already",
+        "pos": "adv.",
+        "meaning": "已经；早已",
+        "contexts": [
+          {
+            "cloze": "I finished every part yesterday, so I have ____ completed the assignment.",
+            "translation": "我昨天做完了所有部分，所以我已经完成了这项作业。",
+            "level": 1
+          },
+          {
+            "cloze": "The train has ____ departed; it is now moving between this station and the next.",
+            "translation": "火车已经出发，现在正行驶在本站与下一站之间。",
+            "level": 2
+          },
+          {
+            "cloze": "Every ticket was sold yesterday, so they have ____ all been sold.",
+            "translation": "每张票都在昨天售出了，所以这些票已经全部卖完了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "yet",
+          "ever",
+          "never"
+        ],
+        "collocations": [
+          "already finished",
+          "already known",
+          "have already done"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "at",
+    "word": "at",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/æt/",
+      "uk": "/æt/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "at",
+        "pos": "prep.",
+        "meaning": "在（某地点或时刻）",
+        "contexts": [
+          {
+            "cloze": "The train arrives exactly ____ noon, not before or after twelve.",
+            "translation": "火车恰好在中午到达，不早于也不晚于十二点。",
+            "level": 1
+          },
+          {
+            "cloze": "The meeting begins ____ precisely eight o'clock, as the timetable states.",
+            "translation": "按照时间表，会议恰好在八点开始。",
+            "level": 2
+          },
+          {
+            "cloze": "The fireworks begin ____ midnight, the exact moment when one day becomes the next.",
+            "translation": "烟火在午夜开始，正好是一天转入下一天的那一刻。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "in",
+          "on",
+          "between"
+        ],
+        "collocations": [
+          "at noon",
+          "at midnight",
+          "at the airport",
+          "at the entrance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "although",
+    "word": "although",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɔːlˈðoʊ/",
+      "uk": "/ɔːlˈðəʊ/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "although",
+        "pos": "conj.",
+        "meaning": "虽然；尽管",
+        "contexts": [
+          {
+            "cloze": "____ the road was icy, we continued our journey without an accident.",
+            "translation": "虽然道路结冰，我们还是继续赶路，而且没有发生事故。",
+            "level": 1
+          },
+          {
+            "cloze": "____ her injured leg hurt, she managed to finish the race.",
+            "translation": "虽然受伤的腿很疼，她还是完成了比赛。",
+            "level": 2
+          },
+          {
+            "cloze": "____ the task seemed impossible, the team eventually completed it successfully.",
+            "translation": "虽然任务看似不可能完成，团队最终还是成功完成了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "and",
+          "or",
+          "nor"
+        ],
+        "collocations": [
+          "although it is true that",
+          "although not always",
+          "although still"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "and",
+    "word": "and",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ænd/",
+      "uk": "/ænd/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "and",
+        "pos": "conj.",
+        "meaning": "和；与",
+        "contexts": [
+          {
+            "cloze": "Both my books ____ my lunch are inside this one bag.",
+            "translation": "我的书和午饭都装在这一个包里。",
+            "level": 1
+          },
+          {
+            "cloze": "Mix butter ____ sugar together until both ingredients form one smooth paste.",
+            "translation": "把黄油和糖混合，直到两种原料形成一份均匀的糊状物。",
+            "level": 2
+          },
+          {
+            "cloze": "Bring your passport ____ your ticket, since the guard requires both documents.",
+            "translation": "带上护照和门票，因为门卫要求出示这两份证件。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "or",
+          "but",
+          "because"
+        ],
+        "collocations": [
+          "both ... and ...",
+          "and so on",
+          "and then"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "any",
+    "word": "any",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈɛni/",
+      "uk": "/ˈeni/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "any",
+        "pos": "det.",
+        "meaning": "任何的；一点",
+        "contexts": [
+          {
+            "cloze": "The pad is empty, so I do not have ____ paper to write on.",
+            "translation": "便笺本用完了，所以我没有一点纸可以写字。",
+            "level": 1
+          },
+          {
+            "cloze": "The bag contains no sugar, so we cannot add ____ sugar to this tea.",
+            "translation": "袋子里没有糖了，所以我们无法往这杯茶里加一点糖。",
+            "level": 2
+          },
+          {
+            "cloze": "No water remains in the bottle, so I cannot pour ____ water into your glass.",
+            "translation": "瓶子里没有水了，所以我无法往你的杯子里倒一点水。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "each",
+          "every",
+          "both"
+        ],
+        "collocations": [
+          "any questions",
+          "any time",
+          "any of",
+          "not any"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ad_abbreviation",
+    "word": "AD",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌeɪ ˈdiː/",
+      "uk": "/ˌeɪ ˈdiː/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "ad_abbreviation",
+        "pos": "abbr.",
+        "meaning": "公元",
+        "contexts": [
+          {
+            "cloze": "The calendar year 120 ____ lies in the Christian era, not the era before it.",
+            "translation": "公元一百二十年属于基督教纪元，而不是该纪元之前的时代。",
+            "level": 1
+          },
+          {
+            "cloze": "A year labelled ____ comes after the era traditionally marked BC.",
+            "translation": "标为公元的年份在传统上标为公元前的时代之后。",
+            "level": 2
+          },
+          {
+            "cloze": "The inscription names the calendar year 450 ____, within the fifth century of the Christian era.",
+            "translation": "铭文标明的是公元四百五十年，属于基督教纪元的第五世纪。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "a_m_7b455f2d",
+          "p_m_36e11c18",
+          "bc"
+        ],
+        "collocations": [
+          "in 100 AD",
+          "AD 200",
+          "the first century AD"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dog",
+    "word": "dog",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dɔɡ/",
+      "uk": "/dɒɡ/"
+    },
+    "forms": [
+      "dogs"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dog",
+        "pos": "n.",
+        "meaning": "狗",
+        "contexts": [
+          {
+            "cloze": "The ____ barked loudly when someone knocked on our door.",
+            "translation": "有人敲我们家的门时，那只狗大声叫了起来。",
+            "level": 1
+          },
+          {
+            "cloze": "Our ____ barked and wagged its tail before fetching the tennis ball.",
+            "translation": "我们的狗叫了起来，摇着尾巴，接着把网球叼了回来。",
+            "level": 2
+          },
+          {
+            "cloze": "The guide ____ barked once, then led the blind man safely across the road.",
+            "translation": "那只导盲犬叫了一声，然后带着那位盲人安全地穿过马路。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "cat",
+          "bird",
+          "horse"
+        ],
+        "collocations": [
+          "walk the dog",
+          "a pet dog",
+          "a barking dog"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat",
+    "word": "cat",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kæt/",
+      "uk": "/kæt/"
+    },
+    "forms": [
+      "cats"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "cat",
+        "pos": "n.",
+        "meaning": "猫",
+        "contexts": [
+          {
+            "cloze": "The ____ purred softly and flexed its retractable claws while I stroked its fur.",
+            "translation": "我抚摸这只猫的毛时，它轻轻打着呼噜，还伸展着可以收回的爪子。",
+            "level": 1
+          },
+          {
+            "cloze": "Our furry ____ meowed before carrying a mouse into the kitchen.",
+            "translation": "我们那只毛茸茸的猫叫了一声，然后把一只老鼠叼进了厨房。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ rubbed its whiskers against my hand and began to meow.",
+            "translation": "这只猫用胡须蹭着我的手，然后喵喵叫了起来。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "dog",
+          "bird",
+          "horse"
+        ],
+        "collocations": [
+          "pet cat",
+          "stray cat",
+          "cat food"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bird",
+    "word": "bird",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bɝːd/",
+      "uk": "/bɜːd/"
+    },
+    "forms": [
+      "birds"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "bird",
+        "pos": "n.",
+        "meaning": "鸟",
+        "contexts": [
+          {
+            "cloze": "The ____ spread its feathered wings and flew out of the nest.",
+            "translation": "这只鸟展开长满羽毛的翅膀，飞出了巢。",
+            "level": 1
+          },
+          {
+            "cloze": "A small ____ used its beak to pull a worm from the soil.",
+            "translation": "一只小鸟用喙从土里拉出了一条虫。",
+            "level": 2
+          },
+          {
+            "cloze": "We watched a ____ lay an egg in its nest among the branches.",
+            "translation": "我们看着一只鸟在树枝间的巢里下了一枚蛋。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "dog",
+          "cat",
+          "horse"
+        ],
+        "collocations": [
+          "a wild bird",
+          "a bird's nest",
+          "a flock of birds"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apple",
+    "word": "apple",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈæpəl/",
+      "uk": "/ˈæpəl/"
+    },
+    "forms": [
+      "apples"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "apple",
+        "pos": "n.",
+        "meaning": "苹果",
+        "contexts": [
+          {
+            "cloze": "We picked a red ____ from the tree and bit through its crisp skin.",
+            "translation": "我们从树上摘下一个红苹果，咬破了它脆脆的果皮。",
+            "level": 1
+          },
+          {
+            "cloze": "Cut crosswise, this ____ shows five seed chambers within its crisp flesh.",
+            "translation": "横切这个苹果，可以看到爽脆果肉内部的五个种子室。",
+            "level": 2
+          },
+          {
+            "cloze": "Traditional cider is made by fermenting the juice of this ____.",
+            "translation": "传统苹果酒由这种苹果的果汁发酵制成。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "banana",
+          "orange",
+          "grape"
+        ],
+        "collocations": [
+          "a ripe apple",
+          "apple juice",
+          "peel an apple"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "banana",
+    "word": "banana",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bəˈnænə/",
+      "uk": "/bəˈnɑːnə/"
+    },
+    "forms": [
+      "bananas"
+    ],
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "banana",
+        "pos": "n.",
+        "meaning": "香蕉",
+        "contexts": [
+          {
+            "cloze": "The ____ is long and curved, turning from green to yellow as it ripens.",
+            "translation": "香蕉细长而弯曲，成熟时会由绿色变成黄色。",
+            "level": 1
+          },
+          {
+            "cloze": "This ____ is a long, curved fruit with thick yellow skin that peels away in strips.",
+            "translation": "这根香蕉细长弯曲，厚厚的黄色果皮可以一条条剥下来。",
+            "level": 2
+          },
+          {
+            "cloze": "She peeled the long, curved ____ and sliced its soft flesh into the cereal.",
+            "translation": "她剥去这根细长弯曲的香蕉的皮，把柔软的果肉切片放进麦片里。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "apple",
+          "lemon",
+          "grape"
+        ],
+        "collocations": [
+          "a bunch of bananas",
+          "banana skin",
+          "banana tree"
+        ]
+      }
+    ]
+  }
+]
