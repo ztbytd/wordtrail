@@ -1,0 +1,382 @@
+{
+  "schema": 1,
+  "kind": "official-exam-scope-verification",
+  "label": "广东2027普通专升本公共英语范围核验",
+  "frozen": true,
+  "checkedAt": "2026-12-03T15:05:48.378Z",
+  "asOfLocalDate": "2026-12-03",
+  "timeZone": "Asia/Shanghai",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "paidModelApiCalls": 0,
+  "oldScopeOrSourcesChanged": false,
+  "status": "2027-subject-scope-unconfirmed",
+  "statement": "已确认2027招生规定及公共英语科目设置；尚未取得2027《招生专业目录及考试要求》的公共英语章节，不能确认2027词表采用2021课标3000词，也不能确认采用其他范围。未取得不等于未发布或不存在。",
+  "confirmed": [
+    {
+      "id": "2027-admissions-regulation",
+      "statement": "考试院2026-11-27发布2027普通专升本招生规定，公共课包含政治理论和英语；统考科目的具体要求指向当年《专业目录及考试要求》。",
+      "sourceURL": "https://eea.gd.gov.cn/ptgk/content/post_4986276.html",
+      "rawSHA256": "87db27452b009c0975209901b301a34d7a4b03fbd032cacce5e7f3de04a19afa",
+      "publicationDate": "2026-11-27",
+      "shortQuote": "详见《专业目录及考试要求》"
+    },
+    {
+      "id": "subject-boundaries",
+      "statement": "2027附件4的文学类表列英语、翻译、商务英语、应用英语的公共英语；附件5另列英语、商务英语、应用英语的专业综合课“英语基础与写作”。后者不是公共课英语大纲。",
+      "sourceURL": "https://eea.gd.gov.cn/attachment/0/631/631187/4986276.pdf",
+      "rawSHA256": "de3bf65e0a2b593adbf224253ac0c38bcfacf8f0cb514e896ca3c65a5eb8f168",
+      "pdfPages": [
+        5,
+        11
+      ],
+      "visuallyInspected": true
+    },
+    {
+      "id": "moe-2021-vocabulary-appendix",
+      "statement": "教育部2021高职专科英语课标附录本身收3000词，分2100入学词、500基础模块词、400拓展模块词；这只确认该课标内容，不确认广东2027引用关系。",
+      "sourceURL": "https://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/W020210409562365459062.pdf",
+      "finalURL": "http://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/W020210409562365459062.pdf",
+      "rawSHA256": "727f1530c98a6076fa90122e7d4074651d0ecc1a1ce8cebe6bc21cc7a15d525d",
+      "pdfPage": 23,
+      "printedPage": 21,
+      "visuallyInspected": true
+    },
+    {
+      "id": "2027-notice-2021-reference-is-not-english",
+      "statement": "2027招生通知中的2021年份引用《职业教育专业目录》，用于招生专业名称，并非引用2021高职英语课标。",
+      "sourceURL": "https://eea.gd.gov.cn/ptgk/content/post_4986276.html",
+      "rawSHA256": "87db27452b009c0975209901b301a34d7a4b03fbd032cacce5e7f3de04a19afa"
+    }
+  ],
+  "unconfirmed": [
+    {
+      "id": "2027-public-english-exam-requirements",
+      "status": "not-obtained",
+      "requiredEvidence": "考试院编印2027《专业目录及考试要求》中的公共课《英语》考试范围、参考书目及对应附录原文；需同时核封面/版权或编印信息以确认年版。"
+    },
+    {
+      "id": "2027-word-count-and-source-appendix",
+      "status": "unconfirmed",
+      "count": null,
+      "sourceAppendix": null,
+      "candidatesMentionedInNon2027Material": [
+        "2021高职英语课标3000词"
+      ],
+      "cannotInfer": "2026副本或2021课标存在不能证明2027沿用；也不能用2022旧3400词或机构标2027词书替代。"
+    },
+    {
+      "id": "2027-directory-publication-or-availability",
+      "status": "not-determined",
+      "statement": "官方招生规定明确指向该书，但本次未取得可核验的2027书目商品页、全文或公共英语章节；不据搜索未得认定尚未出版。"
+    },
+    {
+      "id": "2027-fixed-phrase-enumeration",
+      "status": "unconfirmed",
+      "statement": "不能把由这些词构成的常用词组解释为已取得某个2027固定数目短语表。"
+    }
+  ],
+  "priorYearCorroboration": [
+    {
+      "year": 2026,
+      "authority": "third-party-typeset-copy-not-official-host",
+      "sourceURL": "https://shanya.oss-cn-shenzhen.aliyuncs.com/syzcb/sypuzsb%E8%80%83%E7%BA%B2%E7%9C%9F%E9%A2%98/%E5%85%AC%E5%85%B1%E7%A7%91%26%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AF%BE%E8%80%83%E7%BA%B2/2026%E5%85%AC%E5%85%B1%E7%A7%91%26%E4%B8%93%E5%9F%BA%E8%80%83%E8%AF%95%E8%A6%81%E6%B1%82/2026%E5%B9%B4%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%99%AE%E9%80%9A%E4%B8%93%E5%8D%87%E6%9C%AC%E3%80%8A%E8%8B%B1%E8%AF%AD%E3%80%8B%E8%80%83%E8%AF%95%E8%A6%81%E6%B1%82.pdf",
+      "localFile": ".local/sources/gd-upgrade-2027-verification-20261203/secondary-2026-english-requirements.pdf",
+      "rawSHA256": "c993a7e86cda7db938ac93cdd95750c2a27485462d20daa48b0b79ffd1ad2f94",
+      "pdfPages": 1,
+      "visuallyInspected": true,
+      "statement": "该机构转载页的2026英语要求写3000词及其常用词组，并指向2021课标附录。页面有机构Logo和水印，未取得考试院/编写发行机构该章节原件，因此只作历史旁证，不能升级为2027确认。"
+    },
+    {
+      "year": 2026,
+      "authority": "university-reprint-attributed-to-official-examination-authority",
+      "sourceURL": "https://zsb.gzist.edu.cn/info/1341/2773.htm",
+      "publicationDate": "2025-12-23",
+      "statement": "征订信息说明该年书由考试院编制、考试服务中心总发行，可经粤考易商城小程序或线下教育考试书店取得；这是2026年渠道线索，不是2027现货/正文证明。",
+      "historicalChannel": {
+        "miniProgram": "粤考易商城",
+        "address": "广州市天河区中山大道西61-65号电子科技大厦一楼教育考试书店",
+        "telephone": "020-34270097"
+      },
+      "noPurchaseLoginOrContactPerformed": true
+    }
+  ],
+  "actualMissing": {
+    "against2027OfficialVocabulary": {
+      "status": "not-computable-until-official-2027-scope-obtained",
+      "missingHeadwordCount": null,
+      "missingHeadwords": null,
+      "zeroMissingClaimAllowed": false
+    },
+    "againstCurrent2021StudyBaseline": {
+      "scopeId": "hvet-english-2021",
+      "sourceHeadwordRows": 3000,
+      "distinctHeadwords": 2999,
+      "mappedSourceRows": 3000,
+      "missingPublishedOrUnmappedRows": 0,
+      "actualCourseSenses": 3052,
+      "note": "这里只说明现有2021基准覆盖，不是2027全范围覆盖。"
+    }
+  },
+  "visitedPrimaryURLs": [
+    {
+      "url": "https://eea.gd.gov.cn/ptgk/content/post_4986276.html",
+      "checkedAt": "2026-12-03T14:59:12.142840+00:00",
+      "status": 200,
+      "finalUrl": "https://eea.gd.gov.cn/ptgk/content/post_4986276.html",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 123308,
+      "sha256": "87db27452b009c0975209901b301a34d7a4b03fbd032cacce5e7f3de04a19afa",
+      "localFile": ".local/sources/gd-upgrade-2027-verification-20261203/official-2027-notice.html",
+      "authority": "Guangdong Education Examinations Authority"
+    },
+    {
+      "url": "https://xxgk.gzist.edu.cn/info/2020/4448.htm",
+      "checkedAt": "2026-12-03T14:59:12.143391+00:00",
+      "status": 200,
+      "finalUrl": "https://xxgk.gzist.edu.cn/info/2020/4448.htm",
+      "contentType": "text/html",
+      "bytes": 53714,
+      "sha256": "6207ba2e1562fa50b76b33e840cf25d294a8d16fe5d7bb8e16b1fd8e960648ad",
+      "localFile": ".local/sources/gd-upgrade-2027-verification-20261203/college-2027-reprint.html",
+      "authority": "University institutional site (reprint/index)"
+    },
+    {
+      "url": "https://www.eesc.com.cn/",
+      "checkedAt": "2026-12-03T14:59:12.143717+00:00",
+      "status": 200,
+      "finalUrl": "https://www.eesc.com.cn/",
+      "contentType": "text/html",
+      "bytes": 2545,
+      "sha256": "6cecaab5c280e3499abb827c4306a685dc01e9fb3d2a937e5b05cfb7845f51c1",
+      "localFile": ".local/sources/gd-upgrade-2027-verification-20261203/official-service-home.html",
+      "authority": "Guangdong Education Examination Service Center"
+    },
+    {
+      "url": "https://eea.gd.gov.cn/attachment/0/631/631187/4986276.pdf",
+      "checkedAt": "2026-12-03T15:01:55.529727+00:00",
+      "status": 200,
+      "finalUrl": "https://eea.gd.gov.cn/attachment/0/631/631187/4986276.pdf",
+      "contentType": "application/pdf",
+      "bytes": 1762935,
+      "sha256": "de3bf65e0a2b593adbf224253ac0c38bcfacf8f0cb514e896ca3c65a5eb8f168",
+      "localFile": ".local/sources/gd-upgrade-2027-verification-20261203/official-notice-attachments-current.pdf",
+      "authority": "Guangdong Education Examinations Authority"
+    },
+    {
+      "url": "https://www.eesc.com.cn/img/OfficialBookstore.99f19ef7.png",
+      "checkedAt": "2026-12-03T15:01:55.530346+00:00",
+      "status": 200,
+      "finalUrl": "https://www.eesc.com.cn/img/OfficialBookstore.99f19ef7.png",
+      "contentType": "image/png",
+      "bytes": 95679,
+      "sha256": "5531b441f6231981a400da407589759a65735325894d6be6d14bfdcd61769d8b",
+      "localFile": ".local/sources/gd-upgrade-2027-verification-20261203/official-service-bookstore.png",
+      "authority": "Guangdong Education Examination Service Center"
+    },
+    {
+      "url": "https://zsb.gzist.edu.cn/ptzsb/18.htm",
+      "checkedAt": "2026-12-03T15:01:55.530832+00:00",
+      "status": 200,
+      "finalUrl": "https://zsb.gzist.edu.cn/ptzsb/18.htm",
+      "contentType": "text/html",
+      "bytes": 28518,
+      "sha256": "fa05923282aa91a3ad7c5d30170f69e6c5ee1639492bd80c37f7e3f486ac750e",
+      "localFile": ".local/sources/gd-upgrade-2027-verification-20261203/college-2026-order-index.html",
+      "authority": "University institutional site (reprint/index)"
+    },
+    {
+      "url": "https://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/W020210409562365459062.pdf",
+      "checkedAt": "2026-12-03T15:01:55.531247+00:00",
+      "status": 200,
+      "finalUrl": "http://www.moe.gov.cn/srcsite/A07/moe_737/s3876_qt/202104/W020210409562365459062.pdf",
+      "contentType": "application/pdf",
+      "bytes": 3685266,
+      "sha256": "727f1530c98a6076fa90122e7d4074651d0ecc1a1ce8cebe6bc21cc7a15d525d",
+      "localFile": ".local/sources/gd-upgrade-2027-verification-20261203/moe-2021-curriculum.pdf",
+      "authority": "Ministry of Education"
+    },
+    {
+      "url": "https://zsb.gzist.edu.cn/info/1341/2773.htm",
+      "checkedAt": "2026-12-03T15:04:14.942240+00:00",
+      "status": 200,
+      "finalUrl": "https://zsb.gzist.edu.cn/info/1341/2773.htm",
+      "contentType": "text/html",
+      "bytes": 26978,
+      "sha256": "4a543b504a9006b9a25dd8cc45abfd8b1522d0dc82349134841d0905b4ed05d9",
+      "localFile": ".local/sources/gd-upgrade-2027-verification-20261203/college-2026-order-reprint.html",
+      "authority": "University institutional site (reprint/index)"
+    }
+  ],
+  "secondaryVisitedURLs": [
+    {
+      "url": "https://shanya.oss-cn-shenzhen.aliyuncs.com/syzcb/sypuzsb%E8%80%83%E7%BA%B2%E7%9C%9F%E9%A2%98/%E5%85%AC%E5%85%B1%E7%A7%91%26%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AF%BE%E8%80%83%E7%BA%B2/2026%E5%85%AC%E5%85%B1%E7%A7%91%26%E4%B8%93%E5%9F%BA%E8%80%83%E8%AF%95%E8%A6%81%E6%B1%82/2026%E5%B9%B4%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%99%AE%E9%80%9A%E4%B8%93%E5%8D%87%E6%9C%AC%E3%80%8A%E8%8B%B1%E8%AF%AD%E3%80%8B%E8%80%83%E8%AF%95%E8%A6%81%E6%B1%82.pdf",
+      "checkedAt": "2026-12-03T15:04:14.942774+00:00",
+      "status": 200,
+      "finalUrl": "https://shanya.oss-cn-shenzhen.aliyuncs.com/syzcb/sypuzsb%E8%80%83%E7%BA%B2%E7%9C%9F%E9%A2%98/%E5%85%AC%E5%85%B1%E7%A7%91%26%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AF%BE%E8%80%83%E7%BA%B2/2026%E5%85%AC%E5%85%B1%E7%A7%91%26%E4%B8%93%E5%9F%BA%E8%80%83%E8%AF%95%E8%A6%81%E6%B1%82/2026%E5%B9%B4%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%99%AE%E9%80%9A%E4%B8%93%E5%8D%87%E6%9C%AC%E3%80%8A%E8%8B%B1%E8%AF%AD%E3%80%8B%E8%80%83%E8%AF%95%E8%A6%81%E6%B1%82.pdf",
+      "contentType": "application/pdf",
+      "bytes": 181368,
+      "sha256": "c993a7e86cda7db938ac93cdd95750c2a27485462d20daa48b0b79ffd1ad2f94",
+      "localFile": ".local/sources/gd-upgrade-2027-verification-20261203/secondary-2026-english-requirements.pdf"
+    }
+  ],
+  "evidenceArtifacts": [
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/book-fetch-log.json",
+      "sha256": "e266905ddb78f0fb47d7faf4db219f90e7e044777ad577492fa366aa9d743258",
+      "bytes": 1710
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/college-2026-order-index.html",
+      "sha256": "fa05923282aa91a3ad7c5d30170f69e6c5ee1639492bd80c37f7e3f486ac750e",
+      "bytes": 28518
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/college-2026-order-reprint.html",
+      "sha256": "4a543b504a9006b9a25dd8cc45abfd8b1522d0dc82349134841d0905b4ed05d9",
+      "bytes": 26978
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/college-2027-reprint.html",
+      "sha256": "6207ba2e1562fa50b76b33e840cf25d294a8d16fe5d7bb8e16b1fd8e960648ad",
+      "bytes": 53714
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/extra-fetch-log.json",
+      "sha256": "4a449347dfa20eae5254b0ef775c2a1ab0212886288e78185c1fc5fdb99d8786",
+      "bytes": 1947
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/fetch-log.json",
+      "sha256": "9577912bd1d8b90c5d3e86fc03d5e0c4206f0f85363a381d46b3e83f1584ee46",
+      "bytes": 1335
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/moe-2021-curriculum.pdf",
+      "sha256": "727f1530c98a6076fa90122e7d4074651d0ecc1a1ce8cebe6bc21cc7a15d525d",
+      "bytes": 3685266
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/moe-curriculum-key-pages.json",
+      "sha256": "736a015d2b68f32e032a1be9843357054985021a1e2f69f7f1fca59482e5494e",
+      "bytes": 1362
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/moe-curriculum-page-10.png",
+      "sha256": "af5c4821f1c33b5fb629d6d3330fa88471e05fd05d69c0212163f702d5e7d631",
+      "bytes": 190765
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/moe-curriculum-page-2.png",
+      "sha256": "c14bd80db124fc0f4d4cf7bbebac423dce72356060bfc0af27c9e96cc85bc799",
+      "bytes": 45863
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/moe-curriculum-page-23.png",
+      "sha256": "0dd07b995fe54c37aaf7e1091294f6e37e631edfa290df34c69ab83fb4d5b0ae",
+      "bytes": 81416
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/official-2027-notice-attachments.pdf",
+      "sha256": "de3bf65e0a2b593adbf224253ac0c38bcfacf8f0cb514e896ca3c65a5eb8f168",
+      "bytes": 1762935
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/official-2027-notice.html",
+      "sha256": "87db27452b009c0975209901b301a34d7a4b03fbd032cacce5e7f3de04a19afa",
+      "bytes": 123308
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/official-attachment-page-11.png",
+      "sha256": "c63aab2271396f8a187ee13041b6bcf39940e645b76e4c19d1186162ea6387e8",
+      "bytes": 126406
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/official-attachment-page-4.png",
+      "sha256": "59a8d51945d984be2322735c99231caf8cc1c2daadc01d0338b62db842e2f10b",
+      "bytes": 148979
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/official-attachment-page-5.png",
+      "sha256": "d0d2fcccdaa64fb350fb7c1d9ef8c1116120d32495dacd096ee373ebee5ddc81",
+      "bytes": 138470
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/official-attachment-page-9.png",
+      "sha256": "b6986b9eec5caca11d18fea6add782327d394c4af1ec5afc9400159b8b891a5d",
+      "bytes": 127234
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/official-attachments-text.json",
+      "sha256": "238e56030c8c52810ae7416366512c52caa2007b3c915dc57935e15c5003547d",
+      "bytes": 21479
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/official-notice-attachments-current.pdf",
+      "sha256": "de3bf65e0a2b593adbf224253ac0c38bcfacf8f0cb514e896ca3c65a5eb8f168",
+      "bytes": 1762935
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/official-notice-text.txt",
+      "sha256": "c4b001cc6ac4a5f52ebbc67406ab75f5c33c6e372ffa0e5b2e0ac5ab9c1e70b4",
+      "bytes": 35786
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/official-service-bookstore.png",
+      "sha256": "5531b441f6231981a400da407589759a65735325894d6be6d14bfdcd61769d8b",
+      "bytes": 95679
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/official-service-home.html",
+      "sha256": "6cecaab5c280e3499abb827c4306a685dc01e9fb3d2a937e5b05cfb7845f51c1",
+      "bytes": 2545
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/search-summary.json",
+      "sha256": "6c3065268532a071a5a05b1a4c8847934e53f56b28e74d4467a7f9cdb83d8f7a",
+      "bytes": 1551
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/secondary-2026-english-page-1.png",
+      "sha256": "c9af0f46475077431808248ffd1608332b73d7fe528fc87cf9a1cccb82105e97",
+      "bytes": 177468
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/secondary-2026-english-requirements.pdf",
+      "sha256": "c993a7e86cda7db938ac93cdd95750c2a27485462d20daa48b0b79ffd1ad2f94",
+      "bytes": 181368
+    },
+    {
+      "file": ".local/sources/gd-upgrade-2027-verification-20261203/secondary-2026-english-requirements.txt",
+      "sha256": "fd1a063636a7367b6fec0a27a74226e922f56e9ca1a09085b0764a167cf51b8b",
+      "bytes": 1431
+    }
+  ],
+  "pdfInspection": {
+    "officialNoticeAttachmentPages": 13,
+    "pagesRenderedAndViewed": [
+      5,
+      11
+    ],
+    "otherPagesExtracted": 13,
+    "moePrintedAppendixPageViewed": 21,
+    "secondary2026PageViewed": 1,
+    "noticeVocabularyTokenOccurrences": 0,
+    "notice3000Occurrences": 0
+  },
+  "limitations": [
+    "仅公开免登录材料；未登录报名系统、未进入需微信运行的小程序、未购买实体书、未联系或外发消息。",
+    "公共英语、英语专业综合课、院校自命题、三二分段、成人高考、自考及其他省份大纲严格区分。",
+    "尚缺2027英语考试范围及引用词表原文，维持现有pending，不修改scope/source档案。"
+  ],
+  "preservedInputs": [
+    {
+      "file": "content/scopes/gd-upgrade-public-english-2027.json",
+      "sha256": "38ac6abca93a6fb67173ec6f6163f34c8e1de7f0cf69259e56846ff68c846ba0"
+    },
+    {
+      "file": "content/sources/hvet-english-2021.json",
+      "sha256": "5b9383e1213c50273eda89781cbe933fef5abbfc8cdee1e8282f42396b42e366"
+    }
+  ]
+}

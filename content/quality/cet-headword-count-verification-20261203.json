@@ -1,0 +1,1425 @@
+{
+  "schema": 1,
+  "kind": "source-headword-count-verification",
+  "label": "CET官方词目数量核查",
+  "createdAt": "2026-12-03T15:07:42.231563+00:00",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "sourceId": "cet-english-2016",
+  "source": {
+    "file": ".local/sources/cet-english-2016.pdf",
+    "sha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+    "pdfPageCount": 215,
+    "officialUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+    "landingUrl": "https://cet.neea.cn/xhtml1/folder/16113/1588-1.htm"
+  },
+  "officialCurrentFileCheck": {
+    "url": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+    "finalUrl": "https://cet.neea.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+    "status": 200,
+    "bytes": 12070155,
+    "sha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+    "contentType": "application/pdf",
+    "lastModified": "Wed, 12 Apr 2017 03:19:02 GMT",
+    "matchesFrozenSourceBytes": true
+  },
+  "officialRules": {
+    "evidencePdfPage": 20,
+    "evidencePrintedPage": 15,
+    "declaredHeadwords": 5418,
+    "gradeRule": "未加星为四级，六级新增词以★标记。",
+    "homographRule": "同形异音异义词分列，同形异义词通常也分列；因此重复拼写行不能自动去重。",
+    "parallelSpellingRule": "另一拼法或英美拼写通过斜杠、括号并列；说明未给出这些并列形式在5418总数中的逐项计数算法。",
+    "familyRule": "派生词通常不单列；特别常用或已被当作独立词的形式可单列。右侧词族资料不自动成为主词目。"
+  },
+  "result": {
+    "visibleMainColumnStatus": "verified-5377-visible-rows",
+    "visibleMainColumnCompletenessVerified": true,
+    "extractionMissingRowsFound": 0,
+    "notKnownMissing41": true,
+    "declaredCountDifference": 41,
+    "declaredTotalExplanationStatus": "not-confirmed-by-issuing-authority",
+    "officialErratumConfirmed": false,
+    "physicalEmptySlotArithmeticExact": true,
+    "resolved": "可核实PDF全部可见主列5377行，未发现旧提取漏掉41行；5418印刷总计的作者口径/形成原因仍未获得官方解释。"
+  },
+  "recomputableCounts": {
+    "visibleHeadwordRows": 5377,
+    "distinctHeadwordsExact": 5298,
+    "distinctHeadwordsCasefold": 5296,
+    "additionalVariantInstances": 115,
+    "headwordPlusVariantInstancesKeepingHomographs": 5492,
+    "distinctExpandedSpellingsExact": 5406,
+    "distinctExpandedSpellingsCasefold": 5403,
+    "numberedHomographRows": 154,
+    "numberedSpellingGroups": 75,
+    "numberedAdditionalRows": 79,
+    "byGrade": {
+      "cet4": 4114,
+      "cet6": 1263
+    },
+    "rowsWithSlash": 69,
+    "rowsWithParentheses": 46
+  },
+  "independentVerification": {
+    "pagesChecked": 129,
+    "printedPages": [
+      16,
+      144
+    ],
+    "pdfPages": [
+      21,
+      149
+    ],
+    "pageLabelsContinuous": true,
+    "allPageCountsAgree": true,
+    "methods": {
+      "stream": "pypdf 6.4.2 text matrices: Latin text starting in the main physical column, no font/size/y filter.",
+      "filterAudit": "MuPDF 1.26.7 all first-column Latin spans, including fonts and vertical regions production excludes.",
+      "raster": "Poppler 72-dpi rendered PNGs: count horizontal dark-pixel runs in the left edge of the headword column. MuPDF decodes PNG bytes only; no PDF text used for this count."
+    },
+    "scopeAndThreeMethodsTotal": 5377,
+    "fontFilterDroppedHeadwordAnchors": 0,
+    "rowCountHistogram": {
+      "42": 128,
+      "1": 1
+    },
+    "lastPage": {
+      "pdfPage": 149,
+      "printedPage": 144,
+      "visibleMainWord": "★zoom",
+      "visibleHeadwordRows": 1,
+      "printedTotals": [
+        5418,
+        2551
+      ],
+      "followingPdfPage": 150,
+      "followingSection": "四级笔试样卷"
+    },
+    "pixelParameters": {
+      "renderer": "Poppler pdftoppm",
+      "dpi": 72,
+      "headwordLeftBandPixels": [
+        81,
+        109
+      ],
+      "bodyY": [
+        70,
+        679
+      ],
+      "darkThreshold": 150,
+      "maxRunBridgePixels": 4,
+      "numericTotalException": "PDF149额外带105..111为目视确认的5418数字总计，非词行。",
+      "calibration": "3px桥接会把PDF79的if字形拆为两带；目视核对后统一4px，其他页无补计/逐页调参。"
+    }
+  },
+  "arithmetic": {
+    "observed": "128 * 42 + 1 = 5377",
+    "fullPageCapacity": "129 * 42 = 5418",
+    "difference": "5418 - 5377 = 41",
+    "interpretation": "差额精确等于末页42个常规词行位置中未填写词目的41个位置；其中一个位置附近印了数字总计。",
+    "inferenceOnly": "这支持“页容量总计/排版计数失配”的解释，但不能仅凭算术认定出版方实际用此公式，也不能代替官方勘误。"
+  },
+  "alternativeCountTests": [
+    {
+      "basis": "可见主词目行，同形编号分列",
+      "count": 5377,
+      "equalsDeclared": false
+    },
+    {
+      "basis": "保留所有行并另计115个变体实例",
+      "count": 5492,
+      "equalsDeclared": false
+    },
+    {
+      "basis": "主拼写去重（保留大小写）",
+      "count": 5298,
+      "equalsDeclared": false
+    },
+    {
+      "basis": "主拼写加变体去重（保留大小写）",
+      "count": 5406,
+      "equalsDeclared": false
+    },
+    {
+      "basis": "主拼写加变体去重（忽略大小写，仅诊断，不能用于合并词条身份）",
+      "count": 5403,
+      "equalsDeclared": false
+    }
+  ],
+  "externalDiagnostic": {
+    "url": "https://github.com/pekoqq/ReadLoops/blob/main/tools/extract_official_vocab.py",
+    "authoritativeForOfficialCount": false,
+    "usedOnlyForMethodInspection": true,
+    "findings": [
+      "该脚本PAGE_LO/PAGE_HI设为21–148，未扫描含zoom的PDF149。",
+      "其正则/最短字母数和按文本换行分词与本次物理主列逐行口径不同。",
+      "其自述计数与5401等第三方说法不能提供官方缺词名单，也不能据此补入24词或41词。"
+    ]
+  },
+  "officialWebChecks": {
+    "directoryUrl": "https://cet.neea.cn/xhtml1/folder/16113/1588-1.htm",
+    "directoryObservation": "今日官方考试大纲目录仍列2016年修订版英语大纲，该项目链接为本次重新下载的PDF。",
+    "erratumSearch": {
+      "domains": [
+        "cet.neea.cn",
+        "neea.edu.cn",
+        "cet.neea.edu.cn"
+      ],
+      "queries": [
+        "CET 2016 5418 勘误",
+        "5377",
+        "大学英语考试大纲 2026 修订 词表"
+      ],
+      "finding": "本次有限官方站点检索未找到解释41差额的勘误或替代词表。未据此声称所有可能公告均不存在。"
+    }
+  },
+  "visualEvidence": [
+    {
+      "file": ".local/cet-count-verification-20261203/explanation-pdf20.png",
+      "sha256": "a4e5ac0abcc0d30d9b52f1f441670d70fe91d7d17246de0f53f3681d46b0530c",
+      "pdfPage": 20,
+      "printedPage": 15,
+      "observed": "目视确认声明5418、星标分级、同形分列及拼写并列规则；没有公布每种规范化口径的计算式。"
+    },
+    {
+      "file": ".local/cet-count-verification-20261203/last-full-pdf148.png",
+      "sha256": "fbd26f7b76911b497bd65c831511f4563618fde6bd2439fa61dc03bcdeabaade",
+      "pdfPage": 148,
+      "printedPage": 143,
+      "observed": "目视确认正常42个主列词行，从worth到zoology，含多列派生词。"
+    },
+    {
+      "file": ".local/cet-count-verification-20261203/final-pdf149.png",
+      "sha256": "bde84c7c49c3fcdc8db1f3a75adb469e3d1735d0f4212afb39e9eafe4a788816",
+      "pdfPage": 149,
+      "printedPage": 144,
+      "observed": "目视确认仅★zoom一个主列词，下面5418/2551是两列总计；并非41条看不见的词。"
+    },
+    {
+      "file": ".local/cet-count-verification-20261203/page-079.png",
+      "sha256": "3bbb4a865850e45340660c579f50723c38708f2a5ed14084f36b8011796d8660",
+      "pdfPage": 79,
+      "printedPage": 74,
+      "observed": "目视确认if为一条词行；其i点与主体在72dpi可分离，像素法统一合并间隔<=4px，未逐页补计。"
+    }
+  ],
+  "localEvidence": [
+    {
+      "file": ".local/cet-count-verification-20261203/verify.py",
+      "sha256": "30f3df1bcdccd6c01145964828ff250baea5e0470e84840fa9dba45d50805bfe"
+    },
+    {
+      "file": ".local/cet-count-verification-20261203/independent-counts.json",
+      "sha256": "0892d56ff657e062ca65b2d6d6f833ae78d80f35c079711669264e60db1aad87"
+    },
+    {
+      "file": ".local/cet-count-verification-20261203/page-labels.json",
+      "sha256": "cc2a16f6e46c28b084f8c29e6508d3aefa2c69d9f3933bd488a569c32caded6d"
+    },
+    {
+      "file": ".local/cet-count-verification-20261203/variant-count-inputs.json",
+      "sha256": "fd643dc8086f5222afea6275a593b43f2769331faf24521394f9e0117cd6a09b"
+    },
+    {
+      "file": ".local/cet-count-verification-20261203/official-fetch.json",
+      "sha256": "d8fdb643ec0bfb33e10dd2babb78a1472c162302c51ab3bd6c82d2f021d6d651"
+    }
+  ],
+  "perPage": [
+    {
+      "pdfPage": 21,
+      "printedPage": 16,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 22,
+      "printedPage": 17,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 23,
+      "printedPage": 18,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 24,
+      "printedPage": 19,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 25,
+      "printedPage": 20,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 26,
+      "printedPage": 21,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 27,
+      "printedPage": 22,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 28,
+      "printedPage": 23,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 29,
+      "printedPage": 24,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 30,
+      "printedPage": 25,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 31,
+      "printedPage": 26,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 32,
+      "printedPage": 27,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 33,
+      "printedPage": 28,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 34,
+      "printedPage": 29,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 35,
+      "printedPage": 30,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 36,
+      "printedPage": 31,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 37,
+      "printedPage": 32,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 38,
+      "printedPage": 33,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 39,
+      "printedPage": 34,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 40,
+      "printedPage": 35,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 41,
+      "printedPage": 36,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 42,
+      "printedPage": 37,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 43,
+      "printedPage": 38,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 44,
+      "printedPage": 39,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 45,
+      "printedPage": 40,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 46,
+      "printedPage": 41,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 47,
+      "printedPage": 42,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 48,
+      "printedPage": 43,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 49,
+      "printedPage": 44,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 50,
+      "printedPage": 45,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 51,
+      "printedPage": 46,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 52,
+      "printedPage": 47,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 53,
+      "printedPage": 48,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 54,
+      "printedPage": 49,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 55,
+      "printedPage": 50,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 56,
+      "printedPage": 51,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 57,
+      "printedPage": 52,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 58,
+      "printedPage": 53,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 59,
+      "printedPage": 54,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 60,
+      "printedPage": 55,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 61,
+      "printedPage": 56,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 62,
+      "printedPage": 57,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 63,
+      "printedPage": 58,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 64,
+      "printedPage": 59,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 65,
+      "printedPage": 60,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 66,
+      "printedPage": 61,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 67,
+      "printedPage": 62,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 68,
+      "printedPage": 63,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 69,
+      "printedPage": 64,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 70,
+      "printedPage": 65,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 71,
+      "printedPage": 66,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 72,
+      "printedPage": 67,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 73,
+      "printedPage": 68,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 74,
+      "printedPage": 69,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 75,
+      "printedPage": 70,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 76,
+      "printedPage": 71,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 77,
+      "printedPage": 72,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 78,
+      "printedPage": 73,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 79,
+      "printedPage": 74,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 80,
+      "printedPage": 75,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 81,
+      "printedPage": 76,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 82,
+      "printedPage": 77,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 83,
+      "printedPage": 78,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 84,
+      "printedPage": 79,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 85,
+      "printedPage": 80,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 86,
+      "printedPage": 81,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 87,
+      "printedPage": 82,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 88,
+      "printedPage": 83,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 89,
+      "printedPage": 84,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 90,
+      "printedPage": 85,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 91,
+      "printedPage": 86,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 92,
+      "printedPage": 87,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 93,
+      "printedPage": 88,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 94,
+      "printedPage": 89,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 95,
+      "printedPage": 90,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 96,
+      "printedPage": 91,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 97,
+      "printedPage": 92,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 98,
+      "printedPage": 93,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 99,
+      "printedPage": 94,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 100,
+      "printedPage": 95,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 101,
+      "printedPage": 96,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 102,
+      "printedPage": 97,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 103,
+      "printedPage": 98,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 104,
+      "printedPage": 99,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 105,
+      "printedPage": 100,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 106,
+      "printedPage": 101,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 107,
+      "printedPage": 102,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 108,
+      "printedPage": 103,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 109,
+      "printedPage": 104,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 110,
+      "printedPage": 105,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 111,
+      "printedPage": 106,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 112,
+      "printedPage": 107,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 113,
+      "printedPage": 108,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 114,
+      "printedPage": 109,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 115,
+      "printedPage": 110,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 116,
+      "printedPage": 111,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 117,
+      "printedPage": 112,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 118,
+      "printedPage": 113,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 119,
+      "printedPage": 114,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 120,
+      "printedPage": 115,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 121,
+      "printedPage": 116,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 122,
+      "printedPage": 117,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 123,
+      "printedPage": 118,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 124,
+      "printedPage": 119,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 125,
+      "printedPage": 120,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 126,
+      "printedPage": 121,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 127,
+      "printedPage": 122,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 128,
+      "printedPage": 123,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 129,
+      "printedPage": 124,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 130,
+      "printedPage": 125,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 131,
+      "printedPage": 126,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 132,
+      "printedPage": 127,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 133,
+      "printedPage": 128,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 134,
+      "printedPage": 129,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 135,
+      "printedPage": 130,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 136,
+      "printedPage": 131,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 137,
+      "printedPage": 132,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 138,
+      "printedPage": 133,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 139,
+      "printedPage": 134,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 140,
+      "printedPage": 135,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 141,
+      "printedPage": 136,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 142,
+      "printedPage": 137,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 143,
+      "printedPage": 138,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 144,
+      "printedPage": 139,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 145,
+      "printedPage": 140,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 146,
+      "printedPage": 141,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 147,
+      "printedPage": 142,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 148,
+      "printedPage": 143,
+      "scopeRows": 42,
+      "pypdfUnfiltered": 42,
+      "mupdfAllFonts": 42,
+      "popplerPixels": 42,
+      "agree": true
+    },
+    {
+      "pdfPage": 149,
+      "printedPage": 144,
+      "scopeRows": 1,
+      "pypdfUnfiltered": 1,
+      "mupdfAllFonts": 1,
+      "popplerPixels": 1,
+      "agree": true
+    }
+  ],
+  "reproduce": {
+    "render": "pdftoppm -f 21 -l 149 -r 72 -gray -png .local/sources/cet-english-2016.pdf .local/cet-count-verification-20261203/page",
+    "verify": "python .local/cet-count-verification-20261203/verify.py"
+  },
+  "limitations": [
+    "物理行的完整提取不等于官方声明总数已被修正。",
+    "这份PDF不提供词性、释义和读音；编号行的具体义项/读音绑定仍须独立核实。",
+    "并列形式不总是同一词的可接受拼写；本次数量诊断不新增别名或教学词条。",
+    "未改冻结source/scope/audit、已发布词条、课程或旧覆盖分母。"
+  ],
+  "frozenSourceBindings": [
+    {
+      "file": ".local/sources/cet-english-2016.pdf",
+      "sha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1"
+    },
+    {
+      "file": "content/scopes/cet6-full-2016.json",
+      "sha256": "4dc1bb3a193f34201e2f88801f09909db742a9fce1ced0bad988976d75ef652c"
+    },
+    {
+      "file": "content/sources/cet-english-2016.json",
+      "sha256": "14d00e675b0201a8544eff24e39cac0868bd8056d54c4e571f75c22f9b99a2d1"
+    },
+    {
+      "file": "content/sources/cet-english-2016.audit.json",
+      "sha256": "c505174b495667d4ecb16c63442a29c028ab9c1535950b8b0a59624b6d8880be"
+    },
+    {
+      "file": "scripts/extract-vocabulary-scopes.py",
+      "sha256": "cdf18b44ca3470231ad3a9e99ee1dd8c4c132f7d3a3b4e01efb73de5290e32d2"
+    }
+  ],
+  "frozenSourcesUnchanged": true
+}
