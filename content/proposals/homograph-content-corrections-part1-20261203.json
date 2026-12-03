@@ -1,0 +1,54 @@
+[
+  {
+    "id": "post_sense_mail",
+    "word": "post",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pəʊst/",
+      "us": "/poʊst/"
+    },
+    "forms": [
+      "posts",
+      "posted",
+      "posting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "post_sense_mail",
+        "pos": "v.",
+        "meaning": "邮寄",
+        "contexts": [
+          {
+            "cloze": "In Britain, people ____ letters first-class using stamps rather than sending them electronically.",
+            "translation": "在英国，人们贴上邮票，用一等邮件邮寄信件，而不是通过电子方式发送。",
+            "level": 1
+          },
+          {
+            "cloze": "Please ____ this postcard to my home address; the stamp covers delivery.",
+            "translation": "请把这张明信片邮寄到我家；这枚邮票已支付邮资。",
+            "level": 2
+          },
+          {
+            "cloze": "We will ____ your parcel by registered mail, so a postal worker will deliver it.",
+            "translation": "我们会以挂号邮件邮寄你的包裹，因此会由邮政工作人员投递。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "vaccinate",
+          "translate",
+          "expel"
+        ],
+        "collocations": [
+          "post a letter",
+          "post a parcel",
+          "post something first-class"
+        ]
+      }
+    ]
+  }
+]

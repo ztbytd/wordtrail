@@ -1,0 +1,257 @@
+[
+  {
+    "id": "miss_sense_fail_to_catch",
+    "word": "miss",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/mɪs/",
+      "us": "/mɪs/"
+    },
+    "forms": [
+      "misses",
+      "missed",
+      "missing"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "miss_sense_fail_to_catch",
+        "pos": "v.",
+        "meaning": "错过",
+        "contexts": [
+          {
+            "cloze": "You will ____ the train: it leaves at six, but you arrive at seven.",
+            "translation": "你会错过那班火车：它六点开，而你七点才到。",
+            "level": 1
+          },
+          {
+            "cloze": "Arriving after the bus has departed means you ____ it rather than catch it.",
+            "translation": "在公交车开走之后才到，就意味着你会错过它，而不是赶上它。",
+            "level": 2
+          },
+          {
+            "cloze": "You will ____ the concert's opening: it starts at eight, but you cannot arrive before nine.",
+            "translation": "你会错过音乐会的开场：八点开始，但你九点之前到不了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "award~2",
+          "confirm",
+          "agree"
+        ],
+        "collocations": [
+          "miss the train",
+          "miss the bus",
+          "miss the start"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "object_sense_oppose",
+    "word": "object",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əbˈdʒekt/",
+      "us": "/əbˈdʒekt/"
+    },
+    "forms": [
+      "objects",
+      "objected",
+      "objecting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "object_sense_oppose",
+        "pos": "v.",
+        "meaning": "反对",
+        "contexts": [
+          {
+            "cloze": "I ____ to this proposal because I oppose its compulsory fee and want it withdrawn.",
+            "translation": "我反对这项提议，因为我反对其中的强制收费，并希望它被撤回。",
+            "level": 1
+          },
+          {
+            "cloze": "We ____ to being filmed without permission; we demand that you stop recording.",
+            "translation": "我们反对未经许可就被拍摄；我们要求你停止录像。",
+            "level": 2
+          },
+          {
+            "cloze": "You can ____ to the demolition by formally stating your opposition at the hearing.",
+            "translation": "你可以在听证会上正式表明反对立场，以此反对拆除。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "confirm",
+          "agree",
+          "provoke"
+        ],
+        "collocations": [
+          "object to a proposal",
+          "object to paying",
+          "strongly object"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "orient_sense_find_direction",
+    "word": "orient",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈɔː.ri.ent/",
+      "us": "/ˈɔːr.i.ent/"
+    },
+    "forms": [
+      "orients",
+      "oriented",
+      "orienting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "orient_sense_find_direction",
+        "pos": "v.",
+        "meaning": "辨明方位",
+        "contexts": [
+          {
+            "cloze": "Use this compass to ____ yourself: find north and work out which way you face.",
+            "translation": "用这个指南针辨明方位：找到北方，弄清自己面朝哪个方向。",
+            "level": 1
+          },
+          {
+            "cloze": "To ____ yourself in this unfamiliar town, locate your position on the map and identify north.",
+            "translation": "要在这个陌生小镇辨明方位，先在地图上找到自己的位置，再确定北方。",
+            "level": 2
+          },
+          {
+            "cloze": "I use the sunrise to ____ myself, identifying east before deciding which direction to walk.",
+            "translation": "我利用日出辨明方位，先确定东方，再决定往哪个方向走。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "vaccinate",
+          "excite",
+          "provoke"
+        ],
+        "collocations": [
+          "orient yourself",
+          "orient yourself using a map",
+          "orient yourself by the sun"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "park_sense_vehicle",
+    "word": "park",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pɑːk/",
+      "us": "/pɑːrk/"
+    },
+    "forms": [
+      "parks",
+      "parked",
+      "parking"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "park_sense_vehicle",
+        "pos": "v.",
+        "meaning": "停放车辆",
+        "contexts": [
+          {
+            "cloze": "Please ____ your car inside the marked bay and leave it there while you shop.",
+            "translation": "请把你的车停在划线车位内，购物时就让它停在那里。",
+            "level": 1
+          },
+          {
+            "cloze": "You may ____ here overnight; leave your vehicle within the white lines and switch off the engine.",
+            "translation": "你可以在这里停车过夜；把车停在白线内，并关闭发动机。",
+            "level": 2
+          },
+          {
+            "cloze": "I need to ____ the van in a garage before leaving it there for the weekend.",
+            "translation": "我需要把货车停进车库，然后把它留在那里过周末。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "confirm",
+          "excite",
+          "provoke"
+        ],
+        "collocations": [
+          "park a car",
+          "park in a space",
+          "park beside the curb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "patient_sense_tolerant",
+    "word": "patient",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈpeɪ.ʃənt/",
+      "us": "/ˈpeɪ.ʃənt/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "patient_sense_tolerant",
+        "pos": "adj.",
+        "meaning": "有耐心的",
+        "contexts": [
+          {
+            "cloze": "In this dictionary, ____ means able to wait calmly, not stylish or tactful.",
+            "translation": "在这本词典里，有耐心的意思是能够平静地等待，而不是有格调或说话得体。",
+            "level": 1
+          },
+          {
+            "cloze": "The parenting guide defines ____ as tolerating slow progress without irritation, regardless of appearance or tact.",
+            "translation": "这本育儿指南把有耐心的定义为能够容忍进展缓慢而不烦躁，与外表或处事技巧无关。",
+            "level": 2
+          },
+          {
+            "cloze": "The quiz uses ____ for enduring delays without complaint, not for attractive appearance or careful wording.",
+            "translation": "这道测验题用有耐心的表示能够忍受延误而不抱怨，而不是外表好看或措辞谨慎。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "elegant",
+          "diplomatic",
+          "impatient"
+        ],
+        "collocations": [
+          "be patient with someone",
+          "remain patient",
+          "patient enough to wait"
+        ]
+      }
+    ]
+  }
+]

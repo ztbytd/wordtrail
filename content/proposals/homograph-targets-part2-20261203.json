@@ -1,0 +1,2370 @@
+{
+  "schema": 1,
+  "kind": "homograph-modern-sense-targets",
+  "frozen": true,
+  "createdAt": "2026-12-03T15:22:53.767Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "sourceAudit": {
+    "file": "content/quality/cet-numbered-headword-verification-20261203.json",
+    "sha256": "3035c098850c6c4132e69382ddb64970b7c10f27cf83e86b25975261cbc10622",
+    "assignedGroupRange": {
+      "startIndex": 50,
+      "endIndexExclusive": 75
+    }
+  },
+  "sourceScopes": [
+    {
+      "file": "content/scopes/cet4-2016.json",
+      "sha256": "6b1ee695cf6529fcd75941806c15462dee05c3435b694687a0bf247ab7e934c2"
+    },
+    {
+      "file": "content/scopes/cet6-full-2016.json",
+      "sha256": "4dc1bb3a193f34201e2f88801f09909db742a9fce1ced0bad988976d75ef652c"
+    },
+    {
+      "file": "content/scopes/hvet-english-2021.json",
+      "sha256": "7f947e69a0a755a8c0e769b5682483093052f0667518a03ed9b9790ed15270d2"
+    }
+  ],
+  "sourceOrdinalBindingStatus": "unassigned",
+  "hashAlgorithms": {
+    "currentSenseEvidenceEntryHash": "project entryHash: recursively key-sorted JSON excluding status",
+    "currentSenseEvidencePublishedJSONHash": "SHA256(JSON.stringify(full published entry)); this is the source audit entryHash algorithm"
+  },
+  "note": "新增现代常用教学义；词书归属按主词形来源。原印刷序号未提供释义，不把编辑选义伪称序号已绑定；不据此阻止补齐。广东仍为2021课标基准，不确认2027范围。",
+  "items": [
+    {
+      "id": "press_sense_media",
+      "word": "press",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "新闻界；新闻媒体",
+      "phonetic": {
+        "uk": "/pres/",
+        "us": "/pres/"
+      },
+      "forms": [],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03722",
+          "headword": "press",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03723",
+          "headword": "press",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03722",
+          "headword": "press",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03723",
+          "headword": "press",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02039",
+          "headword": "press",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/press",
+      "hint": "Collective news media: newspapers and their reporters. Use the press with news reporting/publication evidence. Do not teach a button press, printing machine, or the action of pushing.",
+      "currentSenseIds": [
+        "press"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "press",
+          "entryId": "press",
+          "entryHash": "ac6d6eb90c15999f19600c269885c7c8191f163db9f4f4f6bb64278642fa8ce0",
+          "publishedJSONHash": "b474362830e6317d647af952cd67f7ecea641152ef55c1620cb721992113ac5c",
+          "pos": "n.",
+          "meaning": "压",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Collective news media: newspapers and their reporters. Use the press with news reporting/publication evidence. Do not teach a button press, printing machine, or the action of pushing.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Collective news media: newspapers and their reporters. Use the press with news reporting/publication evidence. Do not teach a button press, printing machine, or the action of pushing.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/press",
+        "checkedAt": "2026-12-03T15:17:26.950564+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/press.html",
+        "localHeadwordRawSHA256": "de39eff14ee7bd38dd8dc7e26e8973c906d9f071c2d51b6173f44bf11d010384"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "project_sense_image",
+      "word": "project",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "投射（影像）",
+      "phonetic": {
+        "uk": "/prəˈdʒekt/",
+        "us": "/prəˈdʒekt/"
+      },
+      "forms": [
+        "projects",
+        "projected",
+        "projecting"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03768",
+          "headword": "project",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03769",
+          "headword": "project",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03768",
+          "headword": "project",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03769",
+          "headword": "project",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02069",
+          "headword": "project",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/project",
+      "hint": "Teach a projector sending a visible film/image/light onto a screen or wall. Second-syllable stress, unlike the existing noun. Keep exact base form after can/to; do not teach forecasting or a project plan.",
+      "currentSenseIds": [
+        "project"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "project",
+          "entryId": "project",
+          "entryHash": "ea20606e3a63eb9af8339fb004f4dfd36cd994f2ac54cc343e7a9be28f05ce74",
+          "publishedJSONHash": "c535eec2bd58e7f8741a84c3f58f2978228ab164097e2e812cc0ec547fb76a2c",
+          "pos": "n.",
+          "meaning": "计划",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Teach a projector sending a visible film/image/light onto a screen or wall. Second-syllable stress, unlike the existing noun. Keep exact base form after can/to; do not teach forecasting or a project plan.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Teach a projector sending a visible film/image/light onto a screen or wall. Second-syllable stress, unlike the existing noun. Keep exact base form after can/to; do not teach forecasting or a project plan.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/project",
+        "checkedAt": "2026-12-03T15:17:26.951121+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/project.html",
+        "localHeadwordRawSHA256": "3c9817c03aced1d785629f4c15fc7fbcc2d04a8efea19f4f6ef8584b8d29d1af"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "race_sense_competition",
+      "word": "race",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "竞赛；赛跑",
+      "phonetic": {
+        "uk": "/reɪs/",
+        "us": "/reɪs/"
+      },
+      "forms": [
+        "races"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03850",
+          "headword": "race",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03851",
+          "headword": "race",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03850",
+          "headword": "race",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:03851",
+          "headword": "race",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02117",
+          "headword": "race",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/race",
+      "hint": "A speed competition with competitors, a shared start/finish and a winner determined by arrival order. Do not teach ancestry/racial identity.",
+      "currentSenseIds": [
+        "race"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "race",
+          "entryId": "race",
+          "entryHash": "12aa500a47101fe31a9d76965ee7ab17a92cb84dc968321a436b5e69906fe3a3",
+          "publishedJSONHash": "ab5ebf9d52c23aa07d65cec947b715ae02476dff092d6577984b4a5ef44d5138",
+          "pos": "n.",
+          "meaning": "种族",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "A speed competition with competitors, a shared start/finish and a winner determined by arrival order. Do not teach ancestry/racial identity.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. A speed competition with competitors, a shared start/finish and a winner determined by arrival order. Do not teach ancestry/racial identity.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/race",
+        "checkedAt": "2026-12-03T15:17:26.951447+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/race.html",
+        "localHeadwordRawSHA256": "3665c5ffc254524311d5246176264a2d9eb7903cbd343f9cf283e1a98233cee9"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "resort_sense_recourse",
+      "word": "resort",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "诉诸；不得已采用",
+      "phonetic": {
+        "uk": "/rɪˈzɔːt/",
+        "us": "/rɪˈzɔːrt/"
+      },
+      "forms": [
+        "resorts",
+        "resorted",
+        "resorting"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04012",
+          "headword": "resort",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04013",
+          "headword": "resort",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04012",
+          "headword": "resort",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04013",
+          "headword": "resort",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02207",
+          "headword": "resort",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/us/dictionary/english/resort-to",
+      "hint": "Use resort to a last remaining method after other methods fail. Target stays the single word resort; put to outside the blank. Do not teach a holiday destination or change identity to resort_to.",
+      "currentSenseIds": [
+        "resort"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "resort",
+          "entryId": "resort",
+          "entryHash": "9a17ee908941e179a5ebee0250afbad8e2682ba6fb6be02857bc88f5d59956fd",
+          "publishedJSONHash": "0d0bbd9c3e09460260cfaeac3c1e3e9f573032d666ed8781650c6dd3e9486fad",
+          "pos": "n.",
+          "meaning": "度假胜地",
+          "file": "content/words/cet4-core18.json",
+          "sha256": "c7f70b10c323764c52680f951ca2aa7300d264799c860c494fac5b3afb2e7e69"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Use resort to a last remaining method after other methods fail. Target stays the single word resort; put to outside the blank. Do not teach a holiday destination or change identity to resort_to.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Use resort to a last remaining method after other methods fail. Target stays the single word resort; put to outside the blank. Do not teach a holiday destination or change identity to resort_to.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/resort-to",
+        "checkedAt": "2026-12-03T15:17:26.951716+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/resort.html",
+        "localHeadwordRawSHA256": "dd5451c2dc9723fc4110a3d2e604403fcea289e83429a843e306fd73d25b4f42"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "rest_sense_remainder",
+      "word": "rest",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "剩余部分",
+      "phonetic": {
+        "uk": "/rest/",
+        "us": "/rest/"
+      },
+      "forms": [],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04019",
+          "headword": "rest",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04020",
+          "headword": "rest",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04019",
+          "headword": "rest",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04020",
+          "headword": "rest",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02213",
+          "headword": "rest",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/rest",
+      "hint": "Use the rest or the rest of for the portion left after a specified portion is removed/used. Keep the outside the blank. This sense has no plural forms; do not teach sleep or a pause.",
+      "currentSenseIds": [
+        "rest"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "rest",
+          "entryId": "rest",
+          "entryHash": "1f856671179158b3caaf9454ba7856e1f0e9332125caf290a962d5753abfeda1",
+          "publishedJSONHash": "45d3f5096b7257e958fefc6d5d2a91f8dd7e63040fb6f4e07c9c2466f3b752ad",
+          "pos": "n.",
+          "meaning": "休息",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Use the rest or the rest of for the portion left after a specified portion is removed/used. Keep the outside the blank. This sense has no plural forms; do not teach sleep or a pause.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Use the rest or the rest of for the portion left after a specified portion is removed/used. Keep the outside the blank. This sense has no plural forms; do not teach sleep or a pause.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/rest",
+        "checkedAt": "2026-12-03T15:17:28.945095+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/rest.html",
+        "localHeadwordRawSHA256": "74dbc57a3654e2267b3b14866d8e16e68b424b859454f985f7022cb71d58d970"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "row_sense_argument",
+      "word": "row",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "争吵",
+      "phonetic": {
+        "uk": "/raʊ/",
+        "us": "/raʊ/"
+      },
+      "forms": [
+        "rows"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04102",
+          "headword": "row",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04103",
+          "headword": "row",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04102",
+          "headword": "row",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04103",
+          "headword": "row",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02260",
+          "headword": "row",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/row",
+      "hint": "Mainly British: a loud quarrel/disagreement involving raised voices. Pronounce /raʊ/, never /rəʊ/ or /roʊ/. Do not teach a line of seats or rowing a boat.",
+      "currentSenseIds": [
+        "row"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "row",
+          "entryId": "row",
+          "entryHash": "71cb1c2abf38c19552a2b29a8ff62c69ea582a165802a5f3d590cf01279b50d0",
+          "publishedJSONHash": "7f3202e6c8989343cb010d35ea5f7cb7f93727d4f9cc6f33b667065c4ff838f5",
+          "pos": "n.",
+          "meaning": "排",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Mainly British: a loud quarrel/disagreement involving raised voices. Pronounce /raʊ/, never /rəʊ/ or /roʊ/. Do not teach a line of seats or rowing a boat.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Mainly British: a loud quarrel/disagreement involving raised voices. Pronounce /raʊ/, never /rəʊ/ or /roʊ/. Do not teach a line of seats or rowing a boat.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/row",
+        "checkedAt": "2026-12-03T15:17:28.985973+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/row.html",
+        "localHeadwordRawSHA256": "c4f0411084e94236e63048c372eedd957b0a14c6bc2fb01d7c372106ec9cb464"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "second_sense_ordinal",
+      "word": "second",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "num.",
+      "meaning": "第二",
+      "phonetic": {
+        "uk": "/ˈsekənd/",
+        "us": "/ˈsekənd/"
+      },
+      "forms": [],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04194",
+          "headword": "second",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04195",
+          "headword": "second",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04194",
+          "headword": "second",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04195",
+          "headword": "second",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02315",
+          "headword": "second",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/second",
+      "hint": "Ordinal number/determiner: immediately after first and before third. Use explicit ordered positions and keep the outside the blank. Do not teach a unit of time, support a motion, or secondment.",
+      "currentSenseIds": [
+        "second"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "second",
+          "entryId": "second",
+          "entryHash": "447ff5d86a6aec8167b21a3e613a33303ef206faaf3b8b5a3285454c39f68a2f",
+          "publishedJSONHash": "a0da4ef52e8a40093b176ddd2b23cb573a02f72f914b5af9b930fc1c0c65f054",
+          "pos": "n.",
+          "meaning": "秒",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Ordinal number/determiner: immediately after first and before third. Use explicit ordered positions and keep the outside the blank. Do not teach a unit of time, support a motion, or secondment.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Ordinal number/determiner: immediately after first and before third. Use explicit ordered positions and keep the outside the blank. Do not teach a unit of time, support a motion, or secondment.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/second",
+        "checkedAt": "2026-12-03T15:17:28.994236+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/second.html",
+        "localHeadwordRawSHA256": "7deee2fdac15b8211aecc69f2b60a48fb0677bf093841091e484b454ac57b7d8"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "sound_sense_reliable",
+      "word": "sound",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "adj.",
+      "meaning": "合理的；可靠的",
+      "phonetic": {
+        "uk": "/saʊnd/",
+        "us": "/saʊnd/"
+      },
+      "forms": [
+        "sounder",
+        "soundest"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04443",
+          "headword": "sound",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04444",
+          "headword": "sound",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04443",
+          "headword": "sound",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04444",
+          "headword": "sound",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02467",
+          "headword": "sound",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/sound",
+      "hint": "Teach sound reasoning/advice/method based on correct facts and good judgment. Not the existing noise noun, a water passage, the verb seem, or physical health. Comparatives sounder/soundest are attested.",
+      "currentSenseIds": [
+        "sound"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "sound",
+          "entryId": "sound",
+          "entryHash": "9c099ef7e950dc2a8926b0cad54c7bfec6dbf0187ca4671af256970d92e6fa5e",
+          "publishedJSONHash": "aa6712debd1446e0ce53c1a0353a32a73d72b2e22e2a5988162c086bc1bf7b87",
+          "pos": "n.",
+          "meaning": "声音",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Teach sound reasoning/advice/method based on correct facts and good judgment. Not the existing noise noun, a water passage, the verb seem, or physical health. Comparatives sounder/soundest are attested.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Teach sound reasoning/advice/method based on correct facts and good judgment. Not the existing noise noun, a water passage, the verb seem, or physical health. Comparatives sounder/soundest are attested.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/sound",
+        "checkedAt": "2026-12-03T15:17:29.040462+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/sound.html",
+        "localHeadwordRawSHA256": "5e28ad00143a2751609851569b3a0d141059c5a3b5d21c0d36b7694f445c3553"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "stamp_sense_postage",
+      "word": "stamp",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "邮票",
+      "phonetic": {
+        "uk": "/stæmp/",
+        "us": "/stæmp/"
+      },
+      "forms": [
+        "stamps"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04528",
+          "headword": "stamp",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04529",
+          "headword": "stamp",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04528",
+          "headword": "stamp",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04529",
+          "headword": "stamp",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02505",
+          "headword": "stamp",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/stamp",
+      "hint": "A small prepaid postage label on an envelope/package, with mail delivery and paid postage as independent clues. Do not teach an ink impression, official seal, or foot movement.",
+      "currentSenseIds": [
+        "stamp"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "stamp",
+          "entryId": "stamp",
+          "entryHash": "86ac5a932038038ad8fa3e1cef93d51b2e4df9d3c035343c03d6ec130b9255c1",
+          "publishedJSONHash": "4f1081e55eacebeea074735c17fda754bde79a8774dfab7fb09b4013d3cee25b",
+          "pos": "n.",
+          "meaning": "印",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "A small prepaid postage label on an envelope/package, with mail delivery and paid postage as independent clues. Do not teach an ink impression, official seal, or foot movement.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. A small prepaid postage label on an envelope/package, with mail delivery and paid postage as independent clues. Do not teach an ink impression, official seal, or foot movement.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/stamp",
+        "checkedAt": "2026-12-03T15:17:31.057852+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/stamp.html",
+        "localHeadwordRawSHA256": "51aea424898febf08223979f13083def076d7c31031e8bfd3db701e9de973ed4"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "staple_sense_fastener",
+      "word": "staple",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "订书钉",
+      "phonetic": {
+        "uk": "/ˈsteɪpəl/",
+        "us": "/ˈsteɪpəl/"
+      },
+      "forms": [
+        "staples"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04535",
+          "headword": "staple",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04535",
+          "headword": "staple",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04536",
+          "headword": "staple",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/staple",
+      "hint": "Teach the thin U-shaped wire fastener whose ends pierce papers and bend flat. Not staple food/main product, and not the stapling device itself.",
+      "currentSenseIds": [
+        "staple"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "staple",
+          "entryId": "staple",
+          "entryHash": "e5e6a61116b56be13bc22314731e96b3c9a8c394542a4ac6132cb3ec2eeff132",
+          "publishedJSONHash": "fcab6481fd3f22c51cad287bdbc6579092fa718525fb230db8489842d27fefad",
+          "pos": "n.",
+          "meaning": "主要产物",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Teach the thin U-shaped wire fastener whose ends pierce papers and bend flat. Not staple food/main product, and not the stapling device itself.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Teach the thin U-shaped wire fastener whose ends pierce papers and bend flat. Not staple food/main product, and not the stapling device itself.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/staple",
+        "checkedAt": "2026-12-03T15:17:31.069547+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/staple.html",
+        "localHeadwordRawSHA256": "242e09dd610d95b762527f4940ad99b907507bc6927eff7dc5b3c1c5f59ef8fd"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "stem_sense_stop",
+      "word": "stem",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "遏制；阻止",
+      "phonetic": {
+        "uk": "/stem/",
+        "us": "/stem/"
+      },
+      "forms": [
+        "stems",
+        "stemmed",
+        "stemming"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04560",
+          "headword": "stem",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04561",
+          "headword": "stem",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04560",
+          "headword": "stem",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04561",
+          "headword": "stem",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/stem",
+      "hint": "Stop an unwanted flow/spread/increase; suitable objects include a leak/flow or spread. Do not use stem from (originate), the plant stalk noun, or STEM abbreviation. Double m in stemmed/stemming.",
+      "currentSenseIds": [
+        "stem"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "stem",
+          "entryId": "stem",
+          "entryHash": "45c311d66b550f820b02c3a18ae02105500649e9fd88d8a8f7e9a0ef844fb428",
+          "publishedJSONHash": "ad118ec60e04ce6e7914c4bbfc7d78d3fc5e80e3efc35697ba9138645982d788",
+          "pos": "n.",
+          "meaning": "茎",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Stop an unwanted flow/spread/increase; suitable objects include a leak/flow or spread. Do not use stem from (originate), the plant stalk noun, or STEM abbreviation. Double m in stemmed/stemming.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Stop an unwanted flow/spread/increase; suitable objects include a leak/flow or spread. Do not use stem from (originate), the plant stalk noun, or STEM abbreviation. Double m in stemmed/stemming.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/stem",
+        "checkedAt": "2026-12-03T15:17:31.134365+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/stem.html",
+        "localHeadwordRawSHA256": "e0969caa873ac90c20627c2aa37eacbdf2ecdf5d2a846b5621a8a418b6207606"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "stick_sense_adhere",
+      "word": "stick",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "粘贴；粘住",
+      "phonetic": {
+        "uk": "/stɪk/",
+        "us": "/stɪk/"
+      },
+      "forms": [
+        "sticks",
+        "stuck",
+        "sticking"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04566",
+          "headword": "stick",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04567",
+          "headword": "stick",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04566",
+          "headword": "stick",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04567",
+          "headword": "stick",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02526",
+          "headword": "stick",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/stick",
+      "hint": "Teach adhesive attachment using glue/tape and a surface. Exact base form in blank; stuck is the past/participle, never sticked. Do not teach a wooden stick or merely staying somewhere.",
+      "currentSenseIds": [
+        "stick"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "stick",
+          "entryId": "stick",
+          "entryHash": "0b8bde1aa9afdf64ef58ecfa4f9e53cf2576b16128f87e03c0a6e6e37c9062be",
+          "publishedJSONHash": "a418276626702330d0cc02b5231194bcf4ef2b1ea16d72d53fe8ea85f6fe64aa",
+          "pos": "n.",
+          "meaning": "棍",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Teach adhesive attachment using glue/tape and a surface. Exact base form in blank; stuck is the past/participle, never sticked. Do not teach a wooden stick or merely staying somewhere.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Teach adhesive attachment using glue/tape and a surface. Exact base form in blank; stuck is the past/participle, never sticked. Do not teach a wooden stick or merely staying somewhere.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/stick",
+        "checkedAt": "2026-12-03T15:17:31.369808+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/stick.html",
+        "localHeadwordRawSHA256": "53516d2a894b3f700d61d9a80ed227183fef423951785ea2b392b4128df4419f"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "still_sense_continuing",
+      "word": "still",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "adv.",
+      "meaning": "仍然；还",
+      "phonetic": {
+        "uk": "/stɪl/",
+        "us": "/stɪl/"
+      },
+      "forms": [],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04571",
+          "headword": "still",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04572",
+          "headword": "still",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04571",
+          "headword": "still",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04572",
+          "headword": "still",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02527",
+          "headword": "still",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/still",
+      "hint": "A prior state/activity continues at a later stated time despite an expectation of change. Adverb with no inflection. Do not teach a distillation apparatus, physical motionlessness adjective, or nevertheless.",
+      "currentSenseIds": [
+        "still"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "still",
+          "entryId": "still",
+          "entryHash": "d0689702cc628f61c4c6f1baa408c992bbbb7ce3bf1c2afbcb16f176c58f9feb",
+          "publishedJSONHash": "d0448233671ee944bf1c3ddbe2969254247e664badb8654abc1eb8e9864925d0",
+          "pos": "n.",
+          "meaning": "蒸馏室",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "A prior state/activity continues at a later stated time despite an expectation of change. Adverb with no inflection. Do not teach a distillation apparatus, physical motionlessness adjective, or nevertheless.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. A prior state/activity continues at a later stated time despite an expectation of change. Adverb with no inflection. Do not teach a distillation apparatus, physical motionlessness adjective, or nevertheless.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/still",
+        "checkedAt": "2026-12-03T15:17:33.016715+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/still.html",
+        "localHeadwordRawSHA256": "9dd3fe3a824e965829ff453f4d0665ae43f38d62d7d8c235be9c427acef0d1a8"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "store_sense_keep",
+      "word": "store",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "储存；存放",
+      "phonetic": {
+        "uk": "/stɔː(r)/",
+        "us": "/stɔːr/"
+      },
+      "forms": [
+        "stores",
+        "stored",
+        "storing"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04585",
+          "headword": "store",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04586",
+          "headword": "store",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04585",
+          "headword": "store",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04586",
+          "headword": "store",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02535",
+          "headword": "store",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/store",
+      "hint": "Put/keep supplies or data for future use, with later retrieval or preservation explicit. Do not teach a retail shop or change to storage noun.",
+      "currentSenseIds": [
+        "store"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "store",
+          "entryId": "store",
+          "entryHash": "76b4afd9caa9ac64c333706c1666c2eb7916f64d664dd4b6930e5ae24193ecc5",
+          "publishedJSONHash": "05cf5b6509dd171fd99c072dee4d8ea6ed802f9faf1ca861afb15546eb746899",
+          "pos": "n.",
+          "meaning": "商店",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Put/keep supplies or data for future use, with later retrieval or preservation explicit. Do not teach a retail shop or change to storage noun.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Put/keep supplies or data for future use, with later retrieval or preservation explicit. Do not teach a retail shop or change to storage noun.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/store",
+        "checkedAt": "2026-12-03T15:17:33.065752+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/store.html",
+        "localHeadwordRawSHA256": "4205af8a6d48e40cfaa536679ea3a40692699975615e7967d38678d94ac7e16c"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "strain_sense_variety",
+      "word": "strain",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "品系；菌株",
+      "phonetic": {
+        "uk": "/streɪn/",
+        "us": "/streɪn/"
+      },
+      "forms": [
+        "strains"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04594",
+          "headword": "strain",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04595",
+          "headword": "strain",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04594",
+          "headword": "strain",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04595",
+          "headword": "strain",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/strain",
+      "hint": "A distinct biological variant within a species/group, with shared inherited characteristics; bacteria/virus or plant variety contexts. Not stress, an injury, filtering, or a separate species.",
+      "currentSenseIds": [
+        "strain"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "strain",
+          "entryId": "strain",
+          "entryHash": "4cc88332231a1a509b27366e2311df2bcc0fe21cd6f63b8553129011b4a81903",
+          "publishedJSONHash": "08c93cf50b82241c6703ec45580aae91a26f195ac5abdce8de4bda0c44cf1cc3",
+          "pos": "n.",
+          "meaning": "紧张",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "A distinct biological variant within a species/group, with shared inherited characteristics; bacteria/virus or plant variety contexts. Not stress, an injury, filtering, or a separate species.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. A distinct biological variant within a species/group, with shared inherited characteristics; bacteria/virus or plant variety contexts. Not stress, an injury, filtering, or a separate species.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/strain",
+        "checkedAt": "2026-12-03T15:17:33.097275+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/strain.html",
+        "localHeadwordRawSHA256": "8c2d88e80e61dc6a9fb3f1c888518c880254694afd415022caa6cb4ebb07986c"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "stroke_sense_caress",
+      "word": "stroke",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "轻抚",
+      "phonetic": {
+        "uk": "/strəʊk/",
+        "us": "/stroʊk/"
+      },
+      "forms": [
+        "strokes",
+        "stroked",
+        "stroking"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04617",
+          "headword": "stroke",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04618",
+          "headword": "stroke",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04617",
+          "headword": "stroke",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04618",
+          "headword": "stroke",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/stroke",
+      "hint": "Move a hand gently and repeatedly over fur/hair/a surface in a soothing way. Not strike/hit, a written pen stroke, swimming movement, or illness.",
+      "currentSenseIds": [
+        "stroke"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "stroke",
+          "entryId": "stroke",
+          "entryHash": "c306095138e30a37794cb08f773223af90c361ef9a276e051771b81632ba1b8f",
+          "publishedJSONHash": "dad99acc4ffce94b62a981b2845e8c4623766eb8613a8188f682bed61ea98735",
+          "pos": "n.",
+          "meaning": "笔划",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Move a hand gently and repeatedly over fur/hair/a surface in a soothing way. Not strike/hit, a written pen stroke, swimming movement, or illness.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Move a hand gently and repeatedly over fur/hair/a surface in a soothing way. Not strike/hit, a written pen stroke, swimming movement, or illness.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/stroke",
+        "checkedAt": "2026-12-03T15:17:33.568642+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/stroke.html",
+        "localHeadwordRawSHA256": "f21212d74f240a74dc6fb1f2a1faf6992a4cd2def2f679837cd16af98b18b343"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "subject_sense_expose",
+      "word": "subject",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "使经受；使遭受",
+      "phonetic": {
+        "uk": "/səbˈdʒekt/",
+        "us": "/səbˈdʒekt/"
+      },
+      "forms": [
+        "subjects",
+        "subjected",
+        "subjecting"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04634",
+          "headword": "subject",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04635",
+          "headword": "subject",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04634",
+          "headword": "subject",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04635",
+          "headword": "subject",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02561",
+          "headword": "subject",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/subject-to",
+      "hint": "Teach subject someone/something to an unpleasant treatment/experience. Keep the object and to outside the exact base-word blank. Verb second-syllable stress, not subject noun/subject-to adjective.",
+      "currentSenseIds": [
+        "subject"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "subject",
+          "entryId": "subject",
+          "entryHash": "5fcb99b2528372c4143c3593b34e0e48729eb7b351bfbb9d657188ab3477e94f",
+          "publishedJSONHash": "476dd7fb9d7874865668ed2c069a432586cf50fb235e13161ebe190eb63f9ed1",
+          "pos": "n.",
+          "meaning": "科目",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Teach subject someone/something to an unpleasant treatment/experience. Keep the object and to outside the exact base-word blank. Verb second-syllable stress, not subject noun/subject-to adjective.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Teach subject someone/something to an unpleasant treatment/experience. Keep the object and to outside the exact base-word blank. Verb second-syllable stress, not subject noun/subject-to adjective.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/subject-to",
+        "checkedAt": "2026-12-03T15:17:35.024602+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/subject.html",
+        "localHeadwordRawSHA256": "70637074932403f8b08038c9baca4598f74e771c4e42aa8662c409de4c065f9d"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "suit_sense_fit",
+      "word": "suit",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "适合；满足需要",
+      "phonetic": {
+        "uk": "/suːt/",
+        "us": "/suːt/"
+      },
+      "forms": [
+        "suits",
+        "suited",
+        "suiting"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04663",
+          "headword": "suit",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04664",
+          "headword": "suit",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04663",
+          "headword": "suit",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04664",
+          "headword": "suit",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02577",
+          "headword": "suit",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/suit",
+      "hint": "Be appropriate/right for a stated person, purpose, timetable or need. Do not teach a clothing set/lawsuit or generic third-person suits in the base-form blank.",
+      "currentSenseIds": [
+        "suit"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "suit",
+          "entryId": "suit",
+          "entryHash": "ac4a1121d10475c6b7c180ae1a71660152eb8d99dad6608634453af184c85f15",
+          "publishedJSONHash": "a3c2a7fc1210a60e1b92135359593f4ddefbc5c60b60653d303596a952376e82",
+          "pos": "n.",
+          "meaning": "套装",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Be appropriate/right for a stated person, purpose, timetable or need. Do not teach a clothing set/lawsuit or generic third-person suits in the base-form blank.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Be appropriate/right for a stated person, purpose, timetable or need. Do not teach a clothing set/lawsuit or generic third-person suits in the base-form blank.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/suit",
+        "checkedAt": "2026-12-03T15:17:35.088436+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/suit.html",
+        "localHeadwordRawSHA256": "b24cb409d831df809bce37935193e70e5769b78de6530aa22abb7a0b1390212a"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "swallow_sense_ingest",
+      "word": "swallow",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "吞咽",
+      "phonetic": {
+        "uk": "/ˈswɒləʊ/",
+        "us": "/ˈswɑːloʊ/"
+      },
+      "forms": [
+        "swallows",
+        "swallowed",
+        "swallowing"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04713",
+          "headword": "swallow",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04714",
+          "headword": "swallow",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04713",
+          "headword": "swallow",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04714",
+          "headword": "swallow",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02606",
+          "headword": "swallow",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/swallow",
+      "hint": "Move food/liquid from mouth down throat into stomach. Exact base form after can/to etc. Not the bird or figuratively believing a story.",
+      "currentSenseIds": [
+        "swallow"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "swallow",
+          "entryId": "swallow",
+          "entryHash": "e34e6a657f7abc723f698510b0aa0d830ad6f73ebf691e5f12d58bd7666f44f2",
+          "publishedJSONHash": "bf790d432d4db1512d3221b88e8344cbe85fa86cdae53dbe03175cc64f12098a",
+          "pos": "n.",
+          "meaning": "燕子",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Move food/liquid from mouth down throat into stomach. Exact base form after can/to etc. Not the bird or figuratively believing a story.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Move food/liquid from mouth down throat into stomach. Exact base form after can/to etc. Not the bird or figuratively believing a story.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/swallow",
+        "checkedAt": "2026-12-03T15:17:35.116279+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/swallow.html",
+        "localHeadwordRawSHA256": "5d7bb6d7a23975a1186751fac53dccc0bb0b7e678abc7ba2f8062b770c264e7e"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "tear_sense_rip",
+      "word": "tear",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "撕破；撕裂",
+      "phonetic": {
+        "uk": "/teə(r)/",
+        "us": "/ter/"
+      },
+      "forms": [
+        "tears",
+        "tore",
+        "torn",
+        "tearing"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04773",
+          "headword": "tear",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04774",
+          "headword": "tear",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04773",
+          "headword": "tear",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04774",
+          "headword": "tear",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02642",
+          "headword": "tear",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/tear",
+      "hint": "Pull paper/cloth apart with ripping force. Verb /teə(r),ter/, not eye-water /tɪə,tɪr/. Past tore, participle torn. Use unchanged base tear in the blank, not a past/passive slot.",
+      "currentSenseIds": [
+        "tear"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "tear",
+          "entryId": "tear",
+          "entryHash": "169081d50102e3e047a498c5fe48c8d98f53d79e3757d87a38ddc75e937164a8",
+          "publishedJSONHash": "49ec5a5f2d56c54c605c3bb690ca1c49356d074e31aaef0ca9eb43a966976824",
+          "pos": "n.",
+          "meaning": "泪滴",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Pull paper/cloth apart with ripping force. Verb /teə(r),ter/, not eye-water /tɪə,tɪr/. Past tore, participle torn. Use unchanged base tear in the blank, not a past/passive slot.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Pull paper/cloth apart with ripping force. Verb /teə(r),ter/, not eye-water /tɪə,tɪr/. Past tore, participle torn. Use unchanged base tear in the blank, not a past/passive slot.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/tear",
+        "checkedAt": "2026-12-03T15:17:35.796563+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/tear.html",
+        "localHeadwordRawSHA256": "83d756dab68747dd9a792856db11ffe8b695eafcd471f0a8cc7f5cbb707746ee"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "tense_sense_grammar",
+      "word": "tense",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "n.",
+      "meaning": "时态",
+      "phonetic": {
+        "uk": "/tens/",
+        "us": "/tens/"
+      },
+      "forms": [
+        "tenses"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04801",
+          "headword": "tense",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04802",
+          "headword": "tense",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04801",
+          "headword": "tense",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04802",
+          "headword": "tense",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02657",
+          "headword": "tense",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/tense",
+      "hint": "A grammatical verb form/category expressing time; explicit past/present/future contrast. Not nervousness or muscle tension. Do not put the target or its plural elsewhere in the cloze.",
+      "currentSenseIds": [
+        "tense"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "tense",
+          "entryId": "tense",
+          "entryHash": "9b338995ac85dc3a152d57dd1c6916c196b351c9c240671f7f2857ab46d129d2",
+          "publishedJSONHash": "958de91b1c9d7e094a14b0ebbeeea242e8f9bfafeda46690c6e7fcad79a75510",
+          "pos": "adj.",
+          "meaning": "紧张的",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "A grammatical verb form/category expressing time; explicit past/present/future contrast. Not nervousness or muscle tension. Do not put the target or its plural elsewhere in the cloze.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. A grammatical verb form/category expressing time; explicit past/present/future contrast. Not nervousness or muscle tension. Do not put the target or its plural elsewhere in the cloze.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/tense",
+        "checkedAt": "2026-12-03T15:17:37.059533+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/tense.html",
+        "localHeadwordRawSHA256": "3c718ff42a19b13d95689c7027f0e979284c595a1ca1c1f0cc05e0522c21d7f8"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "utter_sense_say",
+      "word": "utter",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "说出；发出（声音）",
+      "phonetic": {
+        "uk": "/ˈʌt.ə(r)/",
+        "us": "/ˈʌ.t̬ɚ/"
+      },
+      "forms": [
+        "utters",
+        "uttered",
+        "uttering"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05105",
+          "headword": "utter",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05106",
+          "headword": "utter",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05105",
+          "headword": "utter",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05106",
+          "headword": "utter",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/utter",
+      "hint": "Formal: say a word/phrase or produce a sound with the voice. Require exact base after can/to; do not teach complete/total adjective or utterly.",
+      "currentSenseIds": [
+        "utter"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "utter",
+          "entryId": "utter",
+          "entryHash": "068bd616943a9cac4c6c1b28fec6eed43f8645a657b3141033076b9cef1b04e2",
+          "publishedJSONHash": "61541dc91d47f761eda745a9a65c6908718a799b523729d53e036749d82f6427",
+          "pos": "adj.",
+          "meaning": "全然的",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Formal: say a word/phrase or produce a sound with the voice. Require exact base after can/to; do not teach complete/total adjective or utterly.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Formal: say a word/phrase or produce a sound with the voice. Require exact base after can/to; do not teach complete/total adjective or utterly.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/utter",
+        "checkedAt": "2026-12-03T15:17:37.088546+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/utter.html",
+        "localHeadwordRawSHA256": "5dec06d9d4d20a36cbec0111e93cff055df11114f43a480b9e9fb4208735d78a"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "well_sense_satisfactorily",
+      "word": "well",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "adv.",
+      "meaning": "好；令人满意地",
+      "phonetic": {
+        "uk": "/wel/",
+        "us": "/wel/"
+      },
+      "forms": [
+        "better",
+        "best"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05252",
+          "headword": "well",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05253",
+          "headword": "well",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05252",
+          "headword": "well",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05253",
+          "headword": "well",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02919",
+          "headword": "well",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/well",
+      "hint": "Teach carrying out an action to a good/high standard, supported by explicit success/accuracy. Adverb, not healthy adjective or a water well. Better/best are valid adverb inflections; no wells/welled/welling for this sense.",
+      "currentSenseIds": [
+        "well"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "well",
+          "entryId": "well",
+          "entryHash": "dc04d7ec9c3c567bb52b4f07fb1397257fa6e1816512b1f79b04f3379057311b",
+          "publishedJSONHash": "0db624a6ee94d860d83dd5b53765a44ecc5ac88995d70dd50872494c8553f3c5",
+          "pos": "n.",
+          "meaning": "井",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Teach carrying out an action to a good/high standard, supported by explicit success/accuracy. Adverb, not healthy adjective or a water well. Better/best are valid adverb inflections; no wells/welled/welling for this sense.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Teach carrying out an action to a good/high standard, supported by explicit success/accuracy. Adverb, not healthy adjective or a water well. Better/best are valid adverb inflections; no wells/welled/welling for this sense.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/well",
+        "checkedAt": "2026-12-03T15:17:37.161128+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/well.html",
+        "localHeadwordRawSHA256": "a1241ca1e5fe017498fb251e04b2fb84d366f866519653f4a588f0168b90b11b"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "wind_sense_clock",
+      "word": "wind",
+      "kind": "word",
+      "version": 1,
+      "caseSensitive": false,
+      "variants": [],
+      "pos": "v.",
+      "meaning": "给钟表等上发条",
+      "phonetic": {
+        "uk": "/waɪnd/",
+        "us": "/waɪnd/"
+      },
+      "forms": [
+        "winds",
+        "wound",
+        "winding"
+      ],
+      "bookIds": [
+        "cet4",
+        "cet6",
+        "gd-upgrade"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05297",
+          "headword": "wind",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05298",
+          "headword": "wind",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05297",
+          "headword": "wind",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05298",
+          "headword": "wind",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02946",
+          "headword": "wind",
+          "role": "primary",
+          "sourceOrdinalBinding": "unassigned",
+          "sourceRowProvidesMeaning": false
+        }
+      ],
+      "dictionaryURL": "https://dictionary.cambridge.org/dictionary/english/wind",
+      "hint": "Teach turning a clock/watch key/crown to tension its spring so it runs. Pronounce /waɪnd/, not breeze /wɪnd/. Past/participle wound /waʊnd/, not the injury /wuːnd/; use exact base wind in all blanks.",
+      "currentSenseIds": [
+        "wind"
+      ],
+      "currentSenseEvidence": [
+        {
+          "id": "wind",
+          "entryId": "wind",
+          "entryHash": "586c32927aed180a3a448c907ed2995c3cc3a729c0520281085f52f223388464",
+          "publishedJSONHash": "e58b3ce42876e5dad19f533218c0d410575b13b5f7dda953b47b56f828f8b636",
+          "pos": "n.",
+          "meaning": "风",
+          "file": "content/words/reviewed-c672e54f9683db546c42.json",
+          "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+        }
+      ],
+      "sourceOrdinalBindingStatus": "unassigned",
+      "generationNotes": "Teach turning a clock/watch key/crown to tension its spring so it runs. Pronounce /waɪnd/, not breeze /wɪnd/. Past/participle wound /waʊnd/, not the injury /wuːnd/; use exact base wind in all blanks.",
+      "metadataRecheckInstructions": "Keep the target word/ID/POS/meaning and the supplied UK/US pronunciation and inflections. Teach turning a clock/watch key/crown to tension its spring so it runs. Pronounce /waɪnd/, not breeze /wɪnd/. Past/participle wound /waʊnd/, not the injury /wuːnd/; use exact base wind in all blanks.",
+      "dictionaryEvidence": {
+        "publisher": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/wind",
+        "checkedAt": "2026-12-03T15:17:37.675669+00:00",
+        "localHeadwordRawFile": ".local/sources/homograph-targets-part2-20261203/wind.html",
+        "localHeadwordRawSHA256": "2b7bfd7a741f92a89fa20bcc9c12d0351d0a59f7d33a4412e70bbdcf74d07998"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "summary": {
+    "groupsExamined": 25,
+    "newSingleSenseTargets": 24,
+    "alreadyCoveredGroups": [
+      {
+        "word": "story",
+        "currentSenseIds": [
+          "story",
+          "storey"
+        ],
+        "reason": "当前故事义及storey楼层义已齐，按root明确排除不再新增。"
+      }
+    ],
+    "holds": 0,
+    "bookTargetCounts": {
+      "cet4": 24,
+      "cet6": 24,
+      "gd-upgrade": 19
+    }
+  }
+}

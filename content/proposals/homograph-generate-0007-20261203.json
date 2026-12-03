@@ -1,0 +1,257 @@
+[
+  {
+    "id": "just_sense_recently",
+    "word": "just",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/dʒʌst/",
+      "us": "/dʒʌst/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "just_sense_recently",
+        "pos": "adv.",
+        "meaning": "刚刚",
+        "contexts": [
+          {
+            "cloze": "I have ____ sent my first message ever; it left my phone a second ago.",
+            "translation": "我刚刚发出了人生中的第一条消息；它是一秒钟前从我的手机发出去的。",
+            "level": 1
+          },
+          {
+            "cloze": "The baby has ____ taken that first step; look, the tiny foot is still coming down!",
+            "translation": "宝宝刚刚迈出了那第一步；看，那只小脚还正在落下！",
+            "level": 2
+          },
+          {
+            "cloze": "The newly installed bell has ____ rung for the first time; its sound is still fading.",
+            "translation": "新装的铃刚刚第一次响起；铃声还在渐渐消退。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "always",
+          "oftentimes",
+          "shortly"
+        ],
+        "collocations": [
+          "have just arrived",
+          "have just finished",
+          "have just heard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lead_sense_guide",
+    "word": "lead",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/liːd/",
+      "us": "/liːd/"
+    },
+    "forms": [
+      "leads",
+      "led",
+      "leading"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "lead_sense_guide",
+        "pos": "v.",
+        "meaning": "引导",
+        "contexts": [
+          {
+            "cloze": "Please ____ me to the exit; I cannot find the way, so walk ahead.",
+            "translation": "请带我去出口；我找不到路，所以请走在前面。",
+            "level": 1
+          },
+          {
+            "cloze": "Hold my hand and ____ me across the road; I cannot see the crossing.",
+            "translation": "握住我的手，带我过马路；我看不见人行横道。",
+            "level": 2
+          },
+          {
+            "cloze": "Walk in front and ____ us along the marked trail to the campsite.",
+            "translation": "走在前面，带我们沿着有标记的小路去营地。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "predict",
+          "misunderstand",
+          "justify"
+        ],
+        "collocations": [
+          "lead visitors to the exit",
+          "lead someone through a crowd",
+          "lead the way"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lie_sense_recline",
+    "word": "lie",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/laɪ/",
+      "us": "/laɪ/"
+    },
+    "forms": [
+      "lies",
+      "lay",
+      "lain",
+      "lying"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "lie_sense_recline",
+        "pos": "v.",
+        "meaning": "躺",
+        "contexts": [
+          {
+            "cloze": "For this stretch, ____ flat on your back with both shoulders touching the mat.",
+            "translation": "做这个伸展动作时，平躺下来，让双肩都贴着垫子。",
+            "level": 1
+          },
+          {
+            "cloze": "Please ____ on your side on the examination table, with your head resting on this pillow.",
+            "translation": "请侧躺在检查床上，把头枕在这个枕头上。",
+            "level": 2
+          },
+          {
+            "cloze": "To fit beneath the low bed, ____ flat on your stomach and slide forward.",
+            "translation": "要钻进这张矮床下面，就俯卧下来，贴着地面向前滑动。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "afford",
+          "justify",
+          "exemplify"
+        ],
+        "collocations": [
+          "lie on your back",
+          "lie flat",
+          "lie on a bed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "light_sense_not_heavy",
+    "word": "light",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/laɪt/",
+      "us": "/laɪt/"
+    },
+    "forms": [
+      "lighter",
+      "lightest"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "light_sense_not_heavy",
+        "pos": "adj.",
+        "meaning": "轻的",
+        "contexts": [
+          {
+            "cloze": "Weighing only two grams, this earring is ____ enough not to pull on your ear.",
+            "translation": "这只耳环仅重两克，足够轻，不会坠着耳朵。",
+            "level": 1
+          },
+          {
+            "cloze": "This suitcase is ____ in weight, not color; it weighs less than one kilogram.",
+            "translation": "这个行李箱是重量轻，不是颜色浅；它还不到一千克重。",
+            "level": 2
+          },
+          {
+            "cloze": "The parcel is ____ rather than heavy: the scale shows only fifty grams.",
+            "translation": "这个包裹很轻而不是很重：秤上显示只有五十克。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "general",
+          "persistent",
+          "casual"
+        ],
+        "collocations": [
+          "light in weight",
+          "a light suitcase",
+          "a light load"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "like_sense_enjoy",
+    "word": "like",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/laɪk/",
+      "us": "/laɪk/"
+    },
+    "forms": [
+      "likes",
+      "liked",
+      "liking"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "like_sense_enjoy",
+        "pos": "v.",
+        "meaning": "喜欢",
+        "contexts": [
+          {
+            "cloze": "I ____ to swim because being in the water makes me happy.",
+            "translation": "我喜欢游泳，因为待在水里让我开心。",
+            "level": 1
+          },
+          {
+            "cloze": "I ____ to read before bed; a good story is my favorite evening pleasure.",
+            "translation": "我喜欢睡前阅读；读一个好故事是我晚上最喜爱的乐趣。",
+            "level": 2
+          },
+          {
+            "cloze": "I ____ to cook for friends because sharing homemade food gives me real enjoyment.",
+            "translation": "我喜欢给朋友做饭，因为分享自己做的食物让我感到真正的快乐。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "predict",
+          "misunderstand",
+          "sympathize"
+        ],
+        "collocations": [
+          "like reading",
+          "like music",
+          "like to cook"
+        ]
+      }
+    ]
+  }
+]

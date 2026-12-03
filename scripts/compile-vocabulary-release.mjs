@@ -14,9 +14,14 @@ const sha=value=>createHash('sha256').update(value).digest('hex');
 const hash=value=>sha(JSON.stringify(value));
 const list=value=>Array.isArray(value)?value:[];
 const clone=value=>structuredClone(value);
+function sourceSpellingMatches(entry,word,form,ref){
+ if(entry.caseSensitive?word===form:normalizeHeadword(word)===normalizeHeadword(form))return true;
+ const change=ref?.spellingAdjustment;
+ return entry.caseSensitive===true&&word===entry.word&&change?.kind==='title-capitalization'&&change.from===form&&change.to===word&&/^[a-z]+$/.test(form)&&word===form[0].toUpperCase()+form.slice(1)&&typeof change.basis==='string'&&!!change.basis.trim()&&typeof change.dictionaryURL==='string'&&/^https:\/\//.test(change.dictionaryURL);
+}
 const SOURCE_BOOKS=Object.freeze({'cet4-2016':'cet4','cet6-full-2016':'cet6','hvet-english-2021':'gd-upgrade'});
 export {SOURCE_BOOKS};
-export const GUANGDONG_BOOK=Object.freeze({id:'gd-upgrade',access:'free',code:'2021课标',name:'专升本英语（2021课标）',category:'专升本',description:'高职英语2021课标基准，2027考试范围待核',cover:'GD',color:'green'});
+export const GUANGDONG_BOOK=Object.freeze({id:'gd-upgrade',access:'free',code:'广东专升本',name:'广东专升本英语',category:'专升本',description:'高职英语2021课标词汇',cover:'GD',color:'green'});
 
 /** Preserve source order, defer a conflicting target, and always make progress. */
 export function groupCourseWords(ids,words,{size=20}={}){
@@ -52,7 +57,7 @@ export function buildSourceMemberships({entries=[],scopes=[],provenanceItems=[],
    else for(const form of forms){const candidates=[...new Set(exact.get(form)||names.get(normalizeHeadword(form))||[])];if(candidates.length===1)matched.add(candidates[0]);else if(candidates.length>1)issues.push({code:'ambiguous-source-word',scopeId:scope.id,sourceRowId:source.id,word:form,candidates:candidates.map(e=>e.id)});}
    sourceRows.push({scopeId:scope.id,sourceRowId:source.id,word:source.headword,entryIds:[...matched].map(e=>e.id),homograph:source.homograph??null,sourceSenseCoverage:'not-certified'});
    if(!matched.size)issues.push({code:'unmatched-source-row',scopeId:scope.id,sourceRowId:source.id,word:source.headword});
-   for(const entry of matched)add(entry,bookId,{scopeId:scope.id,sourceId:scope.sourceId,entryId:source.id,role:'primary',headword:source.headword},'primary');
+   for(const entry of matched)add(entry,bookId,{scopeId:scope.id,sourceId:scope.sourceId,entryId:source.id,role:'primary',headword:source.headword,...explicit?.spellingAdjustments?.[entry.id]&&{spellingAdjustment:clone(explicit.spellingAdjustments[entry.id])}},'primary');
   }
  }
  for(const item of provenanceItems){
@@ -105,7 +110,7 @@ export function planVocabularyRelease({booksDocument,entries=[],memberships=[],s
     const scope=scopeMap.get(ref.scopeId),source=scope?.entries.find(source=>source.id===(ref.parentEntryId??ref.entryId));
     if(!verifiedScopes.includes(ref.scopeId)||scope?.sourceId!==ref.sourceId||!source)return false;
     const selected=ref.role==='family'||ref.sourceRole==='family'?source.related?.[ref.relatedIndex]:source;
-    return selected&&[entry.word,...list(entry.variants)].some(word=>[selected.headword,...list(selected.variants)].some(form=>entry.caseSensitive?word===form:normalizeHeadword(word)===normalizeHeadword(form)));
+    return selected&&[entry.word,...list(entry.variants)].some(word=>[selected.headword,...list(selected.variants)].some(form=>sourceSpellingMatches(entry,word,form,ref)));
    });
    if(!Object.values(SOURCE_BOOKS).includes(bookId)||!valid.length){add('book-source-binding','词书成员缺少已核范围内的来源行',{entryId:entry.id,bookId});continue;}
    if(!desired.has(bookId))desired.set(bookId,[]);for(const id of row.senseIds)if(!desired.get(bookId).includes(id))desired.get(bookId).push(id);
@@ -153,7 +158,7 @@ export function prepareCourseMemberships({root=ROOT,previewDir,provenanceFiles=[
  }
  const errors=validateEntries(entries);if(errors.length)throw new Error(errors.join('\n'));
  const scopes=Object.keys(SOURCE_BOOKS).map(id=>read('content/scopes/'+id+'.json')),provenanceItems=provenanceFiles.flatMap(file=>{const doc=read(file);return Array.isArray(doc)?doc:list(doc.items);});
- const document=buildSourceMemberships({entries,scopes,provenanceItems});document.sourceEvidence=[...snapshots].map(([file,sha256])=>({file,sha256}));document.notice='广东词书以2021课标为基准，2027考试范围待核。';
+ const document=buildSourceMemberships({entries,scopes,provenanceItems});document.sourceEvidence=[...snapshots].map(([file,sha256])=>({file,sha256}));document.notice='';
  document.counts={entries:entries.length,preservedDraftCopies,membershipEntries:document.memberships.length,unmatchedSourceRows:document.issues.filter(issue=>issue.code==='unmatched-source-row').length,bookSenses:Object.fromEntries(Object.values(SOURCE_BOOKS).map(bookId=>[bookId,new Set(document.memberships.filter(row=>row.bookIds.includes(bookId)).flatMap(row=>row.senseIds)).size]))};
  for(const [file,h]of snapshots)if(sha(fs.readFileSync(local(root,file)))!==h)throw new Error('准备输入已变化 '+file);
  fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'memberships.json'),JSON.stringify(document,null,2)+'\n',{flag:'wx'});fs.writeFileSync(path.join(dir,'baseline-published.json'),JSON.stringify(entries.filter(entry=>entry.status==='published'),null,2)+'\n',{flag:'wx'});return document;

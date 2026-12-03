@@ -1,0 +1,263 @@
+[
+  {
+    "id": "stroke_sense_caress",
+    "word": "stroke",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/strəʊk/",
+      "us": "/stroʊk/"
+    },
+    "forms": [
+      "strokes",
+      "stroked",
+      "stroking"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "stroke_sense_caress",
+        "pos": "v.",
+        "meaning": "轻抚",
+        "contexts": [
+          {
+            "cloze": "Use your palm to ____ the dog's fur gently, moving repeatedly from head to tail.",
+            "translation": "用手掌轻轻抚摸狗的毛，从头到尾反复移动。",
+            "level": 1
+          },
+          {
+            "cloze": "To soothe the child, ____ their hair gently with repeated, slow movements of your hand.",
+            "translation": "为了安抚这个孩子，用手反复缓慢地轻抚孩子的头发。",
+            "level": 2
+          },
+          {
+            "cloze": "You can ____ my arm gently, sliding your fingers back and forth without pressing hard.",
+            "translation": "你可以轻抚我的手臂，让手指来回滑动，不要用力按压。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "dig",
+          "amplify",
+          "tempt"
+        ],
+        "collocations": [
+          "stroke a dog's fur",
+          "stroke someone's hair",
+          "gently stroke an arm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "subject_sense_expose",
+    "word": "subject",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/səbˈdʒekt/",
+      "us": "/səbˈdʒekt/"
+    },
+    "forms": [
+      "subjects",
+      "subjected",
+      "subjecting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "subject_sense_expose",
+        "pos": "v.",
+        "meaning": "使经受；使遭受",
+        "contexts": [
+          {
+            "cloze": "Do not ____ the prisoners to further humiliation by forcing them to kneel again.",
+            "translation": "不要强迫囚犯们再次下跪，让他们遭受进一步的羞辱。",
+            "level": 1
+          },
+          {
+            "cloze": "This test will ____ the metal to extreme heat until it begins to deform.",
+            "translation": "这项测试将使这种金属经受极高的温度，直到它开始变形。",
+            "level": 2
+          },
+          {
+            "cloze": "The procedure can ____ a patient to intense pain without providing any medical benefit.",
+            "translation": "这项操作可能使患者遭受剧烈疼痛，却不带来任何医疗益处。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "amplify",
+          "perpetuate",
+          "exclude"
+        ],
+        "collocations": [
+          "subject someone to humiliation",
+          "subject metal to extreme heat",
+          "subject a patient to pain"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suit_sense_fit",
+    "word": "suit",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/suːt/",
+      "us": "/suːt/"
+    },
+    "forms": [
+      "suits",
+      "suited",
+      "suiting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "suit_sense_fit",
+        "pos": "v.",
+        "meaning": "适合；满足需要",
+        "contexts": [
+          {
+            "cloze": "This adjustable desk can ____ your height, whether you are very short or very tall.",
+            "translation": "这张可调节的桌子能适合你的身高，无论你很矮还是很高。",
+            "level": 1
+          },
+          {
+            "cloze": "The appointment must ____ your availability; choose a time when you are actually free.",
+            "translation": "预约时间必须适合你的空闲安排；选一个你确实有空的时间。",
+            "level": 2
+          },
+          {
+            "cloze": "This ramp should ____ wheelchair access requirements because its slope meets the specified limit.",
+            "translation": "这个坡道应该能满足轮椅通行的要求，因为它的坡度符合规定的限值。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "advertise",
+          "tempt",
+          "exclude"
+        ],
+        "collocations": [
+          "suit your height",
+          "suit your availability",
+          "suit someone's needs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "swallow_sense_ingest",
+    "word": "swallow",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈswɒləʊ/",
+      "us": "/ˈswɑːloʊ/"
+    },
+    "forms": [
+      "swallows",
+      "swallowed",
+      "swallowing"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "swallow_sense_ingest",
+        "pos": "v.",
+        "meaning": "吞咽",
+        "contexts": [
+          {
+            "cloze": "Chew each bite thoroughly before you ____ it, letting it pass down your throat.",
+            "translation": "每一口都要充分咀嚼后再吞咽，让食物沿着喉咙下去。",
+            "level": 1
+          },
+          {
+            "cloze": "You must ____ the water in your mouth for it to reach your stomach.",
+            "translation": "你必须把嘴里的水咽下去，它才能到达胃里。",
+            "level": 2
+          },
+          {
+            "cloze": "Can you ____ this tablet whole, without chewing, so it passes down your throat?",
+            "translation": "你能不咀嚼就把这片药整个咽下，让它通过喉咙吗？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "dig",
+          "exclude",
+          "perpetuate"
+        ],
+        "collocations": [
+          "swallow food",
+          "swallow water",
+          "swallow a tablet"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tear_sense_rip",
+    "word": "tear",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/teə(r)/",
+      "us": "/ter/"
+    },
+    "forms": [
+      "tears",
+      "tore",
+      "torn",
+      "tearing"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "tear_sense_rip",
+        "pos": "v.",
+        "meaning": "撕破；撕裂",
+        "contexts": [
+          {
+            "cloze": "Pull the paper in opposite directions to ____ it into two separate pieces.",
+            "translation": "朝相反方向拉这张纸，把它撕成分开的两片。",
+            "level": 1
+          },
+          {
+            "cloze": "You can ____ this cloth by hand along the notch, separating its woven threads.",
+            "translation": "你可以沿着缺口用手撕开这块布，使交织的纱线分离。",
+            "level": 2
+          },
+          {
+            "cloze": "Do not ____ the letter apart; keep the paper intact instead of ripping it.",
+            "translation": "不要把这封信撕碎；保持信纸完整，不要撕破它。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "dig",
+          "amplify",
+          "exclude"
+        ],
+        "collocations": [
+          "tear paper",
+          "tear cloth",
+          "tear a letter apart"
+        ]
+      }
+    ]
+  }
+]

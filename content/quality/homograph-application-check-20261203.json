@@ -1,0 +1,1771 @@
+{
+  "schema": 1,
+  "kind": "homograph-application-check",
+  "frozen": true,
+  "checkedAt": "2026-12-03T15:53:49.454Z",
+  "passed": true,
+  "unresolved": 0,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "canonicalChanged": false,
+  "apiCalls": 0,
+  "computedStats": {
+    "books": 3,
+    "wordsPerBook": {
+      "cet4": 6201,
+      "cet6": 7786,
+      "gd-upgrade": 3118
+    },
+    "lexemesPerBook": {
+      "cet4": 6191,
+      "cet6": 7776,
+      "gd-upgrade": 3110
+    },
+    "sensesPerBook": {
+      "cet4": 6201,
+      "cet6": 7786,
+      "gd-upgrade": 3118
+    },
+    "phrasesPerBook": {
+      "cet4": 5,
+      "cet6": 5,
+      "gd-upgrade": 6
+    },
+    "uniqueLexemes": 8143,
+    "uniqueSenses": 8153,
+    "contexts": 24384,
+    "lessons": 5143,
+    "contentVersion": "33cb55a3c675"
+  },
+  "computedStatsHash": "d97528f4fd7a9e56b9427f0364fa2cfbdeb82a6b0c44936581a4356a051e41f2",
+  "bindings": [
+    {
+      "file": "content/review-evidence/homograph-memberships-20261203.json",
+      "sha256": "1fb568f6ac2663c1fd5a28be2e2a42beff0ac877c342df5d15df7e0610b5433f"
+    },
+    {
+      "file": "content/books.json",
+      "sha256": "516a23ca93179b2cd261f24a87a0d63e60c9de819f29bfbd0ecb27fc9e148baa"
+    },
+    {
+      "file": "content/aliases.json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "file": "content/published-ids.json",
+      "sha256": "61e5e62309f1b09dc1e0b9e6c34a168117c9d772f19a860e3cb30006213904e0"
+    },
+    {
+      "file": "shared/pronunciation.mjs",
+      "sha256": "467e9d41562f1940749432761726e2ddd4e0d4c3fd9a1f7fc491500f78828bfb"
+    },
+    {
+      "file": "client/pages/practice.mjs",
+      "sha256": "01cb9dc36d63097ad19a88cc48c1981cd778ced989cc2a1f60a1574dbb2b9a49"
+    },
+    {
+      "file": "client/pages/word.mjs",
+      "sha256": "977439fdd28856ee3deabb878c7359b44da0098bdddb83d56db4108eee517e1f"
+    },
+    {
+      "file": "content/words/cet4-campus.json",
+      "sha256": "8315b838e1ee749461a46bd8b41ce342aece6be0efaa3498f1a5ecff837b3399"
+    },
+    {
+      "file": "content/words/cet4-core01.json",
+      "sha256": "367ab419dcd276d42446349a9900bd171942fea8aa7ff60a7263506bb45bedf6"
+    },
+    {
+      "file": "content/words/cet4-core02.json",
+      "sha256": "847c63a956c8ecd621b573421da6f9b05df9a6560b566f920288cd505f60988d"
+    },
+    {
+      "file": "content/words/cet4-core03.json",
+      "sha256": "7f413ed4d61d6899110e8f851378ee75238b667212b71fa946baacae94ac5ac5"
+    },
+    {
+      "file": "content/words/cet4-core04.json",
+      "sha256": "adbf54befa723c14ae13c3543cef5092f12ac56e28b4972de636627888cb5f1b"
+    },
+    {
+      "file": "content/words/cet4-core05.json",
+      "sha256": "57fc95153ba302b16b1d892c60af30d618ff5fd3c110be73120eaf1358aeec4a"
+    },
+    {
+      "file": "content/words/cet4-core06.json",
+      "sha256": "a069bfc85ad053a05261347a2b85ecff027d33a5b325cb765fbfa1d0d4b0a889"
+    },
+    {
+      "file": "content/words/cet4-core07.json",
+      "sha256": "b64e763729f56723b052b41bb2acd2bc6567698d4b893d1aa0b0936c6013a29d"
+    },
+    {
+      "file": "content/words/cet4-core08.json",
+      "sha256": "6ada0f01f354e078a1e3354889a623a4fe52e5b04dc498b5d5c18d7966dcf8b2"
+    },
+    {
+      "file": "content/words/cet4-core09.json",
+      "sha256": "c1a5a4825b5f1ccbc1881cc2d6eb9046af6aee26a8bb41d435b1652de7a99f5a"
+    },
+    {
+      "file": "content/words/cet4-core10.json",
+      "sha256": "2a663ac72ab502066528508458d935bedcce7a7b4cd707e0aca9d4f91ef0d8d7"
+    },
+    {
+      "file": "content/words/cet4-core11.json",
+      "sha256": "7d78ff1587e0306d3898eaa98384f4ac025f9bfd3381252a5794635776db4bd3"
+    },
+    {
+      "file": "content/words/cet4-core12.json",
+      "sha256": "d28509faafc1380b20175b9a698a371dadcfb9a9d365e90d3eb68aba7ce62a58"
+    },
+    {
+      "file": "content/words/cet4-core13.json",
+      "sha256": "32b26ced780f9ca0f6208ea74e72b66e8962152a20bd2ade42af86b6cb0c68dd"
+    },
+    {
+      "file": "content/words/cet4-core14.json",
+      "sha256": "710d478f27d6f2098d7683257a8e08df16cf651f47b95e65fc4bec2efe0547de"
+    },
+    {
+      "file": "content/words/cet4-core15.json",
+      "sha256": "0a39ba6090cfb187491499e046d4b5070dfddd11a88979b9b62a06c476b0dedd"
+    },
+    {
+      "file": "content/words/cet4-core16.json",
+      "sha256": "15309e90680dc86278d6842ba177f758e5b74e007ed180b6795ae7e4e7419ad6"
+    },
+    {
+      "file": "content/words/cet4-core17.json",
+      "sha256": "902554f696bfe77d5107007498a3f680ee44c4689f39c2b328080f186f0e8d73"
+    },
+    {
+      "file": "content/words/cet4-core18.json",
+      "sha256": "c7f70b10c323764c52680f951ca2aa7300d264799c860c494fac5b3afb2e7e69"
+    },
+    {
+      "file": "content/words/cet4-core19.json",
+      "sha256": "2e44e2d53b89ec64588f2cdc08d6699469c23699bbf854b44d55edceb148cb93"
+    },
+    {
+      "file": "content/words/cet4-core20.json",
+      "sha256": "e3d22db0324f0f2201ac9380fa99020737c31cb5ef25a83d43eb084f537f494c"
+    },
+    {
+      "file": "content/words/cet4-core21.json",
+      "sha256": "8f93dd85f97a1029ebfc1d92ce25fb0489247f8740bbe6c379b59fbb92c4d427"
+    },
+    {
+      "file": "content/words/cet4-core22.json",
+      "sha256": "43875082ca5d185d733036e055a4cf67375df1bdd160cd82162dad8b47b7721b"
+    },
+    {
+      "file": "content/words/cet4-core23.json",
+      "sha256": "7741f596776368df229044443c76f590369854c6ce73e0ecac56bc0c933ca9b5"
+    },
+    {
+      "file": "content/words/cet4-core24.json",
+      "sha256": "34e0646e94dcca2aae8879ee190194441090ffacb8ff41f1785fdc6bf78d3a49"
+    },
+    {
+      "file": "content/words/cet4-core25.json",
+      "sha256": "8ec42a2174eb4339cf3459a9dc650c4692f6da3b88617004fdf5f813bf4532fc"
+    },
+    {
+      "file": "content/words/cet4-society.json",
+      "sha256": "c111bed874cb93f21988e244f195c8b0791d0462277bd757207a069a7a644703"
+    },
+    {
+      "file": "content/words/cet6-research.json",
+      "sha256": "50d663b01feb562027709a2e54b7b4bd9862a094e7968ef1f759473f3589fea7"
+    },
+    {
+      "file": "content/words/cet6-world.json",
+      "sha256": "55af0bd4812758104a4cf86dabf95bcf3d51180ace9b5d0f3edbce0acf2f1891"
+    },
+    {
+      "file": "content/words/reviewed-c672e54f9683db546c42.json",
+      "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1"
+    },
+    {
+      "file": "content/words/reviewed-c9f16d4f46e5e1c23833.json",
+      "sha256": "e5230e21484994e8117e076e41714dca01de68087a9ed399f3448943f6b81ab0"
+    },
+    {
+      "file": "content/proposals/homograph-targets-part0-20261203.json",
+      "sha256": "352a618d630ff2b9bc7d2648f14d336a50b0c651b9924e392b1d7b52ecfc5870"
+    },
+    {
+      "file": "content/proposals/homograph-targets-part1-20261203.json",
+      "sha256": "324a853c08540be236ebe4b25ced9051ffb75a403b558d9f7fe39b26b3234ad1"
+    },
+    {
+      "file": "content/proposals/homograph-targets-part2-20261203.json",
+      "sha256": "a91fe2c44b19a75eb907095676ae6a45ff495dbdfebe038d3121baf4e2f17dfa"
+    },
+    {
+      "file": "content/review-evidence/curriculum-published-baseline-20261203.json",
+      "sha256": "2427435973958bef03e003338e2fbfd6b7ca88639f4e7aa8d435b6239767a218"
+    }
+  ],
+  "checks": {
+    "publishedTargets": [
+      {
+        "entryId": "appropriate_sense_misappropriate",
+        "contentHash": "8d8f95b546813f81400d181d6370111565208db35402c8ce7f40cd844a1b7d0b",
+        "word": "appropriate",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "bank_sense_riverbank",
+        "contentHash": "8edd6897d7a662a2a8b24b1cd058393ab344a6a034dcedb80cd0608b05b78122",
+        "word": "bank",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "bore_sense_drill",
+        "contentHash": "b64c37748d8162d6db9e2f130d7c15935a3ad4a98280de9dafb41f8215909299",
+        "word": "bore",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "bound_sense_certain",
+        "contentHash": "ca364544e3d395875807f05d34cfc8903e58e4531e0d338a0bbdfc69c5f8932a",
+        "word": "bound",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "bound_sense_heading_for",
+        "contentHash": "d4686ee3577f59232c37af52c5acf246898a21e7b2e1876ef94b24066ac9c48f",
+        "word": "bound",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "bow_sense_bend",
+        "contentHash": "6d74d75ca05bc1bffef9d57cfdacadb53aa42a2ce1754a22a0192eef4e0d8392",
+        "word": "bow",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "box_sense_fight",
+        "contentHash": "99a333b829259d112ecdd4974e0abe345818ee0e1cad724b14452ccca869576e",
+        "word": "box",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "can_sense_container",
+        "contentHash": "a748b049b97510ca31043e840ebe331fd065500f231cfc73bea0391a2b74758a",
+        "word": "can",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "compound_sense_aggravate",
+        "contentHash": "a866c5356cff74f064f3817d6a4bbd1a94331209783d87d74611cce87bde07eb",
+        "word": "compound",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "content_sense_satisfied",
+        "contentHash": "a89143d3b82bcbcd2fac5fbb75f8a4ccac900f723b6863a17063342b95c1d41e",
+        "word": "content",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "contract_sense_shrink",
+        "contentHash": "67fd812915897816e719141248fd8195177bcdefb65b7a04bc50eab7309e4543",
+        "word": "contract",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "converse_sense_talk",
+        "contentHash": "c4b9f46a7f2be052a9b64639b7b4517fe6393c128d91e3545a6a29f201b6ced7",
+        "word": "converse",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "court_sense_sports",
+        "contentHash": "0a5234b61ccc4ba764c939ac1ef827765cb22e2eefb485cdaae400fc7a05b546",
+        "word": "court",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "date_sense_fruit",
+        "contentHash": "8ff077e6ebaa49f9c56f019fdecc637640ef0abdc8e9b034d4e0157fedb76e85",
+        "word": "date",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "deal_sense_handle",
+        "contentHash": "5c92f902ae53fce81bd370191900ed75ce20fbc1afd1b00005190597a9a8395e",
+        "word": "deal",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "defect_sense_leave_side",
+        "contentHash": "770dada5709560bbb166415462b3a5b5ed2cbc28e901dc439ed13238f2dfd808",
+        "word": "defect",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "desert_sense_abandon",
+        "contentHash": "26718bc3d91d23e1d1b77dbd15527890de226b48024e72836db3f61a2df976bc",
+        "word": "desert",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "fair_sense_just",
+        "contentHash": "ca89dba13c201be18a18d6c5cae8769f3e3c87d73d584700153e4160a3f0f0ea",
+        "word": "fair",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "fall_sense_autumn",
+        "contentHash": "cb08288965d34d6ee56b92747ac2b2b42bfc62d28e5e24e22e0786a66e2f00c8",
+        "word": "fall",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "fine_sense_excellent",
+        "contentHash": "b102f731a5248322b9a990c60903908eb508185a52830605a9cbff66f8e2bafc",
+        "word": "fine",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "firm_sense_solid",
+        "contentHash": "94dd7451fa41d82bb66ef53e3f115aa7c0451b9a54461b70a45f95057da603d1",
+        "word": "firm",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "flat_sense_apartment",
+        "contentHash": "5bb4862f6be9b22f8dba1cc355d9a748580e64ccd74eaed9b04a5b871b9f48e0",
+        "word": "flat",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "fly_sense_air",
+        "contentHash": "9934fcb02d02ed71102a00eacf1792f8febdd7ceaefbb76a4eb9bf398618f2d4",
+        "word": "fly",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "hack_sense_computer",
+        "contentHash": "b930f11d63fe5b4ed822ef57038abdd421c85dbc178421237d939b434d339208",
+        "word": "hack",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "hail_sense_taxi",
+        "contentHash": "432af3dc8a18554683f90b3fbf345cdcff6b36730eb6cbc6d78656794132046f",
+        "word": "hail",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "host_sense_multitude",
+        "contentHash": "82541d0f278693086f9c1037a4aea995ac8fffa4433840b118ea07fae71ad0bf",
+        "word": "host",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "implement_sense_tool",
+        "contentHash": "9955b04ddd3b6f73736e1a812a73beaeb7c20577f329f5d6157593ca03cac8cc",
+        "word": "implement",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "invalid_sense_not_valid",
+        "contentHash": "9e2c24ec5df5070cc305146549db45ec18c39037107f918aeda06927d498f9ce",
+        "word": "invalid",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "jam_sense_traffic",
+        "contentHash": "b593319aae9e15c19dcf848623cf4ab449a4c2e94507ff3b4c1ec9f52ae3c466",
+        "word": "jam",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "jar_sense_jolt",
+        "contentHash": "e016fe20a492e84b58d1659de89b4a7cfd24a74e1aa3b6558bdcdb211cfc2132",
+        "word": "jar",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "just_sense_recently",
+        "contentHash": "57d1b284fceec53254e984f26e55242cd9a3064efe5d2a103acc9cbdbfb92df2",
+        "word": "just",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "lead_sense_guide",
+        "contentHash": "a708a498964790b7d40f3a7029f47c69281f9dd80130aa414262bb48a3f9bdf6",
+        "word": "lead",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "lie_sense_recline",
+        "contentHash": "25d5a0ee4e1a542c73949209dccb9b10fbb961e1feb2516abfee1809608cc06e",
+        "word": "lie",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "light_sense_not_heavy",
+        "contentHash": "2df54de15c2b68bdaf1fc40554f8ba77f630ab1ed436e1921ef137ee91007c60",
+        "word": "light",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "like_sense_enjoy",
+        "contentHash": "c1d7eeecaabfd6add94c2090c8cc43c2f4c937655ee815d7b16725bd16191346",
+        "word": "like",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "live_sense_reside",
+        "contentHash": "968b57466b5b60db25da2bf3f9b917b11023bdb0974bd25ff662d1ff26cce4cd",
+        "word": "live",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "long_sense_yearn",
+        "contentHash": "be34dbaefdaf019ad186504a7f0dcd78c11437a9330a5bcc1565570c9fb450ab",
+        "word": "long",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "mean_sense_signify",
+        "contentHash": "ac8ec7c44a96ee13d584beb42c02587b045b8bbe12846e369aa6498b497cd5d3",
+        "word": "mean",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "mean_sense_average",
+        "contentHash": "94d496d4031020e77897f55ada532077c61f2e01b801d1b526e24f2bf9fae6d2",
+        "word": "mean",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "mine_sense_possessive",
+        "contentHash": "95be38fdd9e9384ac515328547650c74694a46f587cb36de68c00fa26f42dd7a",
+        "word": "mine",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "mine_sense_explosive",
+        "contentHash": "7b7c4f7bb344c660243d9388ff211e216ea10d8c9e9562c64a72009ef67674d6",
+        "word": "mine",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "minute_sense_tiny",
+        "contentHash": "4ad30b9fe50cf9778e07596719946a8fd36cbf581fd306dfc529405bc85482b6",
+        "word": "minute",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "miss_sense_title",
+        "contentHash": "a84f8717434213bfd1b725972641c68cb955bc3db87a041b5b625d3d5b525431",
+        "word": "Miss",
+        "caseSensitive": true,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "miss_sense_fail_to_catch",
+        "contentHash": "a1317fe4745b1f45124e51e15e235883339741344fbf917d18e4ebb8a087cf51",
+        "word": "miss",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "mount_sense_mountain_title",
+        "contentHash": "ead19665d063734d54b2d4151b05c1a8fd86e6f53680c104c9f393844747974b",
+        "word": "Mount",
+        "caseSensitive": true,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "novel_sense_new",
+        "contentHash": "72e198f21dbdb2e0fe2a7e14de18bfc1c44a3bcd34e6652b2f0ccee114142a81",
+        "word": "novel",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "object_sense_oppose",
+        "contentHash": "8038b5afc3ed2c074e901211cab821e8431de93aa77a69ea090a1ec2e638fbf4",
+        "word": "object",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "orient_sense_find_direction",
+        "contentHash": "f3c34276c8c843ec920b44e67e505751a73271317c47a7e3c49344f43358843f",
+        "word": "orient",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "park_sense_vehicle",
+        "contentHash": "e4af9acf048124d419a74044f08338542de03507ba7d83ab7906345d32116fef",
+        "word": "park",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "patient_sense_tolerant",
+        "contentHash": "3def85a263587e43e0afd5deff407029531e00c7d2af868cc7e777210bb26762",
+        "word": "patient",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "post_sense_mail",
+        "contentHash": "2977caeff42c7b3171c6b0c7c7ba99f1b91560c364680eef1cecc117ab177b60",
+        "word": "post",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "pound_sense_hit",
+        "contentHash": "5916739781f0fff9ef62c4a431b12ddec6373719447a656eca39f14917dda3c8",
+        "word": "pound",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "present_sense_attending",
+        "contentHash": "038e3a6ec910a5b3949ba98ac9d6d06072f1c638c51422b8198c92bfdc7ccfcf",
+        "word": "present",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "present_sense_gift",
+        "contentHash": "c39b739bccea8d98226ad577f7de67a14462dadbe4d2f1b2cc117d2958d97031",
+        "word": "present",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "present_sense_give",
+        "contentHash": "d595ba100a2b95a268b3664555d00404c1cd671690ec221568aade42854aac5b",
+        "word": "present",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "press_sense_media",
+        "contentHash": "527fd0a50dd9d8413517218fcc085fa6aa89c66d76f4fdddf00e2d210bdd745c",
+        "word": "press",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "project_sense_image",
+        "contentHash": "a8e1b72a7eb4984e850db569d4c504c30c08ee6f07e778b8069ae124125ae539",
+        "word": "project",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "race_sense_competition",
+        "contentHash": "e5d6b8cabcd9869670ddcea8fd4482f04447bff0c40293b68ecf62ab3b1b4de9",
+        "word": "race",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "resort_sense_recourse",
+        "contentHash": "cfcd449072379f17205c4da82b93b90d1cc03e55a98bc89814133afabf76abb2",
+        "word": "resort",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "rest_sense_remainder",
+        "contentHash": "eef1f084220795e0879d56bf0878456ddf3cc75887cd30052126964f3354a779",
+        "word": "rest",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "row_sense_argument",
+        "contentHash": "4a0f67931c124c66ab9ac441f66fa644cd880f42d45bc8ef0e476ddc8a60cede",
+        "word": "row",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "second_sense_ordinal",
+        "contentHash": "ef87f350938c59440ee49bb0e3191c5e0bc7f288b494e4fb061406511910a833",
+        "word": "second",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "sound_sense_reliable",
+        "contentHash": "f8ed944d468c410eff539aad152c735af025458d5e82492bac2c0b7fe989333a",
+        "word": "sound",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "stamp_sense_postage",
+        "contentHash": "96601e181462fd738157030b411db1723fe61b264d8ddb9e26f4215fc03f9d29",
+        "word": "stamp",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "staple_sense_fastener",
+        "contentHash": "ce21430677071611c26f631f4b959811aad5681e62289e9e250c2cb9fdbb5d5f",
+        "word": "staple",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "stem_sense_stop",
+        "contentHash": "76c3d8db587254406ce7acc26b4e3f983334e52b230e1e6d3f05b6035cef6547",
+        "word": "stem",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "stick_sense_adhere",
+        "contentHash": "29ba492f3fbabf540a13b6585f270bc027e6261c182043ac657690d7086a8ff6",
+        "word": "stick",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "still_sense_continuing",
+        "contentHash": "2139ae372a2ac915a4bfb35c07dc0c77a4f84d9f6e27c294fca26c4d6a99e79a",
+        "word": "still",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "store_sense_keep",
+        "contentHash": "7c1259b5b5f5b0ebfcd1b1dc64c72da58ac99b973866c0d502a2f7455c5297e2",
+        "word": "store",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "strain_sense_variety",
+        "contentHash": "94bbf275e43b8e840b91f95d3d6d2c2578fe357a34cf505af6f1aca7840bc704",
+        "word": "strain",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "stroke_sense_caress",
+        "contentHash": "87de8067db7a25f1f23e27b7d9dfac8ab674a2e6d9713f66e9997b0426da6fc9",
+        "word": "stroke",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "subject_sense_expose",
+        "contentHash": "2f924a61013f58fa9949902e8acd5cd023f84ceecb6cb2a0146e713740a16a5a",
+        "word": "subject",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "suit_sense_fit",
+        "contentHash": "08e60062c54ed3a144b40350ed28c481cf9fa5a325e3f04a333ec462ee096880",
+        "word": "suit",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "swallow_sense_ingest",
+        "contentHash": "c3b5dde474b17e6a26b690f1fec255c5d8f966318a7557e5cf41d56a5d8b42e3",
+        "word": "swallow",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "tear_sense_rip",
+        "contentHash": "ff159ba9cb6cd8e2149c4433c635fb8408e1aecb8794a1f0a5db70ffac2e4cbf",
+        "word": "tear",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "tense_sense_grammar",
+        "contentHash": "9b3542ff10946a063a3b82ef7638c931f2af5b5c8cefff3ed72eaa728473ca42",
+        "word": "tense",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "utter_sense_say",
+        "contentHash": "2be219fcf51b9d2b5e1a359b17a4d288a5bfb342053022e1d879fba29d4cfde5",
+        "word": "utter",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "well_sense_satisfactorily",
+        "contentHash": "6fb85d290fdf50897127a8af8f2b77dd57df058defed0022db59f23de2f27c2b",
+        "word": "well",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "wind_sense_clock",
+        "contentHash": "3a530a736c8dfd6706b4e5fec8714928eff27d09b110ad6102e7e46834f6699d",
+        "word": "wind",
+        "caseSensitive": false,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      }
+    ],
+    "titleCapitalization": [
+      {
+        "entryId": "miss_sense_title",
+        "contentHash": "a84f8717434213bfd1b725972641c68cb955bc3db87a041b5b625d3d5b525431",
+        "word": "Miss",
+        "caseSensitive": true,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      },
+      {
+        "entryId": "mount_sense_mountain_title",
+        "contentHash": "ead19665d063734d54b2d4151b05c1a8fd86e6f53680c104c9f393844747974b",
+        "word": "Mount",
+        "caseSensitive": true,
+        "bookIds": [
+          "cet4",
+          "cet6",
+          "gd-upgrade"
+        ],
+        "status": "published"
+      }
+    ],
+    "notice": "",
+    "gdBook": {
+      "name": "广东专升本英语",
+      "code": "广东专升本",
+      "description": "高职英语2021课标词汇"
+    },
+    "preservedExistingLessons": 5073,
+    "existingLessonHash": "9091da110afa45e4e2e38f999e9efed9c184e34e32cc0728bd4d6844cf184982",
+    "newBookSenses": 224,
+    "boot": [
+      {
+        "basePath": "/",
+        "bookId": "cet4",
+        "requestedShards": 2,
+        "fullBookShards": 62,
+        "loadedSenses": 188,
+        "bytes": 98167,
+        "fetchesWholeBook": false
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet6",
+        "requestedShards": 14,
+        "fullBookShards": 77,
+        "loadedSenses": 1290,
+        "bytes": 1137559,
+        "fetchesWholeBook": false
+      },
+      {
+        "basePath": "/",
+        "bookId": "gd-upgrade",
+        "requestedShards": 2,
+        "fullBookShards": 39,
+        "loadedSenses": 284,
+        "bytes": 162878,
+        "fetchesWholeBook": false
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet4",
+        "requestedShards": 2,
+        "fullBookShards": 62,
+        "loadedSenses": 188,
+        "bytes": 98167,
+        "fetchesWholeBook": false
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet6",
+        "requestedShards": 14,
+        "fullBookShards": 77,
+        "loadedSenses": 1290,
+        "bytes": 1137559,
+        "fetchesWholeBook": false
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "gd-upgrade",
+        "requestedShards": 2,
+        "fullBookShards": 39,
+        "loadedSenses": 284,
+        "bytes": 162878,
+        "fetchesWholeBook": false
+      }
+    ],
+    "appendedLessons": [
+      {
+        "basePath": "/",
+        "bookId": "cet4",
+        "unitId": "source-0281",
+        "unitIndex": 307,
+        "lessonId": "cet4.source-0281.0",
+        "targetIds": [
+          "appropriate_sense_misappropriate",
+          "bank_sense_riverbank",
+          "bore_sense_drill",
+          "bound_sense_certain",
+          "bound_sense_heading_for"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet4",
+        "unitId": "source-0284",
+        "unitIndex": 310,
+        "lessonId": "cet4.source-0284.0",
+        "targetIds": [
+          "row_sense_argument",
+          "second_sense_ordinal",
+          "sound_sense_reliable",
+          "stamp_sense_postage",
+          "staple_sense_fastener"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet4",
+        "unitId": "source-0283",
+        "unitIndex": 309,
+        "lessonId": "cet4.source-0283.0",
+        "targetIds": [
+          "mine_sense_explosive",
+          "minute_sense_tiny",
+          "miss_sense_title",
+          "miss_sense_fail_to_catch",
+          "mount_sense_mountain_title"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet6",
+        "unitId": "source-0385",
+        "unitIndex": 386,
+        "lessonId": "cet6.source-0385.0",
+        "targetIds": [
+          "appropriate_sense_misappropriate",
+          "bank_sense_riverbank",
+          "bore_sense_drill",
+          "bound_sense_certain",
+          "bound_sense_heading_for"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet6",
+        "unitId": "source-0388",
+        "unitIndex": 389,
+        "lessonId": "cet6.source-0388.0",
+        "targetIds": [
+          "row_sense_argument",
+          "second_sense_ordinal",
+          "sound_sense_reliable",
+          "stamp_sense_postage",
+          "staple_sense_fastener"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet6",
+        "unitId": "source-0387",
+        "unitIndex": 388,
+        "lessonId": "cet6.source-0387.0",
+        "targetIds": [
+          "mine_sense_explosive",
+          "minute_sense_tiny",
+          "miss_sense_title",
+          "miss_sense_fail_to_catch",
+          "mount_sense_mountain_title"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/",
+        "bookId": "gd-upgrade",
+        "unitId": "source-0155",
+        "unitIndex": 154,
+        "lessonId": "gd-upgrade.source-0155.0",
+        "targetIds": [
+          "appropriate_sense_misappropriate",
+          "bank_sense_riverbank",
+          "bore_sense_drill",
+          "bound_sense_certain",
+          "bound_sense_heading_for"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/",
+        "bookId": "gd-upgrade",
+        "unitId": "source-0158",
+        "unitIndex": 157,
+        "lessonId": "gd-upgrade.source-0158.0",
+        "targetIds": [
+          "suit_sense_fit",
+          "swallow_sense_ingest",
+          "tear_sense_rip",
+          "tense_sense_grammar",
+          "well_sense_satisfactorily"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/",
+        "bookId": "gd-upgrade",
+        "unitId": "source-0156",
+        "unitIndex": 155,
+        "lessonId": "gd-upgrade.source-0156.0",
+        "targetIds": [
+          "host_sense_multitude",
+          "implement_sense_tool",
+          "jam_sense_traffic",
+          "just_sense_recently",
+          "lead_sense_guide"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet4",
+        "unitId": "source-0281",
+        "unitIndex": 307,
+        "lessonId": "cet4.source-0281.0",
+        "targetIds": [
+          "appropriate_sense_misappropriate",
+          "bank_sense_riverbank",
+          "bore_sense_drill",
+          "bound_sense_certain",
+          "bound_sense_heading_for"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet4",
+        "unitId": "source-0284",
+        "unitIndex": 310,
+        "lessonId": "cet4.source-0284.0",
+        "targetIds": [
+          "row_sense_argument",
+          "second_sense_ordinal",
+          "sound_sense_reliable",
+          "stamp_sense_postage",
+          "staple_sense_fastener"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet4",
+        "unitId": "source-0283",
+        "unitIndex": 309,
+        "lessonId": "cet4.source-0283.0",
+        "targetIds": [
+          "mine_sense_explosive",
+          "minute_sense_tiny",
+          "miss_sense_title",
+          "miss_sense_fail_to_catch",
+          "mount_sense_mountain_title"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet6",
+        "unitId": "source-0385",
+        "unitIndex": 386,
+        "lessonId": "cet6.source-0385.0",
+        "targetIds": [
+          "appropriate_sense_misappropriate",
+          "bank_sense_riverbank",
+          "bore_sense_drill",
+          "bound_sense_certain",
+          "bound_sense_heading_for"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet6",
+        "unitId": "source-0388",
+        "unitIndex": 389,
+        "lessonId": "cet6.source-0388.0",
+        "targetIds": [
+          "row_sense_argument",
+          "second_sense_ordinal",
+          "sound_sense_reliable",
+          "stamp_sense_postage",
+          "staple_sense_fastener"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet6",
+        "unitId": "source-0387",
+        "unitIndex": 388,
+        "lessonId": "cet6.source-0387.0",
+        "targetIds": [
+          "mine_sense_explosive",
+          "minute_sense_tiny",
+          "miss_sense_title",
+          "miss_sense_fail_to_catch",
+          "mount_sense_mountain_title"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "gd-upgrade",
+        "unitId": "source-0155",
+        "unitIndex": 154,
+        "lessonId": "gd-upgrade.source-0155.0",
+        "targetIds": [
+          "appropriate_sense_misappropriate",
+          "bank_sense_riverbank",
+          "bore_sense_drill",
+          "bound_sense_certain",
+          "bound_sense_heading_for"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "gd-upgrade",
+        "unitId": "source-0158",
+        "unitIndex": 157,
+        "lessonId": "gd-upgrade.source-0158.0",
+        "targetIds": [
+          "suit_sense_fit",
+          "swallow_sense_ingest",
+          "tear_sense_rip",
+          "tense_sense_grammar",
+          "well_sense_satisfactorily"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "gd-upgrade",
+        "unitId": "source-0156",
+        "unitIndex": 155,
+        "lessonId": "gd-upgrade.source-0156.0",
+        "targetIds": [
+          "host_sense_multitude",
+          "implement_sense_tool",
+          "jam_sense_traffic",
+          "just_sense_recently",
+          "lead_sense_guide"
+        ],
+        "questions": 10,
+        "choicesResolvedAndDistinct": true
+      }
+    ],
+    "offlineDraftRestore": [
+      {
+        "basePath": "/",
+        "bookId": "cet4",
+        "queuedId": "wind_sense_clock",
+        "cachedOfflineReads": 3,
+        "missingShards": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "cet6",
+        "queuedId": "wind_sense_clock",
+        "cachedOfflineReads": 15,
+        "missingShards": 0
+      },
+      {
+        "basePath": "/",
+        "bookId": "gd-upgrade",
+        "queuedId": "wind_sense_clock",
+        "cachedOfflineReads": 3,
+        "missingShards": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet4",
+        "queuedId": "wind_sense_clock",
+        "cachedOfflineReads": 3,
+        "missingShards": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "cet6",
+        "queuedId": "wind_sense_clock",
+        "cachedOfflineReads": 15,
+        "missingShards": 0
+      },
+      {
+        "basePath": "/wordtrail",
+        "bookId": "gd-upgrade",
+        "queuedId": "wind_sense_clock",
+        "cachedOfflineReads": 3,
+        "missingShards": 0
+      }
+    ],
+    "heteronymButtons": [
+      {
+        "senseId": "abuse",
+        "word": "abuse",
+        "meaning": "滥用；虐待",
+        "currentSentence": "Using public money for private shopping is an abuse of power.",
+        "listeningText": "Using public money for private shopping is an abuse of power.",
+        "questionAudio": true,
+        "wordSheetText": "Using public money for private shopping is an abuse of power.",
+        "newSense": false
+      },
+      {
+        "senseId": "abuse~2",
+        "word": "abuse",
+        "meaning": "滥用；虐待",
+        "currentSentence": "Taking public money for private shopping means officials abuse their power.",
+        "listeningText": "Taking public money for private shopping means officials abuse their power.",
+        "questionAudio": true,
+        "wordSheetText": "Taking public money for private shopping means officials abuse their power.",
+        "newSense": false
+      },
+      {
+        "senseId": "lead",
+        "word": "lead",
+        "meaning": "铅",
+        "currentSentence": "lead is a soft, heavy metal with atomic number eighty-two.",
+        "listeningText": "lead is a soft, heavy metal with atomic number eighty-two.",
+        "questionAudio": true,
+        "wordSheetText": "lead is a soft, heavy metal with atomic number eighty-two.",
+        "newSense": false
+      },
+      {
+        "senseId": "minute",
+        "word": "minute",
+        "meaning": "分",
+        "currentSentence": "Each minute contains sixty seconds, and an hour contains sixty of these units.",
+        "listeningText": "Each minute contains sixty seconds, and an hour contains sixty of these units.",
+        "questionAudio": true,
+        "wordSheetText": "Each minute contains sixty seconds, and an hour contains sixty of these units.",
+        "newSense": false
+      },
+      {
+        "senseId": "project",
+        "word": "project",
+        "meaning": "计划",
+        "currentSentence": "Our school project consists of researching local wildlife and writing a report by Friday.",
+        "listeningText": "Our school project consists of researching local wildlife and writing a report by Friday.",
+        "questionAudio": true,
+        "wordSheetText": "Our school project consists of researching local wildlife and writing a report by Friday.",
+        "newSense": false
+      },
+      {
+        "senseId": "row",
+        "word": "row",
+        "meaning": "排",
+        "currentSentence": "We sat in the front row, with ten seats arranged side by side.",
+        "listeningText": "We sat in the front row, with ten seats arranged side by side.",
+        "questionAudio": true,
+        "wordSheetText": "We sat in the front row, with ten seats arranged side by side.",
+        "newSense": false
+      },
+      {
+        "senseId": "subject",
+        "word": "subject",
+        "meaning": "科目",
+        "currentSentence": "Physics is a school subject, taught as a full course rather than a chapter within biology.",
+        "listeningText": "Physics is a school subject, taught as a full course rather than a chapter within biology.",
+        "questionAudio": true,
+        "wordSheetText": "Physics is a school subject, taught as a full course rather than a chapter within biology.",
+        "newSense": false
+      },
+      {
+        "senseId": "tear",
+        "word": "tear",
+        "meaning": "泪滴",
+        "currentSentence": "A salty tear formed in her eye and rolled down her cheek.",
+        "listeningText": "A salty tear formed in her eye and rolled down her cheek.",
+        "questionAudio": true,
+        "wordSheetText": "A salty tear formed in her eye and rolled down her cheek.",
+        "newSense": false
+      },
+      {
+        "senseId": "wind",
+        "word": "wind",
+        "meaning": "风",
+        "currentSentence": "The wind blew from the north, bending every tree southward.",
+        "listeningText": "The wind blew from the north, bending every tree southward.",
+        "questionAudio": true,
+        "wordSheetText": "The wind blew from the north, bending every tree southward.",
+        "newSense": false
+      },
+      {
+        "senseId": "lead_sense_guide",
+        "word": "lead",
+        "meaning": "引导",
+        "currentSentence": "Please lead me to the exit; I cannot find the way, so walk ahead.",
+        "listeningText": "Please lead me to the exit; I cannot find the way, so walk ahead.",
+        "questionAudio": true,
+        "wordSheetText": "Please lead me to the exit; I cannot find the way, so walk ahead.",
+        "newSense": true
+      },
+      {
+        "senseId": "minute_sense_tiny",
+        "word": "minute",
+        "meaning": "微小的",
+        "currentSentence": "The particle is minute in size, measuring less than a micrometre across.",
+        "listeningText": "The particle is minute in size, measuring less than a micrometre across.",
+        "questionAudio": true,
+        "wordSheetText": "The particle is minute in size, measuring less than a micrometre across.",
+        "newSense": true
+      },
+      {
+        "senseId": "project_sense_image",
+        "word": "project",
+        "meaning": "投射（影像）",
+        "currentSentence": "This projector can project a sharply focused image onto the wall through its glass lens.",
+        "listeningText": "This projector can project a sharply focused image onto the wall through its glass lens.",
+        "questionAudio": true,
+        "wordSheetText": "This projector can project a sharply focused image onto the wall through its glass lens.",
+        "newSense": true
+      },
+      {
+        "senseId": "row_sense_argument",
+        "word": "row",
+        "meaning": "争吵",
+        "currentSentence": "Their row was a noisy argument, with both neighbours shouting insults about the fence.",
+        "listeningText": "Their row was a noisy argument, with both neighbours shouting insults about the fence.",
+        "questionAudio": true,
+        "wordSheetText": "Their row was a noisy argument, with both neighbours shouting insults about the fence.",
+        "newSense": true
+      },
+      {
+        "senseId": "wind_sense_clock",
+        "word": "wind",
+        "meaning": "给钟表等上发条",
+        "currentSentence": "Turn the key to wind the clock, tightening its spring so it can run.",
+        "listeningText": "Turn the key to wind the clock, tightening its spring so it can run.",
+        "questionAudio": true,
+        "wordSheetText": "Turn the key to wind the clock, tightening its spring so it can run.",
+        "newSense": true
+      },
+      {
+        "senseId": "subject_sense_expose",
+        "word": "subject",
+        "meaning": "使经受；使遭受",
+        "currentSentence": "Do not subject the prisoners to further humiliation by forcing them to kneel again.",
+        "listeningText": "Do not subject the prisoners to further humiliation by forcing them to kneel again.",
+        "questionAudio": true,
+        "wordSheetText": "Do not subject the prisoners to further humiliation by forcing them to kneel again.",
+        "newSense": true
+      },
+      {
+        "senseId": "tear_sense_rip",
+        "word": "tear",
+        "meaning": "撕破；撕裂",
+        "currentSentence": "Pull the paper in opposite directions to tear it into two separate pieces.",
+        "listeningText": "Pull the paper in opposite directions to tear it into two separate pieces.",
+        "questionAudio": true,
+        "wordSheetText": "Pull the paper in opposite directions to tear it into two separate pieces.",
+        "newSense": true
+      }
+    ],
+    "legacyPlacement": [
+      {
+        "bookId": "cet4",
+        "oldUnits": 307,
+        "newUnits": 311,
+        "unlockedBefore": 306,
+        "unlockedAfter": 306,
+        "progressUnchanged": true
+      },
+      {
+        "bookId": "cet6",
+        "oldUnits": 386,
+        "newUnits": 390,
+        "unlockedBefore": 385,
+        "unlockedAfter": 385,
+        "progressUnchanged": true
+      },
+      {
+        "bookId": "gd-upgrade",
+        "oldUnits": 154,
+        "newUnits": 158,
+        "unlockedBefore": 153,
+        "unlockedAfter": 153,
+        "progressUnchanged": true
+      }
+    ],
+    "issues": []
+  },
+  "scope": {
+    "guangdongBaseline": "高职英语2021课标词汇",
+    "guangdong2027OfficialScopeConfirmed": false,
+    "sourceOrdinalBindingStatus": "unassigned",
+    "sourceSenseCoverage": "not-certified"
+  },
+  "method": "Real published catalog, real client loader/pages and freshly generated hash-shard responses in memory; root and /wordtrail paths. Playback assertions inspect actual page callbacks, not device voice pronunciation. No browser/device/live network or new language-quality guarantee is claimed."
+}

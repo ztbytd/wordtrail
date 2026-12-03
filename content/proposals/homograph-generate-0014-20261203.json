@@ -1,0 +1,255 @@
+[
+  {
+    "id": "stem_sense_stop",
+    "word": "stem",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/stem/",
+      "us": "/stem/"
+    },
+    "forms": [
+      "stems",
+      "stemmed",
+      "stemming"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "stem_sense_stop",
+        "pos": "v.",
+        "meaning": "遏制；阻止",
+        "contexts": [
+          {
+            "cloze": "Press firmly on the wound to ____ the bleeding until blood stops escaping.",
+            "translation": "用力按住伤口以止血，直到血液不再流出。",
+            "level": 1
+          },
+          {
+            "cloze": "Engineers must ____ the flow through the breach before more water floods the village.",
+            "translation": "工程师必须在更多水淹进村庄之前阻止水流穿过缺口。",
+            "level": 2
+          },
+          {
+            "cloze": "Quarantine can ____ the spread of infection by preventing contact between infected and healthy animals.",
+            "translation": "隔离可以通过阻止染病动物与健康动物接触来遏制感染传播。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "restore",
+          "overlook",
+          "contradict"
+        ],
+        "collocations": [
+          "stem the flow",
+          "stem the spread",
+          "stem the bleeding"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stick_sense_adhere",
+    "word": "stick",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/stɪk/",
+      "us": "/stɪk/"
+    },
+    "forms": [
+      "sticks",
+      "stuck",
+      "sticking"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "stick_sense_adhere",
+        "pos": "v.",
+        "meaning": "粘贴；粘住",
+        "contexts": [
+          {
+            "cloze": "Use glue to ____ this new label onto the jar so it stays attached.",
+            "translation": "用胶水把这张新标签粘到罐子上，让它保持固定。",
+            "level": 1
+          },
+          {
+            "cloze": "Please ____ the torn paper edges together with tape, leaving no gap between them.",
+            "translation": "请用胶带把撕开的纸张边缘粘在一起，中间不要留缝。",
+            "level": 2
+          },
+          {
+            "cloze": "These decorations will ____ to the window because their backs are coated with adhesive.",
+            "translation": "这些装饰物会粘在窗户上，因为它们的背面涂有黏合剂。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "restore",
+          "recite",
+          "overlook"
+        ],
+        "collocations": [
+          "stick a label on",
+          "stick with glue",
+          "stick to a surface"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "still_sense_continuing",
+    "word": "still",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/stɪl/",
+      "us": "/stɪl/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "still_sense_continuing",
+        "pos": "adv.",
+        "meaning": "仍然；还",
+        "contexts": [
+          {
+            "cloze": "You promised to leave by noon; why are you ____ here at three?",
+            "translation": "你答应中午之前离开，为什么三点了你还在这里？",
+            "level": 1
+          },
+          {
+            "cloze": "The rain began yesterday and is ____ falling today, despite forecasts of clear skies.",
+            "translation": "雨从昨天开始下，尽管天气预报说会放晴，今天仍然在下。",
+            "level": 2
+          },
+          {
+            "cloze": "I am ____ waiting for Monday's delivery on Friday, although next-day arrival was guaranteed.",
+            "translation": "周五了，我仍在等待周一的那批送货，尽管对方保证次日送达。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hitherto",
+          "whatsoever",
+          "somewhat"
+        ],
+        "collocations": [
+          "still waiting",
+          "still here",
+          "still raining"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "store_sense_keep",
+    "word": "store",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/stɔː(r)/",
+      "us": "/stɔːr/"
+    },
+    "forms": [
+      "stores",
+      "stored",
+      "storing"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "store_sense_keep",
+        "pos": "v.",
+        "meaning": "储存；存放",
+        "contexts": [
+          {
+            "cloze": "We ____ harvested apples in a cool cellar to keep them fresh for winter meals.",
+            "translation": "我们把收获的苹果存放在凉爽的地窖里，让它们保持新鲜，留到冬天食用。",
+            "level": 1
+          },
+          {
+            "cloze": "You can ____ these files on a memory card and retrieve them when needed.",
+            "translation": "你可以把这些文件存储在存储卡上，需要时再读取。",
+            "level": 2
+          },
+          {
+            "cloze": "____ spare blankets in sealed bags until guests need them, keeping moisture and dust out.",
+            "translation": "把备用毯子存放在密封袋里，直到客人需要时再取出，以防潮防尘。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "recite",
+          "commute",
+          "contradict"
+        ],
+        "collocations": [
+          "store food",
+          "store data",
+          "store for future use"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "strain_sense_variety",
+    "word": "strain",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/streɪn/",
+      "us": "/streɪn/"
+    },
+    "forms": [
+      "strains"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "strain_sense_variety",
+        "pos": "n.",
+        "meaning": "品系；菌株",
+        "contexts": [
+          {
+            "cloze": "This bacterial ____ differs genetically from others of the same species and resists penicillin.",
+            "translation": "这一细菌菌株在遗传上不同于同一物种的其他菌株，而且能抵抗青霉素。",
+            "level": 1
+          },
+          {
+            "cloze": "Farmers grow a drought-resistant ____ of wheat whose offspring inherit its ability to survive dry conditions.",
+            "translation": "农民种植一种抗旱小麦品系，其后代能遗传它在干旱条件下生存的能力。",
+            "level": 2
+          },
+          {
+            "cloze": "Researchers identified a new ____ of the virus by sequencing its distinctive inherited mutations.",
+            "translation": "研究人员通过测定其独特遗传突变的序列，鉴定出该病毒的一个新毒株。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "leaflet",
+          "female",
+          "photographer"
+        ],
+        "collocations": [
+          "bacterial strain",
+          "virus strain",
+          "disease-resistant strain"
+        ]
+      }
+    ]
+  }
+]

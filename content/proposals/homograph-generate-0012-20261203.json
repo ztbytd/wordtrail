@@ -1,0 +1,251 @@
+[
+  {
+    "id": "present_sense_gift",
+    "word": "present",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈprez.ənt/",
+      "us": "/ˈprez.ənt/"
+    },
+    "forms": [
+      "presents"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "present_sense_gift",
+        "pos": "n.",
+        "meaning": "礼物",
+        "contexts": [
+          {
+            "cloze": "She gave me a book as a birthday ____, with nothing expected in return.",
+            "translation": "她送给我一本书作为生日礼物，不求任何回报。",
+            "level": 1
+          },
+          {
+            "cloze": "We gave them chocolates as a wedding ____, not as payment for anything.",
+            "translation": "我们送给他们巧克力作为结婚礼物，而不是支付任何东西的费用。",
+            "level": 2
+          },
+          {
+            "cloze": "I unwrapped their graduation ____: a dictionary they had bought especially for me.",
+            "translation": "我拆开了他们送的毕业礼物：一本他们特意为我买的词典。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "offer",
+          "jacket",
+          "clock"
+        ],
+        "collocations": [
+          "a birthday present",
+          "a wedding present",
+          "give someone a present"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "race_sense_competition",
+    "word": "race",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/reɪs/",
+      "us": "/reɪs/"
+    },
+    "forms": [
+      "races"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "race_sense_competition",
+        "pos": "n.",
+        "meaning": "竞赛；赛跑",
+        "contexts": [
+          {
+            "cloze": "In this ____, all runners start together, and the first across the finish line wins.",
+            "translation": "在这场赛跑中，所有跑步者同时出发，最先冲过终点线的人获胜。",
+            "level": 1
+          },
+          {
+            "cloze": "The swimming ____ starts at the whistle; whoever reaches the far wall first wins.",
+            "translation": "这场游泳比赛鸣哨开始，谁先到达对面的池壁谁就获胜。",
+            "level": 2
+          },
+          {
+            "cloze": "Cyclists in the ____ share a starting line and compete to finish first.",
+            "translation": "参加这场比赛的自行车选手从同一起跑线出发，争夺第一个到达终点的位置。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "offer",
+          "eradication",
+          "trolley"
+        ],
+        "collocations": [
+          "win a race",
+          "a swimming race",
+          "the finish line of a race"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "resort_sense_recourse",
+    "word": "resort",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/rɪˈzɔːt/",
+      "us": "/rɪˈzɔːrt/"
+    },
+    "forms": [
+      "resorts",
+      "resorted",
+      "resorting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "resort_sense_recourse",
+        "pos": "v.",
+        "meaning": "诉诸；不得已采用",
+        "contexts": [
+          {
+            "cloze": "When every peaceful negotiation fails, we may have to ____ to force as a last measure.",
+            "translation": "当所有和平谈判都失败时，我们可能不得不将武力作为最后手段。",
+            "level": 1
+          },
+          {
+            "cloze": "If repeated repair attempts fail, we must ____ to replacing the entire machine.",
+            "translation": "如果多次维修尝试都失败，我们就必须不得已更换整台机器。",
+            "level": 2
+          },
+          {
+            "cloze": "Only after exhausting their savings did they ____ to borrowing money to buy food.",
+            "translation": "直到耗尽积蓄后，他们才不得已借钱买食物。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "compel",
+          "wield",
+          "compensate"
+        ],
+        "collocations": [
+          "resort to force",
+          "resort to legal action",
+          "resort to borrowing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rest_sense_remainder",
+    "word": "rest",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/rest/",
+      "us": "/rest/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "rest_sense_remainder",
+        "pos": "n.",
+        "meaning": "剩余部分",
+        "contexts": [
+          {
+            "cloze": "I ate two slices; the ____ of the six slices went into the fridge.",
+            "translation": "我吃了两片；六片中剩下的部分放进了冰箱。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ of my ten coins totaled seven after I spent three.",
+            "translation": "我的十枚硬币花掉三枚后，剩下的部分总共是七枚。",
+            "level": 2
+          },
+          {
+            "cloze": "We used four sheets; the ____ of the twelve sheets numbered eight.",
+            "translation": "我们用了四张纸；十二张纸中剩下的部分有八张。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "offer",
+          "eradication",
+          "safe"
+        ],
+        "collocations": [
+          "the rest of the money",
+          "keep the rest",
+          "leave the rest"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "row_sense_argument",
+    "word": "row",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/raʊ/",
+      "us": "/raʊ/"
+    },
+    "forms": [
+      "rows"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "row_sense_argument",
+        "pos": "n.",
+        "meaning": "争吵",
+        "contexts": [
+          {
+            "cloze": "Their ____ was a noisy argument, with both neighbours shouting insults about the fence.",
+            "translation": "他们的争吵十分吵闹，两位邻居都在为围栏的事高声辱骂对方。",
+            "level": 1
+          },
+          {
+            "cloze": "The couple had a ____, shouting angrily at each other over who should pay.",
+            "translation": "这对伴侣发生了争吵，为该由谁付钱而愤怒地相互叫喊。",
+            "level": 2
+          },
+          {
+            "cloze": "What began as a disagreement became a blazing ____, with both sides yelling accusations.",
+            "translation": "起初的意见分歧变成了激烈的争吵，双方都高声指责对方。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "offer",
+          "clock",
+          "steamer"
+        ],
+        "collocations": [
+          "have a row",
+          "a blazing row",
+          "a row over money"
+        ]
+      }
+    ]
+  }
+]

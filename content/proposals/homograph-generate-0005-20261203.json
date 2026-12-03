@@ -1,0 +1,260 @@
+[
+  {
+    "id": "firm_sense_solid",
+    "word": "firm",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/fɜːm/",
+      "us": "/fɝːm/"
+    },
+    "forms": [
+      "firmer",
+      "firmest"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "firm_sense_solid",
+        "pos": "adj.",
+        "meaning": "牢固的；坚实的",
+        "contexts": [
+          {
+            "cloze": "The shelf must remain ____ under heavy books, without wobbling or pulling away from the wall.",
+            "translation": "这个架子承放沉重的书籍时必须保持牢固，不能摇晃或脱离墙面。",
+            "level": 1
+          },
+          {
+            "cloze": "These posts are ____ enough to support the roof without shifting in their concrete bases.",
+            "translation": "这些柱子足够坚实，能支撑屋顶而不在混凝土基座中移位。",
+            "level": 2
+          },
+          {
+            "cloze": "Check that the ladder is ____ on its rubber feet before putting your weight on it.",
+            "translation": "把身体重量压上去之前，检查梯子是否靠橡胶脚垫稳稳立住。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "bold",
+          "dreamy",
+          "frantic"
+        ],
+        "collocations": [
+          "a firm foundation",
+          "a firm support",
+          "remain firm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flat_sense_apartment",
+    "word": "flat",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/flæt/",
+      "us": "/flæt/"
+    },
+    "forms": [
+      "flats"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "flat_sense_apartment",
+        "pos": "n.",
+        "meaning": "公寓（英式）",
+        "contexts": [
+          {
+            "cloze": "We rent a ____ on the third floor, with its own kitchen and bathroom.",
+            "translation": "我们租了一套三楼的公寓，有独立的厨房和浴室。",
+            "level": 1
+          },
+          {
+            "cloze": "Their ____ occupies one floor of a larger building and has a private entrance.",
+            "translation": "他们的公寓占据一栋较大建筑的一层，并有独立入口。",
+            "level": 2
+          },
+          {
+            "cloze": "This London ____ has two bedrooms, and the upstairs neighbours share our building's main entrance.",
+            "translation": "这套伦敦公寓有两间卧室，楼上的邻居和我们共用这栋楼的大门。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "stumble",
+          "takeoff",
+          "voyage"
+        ],
+        "collocations": [
+          "rent a flat",
+          "a furnished flat",
+          "a ground-floor flat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fly_sense_air",
+    "word": "fly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/flaɪ/",
+      "us": "/flaɪ/"
+    },
+    "forms": [
+      "flies",
+      "flew",
+      "flown",
+      "flying"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "fly_sense_air",
+        "pos": "v.",
+        "meaning": "飞；飞行",
+        "contexts": [
+          {
+            "cloze": "Swallows ____ from tree to tree on beating wings, never touching the ground.",
+            "translation": "燕子拍打着翅膀从一棵树飞到另一棵树，始终不落地。",
+            "level": 1
+          },
+          {
+            "cloze": "Planes must ____ forward through the air to generate lift, rather than hover in place.",
+            "translation": "飞机必须在空中向前飞行以产生升力，而不是悬停在原地。",
+            "level": 2
+          },
+          {
+            "cloze": "Bats can ____ through the air on leathery wings, unlike mice that run along the ground.",
+            "translation": "蝙蝠能靠皮质翅膀在空中飞行，不像老鼠那样沿着地面奔跑。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "linger",
+          "connect",
+          "merge"
+        ],
+        "collocations": [
+          "fly through the air",
+          "fly overhead",
+          "fly above the clouds"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hack_sense_computer",
+    "word": "hack",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/hæk/",
+      "us": "/hæk/"
+    },
+    "forms": [
+      "hacks",
+      "hacked",
+      "hacking"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "hack_sense_computer",
+        "pos": "v.",
+        "meaning": "非法侵入（计算机系统）",
+        "contexts": [
+          {
+            "cloze": "Criminals ____ into protected computer systems without permission by exploiting security flaws to steal data.",
+            "translation": "犯罪分子利用安全漏洞，未经许可侵入受保护的计算机系统以窃取数据。",
+            "level": 1
+          },
+          {
+            "cloze": "Thieves may ____ into your email account using stolen passwords and secretly read your messages.",
+            "translation": "窃贼可能使用盗来的密码非法侵入你的电子邮箱账户，偷偷阅读你的邮件。",
+            "level": 2
+          },
+          {
+            "cloze": "Attackers tried to ____ into the school's server, bypassing login security to alter grades without permission.",
+            "translation": "攻击者试图非法侵入学校的服务器，绕过登录安全措施，擅自修改成绩。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "expose",
+          "merge",
+          "intimidate"
+        ],
+        "collocations": [
+          "hack into a computer",
+          "hack into a network",
+          "hack a computer system"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hail_sense_taxi",
+    "word": "hail",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/heɪl/",
+      "us": "/heɪl/"
+    },
+    "forms": [
+      "hails",
+      "hailed",
+      "hailing"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "hail_sense_taxi",
+        "pos": "v.",
+        "meaning": "招手叫停（车辆）",
+        "contexts": [
+          {
+            "cloze": "Please ____ a passing taxi with a raised hand so it stops beside the curb.",
+            "translation": "请举手招停一辆路过的出租车，让它停在路边。",
+            "level": 1
+          },
+          {
+            "cloze": "We can ____ an empty cab by waving from the pavement until its driver pulls over.",
+            "translation": "我们可以在人行道上挥手招停一辆空出租车，直到司机靠边停车。",
+            "level": 2
+          },
+          {
+            "cloze": "To ____ a taxi, stand at the roadside and raise your arm to signal it to stop.",
+            "translation": "要招停出租车，就站在路边，抬起手臂示意它停下。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "connect",
+          "liberate",
+          "intimidate"
+        ],
+        "collocations": [
+          "hail a taxi",
+          "hail a cab",
+          "hail a passing taxi"
+        ]
+      }
+    ]
+  }
+]

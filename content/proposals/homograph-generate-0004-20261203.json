@@ -1,0 +1,258 @@
+[
+  {
+    "id": "defect_sense_leave_side",
+    "word": "defect",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/dɪˈfekt/",
+      "us": "/dɪˈfekt/"
+    },
+    "forms": [
+      "defects",
+      "defected",
+      "defecting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "defect_sense_leave_side",
+        "pos": "v.",
+        "meaning": "叛变；投奔对方",
+        "contexts": [
+          {
+            "cloze": "He chose to ____ from the ruling party to its rival, switching his allegiance.",
+            "translation": "他选择叛离执政党，转投其竞争对手，改变了自己的效忠对象。",
+            "level": 1
+          },
+          {
+            "cloze": "The officer planned to ____ to the enemy, abandoning his army and swearing loyalty to theirs.",
+            "translation": "那名军官计划投奔敌方，抛弃自己的军队，宣誓效忠敌军。",
+            "level": 2
+          },
+          {
+            "cloze": "A diplomat may ____ from her homeland to an opposing country and pledge allegiance to its government.",
+            "translation": "一名外交官可能叛离自己的祖国，投奔敌对国家，并宣誓效忠该国政府。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "represent",
+          "organize",
+          "prosecute"
+        ],
+        "collocations": [
+          "defect to the enemy",
+          "defect from a party",
+          "defect to another country"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "desert_sense_abandon",
+    "word": "desert",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/dɪˈzɜːt/",
+      "us": "/dɪˈzɝːt/"
+    },
+    "forms": [
+      "deserts",
+      "deserted",
+      "deserting"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "desert_sense_abandon",
+        "pos": "v.",
+        "meaning": "遗弃；抛弃",
+        "contexts": [
+          {
+            "cloze": "To ____ a dependent child means abandoning all parental care, not merely leaving for work.",
+            "translation": "遗弃需要抚养的孩子意味着完全放弃父母的照顾责任，而不只是出门工作。",
+            "level": 1
+          },
+          {
+            "cloze": "To ____ a dependent spouse is to leave permanently and stop providing the support you owe.",
+            "translation": "遗弃需要扶养的配偶，就是永久离去，不再提供自己应当提供的扶养。",
+            "level": 2
+          },
+          {
+            "cloze": "To ____ a cause is to walk away from it and withdraw your support.",
+            "translation": "抛弃一项事业，就是离它而去，并撤回自己的支持。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "represent",
+          "fulfill",
+          "organize"
+        ],
+        "collocations": [
+          "desert your family",
+          "desert your spouse",
+          "desert a cause"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fair_sense_just",
+    "word": "fair",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/feə/",
+      "us": "/fer/"
+    },
+    "forms": [
+      "fairer",
+      "fairest"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "fair_sense_just",
+        "pos": "adj.",
+        "meaning": "公平的；公正的",
+        "contexts": [
+          {
+            "cloze": "Being ____ means judging by the same rules, not favoring your friends.",
+            "translation": "做到公正意味着按同样的规则评判，而不偏袒自己的朋友。",
+            "level": 1
+          },
+          {
+            "cloze": "A ____ division means equal shares for equal contributions, with no privileges for friends.",
+            "translation": "公平的分配意味着贡献相同就分得同样多，朋友也没有特权。",
+            "level": 2
+          },
+          {
+            "cloze": "A ____ hearing is, by definition, impartial: both sides receive equal opportunities to present evidence.",
+            "translation": "公正的听证会按定义是不偏不倚的：双方都有同等的机会提交证据。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "savage",
+          "therapeutic",
+          "tireless"
+        ],
+        "collocations": [
+          "fair treatment",
+          "a fair division",
+          "a fair hearing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fine_sense_excellent",
+    "word": "fine",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/faɪn/",
+      "us": "/faɪn/"
+    },
+    "forms": [
+      "finer",
+      "finest"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "fine_sense_excellent",
+        "pos": "adj.",
+        "meaning": "优质的；出色的",
+        "contexts": [
+          {
+            "cloze": "Calling this microscope ____ refers to its superior craftsmanship and exceptionally sharp images, not its availability.",
+            "translation": "称这台显微镜品质出色，指的是它工艺精良、成像格外清晰，而不是它是否容易买到。",
+            "level": 1
+          },
+          {
+            "cloze": "This is ____ workmanship, meaning exceptional precision and superb finishing rather than merely acceptable quality.",
+            "translation": "这是精良的工艺，意味着精度非凡、表面处理出色，而不只是质量合格。",
+            "level": 2
+          },
+          {
+            "cloze": "By ____ writing, the editor means outstanding prose with precise language and elegant sentence structure.",
+            "translation": "编辑所说的出色写作，指的是语言精准、句式优美的优秀散文。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "scarce",
+          "sunny",
+          "minimum"
+        ],
+        "collocations": [
+          "fine workmanship",
+          "fine writing",
+          "a fine instrument"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fall_sense_autumn",
+    "word": "fall",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/fɔːl/",
+      "us": "/fɑːl/"
+    },
+    "forms": [
+      "falls"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "fall_sense_autumn",
+        "pos": "n.",
+        "meaning": "秋天（美式）",
+        "contexts": [
+          {
+            "cloze": "In American English, ____ names the season between summer and winter, when many leaves change color.",
+            "translation": "在美式英语中，秋天指夏冬之间的季节，许多树叶在这时变色。",
+            "level": 1
+          },
+          {
+            "cloze": "We call the season ____ when summer ends and deciduous trees begin shedding their leaves.",
+            "translation": "我们把夏季结束、落叶树开始落叶的这个季节称为秋天。",
+            "level": 2
+          },
+          {
+            "cloze": "During ____, the season following summer, our maple leaves turn red before winter arrives.",
+            "translation": "在夏季之后的秋天，我们这里的枫叶会在冬季来临前变红。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "cold",
+          "surplus",
+          "sale"
+        ],
+        "collocations": [
+          "in the fall",
+          "early fall",
+          "the fall harvest"
+        ]
+      }
+    ]
+  }
+]

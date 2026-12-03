@@ -1,0 +1,252 @@
+[
+  {
+    "id": "live_sense_reside",
+    "word": "live",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/lɪv/",
+      "us": "/lɪv/"
+    },
+    "forms": [
+      "lives",
+      "lived",
+      "living"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "live_sense_reside",
+        "pos": "v.",
+        "meaning": "居住",
+        "contexts": [
+          {
+            "cloze": "I ____ in this rented flat; it is my only home.",
+            "translation": "我住在这套租来的公寓里，这是我唯一的家。",
+            "level": 1
+          },
+          {
+            "cloze": "I ____ with my cousin; we share this flat as our permanent home.",
+            "translation": "我和我的表亲住在一起，我们共同把这套公寓作为长期住所。",
+            "level": 2
+          },
+          {
+            "cloze": "Do you ____ at this address, or is your home somewhere else?",
+            "translation": "你住在这个地址，还是你的家在别处？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "widen",
+          "straighten",
+          "restrict"
+        ],
+        "collocations": [
+          "live in a flat",
+          "live at this address",
+          "live with a friend"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "long_sense_yearn",
+    "word": "long",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/lɒŋ/",
+      "us": "/lɔːŋ/"
+    },
+    "forms": [
+      "longs",
+      "longed",
+      "longing"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "long_sense_yearn",
+        "pos": "v.",
+        "meaning": "渴望",
+        "contexts": [
+          {
+            "cloze": "I ____ for my distant home, wishing every night I could return.",
+            "translation": "我渴望回到遥远的家，每晚都盼着能够回去。",
+            "level": 1
+          },
+          {
+            "cloze": "After months apart, I ____ to see you and wish you were here.",
+            "translation": "分别数月后，我渴望见到你，真希望你就在这里。",
+            "level": 2
+          },
+          {
+            "cloze": "Unable to visit, I ____ for a reunion and imagine our next embrace.",
+            "translation": "无法前去探望，我渴望重聚，想象着我们下一次的拥抱。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "assure",
+          "restrict",
+          "acquaint"
+        ],
+        "collocations": [
+          "long for home",
+          "long for peace",
+          "long to return"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mean_sense_signify",
+    "word": "mean",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/miːn/",
+      "us": "/miːn/"
+    },
+    "forms": [
+      "means",
+      "meant",
+      "meaning"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "mean_sense_signify",
+        "pos": "v.",
+        "meaning": "意思是",
+        "contexts": [
+          {
+            "cloze": "In this dictionary, what does 'rapid' ____: fast or slow?",
+            "translation": "在这本词典里，“迅速”是什么意思：快还是慢？",
+            "level": 1
+          },
+          {
+            "cloze": "Does this red symbol ____ danger, as the sign's explanation states?",
+            "translation": "这个红色符号的意思是危险吗，正如标牌上的说明所说的那样？",
+            "level": 2
+          },
+          {
+            "cloze": "What does this unfamiliar word ____ in English: a greeting or a farewell?",
+            "translation": "这个陌生的词在英语里是什么意思：问候还是告别？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "upload",
+          "deliver",
+          "throw"
+        ],
+        "collocations": [
+          "mean the same thing",
+          "mean nothing",
+          "What does it mean?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mine_sense_possessive",
+    "word": "mine",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/maɪn/",
+      "us": "/maɪn/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "mine_sense_possessive",
+        "pos": "pron.",
+        "meaning": "我的",
+        "contexts": [
+          {
+            "cloze": "This coat is ____, not yours; I am its sole owner.",
+            "translation": "这件外套是我的，不是你的；我是它唯一的主人。",
+            "level": 1
+          },
+          {
+            "cloze": "That key is ____; I own it, and nobody else has any claim.",
+            "translation": "那把钥匙是我的；它归我所有，其他任何人都无权主张所有权。",
+            "level": 2
+          },
+          {
+            "cloze": "The ring is ____ alone; I bought it for myself, not for anyone else.",
+            "translation": "这枚戒指只属于我；我买它是给自己的，不是给其他任何人的。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "yours",
+          "theirs",
+          "who"
+        ],
+        "collocations": [
+          "a friend of mine",
+          "This is mine.",
+          "mine alone"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "minute_sense_tiny",
+    "word": "minute",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/maɪˈnjuːt/",
+      "us": "/maɪˈnuːt/"
+    },
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "minute_sense_tiny",
+        "pos": "adj.",
+        "meaning": "微小的",
+        "contexts": [
+          {
+            "cloze": "The particle is ____ in size, measuring less than a micrometre across.",
+            "translation": "这个颗粒的尺寸极其微小，直径不到一微米。",
+            "level": 1
+          },
+          {
+            "cloze": "The crack is ____ in width, visible only through a powerful microscope.",
+            "translation": "这条裂缝的宽度极其微小，只有通过高倍显微镜才能看见。",
+            "level": 2
+          },
+          {
+            "cloze": "The speck is ____ in diameter, too small to see without a microscope.",
+            "translation": "这个微粒的直径极其微小，不用显微镜就看不见。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tender",
+          "horrible",
+          "composite"
+        ],
+        "collocations": [
+          "a minute particle",
+          "a minute amount",
+          "a minute difference"
+        ]
+      }
+    ]
+  }
+]
