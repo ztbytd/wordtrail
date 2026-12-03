@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 import {normalizeDraft} from '../scripts/draft-content.mjs';
 import {entryHash} from '../scripts/content-workbench.mjs';
 import {main,productionChunkFingerprint} from '../scripts/export-vocabulary-production.mjs';
+import {createQualityAdapter} from '../scripts/vocabulary-quality-protocol.mjs';
 
 const sha=value=>createHash('sha256').update(value).digest('hex');
 const hash=value=>sha(JSON.stringify(value));
@@ -78,4 +79,19 @@ test('an edited existing chunk is not overwritten and raw salvage requires the p
 
 test('a mismatched accepted content hash cannot be presented as QA-passed',t=>{
  const x=fixture(t);x.state.accepted[0].entryHash='stale';put(x.stateFile,x.state);const report=main(x);assert.equal(report.entries[entryHash(x.entries[0])].status,'review-incomplete');assert.equal(report.counts.originalModelAcceptedCount,1);assert.equal(report.counts.machineAcceptedExported,0);
+});
+
+test('quality protocol export verifies the saved per-option response and retains old protocol support',t=>{
+ const x=fixture(t,{names:['adjust']}),adapter=createQualityAdapter(),prepared=adapter.prepareCompactReview(x.entries,{publishedWords:words,seed:'quality-export'});
+ x.record.preparedReview=prepared;x.record.reviewResponse={rows:prepared.manifest.rows.map(row=>({id:row.id,fits:row.choices.map(choice=>choice.id===row.expectedChoiceId),defect:'none',reason:''}))};
+ x.record.verdict=adapter.parseCompactReview(x.record.reviewResponse,prepared.manifest);
+ x.state.protocolHash=adapter.hash;x.state.fingerprint=productionChunkFingerprint(x.items,words,{pipelineHash:adapter.hash});put(x.stateFile,x.state);
+ let report=main(x);assert.equal(report.counts.machineAcceptedExported,1);assert.equal(report.entries[entryHash(x.entries[0])].fingerprintVerified,true);
+ const row=x.record.reviewResponse.rows[0];row.fits=[true,true,true,true];put(x.stateFile,x.state);
+ report=main(x);assert.equal(report.counts.machineAcceptedExported,0);assert.equal(report.entries[entryHash(x.entries[0])].status,'review-incomplete');
+});
+
+test('an unrecognized protocol cannot claim accepted QA even with a stored accepted entry',t=>{
+ const x=fixture(t);x.state.protocolHash='unrecognized-protocol';put(x.stateFile,x.state);const report=main(x);
+ assert.equal(report.counts.machineAcceptedExported,0);assert.equal(report.entries[entryHash(x.entries[0])].fingerprintVerified,false);
 });

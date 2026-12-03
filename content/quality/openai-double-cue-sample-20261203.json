@@ -1,0 +1,1712 @@
+{
+  "schema": 1,
+  "kind": "new-double-cue-generation-independent-agent-sample",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "source": {
+    "input": {
+      "path": ".local/openai-v3-first-chunk-blind-input.json",
+      "sha256": "fc92369a9b9680acbd9aebb81a17ab9c0962e8feb409fef094f52ddf6a77b9e1"
+    },
+    "manifest": {
+      "path": ".local/openai-v3-first-chunk-blind-manifest.json",
+      "sha256": "c59055ea3a9b3145082936b7ec4964c5c87b924a4965ad9e97da9c710ba63c93"
+    },
+    "review": {
+      "path": ".local/openai-v3-first-chunk-blind-review.json",
+      "sha256": "82785b1f7949261674da3e645228cfd59705d9b0fb74cd662157aad618bcb579"
+    },
+    "state": {
+      "path": ".local/vocabulary-openai/full-20261203/primary-0033/state.json",
+      "sha256": "087a4afecc283c5d493560154c76c2418e07bbfcfbdffca29979a2427aa46516"
+    }
+  },
+  "counts": {
+    "entries": 18,
+    "contexts": 54,
+    "multiple": 0,
+    "none": 0,
+    "wrong": 0
+  },
+  "rows": [
+    {
+      "id": "c_917ef8ad417028aff7d669a3",
+      "sentence": "The drought brought severe ____ to farmers, who lacked both food and clean drinking water.",
+      "choices": [
+        {
+          "id": "o_60feeaa42752c8aa2d51c6eb",
+          "word": "hardship"
+        },
+        {
+          "id": "o_3d6dd2fc2f02461ce6fcfc57",
+          "word": "credit"
+        },
+        {
+          "id": "o_27c7a7e081e5fcf64fada280",
+          "word": "grant"
+        },
+        {
+          "id": "o_2b960321c55d252fa2a6c430",
+          "word": "cash"
+        }
+      ],
+      "entryId": "hardship",
+      "entryHash": "3bde0c714250e3877720f71bec060821f5ecaaa6e5bb5dcc759248cac53a500d",
+      "review": {
+        "id": "c_917ef8ad417028aff7d669a3",
+        "chosen": [
+          "o_60feeaa42752c8aa2d51c6eb"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_bdd63298d306ba8957fab05e",
+      "sentence": "Grip the saucepan's wooden ____, which stays cool while the metal bowl heats up.",
+      "choices": [
+        {
+          "id": "o_40321e8e722109297a279b41",
+          "word": "satellite"
+        },
+        {
+          "id": "o_a7936d01398283239e8d516d",
+          "word": "handle"
+        },
+        {
+          "id": "o_2d8c29f0dcc5bf539eca98fe",
+          "word": "motor"
+        },
+        {
+          "id": "o_e4352c98bae63233fa0717d6",
+          "word": "cash"
+        }
+      ],
+      "entryId": "handle",
+      "entryHash": "43bc6aea97eeb83da8efe0e4ddb47947da09e75820af2f0c32faa4a1bfcff10f",
+      "review": {
+        "id": "c_bdd63298d306ba8957fab05e",
+        "chosen": [
+          "o_a7936d01398283239e8d516d"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_1dd06bb678cc923413c09e50",
+      "sentence": "Living without heat or enough food caused real ____, leaving the family cold and hungry.",
+      "choices": [
+        {
+          "id": "o_d3e6a82d59fde4a396397915",
+          "word": "credit"
+        },
+        {
+          "id": "o_bf1c5aba466b116c39e9248f",
+          "word": "hardship"
+        },
+        {
+          "id": "o_92e6d6d6e0c09937afe66bf3",
+          "word": "grant"
+        },
+        {
+          "id": "o_18909aef7d3bf2505843b81d",
+          "word": "cash"
+        }
+      ],
+      "entryId": "hardship",
+      "entryHash": "3bde0c714250e3877720f71bec060821f5ecaaa6e5bb5dcc759248cac53a500d",
+      "review": {
+        "id": "c_1dd06bb678cc923413c09e50",
+        "chosen": [
+          "o_bf1c5aba466b116c39e9248f"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_f6b258e80472aa412f13d7ce",
+      "sentence": "Daily pen practice improved his ____, making his written letters consistently shaped and easier to read.",
+      "choices": [
+        {
+          "id": "o_2d3cb3270af0beb4de7c3c75",
+          "word": "basis"
+        },
+        {
+          "id": "o_3dfc2f8d86313302057aceb4",
+          "word": "credit"
+        },
+        {
+          "id": "o_872488ab88175e81174b46d6",
+          "word": "concept"
+        },
+        {
+          "id": "o_84863cd9184dd90bfd598b97",
+          "word": "handwriting"
+        }
+      ],
+      "entryId": "handwriting",
+      "entryHash": "f19055f1662b649957e26de5be282fe81ff4dd6d1c2b371a18817481d46c5ed6",
+      "review": {
+        "id": "c_f6b258e80472aa412f13d7ce",
+        "chosen": [
+          "o_84863cd9184dd90bfd598b97"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_26405d69c6d3b8116901e277",
+      "sentence": "The hammer's ____ fits your palm, while its steel head strikes the nail.",
+      "choices": [
+        {
+          "id": "o_f7866cee6e8e902f6b7dcc42",
+          "word": "motor"
+        },
+        {
+          "id": "o_d7ce46d95987d24c57168c40",
+          "word": "cash"
+        },
+        {
+          "id": "o_eaf3f6e04b05f94d38953f50",
+          "word": "handle"
+        },
+        {
+          "id": "o_c2ed10b9e79c38dba4d0e68a",
+          "word": "satellite"
+        }
+      ],
+      "entryId": "handle",
+      "entryHash": "43bc6aea97eeb83da8efe0e4ddb47947da09e75820af2f0c32faa4a1bfcff10f",
+      "review": {
+        "id": "c_26405d69c6d3b8116901e277",
+        "chosen": [
+          "o_eaf3f6e04b05f94d38953f50"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_85a0bbe1cf7cf6016e492f20",
+      "sentence": "During a dead ____, both feet stay off the ground while your hands grip a bar.",
+      "choices": [
+        {
+          "id": "o_6172ac69026af28682a09e4f",
+          "word": "satellite"
+        },
+        {
+          "id": "o_118012cef16809454935e72c",
+          "word": "motor"
+        },
+        {
+          "id": "o_4c5d82a710fd8284ed8ef057",
+          "word": "grant"
+        },
+        {
+          "id": "o_db6751f353687288e1c71b67",
+          "word": "hang"
+        }
+      ],
+      "entryId": "hang",
+      "entryHash": "9a8c07aec0bf70a423eb8f82125d1897e6081f567411611faae3e031a8b0b387",
+      "review": {
+        "id": "c_85a0bbe1cf7cf6016e492f20",
+        "chosen": [
+          "o_db6751f353687288e1c71b67"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_cc13fede073ec363b2531c3f",
+      "sentence": "His inability to read was a serious ____: it prevented him from understanding written instructions.",
+      "choices": [
+        {
+          "id": "o_a3e9011b3510402356cd4de0",
+          "word": "basis"
+        },
+        {
+          "id": "o_ba912eb02cd00ab688863daf",
+          "word": "concept"
+        },
+        {
+          "id": "o_4539180c6bd5f3bad0141dd2",
+          "word": "handicap"
+        },
+        {
+          "id": "o_458019454b33c5ff84a7d0de",
+          "word": "request"
+        }
+      ],
+      "entryId": "handicap",
+      "entryHash": "38ee9524f5d5ce780a0025f187234392e4a1e2ea9185e111283f43ab0b8f9cdf",
+      "review": {
+        "id": "c_cc13fede073ec363b2531c3f",
+        "chosen": [
+          "o_4539180c6bd5f3bad0141dd2"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_79cb5d975abb3145f3787235",
+      "sentence": "Her one-handed ____ from the branch left both feet dangling above the stream.",
+      "choices": [
+        {
+          "id": "o_d069379d132a37a7da1c41ea",
+          "word": "motor"
+        },
+        {
+          "id": "o_f1a91652f053c54db4a874e3",
+          "word": "satellite"
+        },
+        {
+          "id": "o_fdf1870541f396a9bbf7ccaa",
+          "word": "grant"
+        },
+        {
+          "id": "o_2ded653f1e6d218e2d8bc87d",
+          "word": "hang"
+        }
+      ],
+      "entryId": "hang",
+      "entryHash": "9a8c07aec0bf70a423eb8f82125d1897e6081f567411611faae3e031a8b0b387",
+      "review": {
+        "id": "c_79cb5d975abb3145f3787235",
+        "chosen": [
+          "o_2ded653f1e6d218e2d8bc87d"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_8d1b81dc2711c41994efa616",
+      "sentence": "Poor eyesight became a ____ for the archer, making distant targets harder to see.",
+      "choices": [
+        {
+          "id": "o_09bc02ce7be83afd70bfb4cb",
+          "word": "concept"
+        },
+        {
+          "id": "o_bc267169311b0976ac7b7829",
+          "word": "handicap"
+        },
+        {
+          "id": "o_a7addbebc0b6f79882624bf4",
+          "word": "request"
+        },
+        {
+          "id": "o_e32f8182edec9edb1ef6f94e",
+          "word": "basis"
+        }
+      ],
+      "entryId": "handicap",
+      "entryHash": "38ee9524f5d5ce780a0025f187234392e4a1e2ea9185e111283f43ab0b8f9cdf",
+      "review": {
+        "id": "c_8d1b81dc2711c41994efa616",
+        "chosen": [
+          "o_bc267169311b0976ac7b7829"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_9c593b502544204cd62e546d",
+      "sentence": "____ is a person's distinctive way of forming letters with a pen rather than a keyboard.",
+      "choices": [
+        {
+          "id": "o_695c5c9199dfc6b502d0f882",
+          "word": "handwriting"
+        },
+        {
+          "id": "o_9532c3c369f2025102b87523",
+          "word": "basis"
+        },
+        {
+          "id": "o_ad46d2321b4c4fd02eec77de",
+          "word": "credit"
+        },
+        {
+          "id": "o_97e491a0fe55774391b10518",
+          "word": "concept"
+        }
+      ],
+      "entryId": "handwriting",
+      "entryHash": "f19055f1662b649957e26de5be282fe81ff4dd6d1c2b371a18817481d46c5ed6",
+      "review": {
+        "id": "c_9c593b502544204cd62e546d",
+        "chosen": [
+          "o_695c5c9199dfc6b502d0f882"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_af76e0f5c6bebcc77a581fba",
+      "sentence": "Unlike an advantage, a ____ makes success harder by placing an obstacle in someone's way.",
+      "choices": [
+        {
+          "id": "o_880e557207aa307c79475157",
+          "word": "request"
+        },
+        {
+          "id": "o_86cf3dfa709779f4030b9b2b",
+          "word": "basis"
+        },
+        {
+          "id": "o_fadaea38ebc7fa96c3f752c3",
+          "word": "concept"
+        },
+        {
+          "id": "o_5795e4af5caf0a01e99e4ca2",
+          "word": "handicap"
+        }
+      ],
+      "entryId": "handicap",
+      "entryHash": "38ee9524f5d5ce780a0025f187234392e4a1e2ea9185e111283f43ab0b8f9cdf",
+      "review": {
+        "id": "c_af76e0f5c6bebcc77a581fba",
+        "chosen": [
+          "o_5795e4af5caf0a01e99e4ca2"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_c30a070dd1a405e059cd4c7a",
+      "sentence": "For a timed ____, grip the overhead rings and keep both feet off the floor.",
+      "choices": [
+        {
+          "id": "o_f7aaec9874a08a7ae563502f",
+          "word": "satellite"
+        },
+        {
+          "id": "o_c57958dd727733847e77f3c9",
+          "word": "motor"
+        },
+        {
+          "id": "o_6833c3c7f40b37f318e67a5e",
+          "word": "grant"
+        },
+        {
+          "id": "o_8ee8a4ad85e9ac0da050d39d",
+          "word": "hang"
+        }
+      ],
+      "entryId": "hang",
+      "entryHash": "9a8c07aec0bf70a423eb8f82125d1897e6081f567411611faae3e031a8b0b387",
+      "review": {
+        "id": "c_c30a070dd1a405e059cd4c7a",
+        "chosen": [
+          "o_8ee8a4ad85e9ac0da050d39d"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_5e83ada0862b227860e89c56",
+      "sentence": "Years of ____ meant constant deprivation, with neither adequate shelter nor enough food.",
+      "choices": [
+        {
+          "id": "o_b1bcca00b07963b72b6a04cf",
+          "word": "grant"
+        },
+        {
+          "id": "o_eb188eee2fd31776c1ed375f",
+          "word": "hardship"
+        },
+        {
+          "id": "o_b3f480c83493061294cff4d6",
+          "word": "credit"
+        },
+        {
+          "id": "o_2ed285546f876fc635dcdf72",
+          "word": "cash"
+        }
+      ],
+      "entryId": "hardship",
+      "entryHash": "3bde0c714250e3877720f71bec060821f5ecaaa6e5bb5dcc759248cac53a500d",
+      "review": {
+        "id": "c_5e83ada0862b227860e89c56",
+        "chosen": [
+          "o_eb188eee2fd31776c1ed375f"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_45bbe1b8c75921fb137f0a9b",
+      "sentence": "The cup's curved ____ provides a fingerhold, keeping your fingers away from its hot sides.",
+      "choices": [
+        {
+          "id": "o_31e46fa4c56eb9bdcf7110fc",
+          "word": "satellite"
+        },
+        {
+          "id": "o_d1471651e9b47f658b5e90d0",
+          "word": "motor"
+        },
+        {
+          "id": "o_e514813a3681f289ef63ecf6",
+          "word": "cash"
+        },
+        {
+          "id": "o_b673571d1f37a4ef55e85cb7",
+          "word": "handle"
+        }
+      ],
+      "entryId": "handle",
+      "entryHash": "43bc6aea97eeb83da8efe0e4ddb47947da09e75820af2f0c32faa4a1bfcff10f",
+      "review": {
+        "id": "c_45bbe1b8c75921fb137f0a9b",
+        "chosen": [
+          "o_b673571d1f37a4ef55e85cb7"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_a1ce9832774154c11fac510d",
+      "sentence": "The detective compared the ____ in both notes, matching how individual letters were formed.",
+      "choices": [
+        {
+          "id": "o_1f0135ee5ee9be509725920c",
+          "word": "credit"
+        },
+        {
+          "id": "o_1d21ad5e00d1e266f83d0664",
+          "word": "handwriting"
+        },
+        {
+          "id": "o_f521bfa2503711bb3e9dd2a5",
+          "word": "basis"
+        },
+        {
+          "id": "o_69bbf67f4561980789e198d1",
+          "word": "concept"
+        }
+      ],
+      "entryId": "handwriting",
+      "entryHash": "f19055f1662b649957e26de5be282fe81ff4dd6d1c2b371a18817481d46c5ed6",
+      "review": {
+        "id": "c_a1ce9832774154c11fac510d",
+        "chosen": [
+          "o_1d21ad5e00d1e266f83d0664"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_7e23eb5c2dcc3a19ca124165",
+      "sentence": "Before hitching the horse to the carriage, she fastened its ____ around its chest.",
+      "choices": [
+        {
+          "id": "o_d81995b62e60aabda4b19323",
+          "word": "fantasy"
+        },
+        {
+          "id": "o_a96d6d1937b107955fda32e7",
+          "word": "harness"
+        },
+        {
+          "id": "o_0e469884a32a817fee60b6d6",
+          "word": "pattern"
+        },
+        {
+          "id": "o_1b59f89c10c5c08dc591f8ac",
+          "word": "tank"
+        }
+      ],
+      "entryId": "harness",
+      "entryHash": "89576b2c8e8fa9d9e122e80e72a6880d8fe9b7b43826f60242123023cc28648f",
+      "review": {
+        "id": "c_7e23eb5c2dcc3a19ca124165",
+        "chosen": [
+          "o_a96d6d1937b107955fda32e7"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_f4b059a552e1bf1f188f8bf3",
+      "sentence": "She wore a straw ____ on her head, its wide brim shading her face.",
+      "choices": [
+        {
+          "id": "o_0c2b0dbba41ebcb0d579d6f2",
+          "word": "length"
+        },
+        {
+          "id": "o_18b337da9e4fde25cb939dad",
+          "word": "tank"
+        },
+        {
+          "id": "o_e340868a14ce5d5d755ca795",
+          "word": "gene"
+        },
+        {
+          "id": "o_1379b89f113625c99a7df95e",
+          "word": "hat"
+        }
+      ],
+      "entryId": "hat",
+      "entryHash": "abbd9c23831dd3a40cd5723739e04c50dcb795f6a364dee9748883ebd8938373",
+      "review": {
+        "id": "c_f4b059a552e1bf1f188f8bf3",
+        "chosen": [
+          "o_1379b89f113625c99a7df95e"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_3166b116c18822e02c372be1",
+      "sentence": "She signed in ____, rushing through the contract without reading a single clause.",
+      "choices": [
+        {
+          "id": "o_174425f78dbd8d2e0aa5b3fd",
+          "word": "pattern"
+        },
+        {
+          "id": "o_36d7b3c82096b442cc5857b1",
+          "word": "haste"
+        },
+        {
+          "id": "o_992f6299c84253d6f5606ac0",
+          "word": "tank"
+        },
+        {
+          "id": "o_f69fa4781389f592326528c0",
+          "word": "length"
+        }
+      ],
+      "entryId": "haste",
+      "entryHash": "607dbd39c5c76aae103b1f23c70bfabfc87209476290262c7f16d08104329d2c",
+      "review": {
+        "id": "c_3166b116c18822e02c372be1",
+        "chosen": [
+          "o_36d7b3c82096b442cc5857b1"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_f53e22d8470594ed6f67c947",
+      "sentence": "The magician wore a tall black ____ and hid a rabbit inside its crown.",
+      "choices": [
+        {
+          "id": "o_2a7f99b7c70d5d0addb3acea",
+          "word": "gene"
+        },
+        {
+          "id": "o_feca570797a07ff84d491fdc",
+          "word": "length"
+        },
+        {
+          "id": "o_bffae6f9a1c1469b42aa9bf4",
+          "word": "tank"
+        },
+        {
+          "id": "o_cf418530aaf3fe3c3718240f",
+          "word": "hat"
+        }
+      ],
+      "entryId": "hat",
+      "entryHash": "abbd9c23831dd3a40cd5723739e04c50dcb795f6a364dee9748883ebd8938373",
+      "review": {
+        "id": "c_f53e22d8470594ed6f67c947",
+        "chosen": [
+          "o_cf418530aaf3fe3c3718240f"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_5fdf8703084178e2e35655fa",
+      "sentence": "The autumn ____ involves cutting ripe crops and gathering them from the fields.",
+      "choices": [
+        {
+          "id": "o_848eefc908f441af3bd293d9",
+          "word": "pattern"
+        },
+        {
+          "id": "o_4380f466f58f54616f01c44e",
+          "word": "harvest"
+        },
+        {
+          "id": "o_2f34c5fb7876743a9704df74",
+          "word": "gene"
+        },
+        {
+          "id": "o_0c97c17b9972535231eaa16a",
+          "word": "length"
+        }
+      ],
+      "entryId": "harvest",
+      "entryHash": "b311ecf60bbd88c96abce0f5b523320a1189a4b1f74653be0613fbe6220a2ba6",
+      "review": {
+        "id": "c_5fdf8703084178e2e35655fa",
+        "chosen": [
+          "o_4380f466f58f54616f01c44e"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_220e2eecfc697774dcd42656",
+      "sentence": "The horse's leather ____ connected its body to the cart through straps and buckles.",
+      "choices": [
+        {
+          "id": "o_25b569e32f0781073766f49b",
+          "word": "fantasy"
+        },
+        {
+          "id": "o_6bcf96b82b53235f4d5003e2",
+          "word": "pattern"
+        },
+        {
+          "id": "o_79f80ef6e71fb78e5f532136",
+          "word": "tank"
+        },
+        {
+          "id": "o_aae99e5bcbf83ae4695c1744",
+          "word": "harness"
+        }
+      ],
+      "entryId": "harness",
+      "entryHash": "89576b2c8e8fa9d9e122e80e72a6880d8fe9b7b43826f60242123023cc28648f",
+      "review": {
+        "id": "c_220e2eecfc697774dcd42656",
+        "chosen": [
+          "o_aae99e5bcbf83ae4695c1744"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_8957da06be2c8652366cce93",
+      "sentence": "This year's wheat ____ weighed sixty tons, all grain gathered from our own fields.",
+      "choices": [
+        {
+          "id": "o_6b652722d981c5687fe117ba",
+          "word": "harvest"
+        },
+        {
+          "id": "o_5cf63a780c280b1fc5d338d8",
+          "word": "gene"
+        },
+        {
+          "id": "o_bccae548a9a1db2e4e8373e2",
+          "word": "length"
+        },
+        {
+          "id": "o_d58aa8afa6300a7741a01a7d",
+          "word": "pattern"
+        }
+      ],
+      "entryId": "harvest",
+      "entryHash": "b311ecf60bbd88c96abce0f5b523320a1189a4b1f74653be0613fbe6220a2ba6",
+      "review": {
+        "id": "c_8957da06be2c8652366cce93",
+        "chosen": [
+          "o_6b652722d981c5687fe117ba"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_d2e80b031446929839ab61af",
+      "sentence": "Farmers begin the rice ____ by cutting mature stalks and collecting the grain.",
+      "choices": [
+        {
+          "id": "o_d98e3c507c005f75b86bf4ed",
+          "word": "pattern"
+        },
+        {
+          "id": "o_788e74143bf07e5072140ced",
+          "word": "harvest"
+        },
+        {
+          "id": "o_9970bf7537b6be6ba039032f",
+          "word": "gene"
+        },
+        {
+          "id": "o_32ae7518cc91f2db5fa84003",
+          "word": "length"
+        }
+      ],
+      "entryId": "harvest",
+      "entryHash": "b311ecf60bbd88c96abce0f5b523320a1189a4b1f74653be0613fbe6220a2ba6",
+      "review": {
+        "id": "c_d2e80b031446929839ab61af",
+        "chosen": [
+          "o_788e74143bf07e5072140ced"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_8d54b17a94a3ec10e6b9c94b",
+      "sentence": "He lifted his ____ off his head and brushed dust from its brim.",
+      "choices": [
+        {
+          "id": "o_8bcaa04ec8764b45d78efdde",
+          "word": "tank"
+        },
+        {
+          "id": "o_577cbb7f1dbe766eb3dd8e77",
+          "word": "length"
+        },
+        {
+          "id": "o_62911b792e463a0eb6f2e09d",
+          "word": "gene"
+        },
+        {
+          "id": "o_998450d918c611502f11f5c1",
+          "word": "hat"
+        }
+      ],
+      "entryId": "hat",
+      "entryHash": "abbd9c23831dd3a40cd5723739e04c50dcb795f6a364dee9748883ebd8938373",
+      "review": {
+        "id": "c_8d54b17a94a3ec10e6b9c94b",
+        "chosen": [
+          "o_998450d918c611502f11f5c1"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_fdc289325fe84e80cbcce916",
+      "sentence": "There is no need for ____; we have hours, so check every detail slowly.",
+      "choices": [
+        {
+          "id": "o_017ec827b2393e29daf24c1b",
+          "word": "pattern"
+        },
+        {
+          "id": "o_17c0a8be38847555ddce37a1",
+          "word": "length"
+        },
+        {
+          "id": "o_a022284453d68d76d3c72781",
+          "word": "haste"
+        },
+        {
+          "id": "o_e99e5d59f446eeec7833f25b",
+          "word": "tank"
+        }
+      ],
+      "entryId": "haste",
+      "entryHash": "607dbd39c5c76aae103b1f23c70bfabfc87209476290262c7f16d08104329d2c",
+      "review": {
+        "id": "c_fdc289325fe84e80cbcce916",
+        "chosen": [
+          "o_a022284453d68d76d3c72781"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_95c88b35832ba2c5e9361ee7",
+      "sentence": "The machine's parts work in ____, moving smoothly without interfering with one another.",
+      "choices": [
+        {
+          "id": "o_d0947e93e5902a8322558fc2",
+          "word": "pattern"
+        },
+        {
+          "id": "o_72312f0de1d6240f16317f62",
+          "word": "universe"
+        },
+        {
+          "id": "o_811b10815dc07f5510f08a53",
+          "word": "fantasy"
+        },
+        {
+          "id": "o_2854291d6df1d4ed96f7e373",
+          "word": "harmony"
+        }
+      ],
+      "entryId": "harmony",
+      "entryHash": "8d6e48ecc7ddb67bf5187dcd41e142dd3b8d74efeac7553617e3380b85a51eb4",
+      "review": {
+        "id": "c_95c88b35832ba2c5e9361ee7",
+        "chosen": [
+          "o_2854291d6df1d4ed96f7e373"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_a10905fca9288a3e569cad43",
+      "sentence": "The dancers move in ____, matching their steps and turning at exactly the same moment.",
+      "choices": [
+        {
+          "id": "o_05bd2077e87c71a6c94902e8",
+          "word": "harmony"
+        },
+        {
+          "id": "o_2162d7222fdce00ae58a5620",
+          "word": "universe"
+        },
+        {
+          "id": "o_9ff8d406339f5f5100081883",
+          "word": "pattern"
+        },
+        {
+          "id": "o_96c33b5e2b20696d8b38fe7e",
+          "word": "fantasy"
+        }
+      ],
+      "entryId": "harmony",
+      "entryHash": "8d6e48ecc7ddb67bf5187dcd41e142dd3b8d74efeac7553617e3380b85a51eb4",
+      "review": {
+        "id": "c_a10905fca9288a3e569cad43",
+        "chosen": [
+          "o_05bd2077e87c71a6c94902e8"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_a5d224b0f9de6610db807398",
+      "sentence": "Pulling the wagon strained the horse's ____, so we replaced its broken leather straps.",
+      "choices": [
+        {
+          "id": "o_cc377d708d09aa9cf10c1057",
+          "word": "tank"
+        },
+        {
+          "id": "o_acaede73a0ef0036be5a58ba",
+          "word": "pattern"
+        },
+        {
+          "id": "o_23a93c796f2343d9f97e03e6",
+          "word": "fantasy"
+        },
+        {
+          "id": "o_52f46a1c791d562893e7446e",
+          "word": "harness"
+        }
+      ],
+      "entryId": "harness",
+      "entryHash": "89576b2c8e8fa9d9e122e80e72a6880d8fe9b7b43826f60242123023cc28648f",
+      "review": {
+        "id": "c_a5d224b0f9de6610db807398",
+        "chosen": [
+          "o_52f46a1c791d562893e7446e"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_2e642f72c5f3b977a94fa966",
+      "sentence": "In his ____ to leave immediately, he packed without checking and forgot his passport.",
+      "choices": [
+        {
+          "id": "o_cb3fd2fef2a8ba2a016febef",
+          "word": "tank"
+        },
+        {
+          "id": "o_09ad0df3f7fb804cd9dc58dc",
+          "word": "pattern"
+        },
+        {
+          "id": "o_68c0c25985a249e64c6b88ee",
+          "word": "length"
+        },
+        {
+          "id": "o_f0b212a63f29d0724d6d333d",
+          "word": "haste"
+        }
+      ],
+      "entryId": "haste",
+      "entryHash": "607dbd39c5c76aae103b1f23c70bfabfc87209476290262c7f16d08104329d2c",
+      "review": {
+        "id": "c_2e642f72c5f3b977a94fa966",
+        "chosen": [
+          "o_f0b212a63f29d0724d6d333d"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_b4d50f8774c84ee358bffd6b",
+      "sentence": "The room's colors blend in ____, complementing one another rather than clashing.",
+      "choices": [
+        {
+          "id": "o_608f4fbf2a519519fe1340fa",
+          "word": "pattern"
+        },
+        {
+          "id": "o_77ff17690059923e6d6f2154",
+          "word": "harmony"
+        },
+        {
+          "id": "o_50813722bdf874b2471527ea",
+          "word": "fantasy"
+        },
+        {
+          "id": "o_2981bfe39c3ea925797d0ea7",
+          "word": "universe"
+        }
+      ],
+      "entryId": "harmony",
+      "entryHash": "8d6e48ecc7ddb67bf5187dcd41e142dd3b8d74efeac7553617e3380b85a51eb4",
+      "review": {
+        "id": "c_b4d50f8774c84ee358bffd6b",
+        "chosen": [
+          "o_77ff17690059923e6d6f2154"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_81231c0042bc275f31ba5e55",
+      "sentence": "She turned her ____ at the neck until her face pointed toward the window.",
+      "choices": [
+        {
+          "id": "o_06ca92db7f24c90a219b25a3",
+          "word": "item"
+        },
+        {
+          "id": "o_f02ba3e1f2f3e28219888d1b",
+          "word": "editor"
+        },
+        {
+          "id": "o_be0f1d3fd8fa36fd87301321",
+          "word": "head"
+        },
+        {
+          "id": "o_49a66b1fd8b461d859019162",
+          "word": "property"
+        }
+      ],
+      "entryId": "head",
+      "entryHash": "076843d2f9f3e6cd4e29403b0fb1653c04b26eaf6a7215a4b04bc012130be3d9",
+      "review": {
+        "id": "c_81231c0042bc275f31ba5e55",
+        "chosen": [
+          "o_be0f1d3fd8fa36fd87301321"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_9da0cc9df175bf77574d17e6",
+      "sentence": "He put his own safety at ____ to rescue a child from the burning house.",
+      "choices": [
+        {
+          "id": "o_47d1b33f2fcf9faa91cab663",
+          "word": "property"
+        },
+        {
+          "id": "o_d414ed177f70728243f05745",
+          "word": "drama"
+        },
+        {
+          "id": "o_8f025bf7c3c73cdb22b3925e",
+          "word": "hazard"
+        },
+        {
+          "id": "o_6248d8e78536771705dcc487",
+          "word": "procedure"
+        }
+      ],
+      "entryId": "hazard",
+      "entryHash": "c05fee6dc1b517116ad7b4248150386621e5e1f07cd1b5da916b26b1af61366e",
+      "review": {
+        "id": "c_9da0cc9df175bf77574d17e6",
+        "chosen": [
+          "o_8f025bf7c3c73cdb22b3925e"
+        ],
+        "reason": "At hazard is an established but formal expression meaning at risk; the other nouns do not fit this construction."
+      }
+    },
+    {
+      "id": "c_6e24dbb0abe50c049f00b9a3",
+      "sentence": "Your ____ sits above your neck and contains your brain.",
+      "choices": [
+        {
+          "id": "o_165300c940b04f7b02bc9a9d",
+          "word": "editor"
+        },
+        {
+          "id": "o_e24b49add0892ef1dc7a5167",
+          "word": "head"
+        },
+        {
+          "id": "o_64acf5edadbae63e60d08160",
+          "word": "property"
+        },
+        {
+          "id": "o_3a32112b7d3c4dab868ed619",
+          "word": "item"
+        }
+      ],
+      "entryId": "head",
+      "entryHash": "076843d2f9f3e6cd4e29403b0fb1653c04b26eaf6a7215a4b04bc012130be3d9",
+      "review": {
+        "id": "c_6e24dbb0abe50c049f00b9a3",
+        "chosen": [
+          "o_e24b49add0892ef1dc7a5167"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_495b68b4dff7703e85a9192c",
+      "sentence": "She placed her savings at ____ by investing everything in an untested business.",
+      "choices": [
+        {
+          "id": "o_eac9284dfc021d8283c52ecc",
+          "word": "hazard"
+        },
+        {
+          "id": "o_758c6f887a959e1df5589933",
+          "word": "procedure"
+        },
+        {
+          "id": "o_87f20fb9d6770d2159b5647a",
+          "word": "drama"
+        },
+        {
+          "id": "o_f13cf6c87d20b9ec24413efe",
+          "word": "property"
+        }
+      ],
+      "entryId": "hazard",
+      "entryHash": "c05fee6dc1b517116ad7b4248150386621e5e1f07cd1b5da916b26b1af61366e",
+      "review": {
+        "id": "c_495b68b4dff7703e85a9192c",
+        "chosen": [
+          "o_eac9284dfc021d8283c52ecc"
+        ],
+        "reason": "At hazard is an established but formal expression meaning at risk; the other nouns do not fit this construction."
+      }
+    },
+    {
+      "id": "c_6ba278302f4b53c45b253147",
+      "sentence": "The helmet covered his ____, protecting his skull while leaving his neck exposed.",
+      "choices": [
+        {
+          "id": "o_5d40abe75d13fc7fdf91dc74",
+          "word": "item"
+        },
+        {
+          "id": "o_8a1643f71be8651427b60c68",
+          "word": "property"
+        },
+        {
+          "id": "o_38a7dbfcd225353f88c49469",
+          "word": "head"
+        },
+        {
+          "id": "o_58a19000b11fb220ccb9aeb8",
+          "word": "editor"
+        }
+      ],
+      "entryId": "head",
+      "entryHash": "076843d2f9f3e6cd4e29403b0fb1653c04b26eaf6a7215a4b04bc012130be3d9",
+      "review": {
+        "id": "c_6ba278302f4b53c45b253147",
+        "chosen": [
+          "o_38a7dbfcd225353f88c49469"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_5c553ecdcbcd0e7172977ccf",
+      "sentence": "The climbers put their lives at ____ by crossing ice already splitting beneath them.",
+      "choices": [
+        {
+          "id": "o_11797d06c2ddc8464fdc1352",
+          "word": "hazard"
+        },
+        {
+          "id": "o_74dac780e96d994fc3ea4543",
+          "word": "drama"
+        },
+        {
+          "id": "o_9839352c9015a6aab408a52a",
+          "word": "procedure"
+        },
+        {
+          "id": "o_af7fe16c99a11bce0750dae8",
+          "word": "property"
+        }
+      ],
+      "entryId": "hazard",
+      "entryHash": "c05fee6dc1b517116ad7b4248150386621e5e1f07cd1b5da916b26b1af61366e",
+      "review": {
+        "id": "c_5c553ecdcbcd0e7172977ccf",
+        "chosen": [
+          "o_11797d06c2ddc8464fdc1352"
+        ],
+        "reason": "At hazard is an established but formal expression meaning at risk; the other nouns do not fit this construction."
+      }
+    },
+    {
+      "id": "c_274ba94933d5a486c989c8cd",
+      "sentence": "Through the morning ____, the opposite shore looked faint rather than completely invisible.",
+      "choices": [
+        {
+          "id": "o_31d8fa15a35bfc381ee3b1bf",
+          "word": "property"
+        },
+        {
+          "id": "o_8b59d8d9ae3f9553a4222a7a",
+          "word": "haze"
+        },
+        {
+          "id": "o_ffd0e4b3cb01e85cab5ad280",
+          "word": "item"
+        },
+        {
+          "id": "o_52c6b4dd2f7a909ab9a0e28f",
+          "word": "depth"
+        }
+      ],
+      "entryId": "haze",
+      "entryHash": "970deb9f1ecb26149cba8465e19295d4632c83df26a77b2bbee5868c9c866b01",
+      "review": {
+        "id": "c_274ba94933d5a486c989c8cd",
+        "chosen": [
+          "o_8b59d8d9ae3f9553a4222a7a"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_accf12ad367ca6f2a7be803e",
+      "sentence": "A pale ____ hung over the valley, blurring distant trees without completely hiding them.",
+      "choices": [
+        {
+          "id": "o_07b1ac31ee4dcc7dad667565",
+          "word": "haze"
+        },
+        {
+          "id": "o_5f29f59c38c0d2c2a361bf25",
+          "word": "item"
+        },
+        {
+          "id": "o_ce1df790b903e0b964e85adb",
+          "word": "depth"
+        },
+        {
+          "id": "o_268fd22afabd2624ec3890b6",
+          "word": "property"
+        }
+      ],
+      "entryId": "haze",
+      "entryHash": "970deb9f1ecb26149cba8465e19295d4632c83df26a77b2bbee5868c9c866b01",
+      "review": {
+        "id": "c_accf12ad367ca6f2a7be803e",
+        "chosen": [
+          "o_07b1ac31ee4dcc7dad667565"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_aed42b74713f336eb3c74061",
+      "sentence": "A thin ____ softened the mountain outlines, though we could still see their peaks.",
+      "choices": [
+        {
+          "id": "o_249b3691c3f5a812430957a5",
+          "word": "haze"
+        },
+        {
+          "id": "o_41f48094a05e12749b519dac",
+          "word": "depth"
+        },
+        {
+          "id": "o_33defbf0c46c8516323f672d",
+          "word": "property"
+        },
+        {
+          "id": "o_589b66d174f9e779dbbd1b5c",
+          "word": "item"
+        }
+      ],
+      "entryId": "haze",
+      "entryHash": "970deb9f1ecb26149cba8465e19295d4632c83df26a77b2bbee5868c9c866b01",
+      "review": {
+        "id": "c_aed42b74713f336eb3c74061",
+        "chosen": [
+          "o_249b3691c3f5a812430957a5"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_b473b567620dbd9979735be0",
+      "sentence": "The editor rewrote the ____ to summarize the article's main news in just six words.",
+      "choices": [
+        {
+          "id": "o_f9e23a7de5809bee09cca3d4",
+          "word": "headline"
+        },
+        {
+          "id": "o_0e8d804dc2ca2d693c472839",
+          "word": "signature"
+        },
+        {
+          "id": "o_96845181cc69f3010cf3b3df",
+          "word": "process"
+        },
+        {
+          "id": "o_4f78500ac1a80c101c472d9c",
+          "word": "tone"
+        }
+      ],
+      "entryId": "headline",
+      "entryHash": "25cb01eedb021469bc67ebc9b13fe20d27f2c3937eeb67d633d41c3f08b557c5",
+      "review": {
+        "id": "c_b473b567620dbd9979735be0",
+        "chosen": [
+          "o_f9e23a7de5809bee09cca3d4"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_acb1b7f06daaf01221aa4311",
+      "sentence": "Doctors assess your ____ through physical examinations and tests for disease.",
+      "choices": [
+        {
+          "id": "o_91397e04b69e82efa2327043",
+          "word": "privacy"
+        },
+        {
+          "id": "o_24302f9fdb8482cd228718ac",
+          "word": "health"
+        },
+        {
+          "id": "o_259dbadf23041a5ce23831ba",
+          "word": "responsibility"
+        },
+        {
+          "id": "o_c7f000e6f69f3f71f9ec6da8",
+          "word": "luxury"
+        }
+      ],
+      "entryId": "health",
+      "entryHash": "a1cde331e9f66702f84a0a11b0ea979e37e1a73c7ff57b1a3d5e0041b64a3184",
+      "review": {
+        "id": "c_acb1b7f06daaf01221aa4311",
+        "chosen": [
+          "o_24302f9fdb8482cd228718ac"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_84f363caf6753c50f41994ea",
+      "sentence": "The sand formed a cone-shaped ____, with loose grains sliding down its sides.",
+      "choices": [
+        {
+          "id": "o_0f98ca67c4989fa68d0535fc",
+          "word": "luxury"
+        },
+        {
+          "id": "o_a5422012d35cf0c893838281",
+          "word": "signature"
+        },
+        {
+          "id": "o_549bdea6f3a0fc15ec2d0168",
+          "word": "process"
+        },
+        {
+          "id": "o_e0f5b98ee53c27a3094124ff",
+          "word": "heap"
+        }
+      ],
+      "entryId": "heap",
+      "entryHash": "5e0ecf6639143bdb7cc15c11cc8ab8c05e6a250b59ed36a5616969166abf6fd7",
+      "review": {
+        "id": "c_84f363caf6753c50f41994ea",
+        "chosen": [
+          "o_e0f5b98ee53c27a3094124ff"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_eed354d274ef04ed2e680a9a",
+      "sentence": "All regional offices report to our ____, the company's central command building.",
+      "choices": [
+        {
+          "id": "o_b93ff8fad39b4f6e9d777be9",
+          "word": "headquarters"
+        },
+        {
+          "id": "o_fa139e0de0ce3e7c06b7cb7a",
+          "word": "neighborhood"
+        },
+        {
+          "id": "o_adf17d7fcffcb3b4e91d8154",
+          "word": "mass"
+        },
+        {
+          "id": "o_b1fd49e2ea56e1b0c9fb8818",
+          "word": "luxury"
+        }
+      ],
+      "entryId": "headquarters",
+      "entryHash": "f3c1deb0a88b8ef79f2b6e2a5686088deb6f9b297b8b0c782452284fe274e5bd",
+      "review": {
+        "id": "c_eed354d274ef04ed2e680a9a",
+        "chosen": [
+          "o_b93ff8fad39b4f6e9d777be9"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_60c6614c25d32300b3673251",
+      "sentence": "As the school's senior leader, the ____ oversees teaching and meets parents in the main office.",
+      "choices": [
+        {
+          "id": "o_570246399db2e35906a5cdde",
+          "word": "neighborhood"
+        },
+        {
+          "id": "o_a638306520b328dfae8e54e5",
+          "word": "signature"
+        },
+        {
+          "id": "o_d031c58a2ee0b6bb0870b2c0",
+          "word": "headmaster"
+        },
+        {
+          "id": "o_fe2781fd9735f8b0630b19bb",
+          "word": "responsibility"
+        }
+      ],
+      "entryId": "headmaster",
+      "entryHash": "6303a4798e25173e4a4267d0efff218f9baf072e177c8094cb933799afff4d64",
+      "review": {
+        "id": "c_60c6614c25d32300b3673251",
+        "chosen": [
+          "o_d031c58a2ee0b6bb0870b2c0"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_2c25e24916b97ba8066cc04c",
+      "sentence": "Above the online report, the ____ announces the election result in large, bold letters.",
+      "choices": [
+        {
+          "id": "o_8459b04fcdfac00bfc120922",
+          "word": "process"
+        },
+        {
+          "id": "o_c993b9724e695da3ea1efd7a",
+          "word": "tone"
+        },
+        {
+          "id": "o_de2e843b7918d511f4291a5c",
+          "word": "headline"
+        },
+        {
+          "id": "o_4c5ade89756054a80f1350a4",
+          "word": "signature"
+        }
+      ],
+      "entryId": "headline",
+      "entryHash": "25cb01eedb021469bc67ebc9b13fe20d27f2c3937eeb67d633d41c3f08b557c5",
+      "review": {
+        "id": "c_2c25e24916b97ba8066cc04c",
+        "chosen": [
+          "o_de2e843b7918d511f4291a5c"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_8b974d307db9714b3d59dcd1",
+      "sentence": "The ____ addressed the school assembly as the school's highest-ranking teacher and leader.",
+      "choices": [
+        {
+          "id": "o_a5bc3b03e937d080e5e2acf9",
+          "word": "responsibility"
+        },
+        {
+          "id": "o_a6723892f9da3b87b724e6f9",
+          "word": "neighborhood"
+        },
+        {
+          "id": "o_03bb6d6d7ba1f2a8d5143168",
+          "word": "headmaster"
+        },
+        {
+          "id": "o_5ab35bc6908aa98cd8f211e0",
+          "word": "signature"
+        }
+      ],
+      "entryId": "headmaster",
+      "entryHash": "6303a4798e25173e4a4267d0efff218f9baf072e177c8094cb933799afff4d64",
+      "review": {
+        "id": "c_8b974d307db9714b3d59dcd1",
+        "chosen": [
+          "o_03bb6d6d7ba1f2a8d5143168"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_6114e93e9262246bb6cd8bde",
+      "sentence": "The company's ____ is its main office, where directors coordinate every branch.",
+      "choices": [
+        {
+          "id": "o_6ba7f3e2fdf32a25e18bdf48",
+          "word": "headquarters"
+        },
+        {
+          "id": "o_c7e7c7d898388259cb58c1b7",
+          "word": "luxury"
+        },
+        {
+          "id": "o_3da7ba3ec8b56e0ae06244ad",
+          "word": "mass"
+        },
+        {
+          "id": "o_b2a900cf49c7bf26afc16f88",
+          "word": "neighborhood"
+        }
+      ],
+      "entryId": "headquarters",
+      "entryHash": "f3c1deb0a88b8ef79f2b6e2a5686088deb6f9b297b8b0c782452284fe274e5bd",
+      "review": {
+        "id": "c_6114e93e9262246bb6cd8bde",
+        "chosen": [
+          "o_6ba7f3e2fdf32a25e18bdf48"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_350301a9cad52bcbdc6d5e22",
+      "sentence": "Our ____ leads this secondary school and appoints the teachers who work here.",
+      "choices": [
+        {
+          "id": "o_ecd41d8b0af98c658ad60a16",
+          "word": "responsibility"
+        },
+        {
+          "id": "o_0abb7197b9d9df1c3183aecc",
+          "word": "headmaster"
+        },
+        {
+          "id": "o_fc6f987dfa6ab577ff5349d7",
+          "word": "signature"
+        },
+        {
+          "id": "o_2829c4991abdca0748ff1281",
+          "word": "neighborhood"
+        }
+      ],
+      "entryId": "headmaster",
+      "entryHash": "6303a4798e25173e4a4267d0efff218f9baf072e177c8094cb933799afff4d64",
+      "review": {
+        "id": "c_350301a9cad52bcbdc6d5e22",
+        "chosen": [
+          "o_0abb7197b9d9df1c3183aecc"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_a683737de4b836565422c344",
+      "sentence": "Regular exercise protects your ____, keeping your body strong and free from disease.",
+      "choices": [
+        {
+          "id": "o_49e2e939bacf4e32d77ea325",
+          "word": "luxury"
+        },
+        {
+          "id": "o_de99e5e8e1a2d29f628fb7f5",
+          "word": "responsibility"
+        },
+        {
+          "id": "o_d6d7e623c58b2e83abfb8afd",
+          "word": "health"
+        },
+        {
+          "id": "o_db5edbd0d2bca754ed8965a5",
+          "word": "privacy"
+        }
+      ],
+      "entryId": "health",
+      "entryHash": "a1cde331e9f66702f84a0a11b0ea979e37e1a73c7ff57b1a3d5e0041b64a3184",
+      "review": {
+        "id": "c_a683737de4b836565422c344",
+        "chosen": [
+          "o_d6d7e623c58b2e83abfb8afd"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_ad2a21699b3f88d29469cac0",
+      "sentence": "Printed above the front-page article, the ____ summarizes the news in huge letters.",
+      "choices": [
+        {
+          "id": "o_257598aa33bf11068c8367a3",
+          "word": "process"
+        },
+        {
+          "id": "o_82291d1b7d66ef178f64cddb",
+          "word": "headline"
+        },
+        {
+          "id": "o_994ee62dab543719cfe1ebe4",
+          "word": "tone"
+        },
+        {
+          "id": "o_c87ef90dbaa6828e33288b4d",
+          "word": "signature"
+        }
+      ],
+      "entryId": "headline",
+      "entryHash": "25cb01eedb021469bc67ebc9b13fe20d27f2c3937eeb67d633d41c3f08b557c5",
+      "review": {
+        "id": "c_ad2a21699b3f88d29469cac0",
+        "chosen": [
+          "o_82291d1b7d66ef178f64cddb"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_310f1e38063f49268e3c99c7",
+      "sentence": "She swept the scattered leaves into a ____, piling them loosely beside the gate.",
+      "choices": [
+        {
+          "id": "o_ce6b3aad2b266174d344ec85",
+          "word": "heap"
+        },
+        {
+          "id": "o_6f4d7498666e239d9f7d694f",
+          "word": "signature"
+        },
+        {
+          "id": "o_55c6aa2a84462d1b0cce202e",
+          "word": "process"
+        },
+        {
+          "id": "o_b75218ccebe216f613f6a928",
+          "word": "luxury"
+        }
+      ],
+      "entryId": "heap",
+      "entryHash": "5e0ecf6639143bdb7cc15c11cc8ab8c05e6a250b59ed36a5616969166abf6fd7",
+      "review": {
+        "id": "c_310f1e38063f49268e3c99c7",
+        "chosen": [
+          "o_ce6b3aad2b266174d344ec85"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_f0d9d3e73b5c510d357b65a5",
+      "sentence": "A ____ of dirty clothes lay piled on the floor, with socks sticking out.",
+      "choices": [
+        {
+          "id": "o_05869121ee5239b561e700cc",
+          "word": "signature"
+        },
+        {
+          "id": "o_2b416336154b86e630047fa1",
+          "word": "heap"
+        },
+        {
+          "id": "o_b0fc6eb80d4def0109676cc1",
+          "word": "luxury"
+        },
+        {
+          "id": "o_86fd871d5b377e26673dc96b",
+          "word": "process"
+        }
+      ],
+      "entryId": "heap",
+      "entryHash": "5e0ecf6639143bdb7cc15c11cc8ab8c05e6a250b59ed36a5616969166abf6fd7",
+      "review": {
+        "id": "c_f0d9d3e73b5c510d357b65a5",
+        "chosen": [
+          "o_2b416336154b86e630047fa1"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_5cb27cacde4f06bc43d3cb5c",
+      "sentence": "Good ____ means your body functions well, without illness or injury.",
+      "choices": [
+        {
+          "id": "o_264d94125b9161667c5d43aa",
+          "word": "health"
+        },
+        {
+          "id": "o_14b0adfa4bdb392a2717f50c",
+          "word": "privacy"
+        },
+        {
+          "id": "o_e05fa9dbd6cbdcd2ae72eb60",
+          "word": "responsibility"
+        },
+        {
+          "id": "o_46fa23dc6c51b9d746f82168",
+          "word": "luxury"
+        }
+      ],
+      "entryId": "health",
+      "entryHash": "a1cde331e9f66702f84a0a11b0ea979e37e1a73c7ff57b1a3d5e0041b64a3184",
+      "review": {
+        "id": "c_5cb27cacde4f06bc43d3cb5c",
+        "chosen": [
+          "o_264d94125b9161667c5d43aa"
+        ],
+        "reason": ""
+      }
+    },
+    {
+      "id": "c_a1922c114f9ab0eda672cf63",
+      "sentence": "Their ____ houses the chief executive and serves as the organization's main administrative center.",
+      "choices": [
+        {
+          "id": "o_48a5c9ab35cf24ae6e4f94f7",
+          "word": "luxury"
+        },
+        {
+          "id": "o_c8cc968556f637c0f5c7cf9d",
+          "word": "mass"
+        },
+        {
+          "id": "o_117aed817f1ab88736951faa",
+          "word": "headquarters"
+        },
+        {
+          "id": "o_de3ac39b5f18e5ec26d34095",
+          "word": "neighborhood"
+        }
+      ],
+      "entryId": "headquarters",
+      "entryHash": "f3c1deb0a88b8ef79f2b6e2a5686088deb6f9b297b8b0c782452284fe274e5bd",
+      "review": {
+        "id": "c_a1922c114f9ab0eda672cf63",
+        "chosen": [
+          "o_117aed817f1ab88736951faa"
+        ],
+        "reason": ""
+      }
+    }
+  ],
+  "limitations": [
+    "Agent review is not human approval.",
+    "This checks the first completed double-cue chunk and is not a population error-rate estimate.",
+    "Three at hazard contexts are grammatical but formal; style remarks are retained in the judgement rows."
+  ]
+}

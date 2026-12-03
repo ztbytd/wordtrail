@@ -1,0 +1,98 @@
+[
+  {
+    "id": "decline",
+    "word": "decline",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dɪˈklaɪn/",
+      "uk": "/dɪˈklaɪn/"
+    },
+    "forms": [
+      "declines"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "decline",
+        "pos": "n.",
+        "meaning": "衰退",
+        "contexts": [
+          {
+            "cloze": "The industry entered a long ____ as factories closed and orders kept falling.",
+            "translation": "随着工厂关闭、订单持续减少，这个行业进入了漫长的衰退期。",
+            "level": 1
+          },
+          {
+            "cloze": "After years of growth, the economy slipped into ____, with output falling each quarter.",
+            "translation": "经过多年的增长，经济陷入衰退，产出每个季度都在下降。",
+            "level": 2
+          },
+          {
+            "cloze": "Falling from first place to last marked a steady ____ in the team's performance.",
+            "translation": "从第一名跌到最后一名，表明这支球队的表现持续下滑。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "grant",
+          "alarm",
+          "fantasy"
+        ],
+        "collocations": [
+          "economic decline",
+          "a steady decline",
+          "in decline"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bill",
+    "word": "bill",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bɪl/",
+      "uk": "/bɪl/"
+    },
+    "forms": [
+      "bills"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "bill",
+        "pos": "n.",
+        "meaning": "帐单",
+        "contexts": [
+          {
+            "cloze": "The waiter brought our ____ listing everything we had eaten and its cost.",
+            "translation": "服务员拿来了我们的帐单，上面列着我们吃过的所有东西及其价格。",
+            "level": 1
+          },
+          {
+            "cloze": "Our electricity ____ shows how much we owe for last month's usage.",
+            "translation": "我们的电费帐单显示了上个月用电需要支付的金额。",
+            "level": 2
+          },
+          {
+            "cloze": "After dessert, we asked the waiter for the ____ and paid before leaving.",
+            "translation": "吃完甜点后，我们向服务员要了帐单，并在离开前付了款。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "contract",
+          "grant",
+          "archive"
+        ],
+        "collocations": [
+          "pay a bill",
+          "an electricity bill",
+          "ask for the bill"
+        ]
+      }
+    ]
+  }
+]

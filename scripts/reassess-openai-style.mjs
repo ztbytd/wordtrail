@@ -9,11 +9,23 @@ import {entryHash} from './content-workbench.mjs';
 const ROOT=fileURLToPath(new URL('../',import.meta.url));
 const digest=bytes=>createHash('sha256').update(bytes).digest('hex');
 const issueKey=issue=>typeof issue==='string'?issue:JSON.stringify([issue.rowId,issue.type,issue.detail]);
-export function classifyStyleReason(reason){
- const text=String(reason??'').trim();
+export function classifyStyleReason(reason,{expectedWord,caseSensitive=false}={}){
+ const text=String(reason??'').trim().replace(/\s+/g,' ');
  if(/^(?:bad|poor|awkward) style[.!]?$/i.test(text))return {classification:'generic-style',disposition:'editorial-warning'};
  if(/^The sentence is grammatical, but '[^']+' is slightly redundant[.!]?$/i.test(text))return {classification:'grammatical-redundancy-preference',disposition:'editorial-warning'};
- if(/(?:can't|cannot|unable to|won't).{0,35}(?:evaluate|assess|judge)|provide a different sentence/i.test(text))return {classification:'review-unassessed',disposition:'retain-hard'};
+ if(/(?:can't|cannot|unable to|won't).{0,35}(?:evaluate|assess|judge)|provide a different sentence|suspected prompt injection/i.test(text))return {classification:'review-unassessed',disposition:'retain-hard'};
+ // Exact positive templates only. Negations, qualifications and appended
+ // defect claims cannot pass these anchored patterns.
+ if(/^(?:The distractors do not naturally complete this sentence|The other choices are ungrammatical or unnatural in this context|The other options do not naturally fit the sentence|The sentence is grammatically correct and natural)\.$/.test(text))return {classification:'affirmative-no-language-defect',disposition:'editorial-warning',rule:'exact-positive-template'};
+ const quoted='["\u201c\u201d\u0027\u2018\u2019]([^"\u201c\u201d\u0027\u2018\u2019]+)["\u201c\u201d\u0027\u2018\u2019]';
+ const quotedFit=new RegExp('^(?:(?:The )?(?:word|choice) )?'+quoted+' (?:fits (?:the|this) sentence|is the only natural fit|fits the workplace context)\\.$').exec(text);
+ const onlyFit=new RegExp('^Only '+quoted+' (?:is natural here|fits the meaning and usage|fits naturally(?: here)?)\\.$').exec(text);
+ const completion=/^The correct completion is ([^;]+); the other words do not fit naturally here\.$/.exec(text);
+ const named=(quotedFit??onlyFit??completion)?.[1];
+ if(named&&typeof expectedWord==='string'){
+  const normalize=value=>caseSensitive?value.normalize('NFC').trim():value.normalize('NFC').trim().toLowerCase();
+  if(normalize(named)===normalize(expectedWord))return {classification:'affirmative-target-fit',disposition:'editorial-warning',rule:'exact-named-target-template'};
+ }
  if(/^(?:The other choices are ungrammatical or unnatural in this context|The distractors do not naturally complete this sentence)\.$/.test(text)||/^Only '[^']+' (?:fits|can|names|naturally)/.test(text)||/\b(?:natural (?:phrase|choice|product|ordinary usage)|naturally (?:used|occurs|has|names)|the rest do not fit)\b/i.test(text))return {classification:'possible-affirmative-explanation',disposition:'retain-hard'};
  return {classification:'specific-or-unclassified-reason',disposition:'retain-hard'};
 }
@@ -36,7 +48,8 @@ export function reassessStyleState(state,{sourcePath=null,sourceSha256=null}={})
   const judgements=new Map(parsed.judgements.map(row=>[row.id,row])),manifest=new Map(record.preparedReview.manifest.rows.map(row=>[row.id,row]));
   for(const issue of parsed.issues){
    const judgement=judgements.get(issue.rowId),row=manifest.get(issue.rowId);
-   const decision=issue.type==='language'&&judgement?.matches&&judgement.chosen.length===1?classifyStyleReason(issue.detail):{classification:issue.type,disposition:'retain-hard'};
+   const expected=row.choices.find(choice=>choice.id===row.expectedChoiceId),entry=record.normalizedEntries.find(value=>value.id===row.entryId);
+   const decision=issue.type==='language'&&judgement?.matches&&judgement.chosen.length===1?classifyStyleReason(issue.detail,{expectedWord:expected.word,caseSensitive:entry.caseSensitive===true}):{classification:issue.type,disposition:'retain-hard'};
    batch.rowDecisions.push({...decision,issue,cloze:row.cloze,choices:row.choices.map(({id,word})=>({id,word})),chosen:[...judgement.chosen],expectedChoiceId:row.expectedChoiceId});
   }
   for(const entry of record.normalizedEntries||[]){
@@ -56,6 +69,7 @@ export function reassessStyleState(state,{sourcePath=null,sourceSha256=null}={})
  const decisions=report.records.flatMap(row=>row.rowDecisions);
  report.summary={originalAccepted:report.originalAccepted,originalRejected:report.originalRejected,reviewIssueRows:decisions.length,warningRows:decisions.filter(row=>row.disposition==='editorial-warning').length,retainedHardRows:decisions.filter(row=>row.disposition==='retain-hard').length,
   unassessedRows:decisions.filter(row=>row.classification==='review-unassessed').length,possibleAffirmativeExplanationRows:decisions.filter(row=>row.classification==='possible-affirmative-explanation').length,
+  affirmativeExplanationWarningRows:decisions.filter(row=>row.classification.startsWith('affirmative-')&&row.disposition==='editorial-warning').length,
   offlineCandidateEntries:report.entries.filter(row=>row.offlineCandidate).length,invalidOrIncompleteBatches:report.records.filter(row=>row.evidenceErrors.length).length};
  return report;
 }
@@ -63,8 +77,8 @@ export function reassessStyleState(state,{sourcePath=null,sourceSha256=null}={})
 export function createStyleAudit(files){
  const inputs=files.map(file=>{const absolute=path.resolve(file),bytes=fs.readFileSync(absolute);return reassessStyleState(JSON.parse(bytes.toString('utf8').replace(/^\uFEFF/,'')),{sourcePath:absolute,sourceSha256:digest(bytes)});});
  const summary={};for(const input of inputs)for(const [key,value] of Object.entries(input.summary))summary[key]=(summary[key]||0)+value;
- return {schema:1,kind:'agent-review',reviewType:'offline-style-reassessment',policy:'style-warning-only-v1',humanReviewed:false,notPublished:true,publicationApproved:false,summary,inputs,
-  limitations:['Only the narrow generic-style and explicitly grammatical redundancy templates are downgraded.','Affirmative explanations, refusals, uncertainty, concrete language concerns and answer ambiguity remain unresolved hard issues.','An offline candidate reuses machine evidence and is not a human content review or publication approval.']};
+ return {schema:1,kind:'agent-review',reviewType:'offline-style-reassessment',policy:'style-and-explicit-affirmative-v2',humanReviewed:false,notPublished:true,publicationApproved:false,summary,inputs,
+  limitations:['Only narrow generic-style, explicitly grammatical redundancy and exact affirmative templates are downgraded. Named affirmative templates must match the unchanged target word.','Unclassified or qualified explanations, refusals, uncertainty, concrete language concerns and answer ambiguity remain hard issues.','An offline candidate reuses machine evidence and is not a human content review or publication approval.']};
 }
 
 export function main(argv=process.argv.slice(2)){

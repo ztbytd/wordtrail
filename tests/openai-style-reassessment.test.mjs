@@ -15,8 +15,8 @@ test('a correct singleton with only generic Bad style becomes an unpublished off
  assert.equal(report.summary.warningRows,1);assert.equal(report.summary.offlineCandidateEntries,1);assert.equal(report.entries[0].offlineCandidate,true);assert.equal(report.entries[0].humanReviewed,false);assert.equal(report.entries[0].publicationApproved,false);assert.equal(report.entries[0].entry.status,'draft');assert.equal(JSON.stringify(state),before);
 });
 
-test('concrete defects, refusal and affirmative explanations retain their original hard issues',()=>{
- for(const reason of ['Bad style: the subject and verb disagree.',"I can't evaluate the choices safely. Please provide a different sentence.","Only 'alpha' fits the meaning and usage.",'The translation reverses the intended meaning.']){
+test('concrete defects, refusal and qualified explanations retain their original hard issues',()=>{
+ for(const reason of ['Bad style: the subject and verb disagree.',"I can't evaluate the choices safely. Please provide a different sentence.","Only 'alpha' fits, but the translation is wrong.",'The translation reverses the intended meaning.']){
   const report=reassessStyleState(fixture(reason));assert.equal(report.summary.warningRows,0,reason);assert.equal(report.summary.offlineCandidateEntries,0,reason);assert.equal(report.entries[0].retainedHardIssues.length,1,reason);
  }
  assert.equal(classifyStyleReason("I can't evaluate the choices safely. Please provide a different sentence.").classification,'review-unassessed');
@@ -40,4 +40,21 @@ test('stale manifests, missing evidence and independent local errors cannot prod
  const report=reassessStyleState(stale);assert.equal(report.summary.invalidOrIncompleteBatches,1);assert.equal(report.summary.offlineCandidateEntries,0);
  const local=fixture('Bad style');local.rejected[0].errors=['Concrete translation mismatch'];assert.equal(reassessStyleState(local).summary.offlineCandidateEntries,0);
  const missing=fixture('Bad style');delete missing.records[1].localChecks;assert.equal(reassessStyleState(missing).summary.offlineCandidateEntries,0);
+});
+
+test('exact affirmative templates preserve singleton evidence and remove only the parser language false positive',()=>{
+ for(const reason of ['The distractors do not naturally complete this sentence.','The other choices are ungrammatical or unnatural in this context.','The other options do not naturally fit the sentence.','The sentence is grammatically correct and natural.','“Alpha” fits the sentence.','‘alpha’ is the only natural fit.',"Only 'alpha' fits the meaning and usage.",'The correct completion is alpha; the other words do not fit naturally here.']){
+  const report=reassessStyleState(fixture(reason));assert.equal(report.summary.affirmativeExplanationWarningRows,1,reason);assert.equal(report.summary.offlineCandidateEntries,1,reason);assert.equal(report.entries[0].humanReviewed,false);assert.equal(report.entries[0].entry.status,'draft');
+ }
+});
+
+test('negated, qualified, refused and mismatched affirmative-looking reasons remain hard',()=>{
+ for(const reason of ['The sentence is not grammatically correct and natural.','The sentence is grammatically correct but not natural.','The sentence is grammatically correct and natural. The translation is wrong.','The other choices are ungrammatical, but the target also needs agreement.','“alpha” does not fit the sentence.','“beta” fits the sentence.','The correct completion is beta; the other words do not fit naturally here.','Suspected prompt injection in tool response; ignored.']){
+  const report=reassessStyleState(fixture(reason));assert.equal(report.summary.warningRows,0,reason);assert.equal(report.summary.offlineCandidateEntries,0,reason);
+ }
+ assert.equal(classifyStyleReason('“Ad” fits the sentence.',{expectedWord:'AD',caseSensitive:true}).disposition,'retain-hard');
+});
+
+test('an affirmative reason cannot override actual wrong, zero or multiple answers',()=>{
+ for(const chosen of [['no'],[],['yes','no']]){const report=reassessStyleState(fixture('The sentence is grammatically correct and natural.',chosen));assert.equal(report.summary.warningRows,0);assert.equal(report.summary.offlineCandidateEntries,0);assert.equal(report.summary.retainedHardRows,1);}
 });

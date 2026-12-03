@@ -1,0 +1,946 @@
+[
+  {
+    "id": "heart",
+    "word": "heart",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɑrt/",
+      "uk": "/hɑːt/"
+    },
+    "forms": [
+      "hearts"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "heart",
+        "pos": "n.",
+        "meaning": "心",
+        "contexts": [
+          {
+            "cloze": "The ____ pumps blood through arteries and has four chambers.",
+            "translation": "心通过动脉泵送血液，并且有四个腔室。",
+            "level": 1
+          },
+          {
+            "cloze": "Your ____ beats inside your chest, sending blood around your body.",
+            "translation": "你的心在胸腔内跳动，将血液输送到全身。",
+            "level": 2
+          },
+          {
+            "cloze": "The human ____ is a muscular organ roughly the size of a fist.",
+            "translation": "人的心是一个大约拳头大小的肌肉器官。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rate",
+          "failure",
+          "personnel"
+        ],
+        "collocations": [
+          "heart disease",
+          "heart surgery",
+          "a healthy heart"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heat",
+    "word": "heat",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hiːt/",
+      "uk": "/hiːt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "heat",
+        "pos": "n.",
+        "meaning": "热",
+        "contexts": [
+          {
+            "cloze": "Metal conducts ____ from the hot end toward the cold end.",
+            "translation": "金属将热从温度较高的一端传向温度较低的一端。",
+            "level": 1
+          },
+          {
+            "cloze": "The stove gives off ____, raising the temperature of the kitchen.",
+            "translation": "炉子散发出热，使厨房的温度升高。",
+            "level": 2
+          },
+          {
+            "cloze": "Ice absorbs ____ as it melts, even while its temperature stays constant.",
+            "translation": "冰在融化时会吸收热，即使其温度保持不变。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rate",
+          "failure",
+          "fund"
+        ],
+        "collocations": [
+          "give off heat",
+          "absorb heat",
+          "intense heat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heaven",
+    "word": "heaven",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈhevən/",
+      "uk": "/ˈhevən/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "heaven",
+        "pos": "n.",
+        "meaning": "天堂",
+        "contexts": [
+          {
+            "cloze": "In Christian belief, ____ is God's home, where the faithful live after death.",
+            "translation": "在基督教信仰中，天堂是上帝的居所，信徒死后在那里生活。",
+            "level": 1
+          },
+          {
+            "cloze": "She believes angels live in ____ and that good souls go there after death.",
+            "translation": "她相信天使住在天堂，善良的灵魂死后也会去那里。",
+            "level": 2
+          },
+          {
+            "cloze": "The preacher described ____ as an eternal home with God after death.",
+            "translation": "传教士将天堂描述为死后与上帝同在的永恒家园。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "freedom",
+          "adventure",
+          "employment"
+        ],
+        "collocations": [
+          "go to heaven",
+          "enter heaven",
+          "the gates of heaven"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hectare",
+    "word": "hectare",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈhekter/",
+      "uk": "/ˈhekteə/"
+    },
+    "forms": [
+      "hectares"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hectare",
+        "pos": "n.",
+        "meaning": "公顷",
+        "contexts": [
+          {
+            "cloze": "One ____ equals ten thousand square meters, measuring area rather than length.",
+            "translation": "一公顷等于一万平方米，衡量的是面积而不是长度。",
+            "level": 1
+          },
+          {
+            "cloze": "A square field measuring one ____ has sides of one hundred meters.",
+            "translation": "一块面积为一公顷的正方形田地，每条边长一百米。",
+            "level": 2
+          },
+          {
+            "cloze": "As a metric unit of land area, a ____ equals roughly two and a half acres.",
+            "translation": "作为土地面积的公制单位，一公顷大约等于二点五英亩。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rate",
+          "fund",
+          "schedule"
+        ],
+        "collocations": [
+          "one hectare of land",
+          "per hectare",
+          "a hectare of farmland"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hedge",
+    "word": "hedge",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hedʒ/",
+      "uk": "/hedʒ/"
+    },
+    "forms": [
+      "hedges"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hedge",
+        "pos": "n.",
+        "meaning": "树篱",
+        "contexts": [
+          {
+            "cloze": "The gardener trimmed the ____, a living boundary made of closely planted bushes.",
+            "translation": "园丁修剪了树篱，这是一道由密植灌木构成的活围栏。",
+            "level": 1
+          },
+          {
+            "cloze": "A dense ____ of thorny shrubs separates our garden from the road.",
+            "translation": "一道由带刺灌木组成的茂密树篱将我们的花园与道路隔开。",
+            "level": 2
+          },
+          {
+            "cloze": "We planted a ____ along the boundary, choosing evergreen bushes for year-round leaves.",
+            "translation": "我们沿边界种了一道树篱，选用常绿灌木以便全年都有绿叶。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "fund",
+          "personnel",
+          "schedule"
+        ],
+        "collocations": [
+          "trim a hedge",
+          "plant a hedge",
+          "a thick hedge"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "help",
+    "word": "help",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɛlp/",
+      "uk": "/help/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "help",
+        "pos": "n.",
+        "meaning": "帮忙",
+        "contexts": [
+          {
+            "cloze": "Please give me some ____ by holding this ladder steady while I climb.",
+            "translation": "请帮我个忙，在我往上爬时扶稳这把梯子。",
+            "level": 1
+          },
+          {
+            "cloze": "With your ____ carrying these boxes, I can finish without hiring movers.",
+            "translation": "有你帮忙搬这些箱子，我不用雇搬运工就能搬完。",
+            "level": 2
+          },
+          {
+            "cloze": "I need practical ____ lifting this piano, not advice about where it belongs.",
+            "translation": "我需要有人实际帮忙抬这架钢琴，而不是建议我把它放在哪里。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "lifetime",
+          "theory",
+          "software"
+        ],
+        "collocations": [
+          "ask for help",
+          "offer help",
+          "help with housework"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hen",
+    "word": "hen",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɛn/",
+      "uk": "/hen/"
+    },
+    "forms": [
+      "hens"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hen",
+        "pos": "n.",
+        "meaning": "母鸡",
+        "contexts": [
+          {
+            "cloze": "The ____ lays eggs and clucks beside the rooster in our chicken coop.",
+            "translation": "这只母鸡会下蛋，还在我们鸡舍里的公鸡旁边咯咯叫。",
+            "level": 1
+          },
+          {
+            "cloze": "A female chicken is a ____, and this one lays brown eggs.",
+            "translation": "雌性的鸡叫母鸡，而这只下的是褐色的蛋。",
+            "level": 2
+          },
+          {
+            "cloze": "This ____ spreads her wings over her chicks and clucks softly.",
+            "translation": "这只母鸡张开翅膀护住小鸡，轻轻地咯咯叫。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "lawyer",
+          "committee",
+          "castle"
+        ],
+        "collocations": [
+          "a laying hen",
+          "a broody hen",
+          "a hen and her chicks"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "herd",
+    "word": "herd",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɝd/",
+      "uk": "/hɜːd/"
+    },
+    "forms": [
+      "herds"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "herd",
+        "pos": "n.",
+        "meaning": "兽群",
+        "contexts": [
+          {
+            "cloze": "The cattle form a single ____ and graze together across the plain.",
+            "translation": "这些牛组成一个牛群，一起在平原上吃草。",
+            "level": 1
+          },
+          {
+            "cloze": "A ____ of elephants moves together, with calves sheltered among the adults.",
+            "translation": "一群大象一起移动，幼象受到周围成年象的保护。",
+            "level": 2
+          },
+          {
+            "cloze": "The farmer counts each cow in the ____ before leading the cattle home.",
+            "translation": "农民在把牛带回家之前，清点了牛群中的每一头牛。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "committee",
+          "cycle",
+          "lawyer"
+        ],
+        "collocations": [
+          "a herd of cattle",
+          "a herd of elephants",
+          "a large herd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heritage",
+    "word": "heritage",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈherətɪdʒ/",
+      "uk": "/ˈherɪtɪdʒ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "heritage",
+        "pos": "n.",
+        "meaning": "遗产（世代传承的文化、传统等）",
+        "contexts": [
+          {
+            "cloze": "These ancestral songs form our cultural ____, passed down through many generations.",
+            "translation": "这些祖辈的歌曲构成了我们的文化遗产，已经传承了许多代。",
+            "level": 1
+          },
+          {
+            "cloze": "Preserve our shared ____ by teaching children the language and customs of their ancestors.",
+            "translation": "通过教孩子们祖辈的语言和习俗，保护我们共同的文化遗产。",
+            "level": 2
+          },
+          {
+            "cloze": "The festival celebrates our cultural ____ through traditional dances inherited from our ancestors.",
+            "translation": "这个节日通过祖辈传下来的传统舞蹈，颂扬我们的文化遗产。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "theory",
+          "castle",
+          "lifetime"
+        ],
+        "collocations": [
+          "cultural heritage",
+          "preserve our heritage",
+          "a rich heritage"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hide",
+    "word": "hide",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/haɪd/",
+      "uk": "/haɪd/"
+    },
+    "forms": [
+      "hides"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hide",
+        "pos": "n.",
+        "meaning": "兽皮",
+        "contexts": [
+          {
+            "cloze": "The tanner scrapes hair from the cow's ____ before turning it into leather.",
+            "translation": "制革工人先刮去牛皮上的毛，再把它制成皮革。",
+            "level": 1
+          },
+          {
+            "cloze": "A buffalo's ____ is its thick outer skin, which can be tanned into leather.",
+            "translation": "水牛的兽皮是它厚实的外层皮肤，可以鞣制成皮革。",
+            "level": 2
+          },
+          {
+            "cloze": "Remove the ____ from the dead animal and tan it to make leather.",
+            "translation": "从死去的动物身上剥下兽皮，再将其鞣制成皮革。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "castle",
+          "software",
+          "cycle"
+        ],
+        "collocations": [
+          "a cow hide",
+          "a buffalo hide",
+          "tan a hide"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "high",
+    "word": "high",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/haɪ/",
+      "uk": "/haɪ/"
+    },
+    "forms": [
+      "highs"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "high",
+        "pos": "n.",
+        "meaning": "高度",
+        "contexts": [
+          {
+            "cloze": "The balloon rose to a ____ of three hundred metres above the ground.",
+            "translation": "气球升到了离地三百米的高度。",
+            "level": 1
+          },
+          {
+            "cloze": "At its peak, the fountain reached a ____ of thirty feet.",
+            "translation": "喷泉最高时达到了三十英尺的高度。",
+            "level": 2
+          },
+          {
+            "cloze": "The floodwater reached a ____ of two metres above the kitchen floor.",
+            "translation": "洪水达到了厨房地板以上两米的高度。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "majority",
+          "fund",
+          "section"
+        ],
+        "collocations": [
+          "reach a high of",
+          "rise to a high of"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "highlight",
+    "word": "highlight",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈhaɪ.laɪt/",
+      "uk": "/ˈhaɪ.laɪt/"
+    },
+    "forms": [
+      "highlights"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "highlight",
+        "pos": "n.",
+        "meaning": "加亮区",
+        "contexts": [
+          {
+            "cloze": "In shading, a ____ is the brightest patch where light reflects directly toward the viewer.",
+            "translation": "在明暗绘画中，加亮区是光线直接反射向观看者时形成的最亮区域。",
+            "level": 1
+          },
+          {
+            "cloze": "The painter added a white ____ to show light reflecting off the apple's shiny skin.",
+            "translation": "画家添加了一块白色加亮区，表现苹果光滑表皮反射的光。",
+            "level": 2
+          },
+          {
+            "cloze": "Leave the ____ unpainted so the white paper represents the strongest reflection on the glass.",
+            "translation": "把加亮区留白，让白纸表现玻璃上最强的反光。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "section",
+          "exit",
+          "concept"
+        ],
+        "collocations": [
+          "a bright highlight",
+          "a white highlight",
+          "paint a highlight"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "high-tech",
+    "word": "high-tech",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌhaɪˈtek/",
+      "uk": "/ˌhaɪˈtek/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "high-tech",
+        "pos": "n.",
+        "meaning": "高科技",
+        "contexts": [
+          {
+            "cloze": "Robotics and advanced microelectronics are examples of ____, rather than traditional craft.",
+            "translation": "机器人技术和先进微电子技术属于高科技，而不是传统工艺。",
+            "level": 1
+          },
+          {
+            "cloze": "The factory relies on ____, using computer-controlled lasers instead of hand tools.",
+            "translation": "这家工厂依靠高科技，使用计算机控制的激光设备，而不是手工工具。",
+            "level": 2
+          },
+          {
+            "cloze": "The museum demonstrates ____ through working robots and displays explaining artificial intelligence.",
+            "translation": "博物馆通过运转中的机器人和讲解人工智能的展品展示高科技。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "protein",
+          "concept",
+          "fund"
+        ],
+        "collocations": [
+          "invest in high-tech",
+          "rely on high-tech",
+          "the growth of high-tech"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hill",
+    "word": "hill",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɪl/",
+      "uk": "/hɪl/"
+    },
+    "forms": [
+      "hills"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hill",
+        "pos": "n.",
+        "meaning": "小山",
+        "contexts": [
+          {
+            "cloze": "A ____ is a natural rise in the land, usually lower than a mountain.",
+            "translation": "小山是地面自然隆起形成的地形，通常比大山低。",
+            "level": 1
+          },
+          {
+            "cloze": "We climbed the grassy ____ to its rounded summit above the surrounding plain.",
+            "translation": "我们爬上长满青草的小山，登上高于周围平原的圆形山顶。",
+            "level": 2
+          },
+          {
+            "cloze": "This rounded ____ rises naturally from the plain, with gentle slopes on every side.",
+            "translation": "这座圆形小山从平原上自然隆起，四面都是缓坡。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "estate",
+          "section",
+          "exit"
+        ],
+        "collocations": [
+          "climb a hill",
+          "a grassy hill",
+          "a gentle hill"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hint",
+    "word": "hint",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɪnt/",
+      "uk": "/hɪnt/"
+    },
+    "forms": [
+      "hints"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hint",
+        "pos": "n.",
+        "meaning": "暗示",
+        "contexts": [
+          {
+            "cloze": "Instead of directly asking me to leave, she dropped a ____ about how late it was.",
+            "translation": "她没有直接让我离开，而是提起时间已晚，给了我一个暗示。",
+            "level": 1
+          },
+          {
+            "cloze": "His remark about empty plates was a ____ that he wanted dinner, not a direct request.",
+            "translation": "他提起空盘子是在暗示自己想吃晚饭，而不是直接提出要求。",
+            "level": 2
+          },
+          {
+            "cloze": "She gave an indirect ____ about her preferred gift, hoping we would guess without being told.",
+            "translation": "她间接暗示了自己想要的礼物，希望不用明说我们就能猜到。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "concept",
+          "fate",
+          "majority"
+        ],
+        "collocations": [
+          "drop a hint",
+          "take a hint",
+          "a subtle hint"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hip",
+    "word": "hip",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɪp/",
+      "uk": "/hɪp/"
+    },
+    "forms": [
+      "hips"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hip",
+        "pos": "n.",
+        "meaning": "臀部",
+        "contexts": [
+          {
+            "cloze": "Your ____ is the part of your body between your waist and thigh.",
+            "translation": "臀部是身体上腰部与大腿之间的部位。",
+            "level": 1
+          },
+          {
+            "cloze": "She rested her hand on her ____, the body part just below her waist.",
+            "translation": "她把手放在臀部，也就是腰部正下方的身体部位。",
+            "level": 2
+          },
+          {
+            "cloze": "The doctor examined my left ____, where my thigh joins the side of my body.",
+            "translation": "医生检查了我的左侧臀部，也就是大腿与身体侧面相连的部位。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "diamond",
+          "element",
+          "foundation"
+        ],
+        "collocations": [
+          "left hip",
+          "hip pain",
+          "hands on hips"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "history",
+    "word": "history",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈhɪstəri/",
+      "uk": "/ˈhɪstəri/"
+    },
+    "forms": [
+      "histories"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "history",
+        "pos": "n.",
+        "meaning": "历史",
+        "contexts": [
+          {
+            "cloze": "Our ____ teacher explains past events, from ancient wars to the rise of modern nations.",
+            "translation": "我们的历史老师讲解过去的事件，从古代战争到现代国家的兴起。",
+            "level": 1
+          },
+          {
+            "cloze": "In ____ class, we study how people lived centuries ago and why their societies changed.",
+            "translation": "在历史课上，我们研究几个世纪前人们如何生活，以及他们的社会为何发生变化。",
+            "level": 2
+          },
+          {
+            "cloze": "The museum teaches local ____ through displays showing how this town developed over several centuries.",
+            "translation": "这座博物馆通过展示小镇几个世纪以来的发展过程，介绍当地历史。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "investigation",
+          "foundation",
+          "certificate"
+        ],
+        "collocations": [
+          "ancient history",
+          "local history",
+          "study history"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hit",
+    "word": "hit",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɪt/",
+      "uk": "/hɪt/"
+    },
+    "forms": [
+      "hits"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hit",
+        "pos": "n.",
+        "meaning": "打击",
+        "contexts": [
+          {
+            "cloze": "The boxer scored a direct ____ when his glove struck his opponent's jaw.",
+            "translation": "拳击手的拳套击中对手下巴，完成了一次直接打击。",
+            "level": 1
+          },
+          {
+            "cloze": "The shield took a powerful ____ as the hammer slammed into its metal surface.",
+            "translation": "锤子猛砸在盾牌的金属表面上，盾牌承受了一次有力的打击。",
+            "level": 2
+          },
+          {
+            "cloze": "The second ____ landed on the door, leaving another dent where the fist struck.",
+            "translation": "第二次打击落在门上，拳头击中的地方又留下了一个凹痕。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "delivery",
+          "element",
+          "operator"
+        ],
+        "collocations": [
+          "a direct hit",
+          "a powerful hit",
+          "take a hit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hobby",
+    "word": "hobby",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈhɑːbi/",
+      "uk": "/ˈhɒbi/"
+    },
+    "forms": [
+      "hobbies"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hobby",
+        "pos": "n.",
+        "meaning": "嗜好",
+        "contexts": [
+          {
+            "cloze": "Unlike paid work, a ____ is an activity you do for pleasure in your free time.",
+            "translation": "与有报酬的工作不同，嗜好是你在空闲时间为了乐趣而进行的活动。",
+            "level": 1
+          },
+          {
+            "cloze": "Knitting is my favorite ____, something I do for enjoyment rather than for pay.",
+            "translation": "编织是我最喜欢的嗜好，我做这件事是为了享受乐趣，而不是获得报酬。",
+            "level": 2
+          },
+          {
+            "cloze": "He took up birdwatching as a ____, spending weekends outdoors for pleasure rather than wages.",
+            "translation": "他把观鸟培养成一种嗜好，周末到户外享受乐趣，而不是赚取工资。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "investigation",
+          "delivery",
+          "reporter"
+        ],
+        "collocations": [
+          "a favorite hobby",
+          "take up a hobby",
+          "a relaxing hobby"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hold",
+    "word": "hold",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hoʊld/",
+      "uk": "/həʊld/"
+    },
+    "forms": [
+      "holds"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hold",
+        "pos": "n.",
+        "meaning": "把握",
+        "contexts": [
+          {
+            "cloze": "Her ____ on the subject was firm; she understood every detail without needing further explanation.",
+            "translation": "她对这门学科的把握很牢固，无须进一步解释就能理解每个细节。",
+            "level": 1
+          },
+          {
+            "cloze": "His ____ on the facts remained shaky; he still confused the dates and misunderstood the causes.",
+            "translation": "他对事实的把握仍不牢靠，依然混淆日期并误解原因。",
+            "level": 2
+          },
+          {
+            "cloze": "I finally gained a firm ____ on the theory and could explain its meaning accurately.",
+            "translation": "我终于牢固把握了这个理论，能够准确解释它的含义。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "investigation",
+          "delivery",
+          "certificate"
+        ],
+        "collocations": [
+          "a firm hold on the facts",
+          "a shaky hold on the subject",
+          "gain a hold on a concept"
+        ]
+      }
+    ]
+  }
+]

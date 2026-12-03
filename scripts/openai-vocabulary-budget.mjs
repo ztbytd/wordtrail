@@ -193,9 +193,9 @@ export async function withUsdBudget(options={},work){
     const id=randomUUID(),request=add(ledger.usage.requests,1),startedAt=Date.now();
     ledger.pending[id]={inputUpperBound,outputUpperBound,reservedMicros,at:startedAt};ledger.usage.requests=request;save();
     const completion=Promise.withResolvers();inFlight.set(id,completion);
-    let response,payload,transportFailed=false,cost=reservedMicros,usage=null,requestError=null;
+    let response,payload,transportFailed=false,transportCode=null,cost=reservedMicros,usage=null,requestError=null;
     try{
-     try{response=await fetchImplementation(input,init);}catch{transportFailed=true;}
+     try{response=await fetchImplementation(input,init);}catch(error){transportFailed=true;const known=new Set(['ECONNRESET','ETIMEDOUT','ENETUNREACH','UND_ERR_CONNECT_TIMEOUT','UND_ERR_SOCKET','TimeoutError','AbortError']);const candidate=error?.cause?.code??error?.code??error?.name;if(known.has(candidate))transportCode=candidate;}
      if(response){try{payload=await response.clone().json();}catch{/* Unknown usage retains the complete reservation. */}}
      const reportedModel=typeof payload?.model==='string'?payload.model:null;
      const modelMismatch=response?.ok&&!binding.allowedReportedModels.includes(reportedModel);
@@ -212,9 +212,9 @@ export async function withUsdBudget(options={},work){
      ledger.estimatedUpperBoundMicros=add(ledger.estimatedUpperBoundMicros,cost);delete ledger.pending[id];save();
      if(modelMismatch)requestError=stopped=fail('Unexpected reported model; full USD reservation retained','OPENAI_MODEL_MISMATCH');
      else if(cost>reservedMicros)requestError=stopped=fail('Reported usage exceeded the USD reservation; no further requests admitted','OPENAI_USAGE_EXCEEDED');
-     else if([400,401,402,429].includes(response?.status))requestError=stopped=fail('OpenAI request stopped with HTTP '+response.status,'OPENAI_HTTP_'+response.status);
-     else if(transportFailed)requestError=Object.assign(new Error('OpenAI transport failed; full USD reservation retained'),{code:'OPENAI_TRANSPORT_ERROR'});
-     if(onRequest)await onRequest({event:'model_request',request,model:binding.model,reportedModel:reportedModel&&binding.allowedReportedModels.includes(reportedModel)?reportedModel:null,status:response?.status??null,durationMs:Date.now()-startedAt,usage,costEstimate:snapshot()});
+     else if([400,401,402,429].includes(response?.status)){const reported=payload?.error?.code,knownCode=typeof reported==='string'&&new Set(['insufficient_quota','rate_limit_exceeded','invalid_api_key','invalid_json_schema','model_not_found','context_length_exceeded']).has(reported)?reported:null;requestError=stopped=Object.assign(fail('OpenAI request stopped with HTTP '+response.status+(knownCode?' ('+knownCode+')':''),'OPENAI_HTTP_'+response.status),{providerErrorCode:knownCode});}
+     else if(transportFailed)requestError=Object.assign(new Error('OpenAI transport failed; full USD reservation retained'+(transportCode?' ('+transportCode+')':'')),{code:'OPENAI_TRANSPORT_ERROR',transportCode});
+     if(onRequest)await onRequest({event:'model_request',request,model:binding.model,reportedModel:reportedModel&&binding.allowedReportedModels.includes(reportedModel)?reportedModel:null,status:response?.status??null,providerErrorCode:requestError?.providerErrorCode??null,transportCode,durationMs:Date.now()-startedAt,usage,costEstimate:snapshot()});
      if(requestError)throw requestError;
      return response;
     }catch(error){if(Object.hasOwn(ledger.pending,id))stopped=fail('USD request settlement failed; pending reservation retained');throw error;}

@@ -277,3 +277,17 @@ test('unlimited cannot silently replace an existing cap and approval CLI require
  assert.deepEqual(parseUsdApprovalArgs(args),{ledgerFile:config.ledgerFile,approveCapFrom:'1',approveCapTo:'unlimited',approvalNote:'Explicit user approval.'});
  assert.throws(()=>parseUsdApprovalArgs(args.slice(0,-2)),/required/);assert.throws(()=>parseUsdApprovalArgs([...args,'--approve-cap-to','50']),/duplicate/);
 });
+
+test('provider stop diagnostics distinguish quota from rate limits without exposing arbitrary error text',async t=>{
+ for(const code of ['insufficient_quota','rate_limit_exceeded','sk-proj-private-error-code']){
+  const config=fixture(t),events=[];
+  await withUsdBudget(config,async guard=>{
+   const fetch=guard.wrapFetch(async()=>Response.json({error:{code,message:'private message must not be logged'}},{status:429}),{onRequest:event=>events.push(event)});
+   await assert.rejects(fetch('https://fixture.invalid',{body:body()}),error=>{
+    assert.equal(error.code,'OPENAI_HTTP_429');assert(!error.message.includes('private'));
+    assert.equal(error.providerErrorCode,code.startsWith('sk-')?null:code);return true;
+   });
+  });
+  assert(!JSON.stringify(events).includes('private'));assert.equal(events[0].providerErrorCode,code.startsWith('sk-')?null:code);
+ }
+});

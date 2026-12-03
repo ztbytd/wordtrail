@@ -1,0 +1,640 @@
+{
+  "schema": 1,
+  "kind": "agent-review",
+  "reviewType": "offline-repair-proposal",
+  "status": "proposal-needs-independent-review",
+  "humanReviewed": false,
+  "published": false,
+  "publicationApproved": false,
+  "paidApiCalls": 0,
+  "sourceManifest": {
+    "path": ".local/openai-full-blind-sample-manifest.json",
+    "sha256": "f9333afac709814d4e1ab818a46de4a1ef63cc9114c7ecb70c8aa942f584bcb8"
+  },
+  "proposalFile": "content/proposals/openai-full-blind-sample-repairs-20261203.json",
+  "proposalFileSha256": "293f017bd8cac3cc6e75f64a86abf0c9a982896d3527142f850524ee13ce3592",
+  "sourceStates": [
+    {
+      "path": ".local/vocabulary-openai/full-20261203/primary-0018/state.json",
+      "sha256": "819ceb32caa6ab32874c78ac8200c1714006c74c5e2c936759d6e791ea6d0f3a"
+    },
+    {
+      "path": ".local/vocabulary-openai/full-20261203/primary-0003/state.json",
+      "sha256": "d9535e092a1ff075194a0b55ac596a7395b0df6f47ed0336db6effb949a97264"
+    }
+  ],
+  "entries": [
+    {
+      "entryId": "decline",
+      "status": "proposal-needs-independent-review",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "originalEntryHash": "ea93caaa5938862bacbb163dbc4b75741cd9950ec2410d37d06854bed320a8fd",
+      "proposedEntryHash": "e5504e3a26cce53eb572e7e6270aa57e9c4d5bacf4eab09b7ed2eea6dde20753",
+      "sourceState": {
+        "path": ".local/vocabulary-openai/full-20261203/primary-0018/state.json",
+        "sha256": "819ceb32caa6ab32874c78ac8200c1714006c74c5e2c936759d6e791ea6d0f3a",
+        "entryHash": "ea93caaa5938862bacbb163dbc4b75741cd9950ec2410d37d06854bed320a8fd"
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:01328",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:01328",
+          "raw": "decline",
+          "headword": "decline",
+          "page": 47,
+          "pdfPage": 52,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:01328",
+            "raw": "decline",
+            "headword": "decline",
+            "page": 47,
+            "pdfPage": 52,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:01328",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:01328",
+          "raw": "decline",
+          "headword": "decline",
+          "page": 47,
+          "pdfPage": 52,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:01328",
+            "raw": "decline",
+            "headword": "decline",
+            "page": 47,
+            "pdfPage": 52,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:00722",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:00722",
+          "raw": "*decline",
+          "headword": "decline",
+          "page": 30,
+          "pdfPage": 32,
+          "grade": "foundation",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:00722",
+            "raw": "*decline",
+            "headword": "decline",
+            "page": 30,
+            "pdfPage": 32,
+            "grade": "foundation",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "sourceManifestRows": [
+        {
+          "id": "c_9fd53b4b10895f4d97d002a2",
+          "senseId": "decline",
+          "context": 1,
+          "entryHash": "ea93caaa5938862bacbb163dbc4b75741cd9950ec2410d37d06854bed320a8fd"
+        },
+        {
+          "id": "c_bdad8e43d288a46595c674a0",
+          "senseId": "decline",
+          "context": 3,
+          "entryHash": "ea93caaa5938862bacbb163dbc4b75741cd9950ec2410d37d06854bed320a8fd"
+        },
+        {
+          "id": "c_bd2e93a266fe8dea85774b19",
+          "senseId": "decline",
+          "context": 2,
+          "entryHash": "ea93caaa5938862bacbb163dbc4b75741cd9950ec2410d37d06854bed320a8fd"
+        }
+      ],
+      "changedContexts": [
+        {
+          "senseId": "decline",
+          "context": 3,
+          "original": {
+            "cloze": "The team's ____ continued: it fell from first place to last over three seasons.",
+            "translation": "这支球队继续衰退：三个赛季里，它从第一名跌到了最后一名。",
+            "level": 3
+          },
+          "proposed": {
+            "cloze": "Falling from first place to last marked a steady ____ in the team's performance.",
+            "translation": "从第一名跌到最后一名，表明这支球队的表现持续下滑。",
+            "level": 3
+          },
+          "reason": "Bind the blank to the downward change in performance rather than a possible emotional reaction."
+        }
+      ],
+      "preservedFields": [
+        "id",
+        "word",
+        "status",
+        "version",
+        "kind",
+        "variants presence/value",
+        "phonetic",
+        "forms",
+        "sense ids",
+        "POS",
+        "meaning",
+        "distractors",
+        "collocations",
+        "context levels"
+      ],
+      "publishedDistractors": [
+        {
+          "id": "grant",
+          "word": "grant",
+          "status": "published"
+        },
+        {
+          "id": "alarm",
+          "word": "alarm",
+          "status": "published"
+        },
+        {
+          "id": "fantasy",
+          "word": "fantasy",
+          "status": "published"
+        }
+      ],
+      "substitutionChecks": [
+        {
+          "senseId": "decline",
+          "context": 1,
+          "choiceId": "decline",
+          "word": "decline",
+          "filled": "The industry entered a long decline as factories closed and orders kept falling.",
+          "plausible": true,
+          "reason": "The sentence describes an industry shrinking as factories close and orders fall.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "decline",
+          "context": 1,
+          "choiceId": "grant",
+          "word": "grant",
+          "filled": "The industry entered a long grant as factories closed and orders kept falling.",
+          "plausible": false,
+          "reason": "An industry cannot naturally enter a long grant; grant names awarded money, not a shrinking phase.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "decline",
+          "context": 1,
+          "choiceId": "alarm",
+          "word": "alarm",
+          "filled": "The industry entered a long alarm as factories closed and orders kept falling.",
+          "plausible": false,
+          "reason": "Entered a long alarm is not an ordinary description of an industrial phase.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "decline",
+          "context": 1,
+          "choiceId": "fantasy",
+          "word": "fantasy",
+          "filled": "The industry entered a long fantasy as factories closed and orders kept falling.",
+          "plausible": false,
+          "reason": "Fantasy names an imagined scenario, not the economic contraction described.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "decline",
+          "context": 2,
+          "choiceId": "decline",
+          "word": "decline",
+          "filled": "After years of growth, the economy slipped into decline, with output falling each quarter.",
+          "plausible": true,
+          "reason": "Slipped into decline naturally describes output falling after a period of growth.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "decline",
+          "context": 2,
+          "choiceId": "grant",
+          "word": "grant",
+          "filled": "After years of growth, the economy slipped into grant, with output falling each quarter.",
+          "plausible": false,
+          "reason": "Grant cannot naturally follow into here without a determiner, and it names funding rather than contraction.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "decline",
+          "context": 2,
+          "choiceId": "alarm",
+          "word": "alarm",
+          "filled": "After years of growth, the economy slipped into alarm, with output falling each quarter.",
+          "plausible": false,
+          "reason": "An economy does not ordinarily slip into alarm; the clause describes falling output.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "decline",
+          "context": 2,
+          "choiceId": "fantasy",
+          "word": "fantasy",
+          "filled": "After years of growth, the economy slipped into fantasy, with output falling each quarter.",
+          "plausible": false,
+          "reason": "An economy slipping into fantasy needs a figurative reading unrelated to the stated fall in output.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "decline",
+          "context": 3,
+          "choiceId": "decline",
+          "word": "decline",
+          "filled": "Falling from first place to last marked a steady decline in the team's performance.",
+          "plausible": true,
+          "reason": "A steady decline in performance directly describes falling from first place to last.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "decline",
+          "context": 3,
+          "choiceId": "grant",
+          "word": "grant",
+          "filled": "Falling from first place to last marked a steady grant in the team's performance.",
+          "plausible": false,
+          "reason": "A grant in performance does not naturally name the downward change.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "decline",
+          "context": 3,
+          "choiceId": "alarm",
+          "word": "alarm",
+          "filled": "Falling from first place to last marked a steady alarm in the team's performance.",
+          "plausible": false,
+          "reason": "An alarm in performance does not name the fall in ranking; the frame is performance change, not a reaction.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "decline",
+          "context": 3,
+          "choiceId": "fantasy",
+          "word": "fantasy",
+          "filled": "Falling from first place to last marked a steady fantasy in the team's performance.",
+          "plausible": false,
+          "reason": "A fantasy in performance does not describe an actual fall in ranking.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        }
+      ],
+      "localValidation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "humanReviewed": false
+      }
+    },
+    {
+      "entryId": "bill",
+      "status": "proposal-needs-independent-review",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "originalEntryHash": "278678235eec278cdd2c6d972be9535dd55d72e343855a8fe5e82461e4914435",
+      "proposedEntryHash": "9fd2f5a3da9fb2cb3e46cac7ca98e41ce289da280dafc2cb9c7aa1ac167b4424",
+      "sourceState": {
+        "path": ".local/vocabulary-openai/full-20261203/primary-0003/state.json",
+        "sha256": "d9535e092a1ff075194a0b55ac596a7395b0df6f47ed0336db6effb949a97264",
+        "entryHash": "278678235eec278cdd2c6d972be9535dd55d72e343855a8fe5e82461e4914435"
+      },
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:00510",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:00510",
+          "raw": "bill",
+          "headword": "bill",
+          "page": 28,
+          "pdfPage": 33,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:00510",
+            "raw": "bill",
+            "headword": "bill",
+            "page": 28,
+            "pdfPage": 33,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:00510",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:00510",
+          "raw": "bill",
+          "headword": "bill",
+          "page": 28,
+          "pdfPage": 33,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:00510",
+            "raw": "bill",
+            "headword": "bill",
+            "page": 28,
+            "pdfPage": 33,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:00286",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:00286",
+          "raw": "bill",
+          "headword": "bill",
+          "page": 24,
+          "pdfPage": 26,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:00286",
+            "raw": "bill",
+            "headword": "bill",
+            "page": 24,
+            "pdfPage": 26,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "sourceManifestRows": [
+        {
+          "id": "c_cef4444739d690320d07741d",
+          "senseId": "bill",
+          "context": 1,
+          "entryHash": "278678235eec278cdd2c6d972be9535dd55d72e343855a8fe5e82461e4914435"
+        },
+        {
+          "id": "c_89684216827012abf4105634",
+          "senseId": "bill",
+          "context": 2,
+          "entryHash": "278678235eec278cdd2c6d972be9535dd55d72e343855a8fe5e82461e4914435"
+        },
+        {
+          "id": "c_31b488a278019ca02582b7f4",
+          "senseId": "bill",
+          "context": 3,
+          "entryHash": "278678235eec278cdd2c6d972be9535dd55d72e343855a8fe5e82461e4914435"
+        }
+      ],
+      "changedContexts": [
+        {
+          "senseId": "bill",
+          "context": 3,
+          "original": {
+            "cloze": "The plumber sent a ____ requesting payment for yesterday's pipe repairs.",
+            "translation": "水管工寄来一张帐单，要求支付昨天修理水管的费用。",
+            "level": 3
+          },
+          "proposed": {
+            "cloze": "After dessert, we asked the waiter for the ____ and paid before leaving.",
+            "translation": "吃完甜点后，我们向服务员要了帐单，并在离开前付了款。",
+            "level": 3
+          },
+          "reason": "Use the ordinary restaurant bill request after dessert, excluding a general contractual-payment reading."
+        }
+      ],
+      "preservedFields": [
+        "id",
+        "word",
+        "status",
+        "version",
+        "kind",
+        "variants presence/value",
+        "phonetic",
+        "forms",
+        "sense ids",
+        "POS",
+        "meaning",
+        "distractors",
+        "collocations",
+        "context levels"
+      ],
+      "publishedDistractors": [
+        {
+          "id": "contract",
+          "word": "contract",
+          "status": "published"
+        },
+        {
+          "id": "grant",
+          "word": "grant",
+          "status": "published"
+        },
+        {
+          "id": "archive",
+          "word": "archive",
+          "status": "published"
+        }
+      ],
+      "substitutionChecks": [
+        {
+          "senseId": "bill",
+          "context": 1,
+          "choiceId": "bill",
+          "word": "bill",
+          "filled": "The waiter brought our bill listing everything we had eaten and its cost.",
+          "plausible": true,
+          "reason": "A waiter brings the itemized bill for food already eaten and its cost.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "bill",
+          "context": 1,
+          "choiceId": "contract",
+          "word": "contract",
+          "filled": "The waiter brought our contract listing everything we had eaten and its cost.",
+          "plausible": false,
+          "reason": "A contract is not the ordinary payment document a waiter brings listing the food already eaten.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "bill",
+          "context": 1,
+          "choiceId": "grant",
+          "word": "grant",
+          "filled": "The waiter brought our grant listing everything we had eaten and its cost.",
+          "plausible": false,
+          "reason": "A grant is financial assistance, not a restaurant document itemizing the meal.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "bill",
+          "context": 1,
+          "choiceId": "archive",
+          "word": "archive",
+          "filled": "The waiter brought our archive listing everything we had eaten and its cost.",
+          "plausible": false,
+          "reason": "An archive is a collection or repository, not an itemized meal-payment document.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "bill",
+          "context": 2,
+          "choiceId": "bill",
+          "word": "bill",
+          "filled": "Our electricity bill shows how much we owe for last month's usage.",
+          "plausible": true,
+          "reason": "An electricity bill states the amount owed for the specified month of usage.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "bill",
+          "context": 2,
+          "choiceId": "contract",
+          "word": "contract",
+          "filled": "Our electricity contract shows how much we owe for last month's usage.",
+          "plausible": false,
+          "reason": "A contract sets service terms; it does not ordinarily state the actual amount due for last month's usage.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "bill",
+          "context": 2,
+          "choiceId": "grant",
+          "word": "grant",
+          "filled": "Our electricity grant shows how much we owe for last month's usage.",
+          "plausible": false,
+          "reason": "An electricity grant is assistance, not a statement of the household's monthly amount owed.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "bill",
+          "context": 2,
+          "choiceId": "archive",
+          "word": "archive",
+          "filled": "Our electricity archive shows how much we owe for last month's usage.",
+          "plausible": false,
+          "reason": "Electricity archive is not an ordinary name for the document stating the monthly payment due.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "bill",
+          "context": 3,
+          "choiceId": "bill",
+          "word": "bill",
+          "filled": "After dessert, we asked the waiter for the bill and paid before leaving.",
+          "plausible": true,
+          "reason": "Asking a waiter for the bill after dessert is the ordinary request before paying for the meal.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "bill",
+          "context": 3,
+          "choiceId": "contract",
+          "word": "contract",
+          "filled": "After dessert, we asked the waiter for the contract and paid before leaving.",
+          "plausible": false,
+          "reason": "A contract at the end of this routine meal needs an additional transaction not given in the sentence.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "bill",
+          "context": 3,
+          "choiceId": "grant",
+          "word": "grant",
+          "filled": "After dessert, we asked the waiter for the grant and paid before leaving.",
+          "plausible": false,
+          "reason": "Asking the waiter for a grant is not an ordinary step in paying for a meal.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        },
+        {
+          "senseId": "bill",
+          "context": 3,
+          "choiceId": "archive",
+          "word": "archive",
+          "filled": "After dessert, we asked the waiter for the archive and paid before leaving.",
+          "plausible": false,
+          "reason": "Asking a waiter for an archive does not naturally request the payment document for the meal.",
+          "assessment": "agent-exact-substitution",
+          "humanReviewed": false
+        }
+      ],
+      "localValidation": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "humanReviewed": false
+      }
+    }
+  ],
+  "summary": {
+    "entries": 2,
+    "changedContexts": 2,
+    "substitutionChecks": 24,
+    "judgedNaturalTargets": 6,
+    "judgedNaturalDistractors": 0
+  },
+  "limitations": [
+    "These are separate draft proposals, not applied changes or human approval.",
+    "Exact substitutions are agent judgements. A later independent content review is still required.",
+    "Original drafts, paid run state, scope data and ledgers were not modified."
+  ]
+}

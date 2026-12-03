@@ -49,7 +49,7 @@ export async function runOpenaiVocabulary(input,options={}){
  try{
   handle=fs.openSync(lock,'wx');fs.writeFileSync(handle,JSON.stringify({pid:process.pid,at:now()}));
   const existed=fs.existsSync(stateFile);if(existed&&!options.resume)throw new Error('运行状态已存在，需使用 --resume');
-  const state=existed?read(stateFile):{schema:1,kind:'compact-openai-vocabulary',mode,model:OPENAI_VOCABULARY_PRICING.model,fingerprint,protocolHash:pipelineHash,...options.protocolAdapter&&{candidateBankKind:'source-reference',requiresClosure:true},createdAt:now(),records:{},accepted:[],rejected:[],requestsDispatched:0,humanReviewed:false,publicationApproved:false};
+  const state=existed?read(stateFile):{schema:1,kind:'compact-openai-vocabulary',mode,model:OPENAI_VOCABULARY_PRICING.model,fingerprint,protocolHash:pipelineHash,...options.protocolAdapter&&{candidateBankKind:options.protocolAdapter.kind??'custom',requiresClosure:options.protocolAdapter.requiresClosure===true},createdAt:now(),records:{},accepted:[],rejected:[],requestsDispatched:0,humanReviewed:false,publicationApproved:false};
   if(state.kind!=='compact-openai-vocabulary'||state.fingerprint!==fingerprint||state.mode!==mode||state.model!==OPENAI_VOCABULARY_PRICING.model)throw new Error('输入、批次大小、模型、词库或协议已改变，不能复用该状态');
   const budgetOptions={...OPENAI_VOCABULARY_PRICING,ledgerFile,...options.unlimited?{unlimited:true}:{maxUsd:options.maxUsd??.10},boundState:existed?state:undefined,reconcileApprovedCap:options.reconcileApprovedCap===true};
   return await withUsdBudget(budgetOptions,async guard=>{
