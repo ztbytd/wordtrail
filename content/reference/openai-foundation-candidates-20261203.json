@@ -1,0 +1,3869 @@
+{
+  "schema": 1,
+  "kind": "dictionary-candidate-reference-proposals",
+  "createdAt": "2026-12-03",
+  "status": "reference",
+  "humanReviewed": false,
+  "published": false,
+  "publicationApproved": false,
+  "source": {
+    "path": "content/reference/ecdict.json",
+    "fileSha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a",
+    "sourceSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+    "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+  },
+  "summary": {
+    "groups": 11,
+    "entries": 76
+  },
+  "rules": [
+    "这些只有参考释义，不可伪装为publishedWords，不能计入可练或已审覆盖。",
+    "先产出基础依赖的完整draft及三句，批内相互引用须一起通过严格检查和独立语言审查，再以明确draft状态供其他草稿依赖。",
+    "每词候选按语法角色和语义选取，不能全组随机抽取。",
+    "hello/hi与each/every常可互换，不直接互作干扰；情态词也必须逐句检查。",
+    "冠词只有a/an/the，四选一最少四候选策略需要明确例外或article属于determiner的兼容策略；不能虚构第四冠词。"
+  ],
+  "suggestedExclusionPairs": [
+    [
+      "hello",
+      "hi"
+    ],
+    [
+      "each",
+      "every"
+    ]
+  ],
+  "groups": [
+    {
+      "pos": "adv.",
+      "subgroup": "time-frequency-place",
+      "entries": [
+        {
+          "id": "always",
+          "word": "always",
+          "pos": "adv.",
+          "meaning": "总是",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "always",
+            "word": "always",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "adv. 总是, 始终"
+            ],
+            "definition": "r. at all times; all the time and on every occasion\\nr. at any time or in any event\\nr. forever; throughout all time",
+            "pronunciation": {
+              "ipa": "'ɒ:lweiz",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00170",
+              "bookId": "cet4",
+              "raw": "always"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00170",
+              "bookId": "cet6",
+              "raw": "always"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00097",
+              "bookId": "gd-upgrade",
+              "raw": "always"
+            }
+          ],
+          "currentDisposition": "draft"
+        },
+        {
+          "id": "never",
+          "word": "never",
+          "pos": "adv.",
+          "meaning": "从不",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "never",
+            "word": "never",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "adv. 从不, 决不, 不曾",
+              "[法] 永不, 决不, 从来没有"
+            ],
+            "definition": "r. not ever; at no time in the past or future\\nr. not at all; certainly not; not in any circumstances",
+            "pronunciation": {
+              "ipa": "'nevә",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03209",
+              "bookId": "cet4",
+              "raw": "never"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03209",
+              "bookId": "cet6",
+              "raw": "never"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01757",
+              "bookId": "gd-upgrade",
+              "raw": "never"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "often",
+          "word": "often",
+          "pos": "adv.",
+          "meaning": "经常",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "often",
+            "word": "often",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "adv. 时常, 常常"
+            ],
+            "definition": "r. in many cases or instances",
+            "pronunciation": {
+              "ipa": "'ɒ:fn",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03313",
+              "bookId": "cet4",
+              "raw": "often/oftentimes"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03313",
+              "bookId": "cet6",
+              "raw": "often/oftentimes"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01814",
+              "bookId": "gd-upgrade",
+              "raw": "often"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "sometimes",
+          "word": "sometimes",
+          "pos": "adv.",
+          "meaning": "有时",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "sometimes",
+            "word": "sometimes",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "adv. 有时, 时常, 往往"
+            ],
+            "definition": "r. on certain occasions or in certain cases but not always; at other times for six months\"",
+            "pronunciation": {
+              "ipa": "'sʌmtaimz",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04430",
+              "bookId": "cet4",
+              "raw": "sometimes"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04430",
+              "bookId": "cet6",
+              "raw": "sometimes"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02456",
+              "bookId": "gd-upgrade",
+              "raw": "sometimes"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "already",
+          "word": "already",
+          "pos": "adv.",
+          "meaning": "已经",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "already",
+            "word": "already",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "adv. 已经, 早已"
+            ],
+            "definition": "r. prior to a specified or implied time",
+            "pronunciation": {
+              "ipa": "ɒ:l'redi",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00161",
+              "bookId": "cet4",
+              "raw": "already"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00161",
+              "bookId": "cet6",
+              "raw": "already"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00092",
+              "bookId": "gd-upgrade",
+              "raw": "already"
+            }
+          ],
+          "currentDisposition": "draft"
+        },
+        {
+          "id": "soon",
+          "word": "soon",
+          "pos": "adv.",
+          "meaning": "不久",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "soon",
+            "word": "soon",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "adv. 不久, 早, 快, 宁可"
+            ],
+            "definition": "r. in the near future",
+            "pronunciation": {
+              "ipa": "su:n",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04435",
+              "bookId": "cet4",
+              "raw": "soon"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04435",
+              "bookId": "cet6",
+              "raw": "soon"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02461",
+              "bookId": "gd-upgrade",
+              "raw": "soon"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "here",
+          "word": "here",
+          "pos": "adv.",
+          "meaning": "在这里",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "here",
+            "word": "here",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "adv. 在这里, 此时, 这里",
+              "n. 这里"
+            ],
+            "definition": "n. the present location; this place\\ns. being here now\\nr. in or at this place; where the speaker or writer is\\nr. in this circumstance or respect or on this point or detail",
+            "pronunciation": {
+              "ipa": "hiә",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02341",
+              "bookId": "cet4",
+              "raw": "here"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02341",
+              "bookId": "cet6",
+              "raw": "here"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01276",
+              "bookId": "gd-upgrade",
+              "raw": "here"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "there",
+          "word": "there",
+          "pos": "adv.",
+          "meaning": "在那里",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "there",
+            "word": "there",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "adv. 在那里"
+            ],
+            "definition": "n. a location other than here; that place\\nr. in or at that place\\nr. in that matter\\nr. to or toward that place; away from the speaker",
+            "pronunciation": {
+              "ipa": "ðєә",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04838",
+              "bookId": "cet4",
+              "raw": "there"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04838",
+              "bookId": "cet6",
+              "raw": "there"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02679",
+              "bookId": "gd-upgrade",
+              "raw": "there"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        }
+      ]
+    },
+    {
+      "pos": "prep.",
+      "subgroup": "spatial-relation",
+      "entries": [
+        {
+          "id": "in",
+          "word": "in",
+          "pos": "prep.",
+          "meaning": "在里面",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "in",
+            "word": "in",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "prep. 在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着",
+              "adv. 进入, 朝里, 在里面, 在屋里",
+              "a. 在里面的, 在朝的",
+              "n. 执政者, 交情"
+            ],
+            "definition": "s. holding office\\ns. directed or bound inward\\ns. currently fashionable\\nr. to or toward the inside of",
+            "pronunciation": {
+              "ipa": "in",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02498",
+              "bookId": "cet4",
+              "raw": "in"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02498",
+              "bookId": "cet6",
+              "raw": "in"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01361",
+              "bookId": "gd-upgrade",
+              "raw": "in"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "on",
+          "word": "on",
+          "pos": "prep.",
+          "meaning": "在上面",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "on",
+            "word": "on",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "prep. 在...之上",
+              "adv. ...上去",
+              "a. 正起作用的",
+              "[计] 打开"
+            ],
+            "definition": "a. in operation or operational\\na. (of events) planned or scheduled\\nr. indicates continuity or persistence or concentration\\nr. in a state required for something to function or be effective",
+            "pronunciation": {
+              "ipa": "ɒn",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03321",
+              "bookId": "cet4",
+              "raw": "on"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03321",
+              "bookId": "cet6",
+              "raw": "on"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01821",
+              "bookId": "gd-upgrade",
+              "raw": "on"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "at",
+          "word": "at",
+          "pos": "prep.",
+          "meaning": "在某地点",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "at",
+            "word": "at",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "prep. 在, 向, 对",
+              "[计] 地址转换器, 异常传输, 自动订票"
+            ],
+            "definition": "n. 100 at equal 1 kip in Laos",
+            "pronunciation": {
+              "ipa": "æt",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00320",
+              "bookId": "cet4",
+              "raw": "at"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00320",
+              "bookId": "cet6",
+              "raw": "at"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00177",
+              "bookId": "gd-upgrade",
+              "raw": "at"
+            }
+          ],
+          "currentDisposition": "draft"
+        },
+        {
+          "id": "under",
+          "word": "under",
+          "pos": "prep.",
+          "meaning": "在下面",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "under",
+            "word": "under",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "prep. 在...之下, 低于",
+              "a. 下面的, 从属的",
+              "adv. 在下面"
+            ],
+            "definition": "s. lower in rank, power, or authority\\nr. down to defeat, death, or ruin\\nr. through a range downward\\nr. into unconsciousness",
+            "pronunciation": {
+              "ipa": "'ʌndә",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:05047",
+              "bookId": "cet4",
+              "raw": "under"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05047",
+              "bookId": "cet6",
+              "raw": "under"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02800",
+              "bookId": "gd-upgrade",
+              "raw": "under"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "above",
+          "word": "above",
+          "pos": "prep.",
+          "meaning": "在上方",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "above",
+            "word": "above",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "prep. 在上方, 超出",
+              "adv. 在上面",
+              "a. 上述的, 上面的"
+            ],
+            "definition": "n. an earlier section of a written text\\ns. appearing earlier in the same text\\nr. at an earlier place\\nr. in or to a place that is higher",
+            "pronunciation": {
+              "ipa": "ә'bʌv",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00011",
+              "bookId": "cet4",
+              "raw": "above"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00011",
+              "bookId": "cet6",
+              "raw": "above"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00007",
+              "bookId": "gd-upgrade",
+              "raw": "above"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "between",
+          "word": "between",
+          "pos": "prep.",
+          "meaning": "在两者之间",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "between",
+            "word": "between",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "prep. 在...之间"
+            ],
+            "definition": "r. in the interval\\nr. in between",
+            "pronunciation": {
+              "ipa": "bi'twi:n",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00498",
+              "bookId": "cet4",
+              "raw": "between"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00498",
+              "bookId": "cet6",
+              "raw": "between"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00282",
+              "bookId": "gd-upgrade",
+              "raw": "between"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "through",
+          "word": "through",
+          "pos": "prep.",
+          "meaning": "穿过",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "through",
+            "word": "through",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "adv. 穿越, 从头至尾, 到底, 因为",
+              "prep. 经过, 穿过",
+              "a. 对穿的, 直达的, 完结的"
+            ],
+            "definition": "s. (of a route or journey etc.) continuing without requiring stops or changes\\nr. from beginning to end\\nr. over the whole distance\\nr. to completion",
+            "pronunciation": {
+              "ipa": "θru:",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04872",
+              "bookId": "cet4",
+              "raw": "through"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04872",
+              "bookId": "cet6",
+              "raw": "through"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02699",
+              "bookId": "gd-upgrade",
+              "raw": "through"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "without",
+          "word": "without",
+          "pos": "prep.",
+          "meaning": "没有",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "without",
+            "word": "without",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "prep. 没有, 不, 在...之外",
+              "adv. 在外面, 户外",
+              "n. 外面, 外部"
+            ],
+            "definition": "prep. On or at the outside of; out of; not within; as,\\n   without doors.\\nprep. Out of the limits of; out of reach of; beyond.\\nprep. Not with; otherwise than with; in absence of,\\n   separation from, or destitution of; not with use or employment of;\\n   independently of; exclusively of; with omission; as, without labor;\\n   without damage.\\nconj. Unless; except; -- introducing a clause.\\nadv. On or art the outside; not on the inside; not within;\\n   outwardly; externally.\\nadv. Outside of the house; out of doors.",
+            "pronunciation": {
+              "ipa": "wi'ðaut",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:05315",
+              "bookId": "cet4",
+              "raw": "without"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05315",
+              "bookId": "cet6",
+              "raw": "without"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02958",
+              "bookId": "gd-upgrade",
+              "raw": "without"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        }
+      ]
+    },
+    {
+      "pos": "pron.",
+      "subgroup": "personal-subject",
+      "entries": [
+        {
+          "id": "i",
+          "word": "I",
+          "pos": "pron.",
+          "meaning": "我",
+          "kind": "word",
+          "caseSensitive": true,
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "i",
+            "word": "I",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "pron. 我",
+              "[计] 电流, 中断, 指令, 指示符"
+            ],
+            "definition": "n. the 9th letter of the Roman alphabet",
+            "pronunciation": {
+              "ipa": "ai",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02444",
+              "bookId": "cet4",
+              "raw": "I"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02444",
+              "bookId": "cet6",
+              "raw": "I"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01337",
+              "bookId": "gd-upgrade",
+              "raw": "I"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "you",
+          "word": "you",
+          "pos": "pron.",
+          "meaning": "你；你们",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "you",
+            "word": "you",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "pron. 你, 你们"
+            ],
+            "definition": "dat. & obj. The pronoun of the second person, in the nominative,\\n   dative, and objective case, indicating the person or persons addressed.\\n   See the Note under Ye.",
+            "pronunciation": {
+              "ipa": "ju:",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:05363",
+              "bookId": "cet4",
+              "raw": "you"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05363",
+              "bookId": "cet6",
+              "raw": "you"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02991",
+              "bookId": "gd-upgrade",
+              "raw": "you"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "he",
+          "word": "he",
+          "pos": "pron.",
+          "meaning": "他",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "he",
+            "word": "he",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "pron. 他",
+              "n. 男孩, 男人, 雄性动物"
+            ],
+            "definition": "n. the 5th letter of the Hebrew alphabet",
+            "pronunciation": {
+              "ipa": "hi:",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02305",
+              "bookId": "cet4",
+              "raw": "he"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02305",
+              "bookId": "cet6",
+              "raw": "he"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01256",
+              "bookId": "gd-upgrade",
+              "raw": "he"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "she",
+          "word": "she",
+          "pos": "pron.",
+          "meaning": "她",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "she",
+            "word": "she",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "pron. 她"
+            ],
+            "definition": "obj. This or that female; the woman understood or referred to;\\n   the animal of the female sex, or object personified as feminine, which\\n   was spoken of.\\nobj. A woman; a female; -- used substantively.",
+            "pronunciation": {
+              "ipa": "ʃi:",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04261",
+              "bookId": "cet4",
+              "raw": "she"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04261",
+              "bookId": "cet6",
+              "raw": "she"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02360",
+              "bookId": "gd-upgrade",
+              "raw": "she"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "it",
+          "word": "it",
+          "pos": "pron.",
+          "meaning": "它",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "it",
+            "word": "it",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "pron. 它",
+              "[计] 信息论, 输入终端, 智能终端, 内捕获"
+            ],
+            "definition": "n the branch of engineering that deals with the use of computers and telecommunications to retrieve and store and transmit information",
+            "pronunciation": {
+              "ipa": "it",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02648",
+              "bookId": "cet4",
+              "raw": "it"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02648",
+              "bookId": "cet6",
+              "raw": "it"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01431",
+              "bookId": "gd-upgrade",
+              "raw": "it"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "we",
+          "word": "we",
+          "pos": "pron.",
+          "meaning": "我们",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "we",
+            "word": "we",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "pron. 我们"
+            ],
+            "definition": "pl.  of I\\nobj. The plural nominative case of the pronoun of the first\\n   person; the word with which a person in speaking or writing denotes a\\n   number or company of which he is one, as the subject of an action\\n   expressed by a verb.",
+            "pronunciation": {
+              "ipa": "wi:",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:05229",
+              "bookId": "cet4",
+              "raw": "we"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05229",
+              "bookId": "cet6",
+              "raw": "we"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02901",
+              "bookId": "gd-upgrade",
+              "raw": "we"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "they",
+          "word": "they",
+          "pos": "pron.",
+          "meaning": "他们；她们；它们",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "they",
+            "word": "they",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "pron. 他们, 它们"
+            ],
+            "definition": "obj. The plural of he, she, or it. They is never used\\n   adjectively, but always as a pronoun proper, and sometimes refers to\\n   persons without an antecedent expressed.",
+            "pronunciation": {
+              "ipa": "ðei",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04845",
+              "bookId": "cet4",
+              "raw": "they"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04845",
+              "bookId": "cet6",
+              "raw": "they"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02682",
+              "bookId": "gd-upgrade",
+              "raw": "they"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        }
+      ]
+    },
+    {
+      "pos": "conj.",
+      "subgroup": "clause-relation",
+      "entries": [
+        {
+          "id": "because",
+          "word": "because",
+          "pos": "conj.",
+          "meaning": "因为",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "because",
+            "word": "because",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "conj. 因为"
+            ],
+            "definition": "conj. By or for the cause that; on this account that; for the\\n   reason that.\\nconj. In order that; that.",
+            "pronunciation": {
+              "ipa": "bi'kɒ:z",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00458",
+              "bookId": "cet4",
+              "raw": "because"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00458",
+              "bookId": "cet6",
+              "raw": "because"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00255",
+              "bookId": "gd-upgrade",
+              "raw": "because"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "although",
+          "word": "although",
+          "pos": "conj.",
+          "meaning": "虽然",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "although",
+            "word": "although",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "conj. 虽然, 尽管"
+            ],
+            "definition": "conj. Grant all this; be it that; supposing that;\\n   notwithstanding; though.",
+            "pronunciation": {
+              "ipa": "ɒ:l'ðou",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00166",
+              "bookId": "cet4",
+              "raw": "although"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00166",
+              "bookId": "cet6",
+              "raw": "although"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00095",
+              "bookId": "gd-upgrade",
+              "raw": "although"
+            }
+          ],
+          "currentDisposition": "draft"
+        },
+        {
+          "id": "unless",
+          "word": "unless",
+          "pos": "conj.",
+          "meaning": "除非",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "unless",
+            "word": "unless",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "conj. 除非",
+              "prep. 除...之外"
+            ],
+            "definition": "conj. Upon any less condition than (the fact or thing stated\\n   in the sentence or clause which follows); if not; supposing that not;\\n   if it be not; were it not that; except; as, we shall fail unless we are\\n   industrious.",
+            "pronunciation": {
+              "ipa": ".ʌn'les",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:05075",
+              "bookId": "cet4",
+              "raw": "unless"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05075",
+              "bookId": "cet6",
+              "raw": "unless"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02816",
+              "bookId": "gd-upgrade",
+              "raw": "unless"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "if",
+          "word": "if",
+          "pos": "conj.",
+          "meaning": "如果",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "if",
+            "word": "if",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "conj. 如果, 是否, 无论何时, 假设, 即使",
+              "n. 条件",
+              "[计] DOS批处理命令:根据所测试的条件决定是否执行另一条命令"
+            ],
+            "definition": "conj. In case that; granting, allowing, or supposing that; --\\n   introducing a condition or supposition.\\nconj. Whether; -- in dependent questions.",
+            "pronunciation": {
+              "ipa": "if",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02458",
+              "bookId": "cet4",
+              "raw": "if"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02458",
+              "bookId": "cet6",
+              "raw": "if"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01344",
+              "bookId": "gd-upgrade",
+              "raw": "if"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "while",
+          "word": "while",
+          "pos": "conj.",
+          "meaning": "当某事发生时",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "while",
+            "word": "while",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 一会儿, (一段)时间",
+              "conj. 当...的时候, 虽然",
+              "vt. 消磨"
+            ],
+            "definition": "n. a period of indeterminate length (usually short) marked by some action or condition",
+            "pronunciation": {
+              "ipa": "hwail",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:05271",
+              "bookId": "cet4",
+              "raw": "while/whilst"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05271",
+              "bookId": "cet6",
+              "raw": "while/whilst"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02931",
+              "bookId": "gd-upgrade",
+              "raw": "while"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "and",
+          "word": "and",
+          "pos": "conj.",
+          "meaning": "和；并且",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "and",
+            "word": "and",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "conj. 和, 与",
+              "[计] 与"
+            ],
+            "definition": "conj. A particle which expresses the relation of connection or\\n   addition. It is used to conjoin a word with a word, a clause with a\\n   clause, or a sentence with a sentence.\\nconj. In order to; -- used instead of the infinitival to,\\n   especially after try, come, go.\\nconj. It is sometimes, in old songs, a mere expletive.\\nconj. If; though. See An, conj.",
+            "pronunciation": {
+              "ipa": "ænd",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00194",
+              "bookId": "cet4",
+              "raw": "and"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00194",
+              "bookId": "cet6",
+              "raw": "and"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00110",
+              "bookId": "gd-upgrade",
+              "raw": "and"
+            }
+          ],
+          "currentDisposition": "draft"
+        },
+        {
+          "id": "or",
+          "word": "or",
+          "pos": "conj.",
+          "meaning": "或者",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "or",
+            "word": "or",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "conj. 或, 或者",
+              "[计] 或"
+            ],
+            "definition": "n a state in northwestern United States on the Pacific\\nn a room in a hospital equipped for the performance of surgical operations",
+            "pronunciation": {
+              "ipa": "ɒ:",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03346",
+              "bookId": "cet4",
+              "raw": "or"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03346",
+              "bookId": "cet6",
+              "raw": "or"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01839",
+              "bookId": "gd-upgrade",
+              "raw": "or"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "but",
+          "word": "but",
+          "pos": "conj.",
+          "meaning": "但是",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "but",
+            "word": "but",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "prep. 除了",
+              "conj. 但是",
+              "adv. 仅仅"
+            ],
+            "definition": "r and nothing more",
+            "pronunciation": {
+              "ipa": "bʌt",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00693",
+              "bookId": "cet4",
+              "raw": "but"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00693",
+              "bookId": "cet6",
+              "raw": "but"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00378",
+              "bookId": "gd-upgrade",
+              "raw": "but"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        }
+      ]
+    },
+    {
+      "pos": "det.",
+      "subgroup": "noun-determination",
+      "entries": [
+        {
+          "id": "this",
+          "word": "this",
+          "pos": "det.",
+          "meaning": "这一个",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "this",
+            "word": "this",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "pron. 这, 本",
+              "a. 这, 本",
+              "adv. 这么"
+            ],
+            "definition": "pron. & a. As a demonstrative pronoun, this denotes something\\n   that is present or near in place or time, or something just mentioned,\\n   or that is just about to be mentioned.\\npron. & a. As an adjective, this has the same demonstrative\\n   force as the pronoun, but is followed by a noun; as, this book; this\\n   way to town.",
+            "pronunciation": {
+              "ipa": "θis",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04856",
+              "bookId": "cet4",
+              "raw": "this"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04856",
+              "bookId": "cet6",
+              "raw": "this"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02690",
+              "bookId": "gd-upgrade",
+              "raw": "this"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "that",
+          "word": "that",
+          "pos": "det.",
+          "meaning": "那一个",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "that",
+            "word": "that",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "a. 那, 那个",
+              "conj. 以致, 因为",
+              "pron. 那",
+              "adv. 那么, 那样"
+            ],
+            "definition": "pron., a., conj., &  As a demonstrative pronoun (pl. Those),\\n   that usually points out, or refers to, a person or thing previously\\n   mentioned, or supposed to be understood. That, as a demonstrative, may\\n   precede the noun to which it refers; as, that which he has said is\\n   true; those in the basket are good apples.\\npron., a., conj., &  As an adjective, that has the same\\n   demonstrative force as the pronoun, but is followed by a noun.\\npron., a., conj., &  As a relative pronoun, that is\\n   equivalent to who or which, serving to point out, and make definite, a\\n   person or thing spoken of, or alluded to, before, and may be either\\n   singular or plural.\\npron., a., conj., &  As a conjunction, that retains much of\\n   its force as a demonstrative pronoun.\\npron., a., conj., &  To introduce a clause employed as the\\n   object of the preceding verb, or as the subject or predicate nominative\\n   of a verb.\\npron., a., conj., &  To introduce, a reason or cause; --\\n   equivalent to for that, in that, for the reason that, because.\\npron., a., conj., &  To introduce a purpose; -- usually\\n   followed by may, or might, and frequently preceded by so, in order, to\\n   the end, etc.\\npron., a., conj., &  To introduce a consequence, result, or\\n   effect; -- usually preceded by so or such, sometimes by that.\\npron., a., conj., &  In an elliptical sentence to introduce\\n   a dependent sentence expressing a wish, or a cause of surprise,\\n   indignation, or the like.\\npron., a., conj., &  As adverb: To such a degree; so; as, he\\n   was that frightened he could say nothing.",
+            "pronunciation": {
+              "ipa": "ðæt",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04826",
+              "bookId": "cet4",
+              "raw": "that"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04826",
+              "bookId": "cet6",
+              "raw": "that"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02669",
+              "bookId": "gd-upgrade",
+              "raw": "that"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "these",
+          "word": "these",
+          "pos": "det.",
+          "meaning": "这些",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "these",
+            "word": "these",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "pron. 这些"
+            ],
+            "definition": "pron. The plural of this. See This.\\npl.  of This",
+            "pronunciation": {
+              "ipa": "ði:z",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04843",
+              "bookId": "cet4",
+              "raw": "these"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04843",
+              "bookId": "cet6",
+              "raw": "these"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02681",
+              "bookId": "gd-upgrade",
+              "raw": "these"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "those",
+          "word": "those",
+          "pos": "det.",
+          "meaning": "那些",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "those",
+            "word": "those",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "pron. 那些"
+            ],
+            "definition": "pron. The plural of that. See That.",
+            "pronunciation": {
+              "ipa": "ðәuz",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04859",
+              "bookId": "cet4",
+              "raw": "those"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04859",
+              "bookId": "cet6",
+              "raw": "those"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02692",
+              "bookId": "gd-upgrade",
+              "raw": "those"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "some",
+          "word": "some",
+          "pos": "det.",
+          "meaning": "一些",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "some",
+            "word": "some",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "pron. 一些, 一部分, 若干",
+              "adv. 大约",
+              "a. 一些的, 少许的, 某一的"
+            ],
+            "definition": "a. quantifier; used with either mass nouns or plural count nouns to indicate an unspecified number or quantity\\ns. relatively much but unspecified in amount or extent\\ns. relatively many but unspecified in number\\ns. remarkable",
+            "pronunciation": {
+              "ipa": "sʌm",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04424",
+              "bookId": "cet4",
+              "raw": "some"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04424",
+              "bookId": "cet6",
+              "raw": "some"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02452",
+              "bookId": "gd-upgrade",
+              "raw": "some"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "any",
+          "word": "any",
+          "pos": "det.",
+          "meaning": "任何",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "any",
+            "word": "any",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "a. 任何的",
+              "pron. 任何"
+            ],
+            "definition": "s. one or some or every or all without specification\\nr. to any degree or extent",
+            "pronunciation": {
+              "ipa": "'eni",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00220",
+              "bookId": "cet4",
+              "raw": "any"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00220",
+              "bookId": "cet6",
+              "raw": "any"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00124",
+              "bookId": "gd-upgrade",
+              "raw": "any"
+            }
+          ],
+          "currentDisposition": "draft",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "each",
+          "word": "each",
+          "pos": "det.",
+          "meaning": "每一个",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "each",
+            "word": "each",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "a. 每个, 每一",
+              "adv. 每个",
+              "pron. 每个, 个人, 各自"
+            ],
+            "definition": "s. (used of count nouns) every one considered individually\\nr. to or from every one of two or more (considered individually)",
+            "pronunciation": {
+              "ipa": "i:tʃ",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:01615",
+              "bookId": "cet4",
+              "raw": "each"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:01615",
+              "bookId": "cet6",
+              "raw": "each"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00861",
+              "bookId": "gd-upgrade",
+              "raw": "each"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "every",
+          "word": "every",
+          "pos": "det.",
+          "meaning": "每一",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "every",
+            "word": "every",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "a. 每一, 所有的"
+            ],
+            "definition": "s. (used of count nouns) each and all of the members of a group considered singly and without exception\\ns. each and all of a series of entities or intervals as specified",
+            "pronunciation": {
+              "ipa": "'evri",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:01789",
+              "bookId": "cet4",
+              "raw": "every"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:01789",
+              "bookId": "cet6",
+              "raw": "every"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00954",
+              "bookId": "gd-upgrade",
+              "raw": "every"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "both",
+          "word": "both",
+          "pos": "det.",
+          "meaning": "两者都",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "both",
+            "word": "both",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "a. 两者的",
+              "adv. 两者都",
+              "pron. 两者"
+            ],
+            "definition": "s. (used with count nouns) two considered together; the two",
+            "pronunciation": {
+              "ipa": "bәuθ",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00585",
+              "bookId": "cet4",
+              "raw": "both"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00585",
+              "bookId": "cet6",
+              "raw": "both"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00329",
+              "bookId": "gd-upgrade",
+              "raw": "both"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "another",
+          "word": "another",
+          "pos": "det.",
+          "meaning": "另一个",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "another",
+            "word": "another",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "a. 另外的, 再一的, 不同的",
+              "pron. 又一个, 另一个, 类似的另一个"
+            ],
+            "definition": "s. any of various alternatives; some other",
+            "pronunciation": {
+              "ipa": "ә'nʌðә",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00210",
+              "bookId": "cet4",
+              "raw": "another"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00210",
+              "bookId": "cet6",
+              "raw": "another"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00118",
+              "bookId": "gd-upgrade",
+              "raw": "another"
+            }
+          ],
+          "currentDisposition": "primary-production",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        }
+      ]
+    },
+    {
+      "pos": "art.",
+      "subgroup": "only-three-articles",
+      "entries": [
+        {
+          "id": "a",
+          "word": "a",
+          "pos": "art.",
+          "meaning": "一个（用于辅音音素前）",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "a",
+            "word": "a",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "第一个字母 A; 一个; 第一的\\r",
+              "art. [计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步"
+            ],
+            "definition": "n. the 1st letter of the Roman alphabet\\nn. the blood group whose red cells carry the A antigen",
+            "pronunciation": {
+              "ipa": "ei",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00001",
+              "bookId": "cet4",
+              "raw": "a/an"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00001",
+              "bookId": "cet6",
+              "raw": "a/an"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00001",
+              "bookId": "gd-upgrade",
+              "raw": "a/an"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "an",
+          "word": "an",
+          "pos": "art.",
+          "meaning": "一个（用于元音音素前）",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "an",
+            "word": "an",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "art. 一"
+            ],
+            "definition": "n an associate degree in nursing",
+            "pronunciation": {
+              "ipa": "æn",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00001",
+              "bookId": "cet4",
+              "raw": "a/an"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00001",
+              "bookId": "cet6",
+              "raw": "a/an"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00001",
+              "bookId": "gd-upgrade",
+              "raw": "a/an"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "the",
+          "word": "the",
+          "pos": "art.",
+          "meaning": "这个；那个（特指）",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "the",
+            "word": "the",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "art. 那"
+            ],
+            "definition": "v. i. See Thee.\\ndefinite article. A word placed before nouns to limit or\\n   individualize their meaning.\\nadv. By that; by how much; by so much; on that account; -- used\\n   before comparatives; as, the longer we continue in sin, the more\\n   difficult it is to reform.",
+            "pronunciation": {
+              "ipa": "ðә",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04827",
+              "bookId": "cet4",
+              "raw": "the"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04827",
+              "bookId": "cet6",
+              "raw": "the"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02670",
+              "bookId": "gd-upgrade",
+              "raw": "the"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        }
+      ]
+    },
+    {
+      "pos": "aux.",
+      "subgroup": "modal",
+      "entries": [
+        {
+          "id": "can",
+          "word": "can",
+          "pos": "aux.",
+          "meaning": "能（表示能力）",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "can",
+            "word": "can",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "vt. 装罐",
+              "n. 罐头, 容器",
+              "aux. 能, 可以",
+              "[计] 作废字符"
+            ],
+            "definition": "n. airtight sealed metal container for food or drink or paint etc.\\nn. the quantity contained in a can\\nn. a buoy with a round bottom and conical top\\nv. preserve in a can or tin",
+            "pronunciation": {
+              "ipa": "kæn",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00726",
+              "bookId": "cet4",
+              "raw": "can1"
+            },
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00727",
+              "bookId": "cet4",
+              "raw": "can2"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00726",
+              "bookId": "cet6",
+              "raw": "can1"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00727",
+              "bookId": "cet6",
+              "raw": "can2"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00401",
+              "bookId": "gd-upgrade",
+              "raw": "can"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "must",
+          "word": "must",
+          "pos": "aux.",
+          "meaning": "必须",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "must",
+            "word": "must",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 必须, 未发酵葡萄汁, 绝对必要的事物",
+              "aux. 必须"
+            ],
+            "definition": "n. a necessary or essential thing\\nn. grape juice before or during fermentation\\ns. highly recommended",
+            "pronunciation": {
+              "ipa": "mʌst",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03162",
+              "bookId": "cet4",
+              "raw": "must"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03162",
+              "bookId": "cet6",
+              "raw": "must"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01727",
+              "bookId": "gd-upgrade",
+              "raw": "must"
+            }
+          ],
+          "currentDisposition": "primary-production"
+        },
+        {
+          "id": "will",
+          "word": "will",
+          "pos": "aux.",
+          "meaning": "将会",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "will",
+            "word": "will",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 意志, 决心, 意愿, 意向, 干劲, 遗嘱",
+              "vt. 用意志的力量驱使, 决意, 愿意, 立遗嘱",
+              "vi. 下决心, 愿意",
+              "aux. 将, 愿意, 必须"
+            ],
+            "definition": "n. a fixed and persistent intent or purpose\\nn. a legal document declaring a person's wishes regarding the disposal of their property when they die\\nv. decree or ordain\\nv. determine by choice",
+            "pronunciation": {
+              "ipa": "wil",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:05294",
+              "bookId": "cet4",
+              "raw": "will"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05294",
+              "bookId": "cet6",
+              "raw": "will"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02944",
+              "bookId": "gd-upgrade",
+              "raw": "will"
+            }
+          ],
+          "currentDisposition": "primary-production"
+        },
+        {
+          "id": "would",
+          "word": "would",
+          "pos": "aux.",
+          "meaning": "会（表示假设）",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "would",
+            "word": "would",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "aux. 将, 愿意"
+            ],
+            "definition": "imp. of Will\\nv. t. Commonly used as an auxiliary verb, either in the past\\n   tense or in the conditional or optative present. See 2d & 3d Will.\\nn. See 2d Weld.",
+            "pronunciation": {
+              "ipa": "wud",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:05338",
+              "bookId": "cet4",
+              "raw": "would"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05338",
+              "bookId": "cet6",
+              "raw": "would"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02974",
+              "bookId": "gd-upgrade",
+              "raw": "would"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "should",
+          "word": "should",
+          "pos": "aux.",
+          "meaning": "应该",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "should",
+            "word": "should",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "aux. 应该, 将要"
+            ],
+            "definition": "imp. of Shall\\nimp. Used as an auxiliary verb, to express a conditional or\\n   contingent act or state, or as a supposition of an actual fact; also,\\n   to express moral obligation (see Shall); e. g.: they should have come\\n   last week; if I should go; I should think you could go.",
+            "pronunciation": {
+              "ipa": "ʃud",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04288",
+              "bookId": "cet4",
+              "raw": "should"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04288",
+              "bookId": "cet6",
+              "raw": "should"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02375",
+              "bookId": "gd-upgrade",
+              "raw": "should"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "may",
+          "word": "may",
+          "pos": "aux.",
+          "meaning": "可能",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "may",
+            "word": "may",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 五月",
+              "aux. 愿能, 可以, 愿意"
+            ],
+            "definition": "n. the month following April and preceding June",
+            "pronunciation": {
+              "ipa": "mei",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02985",
+              "bookId": "cet4",
+              "raw": "may"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02985",
+              "bookId": "cet6",
+              "raw": "may"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01622",
+              "bookId": "gd-upgrade",
+              "raw": "may"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        }
+      ]
+    },
+    {
+      "pos": "num.",
+      "subgroup": "cardinal",
+      "entries": [
+        {
+          "id": "one",
+          "word": "one",
+          "pos": "num.",
+          "meaning": "一",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "one",
+            "word": "one",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 一(个)",
+              "pron. 一, 任何人",
+              "num. 一, 一个",
+              "a. 一致的, 完整的"
+            ],
+            "definition": "n. the smallest whole number or a numeral representing this number\\nn. a single person or thing\\ns. used of a single unit or thing; not two or more\\ns. having the indivisible character of a unit",
+            "pronunciation": {
+              "ipa": "wʌn",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03323",
+              "bookId": "cet4",
+              "raw": "one"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03323",
+              "bookId": "cet6",
+              "raw": "one"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01823",
+              "bookId": "gd-upgrade",
+              "raw": "one"
+            }
+          ],
+          "currentDisposition": "primary-production"
+        },
+        {
+          "id": "two",
+          "word": "two",
+          "pos": "num.",
+          "meaning": "二",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "two",
+            "word": "two",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "num. 二, 二个"
+            ],
+            "definition": "n. the cardinal number that is the sum of one and one or a numeral representing this number\\ns. being one more than one",
+            "pronunciation": {
+              "ipa": "tu:",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:05034",
+              "bookId": "cet4",
+              "raw": "two"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05034",
+              "bookId": "cet6",
+              "raw": "two"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "three",
+          "word": "three",
+          "pos": "num.",
+          "meaning": "三",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "three",
+            "word": "three",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "num. 三, 三个"
+            ],
+            "definition": "n. the cardinal number that is the sum of one and one and one\\ns. being one more than two",
+            "pronunciation": {
+              "ipa": "θri:",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:04865",
+              "bookId": "cet4",
+              "raw": "three"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:04865",
+              "bookId": "cet6",
+              "raw": "three"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "four",
+          "word": "four",
+          "pos": "num.",
+          "meaning": "四",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "four",
+            "word": "four",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "num. 四, 四个",
+              "[机] 四冲程循环"
+            ],
+            "definition": "n. the cardinal number that is the sum of three and one\\ns. being one more than three",
+            "pronunciation": {
+              "ipa": "fɒ:",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02057",
+              "bookId": "cet4",
+              "raw": "four"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02057",
+              "bookId": "cet6",
+              "raw": "four"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        }
+      ]
+    },
+    {
+      "pos": "interj.",
+      "subgroup": "standalone-response",
+      "entries": [
+        {
+          "id": "hello",
+          "word": "hello",
+          "pos": "interj.",
+          "meaning": "你好（招呼）",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "hello",
+            "word": "hello",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "interj. 喂, 嘿"
+            ],
+            "definition": "n. an expression of greeting",
+            "pronunciation": {
+              "ipa": "hә'lәu",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02330",
+              "bookId": "cet4",
+              "raw": "hello"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02330",
+              "bookId": "cet6",
+              "raw": "hello"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01270",
+              "bookId": "gd-upgrade",
+              "raw": "hello"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "hi",
+          "word": "hi",
+          "pos": "interj.",
+          "meaning": "嗨（问候）",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "hi",
+            "word": "hi",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "interj. 喂"
+            ],
+            "definition": "n an expression of greeting\\nn a state in the United States in the central Pacific on the Hawaiian Islands",
+            "pronunciation": {
+              "ipa": "hai",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02349",
+              "bookId": "cet4",
+              "raw": "hi"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02349",
+              "bookId": "cet6",
+              "raw": "hi"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01281",
+              "bookId": "gd-upgrade",
+              "raw": "hi"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "oh",
+          "word": "oh",
+          "pos": "interj.",
+          "meaning": "哦（感叹）",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "oh",
+            "word": "oh",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "interj. (表示惊讶、恐怖、赞叹)哦"
+            ],
+            "definition": "n a midwestern state in north central United States in the Great Lakes region",
+            "pronunciation": {
+              "ipa": "әu",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01815",
+              "bookId": "gd-upgrade",
+              "raw": "oh"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "goodbye",
+          "word": "goodbye",
+          "pos": "interj.",
+          "meaning": "再见",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "goodbye",
+            "word": "goodbye",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "interj. 再见"
+            ],
+            "definition": "n a farewell remark",
+            "pronunciation": {
+              "ipa": "gud'bai",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02186",
+              "bookId": "cet4",
+              "raw": "goodbye"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02186",
+              "bookId": "cet6",
+              "raw": "goodbye"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01181",
+              "bookId": "gd-upgrade",
+              "raw": "goodbye"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "yes",
+          "word": "yes",
+          "pos": "interj.",
+          "meaning": "是的（答语）",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "yes",
+            "word": "yes",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "adv. 是",
+              "n. 是, 同意",
+              "v. 同意"
+            ],
+            "definition": "n. an affirmative",
+            "pronunciation": {
+              "ipa": "jes",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:05357",
+              "bookId": "cet4",
+              "raw": "yes"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:05357",
+              "bookId": "cet6",
+              "raw": "yes"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:02987",
+              "bookId": "gd-upgrade",
+              "raw": "yes"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        },
+        {
+          "id": "no",
+          "word": "no",
+          "pos": "interj.",
+          "meaning": "不（答语）",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "no",
+            "word": "no",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 不, 拒绝, 否决票",
+              "a. 没有, 不是, 绝非",
+              "adv. 不"
+            ],
+            "definition": "n. a negative\\na. quantifier; used with either mass nouns or plural count nouns for indicating a complete or almost complete lack or zero quantity of\\nr. referring to the degree to which a certain quality is present\\nr. not in any degree or manner; not at all",
+            "pronunciation": {
+              "ipa": "nәu",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03227",
+              "bookId": "cet4",
+              "raw": "no"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03227",
+              "bookId": "cet6",
+              "raw": "no"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01766",
+              "bookId": "gd-upgrade",
+              "raw": "no"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "posNote": "依所选语法用法作代理编辑归类；原词典可能标a./pron./adv.，不是原POS的直接复制。"
+        }
+      ]
+    },
+    {
+      "pos": "abbr.",
+      "subgroup": "abbreviation",
+      "entries": [
+        {
+          "id": "ad_abbreviation",
+          "word": "AD",
+          "pos": "abbr.",
+          "meaning": "公元",
+          "kind": "abbreviation",
+          "caseSensitive": true,
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "ad",
+            "word": "ad",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 广告",
+              "[计] 地址, 模拟-数字"
+            ],
+            "definition": "n. a public promotion of some product or service\\nr. in the Christian era; used before dates after the supposed year Christ was born",
+            "pronunciation": {
+              "ipa": "æd",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00036",
+              "bookId": "gd-upgrade",
+              "raw": "*AD"
+            }
+          ],
+          "currentDisposition": "draft",
+          "pronunciationWarning": "不得把ad广告的读音直接当成AD纪年字母读音。"
+        },
+        {
+          "id": "bc",
+          "word": "BC",
+          "pos": "abbr.",
+          "meaning": "公元前",
+          "kind": "abbreviation",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "bc",
+            "word": "BC",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "公元前"
+            ],
+            "definition": "r. before the Christian era; used following dates before the supposed year Christ was born",
+            "pronunciation": null
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00247",
+              "bookId": "gd-upgrade",
+              "raw": "*BC"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "caseSensitive": true
+        },
+        {
+          "id": "ai",
+          "word": "AI",
+          "pos": "abbr.",
+          "meaning": "人工智能",
+          "kind": "abbreviation",
+          "caseSensitive": true,
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "artificial_intelligence",
+            "word": "artificial intelligence",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "[计] 人工智能"
+            ],
+            "definition": "",
+            "pronunciation": null
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00072",
+              "bookId": "gd-upgrade",
+              "raw": "*AI/artificial intelligence"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "atm",
+          "word": "ATM",
+          "pos": "abbr.",
+          "meaning": "自动取款机",
+          "kind": "abbreviation",
+          "caseSensitive": true,
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "automatic_teller_machine",
+            "word": "automatic teller machine",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              " 自动出纳机"
+            ],
+            "definition": "",
+            "pronunciation": {
+              "ipa": "ˌɔ:təˈmætik ˈtelə məˈʃi:n",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00179",
+              "bookId": "gd-upgrade",
+              "raw": "ATM/Automatic Teller Machine"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "pc",
+          "word": "PC",
+          "pos": "abbr.",
+          "meaning": "个人电脑",
+          "kind": "abbreviation",
+          "caseSensitive": true,
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "personal_computer",
+            "word": "personal computer",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "个人电脑",
+              "[计] 个人计算机"
+            ],
+            "definition": "",
+            "pronunciation": null
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01912",
+              "bookId": "gd-upgrade",
+              "raw": "*PC/personal computer"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "pe",
+          "word": "PE",
+          "pos": "abbr.",
+          "meaning": "体育",
+          "kind": "abbreviation",
+          "caseSensitive": true,
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "physical_education",
+            "word": "physical education",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "[医] 体育"
+            ],
+            "definition": "",
+            "pronunciation": null
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01913",
+              "bookId": "gd-upgrade",
+              "raw": "*PE/physical education"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "it_abbreviation",
+          "word": "IT",
+          "pos": "abbr.",
+          "meaning": "信息技术",
+          "kind": "abbreviation",
+          "caseSensitive": true,
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "information_technology",
+            "word": "information technology",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "[电] 信息技术"
+            ],
+            "definition": "",
+            "pronunciation": null
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01432",
+              "bookId": "gd-upgrade",
+              "raw": "IT/information technology"
+            }
+          ],
+          "currentDisposition": "reference-only"
+        },
+        {
+          "id": "iot",
+          "word": "IOT",
+          "pos": "abbr.",
+          "meaning": "物联网",
+          "kind": "abbreviation",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "iot",
+            "word": "iot",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "abbr. 物联网（Internet of Things）"
+            ],
+            "definition": "",
+            "pronunciation": null
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01427",
+              "bookId": "gd-upgrade",
+              "raw": "*IOT/Internet of things"
+            }
+          ],
+          "currentDisposition": "reference-only",
+          "caseSensitive": true
+        }
+      ]
+    },
+    {
+      "pos": "n.",
+      "subgroup": "concrete-neighbours",
+      "entries": [
+        {
+          "id": "dog",
+          "word": "dog",
+          "pos": "n.",
+          "meaning": "狗",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "dog",
+            "word": "dog",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 狗, 坏蛋",
+              "vt. 跟踪, 尾随"
+            ],
+            "definition": "n. a member of the genus Canis (probably descended from the common wolf) that has been domesticated by man since prehistoric times; occurs in many breeds\\nn. informal term for a man",
+            "pronunciation": {
+              "ipa": "dɒg",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:01540",
+              "bookId": "cet4",
+              "raw": "dog"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:01540",
+              "bookId": "cet6",
+              "raw": "dog"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00816",
+              "bookId": "gd-upgrade",
+              "raw": "dog"
+            }
+          ],
+          "currentDisposition": "primary-production"
+        },
+        {
+          "id": "cat",
+          "word": "cat",
+          "pos": "n.",
+          "meaning": "猫",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "cat",
+            "word": "cat",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 猫, 恶妇",
+              "vi. 呕吐",
+              "计算机辅助教育, 计算机辅助测试, 计算机辅助翻译, 计算机辅助排版",
+              "[计] 计算机辅助教学, 计算机辅助翻译, 计算机辅助排字, 计算机辅助测试"
+            ],
+            "definition": "n. feline mammal usually having thick soft fur and no ability to roar: domestic cats; wildcats\\nn. a spiteful woman gossip\\nv. beat with a cat-o'-nine-tails",
+            "pronunciation": {
+              "ipa": "kæt",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00777",
+              "bookId": "cet4",
+              "raw": "cat"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00777",
+              "bookId": "cet6",
+              "raw": "cat"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00433",
+              "bookId": "gd-upgrade",
+              "raw": "cat"
+            }
+          ],
+          "currentDisposition": "draft"
+        },
+        {
+          "id": "horse",
+          "word": "horse",
+          "pos": "n.",
+          "meaning": "马",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "horse",
+            "word": "horse",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 马, 骑兵, 脚架",
+              "vi. 骑马, 取笑",
+              "vt. 使骑马, 系马于"
+            ],
+            "definition": "n. solid-hoofed herbivorous quadruped domesticated since prehistoric times\\nn. a padded gymnastic apparatus on legs\\nv. provide with a horse or horses",
+            "pronunciation": {
+              "ipa": "hɒ:s",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02395",
+              "bookId": "cet4",
+              "raw": "horse"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02395",
+              "bookId": "cet6",
+              "raw": "horse"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01311",
+              "bookId": "gd-upgrade",
+              "raw": "horse"
+            }
+          ],
+          "currentDisposition": "primary-production"
+        },
+        {
+          "id": "bird",
+          "word": "bird",
+          "pos": "n.",
+          "meaning": "鸟",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "bird",
+            "word": "bird",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 鸟, 羽毛球",
+              "vi. 打鸟"
+            ],
+            "definition": "n. warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings\\nn. the flesh of a bird or fowl (wild or domestic) used as food\\nv. watch and study birds in their natural habitat",
+            "pronunciation": {
+              "ipa": "bә:d",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00519",
+              "bookId": "cet4",
+              "raw": "bird"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00519",
+              "bookId": "cet6",
+              "raw": "bird"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00289",
+              "bookId": "gd-upgrade",
+              "raw": "bird"
+            }
+          ],
+          "currentDisposition": "draft"
+        },
+        {
+          "id": "apple",
+          "word": "apple",
+          "pos": "n.",
+          "meaning": "苹果",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "apple",
+            "word": "apple",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 苹果, 家伙",
+              "[医] 苹果"
+            ],
+            "definition": "n. fruit with red or yellow or green skin and sweet to tart crisp whitish flesh\\nn. native Eurasian tree widely cultivated in many varieties for its firm rounded edible fruits",
+            "pronunciation": {
+              "ipa": "'æpl",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00240",
+              "bookId": "cet4",
+              "raw": "apple"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00240",
+              "bookId": "cet6",
+              "raw": "apple"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00139",
+              "bookId": "gd-upgrade",
+              "raw": "apple"
+            }
+          ],
+          "currentDisposition": "draft"
+        },
+        {
+          "id": "orange",
+          "word": "orange",
+          "pos": "n.",
+          "meaning": "橙子",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "orange",
+            "word": "orange",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 柑橘, 桔子, 橘色",
+              "a. 橘色的"
+            ],
+            "definition": "n. round yellow to orange fruit of any of several citrus trees\\nn. orange color or pigment; any of a range of colors between red and yellow\\nn. any citrus tree bearing oranges\\nn. any pigment producing the orange color",
+            "pronunciation": {
+              "ipa": "'ɒ:rindʒ",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:03348",
+              "bookId": "cet4",
+              "raw": "orange"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:03348",
+              "bookId": "cet6",
+              "raw": "orange"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01841",
+              "bookId": "gd-upgrade",
+              "raw": "orange"
+            }
+          ],
+          "currentDisposition": "primary-production"
+        },
+        {
+          "id": "grape",
+          "word": "grape",
+          "pos": "n.",
+          "meaning": "葡萄",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "grape",
+            "word": "grape",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 葡萄, 葡萄树",
+              "[医] 葡萄"
+            ],
+            "definition": "n. any of various juicy fruit of the genus Vitis with green or purple skins; grow in clusters\\nn. any of numerous woody vines of genus Vitis bearing clusters of edible berries",
+            "pronunciation": {
+              "ipa": "greip",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:02208",
+              "bookId": "cet4",
+              "raw": "grape"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:02208",
+              "bookId": "cet6",
+              "raw": "grape"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01196",
+              "bookId": "gd-upgrade",
+              "raw": "grape"
+            }
+          ],
+          "currentDisposition": "primary-production"
+        },
+        {
+          "id": "banana",
+          "word": "banana",
+          "pos": "n.",
+          "meaning": "香蕉",
+          "kind": "word",
+          "status": "reference",
+          "humanReviewed": false,
+          "published": false,
+          "publicationApproved": false,
+          "usableAsPublishedDistractor": false,
+          "reference": {
+            "id": "banana",
+            "word": "banana",
+            "source": {
+              "id": "ecdict",
+              "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+              "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a"
+            },
+            "rawMeanings": [
+              "n. 香蕉"
+            ],
+            "definition": "n. any of several tropical and subtropical treelike herbs of the genus Musa having a terminal crown of large entire leaves and usually bearing hanging clusters of elongated fruits\\nn. elongated crescent-shaped yellow fruit with soft sweet flesh",
+            "pronunciation": {
+              "ipa": "bә'nɑ:nә",
+              "variety": "unspecified"
+            }
+          },
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "entryId": "cet-english-2016:00404",
+              "bookId": "cet4",
+              "raw": "banana"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "entryId": "cet-english-2016:00404",
+              "bookId": "cet6",
+              "raw": "banana"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00225",
+              "bookId": "gd-upgrade",
+              "raw": "banana"
+            }
+          ],
+          "currentDisposition": "draft"
+        }
+      ]
+    }
+  ]
+}

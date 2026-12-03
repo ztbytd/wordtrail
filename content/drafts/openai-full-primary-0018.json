@@ -1,0 +1,947 @@
+[
+  {
+    "id": "daylight",
+    "word": "daylight",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈdeɪlaɪt/",
+      "uk": "/ˈdeɪlaɪt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "daylight",
+        "pos": "n.",
+        "meaning": "白昼",
+        "contexts": [
+          {
+            "cloze": "During ____, the sun is above the horizon, not below it.",
+            "translation": "白昼时，太阳在地平线上方，而不是下方。",
+            "level": 1
+          },
+          {
+            "cloze": "We walked only in ____, stopping each evening before darkness fell.",
+            "translation": "我们只在白昼行走，每到傍晚天黑前就停下来。",
+            "level": 2
+          },
+          {
+            "cloze": "Owls often sleep during ____ and hunt after the sun sets.",
+            "translation": "猫头鹰常在白昼睡觉，太阳落山后捕猎。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "childhood",
+          "therapy",
+          "selection"
+        ],
+        "collocations": [
+          "during daylight",
+          "daylight hours",
+          "before daylight"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deadline",
+    "word": "deadline",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈdedlaɪn/",
+      "uk": "/ˈdedlaɪn/"
+    },
+    "forms": [
+      "deadlines"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "deadline",
+        "pos": "n.",
+        "meaning": "最后期限",
+        "contexts": [
+          {
+            "cloze": "The application ____ is Friday; nothing submitted later will be accepted.",
+            "translation": "申请的最后期限是星期五，此后提交的任何申请都不予受理。",
+            "level": 1
+          },
+          {
+            "cloze": "Missing the payment ____ results in an automatic late fee.",
+            "translation": "错过付款的最后期限就会自动产生滞纳金。",
+            "level": 2
+          },
+          {
+            "cloze": "Please submit your essay before the ____, which is midnight tonight.",
+            "translation": "请在最后期限之前提交论文，最后期限是今晚午夜。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "childhood",
+          "committee",
+          "therapy"
+        ],
+        "collocations": [
+          "meet a deadline",
+          "miss a deadline",
+          "extend the deadline"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dean",
+    "word": "dean",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/diːn/",
+      "uk": "/diːn/"
+    },
+    "forms": [
+      "deans"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dean",
+        "pos": "n.",
+        "meaning": "院长",
+        "contexts": [
+          {
+            "cloze": "As ____, she leads the university's medical school, not a courtroom.",
+            "translation": "作为院长，她领导的是这所大学的医学院，而非法庭。",
+            "level": 1
+          },
+          {
+            "cloze": "The university appointed a new ____ to lead its law school.",
+            "translation": "这所大学任命了一位新院长来领导法学院。",
+            "level": 2
+          },
+          {
+            "cloze": "Our faculty's ____ is its highest-ranking academic officer, above the department chairs.",
+            "translation": "我们学院的院长是学院最高级别的学术负责人，职位高于各系主任。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "judge",
+          "committee",
+          "clinic"
+        ],
+        "collocations": [
+          "medical school dean",
+          "appoint a dean",
+          "the dean's office"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dear",
+    "word": "dear",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dɪr/",
+      "uk": "/dɪə/"
+    },
+    "forms": [
+      "dears"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dear",
+        "pos": "n.",
+        "meaning": "亲爱的人",
+        "contexts": [
+          {
+            "cloze": "She addressed her beloved husband as 'my ____' in every letter.",
+            "translation": "她在每封信中都称心爱的丈夫为“我亲爱的”。",
+            "level": 1
+          },
+          {
+            "cloze": "Sleep well, my ____; you are the love of my life.",
+            "translation": "睡个好觉，我亲爱的；你是我一生的挚爱。",
+            "level": 2
+          },
+          {
+            "cloze": "He whispered 'my ____' affectionately, using his usual pet name for his wife.",
+            "translation": "他深情地低声说“我亲爱的”，用的是他平时对妻子的爱称。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "judge",
+          "committee",
+          "selection"
+        ],
+        "collocations": [
+          "my dear",
+          "yes, dear",
+          "good night, dear"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "death",
+    "word": "death",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/deθ/",
+      "uk": "/deθ/"
+    },
+    "forms": [
+      "deaths"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "death",
+        "pos": "n.",
+        "meaning": "死亡",
+        "contexts": [
+          {
+            "cloze": "Unlike sleep, ____ is permanent: a person can never wake from it.",
+            "translation": "与睡眠不同，死亡是永久的：人永远无法从中醒来。",
+            "level": 1
+          },
+          {
+            "cloze": "The certificate recorded her ____ as the permanent ending of her life.",
+            "translation": "这份证明将她的死亡记录为她生命的永久终结。",
+            "level": 2
+          },
+          {
+            "cloze": "Doctors define ____ as the irreversible end of all vital bodily functions.",
+            "translation": "医生将死亡定义为身体所有重要生命功能不可逆转的终止。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "virus",
+          "childhood",
+          "therapy"
+        ],
+        "collocations": [
+          "cause of death",
+          "sudden death",
+          "death certificate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "decade",
+    "word": "decade",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈdekeɪd/",
+      "uk": "/ˈdekeɪd/"
+    },
+    "forms": [
+      "decades"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "decade",
+        "pos": "n.",
+        "meaning": "十年",
+        "contexts": [
+          {
+            "cloze": "A ____ lasts ten years, so two of them make twenty years.",
+            "translation": "一个十年有十年，所以两个十年就是二十年。",
+            "level": 1
+          },
+          {
+            "cloze": "From her thirtieth birthday to her fortieth, exactly one ____ had passed.",
+            "translation": "从她三十岁生日到四十岁生日，恰好过去了十年。",
+            "level": 2
+          },
+          {
+            "cloze": "The town holds this festival once every ____, with ten years between celebrations.",
+            "translation": "这个小镇每十年举办一次这个节日庆典，两次庆祝之间相隔十年。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "journal",
+          "alarm",
+          "grant"
+        ],
+        "collocations": [
+          "a decade ago",
+          "over the past decade",
+          "for a decade"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "decay",
+    "word": "decay",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dɪˈkeɪ/",
+      "uk": "/dɪˈkeɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "decay",
+        "pos": "n.",
+        "meaning": "衰退",
+        "contexts": [
+          {
+            "cloze": "The report describes urban ____: once thriving neighborhoods now lack jobs and functioning services.",
+            "translation": "这份报告描述了城市衰退：曾经繁荣的街区如今缺少工作机会和正常运作的公共服务。",
+            "level": 1
+          },
+          {
+            "cloze": "The empire's ____ was gradual, with its institutions growing weaker over several generations.",
+            "translation": "这个帝国的衰退是逐渐发生的，其各项制度在几代人的时间里日益衰弱。",
+            "level": 2
+          },
+          {
+            "cloze": "Historians trace institutional ____ through the steady weakening of courts, schools, and local government.",
+            "translation": "历史学家通过法院、学校和地方政府的持续弱化来追溯制度的衰退。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "fantasy",
+          "alarm",
+          "transport"
+        ],
+        "collocations": [
+          "urban decay",
+          "institutional decay",
+          "social decay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deck",
+    "word": "deck",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dek/",
+      "uk": "/dek/"
+    },
+    "forms": [
+      "decks"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "deck",
+        "pos": "n.",
+        "meaning": "甲板",
+        "contexts": [
+          {
+            "cloze": "Waves washed over the ship's ____, soaking the sailors standing outside.",
+            "translation": "海浪漫过船的甲板，浸湿了站在外面的水手。",
+            "level": 1
+          },
+          {
+            "cloze": "Passengers stood on the open ____ of the ferry, directly above the engine room.",
+            "translation": "乘客站在渡轮的露天甲板上，正下方就是轮机舱。",
+            "level": 2
+          },
+          {
+            "cloze": "The crew scrubbed the wooden ____ under their feet before the ship left port.",
+            "translation": "船离港前，船员们刷洗了脚下的木甲板。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "core",
+          "mass",
+          "transport"
+        ],
+        "collocations": [
+          "on deck",
+          "the upper deck",
+          "a wooden deck"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "decline",
+    "word": "decline",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dɪˈklaɪn/",
+      "uk": "/dɪˈklaɪn/"
+    },
+    "forms": [
+      "declines"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "decline",
+        "pos": "n.",
+        "meaning": "衰退",
+        "contexts": [
+          {
+            "cloze": "The industry entered a long ____ as factories closed and orders kept falling.",
+            "translation": "随着工厂关闭、订单持续减少，这个行业进入了漫长的衰退期。",
+            "level": 1
+          },
+          {
+            "cloze": "After years of growth, the economy slipped into ____, with output falling each quarter.",
+            "translation": "经过多年的增长，经济陷入衰退，产出每个季度都在下降。",
+            "level": 2
+          },
+          {
+            "cloze": "The team's ____ continued: it fell from first place to last over three seasons.",
+            "translation": "这支球队继续衰退：三个赛季里，它从第一名跌到了最后一名。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "grant",
+          "alarm",
+          "fantasy"
+        ],
+        "collocations": [
+          "economic decline",
+          "a steady decline",
+          "in decline"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "decrease",
+    "word": "decrease",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈdiːkriːs/",
+      "uk": "/ˈdiːkriːs/"
+    },
+    "forms": [
+      "decreases"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "decrease",
+        "pos": "n.",
+        "meaning": "减少",
+        "contexts": [
+          {
+            "cloze": "The price fell from fifty dollars to forty, a ____ of ten dollars.",
+            "translation": "价格从五十美元降至四十美元，减少了十美元。",
+            "level": 1
+          },
+          {
+            "cloze": "A drop from one hundred cases to sixty represents a ____ of forty percent.",
+            "translation": "病例数从一百例降至六十例，意味着减少了百分之四十。",
+            "level": 2
+          },
+          {
+            "cloze": "The chart shows a ____ in rainfall, from eighty millimeters to just twenty.",
+            "translation": "图表显示降雨量有所减少，从八十毫米降至仅二十毫米。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "grant",
+          "alarm",
+          "mass"
+        ],
+        "collocations": [
+          "a decrease in rainfall",
+          "a sharp decrease",
+          "a decrease of ten percent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deed",
+    "word": "deed",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/diːd/",
+      "uk": "/diːd/"
+    },
+    "forms": [
+      "deeds"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "deed",
+        "pos": "n.",
+        "meaning": "行为",
+        "contexts": [
+          {
+            "cloze": "Returning the lost wallet was a good ____ that deserved thanks.",
+            "translation": "归还丢失的钱包是一种值得感谢的善良行为。",
+            "level": 1
+          },
+          {
+            "cloze": "The medal honored a brave ____: rescuing three people from a burning house.",
+            "translation": "这枚奖章表彰了一项英勇行为：从着火的房屋中救出三个人。",
+            "level": 2
+          },
+          {
+            "cloze": "She kept her kind ____ secret after paying a stranger's hospital bill.",
+            "translation": "她替一个陌生人支付了住院费，却没有声张自己的善举。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "approval",
+          "request",
+          "function"
+        ],
+        "collocations": [
+          "a good deed",
+          "a brave deed",
+          "a kind deed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deer",
+    "word": "deer",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dɪr/",
+      "uk": "/dɪə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "deer",
+        "pos": "n.",
+        "meaning": "鹿",
+        "contexts": [
+          {
+            "cloze": "We stopped the car as a ____ with antlers trotted across the road.",
+            "translation": "一只长着鹿角的鹿小跑着穿过马路，我们便停下了车。",
+            "level": 1
+          },
+          {
+            "cloze": "At the wildlife park, a ____ used its hooves to scrape snow for grass.",
+            "translation": "在野生动物园里，一只鹿用蹄子刨开积雪寻找青草。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ raised its white tail and bounded away from the hunter.",
+            "translation": "那只鹿翘起白色的尾巴，跳跃着逃离了猎人。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "customer",
+          "apartment",
+          "media"
+        ],
+        "collocations": [
+          "a herd of deer",
+          "a wild deer",
+          "deer antlers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "defeat",
+    "word": "defeat",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dɪˈfiːt/",
+      "uk": "/dɪˈfiːt/"
+    },
+    "forms": [
+      "defeats"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "defeat",
+        "pos": "n.",
+        "meaning": "败北",
+        "contexts": [
+          {
+            "cloze": "Despite scoring twice, the team suffered a three-goal ____ in the final.",
+            "translation": "尽管进了两球，这支球队仍在决赛中以三球之差落败。",
+            "level": 1
+          },
+          {
+            "cloze": "The election ended in ____ for the candidate who won the fewest votes.",
+            "translation": "获得选票最少的那位候选人最终在选举中落败。",
+            "level": 2
+          },
+          {
+            "cloze": "After their ____ in the final, the players watched their opponents lift the trophy.",
+            "translation": "决赛失利后，球员们看着对手举起了奖杯。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "approval",
+          "access",
+          "channel"
+        ],
+        "collocations": [
+          "suffer a defeat",
+          "a crushing defeat",
+          "admit defeat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deficit",
+    "word": "deficit",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈdefəsɪt/",
+      "uk": "/ˈdefɪsɪt/"
+    },
+    "forms": [
+      "deficits"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "deficit",
+        "pos": "n.",
+        "meaning": "赤字",
+        "contexts": [
+          {
+            "cloze": "Spending exceeded revenue, leaving the government with a large budget ____.",
+            "translation": "支出超过了收入，导致政府出现巨额预算赤字。",
+            "level": 1
+          },
+          {
+            "cloze": "The company reported a ____ because its expenses were higher than its income.",
+            "translation": "这家公司报告出现赤字，因为其支出高于收入。",
+            "level": 2
+          },
+          {
+            "cloze": "To cover its budget ____, the city borrowed money to pay its bills.",
+            "translation": "为了弥补预算赤字，这座城市借钱支付各项账单。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "request",
+          "access",
+          "function"
+        ],
+        "collocations": [
+          "a budget deficit",
+          "reduce the deficit",
+          "cover a deficit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "degree",
+    "word": "degree",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dɪˈɡriː/",
+      "uk": "/dɪˈɡriː/"
+    },
+    "forms": [
+      "degrees"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "degree",
+        "pos": "n.",
+        "meaning": "程度",
+        "contexts": [
+          {
+            "cloze": "To what ____ does temperature affect the speed of this reaction?",
+            "translation": "温度在多大程度上影响这个反应的速度？",
+            "level": 1
+          },
+          {
+            "cloze": "The fabric can stretch to a certain ____ without tearing.",
+            "translation": "这种布料可以拉伸到一定程度而不撕裂。",
+            "level": 2
+          },
+          {
+            "cloze": "The two fabrics have different colors but the same ____ of softness.",
+            "translation": "这两种布料颜色不同，但柔软程度相同。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "approval",
+          "request",
+          "channel"
+        ],
+        "collocations": [
+          "a high degree of",
+          "to some degree",
+          "a certain degree"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "delegate",
+    "word": "delegate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈdelɪɡət/",
+      "uk": "/ˈdelɪɡət/"
+    },
+    "forms": [
+      "delegates"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "delegate",
+        "pos": "n.",
+        "meaning": "代表",
+        "contexts": [
+          {
+            "cloze": "Each elected ____ speaks and votes on behalf of a local branch.",
+            "translation": "每位当选代表都代表一个地方分部发言和投票。",
+            "level": 1
+          },
+          {
+            "cloze": "The union sent a ____ to represent its members at the conference.",
+            "translation": "工会派了一名代表出席会议，代表会员表达意见。",
+            "level": 2
+          },
+          {
+            "cloze": "As our team's ____, Maya attended the assembly and voted for us.",
+            "translation": "作为我们团队的代表，玛雅出席了大会并代表我们投票。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "investigation",
+          "entry",
+          "proposal"
+        ],
+        "collocations": [
+          "an elected delegate",
+          "a conference delegate",
+          "send a delegate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "delight",
+    "word": "delight",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dɪˈlaɪt/",
+      "uk": "/dɪˈlaɪt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "delight",
+        "pos": "n.",
+        "meaning": "高兴",
+        "contexts": [
+          {
+            "cloze": "She clapped her hands in ____ when her missing puppy returned safely.",
+            "translation": "走失的小狗平安回来时，她高兴得拍起手来。",
+            "level": 1
+          },
+          {
+            "cloze": "His face shone with ____ after hearing that he had won first prize.",
+            "translation": "听说自己获得了一等奖后，他脸上洋溢着喜悦。",
+            "level": 2
+          },
+          {
+            "cloze": "We cried out in ____ when our team scored the winning goal.",
+            "translation": "我们的球队踢进制胜一球时，我们高兴地欢呼起来。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "desire",
+          "credit",
+          "demand"
+        ],
+        "collocations": [
+          "with delight",
+          "to my delight",
+          "cry out in delight"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "democracy",
+    "word": "democracy",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dɪˈmɑːkrəsi/",
+      "uk": "/dɪˈmɒkrəsi/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "democracy",
+        "pos": "n.",
+        "meaning": "民主政治",
+        "contexts": [
+          {
+            "cloze": "Under ____, citizens choose their leaders through free and fair elections.",
+            "translation": "在民主政治下，公民通过自由公正的选举选择领导人。",
+            "level": 1
+          },
+          {
+            "cloze": "Unlike dictatorship, ____ gives voters a regular chance to replace their government.",
+            "translation": "与独裁统治不同，民主政治让选民定期有机会更换政府。",
+            "level": 2
+          },
+          {
+            "cloze": "Free elections and equal voting rights are basic features of ____.",
+            "translation": "自由选举和平等的投票权是民主政治的基本特征。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "proposal",
+          "demand",
+          "investigation"
+        ],
+        "collocations": [
+          "parliamentary democracy",
+          "promote democracy",
+          "the principles of democracy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dent",
+    "word": "dent",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dent/",
+      "uk": "/dent/"
+    },
+    "forms": [
+      "dents"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dent",
+        "pos": "n.",
+        "meaning": "凹痕",
+        "contexts": [
+          {
+            "cloze": "The hailstone left a shallow ____ in the car door without piercing it.",
+            "translation": "那颗冰雹在车门上留下了一处浅浅的凹痕，但没有将其击穿。",
+            "level": 1
+          },
+          {
+            "cloze": "The mechanic pushed the metal outward to remove the ____ from the door.",
+            "translation": "修理工将金属向外推，以消除车门上的凹痕。",
+            "level": 2
+          },
+          {
+            "cloze": "After the can fell, a ____ appeared where its smooth side bent inward.",
+            "translation": "罐子掉落后，原本光滑的侧面向内弯曲，出现了一处凹痕。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "leather",
+          "target",
+          "entry"
+        ],
+        "collocations": [
+          "a shallow dent",
+          "leave a dent",
+          "repair a dent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dentist",
+    "word": "dentist",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈdentɪst/",
+      "uk": "/ˈdentɪst/"
+    },
+    "forms": [
+      "dentists"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dentist",
+        "pos": "n.",
+        "meaning": "牙科医生",
+        "contexts": [
+          {
+            "cloze": "The ____ examined my aching tooth and filled the cavity.",
+            "translation": "牙科医生检查了我疼痛的牙齿，并补好了龋洞。",
+            "level": 1
+          },
+          {
+            "cloze": "My ____ advised me to floss daily to keep my gums healthy.",
+            "translation": "我的牙科医生建议我每天用牙线清洁牙缝，以保持牙龈健康。",
+            "level": 2
+          },
+          {
+            "cloze": "Before removing the broken tooth, the ____ gave me a numbing injection.",
+            "translation": "拔掉那颗断牙前，牙科医生给我打了一针局部麻醉药。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "demand",
+          "credit",
+          "investigation"
+        ],
+        "collocations": [
+          "see a dentist",
+          "a dentist's appointment",
+          "a qualified dentist"
+        ]
+      }
+    ]
+  }
+]

@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {withUsdBudget,canonicalUsdLedger,validateUsdBudgetBinding} from '../scripts/openai-vocabulary-budget.mjs';
+import {createHash} from 'node:crypto';
+import {withUsdBudget,canonicalUsdLedger,validateUsdBudgetBinding,approveUsdBudgetCap,parseUsdApprovalArgs} from '../scripts/openai-vocabulary-budget.mjs';
 
 function fixture(t){const directory=fs.mkdtempSync(path.join(os.tmpdir(),'wt-usd-budget-'));t.after(()=>fs.rmSync(directory,{recursive:true,force:true}));return {ledgerFile:path.join(directory,'usd.json'),maxUsd:1,model:'fixture-model',inputUsdPerMillion:0.125,outputUsdPerMillion:0.5,allowedReportedModels:['fixture-model-snapshot']};}
 const read=file=>JSON.parse(fs.readFileSync(file,'utf8'));
@@ -220,4 +221,59 @@ test('same-path ledger rollbacks are rejected without rewriting bytes, after con
  fs.writeFileSync(config.ledgerFile,JSON.stringify(interrupted));
  await withUsdBudget({...config,boundState:snapshot},guard=>assert.equal(guard.snapshot().estimatedUpperBoundUsd,0.000175));
  assert.deepEqual(read(config.ledgerFile).pending,{});
+});
+
+test('explicit approval atomically raises an existing cap and preserves all cost and usage',async t=>{
+ const config=fixture(t);await withUsdBudget(config,guard=>send(guard));
+ const beforeBytes=fs.readFileSync(config.ledgerFile),before=JSON.parse(beforeBytes),note='User explicitly approved USD 15.';
+ const result=approveUsdBudgetCap({ledgerFile:config.ledgerFile,approveCapFrom:1,approveCapTo:15,approvalNote:note,now:123});
+ const after=read(config.ledgerFile);assert.equal(after.budgetBinding.capMicros,15000000);assert.equal(after.estimatedUpperBoundMicros,before.estimatedUpperBoundMicros);assert.deepEqual(after.usage,before.usage);assert.deepEqual(after.pending,before.pending);
+ assert.deepEqual(after.approvalHistory,[{kind:'explicit-usd-cap-approval',oldCapMicros:1000000,newCapMicros:15000000,oldMaxUsd:1,newMaxUsd:15,unlimited:false,approvalNote:note,approvedAt:123,previousLedgerSha256:createHash('sha256').update(beforeBytes).digest('hex')}]);
+ assert.equal(result.budgetBinding.maxUsd,15);assert.equal(fs.existsSync(config.ledgerFile+'.lock'),false);
+});
+
+test('approvals refuse missing ledgers, occupied locks, pending requests or a mismatched old cap without changing bytes',async t=>{
+ const config=fixture(t),args={ledgerFile:config.ledgerFile,approveCapFrom:1,approveCapTo:'unlimited',approvalNote:'Explicit user approval.'};
+ assert.throws(()=>approveUsdBudgetCap(args),/missing/);assert.equal(fs.existsSync(config.ledgerFile),false);
+ await withUsdBudget(config,()=>{});const original=fs.readFileSync(config.ledgerFile,'utf8');
+ for(const patch of [{approveCapFrom:2},{approveCapTo:1},{approvalNote:'   '}]){assert.throws(()=>approveUsdBudgetCap({...args,...patch}));assert.equal(fs.readFileSync(config.ledgerFile,'utf8'),original);}
+ const lock=config.ledgerFile+'.lock';fs.writeFileSync(lock,'old lock');assert.throws(()=>approveUsdBudgetCap(args),/locked/);assert.equal(fs.readFileSync(lock,'utf8'),'old lock');assert.equal(fs.readFileSync(config.ledgerFile,'utf8'),original);fs.unlinkSync(lock);
+ const interrupted=JSON.parse(original);interrupted.pending.lost={inputUpperBound:1000,outputUpperBound:100,reservedMicros:175};const pendingBytes=JSON.stringify(interrupted);fs.writeFileSync(config.ledgerFile,pendingBytes);
+ assert.throws(()=>approveUsdBudgetCap(args),/pending/);assert.equal(fs.readFileSync(config.ledgerFile,'utf8'),pendingBytes);
+});
+
+test('old states require explicit reconciliation through approved cap history, preserving rollback checks',async t=>{
+ const config=fixture(t);let snapshot;await withUsdBudget(config,async guard=>{await send(guard);snapshot=guard.snapshot();});
+ approveUsdBudgetCap({ledgerFile:config.ledgerFile,approveCapFrom:1,approveCapTo:15,approvalNote:'USD 15 approved.'});
+ approveUsdBudgetCap({ledgerFile:config.ledgerFile,approveCapFrom:15,approveCapTo:'unlimited',approvalNote:'不需要上限，没额度就停止，保留已经生成的内容'});
+ const unlimited={...config,unlimited:true,maxUsd:undefined,boundState:{costBudget:snapshot.budgetBinding,costEstimate:snapshot}};
+ await assert.rejects(withUsdBudget(unlimited,()=>assert.fail('implicit raise forbidden')),/explicit approval reconciliation/);
+ await withUsdBudget({...unlimited,reconcileApprovedCap:true},guard=>{assert.equal(guard.snapshot().unlimited,true);assert.equal(guard.snapshot().budgetBinding.capMicros,null);assert.equal(guard.snapshot().estimatedUpperBoundUsd,0.000023);});
+ await assert.rejects(withUsdBudget({...unlimited,reconcileApprovedCap:true,model:'other'},()=>assert.fail('model changed')),/binding changed/);
+ const approved=read(config.ledgerFile);approved.estimatedUpperBoundMicros=0;const rolledBack=JSON.stringify(approved);fs.writeFileSync(config.ledgerFile,rolledBack);
+ await assert.rejects(withUsdBudget({...unlimited,reconcileApprovedCap:true},()=>assert.fail('cannot roll back approved ledger')),/cost rollback/);assert.equal(fs.readFileSync(config.ledgerFile,'utf8'),rolledBack);
+});
+
+test('unlimited mode immediately admits capacity, accounts concurrent unknown requests and still stops on quota',async t=>{
+ const config={...fixture(t),maxUsd:reservation()/1000000};await withUsdBudget(config,()=>{});
+ approveUsdBudgetCap({ledgerFile:config.ledgerFile,approveCapFrom:config.maxUsd,approveCapTo:'unlimited',approvalNote:'不需要上限，没额度就停止，保留已经生成的内容'});
+ let calls=0;const releases=[];
+ await withUsdBudget({...config,unlimited:true,maxUsd:undefined},async guard=>{
+  const wrapped=guard.wrapFetch(async()=>{calls++;return new Promise(resolve=>{releases.push(()=>resolve(Response.json({model:'fixture-model'})));});});
+  const first=wrapped('https://fixture.invalid',{body:body()}),second=wrapped('https://fixture.invalid',{body:body()});
+  await guard.waitForCapacity(body());assert.equal(calls,2);assert.equal(guard.snapshot().maxUsd,null);assert.equal(guard.snapshot().remainingUpperBoundUsd,null);assert.equal(guard.snapshot().reservedUpperBoundUsd,2*reservation()/1000000);
+  releases.forEach(release=>release());await Promise.all([first,second]);assert.equal(guard.snapshot().estimatedUpperBoundUsd,2*reservation()/1000000);assert.equal(guard.snapshot().budgetBinding.unlimited,true);
+  await assert.rejects(send(guard,async()=>Response.json({error:{code:'insufficient_quota'}},{status:429})),error=>error.code==='OPENAI_HTTP_429');
+  await assert.rejects(guard.waitForCapacity(body()),error=>error.code==='OPENAI_HTTP_429');
+ });
+ assert.equal(read(config.ledgerFile).usage.requests,3);
+});
+
+test('unlimited cannot silently replace an existing cap and approval CLI requires all explicit flags',async t=>{
+ const config=fixture(t);await withUsdBudget(config,()=>{});
+ await assert.rejects(withUsdBudget({...config,unlimited:true,maxUsd:undefined},()=>assert.fail('must approve existing cap')),/Cannot raise/);
+ await assert.rejects(withUsdBudget({...config,unlimited:true},()=>assert.fail('conflicting cap')),/cannot be combined/);
+ const args=['--ledger',config.ledgerFile,'--approve-cap-from','1','--approve-cap-to','unlimited','--approval-note','Explicit user approval.'];
+ assert.deepEqual(parseUsdApprovalArgs(args),{ledgerFile:config.ledgerFile,approveCapFrom:'1',approveCapTo:'unlimited',approvalNote:'Explicit user approval.'});
+ assert.throws(()=>parseUsdApprovalArgs(args.slice(0,-2)),/required/);assert.throws(()=>parseUsdApprovalArgs([...args,'--approve-cap-to','50']),/duplicate/);
 });

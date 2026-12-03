@@ -1,0 +1,944 @@
+[
+  {
+    "id": "cord",
+    "word": "cord",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kɔːrd/",
+      "uk": "/kɔːd/"
+    },
+    "forms": [
+      "cords"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "cord",
+        "pos": "n.",
+        "meaning": "绳索",
+        "contexts": [
+          {
+            "cloze": "Thread the ____ through both holes and tie its ends together.",
+            "translation": "把绳索穿过两个孔，再把两端系在一起。",
+            "level": 1
+          },
+          {
+            "cloze": "She wrapped the ____ around the parcel and tied a tight knot.",
+            "translation": "她用绳索绕住包裹，打了一个牢固的结。",
+            "level": 2
+          },
+          {
+            "cloze": "The braided ____ frayed where it rubbed against the sharp rock.",
+            "translation": "编织的绳索在与尖锐岩石摩擦的地方磨散了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "chef",
+          "luxury",
+          "source"
+        ],
+        "collocations": [
+          "a length of cord",
+          "tie a cord",
+          "strong cord"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "corn",
+    "word": "corn",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kɔːrn/",
+      "uk": "/kɔːn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "corn",
+        "pos": "n.",
+        "meaning": "玉蜀黍",
+        "contexts": [
+          {
+            "cloze": "Each ear of ____ has kernels arranged in rows.",
+            "translation": "每根玉米棒上的籽粒都排列成行。",
+            "level": 1
+          },
+          {
+            "cloze": "Peel the green husks off the ____ before boiling the cobs.",
+            "translation": "煮玉米棒之前，先剥掉玉米外面的绿色苞叶。",
+            "level": 2
+          },
+          {
+            "cloze": "The farmer grows ____ with tall stalks and golden tassels.",
+            "translation": "这位农民种植的玉米秆子高大，顶端长着金色的雄穗。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "chef",
+          "luxury",
+          "destination"
+        ],
+        "collocations": [
+          "sweet corn",
+          "corn kernels",
+          "an ear of corn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "corner",
+    "word": "corner",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkɔːrnər/",
+      "uk": "/ˈkɔːnə/"
+    },
+    "forms": [
+      "corners"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "corner",
+        "pos": "n.",
+        "meaning": "角落",
+        "contexts": [
+          {
+            "cloze": "The spider built its web in the ____ where two walls meet.",
+            "translation": "蜘蛛在两面墙相接的角落里结了网。",
+            "level": 1
+          },
+          {
+            "cloze": "This triangular shelf fits neatly into the ____ between two walls.",
+            "translation": "这个三角形架子正好能放进两面墙之间的角落。",
+            "level": 2
+          },
+          {
+            "cloze": "Dust collected in the room's ____, where the floor meets two walls.",
+            "translation": "灰尘积在房间的角落里，那里是地板与两面墙相接的地方。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "destination",
+          "source",
+          "luxury"
+        ],
+        "collocations": [
+          "a dark corner",
+          "in the corner",
+          "the corner of the room"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cornerstone",
+    "word": "cornerstone",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkɔːrnərstoʊn/",
+      "uk": "/ˈkɔːnəstəʊn/"
+    },
+    "forms": [
+      "cornerstones"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "cornerstone",
+        "pos": "n.",
+        "meaning": "奠基石",
+        "contexts": [
+          {
+            "cloze": "The mason laid the ____ at the building's base to join two walls.",
+            "translation": "石匠在建筑底部铺下奠基石，将两面墙连接起来。",
+            "level": 1
+          },
+          {
+            "cloze": "The mayor placed a ____ beneath the new library's first two walls.",
+            "translation": "市长在新图书馆最先建起的两面墙下安放了一块奠基石。",
+            "level": 2
+          },
+          {
+            "cloze": "Workers carved the construction date into the ____ before laying it at the building's corner.",
+            "translation": "工人们先把建造日期刻在奠基石上，再将它铺在建筑的墙角处。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "source",
+          "loan",
+          "advance"
+        ],
+        "collocations": [
+          "lay a cornerstone",
+          "a granite cornerstone",
+          "a building's cornerstone"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "corps",
+    "word": "corps",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kɔːr/",
+      "uk": "/kɔː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "corps",
+        "pos": "n.",
+        "meaning": "军",
+        "contexts": [
+          {
+            "cloze": "The general commands a ____, a military formation containing several divisions.",
+            "translation": "这位将军指挥一个军，这是由几个师组成的军事编制单位。",
+            "level": 1
+          },
+          {
+            "cloze": "Three army divisions combined to form a single ____ under one commander.",
+            "translation": "三个陆军师合编为一个军，由一名指挥官统一指挥。",
+            "level": 2
+          },
+          {
+            "cloze": "This army ____ includes two infantry divisions and one armored division.",
+            "translation": "这个陆军军级单位包括两个步兵师和一个装甲师。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "chef",
+          "advance",
+          "destination"
+        ],
+        "collocations": [
+          "an army corps",
+          "a corps commander",
+          "corps headquarters"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "corridor",
+    "word": "corridor",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkɔːrɪdər/",
+      "uk": "/ˈkɒrɪdɔː/"
+    },
+    "forms": [
+      "corridors"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "corridor",
+        "pos": "n.",
+        "meaning": "走廊",
+        "contexts": [
+          {
+            "cloze": "Follow this ____ past the classrooms to reach the stairs.",
+            "translation": "沿着这条走廊经过几间教室，就能到达楼梯处。",
+            "level": 1
+          },
+          {
+            "cloze": "The hospital beds barely fit through the narrow ____.",
+            "translation": "这些病床勉强能通过这条狭窄的走廊。",
+            "level": 2
+          },
+          {
+            "cloze": "Ceiling lights illuminate the long ____ outside our hotel room.",
+            "translation": "顶灯照亮了我们酒店房间外的长走廊。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "function",
+          "incident",
+          "committee"
+        ],
+        "collocations": [
+          "a narrow corridor",
+          "along the corridor",
+          "a hospital corridor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cosmos",
+    "word": "cosmos",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkɑːzmoʊs/",
+      "uk": "/ˈkɒzmɒs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "cosmos",
+        "pos": "n.",
+        "meaning": "宇宙",
+        "contexts": [
+          {
+            "cloze": "The ____ contains every star, planet, and galaxy that exists.",
+            "translation": "宇宙包含所有存在的恒星、行星和星系。",
+            "level": 1
+          },
+          {
+            "cloze": "Scientists investigate how the ____ began and why it keeps expanding.",
+            "translation": "科学家研究宇宙如何起源，以及它为何不断膨胀。",
+            "level": 2
+          },
+          {
+            "cloze": "Nothing physical exists outside the ____, since it includes all space.",
+            "translation": "宇宙之外不存在任何物质，因为宇宙包含所有空间。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "fund",
+          "drama",
+          "function"
+        ],
+        "collocations": [
+          "the expanding cosmos",
+          "explore the cosmos",
+          "the origin of the cosmos"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cost",
+    "word": "cost",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kɔːst/",
+      "uk": "/kɒst/"
+    },
+    "forms": [
+      "costs"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "cost",
+        "pos": "n.",
+        "meaning": "代价",
+        "contexts": [
+          {
+            "cloze": "He achieved fame at the ____ of his health.",
+            "translation": "他以健康为代价获得了名声。",
+            "level": 1
+          },
+          {
+            "cloze": "Lost sleep was the hidden ____ of working two jobs.",
+            "translation": "睡眠不足是同时做两份工作所付出的隐性代价。",
+            "level": 2
+          },
+          {
+            "cloze": "The human ____ of the victory was thousands of lives.",
+            "translation": "这场胜利所付出的人员代价是数千条生命。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "commitment",
+          "contract",
+          "fund"
+        ],
+        "collocations": [
+          "at the cost of",
+          "a heavy cost",
+          "the human cost"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "costume",
+    "word": "costume",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkɑːstuːm/",
+      "uk": "/ˈkɒstjuːm/"
+    },
+    "forms": [
+      "costumes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "costume",
+        "pos": "n.",
+        "meaning": "装束",
+        "contexts": [
+          {
+            "cloze": "The actor's ____ includes a velvet cape and leather boots.",
+            "translation": "这位演员的装束包括一件天鹅绒披风和一双皮靴。",
+            "level": 1
+          },
+          {
+            "cloze": "For the party, she chose a pirate ____ with a striped shirt.",
+            "translation": "为了参加聚会，她选了一套带条纹衬衫的海盗装束。",
+            "level": 2
+          },
+          {
+            "cloze": "The museum displays a traditional ____ embroidered with golden birds.",
+            "translation": "博物馆展出了一套绣有金色鸟儿的传统装束。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "drama",
+          "citizen",
+          "contract"
+        ],
+        "collocations": [
+          "traditional costume",
+          "a pirate costume",
+          "wear a costume"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cottage",
+    "word": "cottage",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkɑːtɪdʒ/",
+      "uk": "/ˈkɒtɪdʒ/"
+    },
+    "forms": [
+      "cottages"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "cottage",
+        "pos": "n.",
+        "meaning": "小屋",
+        "contexts": [
+          {
+            "cloze": "We rented a ____ with two bedrooms for our countryside holiday.",
+            "translation": "我们租了一间有两间卧室的小屋，在乡间度假。",
+            "level": 1
+          },
+          {
+            "cloze": "Smoke rose from the chimney of the stone ____.",
+            "translation": "炊烟从那间石砌小屋的烟囱里升起。",
+            "level": 2
+          },
+          {
+            "cloze": "Their lakeside ____ has a thatched roof and a tiny garden.",
+            "translation": "他们湖边的小屋有茅草屋顶和一个小花园。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "citizen",
+          "committee",
+          "fund"
+        ],
+        "collocations": [
+          "a stone cottage",
+          "a holiday cottage",
+          "a thatched cottage"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cotton",
+    "word": "cotton",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkɑtən/",
+      "uk": "/ˈkɒtən/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "cotton",
+        "pos": "n.",
+        "meaning": "棉花",
+        "contexts": [
+          {
+            "cloze": "Workers pick the white, fluffy ____ from the plants after the seed cases open.",
+            "translation": "种荚裂开后，工人从植株上采摘洁白蓬松的棉花。",
+            "level": 1
+          },
+          {
+            "cloze": "The factory spins raw ____ into thread for making cloth.",
+            "translation": "这家工厂把原棉纺成线，用来织布。",
+            "level": 2
+          },
+          {
+            "cloze": "The farmer grows ____ for its soft fibers, which surround the seeds.",
+            "translation": "这位农民种植棉花，是为了获取包裹种子的柔软纤维。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "zone",
+          "fund",
+          "basis"
+        ],
+        "collocations": [
+          "pick cotton",
+          "grow cotton",
+          "raw cotton"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "couch",
+    "word": "couch",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kaʊtʃ/",
+      "uk": "/kaʊtʃ/"
+    },
+    "forms": [
+      "couches"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "couch",
+        "pos": "n.",
+        "meaning": "长沙发",
+        "contexts": [
+          {
+            "cloze": "This ____ has a padded seat long enough for three adults to sit together.",
+            "translation": "这张长沙发有带软垫的座位，长到足以让三个成年人一起坐下。",
+            "level": 1
+          },
+          {
+            "cloze": "We stretch out on the ____ and rest our heads on its soft armrests.",
+            "translation": "我们舒展身体躺在长沙发上，把头枕在柔软的扶手上。",
+            "level": 2
+          },
+          {
+            "cloze": "Remove the cushions from the ____ before carrying it through the narrow doorway.",
+            "translation": "把长沙发搬过狭窄的门口之前，先取下上面的垫子。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "chef",
+          "guide",
+          "zone"
+        ],
+        "collocations": [
+          "sit on the couch",
+          "a leather couch",
+          "couch cushions"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cough",
+    "word": "cough",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kɔf/",
+      "uk": "/kɒf/"
+    },
+    "forms": [
+      "coughs"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "cough",
+        "pos": "n.",
+        "meaning": "咳嗽",
+        "contexts": [
+          {
+            "cloze": "A dry ____ can irritate your throat without bringing up any mucus.",
+            "translation": "干咳可能刺激喉咙，却咳不出任何黏液。",
+            "level": 1
+          },
+          {
+            "cloze": "The doctor examines my chest because my ____ keeps bringing up thick mucus.",
+            "translation": "医生检查我的胸部，因为我咳嗽时不断咳出浓稠的黏液。",
+            "level": 2
+          },
+          {
+            "cloze": "The nurse recommends syrup to calm the ____ that makes my chest shake.",
+            "translation": "护士建议服用糖浆，缓解让我胸部震动的咳嗽。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "command",
+          "relationship",
+          "possibility"
+        ],
+        "collocations": [
+          "a dry cough",
+          "a persistent cough",
+          "have a cough"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "counsel",
+    "word": "counsel",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkaʊnsəl/",
+      "uk": "/ˈkaʊnsəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "counsel",
+        "pos": "n.",
+        "meaning": "商议",
+        "contexts": [
+          {
+            "cloze": "The elders take ____ together before deciding how to settle each dispute.",
+            "translation": "长者们在决定如何解决每起纠纷之前，都会一起商议。",
+            "level": 1
+          },
+          {
+            "cloze": "The king and his ministers meet in secret ____ to discuss peace.",
+            "translation": "国王和大臣们秘密会面，商议和平事宜。",
+            "level": 2
+          },
+          {
+            "cloze": "We take ____ with both families before making plans for the wedding.",
+            "translation": "我们在筹划婚礼之前，会与双方家庭商议。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "command",
+          "guide",
+          "basis"
+        ],
+        "collocations": [
+          "take counsel together",
+          "take counsel with",
+          "meet in counsel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "word": "countdown",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkaʊntdaʊn/",
+      "uk": "/ˈkaʊntdaʊn/"
+    },
+    "forms": [
+      "countdowns"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "countdown",
+        "pos": "n.",
+        "meaning": "倒计数",
+        "contexts": [
+          {
+            "cloze": "We begin a ____ at ten and say each number down to zero.",
+            "translation": "我们从十开始倒计数，逐个报数直到零。",
+            "level": 1
+          },
+          {
+            "cloze": "The rocket launches when the ____ reaches zero after ten spoken numbers.",
+            "translation": "十个数字依次报出后，倒计数到零时，火箭发射。",
+            "level": 2
+          },
+          {
+            "cloze": "For hide-and-seek, begin a ____ at twenty and stop at zero.",
+            "translation": "玩捉迷藏时，从二十开始倒计数，到零时停止。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "command",
+          "possibility",
+          "fund"
+        ],
+        "collocations": [
+          "begin a countdown",
+          "a ten-second countdown",
+          "the final countdown"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "counterpart",
+    "word": "counterpart",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkaʊntərpɑːrt/",
+      "uk": "/ˈkaʊntəpɑːt/"
+    },
+    "forms": [
+      "counterparts"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "counterpart",
+        "pos": "n.",
+        "meaning": "副本",
+        "contexts": [
+          {
+            "cloze": "Keep a signed ____ of the lease, and give the original to your landlord.",
+            "translation": "保留一份已签字的租约副本，并把原件交给房东。",
+            "level": 1
+          },
+          {
+            "cloze": "In court, the lawyer compared the ____ with the original contract, page by page.",
+            "translation": "在法庭上，律师逐页核对了副本与合同原件。",
+            "level": 2
+          },
+          {
+            "cloze": "The bank filed a signed ____ of the loan agreement, not the original.",
+            "translation": "银行归档的是贷款协议的一份已签字的副本，而非原件。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "channel",
+          "category",
+          "issue"
+        ],
+        "collocations": [
+          "a signed counterpart",
+          "a counterpart of the lease",
+          "execute a counterpart"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "country",
+    "word": "country",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkʌntri/",
+      "uk": "/ˈkʌntri/"
+    },
+    "forms": [
+      "countries"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "country",
+        "pos": "n.",
+        "meaning": "国家",
+        "contexts": [
+          {
+            "cloze": "Each independent ____ issues its own passports to citizens traveling abroad.",
+            "translation": "每个独立国家都向出国旅行的本国公民签发自己的护照。",
+            "level": 1
+          },
+          {
+            "cloze": "The island became an independent ____ after gaining sovereignty from colonial rule.",
+            "translation": "这座岛屿摆脱殖民统治、取得主权后，成为一个独立国家。",
+            "level": 2
+          },
+          {
+            "cloze": "France is a ____ with its own government, borders, and national laws.",
+            "translation": "法国是一个拥有自己的政府、国界和国家法律的国家。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "channel",
+          "category",
+          "aircraft"
+        ],
+        "collocations": [
+          "an independent country",
+          "a neighboring country",
+          "a developing country"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "countryside",
+    "word": "countryside",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkʌntrisaɪd/",
+      "uk": "/ˈkʌntrisaɪd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "countryside",
+        "pos": "n.",
+        "meaning": "乡下地方",
+        "contexts": [
+          {
+            "cloze": "We moved from a crowded city to the ____ to raise sheep.",
+            "translation": "我们从拥挤的城市搬到乡下地方去养羊。",
+            "level": 1
+          },
+          {
+            "cloze": "The footpath crosses open ____, passing wheat fields far from any town.",
+            "translation": "这条小路穿过开阔的乡下地方，经过远离城镇的麦田。",
+            "level": 2
+          },
+          {
+            "cloze": "Urban expansion is replacing the surrounding ____ with roads and apartment blocks.",
+            "translation": "城市扩张正使周围的乡下地方变成道路和公寓楼。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "channel",
+          "image",
+          "aircraft"
+        ],
+        "collocations": [
+          "open countryside",
+          "the surrounding countryside",
+          "in the countryside"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "county",
+    "word": "county",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkaʊnti/",
+      "uk": "/ˈkaʊnti/"
+    },
+    "forms": [
+      "counties"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "county",
+        "pos": "n.",
+        "meaning": "县",
+        "contexts": [
+          {
+            "cloze": "In this state, each ____ has an elected sheriff and its own courthouse.",
+            "translation": "在这个州，每个县都有一名民选的县治安官和自己的法院大楼。",
+            "level": 1
+          },
+          {
+            "cloze": "The city lies within this ____, whose government serves several nearby towns.",
+            "translation": "这座城市位于这个县内，该县政府也为附近几个城镇提供服务。",
+            "level": 2
+          },
+          {
+            "cloze": "A ____ is an administrative division smaller than a state in America.",
+            "translation": "在美国，县是比州小的行政区划。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "channel",
+          "image",
+          "issue"
+        ],
+        "collocations": [
+          "county government",
+          "a county boundary",
+          "the county seat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "couple",
+    "word": "couple",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkʌpəl/",
+      "uk": "/ˈkʌpəl/"
+    },
+    "forms": [
+      "couples"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "couple",
+        "pos": "n.",
+        "meaning": "对",
+        "contexts": [
+          {
+            "cloze": "The married ____ celebrated their tenth wedding anniversary with dinner.",
+            "translation": "那对已婚伴侣用一顿晚餐庆祝结婚十周年。",
+            "level": 1
+          },
+          {
+            "cloze": "The ____ held hands as they walked home from their wedding.",
+            "translation": "那对新人举行婚礼后，手牵着手走回家。",
+            "level": 2
+          },
+          {
+            "cloze": "At the hotel, the honeymooning ____ booked one room together.",
+            "translation": "在酒店里，那对度蜜月的伴侣一起订了一间客房。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "category",
+          "tone",
+          "image"
+        ],
+        "collocations": [
+          "a married couple",
+          "a happy couple",
+          "a newlywed couple"
+        ]
+      }
+    ]
+  }
+]
