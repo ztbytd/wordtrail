@@ -56,6 +56,10 @@ def forms(text):
     # interword space. The PDF text stream encodes no space character there.
     if text == 'owingto':
         return ['owing to']
+    # Printed p24 / PDF p29 visibly separates baby boomer in the related
+    # column, although the PDF text stream joins it as babyboomer.
+    if text == 'babyboomer':
+        return ['baby boomer']
     alternatives = text.split('/')
     expanded = []
     for alternative in alternatives:
@@ -156,6 +160,11 @@ def cet_rows(document):
                     # Preserve the literal expansion; this is a source-spelling
                     # review, not evidence for silently correcting the source.
                     related_row['editorialCorrection'] = {'status': 'needs-review', 'sourceForm': 'instal(l)ation', 'issue': 'The printed optional-l notation expands to instalation and installation. Preserve the raw notation and both forms; validity of the l-less spelling requires editorial review.', 'evidence': {'page': 77, 'pdfPage': 82}}
+                if clean(raw) == 'coup' and clean(related_raw) == "(d'état)":
+                    # Printed p44 / PDF p49 is one main line: coup (d'état).
+                    # Keep the physical fragment, but do not teach it as an
+                    # independent lemma or make the whole phrase a main variant.
+                    related_row.update({'relationship': 'parenthetical-complement', 'composedHeadword': "coup d'état", 'includeAsStandalone': False, 'compositionEvidence': {'page': 44, 'pdfPage': 49, 'visibleText': '★coup (d’état)', 'basis': 'The parenthesized completion follows coup on the same main headword line.'}})
                 related.append(related_row)
             item = entry('cet-english-2016', len(entries) + 1, ('★' if marker else '') + raw, 'cet6' if marker else 'cet4', pi - 4, pi + 1, homograph, related)
             if homograph:
@@ -334,6 +343,8 @@ def main():
                 {'raw': 'connection/Ｇxion', 'normalizedForms': ['connection', 'connexion'], 'page': 41, 'pdfPage': 46, 'evidencePage': 15, 'evidencePdfPage': 20, 'basis': 'The source instructions explicitly spell connection/connexion; equal-length suffix replacement would incorrectly construct connecxion.'},
                 {'raw': 'owingto', 'normalizedForms': ['owing to'], 'page': 97, 'pdfPage': 102, 'basis': 'The rendered related-column entry beside owe visibly separates owing and to, despite the missing PDF text-stream space.'},
                 {'raw': 'instal(l)ation', 'page': 77, 'pdfPage': 82, 'basis': 'The optional-l notation is visibly printed in the source. Its expanded spellings remain unchanged and are flagged for editorial review.'},
+                {'raw': 'babyboomer', 'normalizedForms': ['baby boomer'], 'page': 24, 'pdfPage': 29, 'basis': 'The rendered related-column entry visibly separates baby and boomer; raw text-stream spelling remains preserved.'},
+                {'raw': '(d􀆳état)', 'parentHeadword': 'coup', 'composedHeadword': "coup d'état", 'includeAsStandalone': False, 'page': 44, 'pdfPage': 49, 'basis': 'The source main line is coup (d’état). Preserve the physical related fragment while classifying it as a parenthetical complement, not an independent lemma or a main-scope variant.'},
             ]
         scopes = [('cet4-2016', 'cet4', [x for x in entries if x['grade'] == 'cet4']), ('cet6-increment-2016', 'cet6', [x for x in entries if x['grade'] == 'cet6']), ('cet6-full-2016', 'cet6', entries)] if source_id.startswith('cet') else [('hvet-english-2021', 'gd-upgrade', entries)]
         scope_hashes = {}

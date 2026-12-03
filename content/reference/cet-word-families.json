@@ -3,7 +3,7 @@
   "sourceId": "cet-english-2016",
   "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
   "baseScopeId": "cet6-full-2016",
-  "baseScopeHash": "220cf558e16252d24422648e85951ece4c2afe6b63350707febffff35a7f6c51",
+  "baseScopeHash": "e71adf8e2f833b6cb07de2b031a24a05d78c756de562bb81c870dc282ba260f3",
   "status": "candidate-family-review",
   "includedInFormalCoverage": false,
   "counts": {
@@ -11,15 +11,17 @@
     "distinctHeadwords": 2519,
     "parentSourceEntries": 1915,
     "variantForms": 98,
+    "parentheticalComplementRows": 1,
+    "excludedFromStandaloneReviewRows": 1,
     "byGrade": {
       "cet4": 2087,
       "cet6": 433
     }
   },
-  "notice": "Mechanically preserved related-column records only. Parent grade is inherited provenance, not an independently assigned examination level. Relationships, spellings and senses need review; this file is not an audited scope, a published course or proof of searchable/learnable coverage.",
+  "notice": "Mechanically preserved related-column records only. Candidate row counts are physical records, not a count of independent words. Parent grade is inherited provenance, not an independently assigned examination level. Records marked includeAsStandalone:false require their parent/composedHeadword. Relationships, spellings and senses need review; this file is not an audited scope, a published course or proof of searchable/learnable coverage.",
   "limitations": [
     "Records are not deduplicated across parents; the same spelling can have different source-family relations.",
-    "No missing derived forms are inferred, and no inflection/derivation classification is guessed.",
+    "No missing derived forms are inferred. Only source-verified relationship annotations are preserved; all other relationship classifications remain unclassified.",
     "Current source audits bind the base scope and check primary-column row/star counts; they do not independently verify every related-column spelling."
   ],
   "entries": [
@@ -2904,7 +2906,7 @@
       "parentSourceEntryId": "cet-english-2016:00376",
       "parentHeadword": "baby boom",
       "relatedIndex": 0,
-      "headword": "babyboomer",
+      "headword": "baby boomer",
       "raw": "babyboomer",
       "variants": [],
       "grade": "cet4",
@@ -6643,7 +6645,15 @@
       "grade": "cet6",
       "page": 44,
       "pdfPage": 49,
-      "relationship": "unclassified"
+      "relationship": "parenthetical-complement",
+      "composedHeadword": "coup d'état",
+      "includeAsStandalone": false,
+      "compositionEvidence": {
+        "page": 44,
+        "pdfPage": 49,
+        "visibleText": "★coup (d’état)",
+        "basis": "The parenthesized completion follows coup on the same main headword line."
+      }
     },
     {
       "id": "cet-english-2016:01189:related:00",

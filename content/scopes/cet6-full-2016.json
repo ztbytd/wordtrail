@@ -5451,7 +5451,7 @@
       "related": [
         {
           "raw": "babyboomer",
-          "headword": "babyboomer",
+          "headword": "baby boomer",
           "variants": []
         }
       ]
@@ -16063,7 +16063,16 @@
         {
           "raw": "(d􀆳état)",
           "headword": "d'état",
-          "variants": []
+          "variants": [],
+          "relationship": "parenthetical-complement",
+          "composedHeadword": "coup d'état",
+          "includeAsStandalone": false,
+          "compositionEvidence": {
+            "page": 44,
+            "pdfPage": 49,
+            "visibleText": "★coup (d’état)",
+            "basis": "The parenthesized completion follows coup on the same main headword line."
+          }
         }
       ]
     },

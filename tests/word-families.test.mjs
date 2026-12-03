@@ -19,7 +19,7 @@ test('every candidate retains its exact parent row, related index, raw spelling,
  for(const entry of result.entries){
   const parent=parents.get(entry.parentSourceEntryId),related=parent.related[entry.relatedIndex];
   assert.equal(entry.parentHeadword,parent.headword);assert.equal(entry.grade,parent.grade);assert.equal(entry.page,parent.page);assert.equal(entry.pdfPage,parent.pdfPage);
-  assert.equal(entry.headword,related.headword);assert.equal(entry.raw,related.raw);assert.deepEqual(entry.variants,related.variants);assert.equal(entry.relationship,'unclassified');
+  assert.equal(entry.headword,related.headword);assert.equal(entry.raw,related.raw);assert.deepEqual(entry.variants,related.variants);assert.equal(entry.relationship,related.relationship||'unclassified');
  }
  assert.deepEqual(result.counts.byGrade,{cet4:2087,cet6:433});
  const ability=result.entries.find(entry=>entry.headword==='ability');assert.equal(ability.parentHeadword,'able');assert.equal(ability.page,16);assert.equal(ability.grade,'cet4');

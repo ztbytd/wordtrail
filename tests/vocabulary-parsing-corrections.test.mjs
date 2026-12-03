@@ -27,3 +27,17 @@ test('the printed instal(l)ation uncertainty is preserved in both provenance lay
  const candidate=families.entries.find(entry=>entry.parentSourceEntryId===parent.id&&entry.relatedIndex===0);assert.deepEqual(candidate.editorialCorrection,related.editorialCorrection);
  assert.equal(scope.entries.length,5377);assert.equal(scope.counts.relatedRows,2520);assert.equal(families.entries.length,2520);assert.equal(families.baseScopeHash,scopeHash(scope));assert.equal(read('content/scopes/hvet-english-2021.json').entries.length,3000);
 });
+
+test('the visible baby boomer word boundary is normalized while preserving the extracted related raw',()=>{
+ const parent=scope.entries.find(entry=>entry.id==='cet-english-2016:00376'),related=parent.related[0];
+ assert.equal(parent.headword,'baby boom');assert.equal(parent.page,24);assert.equal(parent.pdfPage,29);assert.equal(related.raw,'babyboomer');assert.equal(related.headword,'baby boomer');assert.deepEqual(related.variants,[]);
+ const candidate=families.entries.find(entry=>entry.parentSourceEntryId===parent.id&&entry.relatedIndex===0);assert.equal(candidate.raw,'babyboomer');assert.equal(candidate.headword,'baby boomer');
+});
+
+test('the coup parenthetical completion remains a physical record but cannot be treated as an independent lemma or main variant',()=>{
+ const parent=scope.entries.find(entry=>entry.id==='cet-english-2016:01186'),related=parent.related[0];
+ assert.equal(parent.headword,'coup');assert.equal(parent.raw,'★coup');assert.deepEqual(parent.variants,[]);assert.equal(related.raw,'(d􀆳état)');assert.equal(related.headword,"d'état");
+ assert.equal(related.relationship,'parenthetical-complement');assert.equal(related.composedHeadword,"coup d'état");assert.equal(related.includeAsStandalone,false);assert.deepEqual(related.compositionEvidence,{page:44,pdfPage:49,visibleText:'★coup (d’état)',basis:'The parenthesized completion follows coup on the same main headword line.'});
+ const candidate=families.entries.find(entry=>entry.parentSourceEntryId===parent.id&&entry.relatedIndex===0);for(const key of ['relationship','composedHeadword','includeAsStandalone','compositionEvidence'])assert.deepEqual(candidate[key],related[key]);
+ assert.equal(families.entries.length,2520);assert.equal(families.counts.parentheticalComplementRows,1);assert.equal(families.counts.excludedFromStandaloneReviewRows,1);assert.equal(scope.entries.length,5377);
+});

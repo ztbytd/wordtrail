@@ -52,7 +52,15 @@ export function importReference(rows,scopes,{sourceId='ecdict',sha256,commit}={}
  const wanted=new Map();
  for(const scope of scopes)for(const e of scope.entries||[]){
   const terms=[{names:[e.headword,...e.variants||[]],ref:{scopeId:scope.id,entryId:e.id}},
-   ...(e.related||[]).map((row,relatedIndex)=>({row,relatedIndex})).filter(({row})=>row&&typeof row==='object'&&row.relationship!=='inflection').map(({row,relatedIndex})=>({names:[row.headword,...row.variants||[]],ref:{scopeId:scope.id,entryId:e.id,relationship:'related-candidate',relatedIndex,parentHeadword:e.headword}}))];
+   ...(e.related||[]).map((row,relatedIndex)=>({row,relatedIndex}))
+    .filter(({row})=>row&&typeof row==='object'&&row.relationship!=='inflection'&&(row.includeAsStandalone!==false||row.relationship==='parenthetical-complement'&&row.composedHeadword))
+    .map(({row,relatedIndex})=>({
+     // A printed parenthetical complement such as coup (d’état) is one
+     // composed reference candidate, never an independent d’état lexeme.
+     names:row.relationship==='parenthetical-complement'?[row.composedHeadword]:[row.headword,...row.variants||[]],
+     ref:{scopeId:scope.id,entryId:e.id,relationship:'related-candidate',relatedIndex,parentHeadword:e.headword,
+      ...row.relationship==='parenthetical-complement'&&{candidateRelationship:row.relationship,composedHeadword:row.composedHeadword,includeAsStandalone:false}}
+    }))];
   for(const term of terms)for(const name of term.names){const key=normalizeHeadword(name);if(!key)continue;if(!wanted.has(key))wanted.set(key,[]);wanted.get(key).push(term.ref);}
  }
  const entries=[],found=new Set(),duplicates=[];

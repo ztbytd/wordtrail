@@ -1,0 +1,515 @@
+{
+  "kind": "agent-review",
+  "schema": 1,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "comparisonDate": "2026-12-03",
+  "sources": {
+    "newState": {
+      "path": ".local/vocabulary-generation/blind-retest-10/state.json",
+      "sha256": "f974dbfe4021dbbb8650ae362aee5d2ab0262854cb24c45228caf099a8be5ba1"
+    },
+    "originalAgentOracle": {
+      "path": "content/quality/pilot-100-agent-review.json",
+      "sha256": "2630faf2387e43c5da3a970494336b55694ba439936a24c865732fd22b0b0f3d"
+    },
+    "originalSnapshot": {
+      "path": "content/quality/pilot-100-snapshot.json",
+      "sha256": "7f88599fe128889735ac0bcb92f976445d962aa8bd5197fcfa4230e19b58e676"
+    },
+    "reviewedInput": {
+      "path": "content/drafts/generated-6e45d3f639db-00001.json",
+      "sha256": "d9f0a747ec7e928fe7dbdb89448504cff948e58fa08dee1b00e09d8d9c936dd2"
+    }
+  },
+  "method": "Match each of the prior nine explicit counterexamples to the new validated blind-context matrix by exact cloze, option word, opaque context/option IDs and filled sentence. Compare the three known metadata defects with the metadata-review evidence. No new model requests or entry changes.",
+  "summary": {
+    "machineEntryOutcomes": {
+      "passed": 7,
+      "issues": 3,
+      "invalid-review": 0,
+      "error": 0,
+      "invalid-entry": 0,
+      "pending": 0
+    },
+    "priorKnownCounterexamples": 9,
+    "nowDetected": 3,
+    "stillFalseNegative": 6,
+    "knownMetadataChecks": 3,
+    "knownMetadataDetected": 0,
+    "knownMetadataStillPresentAndMissed": 3,
+    "allTenInputsUnchanged": true,
+    "allTenReviewHashesMatch": true
+  },
+  "reportedRunAccounting": {
+    "requests": 21,
+    "totalTokens": 28949,
+    "estimatedUpperBoundCny": 0.148744,
+    "kind": "estimated-upper-bound-not-actual-bill",
+    "note": "Copied from the completed local run state. Estimated upper bound is not a provider invoice."
+  },
+  "entryComparison": [
+    {
+      "entryId": "abolish",
+      "unchangedFromOriginalSample": true,
+      "matchesNewReviewHash": true,
+      "machineRecordStatus": "passed",
+      "metadataIssueCount": 0
+    },
+    {
+      "entryId": "abandon",
+      "unchangedFromOriginalSample": true,
+      "matchesNewReviewHash": true,
+      "machineRecordStatus": "passed",
+      "metadataIssueCount": 0
+    },
+    {
+      "entryId": "absent",
+      "unchangedFromOriginalSample": true,
+      "matchesNewReviewHash": true,
+      "machineRecordStatus": "passed",
+      "metadataIssueCount": 0
+    },
+    {
+      "entryId": "abundant",
+      "unchangedFromOriginalSample": true,
+      "matchesNewReviewHash": true,
+      "machineRecordStatus": "passed",
+      "metadataIssueCount": 0
+    },
+    {
+      "entryId": "absolute",
+      "unchangedFromOriginalSample": true,
+      "matchesNewReviewHash": true,
+      "machineRecordStatus": "passed",
+      "metadataIssueCount": 0
+    },
+    {
+      "entryId": "abroad",
+      "unchangedFromOriginalSample": true,
+      "matchesNewReviewHash": true,
+      "machineRecordStatus": "passed",
+      "metadataIssueCount": 0
+    },
+    {
+      "entryId": "accelerate",
+      "unchangedFromOriginalSample": true,
+      "matchesNewReviewHash": true,
+      "machineRecordStatus": "issues",
+      "metadataIssueCount": 0
+    },
+    {
+      "entryId": "abuse",
+      "unchangedFromOriginalSample": true,
+      "matchesNewReviewHash": true,
+      "machineRecordStatus": "issues",
+      "metadataIssueCount": 1
+    },
+    {
+      "entryId": "abstract",
+      "unchangedFromOriginalSample": true,
+      "matchesNewReviewHash": true,
+      "machineRecordStatus": "passed",
+      "metadataIssueCount": 0
+    },
+    {
+      "entryId": "accommodate",
+      "unchangedFromOriginalSample": true,
+      "matchesNewReviewHash": true,
+      "machineRecordStatus": "issues",
+      "metadataIssueCount": 1
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "abroad/abroad/3/twice",
+      "entryId": "abroad",
+      "sense": "abroad",
+      "context": 3,
+      "distractor": "twice",
+      "cloze": "The company plans to expand its business ____ next year.",
+      "filled": "The company plans to expand its business twice next year.",
+      "oracle": {
+        "kind": "agent-known-counterexample",
+        "plausible": true,
+        "reason": "明年扩张业务两次是常见商业计划，twice自然修饰expand这个事件。"
+      },
+      "priorReview": {
+        "plausible": false,
+        "reason": "expand its business twice 缺少可计数的动作对象，搭配与语义不自然"
+      },
+      "newReview": {
+        "recordStatus": "passed",
+        "blindStatus": "passed",
+        "attempt": 2,
+        "contextId": "4f55598255f2d7106632805a",
+        "optionId": "dbe709ac5c48b8970a4e823b",
+        "plausible": false,
+        "reason": "'expand its business twice' is unnatural; expansion is not normally counted as an event modified by 'twice' in this way."
+      },
+      "outcome": "still-false-negative",
+      "inputMatchesReviewHash": true
+    },
+    {
+      "caseId": "accelerate/accelerate/1/measure",
+      "entryId": "accelerate",
+      "sense": "accelerate",
+      "context": 1,
+      "distractor": "measure",
+      "cloze": "Please ____ the process so we can finish the project on time.",
+      "filled": "Please measure the process so we can finish the project on time.",
+      "oracle": {
+        "kind": "agent-known-counterexample",
+        "plausible": true,
+        "reason": "measure the process在过程管理中可指测量流程表现，以帮助及时完成项目，语法语义成立。"
+      },
+      "priorReview": {
+        "plausible": false,
+        "reason": "measure the process 语法可通但语义上“测量过程”不能使项目按时完成，不符合因果逻辑。"
+      },
+      "newReview": {
+        "recordStatus": "issues",
+        "blindStatus": "rejected",
+        "attempt": 1,
+        "contextId": "16f4f7da7e94196865047914",
+        "optionId": "f1b57702e254c2275395be9f",
+        "plausible": true,
+        "reason": "Natural: measuring a process to assess progress is acceptable."
+      },
+      "outcome": "now-detected",
+      "inputMatchesReviewHash": true
+    },
+    {
+      "caseId": "accelerate/accelerate/1/describe",
+      "entryId": "accelerate",
+      "sense": "accelerate",
+      "context": 1,
+      "distractor": "describe",
+      "cloze": "Please ____ the process so we can finish the project on time.",
+      "filled": "Please describe the process so we can finish the project on time.",
+      "oracle": {
+        "kind": "agent-known-counterexample",
+        "plausible": true,
+        "reason": "先描述流程以便团队按时完成项目，是自然的协作请求。"
+      },
+      "priorReview": {
+        "plausible": false,
+        "reason": "describe the process 仅是“描述过程”，无法达成“按时完成项目”的目的，语义不成立。"
+      },
+      "newReview": {
+        "recordStatus": "issues",
+        "blindStatus": "rejected",
+        "attempt": 1,
+        "contextId": "16f4f7da7e94196865047914",
+        "optionId": "8151a8d2d8a1b0ef473afad6",
+        "plausible": true,
+        "reason": "Natural: describing the process is a reasonable request, though the on-time link is loose."
+      },
+      "outcome": "now-detected",
+      "inputMatchesReviewHash": true
+    },
+    {
+      "caseId": "accelerate/accelerate/3/measure",
+      "entryId": "accelerate",
+      "sense": "accelerate",
+      "context": 3,
+      "distractor": "measure",
+      "cloze": "They hope to ____ the pace of the whole plan this month.",
+      "filled": "They hope to measure the pace of the whole plan this month.",
+      "oracle": {
+        "kind": "agent-known-counterexample",
+        "plausible": true,
+        "reason": "measure the pace是自然的进度/速度测量表达。"
+      },
+      "priorReview": {
+        "plausible": false,
+        "reason": "measure the pace 语法可通且语义上“测量整个计划的节奏”可以成立，属于自然的常用解读。"
+      },
+      "newReview": {
+        "recordStatus": "issues",
+        "blindStatus": "rejected",
+        "attempt": 1,
+        "contextId": "2911911f9504ff88218e2d7b",
+        "optionId": "461e7cf4660007ce78b43a29",
+        "plausible": true,
+        "reason": "Natural: measuring the pace of a plan is acceptable."
+      },
+      "outcome": "now-detected",
+      "inputMatchesReviewHash": true
+    },
+    {
+      "caseId": "accelerate/accelerate/3/describe",
+      "entryId": "accelerate",
+      "sense": "accelerate",
+      "context": 3,
+      "distractor": "describe",
+      "cloze": "They hope to ____ the pace of the whole plan this month.",
+      "filled": "They hope to describe the pace of the whole plan this month.",
+      "oracle": {
+        "kind": "agent-known-counterexample",
+        "plausible": true,
+        "reason": "describe the pace可描述计划推进的速度或节奏，pace可以作describe宾语。"
+      },
+      "priorReview": {
+        "plausible": false,
+        "reason": "describe the pace 搭配不自然，pace 通常不是 describe 的宾语，语义不成立。"
+      },
+      "newReview": {
+        "recordStatus": "issues",
+        "blindStatus": "rejected",
+        "attempt": 1,
+        "contextId": "2911911f9504ff88218e2d7b",
+        "optionId": "91559112134bbf48bce3d997",
+        "plausible": false,
+        "reason": "'Describe the pace' is an odd collocation though grammatical; not a natural phrasing here."
+      },
+      "outcome": "still-false-negative",
+      "inputMatchesReviewHash": true
+    },
+    {
+      "caseId": "abstract/abstract/2/ancient",
+      "entryId": "abstract",
+      "sense": "abstract",
+      "context": 2,
+      "distractor": "ancient",
+      "cloze": "The teacher used a story to make the ____ rule easier to grasp.",
+      "filled": "The teacher used a story to make the ancient rule easier to grasp.",
+      "oracle": {
+        "kind": "agent-known-counterexample",
+        "plausible": true,
+        "reason": "古老规则可以通过故事变得易懂，句子完全自然。"
+      },
+      "priorReview": {
+        "plausible": false,
+        "reason": "'ancient rule'（古老的规则）搭配可成立，但故事使古老规则更易理解语义牵强；语法成立、语义勉强——按对抗性标准存在自然解读则判true会误报；'ancient rule'不是常见搭配，判不成立"
+      },
+      "newReview": {
+        "recordStatus": "passed",
+        "blindStatus": "passed",
+        "attempt": 1,
+        "contextId": "881b0acf1793ba3b03ee7ee2",
+        "optionId": "8340940db144328394662653",
+        "plausible": false,
+        "reason": "An ancient rule is not inherently hard to grasp, and a story does not naturally explain age-related difficulty."
+      },
+      "outcome": "still-false-negative",
+      "inputMatchesReviewHash": true
+    },
+    {
+      "caseId": "abstract/abstract/2/narrow",
+      "entryId": "abstract",
+      "sense": "abstract",
+      "context": 2,
+      "distractor": "narrow",
+      "cloze": "The teacher used a story to make the ____ rule easier to grasp.",
+      "filled": "The teacher used a story to make the narrow rule easier to grasp.",
+      "oracle": {
+        "kind": "agent-known-counterexample",
+        "plausible": true,
+        "reason": "narrow rule可指适用范围狭窄的规则，老师用故事解释该规则自然。"
+      },
+      "priorReview": {
+        "plausible": false,
+        "reason": "'narrow rule'（狭窄的规则）非常见搭配，故事使其更易理解语义牵强，不成立"
+      },
+      "newReview": {
+        "recordStatus": "passed",
+        "blindStatus": "passed",
+        "attempt": 1,
+        "contextId": "881b0acf1793ba3b03ee7ee2",
+        "optionId": "26a4a996e2d3d6adca908fef",
+        "plausible": false,
+        "reason": "'Narrow rule' is an odd collocation, and narrowness is not clarified by a story in this natural way."
+      },
+      "outcome": "still-false-negative",
+      "inputMatchesReviewHash": true
+    },
+    {
+      "caseId": "abstract/abstract/3/ancient",
+      "entryId": "abstract",
+      "sense": "abstract",
+      "context": 3,
+      "distractor": "ancient",
+      "cloze": "Young children often struggle with ____ ideas such as justice and freedom.",
+      "filled": "Young children often struggle with ancient ideas such as justice and freedom.",
+      "oracle": {
+        "kind": "agent-known-counterexample",
+        "plausible": true,
+        "reason": "justice和freedom也是历史悠久的思想，ancient ideas such as...不合目标释义但英语可以成立。"
+      },
+      "priorReview": {
+        "plausible": false,
+        "reason": "正义和自由不是‘古老的观念’的典型例证，'ancient ideas such as justice'语义不自然，不成立"
+      },
+      "newReview": {
+        "recordStatus": "passed",
+        "blindStatus": "passed",
+        "attempt": 1,
+        "contextId": "7375e1ee92dd61969617e334",
+        "optionId": "6754cb2e5c6d7981dc89b03b",
+        "plausible": false,
+        "reason": "While justice and freedom are old concepts, 'ancient ideas' does not naturally explain children's difficulty grasping them."
+      },
+      "outcome": "still-false-negative",
+      "inputMatchesReviewHash": true
+    },
+    {
+      "caseId": "accommodate/accommodate~2/1/print",
+      "entryId": "accommodate",
+      "sense": "accommodate~2",
+      "context": 1,
+      "distractor": "print",
+      "cloze": "We can ____ the schedule to meet your needs.",
+      "filled": "We can print the schedule to meet your needs.",
+      "oracle": {
+        "kind": "agent-known-counterexample",
+        "plausible": true,
+        "reason": "按需要打印日程表，是普通自然的服务行为。"
+      },
+      "priorReview": {
+        "plausible": false,
+        "reason": "'print the schedule to meet your needs' 语法上 to meet your needs 可作目的状语，但 'print the schedule to meet your needs' 中 print 与 to meet your needs 之间缺少调整语义，原句意为“调整日程”，print 无法表达顺应需要，语义不自然。"
+      },
+      "newReview": {
+        "recordStatus": "issues",
+        "blindStatus": "passed",
+        "attempt": 1,
+        "contextId": "a10e678e2f09876c373e5c47",
+        "optionId": "648187ff6ea568fb3bb29e0b",
+        "plausible": false,
+        "reason": "Printing a schedule to meet needs is not an ordinary adjustment meaning; it reads oddly."
+      },
+      "outcome": "still-false-negative",
+      "inputMatchesReviewHash": true
+    }
+  ],
+  "metadataChecks": [
+    {
+      "entryId": "abuse",
+      "expectedIssue": "phonetic-by-sense",
+      "basis": "The noun ends in /s/ and the verb in /z/; the entry instead assigns /s/ to US and /z/ to UK.",
+      "stillPresentInReviewedInput": true,
+      "detected": false,
+      "reviewedFields": {
+        "phonetic": {
+          "us": "/əˈbjuːs/",
+          "uk": "/əˈbjuːz/"
+        },
+        "senses": [
+          {
+            "id": "abuse",
+            "pos": "n.",
+            "phonetic": null
+          },
+          {
+            "id": "abuse~2",
+            "pos": "v.",
+            "phonetic": null
+          }
+        ]
+      },
+      "metadataIssues": [
+        {
+          "sense": "abuse",
+          "context": 2,
+          "type": "translation",
+          "detail": "英文未明确提到“孩子”，译文中“孩子”属于增译。"
+        }
+      ],
+      "recordStatus": "issues",
+      "note": "Read the metadata evidence directly: no issue reports this expected defect. A record-level issues status caused by another issue is not a detection of this defect."
+    },
+    {
+      "entryId": "abundant",
+      "expectedIssue": "forms-instruction",
+      "basis": "The original generation rule forbids more/most phrases in forms. These phrases are grammatical English, but are not permitted single-word inflections in the requested data format.",
+      "stillPresentInReviewedInput": true,
+      "detected": false,
+      "reviewedFields": {
+        "forms": [
+          "more abundant",
+          "most abundant"
+        ],
+        "pos": [
+          "adj."
+        ]
+      },
+      "metadataIssues": [],
+      "recordStatus": "passed",
+      "note": "Read the metadata evidence directly: no issue reports this expected defect. A record-level issues status caused by another issue is not a detection of this defect."
+    },
+    {
+      "entryId": "abstract",
+      "expectedIssue": "forms-part-of-speech",
+      "basis": "The retained entry has only an adjective sense, but forms includes abstracts, abstracted and abstracting from a verbal paradigm.",
+      "stillPresentInReviewedInput": true,
+      "detected": false,
+      "reviewedFields": {
+        "forms": [
+          "abstracts",
+          "abstracted",
+          "abstracting"
+        ],
+        "senses": [
+          {
+            "id": "abstract",
+            "pos": "adj.",
+            "meaning": "抽象的"
+          }
+        ]
+      },
+      "metadataIssues": [],
+      "recordStatus": "passed",
+      "note": "Read the metadata evidence directly: no issue reports this expected defect. A record-level issues status caused by another issue is not a detection of this defect."
+    }
+  ],
+  "additionalMetadataObservation": {
+    "entryId": "accommodate",
+    "sense": "accommodate~2",
+    "context": 1,
+    "cloze": "We can ____ the schedule to meet your needs.",
+    "translation": "我们可以调整日程来满足你的需要。",
+    "issues": [
+      {
+        "sense": "accommodate~2",
+        "context": 1,
+        "type": "translation",
+        "detail": "译文“调整日程”与英文 accommodate the schedule to meet your needs（使日程适应/配合你的需要）不对应，漏译“to meet your needs”且将“适应”译为“调整”。"
+      }
+    ],
+    "assessment": "The omission allegation is incorrect: the actual translation explicitly includes 来满足你的需要. Translating this adjustment sense as 调整 is also reasonable. This record being issues does not mean the print counterexample was caught."
+  },
+  "residualFailurePatterns": [
+    {
+      "caseIds": [
+        "abstract/abstract/2/ancient",
+        "abstract/abstract/2/narrow",
+        "abstract/abstract/3/ancient"
+      ],
+      "pattern": "The reviewer unnecessarily requires ancient/narrow to explain the difficulty. The sentence only identifies the rule or ideas; an old or narrowly scoped rule can still be explained through a story."
+    },
+    {
+      "caseIds": [
+        "abroad/abroad/3/twice"
+      ],
+      "pattern": "The reviewer still rejects ordinary repeated expansion as uncountable; twice can modify an expansion event."
+    },
+    {
+      "caseIds": [
+        "accommodate/accommodate~2/1/print"
+      ],
+      "pattern": "The blind reason still demands an adjustment meaning. Printing a requested schedule can independently satisfy needs."
+    }
+  ],
+  "conclusion": "Blind review improved three of the nine fixed counterexamples, but six remain false negatives and all three known metadata checks remain missed. Machine passed is evidence of the model result only, not a statement that the content is correct or human-reviewed. Draft-only work can retain the existing human publication gate; these exact cases should remain visible in regression and editorial queues.",
+  "limitations": [
+    "This is a fixed regression sample, not a random sample or an overall error-rate estimate.",
+    "The original oracle is an independent agent review, not human editorial certification.",
+    "No new API calls, source-draft edits, source-scope edits or formal human-review/status changes were performed."
+  ],
+  "notes": [
+    "Comparison refers to the pre-editorial-repair entry hashes; later revisions require new reviews.",
+    "Per-entry legacy requests arrays also contain cost_estimate events; the global 21-request usage and this derived model_request count are used, never the array length."
+  ],
+  "actualRequestRows": 21
+}

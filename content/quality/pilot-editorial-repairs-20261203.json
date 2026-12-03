@@ -1,0 +1,1981 @@
+{
+  "kind": "agent-editorial-revision",
+  "schema": 1,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "revisionDate": "2026-12-03",
+  "method": "Agent editorial revision of the five pilot entries and the first ten frozen sampled entries only. Existing ids, words, sense ids and draft statuses are retained. Deterministic structure/content/option checks and an agent substitution review are evidence, not human approval. No model API calls or publication.",
+  "hashAlgorithm": "entryHash from scripts/content-workbench.mjs: SHA-256 of recursively key-sorted JSON excluding top-level status",
+  "evidence": [
+    {
+      "path": "content/quality/pilot-100-agent-review.json",
+      "sha256": "2630faf2387e43c5da3a970494336b55694ba439936a24c865732fd22b0b0f3d"
+    },
+    {
+      "path": ".local/blind-retest-10-oracle-comparison.json",
+      "sha256": "06d2f093dc49d3c5bc7108c7928387392e005ecbcef514536ac1ce195ead70fe"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://dictionary.cambridge.org/pronunciation/english/abuse",
+      "use": "Noun ends /s/ and verb ends /z/ in both UK and US pronunciation; paraphrased, no copied examples."
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/abided",
+      "use": "Abided is a past simple/past participle form; keep it for the taught abide by usage."
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/accommodate",
+      "use": "Formal accommodate (something/yourself) to something construction supports the second taught sense; examples rewritten independently."
+    }
+  ],
+  "sources": [
+    {
+      "path": "content/drafts/pilot-20261203.json",
+      "originalSha256": "353f1e6ada2be8ecd84f5451440f48dee725191a4eb04abad7c809d93735968d",
+      "revisedSha256": "9e5cf7c2b0c8406ccf2ff935cbdf4379535a2293e5b3c79399b5638dd59027fe",
+      "entries": 5,
+      "selectedEntries": 5
+    },
+    {
+      "path": "content/drafts/generated-6e45d3f639db-00001.json",
+      "originalSha256": "d9f0a747ec7e928fe7dbdb89448504cff948e58fa08dee1b00e09d8d9c936dd2",
+      "revisedSha256": "ee8023db8f7a66a8dbf5d27a43203fbd67a97f91523f08a21bfe6a12f10abbda",
+      "entries": 52,
+      "selectedEntries": 10
+    }
+  ],
+  "summary": {
+    "entries": 15,
+    "senses": 17,
+    "contexts": 51,
+    "distractorSubstitutions": 177,
+    "structureErrors": 0,
+    "qualityErrors": 0,
+    "missingGlossEntries": [
+      "according_to",
+      "ad_abbreviation",
+      "abroad"
+    ],
+    "awaitingHumanReview": [
+      "abbreviation",
+      "abide",
+      "abnormal",
+      "abolish",
+      "abandon",
+      "absent",
+      "abundant",
+      "absolute",
+      "accelerate",
+      "abuse",
+      "abstract",
+      "accommodate"
+    ]
+  },
+  "publicationBlockers": [
+    {
+      "entryIds": [
+        "according_to",
+        "ad_abbreviation",
+        "abroad"
+      ],
+      "reason": "Same-part-of-speech phrase/adverb/abbreviation distractors have no published Chinese gloss. Retain draft status; supply reviewed glossary entries and revalidate all meaning options before publication."
+    },
+    {
+      "entryIds": [
+        "abbreviation",
+        "abide",
+        "abnormal",
+        "according_to",
+        "ad_abbreviation",
+        "abolish",
+        "abandon",
+        "absent",
+        "abundant",
+        "absolute",
+        "abroad",
+        "accelerate",
+        "abuse",
+        "abstract",
+        "accommodate"
+      ],
+      "reason": "No human content review was performed or recorded. All modified hashes invalidate prior content-hash-bound approvals. Agent revision is not publication permission."
+    }
+  ],
+  "preservation": {
+    "unselectedEntries": 42,
+    "unselectedEntryHashDigest": "49e76a6d5962df8ed3c2b5ac3d61028c05118b4a911258252476fee76e27cd19",
+    "unselectedEntriesUnchanged": true,
+    "idsStatusesWordsUnchanged": true,
+    "senseIdsUnchanged": true,
+    "publishedFilesUnchanged": true,
+    "protectedFileHashes": {
+      "content/words/cet4-campus.json": "769034ff4f77ca6ca85e8d4d720f5ab15dc9b28fc502e625b9467964ac269307",
+      "content/words/cet4-core01.json": "dc4ecf73d4fb1bd567beb7e152f9fe6d8e753bf06898cb4d80089eb461e9bc46",
+      "content/words/cet4-core02.json": "a6d02ba5b3f3a523520bed6c5bc1953a6bd16635e0359ff44f6627ee22e9511d",
+      "content/words/cet4-core03.json": "f9963e7144de6350f538324ead70382168924a27d7eaebd080b5920b96c3f9ca",
+      "content/words/cet4-core04.json": "310bec8d88f8661752fab71a1dd18ee3dfba7e531d449966e99fe2406a425c8a",
+      "content/words/cet4-core05.json": "8059c78c6382326830e24b1309c2b0a99f1b01e84c870dba67661bbc66b531d2",
+      "content/words/cet4-core06.json": "461c67f48390dee2372fa3805184e55e2fe7fb63b836adfa2d83608358cbd651",
+      "content/words/cet4-core07.json": "157f03658c82b1e0e9f4d7bbbf08895274ab3d67c8f06da47708ae87641c42c9",
+      "content/words/cet4-core08.json": "5755616674b116d0664ba025501e02c68a5f11f7b3f0ecb30fb3fe3e01670904",
+      "content/words/cet4-core09.json": "7c302cd30f999a9696673ada917949c5c78f92bbeb1568e7ef5ee4e330ea751e",
+      "content/words/cet4-core10.json": "090039206164400035171c7b80fd09f3915bea1f32ca698b8d91ad942a45fe8f",
+      "content/words/cet4-core11.json": "6d9a179adc7af41451ffeb72b3b23711597d9079fc133cea8cb17ec49adb1ac1",
+      "content/words/cet4-core12.json": "224d0d52ea6ba0daf136b61eb91162495a38e5172f818d780beea3fcbc94747a",
+      "content/words/cet4-core13.json": "56fd6cd19fee376d417b8929c9282001a2c914fcc3712e0255939b17477b1612",
+      "content/words/cet4-core14.json": "d24954f2c9505e84f2f410545561f46f7a225c2f78e12fa1e188bba075fde34e",
+      "content/words/cet4-core15.json": "46a3c423b4f058b7b4754e3c21db8ae5695e91f1f4609efbece9dcd8d33a5510",
+      "content/words/cet4-core16.json": "acb92fdcbff48170c01031c5cba6a670521046e8094c22418f0bf76772beae17",
+      "content/words/cet4-core17.json": "c3c475b9ae1d2af6cc226b28b4a4054f06f7203954b74d876435868a7c9b2089",
+      "content/words/cet4-core18.json": "d9ca1297b62024e60c8b218e51d93e5731c2590d15ba0dd94369def72f2eca00",
+      "content/words/cet4-core19.json": "8376ae2ae93a6ce7e2a6106fdab639cb2741874a6d96dd7dab368e8eafa18e13",
+      "content/words/cet4-core20.json": "5b8ebd9065ea8b0914391bd1be584238b478cc82274211f6b7806c84a7d35139",
+      "content/words/cet4-core21.json": "f256adb98f1fe641562f4a1ee315dbcc3a54457a128d860905c173020f2607c1",
+      "content/words/cet4-core22.json": "a4c896ac29d4db024fb24a6fe7ea52ffa51e7fcd1831e86de683b9403cce245a",
+      "content/words/cet4-core23.json": "fe1fdc8e7313a44f83cb836ae231e0886c4f0819a3c896318be218f69ece987c",
+      "content/words/cet4-core24.json": "e38627d62ed602afdc487c0e06ba92a23f13a9dbed33e08ce2ceb15fb72a00ce",
+      "content/words/cet4-core25.json": "34a2e57b34b5f3fa30e2eaaad6e1b188cb22bba9c2331633076d48d3b4ca3abc",
+      "content/words/cet4-society.json": "9e58f5745d79b7df230b0784ca5de0be36bafcd09ad9629b1dabe3dddfa357d8",
+      "content/words/cet6-research.json": "bf2b55ee780030f509a695a6a1d371a95cfe23f4527cbb9ae52c001a4b88fd8c",
+      "content/words/cet6-world.json": "ee969c2c00b8852a505218b7493600298d674d5b0ba488ecfe1230864e456e6c",
+      "content/books.json": "082749cd4857b40041d2014be9cf140ad1c7c717a01ec1a1387234215e9c320f",
+      "content/published-ids.json": "ffbe501d3bfeb32b2df0be5b497cb38ce241b2ebca86d9d4cef4a035d9bf324d"
+    }
+  },
+  "entries": [
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "abbreviation",
+      "source": "content/drafts/pilot-20261203.json",
+      "originalHash": "75ac08cbf55af3736115981837604c00a36d1d93595d9c4b91ccd3574f19c99b",
+      "newHash": "2e66cb3971b77fdeb810fcb742dbd071378a47e5707b71448fc534c86d8edfda",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "用头衔、月份和副词的缩写与全称对照替换泛化记忆难度句，英文直接给出缩略关系。",
+        "干扰项改为已发布、可解析的四个名词，排除原 method/subject/sentence 等普通第二答案。"
+      ],
+      "changedFields": [
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 12,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "abbreviation",
+          "contextOptionCount": 5,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "The title 'Dr' is an abbreviation of the longer word 'Doctor'.",
+              "englishClue": "头衔的简写与完整词直接构成缩略关系，四个名词都不能表示这种关系。",
+              "alternatives": [
+                {
+                  "id": "apartment",
+                  "filled": "The title 'Dr' is an apartment of the longer word 'Doctor'."
+                },
+                {
+                  "id": "engine",
+                  "filled": "The title 'Dr' is an engine of the longer word 'Doctor'."
+                },
+                {
+                  "id": "income",
+                  "filled": "The title 'Dr' is an income of the longer word 'Doctor'."
+                },
+                {
+                  "id": "argument",
+                  "filled": "The title 'Dr' is an argument of the longer word 'Doctor'."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "The abbreviation 'Jan' replaces the full word 'January' on this calendar.",
+              "englishClue": "日历中的月份简写替代完整月份词，四个名词均不指这种词形。",
+              "alternatives": [
+                {
+                  "id": "apartment",
+                  "filled": "The apartment 'Jan' replaces the full word 'January' on this calendar."
+                },
+                {
+                  "id": "engine",
+                  "filled": "The engine 'Jan' replaces the full word 'January' on this calendar."
+                },
+                {
+                  "id": "income",
+                  "filled": "The income 'Jan' replaces the full word 'January' on this calendar."
+                },
+                {
+                  "id": "argument",
+                  "filled": "The argument 'Jan' replaces the full word 'January' on this calendar."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "The abbreviation 'approx.' uses fewer letters than the full word 'approximately'.",
+              "englishClue": "给定简写字母少于完整副词，四个名词都不是这种缩略形式。",
+              "alternatives": [
+                {
+                  "id": "apartment",
+                  "filled": "The apartment 'approx.' uses fewer letters than the full word 'approximately'."
+                },
+                {
+                  "id": "engine",
+                  "filled": "The engine 'approx.' uses fewer letters than the full word 'approximately'."
+                },
+                {
+                  "id": "income",
+                  "filled": "The income 'approx.' uses fewer letters than the full word 'approximately'."
+                },
+                {
+                  "id": "argument",
+                  "filled": "The argument 'approx.' uses fewer letters than the full word 'approximately'."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "abide",
+      "source": "content/drafts/pilot-20261203.json",
+      "originalHash": "56ea153a3c23b8c2b172cfaa609847b896b98c9b9f323d642ef98c71f7169782",
+      "newHash": "1743a2df58be975631fc97aa7a7f2d6ce9501b4fe039c928d1b0deb016f8fa45",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "遵守义只保留 abided，删除旧式居住义相关的 abode。",
+        "保留 abide by 固定结构，以书面规则、协议和安全规程明确遵守义；使用已发布动词作干扰项。"
+      ],
+      "changedFields": [
+        "forms",
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 12,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "abide",
+          "contextOptionCount": 5,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "Every member must abide by the club's written rules.",
+              "englishClue": "情态动词后需能直接接 by the rules 的遵守动词，四个干扰动词均不能这样独立使用。",
+              "alternatives": [
+                {
+                  "id": "contain",
+                  "filled": "Every member must contain by the club's written rules."
+                },
+                {
+                  "id": "determine",
+                  "filled": "Every member must determine by the club's written rules."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "Every member must recommend by the club's written rules."
+                },
+                {
+                  "id": "identify",
+                  "filled": "Every member must identify by the club's written rules."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "The agreement requires both teams to abide by the final decision.",
+              "englishClue": "协议要求双方遵守决定，四个干扰动词不能直接接 by the final decision 表示该行为。",
+              "alternatives": [
+                {
+                  "id": "contain",
+                  "filled": "The agreement requires both teams to contain by the final decision."
+                },
+                {
+                  "id": "determine",
+                  "filled": "The agreement requires both teams to determine by the final decision."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "The agreement requires both teams to recommend by the final decision."
+                },
+                {
+                  "id": "identify",
+                  "filled": "The agreement requires both teams to identify by the final decision."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "We promised to abide by the safety code while using these machines.",
+              "englishClue": "承诺遵守安全规程，四个干扰动词不能直接接 by the safety code 表达该意思。",
+              "alternatives": [
+                {
+                  "id": "contain",
+                  "filled": "We promised to contain by the safety code while using these machines."
+                },
+                {
+                  "id": "determine",
+                  "filled": "We promised to determine by the safety code while using these machines."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "We promised to recommend by the safety code while using these machines."
+                },
+                {
+                  "id": "identify",
+                  "filled": "We promised to identify by the safety code while using these machines."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "abnormal",
+      "source": "content/drafts/pilot-20261203.json",
+      "originalHash": "ba175d4292246e6b1d1381ea2af0bdf164372da012ae622226ed27ab74a747a5",
+      "newHash": "e423bd23c4966305272bd6202a916076af0452f7f4d4c6a73ea87af48531b1ab",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "将正常寒冷与高温、平时安静与敲击声、健康范围与越界结果的对照写入英文。",
+        "删除 regular，避免发动机敲击声有规律这一自然解读；替换为已发布形容词。"
+      ],
+      "changedFields": [
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 9,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "abnormal",
+          "contextOptionCount": 4,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "A sudden temperature of forty degrees is abnormal for this normally cold mountain village.",
+              "englishClue": "通常寒冷与突然四十度对照排除 ordinary/typical；气温不具 financial 财务属性。",
+              "alternatives": [
+                {
+                  "id": "ordinary",
+                  "filled": "A sudden temperature of forty degrees is ordinary for this normally cold mountain village."
+                },
+                {
+                  "id": "typical",
+                  "filled": "A sudden temperature of forty degrees is typical for this normally cold mountain village."
+                },
+                {
+                  "id": "financial",
+                  "filled": "A sudden temperature of forty degrees is financial for this normally cold mountain village."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "The engine's loud knocking is abnormal, since it normally runs quietly.",
+              "englishClue": "正常安静与响亮敲击声对照排除 ordinary/typical；发动机声响不是财务现象。",
+              "alternatives": [
+                {
+                  "id": "ordinary",
+                  "filled": "The engine's loud knocking is ordinary, since it normally runs quietly."
+                },
+                {
+                  "id": "typical",
+                  "filled": "The engine's loud knocking is typical, since it normally runs quietly."
+                },
+                {
+                  "id": "financial",
+                  "filled": "The engine's loud knocking is financial, since it normally runs quietly."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "The doctor called the blood test result abnormal because it fell outside the healthy range.",
+              "englishClue": "血液结果超出健康范围排除 ordinary/typical；血液检查结果并非财务结果。",
+              "alternatives": [
+                {
+                  "id": "ordinary",
+                  "filled": "The doctor called the blood test result ordinary because it fell outside the healthy range."
+                },
+                {
+                  "id": "typical",
+                  "filled": "The doctor called the blood test result typical because it fell outside the healthy range."
+                },
+                {
+                  "id": "financial",
+                  "filled": "The doctor called the blood test result financial because it fell outside the healthy range."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "according_to",
+      "source": "content/drafts/pilot-20261203.json",
+      "originalHash": "5a3f38df46ae7f7ca7bf03d58ec74c4f00689a28fb60436d49dd9a236099f2a0",
+      "newHash": "116768f8b344e0562b6e8029ca81718930ebcd2f2815892c3fb34d7b5a7b220b",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "needs-editor",
+      "repairs": [
+        "改为明确归属信息来源的手册、报告和时刻表；删除 because of，消除时间安排兼具因果原因的第二答案。",
+        "保留三个介词短语作为语言层面的候选；当前已发布词库没有对应释义，不拿其他词性凑可发布状态。"
+      ],
+      "changedFields": [
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [
+          "according_to 干扰项 instead of 在词库中没有中文释义，发布前需补充，否则认义题无法显示",
+          "according_to 干扰项 except for 在词库中没有中文释义，发布前需补充，否则认义题无法显示",
+          "according_to 干扰项 along with 在词库中没有中文释义，发布前需补充，否则认义题无法显示"
+        ],
+        "distractorSubstitutions": 9,
+        "missingPublishedGlosses": [
+          {
+            "senseId": "according_to",
+            "id": "instead of"
+          },
+          {
+            "senseId": "according_to",
+            "id": "except for"
+          },
+          {
+            "senseId": "according_to",
+            "id": "along with"
+          }
+        ]
+      },
+      "optionChecks": [
+        {
+          "senseId": "according_to",
+          "contextOptionCount": 4,
+          "meaningOptions": "blocked-missing-published-gloss",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "The manual states this plainly: according to the manual, this button stops the motor.",
+              "englishClue": "冒号前已指明手册是陈述来源；不是代替、排除或与手册一同行动。",
+              "alternatives": [
+                {
+                  "id": "instead of",
+                  "filled": "The manual states this plainly: instead of the manual, this button stops the motor."
+                },
+                {
+                  "id": "except for",
+                  "filled": "The manual states this plainly: except for the manual, this button stops the motor."
+                },
+                {
+                  "id": "along with",
+                  "filled": "The manual states this plainly: along with the manual, this button stops the motor."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "This table copies the report: according to the report, the total is forty.",
+              "englishClue": "表格复制报告的数据，报告是总数的来源；不是被替代、排除或共同计数的对象。",
+              "alternatives": [
+                {
+                  "id": "instead of",
+                  "filled": "This table copies the report: instead of the report, the total is forty."
+                },
+                {
+                  "id": "except for",
+                  "filled": "This table copies the report: except for the report, the total is forty."
+                },
+                {
+                  "id": "along with",
+                  "filled": "This table copies the report: along with the report, the total is forty."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "The timetable gives the only departure time: the train leaves at six according to it.",
+              "englishClue": "唯一发车时间来自时刻表，代词指时刻表；时刻表本身不发车，也不是时间的例外。",
+              "alternatives": [
+                {
+                  "id": "instead of",
+                  "filled": "The timetable gives the only departure time: the train leaves at six instead of it."
+                },
+                {
+                  "id": "except for",
+                  "filled": "The timetable gives the only departure time: the train leaves at six except for it."
+                },
+                {
+                  "id": "along with",
+                  "filled": "The timetable gives the only departure time: the train leaves at six along with it."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "ad_abbreviation",
+      "source": "content/drafts/pilot-20261203.json",
+      "originalHash": "f20160a1eda9bb61bd2f89b505c7d19eea16bdd745b7789e6c158220001c7b01",
+      "newHash": "0f7cde91425460a38c5b8a3253a5a25644feb03c7cc42cbeb87b1fd7464ccf20",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "needs-editor",
+      "repairs": [
+        "增加纪年体系、公元前后及年份而非时刻的英文线索，排除仅凭中文判断年代的情况。",
+        "保留大小写敏感和原义项；候选缩写尚缺已发布释义，明确列为后续编辑依赖。"
+      ],
+      "changedFields": [
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [
+          "ad_abbreviation 干扰项 AM 在词库中没有中文释义，发布前需补充，否则认义题无法显示",
+          "ad_abbreviation 干扰项 PM 在词库中没有中文释义，发布前需补充，否则认义题无法显示",
+          "ad_abbreviation 干扰项 etc. 在词库中没有中文释义，发布前需补充，否则认义题无法显示",
+          "ad_abbreviation 干扰项 vs. 在词库中没有中文释义，发布前需补充，否则认义题无法显示"
+        ],
+        "distractorSubstitutions": 12,
+        "missingPublishedGlosses": [
+          {
+            "senseId": "ad_abbreviation",
+            "id": "AM"
+          },
+          {
+            "senseId": "ad_abbreviation",
+            "id": "PM"
+          },
+          {
+            "senseId": "ad_abbreviation",
+            "id": "etc."
+          },
+          {
+            "senseId": "ad_abbreviation",
+            "id": "vs."
+          }
+        ]
+      },
+      "optionChecks": [
+        {
+          "senseId": "ad_abbreviation",
+          "contextOptionCount": 5,
+          "meaningOptions": "blocked-missing-published-gloss",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "The year 120 AD belongs to the era after the start of the Christian calendar.",
+              "englishClue": "基督教纪年起点之后的年份不能用钟表上下午、等等或对比缩写标示。",
+              "alternatives": [
+                {
+                  "id": "AM",
+                  "filled": "The year 120 AM belongs to the era after the start of the Christian calendar."
+                },
+                {
+                  "id": "PM",
+                  "filled": "The year 120 PM belongs to the era after the start of the Christian calendar."
+                },
+                {
+                  "id": "etc.",
+                  "filled": "The year 120 etc. belongs to the era after the start of the Christian calendar."
+                },
+                {
+                  "id": "vs.",
+                  "filled": "The year 120 vs. belongs to the era after the start of the Christian calendar."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "A year labelled AD comes after the era traditionally marked BC.",
+              "englishClue": "与 BC 相对的纪年标签是 AD，其他四个缩写不表示该年代。",
+              "alternatives": [
+                {
+                  "id": "AM",
+                  "filled": "A year labelled AM comes after the era traditionally marked BC."
+                },
+                {
+                  "id": "PM",
+                  "filled": "A year labelled PM comes after the era traditionally marked BC."
+                },
+                {
+                  "id": "etc.",
+                  "filled": "A year labelled etc. comes after the era traditionally marked BC."
+                },
+                {
+                  "id": "vs.",
+                  "filled": "A year labelled vs. comes after the era traditionally marked BC."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "The inscription gives a calendar year, not a clock time: 450 AD.",
+              "englishClue": "句子明确排除钟表时刻；等等和对比缩写也不能给出这里的纪年标签。",
+              "alternatives": [
+                {
+                  "id": "AM",
+                  "filled": "The inscription gives a calendar year, not a clock time: 450 AM."
+                },
+                {
+                  "id": "PM",
+                  "filled": "The inscription gives a calendar year, not a clock time: 450 PM."
+                },
+                {
+                  "id": "etc.",
+                  "filled": "The inscription gives a calendar year, not a clock time: 450 etc.."
+                },
+                {
+                  "id": "vs.",
+                  "filled": "The inscription gives a calendar year, not a clock time: 450 vs.."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "abolish",
+      "source": "content/drafts/generated-6e45d3f639db-00001.json",
+      "originalHash": "d17a61d66065d0ddea10412e48d5e75c060af79bd33c4d0eac8d2a31f309a274",
+      "newHash": "84a1021d9f8ecaa5d62d4e2894a0f3c40743903589930826414888394697a738",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "分别写入税收不再缴纳、法典永久删除、法律效力终止，明确制度层面的废除。",
+        "替换 forgive/borrow 等可能引出免税或借鉴制度解读的选项，改用已发布动词。"
+      ],
+      "changedFields": [
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 9,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "abolish",
+          "contextOptionCount": 4,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "Parliament will abolish the tax, so nobody will ever have to pay it again.",
+              "englishClue": "永久不再缴税是废除税制，不是雇用、购买或递送该税。",
+              "alternatives": [
+                {
+                  "id": "hire",
+                  "filled": "Parliament will hire the tax, so nobody will ever have to pay it again."
+                },
+                {
+                  "id": "purchase",
+                  "filled": "Parliament will purchase the tax, so nobody will ever have to pay it again."
+                },
+                {
+                  "id": "deliver",
+                  "filled": "Parliament will deliver the tax, so nobody will ever have to pay it again."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "They voted to abolish the unfair rule, removing it permanently from the legal code.",
+              "englishClue": "从法典永久删除说明取消规则；三个干扰动作均不能表示该结果。",
+              "alternatives": [
+                {
+                  "id": "hire",
+                  "filled": "They voted to hire the unfair rule, removing it permanently from the legal code."
+                },
+                {
+                  "id": "purchase",
+                  "filled": "They voted to purchase the unfair rule, removing it permanently from the legal code."
+                },
+                {
+                  "id": "deliver",
+                  "filled": "They voted to deliver the unfair rule, removing it permanently from the legal code."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "The government will abolish the law, ending its legal force throughout the country.",
+              "englishClue": "终止全国法律效力说明废法；三个干扰动作均不使法律效力终止。",
+              "alternatives": [
+                {
+                  "id": "hire",
+                  "filled": "The government will hire the law, ending its legal force throughout the country."
+                },
+                {
+                  "id": "purchase",
+                  "filled": "The government will purchase the law, ending its legal force throughout the country."
+                },
+                {
+                  "id": "deliver",
+                  "filled": "The government will deliver the law, ending its legal force throughout the country."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "abandon",
+      "source": "content/drafts/generated-6e45d3f639db-00001.json",
+      "originalHash": "10816b33c241cb9077bceacd1781b6247a85338844b076f6030bdd73bce68359",
+      "newHash": "699d974e595190f496351a38e1b6c276fac72fab2d01c9d400a134af2c19c865",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "加入无法继续搜救、乘救生艇弃船及不再重复坏习惯的英文结果线索。",
+        "删除 admire/repair 等可能有自然普通解读的候选，使用已发布动词。"
+      ],
+      "changedFields": [
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 9,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "abandon",
+          "contextOptionCount": 4,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "The rescue leader ordered us to abandon the search because the storm made further work impossible.",
+              "englishClue": "暴风雨使工作无法继续，要求停止搜索；不是雇用、购买或递送搜索。",
+              "alternatives": [
+                {
+                  "id": "hire",
+                  "filled": "The rescue leader ordered us to hire the search because the storm made further work impossible."
+                },
+                {
+                  "id": "purchase",
+                  "filled": "The rescue leader ordered us to purchase the search because the storm made further work impossible."
+                },
+                {
+                  "id": "deliver",
+                  "filled": "The rescue leader ordered us to deliver the search because the storm made further work impossible."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "The crew will abandon the ship, leaving it empty as they escape in lifeboats.",
+              "englishClue": "船员逃生后留下空船明确弃船；不是租船、购船或交付船只。",
+              "alternatives": [
+                {
+                  "id": "hire",
+                  "filled": "The crew will hire the ship, leaving it empty as they escape in lifeboats."
+                },
+                {
+                  "id": "purchase",
+                  "filled": "The crew will purchase the ship, leaving it empty as they escape in lifeboats."
+                },
+                {
+                  "id": "deliver",
+                  "filled": "The crew will deliver the ship, leaving it empty as they escape in lifeboats."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "Please abandon this harmful habit and never repeat it.",
+              "englishClue": "不再重复有害习惯是戒除；三个干扰动词均不与习惯形成此义。",
+              "alternatives": [
+                {
+                  "id": "hire",
+                  "filled": "Please hire this harmful habit and never repeat it."
+                },
+                {
+                  "id": "purchase",
+                  "filled": "Please purchase this harmful habit and never repeat it."
+                },
+                {
+                  "id": "deliver",
+                  "filled": "Please deliver this harmful habit and never repeat it."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "absent",
+      "source": "content/drafts/generated-6e45d3f639db-00001.json",
+      "originalHash": "caebc678ef348f5c118273a0d98933a0ae429068c469af77d4d8ef10c5472a1f",
+      "newHash": "ca967e3ec5e4e25465ee08d47d9c3aaa3b637d74cded921d5664e6416e6d2236",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "原三条例句保留，已含 from school/work/training 的缺席搭配。",
+        "将未发布的 eager/ready 及可能产生熟悉人物解读的 familiar 替换为可解析的已发布形容词。"
+      ],
+      "changedFields": [
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 9,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "absent",
+          "contextOptionCount": 4,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "The monitor noted that two students were absent from school today.",
+              "englishClue": "三名词补语结构中 absent from school 表缺课；其他三个形容词不与 from school 构成此意。",
+              "alternatives": [
+                {
+                  "id": "curious",
+                  "filled": "The monitor noted that two students were curious from school today."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "The monitor noted that two students were guilty from school today."
+                },
+                {
+                  "id": "typical",
+                  "filled": "The monitor noted that two students were typical from school today."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "She has been absent from work for three days because of a cold.",
+              "englishClue": "因感冒三天未上班对应 absent from work；其他三个形容词不能与该结构搭配。",
+              "alternatives": [
+                {
+                  "id": "curious",
+                  "filled": "She has been curious from work for three days because of a cold."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "She has been guilty from work for three days because of a cold."
+                },
+                {
+                  "id": "typical",
+                  "filled": "She has been typical from work for three days because of a cold."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "Anyone who is absent from the training must inform the office in advance.",
+              "englishClue": "提前告知不参加培训对应 absent from the training；其他三个形容词不与此结构搭配。",
+              "alternatives": [
+                {
+                  "id": "curious",
+                  "filled": "Anyone who is curious from the training must inform the office in advance."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "Anyone who is guilty from the training must inform the office in advance."
+                },
+                {
+                  "id": "typical",
+                  "filled": "Anyone who is typical from the training must inform the office in advance."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "abundant",
+      "source": "content/drafts/generated-6e45d3f639db-00001.json",
+      "originalHash": "1937fa2b15af78babd2934a91047bba0f4b4a828ea964bc510780d1b1d24f826",
+      "newHash": "a09bfac6958343f70c1b4944888d37bdd578e3e9eeff65854c0997f1cafacc55",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "删除 more abundant/most abundant 两个短语，forms 只承载单词自身屈折变化。",
+        "使用每网数百条、每果园数千苹果和几乎覆盖全谷的数量线索，替换可被 silent evidence 等解读的语境。",
+        "全部候选改为已发布形容词，不依赖其他草稿的释义。"
+      ],
+      "changedFields": [
+        "senses",
+        "forms"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 9,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "abundant",
+          "contextOptionCount": 4,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "Fish are abundant in this lake; every net quickly fills with hundreds.",
+              "englishClue": "每网快速捕到数百条说明鱼数量多，排除 rare；鱼群不具内疚或财务属性。",
+              "alternatives": [
+                {
+                  "id": "rare",
+                  "filled": "Fish are rare in this lake; every net quickly fills with hundreds."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "Fish are guilty in this lake; every net quickly fills with hundreds."
+                },
+                {
+                  "id": "financial",
+                  "filled": "Fish are financial in this lake; every net quickly fills with hundreds."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "With thousands of ripe apples in every orchard, food is abundant this year.",
+              "englishClue": "每座果园数千苹果提供充足食物，排除 rare；食物不是内疚或财务对象。",
+              "alternatives": [
+                {
+                  "id": "rare",
+                  "filled": "With thousands of ripe apples in every orchard, food is rare this year."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "With thousands of ripe apples in every orchard, food is guilty this year."
+                },
+                {
+                  "id": "financial",
+                  "filled": "With thousands of ripe apples in every orchard, food is financial this year."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "Wildflowers are abundant across the valley, covering almost every patch of open ground.",
+              "englishClue": "野花几乎覆盖山谷，排除 rare；野花不具内疚或财务属性。",
+              "alternatives": [
+                {
+                  "id": "rare",
+                  "filled": "Wildflowers are rare across the valley, covering almost every patch of open ground."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "Wildflowers are guilty across the valley, covering almost every patch of open ground."
+                },
+                {
+                  "id": "financial",
+                  "filled": "Wildflowers are financial across the valley, covering almost every patch of open ground."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "absolute",
+      "source": "content/drafts/generated-6e45d3f639db-00001.json",
+      "originalHash": "4a58c743be9339d7fde821aac417f868bce66e6037c8a06067999513c6add59a",
+      "newHash": "86589ab532e9d4f34294a361d0cddc429d83ae547fa1593854d2eba78f4a0bbf",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "无议会限制、毫无怀疑、最低理论温度分别限定绝对权力、完全信心和绝对零度。",
+        "删除 abstract authority/accurate control 等可能成立的候选，改用已发布形容词。"
+      ],
+      "changedFields": [
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 9,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "absolute",
+          "contextOptionCount": 4,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "The monarch held absolute power, with no parliament able to limit his decisions.",
+              "englishClue": "无议会能限制决策界定绝对权力，不是年度、内疚或音乐意义的权力。",
+              "alternatives": [
+                {
+                  "id": "annual",
+                  "filled": "The monarch held annual power, with no parliament able to limit his decisions."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "The monarch held guilty power, with no parliament able to limit his decisions."
+                },
+                {
+                  "id": "musical",
+                  "filled": "The monarch held musical power, with no parliament able to limit his decisions."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "I have absolute confidence in the result; there is not even the slightest doubt.",
+              "englishClue": "毫无一丝怀疑界定完全信心；三个干扰形容词均不表达确信程度。",
+              "alternatives": [
+                {
+                  "id": "annual",
+                  "filled": "I have annual confidence in the result; there is not even the slightest doubt."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "I have guilty confidence in the result; there is not even the slightest doubt."
+                },
+                {
+                  "id": "musical",
+                  "filled": "I have musical confidence in the result; there is not even the slightest doubt."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "Scientists call the theoretical lowest temperature absolute zero.",
+              "englishClue": "理论最低温度的固定术语为 absolute zero，三个干扰形容词不构成该术语。",
+              "alternatives": [
+                {
+                  "id": "annual",
+                  "filled": "Scientists call the theoretical lowest temperature annual zero."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "Scientists call the theoretical lowest temperature guilty zero."
+                },
+                {
+                  "id": "musical",
+                  "filled": "Scientists call the theoretical lowest temperature musical zero."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "abroad",
+      "source": "content/drafts/generated-6e45d3f639db-00001.json",
+      "originalHash": "77d7a1fba77c324fa10651d3ecfcd9de805c9bbe5eaf0a976396e5f613a613eb",
+      "newHash": "83880d47ac7e47771411615c16ec50646d99edb887aac54610807a84f8a4ee50",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "needs-editor",
+      "repairs": [
+        "分别给出离开本国、探访需过国境和首个境外办事处的空间线索，删除 twice 的频次第二答案。",
+        "中文亲属关系改为英文明确表达的兄弟，不额外指定表亲年龄。",
+        "选用三个程度副词作为同词性候选；当前词库无副词释义，列入待编辑依赖。"
+      ],
+      "changedFields": [
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [
+          "abroad 干扰项 very 在词库中没有中文释义，发布前需补充，否则认义题无法显示",
+          "abroad 干扰项 quite 在词库中没有中文释义，发布前需补充，否则认义题无法显示",
+          "abroad 干扰项 rather 在词库中没有中文释义，发布前需补充，否则认义题无法显示"
+        ],
+        "distractorSubstitutions": 9,
+        "missingPublishedGlosses": [
+          {
+            "senseId": "abroad",
+            "id": "very"
+          },
+          {
+            "senseId": "abroad",
+            "id": "quite"
+          },
+          {
+            "senseId": "abroad",
+            "id": "rather"
+          }
+        ]
+      },
+      "optionChecks": [
+        {
+          "senseId": "abroad",
+          "contextOptionCount": 4,
+          "meaningOptions": "blocked-missing-published-gloss",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "After leaving her home country, she went abroad to study in Canada.",
+              "englishClue": "已离开本国去加拿大学习说明境外；程度副词不能独立补足 went 后的地点。",
+              "alternatives": [
+                {
+                  "id": "very",
+                  "filled": "After leaving her home country, she went very to study in Canada."
+                },
+                {
+                  "id": "quite",
+                  "filled": "After leaving her home country, she went quite to study in Canada."
+                },
+                {
+                  "id": "rather",
+                  "filled": "After leaving her home country, she went rather to study in Canada."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "My brother lives abroad, so we must cross a border to visit him.",
+              "englishClue": "探访需跨国境说明住在境外；三个程度副词不能独立在 lives 后表示居住地。",
+              "alternatives": [
+                {
+                  "id": "very",
+                  "filled": "My brother lives very, so we must cross a border to visit him."
+                },
+                {
+                  "id": "quite",
+                  "filled": "My brother lives quite, so we must cross a border to visit him."
+                },
+                {
+                  "id": "rather",
+                  "filled": "My brother lives rather, so we must cross a border to visit him."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "The company will expand abroad by opening its first office outside its home country.",
+              "englishClue": "在本国以外设首个办事处说明向境外扩张；三个程度副词不能单独修饰这里的 expand。",
+              "alternatives": [
+                {
+                  "id": "very",
+                  "filled": "The company will expand very by opening its first office outside its home country."
+                },
+                {
+                  "id": "quite",
+                  "filled": "The company will expand quite by opening its first office outside its home country."
+                },
+                {
+                  "id": "rather",
+                  "filled": "The company will expand rather by opening its first office outside its home country."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "accelerate",
+      "source": "content/drafts/generated-6e45d3f639db-00001.json",
+      "originalHash": "eb5ae88a756612afaf47ad201dbeaa5cdfd3a9d4e94319ee9820ab64c02b50f1",
+      "newHash": "a435a5ca62a427495e0d1f0e254226c32a404b75f5ceecae480351a8079e76e7",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "以车速、火车速度和更早冲线明确加速义，收窄释义为加速；加快。",
+        "采用不及物用法，删除 measure/describe the process/pace 的已证实第二答案；改用已发布动词。"
+      ],
+      "changedFields": [
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 12,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "accelerate",
+          "contextOptionCount": 5,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "Press this pedal to accelerate, increasing the car's speed.",
+              "englishClue": "后半句明确车速增加，四个干扰动词缺所需宾语且不表示该加速结果。",
+              "alternatives": [
+                {
+                  "id": "contain",
+                  "filled": "Press this pedal to contain, increasing the car's speed."
+                },
+                {
+                  "id": "define",
+                  "filled": "Press this pedal to define, increasing the car's speed."
+                },
+                {
+                  "id": "identify",
+                  "filled": "Press this pedal to identify, increasing the car's speed."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "Press this pedal to recommend, increasing the car's speed."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "The train began to accelerate and soon reached a higher speed.",
+              "englishClue": "火车随即达到更高速度，四个干扰动词在此不能独立表示该动作。",
+              "alternatives": [
+                {
+                  "id": "contain",
+                  "filled": "The train began to contain and soon reached a higher speed."
+                },
+                {
+                  "id": "define",
+                  "filled": "The train began to define and soon reached a higher speed."
+                },
+                {
+                  "id": "identify",
+                  "filled": "The train began to identify and soon reached a higher speed."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "The train began to recommend and soon reached a higher speed."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "The runner needed to accelerate to reach the finish line sooner.",
+              "englishClue": "更早冲线需要跑速增加，四个干扰动词不能独立补足此句。",
+              "alternatives": [
+                {
+                  "id": "contain",
+                  "filled": "The runner needed to contain to reach the finish line sooner."
+                },
+                {
+                  "id": "define",
+                  "filled": "The runner needed to define to reach the finish line sooner."
+                },
+                {
+                  "id": "identify",
+                  "filled": "The runner needed to identify to reach the finish line sooner."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "The runner needed to recommend to reach the finish line sooner."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "abuse",
+      "source": "content/drafts/generated-6e45d3f639db-00001.json",
+      "originalHash": "98923ae63828b10734a02f9d581e160e24a74dbe52a8e7260529fa532121a230",
+      "newHash": "794ba226c6dac8f0c3174b552b4028a43fdef52e55f0d82a18c53b44d9d10ad0",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "按词性区分读音：名词英美均以 /s/ 结尾，动词英美均以 /z/ 结尾，删除错误的词条级美英分配。",
+        "名词语境明确公款私用、殴打瘀伤及故意饥饿；英文写明儿童，避免译文额外指定对象。",
+        "使用已发布名词并逐句排除普通第二答案。",
+        "动词语境保留滥权和虐待两层含义，以公款私用、殴打和不给食物明确行为，删除可自然解读为测量动物的开放语境。"
+      ],
+      "changedFields": [
+        "senses",
+        "phonetic"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 24,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "abuse",
+          "contextOptionCount": 5,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "Using public money for private shopping is an abuse of power.",
+              "englishClue": "公款用于私人购物界定滥权，四个名词均不表示这种违法使用。",
+              "alternatives": [
+                {
+                  "id": "income",
+                  "filled": "Using public money for private shopping is an income of power."
+                },
+                {
+                  "id": "apartment",
+                  "filled": "Using public money for private shopping is an apartment of power."
+                },
+                {
+                  "id": "engine",
+                  "filled": "Using public money for private shopping is an engine of power."
+                },
+                {
+                  "id": "certificate",
+                  "filled": "Using public money for private shopping is an certificate of power."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "The abuse involved hitting a child, leaving bruises on both arms.",
+              "englishClue": "殴打致双臂瘀伤界定虐待，四个名词均不能指这种行为。",
+              "alternatives": [
+                {
+                  "id": "income",
+                  "filled": "The income involved hitting a child, leaving bruises on both arms."
+                },
+                {
+                  "id": "apartment",
+                  "filled": "The apartment involved hitting a child, leaving bruises on both arms."
+                },
+                {
+                  "id": "engine",
+                  "filled": "The engine involved hitting a child, leaving bruises on both arms."
+                },
+                {
+                  "id": "certificate",
+                  "filled": "The certificate involved hitting a child, leaving bruises on both arms."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "The charity recorded repeated abuse of children, including beatings and deliberate starvation.",
+              "englishClue": "儿童受殴打与故意饥饿界定虐待，四个名词均不能表示这些事件。",
+              "alternatives": [
+                {
+                  "id": "income",
+                  "filled": "The charity recorded repeated income of children, including beatings and deliberate starvation."
+                },
+                {
+                  "id": "apartment",
+                  "filled": "The charity recorded repeated apartment of children, including beatings and deliberate starvation."
+                },
+                {
+                  "id": "engine",
+                  "filled": "The charity recorded repeated engine of children, including beatings and deliberate starvation."
+                },
+                {
+                  "id": "certificate",
+                  "filled": "The charity recorded repeated certificate of children, including beatings and deliberate starvation."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        },
+        {
+          "senseId": "abuse~2",
+          "contextOptionCount": 5,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "Taking public money for private shopping means officials abuse their power.",
+              "englishClue": "公款私用说明滥权，不能据此解释为测量、识别、推荐或定义权力。",
+              "alternatives": [
+                {
+                  "id": "measure",
+                  "filled": "Taking public money for private shopping means officials measure their power."
+                },
+                {
+                  "id": "identify",
+                  "filled": "Taking public money for private shopping means officials identify their power."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "Taking public money for private shopping means officials recommend their power."
+                },
+                {
+                  "id": "define",
+                  "filled": "Taking public money for private shopping means officials define their power."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "The worker was dismissed for trying to abuse animals by beating them.",
+              "englishClue": "通过殴打动物来虐待；四个干扰动作都不通过殴打完成。",
+              "alternatives": [
+                {
+                  "id": "measure",
+                  "filled": "The worker was dismissed for trying to measure animals by beating them."
+                },
+                {
+                  "id": "identify",
+                  "filled": "The worker was dismissed for trying to identify animals by beating them."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "The worker was dismissed for trying to recommend animals by beating them."
+                },
+                {
+                  "id": "define",
+                  "filled": "The worker was dismissed for trying to define animals by beating them."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "It is cruel to abuse a pet by withholding food for days.",
+              "englishClue": "数日不给食物构成虐待，四个干扰动作都不能由此实现。",
+              "alternatives": [
+                {
+                  "id": "measure",
+                  "filled": "It is cruel to measure a pet by withholding food for days."
+                },
+                {
+                  "id": "identify",
+                  "filled": "It is cruel to identify a pet by withholding food for days."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "It is cruel to recommend a pet by withholding food for days."
+                },
+                {
+                  "id": "define",
+                  "filled": "It is cruel to define a pet by withholding food for days."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "abstract",
+      "source": "content/drafts/generated-6e45d3f639db-00001.json",
+      "originalHash": "e0add38e4dcd4e0e82a6776ea5ba24164fcab1107ae5f4335dfcd8784d9d3889",
+      "newHash": "55647ca87d9a7ad0cf2a0541a61163c4ab3fbe6876c55760934584839cdcdd81",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "本词条只教形容词抽象的，删除属于未教名词或动词义的 abstracts/abstracted/abstracting。",
+        "改为抽象名词、无可辨认物体的艺术及观念与实物的定义对照，排除 ancient/narrow 等已证实第二答案。",
+        "改用已发布形容词。"
+      ],
+      "changedFields": [
+        "senses",
+        "forms"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 9,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "abstract",
+          "contextOptionCount": 4,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "In grammar, freedom is an abstract noun because it names an idea.",
+              "englishClue": "表示概念是抽象名词的分类依据，不是年度、内疚或财务名词的依据。",
+              "alternatives": [
+                {
+                  "id": "annual",
+                  "filled": "In grammar, freedom is an annual noun because it names an idea."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "In grammar, freedom is an guilty noun because it names an idea."
+                },
+                {
+                  "id": "financial",
+                  "filled": "In grammar, freedom is an financial noun because it names an idea."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "Painters call art abstract when it has shapes but no recognisable objects.",
+              "englishClue": "形状而无可辨认物体是抽象艺术的界定线索，三个干扰形容词不表示该艺术类别。",
+              "alternatives": [
+                {
+                  "id": "annual",
+                  "filled": "Painters call art annual when it has shapes but no recognisable objects."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "Painters call art guilty when it has shapes but no recognisable objects."
+                },
+                {
+                  "id": "financial",
+                  "filled": "Painters call art financial when it has shapes but no recognisable objects."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "The label 'abstract' means based on ideas rather than concrete physical objects.",
+              "englishClue": "观念而非实物直接界定 abstract，三个干扰形容词均不符合给定定义。",
+              "alternatives": [
+                {
+                  "id": "annual",
+                  "filled": "The label 'annual' means based on ideas rather than concrete physical objects."
+                },
+                {
+                  "id": "guilty",
+                  "filled": "The label 'guilty' means based on ideas rather than concrete physical objects."
+                },
+                {
+                  "id": "financial",
+                  "filled": "The label 'financial' means based on ideas rather than concrete physical objects."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "agent-editorial-revision",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "entryId": "accommodate",
+      "source": "content/drafts/generated-6e45d3f639db-00001.json",
+      "originalHash": "e656a26c35ccc4c3431f470902747862f3697c2510accb27bfbfb6e7267d51db",
+      "newHash": "1251c4c0d5d9fc49de78dd803ccb72c6b2584bc6f99cd4abc182f7bbe23e9706",
+      "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+      "outcome": "revised-awaiting-human-review",
+      "repairs": [
+        "通过床位、过夜和观众就座明确容纳及住宿义；删除 measure/punish 人数等潜在其他活动解读。",
+        "使用已发布动词，避免未解析候选释义。",
+        "将原泛化适应释义明确为及物调整；使适应，与 accommodate something to something 的正式用法对应。",
+        "写明改变出发时间、增加练习和提前开工这三个调整方式，删除 print the schedule 的已证实第二答案。",
+        "用已发布动词替换 print/fold/hang/pack，避免缺失释义。"
+      ],
+      "changedFields": [
+        "senses"
+      ],
+      "validation": {
+        "structureErrors": [],
+        "qualityErrors": [],
+        "qualityWarnings": [],
+        "distractorSubstitutions": 24,
+        "missingPublishedGlosses": []
+      },
+      "optionChecks": [
+        {
+          "senseId": "accommodate",
+          "contextOptionCount": 5,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "With eighty beds, this hostel can accommodate eighty guests overnight.",
+              "englishClue": "八十张床用于安排八十人过夜；不是确定、定义、推荐或测量客人。",
+              "alternatives": [
+                {
+                  "id": "determine",
+                  "filled": "With eighty beds, this hostel can determine eighty guests overnight."
+                },
+                {
+                  "id": "define",
+                  "filled": "With eighty beds, this hostel can define eighty guests overnight."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "With eighty beds, this hostel can recommend eighty guests overnight."
+                },
+                {
+                  "id": "measure",
+                  "filled": "With eighty beds, this hostel can measure eighty guests overnight."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "The hall was built to accommodate a seated audience of two hundred.",
+              "englishClue": "建礼堂供两百人就座是容纳，三个及物认知动作和测量不表示该建造目的。",
+              "alternatives": [
+                {
+                  "id": "determine",
+                  "filled": "The hall was built to determine a seated audience of two hundred."
+                },
+                {
+                  "id": "define",
+                  "filled": "The hall was built to define a seated audience of two hundred."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "The hall was built to recommend a seated audience of two hundred."
+                },
+                {
+                  "id": "measure",
+                  "filled": "The hall was built to measure a seated audience of two hundred."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "The school will accommodate visitors overnight by providing beds in the dormitory.",
+              "englishClue": "以宿舍提供床位完成过夜住宿，四个干扰动作均不由提供床位来完成。",
+              "alternatives": [
+                {
+                  "id": "determine",
+                  "filled": "The school will determine visitors overnight by providing beds in the dormitory."
+                },
+                {
+                  "id": "define",
+                  "filled": "The school will define visitors overnight by providing beds in the dormitory."
+                },
+                {
+                  "id": "recommend",
+                  "filled": "The school will recommend visitors overnight by providing beds in the dormitory."
+                },
+                {
+                  "id": "measure",
+                  "filled": "The school will measure visitors overnight by providing beds in the dormitory."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        },
+        {
+          "senseId": "accommodate~2",
+          "contextOptionCount": 5,
+          "meaningOptions": "resolved-distinct",
+          "agentSubstitutions": [
+            {
+              "context": 1,
+              "filled": "We will accommodate our timetable to the new bus service by changing the departure times.",
+              "englishClue": "通过改变出发时间使时刻表配合公交服务，是调整；四个干扰动词不接这种 to 补语表达此行为。",
+              "alternatives": [
+                {
+                  "id": "contain",
+                  "filled": "We will contain our timetable to the new bus service by changing the departure times."
+                },
+                {
+                  "id": "purchase",
+                  "filled": "We will purchase our timetable to the new bus service by changing the departure times."
+                },
+                {
+                  "id": "measure",
+                  "filled": "We will measure our timetable to the new bus service by changing the departure times."
+                },
+                {
+                  "id": "identify",
+                  "filled": "We will identify our timetable to the new bus service by changing the departure times."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 2,
+              "filled": "We can accommodate the teaching method to the new requirements by adding practical exercises.",
+              "englishClue": "添加实践练习使方法适应新要求，是调整；四个干扰动词不接这种 to 补语表达此行为。",
+              "alternatives": [
+                {
+                  "id": "contain",
+                  "filled": "We can contain the teaching method to the new requirements by adding practical exercises."
+                },
+                {
+                  "id": "purchase",
+                  "filled": "We can purchase the teaching method to the new requirements by adding practical exercises."
+                },
+                {
+                  "id": "measure",
+                  "filled": "We can measure the teaching method to the new requirements by adding practical exercises."
+                },
+                {
+                  "id": "identify",
+                  "filled": "We can identify the teaching method to the new requirements by adding practical exercises."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            },
+            {
+              "context": 3,
+              "filled": "They will accommodate the work schedule to the earlier deadline by starting at dawn.",
+              "englishClue": "黎明开工使安排适应更早期限，是调整；四个干扰动词不接这种 to 补语表达此行为。",
+              "alternatives": [
+                {
+                  "id": "contain",
+                  "filled": "They will contain the work schedule to the earlier deadline by starting at dawn."
+                },
+                {
+                  "id": "purchase",
+                  "filled": "They will purchase the work schedule to the earlier deadline by starting at dawn."
+                },
+                {
+                  "id": "measure",
+                  "filled": "They will measure the work schedule to the earlier deadline by starting at dawn."
+                },
+                {
+                  "id": "identify",
+                  "filled": "They will identify the work schedule to the earlier deadline by starting at dawn."
+                }
+              ],
+              "assessment": "agent-found-no-ordinary-second-answer",
+              "humanReviewed": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "secondAgentCheck": {
+    "kind": "agent-read-only-review",
+    "humanReviewed": false,
+    "publicationApproved": false,
+    "entryHashes": [
+      {
+        "entryId": "abbreviation",
+        "contentHash": "2e66cb3971b77fdeb810fcb742dbd071378a47e5707b71448fc534c86d8edfda"
+      },
+      {
+        "entryId": "abide",
+        "contentHash": "1743a2df58be975631fc97aa7a7f2d6ce9501b4fe039c928d1b0deb016f8fa45"
+      },
+      {
+        "entryId": "abnormal",
+        "contentHash": "e423bd23c4966305272bd6202a916076af0452f7f4d4c6a73ea87af48531b1ab"
+      },
+      {
+        "entryId": "according_to",
+        "contentHash": "116768f8b344e0562b6e8029ca81718930ebcd2f2815892c3fb34d7b5a7b220b"
+      },
+      {
+        "entryId": "ad_abbreviation",
+        "contentHash": "0f7cde91425460a38c5b8a3253a5a25644feb03c7cc42cbeb87b1fd7464ccf20"
+      },
+      {
+        "entryId": "abolish",
+        "contentHash": "84a1021d9f8ecaa5d62d4e2894a0f3c40743903589930826414888394697a738"
+      },
+      {
+        "entryId": "abandon",
+        "contentHash": "699d974e595190f496351a38e1b6c276fac72fab2d01c9d400a134af2c19c865"
+      },
+      {
+        "entryId": "absent",
+        "contentHash": "ca967e3ec5e4e25465ee08d47d9c3aaa3b637d74cded921d5664e6416e6d2236"
+      },
+      {
+        "entryId": "abundant",
+        "contentHash": "a09bfac6958343f70c1b4944888d37bdd578e3e9eeff65854c0997f1cafacc55"
+      },
+      {
+        "entryId": "absolute",
+        "contentHash": "86589ab532e9d4f34294a361d0cddc429d83ae547fa1593854d2eba78f4a0bbf"
+      },
+      {
+        "entryId": "abroad",
+        "contentHash": "83880d47ac7e47771411615c16ec50646d99edb887aac54610807a84f8a4ee50"
+      },
+      {
+        "entryId": "accelerate",
+        "contentHash": "a435a5ca62a427495e0d1f0e254226c32a404b75f5ceecae480351a8079e76e7"
+      },
+      {
+        "entryId": "abuse",
+        "contentHash": "794ba226c6dac8f0c3174b552b4028a43fdef52e55f0d82a18c53b44d9d10ad0"
+      },
+      {
+        "entryId": "abstract",
+        "contentHash": "55647ca87d9a7ad0cf2a0541a61163c4ab3fbe6876c55760934584839cdcdd81"
+      },
+      {
+        "entryId": "accommodate",
+        "contentHash": "1251c4c0d5d9fc49de78dd803ccb72c6b2584bc6f99cd4abc182f7bbe23e9706"
+      }
+    ],
+    "entries": 15,
+    "senses": 17,
+    "contexts": 51,
+    "distractorSubstitutions": 177,
+    "outcome": "No definite ordinary natural second answer, unnatural collocation or mistranslation found in the revised sample. Existing missing-gloss blockers remain.",
+    "limitations": "Agent review only; no human sign-off or model API retest. Does not remove publication blockers."
+  }
+}
