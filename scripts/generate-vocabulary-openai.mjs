@@ -47,6 +47,7 @@ export function repairIdentityInput(raw){
 }
 const protocolHash=()=>hash(['compact-batch-v1',fs.readFileSync(new URL('./vocabulary-batch-protocol.mjs',import.meta.url),'utf8')]);
 const positive=(value,name,max)=>{const n=Number(value);if(!Number.isSafeInteger(n)||n<1||n>max)throw new Error(name+' 必须为1至'+max+'的整数');return n;};
+const runConcurrency=options=>positive(options.concurrency??5,'concurrency',options.full===true&&options.unlimited===true?10:5);
 const read=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 function write(file,value){fs.mkdirSync(path.dirname(file),{recursive:true});const tmp=file+'.'+randomBytes(6).toString('hex')+'.tmp';try{fs.writeFileSync(tmp,JSON.stringify(value,null,2)+'\n',{flag:'wx',mode:0o600});fs.renameSync(tmp,file);}finally{if(fs.existsSync(tmp))fs.unlinkSync(tmp);}}
 function localPath(file,root=ROOT){const base=path.resolve(root,'.local'),absolute=path.resolve(file),relative=path.relative(base,absolute);if(!relative||relative.startsWith('..'+path.sep)||relative==='..'||path.isAbsolute(relative))throw new Error('运行目录必须位于项目 .local 内');let current=base;if(fs.existsSync(current)&&fs.lstatSync(current).isSymbolicLink())throw new Error('运行目录不能使用链接');for(const part of relative.split(path.sep)){current=path.join(current,part);if(fs.existsSync(current)&&fs.lstatSync(current).isSymbolicLink())throw new Error('运行目录不能使用链接');}return absolute;}
@@ -77,29 +78,30 @@ function sessionBudgetOptions(options,root){
  if(options.unlimited!==undefined&&typeof options.unlimited!=='boolean')throw sessionError('共享session unlimited必须为boolean');
  return {...OPENAI_VOCABULARY_PRICING,ledgerFile:localPath(options.ledgerFile||path.join(root,'.local/vocabulary-openai/cost-usd.json'),root),...options.unlimited?{unlimited:true}:{maxUsd:options.maxUsd??.10},...options.unlimited&&options.maxUsd!==undefined&&{maxUsd:options.maxUsd},...options.requestBytesLimit!==undefined&&{full:options.full,requestBytesLimit:options.requestBytesLimit},reconcileApprovedCap:options.reconcileApprovedCap===true};
 }
-// One real USD scope and five FIFO batch lifecycles, including generation and
+// One real USD scope and bounded FIFO batch lifecycles, including generation and
 // review. Chunk states and their fingerprints remain independent.
 export async function withOpenaiVocabularySession(options={},work){
  if(typeof work!=='function')throw new Error('共享session需要callback');
  const transport=resolveOpenaiTransport(options);if(options.pauseRequested!==undefined&&typeof options.pauseRequested!=='function')throw sessionError('pauseRequested必须为同步boolean callback');
- const root=fs.realpathSync(options.root??ROOT),budgetOptions=sessionBudgetOptions(options,root),full=options.full===true;
+ const maxConcurrentBatches=runConcurrency(options),root=fs.realpathSync(options.root??ROOT),budgetOptions=sessionBudgetOptions(options,root),full=options.full===true;
  if(!fs.existsSync(budgetOptions.ledgerFile))throw sessionError('共享session仅续用已有USD账本，拒绝创建或重置缺失账本');
  const maxRequests=positive(options.maxRequests??8,'maxRequests',full?50000:100),maxTokens=positive(options.maxTokens??40000,'maxTokens',full?200000000:1000000);
  return withUsdBudget({...budgetOptions,requireExistingLedger:true,requireExactCap:true},async guard=>{
   const shared={root,guard,transport,transportSegment:transportSegment(transport,guard,options.now),pauseRequested:options.pauseRequested,acceptingRuns:true,open:true,stopped:null,active:0,queue:[],runs:new Set(),reservedTokens:0,admission:Promise.resolve()};
   const check=()=>{if(!shared.open)throw sessionError('共享session已关闭');if(shared.stopped)throw shared.stopped;assertUsdBudgetContinuation(guard,budgetOptions);};
-  const pump=()=>{let failure;try{check();}catch(error){failure=error;}if(failure){for(const waiter of shared.queue.splice(0))waiter.reject(failure);return;}while(shared.active<5&&shared.queue.length){const waiter=shared.queue.shift();shared.active++;let released=false;waiter.resolve(()=>{if(released)return;released=true;shared.active--;pump();});}};
+  const pump=()=>{let failure;try{check();}catch(error){failure=error;}if(failure){for(const waiter of shared.queue.splice(0))waiter.reject(failure);return;}while(shared.active<maxConcurrentBatches&&shared.queue.length){const waiter=shared.queue.shift();shared.active++;let released=false;waiter.resolve(()=>{if(released)return;released=true;shared.active--;pump();});}};
   shared.stop=error=>{shared.stopped??=sessionError(safeError(error));pump();};
   shared.acquire=()=>new Promise((resolve,reject)=>{shared.queue.push({resolve,reject});pump();});
   shared.assertRun=runOptions=>{
    if(!shared.acceptingRuns)throw sessionError('共享session已关闭，不再接受新run');check();
+   if(runConcurrency(runOptions)>maxConcurrentBatches)throw sessionError('child concurrency 超过共享session批次并发上限');
    if(hash(resolveOpenaiTransport(runOptions))!==hash(transport))throw sessionError('共享session transport profile不匹配');
    const runRoot=fs.realpathSync(runOptions.root??ROOT);if(runRoot!==root)throw sessionError('共享session root不匹配');
    assertUsdBudgetContinuation(guard,sessionBudgetOptions(runOptions,runRoot));
    const runFull=runOptions.full===true,requests=positive(runOptions.maxRequests??8,'maxRequests',runFull?50000:100),tokens=positive(runOptions.maxTokens??40000,'maxTokens',runFull?200000000:1000000);
    if(requests!==maxRequests||tokens!==maxTokens)throw sessionError('共享session请求或Token限额不匹配');
   };
-  const capability=Object.freeze({snapshot:()=>({...guard.snapshot(),transportBinding:structuredClone(transport),transportSegment:structuredClone(shared.transportSegment),acceptingRuns:shared.acceptingRuns,activeBatches:shared.active,queuedBatches:shared.queue.length,activeRuns:shared.runs.size,stopped:guard.snapshot().stopped??shared.stopped?.code??null,stopReason:shared.stopped?.message??null})});
+  const capability=Object.freeze({snapshot:()=>({...guard.snapshot(),transportBinding:structuredClone(transport),transportSegment:structuredClone(shared.transportSegment),acceptingRuns:shared.acceptingRuns,maxConcurrentBatches,activeBatches:shared.active,queuedBatches:shared.queue.length,activeRuns:shared.runs.size,stopped:guard.snapshot().stopped??shared.stopped?.code??null,stopReason:shared.stopped?.message??null})});
   sharedSessions.set(capability,shared);
   try{return await work(capability);}catch(error){shared.stop(error);throw error;}
   finally{shared.acceptingRuns=false;await Promise.allSettled([...shared.runs]);shared.open=false;pump();}
@@ -120,7 +122,7 @@ async function runOpenaiVocabularyRun(input,options={},shared=null){
  const {buildCandidateBank,compactGenerationMessages,normalizeBatch,checkReadyDraft,prepareCompactReview,parseCompactReview,compactGenerationSchema,compactReviewSchema}=options.protocolAdapter??DEFAULT_PROTOCOL;
  const pipelineHash=options.protocolAdapter?.hash??protocolHash();
  const full=options.full===true;
- const mode=options.mode||'generate',limit=positive(options.limit??20,'limit',full?20000:100),batchSize=positive(options.batchSize??5,'batchSize',5),concurrency=positive(options.concurrency??5,'concurrency',5),maxRequests=positive(options.maxRequests??8,'maxRequests',full?50000:100),maxTokens=positive(options.maxTokens??40000,'maxTokens',full?200000000:1000000);
+ const mode=options.mode||'generate',limit=positive(options.limit??20,'limit',full?20000:100),batchSize=positive(options.batchSize??5,'batchSize',5),concurrency=runConcurrency(options),maxRequests=positive(options.maxRequests??8,'maxRequests',full?50000:100),maxTokens=positive(options.maxTokens??40000,'maxTokens',full?200000000:1000000);
  if(!['generate','repair','review'].includes(mode))throw new Error('mode 只支持 generate、repair 或 review');
  if(!Array.isArray(input)||!input.length)throw new Error('输入必须为非空词条数组');
  const runDir=localPath(options.runDir||path.join(root,'.local/vocabulary-openai/pilot'),root),ledgerFile=localPath(options.ledgerFile||path.join(root,'.local/vocabulary-openai/cost-usd.json'),root);
@@ -270,7 +272,8 @@ export function parseOpenaiArgs(argv){
  if(!args.input)throw new Error('需要 --input；默认处理20词小样本，完整输入需显式 --full');
  if(args.unlimited){if(explicit.has('maxUsd'))throw new Error('--no-cost-cap 不能与 --max-usd 同时使用');delete args.maxUsd;}
  if(args.full)for(const [name,value] of Object.entries({limit:20000,maxRequests:50000,maxTokens:200000000}))if(!explicit.has(name))args[name]=value;
- for(const [name,max] of Object.entries({limit:args.full?20000:100,batchSize:5,concurrency:5,maxRequests:args.full?50000:100,maxTokens:args.full?200000000:1000000}))args[name]=positive(args[name],name,max);
+ for(const [name,max] of Object.entries({limit:args.full?20000:100,batchSize:5,maxRequests:args.full?50000:100,maxTokens:args.full?200000000:1000000}))args[name]=positive(args[name],name,max);
+ args.concurrency=runConcurrency(args);
  if(args.requestBytesLimit!==undefined)args.requestBytesLimit=positive(args.requestBytesLimit,'requestBytesLimit',128000);
  resolveUsdRequestBytesLimit(args);
  return args;

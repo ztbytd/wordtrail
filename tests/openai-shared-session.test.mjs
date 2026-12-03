@@ -22,6 +22,35 @@ const reply=value=>Response.json({model:OPENAI_VOCABULARY_PRICING.model,choices:
 function good(body){const p=JSON.parse(body.messages[1].content);return p.words?reply({entries:p.words.map(row=>raw(row.id))}):reply({rows:p.rows.map(row=>({id:row.id,chosen:[row.choices.find(choice=>names.includes(choice.word)).id],reason:''}))});}
 function gate(t){const value=Promise.withResolvers();const timeout=setTimeout(()=>value.reject(new Error('mock gate timeout')),4000);t.after(()=>clearTimeout(timeout));value.promise.catch(()=>{});return value;}
 
+test('explicit full unlimited session shares ten batch lifecycles across three smaller children',{timeout:10000},async t=>{
+ const x=await fixture(t),started=gate(t),release=gate(t);let session,calls=0,active=0,peak=0;
+ const fetch=async(url,init)=>{calls++;active++;peak=Math.max(peak,active);if(calls===10)started.resolve();try{await release.promise;assert(session.snapshot().activeBatches<=10);return good(JSON.parse(init.body));}finally{active--;}};
+ const job=withOpenaiVocabularySession({...x,concurrency:10},async s=>{session=s;return Promise.all([0,5,10].map(offset=>runOpenaiVocabulary(items.slice(offset,offset+5),{...x,concurrency:5,runDir:path.join(x.root,'.local/ten-'+offset),sharedSession:s,fetch})));});job.catch(()=>{});
+ try{await started.promise;assert.equal(calls,10);assert.equal(peak,10);assert.equal(session.snapshot().maxConcurrentBatches,10);assert.equal(session.snapshot().activeBatches,10);assert.equal(session.snapshot().queuedBatches,5);}finally{release.resolve();}
+ const states=await job;assert.equal(calls,30);assert.equal(peak,10);assert.equal(states.flatMap(state=>state.accepted).length,15);assert(states.every(state=>state.concurrency===5));assert.equal(read(x.ledgerFile).usage.requests,30);assert.deepEqual(read(x.ledgerFile).pending,{});assert.equal(session.snapshot().activeBatches,0);
+});
+
+test('default session remains five and refuses children above its validated cap before state creation',async t=>{
+ const x=await fixture(t),defaults={...x};delete defaults.concurrency;
+ await withOpenaiVocabularySession(defaults,async s=>{assert.equal(s.snapshot().maxConcurrentBatches,5);await assert.rejects(runOpenaiVocabulary([items[0]],{...x,concurrency:10,runDir:path.join(x.root,'.local/over-parent'),sharedSession:s,fetch:()=>assert.fail('over-parent request')}),/session批次并发上限/);assert.equal(fs.existsSync(path.join(x.root,'.local/over-parent/state.json')),false);});
+ assert.equal(read(x.ledgerFile).usage.requests,0);
+});
+
+test('ten workers require both full and unlimited; larger or malformed concurrency is rejected without ledger edits',async t=>{
+ const x=await fixture(t),original=fs.readFileSync(x.ledgerFile);
+ for(const change of [{full:false,concurrency:10},{unlimited:false,maxUsd:1,concurrency:10},{concurrency:11},{concurrency:0},{concurrency:1.5}]){
+  const options={...x,...change,runDir:path.join(x.root,'.local/invalid-concurrency'),fetch:()=>assert.fail('invalid-concurrency request')};
+  await assert.rejects(withOpenaiVocabularySession(options,()=>assert.fail('invalid scope')),/concurrency/);await assert.rejects(runOpenaiVocabulary([items[0]],options),/concurrency/);
+  assert.deepEqual(fs.readFileSync(x.ledgerFile),original);assert.equal(fs.existsSync(path.join(x.root,'.local/invalid-concurrency/state.json')),false);
+ }
+});
+
+test('resuming with ten workers preserves paid fingerprint, protocol, ledger binding and cached outputs',async t=>{
+ const x=await fixture(t),runDir=path.join(x.root,'.local/five-to-ten'),fetch=async(url,init)=>good(JSON.parse(init.body));const before=await runOpenaiVocabulary([items[0]],{...x,runDir,fetch}),cost=read(x.ledgerFile);
+ const after=await withOpenaiVocabularySession({...x,concurrency:10},s=>runOpenaiVocabulary([items[0]],{...x,concurrency:10,runDir,resume:true,sharedSession:s,fetch:()=>assert.fail('saved response must not repeat payment')}));
+ assert.equal(after.fingerprint,before.fingerprint);assert.equal(after.protocolHash,before.protocolHash);assert.deepEqual(after.costBudget,before.costBudget);assert.deepEqual(after.accepted,before.accepted);assert.equal(after.concurrency,10);assert.equal(read(x.ledgerFile).usage.requests,cost.usage.requests);assert.equal(read(x.ledgerFile).estimatedUpperBoundMicros,cost.estimatedUpperBoundMicros);assert.deepEqual(read(x.ledgerFile).budgetBinding,cost.budgetBinding);
+});
+
 test('one shared ledger keeps at most five batch lifecycles and refills another chunk before a slow chunk ends',{timeout:10000},async t=>{
  const x=await fixture(t),slow=gate(t),initial=gate(t),five=gate(t),fastDone=gate(t),started=[],completed=[];let active=0,peak=0,session;
  const fetch=async(url,init)=>{const body=JSON.parse(init.body),p=JSON.parse(body.messages[1].content),id=p.words?.[0].id;active++;peak=Math.max(peak,active);try{if(id){started.push(id);const ordinal=started.length;if(ordinal===5)five.resolve();if(id==='adjust')await slow.promise;else if(ordinal<=5)await initial.promise;}return good(body);}finally{active--;}};

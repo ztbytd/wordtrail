@@ -48,6 +48,14 @@ test('input/protocol and currency bindings cannot silently change on resume',asy
 test('CLI requires explicit input and defaults to small batches with at most five workers',()=>{
  assert.throws(()=>parseOpenaiArgs([]),/input/);const x=parseOpenaiArgs(['--input','x.json']);assert.equal(x.limit,20);assert.equal(x.maxRequests,8);assert.equal(x.maxUsd,.1);assert.equal(x.batchSize,5);assert.equal(x.concurrency,5);assert.equal(x.mode,'generate');assert.throws(()=>parseOpenaiArgs(['--input','x','--unknown']),/未知/);
 });
+
+test('CLI concurrency ten requires full with no cost cap and never raises the five-word batch size',()=>{
+ assert.equal(parseOpenaiArgs(['--input','fixture.json','--full','--no-cost-cap']).concurrency,5);
+ assert.equal(parseOpenaiArgs(['--input','fixture.json','--full','--no-cost-cap','--concurrency','10']).concurrency,10);
+ for(const flags of [[],['--full'],['--no-cost-cap']])assert.throws(()=>parseOpenaiArgs(['--input','fixture.json',...flags,'--concurrency','10']),/concurrency/);
+ assert.throws(()=>parseOpenaiArgs(['--input','fixture.json','--full','--no-cost-cap','--concurrency','11']),/concurrency/);
+ assert.throws(()=>parseOpenaiArgs(['--input','fixture.json','--full','--no-cost-cap','--concurrency','10','--batch-size','6']),/batchSize/);
+});
 test('repair proposals preserve the original hash and leave source drafts outside the run directory untouched',async t=>{
  const x=fixture(t),mock=transport();const existingEntry={id:'adjust',word:'adjust',status:'draft',version:1,phonetic:raw.entries[0].phonetic,senses:[{id:'adjust',...raw.entries[0].sense}]};
  const original=JSON.stringify(existingEntry);const state=await runOpenaiVocabulary([{...item,existingEntry,repairIssues:['Resolve distractor labels.']}],{...x,mode:'repair',reservedIds:['adjust'],fetch:mock.fetch});
