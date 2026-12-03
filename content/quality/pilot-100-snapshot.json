@@ -1,0 +1,595 @@
+{
+  "kind": "agent-review-snapshot",
+  "sourcePath": "content/drafts/generated-6e45d3f639db-00001.json",
+  "sourceSha256": "d092f15a5e3b64b059133632dc7f06b15c92326dbb9dde9dbac969ffca2dfb60",
+  "snapshotEntryCount": 42,
+  "selection": "first 10 accepted entries in file order",
+  "sampleIds": [
+    "abolish",
+    "abandon",
+    "absent",
+    "abundant",
+    "absolute",
+    "abroad",
+    "accelerate",
+    "abuse",
+    "abstract",
+    "accommodate"
+  ],
+  "entries": [
+    {
+      "id": "abolish",
+      "word": "abolish",
+      "status": "draft",
+      "version": 1,
+      "phonetic": {
+        "us": "/əˈbɑːlɪʃ/",
+        "uk": "/əˈbɒlɪʃ/"
+      },
+      "forms": [
+        "abolishes",
+        "abolished",
+        "abolishing"
+      ],
+      "kind": "word",
+      "variants": [],
+      "senses": [
+        {
+          "id": "abolish",
+          "pos": "v.",
+          "meaning": "废除；取消",
+          "contexts": [
+            {
+              "cloze": "The government plans to ____ the old tax next year.",
+              "translation": "政府计划明年废除这项旧税。",
+              "level": 1
+            },
+            {
+              "cloze": "Many people believe we should ____ this unfair rule soon.",
+              "translation": "许多人认为我们应该尽快废除这条不公平的规定。",
+              "level": 2
+            },
+            {
+              "cloze": "The two sides agreed to ____ the outdated system after long talks.",
+              "translation": "经过长时间会谈，双方同意废除这一过时的制度。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "admire",
+            "borrow",
+            "invite",
+            "forgive"
+          ],
+          "collocations": [
+            "abolish slavery",
+            "abolish a law",
+            "abolish the system"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abandon",
+      "word": "abandon",
+      "status": "draft",
+      "version": 1,
+      "phonetic": {
+        "us": "/əˈbændən/",
+        "uk": "/əˈbændən/"
+      },
+      "forms": [
+        "abandons",
+        "abandoned",
+        "abandoning"
+      ],
+      "kind": "word",
+      "variants": [],
+      "senses": [
+        {
+          "id": "abandon",
+          "pos": "v.",
+          "meaning": "放弃；抛弃",
+          "contexts": [
+            {
+              "cloze": "Please ____ the search if the weather gets worse.",
+              "translation": "如果天气变糟，请放弃搜索。",
+              "level": 1
+            },
+            {
+              "cloze": "They will ____ the sinking ship and swim to the shore.",
+              "translation": "他们将抛弃正在下沉的船，游向岸边。",
+              "level": 2
+            },
+            {
+              "cloze": "You should ____ the habit of checking your phone every minute.",
+              "translation": "你应该戒掉每分钟都看手机的习惯。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "admire",
+            "borrow",
+            "deliver",
+            "repair"
+          ],
+          "collocations": [
+            "abandon a plan",
+            "abandon hope",
+            "abandon a project"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "absent",
+      "word": "absent",
+      "status": "draft",
+      "version": 1,
+      "phonetic": {
+        "us": "/ˈæbsənt/",
+        "uk": "/ˈæbsənt/"
+      },
+      "kind": "word",
+      "variants": [],
+      "senses": [
+        {
+          "id": "absent",
+          "pos": "adj.",
+          "meaning": "缺席的；不在的",
+          "contexts": [
+            {
+              "cloze": "The monitor noted that two students were ____ from school today.",
+              "translation": "班长注意到今天有两名学生没来上学。",
+              "level": 1
+            },
+            {
+              "cloze": "She has been ____ from work for three days because of a cold.",
+              "translation": "她因为感冒已经三天没上班了。",
+              "level": 2
+            },
+            {
+              "cloze": "Anyone who is ____ from the training must inform the office in advance.",
+              "translation": "任何不参加培训的人都必须提前通知办公室。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "eager",
+            "familiar",
+            "guilty",
+            "ready"
+          ],
+          "collocations": [
+            "be absent from",
+            "absent students",
+            "mark sb absent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abundant",
+      "word": "abundant",
+      "status": "draft",
+      "version": 1,
+      "phonetic": {
+        "us": "/əˈbʌndənt/",
+        "uk": "/əˈbʌndənt/"
+      },
+      "forms": [
+        "more abundant",
+        "most abundant"
+      ],
+      "kind": "word",
+      "variants": [],
+      "senses": [
+        {
+          "id": "abundant",
+          "pos": "adj.",
+          "meaning": "丰富的；大量的",
+          "contexts": [
+            {
+              "cloze": "The region has ____ water and rich soil.",
+              "translation": "这个地区有丰富的水资源和肥沃的土壤。",
+              "level": 1
+            },
+            {
+              "cloze": "We can find ____ evidence to support this idea.",
+              "translation": "我们能找到大量证据来支持这个观点。",
+              "level": 2
+            },
+            {
+              "cloze": "Cheap energy was once so ____ that few people worried about waste.",
+              "translation": "廉价能源曾经如此充足，以至于很少有人担心浪费。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "absent",
+            "urgent",
+            "narrow",
+            "silent"
+          ],
+          "collocations": [
+            "abundant evidence",
+            "abundant natural resources",
+            "be abundant in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "absolute",
+      "word": "absolute",
+      "status": "draft",
+      "version": 1,
+      "phonetic": {
+        "us": "/ˈæbsəˌlut/",
+        "uk": "/ˈæbsəluːt/"
+      },
+      "kind": "word",
+      "variants": [],
+      "senses": [
+        {
+          "id": "absolute",
+          "pos": "adj.",
+          "meaning": "完全的；绝对的",
+          "contexts": [
+            {
+              "cloze": "The team showed ____ confidence before the final match.",
+              "translation": "决赛前这支队伍表现出完全的信心。",
+              "level": 1
+            },
+            {
+              "cloze": "She has ____ control over every detail of the project.",
+              "translation": "她对项目的每个细节都有绝对的控制。",
+              "level": 2
+            },
+            {
+              "cloze": "The king claimed ____ authority over all the lands in the region.",
+              "translation": "国王声称对该地区所有土地拥有绝对权威。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "absent",
+            "abstract",
+            "accurate",
+            "able"
+          ],
+          "collocations": [
+            "absolute confidence",
+            "absolute control",
+            "absolute authority",
+            "absolute power"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abroad",
+      "word": "abroad",
+      "status": "draft",
+      "version": 1,
+      "phonetic": {
+        "us": "/əˈbrɔd/",
+        "uk": "/əˈbrɔːd/"
+      },
+      "kind": "word",
+      "variants": [],
+      "senses": [
+        {
+          "id": "abroad",
+          "pos": "adv.",
+          "meaning": "在国外；到国外",
+          "contexts": [
+            {
+              "cloze": "My cousin wants to study ____ after graduation.",
+              "translation": "我表弟毕业后想出国留学。",
+              "level": 1
+            },
+            {
+              "cloze": "She has never lived ____ before, so she feels a little nervous.",
+              "translation": "她以前从未在国外生活过，所以有点紧张。",
+              "level": 2
+            },
+            {
+              "cloze": "The company plans to expand its business ____ next year.",
+              "translation": "这家公司计划明年把业务扩展到国外。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "twice",
+            "seldom",
+            "hardly",
+            "yet"
+          ],
+          "collocations": [
+            "go abroad",
+            "study abroad",
+            "live abroad",
+            "travel abroad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accelerate",
+      "word": "accelerate",
+      "status": "draft",
+      "version": 1,
+      "phonetic": {
+        "us": "/əkˈseləreɪt/",
+        "uk": "/əkˈseləreɪt/"
+      },
+      "forms": [
+        "accelerates",
+        "accelerated",
+        "accelerating"
+      ],
+      "kind": "word",
+      "variants": [],
+      "senses": [
+        {
+          "id": "accelerate",
+          "pos": "v.",
+          "meaning": "加速；促进",
+          "contexts": [
+            {
+              "cloze": "Please ____ the process so we can finish the project on time.",
+              "translation": "请加快进程，以便我们能按时完成项目。",
+              "level": 1
+            },
+            {
+              "cloze": "The new policy will ____ the growth of local business.",
+              "translation": "新政策将促进当地商业的增长。",
+              "level": 2
+            },
+            {
+              "cloze": "They hope to ____ the pace of the whole plan this month.",
+              "translation": "他们希望这个月加快整个计划的节奏。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "publish",
+            "collect",
+            "measure",
+            "describe"
+          ],
+          "collocations": [
+            "accelerate the process",
+            "accelerate growth",
+            "accelerate the pace"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abuse",
+      "word": "abuse",
+      "status": "draft",
+      "version": 1,
+      "phonetic": {
+        "us": "/əˈbjuːs/",
+        "uk": "/əˈbjuːz/"
+      },
+      "forms": [
+        "abuses",
+        "abused",
+        "abusing"
+      ],
+      "kind": "word",
+      "variants": [],
+      "senses": [
+        {
+          "id": "abuse",
+          "pos": "n.",
+          "meaning": "滥用；虐待",
+          "contexts": [
+            {
+              "cloze": "The report calls for stricter laws to prevent the ____ of power.",
+              "translation": "该报告呼吁制定更严格的法律来防止权力滥用。",
+              "level": 1
+            },
+            {
+              "cloze": "Teachers should watch for signs of ____ at home.",
+              "translation": "老师应当留意孩子在家受到虐待的迹象。",
+              "level": 2
+            },
+            {
+              "cloze": "Officials promised to investigate the ____ of public funds.",
+              "translation": "官员们承诺调查公共资金的滥用情况。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "reward",
+            "lecture",
+            "shelter",
+            "puzzle"
+          ],
+          "collocations": [
+            "drug abuse",
+            "child abuse",
+            "abuse of power",
+            "prevent abuse"
+          ]
+        },
+        {
+          "id": "abuse~2",
+          "pos": "v.",
+          "meaning": "滥用；虐待",
+          "contexts": [
+            {
+              "cloze": "You must not ____ your position for personal gain.",
+              "translation": "你绝不能滥用职权谋取私利。",
+              "level": 1
+            },
+            {
+              "cloze": "We should never ____ animals in the name of science.",
+              "translation": "我们绝不应以科学的名义虐待动物。",
+              "level": 2
+            },
+            {
+              "cloze": "Some officials ____ their power to help friends and relatives.",
+              "translation": "一些官员滥用权力帮助亲友。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "measure",
+            "invite",
+            "polish",
+            "delay"
+          ],
+          "collocations": [
+            "abuse power",
+            "abuse drugs",
+            "abuse animals",
+            "abuse trust"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abstract",
+      "word": "abstract",
+      "status": "draft",
+      "version": 1,
+      "phonetic": {
+        "us": "/ˈæbstrækt/",
+        "uk": "/ˈæbstrækt/"
+      },
+      "forms": [
+        "abstracts",
+        "abstracted",
+        "abstracting"
+      ],
+      "kind": "word",
+      "variants": [],
+      "senses": [
+        {
+          "id": "abstract",
+          "pos": "adj.",
+          "meaning": "抽象的",
+          "contexts": [
+            {
+              "cloze": "The painting looks ____, so I cannot tell what it shows.",
+              "translation": "这幅画看起来很抽象，所以我看不出它画的是什么。",
+              "level": 1
+            },
+            {
+              "cloze": "The teacher used a story to make the ____ rule easier to grasp.",
+              "translation": "老师用一个故事让这条抽象的规则更容易理解。",
+              "level": 2
+            },
+            {
+              "cloze": "Young children often struggle with ____ ideas such as justice and freedom.",
+              "translation": "幼儿往往难以理解正义和自由这类抽象概念。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "ancient",
+            "wooden",
+            "narrow",
+            "shallow"
+          ],
+          "collocations": [
+            "abstract concept",
+            "abstract idea",
+            "abstract theory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accommodate",
+      "word": "accommodate",
+      "status": "draft",
+      "version": 1,
+      "phonetic": {
+        "us": "/əˈkɑːmədeɪt/",
+        "uk": "/əˈkɒmədeɪt/"
+      },
+      "forms": [
+        "accommodates",
+        "accommodated",
+        "accommodating"
+      ],
+      "kind": "word",
+      "variants": [],
+      "senses": [
+        {
+          "id": "accommodate",
+          "pos": "v.",
+          "meaning": "容纳；为…提供住宿",
+          "contexts": [
+            {
+              "cloze": "This small hotel can ____ up to eighty guests.",
+              "translation": "这家小旅馆最多能容纳八十位客人。",
+              "level": 1
+            },
+            {
+              "cloze": "We need a new hall that can ____ two hundred people.",
+              "translation": "我们需要一个能容纳两百人的新礼堂。",
+              "level": 2
+            },
+            {
+              "cloze": "The school will ____ the visiting team in its own dormitory.",
+              "translation": "学校将安排来访的队伍住在自己的宿舍里。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "measure",
+            "polish",
+            "punish",
+            "repair"
+          ],
+          "collocations": [
+            "accommodate guests",
+            "accommodate a large audience",
+            "accommodate up to"
+          ]
+        },
+        {
+          "id": "accommodate~2",
+          "pos": "v.",
+          "meaning": "适应；顺应",
+          "contexts": [
+            {
+              "cloze": "We can ____ the schedule to meet your needs.",
+              "translation": "我们可以调整日程来满足你的需要。",
+              "level": 1
+            },
+            {
+              "cloze": "You must ____ your plan to the new rules.",
+              "translation": "你必须使自己的计划适应新规定。",
+              "level": 2
+            },
+            {
+              "cloze": "They will ____ their teaching methods to different students.",
+              "translation": "他们将调整教学方法以适应不同的学生。",
+              "level": 3
+            }
+          ],
+          "distractors": [
+            "print",
+            "fold",
+            "hang",
+            "pack"
+          ],
+          "collocations": [
+            "accommodate to",
+            "accommodate changes",
+            "accommodate the needs of"
+          ]
+        }
+      ]
+    }
+  ]
+}

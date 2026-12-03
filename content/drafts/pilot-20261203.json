@@ -1,0 +1,240 @@
+[
+  {
+    "id": "abbreviation",
+    "word": "abbreviation",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˌbriːviˈeɪʃn/",
+      "uk": "/əˌbriːviˈeɪʃn/"
+    },
+    "forms": [
+      "abbreviations"
+    ],
+    "senses": [
+      {
+        "id": "abbreviation",
+        "pos": "n.",
+        "meaning": "缩写；缩略形式",
+        "contexts": [
+          {
+            "cloze": "The ____ for this word is short and easy.",
+            "translation": "这个词的缩写简短又好记。",
+            "level": 1
+          },
+          {
+            "cloze": "Many students find this ____ hard to remember.",
+            "translation": "许多学生觉得这个缩写很难记住。",
+            "level": 2
+          },
+          {
+            "cloze": "The teacher explained every ____ in the reading passage.",
+            "translation": "老师讲解了阅读文章里的每一个缩写。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "method",
+          "decision",
+          "subject",
+          "sentence"
+        ],
+        "collocations": [
+          "a common abbreviation",
+          "the abbreviation for",
+          "use an abbreviation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "abide",
+    "word": "abide",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈbaɪd/",
+      "uk": "/əˈbaɪd/"
+    },
+    "forms": [
+      "abides",
+      "abode",
+      "abided",
+      "abiding"
+    ],
+    "senses": [
+      {
+        "id": "abide",
+        "pos": "v.",
+        "meaning": "遵守；遵循",
+        "contexts": [
+          {
+            "cloze": "Every member must ____ by the rules of the club.",
+            "translation": "每位成员都必须遵守俱乐部的规定。",
+            "level": 1
+          },
+          {
+            "cloze": "If you want to work here, you should ____ by the safety rules.",
+            "translation": "如果你想在这里工作，就应该遵守安全规定。",
+            "level": 2
+          },
+          {
+            "cloze": "We will ____ by the decision that the group makes today.",
+            "translation": "我们将遵守小组今天作出的决定。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "escape",
+          "ignore",
+          "refuse",
+          "replace"
+        ],
+        "collocations": [
+          "abide by the rules",
+          "abide by the law",
+          "abide by a decision"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "abnormal",
+    "word": "abnormal",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/æbˈnɔːrml/",
+      "uk": "/æbˈnɔːml/"
+    },
+    "senses": [
+      {
+        "id": "abnormal",
+        "pos": "adj.",
+        "meaning": "异常的；不正常的",
+        "contexts": [
+          {
+            "cloze": "The doctor found an ____ change in his blood test.",
+            "translation": "医生在他的血液检查中发现了一处异常的变化。",
+            "level": 1
+          },
+          {
+            "cloze": "Such cold weather is ____ for this season of the year.",
+            "translation": "这样的寒冷天气在一年中的这个季节是不正常的。",
+            "level": 2
+          },
+          {
+            "cloze": "If you notice any ____ noise from the engine, please turn it off at once.",
+            "translation": "如果你注意到发动机发出任何异常的噪音，请立刻把它关掉。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ordinary",
+          "typical",
+          "regular",
+          "natural"
+        ],
+        "collocations": [
+          "abnormal behavior",
+          "abnormal conditions",
+          "abnormal growth"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "according_to",
+    "word": "according to",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈkɔːrdɪŋ tu/",
+      "uk": "/əˈkɔːdɪŋ tuː/"
+    },
+    "kind": "phrase",
+    "senses": [
+      {
+        "id": "according_to",
+        "pos": "prep.",
+        "meaning": "根据；按照",
+        "contexts": [
+          {
+            "cloze": "The train leaves at eight ____ the timetable.",
+            "translation": "根据时刻表，火车八点开。",
+            "level": 1
+          },
+          {
+            "cloze": "The meeting will be held next Monday ____ the notice.",
+            "translation": "根据通知，会议将于下周一举行。",
+            "level": 2
+          },
+          {
+            "cloze": "Students should hand in their homework on time ____ the rules.",
+            "translation": "根据规定，学生应该按时交作业。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "because of",
+          "instead of",
+          "except for",
+          "along with"
+        ],
+        "collocations": [
+          "according to the plan",
+          "according to the rules",
+          "according to the report",
+          "according to the schedule"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ad_abbreviation",
+    "word": "AD",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌeɪ ˈdiː/",
+      "uk": "/ˌeɪ ˈdiː/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "ad_abbreviation",
+        "pos": "abbr.",
+        "meaning": "公元",
+        "contexts": [
+          {
+            "cloze": "The ancient wall was completed in 120 ____.",
+            "translation": "这堵古城墙于公元一百二十年完工。",
+            "level": 1
+          },
+          {
+            "cloze": "Written records of this town begin in 450 ____.",
+            "translation": "这个镇的书面记载始于公元四百五十年。",
+            "level": 2
+          },
+          {
+            "cloze": "The scholar dated the old coin to 900 ____.",
+            "translation": "这位学者把这枚古钱币的年代定在公元九百年。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "AM",
+          "PM",
+          "etc.",
+          "vs."
+        ],
+        "collocations": [
+          "in 100 AD",
+          "AD 200",
+          "the first century AD"
+        ]
+      }
+    ]
+  }
+]

@@ -1,6 +1,6 @@
 // Lesson intro, exercise and summary pages. Moved verbatim from app.mjs; dependencies arrive through ctx.
 import {practiceProgress} from '../../shared/practice.mjs';
-import {meaningChoices} from '../../shared/presentation.mjs';
+import {questionChoices} from '../../shared/presentation.mjs';
 import {lessonsFor,grade} from '../../shared/core.mjs';
 export function createPracticePages(ctx){
 const {C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,openWord,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton}=ctx;
@@ -32,14 +32,14 @@ function exercise(){
   s.audioError?h('p',{class:'practice-audio-error'},s.audioError):null
  ]);
  else{const parts=q.cloze.split('____');prompt=h('div',{class:'practice-sentence'},[h('p',{class:'w2-sentence'},[parts[0],h('em','____'),parts[1]]),q.skill==='spelling'?h('p',{class:'spelling-meaning'},q.meaning):null]);}
- const choices=q.skill==='meaning'?meaningChoices(C,q):q.options.map(word=>({value:word,label:word}));
+ const choices=questionChoices(C,q,{meaning:q.skill==='meaning'});
  const answer=q.skill==='spelling'?h(Field,{
-  modelValue:s.answer,'onUpdate:modelValue':v=>{if(!s.checked){s.answer=v;s.run.input=v;persistLocal();}},
+  modelValue:s.answer,'onUpdate:modelValue':v=>{if(!s.checked){s.answer=v;s.run.input=v;delete s.run.inputSenseId;persistLocal();}},
   id:'spelling-answer',placeholder:'输入英文单词',readonly:s.checked,autocapitalize:'off',autocomplete:'off',spellcheck:false,
   class:['spelling-field',s.checked?(correct?'is-right':'is-wrong'):s.nearMiss?'is-near':''],'aria-label':'拼写答案',onKeydown:e=>{if(e.key==='Enter'&&!s.checked)submit();}
  }):h('div',{class:'w2-answers',role:'group','aria-label':'答案选项'},choices.map(choice=>{
-  const selected=s.answer===choice.value,right=s.checked&&!skipped&&choice.value===q.answer,wrong=s.checked&&!skipped&&selected&&!correct;
-  return button(h('span',{class:'answer-content'},[h('span',{class:'w2-answer-word'},choice.label),(selected||right)?h('span',{class:'answer-indicator'},icon(wrong?'close':'check',16)):null]),()=>{if(!s.checked){s.answer=choice.value;s.run.input=choice.value;persistLocal();}},
+  const selected=s.answer===choice.value||(!s.answer.startsWith('@sense:')&&s.answer===choice.word),right=s.checked&&!skipped&&choice.value===(q.answerValue??q.answer),wrong=s.checked&&!skipped&&selected&&!correct;
+  return button(h('span',{class:'answer-content'},[h('span',{class:'w2-answer-word'},choice.label),(selected||right)?h('span',{class:'answer-indicator'},icon(wrong?'close':'check',16)):null]),()=>{if(!s.checked){s.answer=choice.value;s.run.input=choice.word??choice.value;if(choice.value.startsWith('@sense:'))s.run.inputSenseId=choice.value.slice(7);else delete s.run.inputSenseId;persistLocal();}},
    {block:true,class:['w2-answer app-button',selected?'is-selected':'',right?'is-right':'',wrong?'is-wrong':''],'aria-pressed':selected,'aria-disabled':s.checked,'aria-label':choice.label});
  }));
  return [h('div',{class:'practice-top'},[

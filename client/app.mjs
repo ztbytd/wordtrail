@@ -17,6 +17,7 @@ import {createProfilePage} from './pages/profile.mjs';
 import {createMetricsPage} from './pages/metrics.mjs';
 import {unitAccessible} from '../shared/entitlements.mjs';
 import {createWordPage} from './pages/word.mjs';
+import {createDictionaryPage} from './pages/dictionary.mjs';
 import {createCatalogLoader,readRecords} from './catalog.mjs';
 const config=window.WORDTRAIL_CONFIG||{},basePath=normalizeBasePath(config.basePath),localAuth=config.authMode==='local';
 // The page embeds only the catalog index; word shards are loaded before the app
@@ -33,6 +34,24 @@ const unitLocked=(bookId,unitIndex)=>{const b=C.books.find(x=>x.id===bookId);ret
 const {s,state,book,lessons,activeLesson,currentQ,progressCount,snapshots}=createState({C,computed,reactive});
 // T20 account state: reset and verification links, password change, signed-in devices.
 Object.assign(s,{authNotice:'',resetToken:'',accountBusy:false,passwordCurrent:'',passwordNext:'',passwordConfirm:'',passwordError:'',devices:[],devicesLoading:false,devicesError:''});
+Object.assign(s,{dictionaryQuery:'',dictionaryScope:'current',dictionaryResults:[],dictionaryLoading:false,dictionaryError:'',dictionaryMore:false});
+let dictionaryRequest=0;
+async function searchDictionary(query,append=false){
+ const request=++dictionaryRequest;s.dictionaryQuery=query;s.dictionaryError='';
+ if(!append)s.dictionaryResults=[];
+ if(!query.trim()){s.dictionaryLoading=false;s.dictionaryMore=false;return;}
+ const offset=append?s.dictionaryResults.length:0;s.dictionaryLoading=true;
+ try{
+  const rows=await catalogLoader.search(query,{bookId:s.dictionaryScope==='current'?book.value.id:'',offset,limit:31});
+  if(request!==dictionaryRequest)return;
+  s.dictionaryResults=append?[...s.dictionaryResults,...rows.slice(0,30)]:rows.slice(0,30);s.dictionaryMore=rows.length>30;
+ }catch{if(request===dictionaryRequest){s.dictionaryError='词汇索引暂时无法读取，请联网后重试。';s.dictionaryMore=false;}}
+ finally{if(request===dictionaryRequest)s.dictionaryLoading=false;}
+}
+function openDictionary(){go('dictionary');if(s.dictionaryQuery)void searchDictionary(s.dictionaryQuery);}
+async function openDictionaryWord(id){
+ try{await catalogLoader.loadWord(id);openWord(id);}catch{flash('词汇详情下载失败，请联网后重试。');}
+}
 let syncPromise=null,sessionPromise=null,syncTimer=null,storage=null,lastPopup='',popupReturnFocus=null;
 const {names,icon,button,primary,textButton,bar,cover,dashboardHeader,sectionTitle,weekStrip,heading}=createComponents({Button,Icon,Progress,h});
 // Theme: 'light' / 'dark' pin color-scheme on <html>; 'system' restores the
@@ -51,7 +70,7 @@ const speech=createSpeechController({synth:window.speechSynthesis,Utterance:wind
 function routeContext(){return {wordId:s.wordId,runId:s.run?.id||(s.view==='summary'?s.summary?.run.id:null)||null,index:s.run?.index??null};}
 function focusQuestion(){const runId=s.run?.id,index=s.run?.index;requestAnimationFrame(()=>{if(s.view==='exercise'&&!s.popup&&s.run?.id===runId&&s.run?.index===index)document.querySelector('.practice-prompt-zone')?.focus({preventScroll:true});});}
 const navigation=createNavigation({host:window,read:()=>({view:s.view,popup:s.popup,context:routeContext()}),apply:target=>{
- const allowed=['onboarding','home','library','courses','intro','exercise','summary','review','profile','metrics'];
+ const allowed=['onboarding','home','library','courses','dictionary','intro','exercise','summary','review','profile','metrics'];
  let view=allowed.includes(target.view)?target.view:'home',popup=target.popup;
  if(['exercise','intro'].includes(view)&&(!s.run||target.context?.runId!==s.run.id))view='home';
  if(view==='intro'&&s.run&&!s.run.preview)view='exercise';
@@ -71,7 +90,7 @@ function go(view,options={}){if(['exercise','intro'].includes(s.view)&&s.run)per
 function openPopup(kind){navigation.openPopup(kind,routeContext());}
 function closePopup(){navigation.closePopup();}
 function scheduleSync(){clearTimeout(syncTimer);syncTimer=setTimeout(()=>void sync(),650);}
-function runFingerprint(run){return JSON.stringify([run.id,run.index,run.preview||false,run.input||'',!!run.hinted,!!run.played,run.nearMiss||'',run.queue.map(q=>q.id),run.sourceQueue||[]]);}
+function runFingerprint(run){const input=run.inputSenseId?'@sense:'+run.inputSenseId:run.input||'';return JSON.stringify([run.id,run.index,run.preview||false,input,!!run.hinted,!!run.played,run.nearMiss||'',run.queue.map(q=>q.id),run.sourceQueue||[]]);}
 function normalizeClosedRecords(){s.draftRecords=s.draftRecords.map(record=>{
  const complete=s.events.find(e=>e.type==='run_complete'&&e.runId===record.runId);
  return complete&&record.status==='active'?draftRecordForRun(record.run,'completed',Math.max(record.changedAt,complete.at)):record;
@@ -434,7 +453,7 @@ function createRun({kind='lesson',lessonId,unitIndex=0,wordIds}={}){
  const id='r_'+uid();const queue=makeQueue(C,{kind,bookId:book.value.id,lessonId,unitIndex,wordIds,dueSkills:state.value.due,seed:id});if(!queue.length){flash('先完成一小课，再来复习。');return;}
  s.run={id,kind,lessonId,unitIndex,bookId:book.value.id,queue,baseCount:queue.length,practiceVersion:2,index:0,startedAt:Math.max(Date.now(),(s.draftRecords.find(record=>record.bookId===book.value.id)?.startedAt||0)+1),preview:kind==='lesson'&&lessons.value.find(l=>l.id===lessonId)?.kind==='new'};s.summary=null;resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');
 }
-function resetQuestion(){speech.stop();s.answer=s.run?.input||'';s.checked=false;s.nearMiss=s.run?.nearMiss||'';s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answer;s.checked=true;s.nearMiss=existing.nearMiss||'';s.hinted=existing.hinted;s.played=existing.played;}}
+function resetQuestion(){speech.stop();s.answer=s.run?.inputSenseId?'@sense:'+s.run.inputSenseId:s.run?.input||'';s.checked=false;s.nearMiss=s.run?.nearMiss||'';s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answerSenseId?'@sense:'+existing.answerSenseId:existing.answer;s.checked=true;s.nearMiss=existing.nearMiss||'';s.hinted=existing.hinted;s.played=existing.played;}}
 function startLesson(l){if(unitLocked(l.bookId,l.unitIndex)){flash('这本词书的后续单元需要兑换码解锁。');go('courses');return;}if(!canStart(l)){flash('先完成前面的课程，也可以在单元页挑战进入。');go('courses');return;}createRun({lessonId:l.id,unitIndex:l.unitIndex});}
 function resume(){s.run=s.drafts[book.value.id]||s.run;if(!s.run)return;s.run=preparePractice(C,s.run,s.events);resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');}
 function startPlacement(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,newWords:s.goalChoice,goal:goalForNewWords(s.goalChoice)});createRun({kind:'placement'});});}
@@ -463,7 +482,8 @@ function completeRun(){const run=closeRun('completed');if(!run)return;addEvent({
 function exitRun(){const saved=persistLocal();go('home',{replace:true});flash(saved?'已保存当前进度，可随时继续。':'离线进度暂未保存，请保持页面打开。');}
 function endRun(){closeRun('stopped');persistLocal();go('home',{replace:true});flash('本次练习已结束，已答记录保留。');}
 const {home}=createHomePage({activeLesson,bar,book,button,cover,dashboardHeader,go,h,icon,lessons,openLibrary,primary,progressCount,resume,s,sectionTitle,startLesson,state,textButton,weekStrip});
-const {courseRow,courses}=createCoursesPage({C,Search,bar,book,button,canStart,cover,createRun,dashboardHeader,go,h,icon,lessons,openRedeem,progressCount,resume,s,startLesson,state,textButton,unitLocked});
+const {courseRow,courses}=createCoursesPage({C,Search,bar,book,button,canStart,cover,createRun,dashboardHeader,go,h,icon,lessons,openDictionary,openRedeem,progressCount,resume,s,startLesson,state,textButton,unitLocked});
+const {dictionary}=createDictionaryPage({Search,book,button,dashboardHeader,go,h,openDictionaryWord,s,searchDictionary,textButton});
 const {bookGroupRows,library,onboarding}=createLibraryPages({C,Search,book,button,chooseBook,cover,go,h,icon,localAuth,openAuth,primary,s,startDirect,startPlacement,state,textButton});
 const {intro,exercise,summary}=createPracticePages({C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,openWord,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton});
 function openHint(){s.hinted=true;s.run.hinted=true;persistLocal();openPopup('hint');}
@@ -504,8 +524,8 @@ function popup(){
   h('div',{class:'sheet-grip','aria-hidden':'true'}),h('div',{class:'w2-sheet-head'},[h('h2',titles[mode]||extraTitles[mode]||'详情'),button(icon('close',20),closePopup,{class:'w2-back app-button','aria-label':'关闭'})]),body
  ]);
 }
-const screens={onboarding,home,library,courses,intro,exercise,summary,review,profile,metrics};
-const app=createApp({setup(){onMounted(initialize);return()=>(applyTheme(state.value.theme),h(ConfigProvider,{class:['w2-phone app-shell',s.view==='exercise'?'is-practicing':['home','courses','intro','summary','review','profile','metrics'].includes(s.view)?'is-dashboard':'']},()=>[
+const screens={onboarding,home,library,courses,dictionary,intro,exercise,summary,review,profile,metrics};
+const app=createApp({setup(){onMounted(initialize);return()=>(applyTheme(state.value.theme),h(ConfigProvider,{class:['w2-phone app-shell',s.view==='exercise'?'is-practicing':['home','courses','dictionary','intro','summary','review','profile','metrics'].includes(s.view)?'is-dashboard':'']},()=>[
  s.view==='onboarding'?h('header',{class:'w2-top'},[h('div',{class:'w2-brand'},[h('span',{class:'w2-brand-mark'},[icon('book',16)]),'词途']),h('span',{class:'w2-streak'},[icon('fire',15),state.value.streak?'连续 '+state.value.streak+' 天':'今天开始'])]):null,
  !s.ready?h('main',{class:'w2-main loading-view'},[h('p','正在读取学习记录…')]):h('main',{class:['w2-main','view-'+s.view]},[s.localError?h('p',{class:'inline-warning'},s.localError):null,...screens[s.view]()]),
  s.ready&&['home','review','profile'].includes(s.view)?h('div',{class:'w2-navbar'},[h(Tabbar,{modelValue:{home:0,review:1,profile:2}[s.view],'onUpdate:modelValue':i=>go(['home','review','profile'][i]),fixed:false,border:false,safeAreaInsetBottom:true,'aria-label':'主导航'},()=>[['学习','home'],['复习','review'],['我的','user']].map(([name,key],i)=>h(TabbarItem,{name:i},{default:()=>name,icon:()=>icon(key,20)})))]):null,

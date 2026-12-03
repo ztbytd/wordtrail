@@ -1,4 +1,4 @@
-import {lessonsFor,questionById} from './core.mjs';
+import {lessonsFor,questionById,choiceAnswer} from './core.mjs';
 
 const MIN_TIME=946684800000;
 const RUN_ID=/^[a-zA-Z0-9:_-]{1,90}$/;
@@ -63,10 +63,11 @@ export function sanitizeDraftRecord(record,catalog,now=Date.now()){
  const originalSources=new Set(sourceQueue.slice(0,raw.baseCount)),originalIds=new Set(queue.slice(0,raw.baseCount).map(q=>q.id));
  if(originalSources.size!==raw.baseCount||queue.slice(raw.baseCount).some(q=>!originalIds.has(q.id)))throw new Error('练习快照纠错队列无效');
  if(raw.input!==undefined&&(typeof raw.input!=='string'||raw.input.length>150))throw new Error('练习快照输入过长');
+ const selected=choiceAnswer(catalog,queue[raw.index],raw.input??'',raw.inputSenseId);
  if(raw.nearMiss!==undefined&&(typeof raw.nearMiss!=='string'||raw.nearMiss.length>150||raw.nearMiss&&queue[raw.index].skill!=='spelling'))throw new Error('练习快照近似拼写无效');
  for(const key of ['preview','hinted','played'])if(raw[key]!==undefined&&typeof raw[key]!=='boolean')throw new Error('练习快照作答状态无效');
  if(raw.preview&&(raw.kind!=='lesson'||raw.index!==0))throw new Error('练习快照预习状态无效');
- result.run={id:record.runId,kind:raw.kind,lessonId,unitIndex,bookId:book.id,queue,index:raw.index,baseCount:raw.baseCount,practiceVersion:2,startedAt,preview:!!raw.preview,input:raw.input??'',hinted:!!raw.hinted,played:!!raw.played,...raw.nearMiss&&{nearMiss:raw.nearMiss},...sourceQueue.some((id,index)=>id!==queue[index].id)&&{sourceQueue:[...sourceQueue]}};
+ result.run={id:record.runId,kind:raw.kind,lessonId,unitIndex,bookId:book.id,queue,index:raw.index,baseCount:raw.baseCount,practiceVersion:2,startedAt,preview:!!raw.preview,input:selected.answer,...selected.answerSenseId&&{inputSenseId:selected.answerSenseId},hinted:!!raw.hinted,played:!!raw.played,...raw.nearMiss&&{nearMiss:raw.nearMiss},...sourceQueue.some((id,index)=>id!==queue[index].id)&&{sourceQueue:[...sourceQueue]}};
  return result;
 }
 
@@ -85,7 +86,7 @@ export function draftRecordForRun(run,status='active',changedAt=Date.now()){
 // A terminator below every legal run-ID character preserves prefix ordering.
 export function draftRecordKey(record){
  const run=record.run;
- const payload=run?[run.kind,run.lessonId??'',run.unitIndex??0,run.baseCount??0,!!run.preview,run.input??'',!!run.hinted,!!run.played,run.queue.map(questionId),run.nearMiss??'',run.sourceQueue??[]]:[];
+ const payload=run?[run.kind,run.lessonId??'',run.unitIndex??0,run.baseCount??0,!!run.preview,run.input??'',!!run.hinted,!!run.played,run.queue.map(questionId),run.nearMiss??'',run.sourceQueue??[],run.inputSenseId??'']:[];
  const tie=JSON.stringify(payload).replace(/[\u007f-\uffff]/g,char=>'\\u'+char.charCodeAt(0).toString(16).padStart(4,'0'));
  return record.bookId+'!'+String(record.startedAt).padStart(16,'0')+'!'+record.runId+'!'+STATUS_RANK[record.status]+'!'+String(run?.index??0).padStart(6,'0')+'!'+String(record.changedAt).padStart(16,'0')+'!'+tie;
 }

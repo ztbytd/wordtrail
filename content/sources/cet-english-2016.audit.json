@@ -1,0 +1,1186 @@
+{
+  "id": "cet-english-2016-count-audit",
+  "sourceId": "cet-english-2016",
+  "type": "extraction-audit",
+  "engine": "pypdf",
+  "engineVersion": "6.4.2",
+  "method": "Count distinct headword-column text baselines from independently parsed PDF text matrices; no declared-count padding.",
+  "headwordRows": 5377,
+  "starredRows": 1263,
+  "allPagesAgree": true,
+  "inferences": [
+    {
+      "status": "unconfirmed-by-source-authority",
+      "observation": "The declared 5418 equals 129 pages * 42 rows. The observed 5377 equals 128 * 42 + 1, because the last vocabulary page contains only zoom. The difference is 41. This arithmetic pattern is not a confirmed official erratum or an explanation of the authorial counting rules."
+    }
+  ],
+  "pages": [
+    {
+      "pdfPage": 21,
+      "page": 16,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 22,
+      "page": 17,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 23,
+      "page": 18,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 13,
+      "pypdfStarredRows": 13,
+      "agree": true
+    },
+    {
+      "pdfPage": 24,
+      "page": 19,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 14,
+      "pypdfStarredRows": 14,
+      "agree": true
+    },
+    {
+      "pdfPage": 25,
+      "page": 20,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 13,
+      "pypdfStarredRows": 13,
+      "agree": true
+    },
+    {
+      "pdfPage": 26,
+      "page": 21,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 27,
+      "page": 22,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 19,
+      "pypdfStarredRows": 19,
+      "agree": true
+    },
+    {
+      "pdfPage": 28,
+      "page": 23,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 29,
+      "page": 24,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 30,
+      "page": 25,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 3,
+      "pypdfStarredRows": 3,
+      "agree": true
+    },
+    {
+      "pdfPage": 31,
+      "page": 26,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 32,
+      "page": 27,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 33,
+      "page": 28,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 34,
+      "page": 29,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 35,
+      "page": 30,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 36,
+      "page": 31,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 37,
+      "page": 32,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 38,
+      "page": 33,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 10,
+      "pypdfStarredRows": 10,
+      "agree": true
+    },
+    {
+      "pdfPage": 39,
+      "page": 34,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 10,
+      "pypdfStarredRows": 10,
+      "agree": true
+    },
+    {
+      "pdfPage": 40,
+      "page": 35,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 41,
+      "page": 36,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 5,
+      "pypdfStarredRows": 5,
+      "agree": true
+    },
+    {
+      "pdfPage": 42,
+      "page": 37,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 43,
+      "page": 38,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 12,
+      "pypdfStarredRows": 12,
+      "agree": true
+    },
+    {
+      "pdfPage": 44,
+      "page": 39,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 45,
+      "page": 40,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 12,
+      "pypdfStarredRows": 12,
+      "agree": true
+    },
+    {
+      "pdfPage": 46,
+      "page": 41,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 13,
+      "pypdfStarredRows": 13,
+      "agree": true
+    },
+    {
+      "pdfPage": 47,
+      "page": 42,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 48,
+      "page": 43,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 10,
+      "pypdfStarredRows": 10,
+      "agree": true
+    },
+    {
+      "pdfPage": 49,
+      "page": 44,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 12,
+      "pypdfStarredRows": 12,
+      "agree": true
+    },
+    {
+      "pdfPage": 50,
+      "page": 45,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 15,
+      "pypdfStarredRows": 15,
+      "agree": true
+    },
+    {
+      "pdfPage": 51,
+      "page": 46,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 52,
+      "page": 47,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 53,
+      "page": 48,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 14,
+      "pypdfStarredRows": 14,
+      "agree": true
+    },
+    {
+      "pdfPage": 54,
+      "page": 49,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 14,
+      "pypdfStarredRows": 14,
+      "agree": true
+    },
+    {
+      "pdfPage": 55,
+      "page": 50,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 56,
+      "page": 51,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 17,
+      "pypdfStarredRows": 17,
+      "agree": true
+    },
+    {
+      "pdfPage": 57,
+      "page": 52,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 12,
+      "pypdfStarredRows": 12,
+      "agree": true
+    },
+    {
+      "pdfPage": 58,
+      "page": 53,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 59,
+      "page": 54,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 60,
+      "page": 55,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 12,
+      "pypdfStarredRows": 12,
+      "agree": true
+    },
+    {
+      "pdfPage": 61,
+      "page": 56,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 14,
+      "pypdfStarredRows": 14,
+      "agree": true
+    },
+    {
+      "pdfPage": 62,
+      "page": 57,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 19,
+      "pypdfStarredRows": 19,
+      "agree": true
+    },
+    {
+      "pdfPage": 63,
+      "page": 58,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 64,
+      "page": 59,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 65,
+      "page": 60,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 66,
+      "page": 61,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 5,
+      "pypdfStarredRows": 5,
+      "agree": true
+    },
+    {
+      "pdfPage": 67,
+      "page": 62,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 5,
+      "pypdfStarredRows": 5,
+      "agree": true
+    },
+    {
+      "pdfPage": 68,
+      "page": 63,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 10,
+      "pypdfStarredRows": 10,
+      "agree": true
+    },
+    {
+      "pdfPage": 69,
+      "page": 64,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 70,
+      "page": 65,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 71,
+      "page": 66,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 72,
+      "page": 67,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 10,
+      "pypdfStarredRows": 10,
+      "agree": true
+    },
+    {
+      "pdfPage": 73,
+      "page": 68,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 74,
+      "page": 69,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 75,
+      "page": 70,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 76,
+      "page": 71,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 10,
+      "pypdfStarredRows": 10,
+      "agree": true
+    },
+    {
+      "pdfPage": 77,
+      "page": 72,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 78,
+      "page": 73,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 13,
+      "pypdfStarredRows": 13,
+      "agree": true
+    },
+    {
+      "pdfPage": 79,
+      "page": 74,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 16,
+      "pypdfStarredRows": 16,
+      "agree": true
+    },
+    {
+      "pdfPage": 80,
+      "page": 75,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 14,
+      "pypdfStarredRows": 14,
+      "agree": true
+    },
+    {
+      "pdfPage": 81,
+      "page": 76,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 12,
+      "pypdfStarredRows": 12,
+      "agree": true
+    },
+    {
+      "pdfPage": 82,
+      "page": 77,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 83,
+      "page": 78,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 13,
+      "pypdfStarredRows": 13,
+      "agree": true
+    },
+    {
+      "pdfPage": 84,
+      "page": 79,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 10,
+      "pypdfStarredRows": 10,
+      "agree": true
+    },
+    {
+      "pdfPage": 85,
+      "page": 80,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 86,
+      "page": 81,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 87,
+      "page": 82,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 88,
+      "page": 83,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 89,
+      "page": 84,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 12,
+      "pypdfStarredRows": 12,
+      "agree": true
+    },
+    {
+      "pdfPage": 90,
+      "page": 85,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 13,
+      "pypdfStarredRows": 13,
+      "agree": true
+    },
+    {
+      "pdfPage": 91,
+      "page": 86,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 92,
+      "page": 87,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 93,
+      "page": 88,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 12,
+      "pypdfStarredRows": 12,
+      "agree": true
+    },
+    {
+      "pdfPage": 94,
+      "page": 89,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 95,
+      "page": 90,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 96,
+      "page": 91,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 97,
+      "page": 92,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 98,
+      "page": 93,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 99,
+      "page": 94,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 10,
+      "pypdfStarredRows": 10,
+      "agree": true
+    },
+    {
+      "pdfPage": 100,
+      "page": 95,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 101,
+      "page": 96,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 102,
+      "page": 97,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 103,
+      "page": 98,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 13,
+      "pypdfStarredRows": 13,
+      "agree": true
+    },
+    {
+      "pdfPage": 104,
+      "page": 99,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 14,
+      "pypdfStarredRows": 14,
+      "agree": true
+    },
+    {
+      "pdfPage": 105,
+      "page": 100,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 14,
+      "pypdfStarredRows": 14,
+      "agree": true
+    },
+    {
+      "pdfPage": 106,
+      "page": 101,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 3,
+      "pypdfStarredRows": 3,
+      "agree": true
+    },
+    {
+      "pdfPage": 107,
+      "page": 102,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 12,
+      "pypdfStarredRows": 12,
+      "agree": true
+    },
+    {
+      "pdfPage": 108,
+      "page": 103,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 10,
+      "pypdfStarredRows": 10,
+      "agree": true
+    },
+    {
+      "pdfPage": 109,
+      "page": 104,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 13,
+      "pypdfStarredRows": 13,
+      "agree": true
+    },
+    {
+      "pdfPage": 110,
+      "page": 105,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 111,
+      "page": 106,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 112,
+      "page": 107,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 113,
+      "page": 108,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 114,
+      "page": 109,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 14,
+      "pypdfStarredRows": 14,
+      "agree": true
+    },
+    {
+      "pdfPage": 115,
+      "page": 110,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 14,
+      "pypdfStarredRows": 14,
+      "agree": true
+    },
+    {
+      "pdfPage": 116,
+      "page": 111,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 117,
+      "page": 112,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 12,
+      "pypdfStarredRows": 12,
+      "agree": true
+    },
+    {
+      "pdfPage": 118,
+      "page": 113,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 4,
+      "pypdfStarredRows": 4,
+      "agree": true
+    },
+    {
+      "pdfPage": 119,
+      "page": 114,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 17,
+      "pypdfStarredRows": 17,
+      "agree": true
+    },
+    {
+      "pdfPage": 120,
+      "page": 115,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 121,
+      "page": 116,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 122,
+      "page": 117,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 123,
+      "page": 118,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 124,
+      "page": 119,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 125,
+      "page": 120,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 14,
+      "pypdfStarredRows": 14,
+      "agree": true
+    },
+    {
+      "pdfPage": 126,
+      "page": 121,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 127,
+      "page": 122,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 128,
+      "page": 123,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 13,
+      "pypdfStarredRows": 13,
+      "agree": true
+    },
+    {
+      "pdfPage": 129,
+      "page": 124,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 11,
+      "pypdfStarredRows": 11,
+      "agree": true
+    },
+    {
+      "pdfPage": 130,
+      "page": 125,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 131,
+      "page": 126,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 15,
+      "pypdfStarredRows": 15,
+      "agree": true
+    },
+    {
+      "pdfPage": 132,
+      "page": 127,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 133,
+      "page": 128,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 15,
+      "pypdfStarredRows": 15,
+      "agree": true
+    },
+    {
+      "pdfPage": 134,
+      "page": 129,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 5,
+      "pypdfStarredRows": 5,
+      "agree": true
+    },
+    {
+      "pdfPage": 135,
+      "page": 130,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 14,
+      "pypdfStarredRows": 14,
+      "agree": true
+    },
+    {
+      "pdfPage": 136,
+      "page": 131,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 7,
+      "pypdfStarredRows": 7,
+      "agree": true
+    },
+    {
+      "pdfPage": 137,
+      "page": 132,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 5,
+      "pypdfStarredRows": 5,
+      "agree": true
+    },
+    {
+      "pdfPage": 138,
+      "page": 133,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 139,
+      "page": 134,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 15,
+      "pypdfStarredRows": 15,
+      "agree": true
+    },
+    {
+      "pdfPage": 140,
+      "page": 135,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 12,
+      "pypdfStarredRows": 12,
+      "agree": true
+    },
+    {
+      "pdfPage": 141,
+      "page": 136,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 10,
+      "pypdfStarredRows": 10,
+      "agree": true
+    },
+    {
+      "pdfPage": 142,
+      "page": 137,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 143,
+      "page": 138,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 17,
+      "pypdfStarredRows": 17,
+      "agree": true
+    },
+    {
+      "pdfPage": 144,
+      "page": 139,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 145,
+      "page": 140,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 6,
+      "pypdfStarredRows": 6,
+      "agree": true
+    },
+    {
+      "pdfPage": 146,
+      "page": 141,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 8,
+      "pypdfStarredRows": 8,
+      "agree": true
+    },
+    {
+      "pdfPage": 147,
+      "page": 142,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 4,
+      "pypdfStarredRows": 4,
+      "agree": true
+    },
+    {
+      "pdfPage": 148,
+      "page": 143,
+      "pymupdfHeadwordRows": 42,
+      "pypdfHeadwordRows": 42,
+      "pymupdfStarredRows": 9,
+      "pypdfStarredRows": 9,
+      "agree": true
+    },
+    {
+      "pdfPage": 149,
+      "page": 144,
+      "pymupdfHeadwordRows": 1,
+      "pypdfHeadwordRows": 1,
+      "pymupdfStarredRows": 1,
+      "pypdfStarredRows": 1,
+      "agree": true
+    }
+  ],
+  "sourceSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+  "scopeHashes": {
+    "cet4-2016": "151bde824206b4cede9be93189e8d6ed165b2fb3c4acfcb201e1eb118e084ac9",
+    "cet6-increment-2016": "8fa96ebd0788caebfc108d50a69ab70acf34157fa24236c6e5110327f13bfd71",
+    "cet6-full-2016": "220cf558e16252d24422648e85951ece4c2afe6b63350707febffff35a7f6c51"
+  }
+}

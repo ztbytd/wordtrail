@@ -13,7 +13,7 @@ const release=JSON.parse(fs.readFileSync(path.join(root,'dist/public/release.jso
 if(release.commit!==sha)throw new Error('Build must match the current source commit');
 assertCatalogStats(release,JSON.parse(fs.readFileSync(path.join(root,'content/catalog.json'),'utf8')));
 const stage=fs.mkdtempSync(path.join(os.tmpdir(),'wordtrail-release-'));
-const source=path.join(stage,'source.tar');fs.writeFileSync(source,execFileSync('git',['archive','--format=tar',sha],{cwd:root,maxBuffer:20*1024*1024}));
+const source=path.join(stage,'source.tar');fs.writeFileSync(source,execFileSync('git',['archive','--format=tar',sha],{cwd:root,maxBuffer:128*1024*1024}));
 const directory=path.join(stage,'release');fs.mkdirSync(directory);execFileSync('tar',['-xf',source,'-C',directory]);
 fs.cpSync(path.join(root,'dist/public'),path.join(directory,'dist/public'),{recursive:true});
 fs.writeFileSync(path.join(directory,'RELEASE'),sha+'\n');

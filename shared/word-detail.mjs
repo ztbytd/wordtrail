@@ -19,10 +19,10 @@ export function wordDetail(c,state,wordId,now=Date.now()){
  const root=w.entryId||w.id,head=c.words[root]||w;
  const senses=Object.values(c.words).filter(x=>x.id===wordId||((x.entryId||x.id)===root&&!x.retired)).sort((a,b)=>senseOrder(a.id,root)-senseOrder(b.id,root));
  // Entry-level fields are copied onto every sense; read them from the first sense when present.
- const phonetic=head.phonetic||w.phonetic,forms=head.forms||w.forms||[],variants=head.variants||w.variants||[];
+ const phonetic=w.phonetic||head.phonetic,forms=head.forms||w.forms||[],variants=head.variants||w.variants||[];
  return {
-  id:wordId,word:w.word,phonetic:phonetic?{...phonetic}:null,forms:[...forms],variants:[...variants],
-  senses:senses.map(x=>({id:x.id,pos:x.pos||'',meaning:x.meaning,collocations:[...(x.collocations||[])],
+  id:wordId,word:w.word,kind:w.kind||'word',caseSensitive:!!w.caseSensitive,phonetic:phonetic?{...phonetic}:null,forms:[...forms],variants:[...variants],
+  senses:senses.map(x=>({id:x.id,pos:x.pos||'',meaning:x.meaning,...x.phonetic&&{phonetic:{...x.phonetic}},collocations:[...(x.collocations||[])],
    examples:(x.contexts||[]).map(ctx=>({text:ctx.cloze.replace(/_{2,}/g,x.word),translation:ctx.translation}))})),
   skills:SKILLS.map(skill=>{
    const r=state?.skills?.[wordId+'|'+skill];

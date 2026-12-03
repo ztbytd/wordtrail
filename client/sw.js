@@ -64,7 +64,10 @@ async function validShard(response,spec){
  if(!response?.ok||response.redirected||['opaque','opaqueredirect'].includes(response.type))return false;
  const type=(response.headers.get('content-type')||'').split(';',1)[0].trim().toLowerCase();
  if(type!=='application/json')return false;
- try{const data=JSON.parse(await response.clone().text());return data?.id===spec.id&&!!data.words&&typeof data.words==='object';}catch{return false;}
+ try{
+  const data=JSON.parse(await response.clone().text());
+  return data?.id===spec.id&&(spec.id==='search'?data.schema===1&&Array.isArray(data.entries):!!data.words&&typeof data.words==='object');
+ }catch{return false;}
 }
 
 async function download(request,validate,label){
@@ -110,6 +113,33 @@ function pageShards(html){
 }
 const cacheKeyURL=entry=>new URL(typeof entry==='string'?entry:entry.url,ORIGIN).href;
 
+function pageCatalog(html){
+ const marker=/\bWORDTRAIL_CATALOG_INDEX\s*=\s*/g.exec(html);if(!marker)return null;
+ const source=html.slice(marker.index+marker[0].length);let depth=0,quoted=false,escaped=false;
+ for(let i=0;i<source.length;i++){
+  const char=source[i];
+  if(quoted){if(escaped)escaped=false;else if(char==='\\')escaped=true;else if(char==='"')quoted=false;continue;}
+  if(char==='"')quoted=true;else if(char==='{')depth++;else if(char==='}'&&--depth===0)try{return JSON.parse(source.slice(0,i+1));}catch{return null;}
+ }
+ return null;
+}
+
+// Resolve old large-shard words against the new stable layout. Merely matching
+// shard IDs would miss every dependency when a legacy `shared` file is split.
+function pageWordShards(index){
+ const result=new Map();if(index?.shardLayout?.algorithm!=='owner-fnv1a-v1')return result;
+ const owners=new Map();
+ for(const book of index.books||[])for(const unit of book.units||[])for(const id of unit.words||[]){if(!owners.has(id))owners.set(id,new Set());owners.get(id).add(book.id);}
+ function shard(id){
+  const group=owners.has(id)?'words-'+[...owners.get(id)].sort().map(book=>book.length+'_'+book).join('_'):'extra',count=index.shardLayout.groups[group];
+  if(!count)return null;let value=2166136261;for(const char of id)value=Math.imul(value^char.charCodeAt(0),16777619);
+  const name=count===1?group:group+'-'+String((value>>>0)%count).padStart(2,'0');
+  return Object.hasOwn(index.shards||{},name)?name:null;
+ }
+ for(const id of owners.keys())result.set(id,shard(id));
+ return {get(id){return result.get(id)||shard(index.aliases?.[id]||id);}};
+}
+
 // A new release brings new hashes only for shards whose words changed. Of the
 // books this device already has, only those shards are downloaded; unchanged
 // shards keep their cached copy. These downloads are part of the install: a
@@ -117,14 +147,23 @@ const cacheKeyURL=entry=>new URL(typeof entry==='string'?entry:entry.url,ORIGIN)
 async function updateShards(html){
  const content=await caches.open(CONTENT_CACHE),cached=new Set((await content.keys()).map(cacheKeyURL));
  const held=new Set([...cached].map(url=>shardSpec(new Request(url))?.id).filter(Boolean));
+ const index=pageCatalog(html),lookup=pageWordShards(index);
+ if(index?.shardLayout)for(const url of cached){
+  if(!shardSpec(new Request(url)))continue;
+  try{const data=await(await content.match(url)).json();for(const id of Object.keys(data.words||{})){const shard=lookup.get(id);if(shard)held.add(shard);}}catch{}
+ }
  const required=pageShards(html).filter(spec=>held.has(spec.id));
- const downloads=await Promise.all(required.map(async spec=>{
-   if(cached.has(spec.url)&&await validShard(await content.match(spec.url),spec))return null;
+ const downloads=[];let next=0;
+ await Promise.all(Array.from({length:Math.min(6,required.length)},async()=>{
+  while(next<required.length){
+   const spec=required[next++];
+   if(cached.has(spec.url)&&await validShard(await content.match(spec.url),spec))continue;
    const request=new Request(spec.url,{credentials:'same-origin'});
    const {response,valid}=await download(request,response=>validShard(response,spec),'Catalog');
    if(!valid)throw new Error('Invalid catalog response: '+spec.id);
-   return {spec,response};
-  }));
+   downloads.push({spec,response});
+  }
+ }));
  return {required:required.map(spec=>spec.url),downloads:downloads.filter(Boolean)};
 }
 
