@@ -45,7 +45,7 @@ function fixture({word='wind',id='wind_sense_clock',skill='listening'}={}){
  const q=question(C,id,skill),calls=[],s={run:{id:'run',index:0,queue:[q],baseCount:1,kind:'review'},events:[],answer:'',checked:false,nearMiss:'',drafts:{},now:0};
  const noop=()=>{},ctx={C,h,s,say:(...args)=>calls.push(args),currentQ:{value:q},state:{value:{}},book:{value:C.books[0]},lessons:{value:[]},Field:'Field',icon:()=>null,
   button:(children,onClick,props={})=>h('button',{...props,onClick},children),primary:(children,onClick)=>h('button',{onClick},children),textButton:()=>null,
-  sectionTitle:()=>null,dashboardHeader:()=>null,bookmarkButton:()=>null,advance:noop,exitRun:noop,go:noop,openHint:noop,openPopup:noop,openWord:noop,persistLocal:noop,resetQuestion:noop,submit:noop,createRun:noop,resume:noop};
+  sectionTitle:()=>null,dashboardHeader:()=>null,bookmarkButton:()=>null,guestProgressNotice:()=>null,advance:noop,exitRun:noop,go:noop,openHint:noop,openPopup:noop,openWord:noop,persistLocal:noop,resetQuestion:noop,submit:noop,createRun:noop,resume:noop};
  return {ctx,q,w,s,C,calls,pages:createPracticePages(ctx)};
 }
 
@@ -53,7 +53,7 @@ test('listening page speaks the actual sentence at both speeds with question-aud
  const x=fixture(),tree=x.pages.exercise(),flat=nodes(tree);
  flat.find(node=>node.props['aria-label']==='播放句子').props.onClick();
  flat.find(node=>node.props['aria-label']==='慢速播放').props.onClick();
- assert.deepEqual(x.calls,[['Turn the key to wind the clock.',.85,true],['Turn the key to wind the clock.',.65,true]]);
+ assert.deepEqual(x.calls,[['Turn the key to wind the clock.',1,true],['Turn the key to wind the clock.',.55,true]]);
  assert(text(tree).includes('听句子，选出对应的单词'));
  assert(text(tree).includes('给钟表等上发条'));
  assert(!text(tree).includes('Turn the key'));
@@ -64,7 +64,7 @@ test('listening page speaks the actual sentence at both speeds with question-aud
 test('ordinary listening still speaks a word without introducing a Chinese answer cue',()=>{
  const x=fixture({word:'clock',id:'clock'}),tree=x.pages.exercise();
  nodes(tree).find(node=>node.props['aria-label']==='播放单词').props.onClick();
- assert.deepEqual(x.calls,[['clock',.85,true]]);
+ assert.deepEqual(x.calls,[['clock',1,true]]);
  assert(text(tree).includes('选择你听到的单词'));
  assert(!text(tree).includes('给钟表等上发条'));
 });
