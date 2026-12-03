@@ -1,0 +1,938 @@
+[
+  {
+    "id": "steep",
+    "word": "steep",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/stiːp/",
+      "us": "/stiːp/"
+    },
+    "forms": [
+      "steeper",
+      "steepest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "steep",
+        "pos": "adj.",
+        "meaning": "陡峭的",
+        "contexts": [
+          {
+            "cloze": "The narrow, solid rock slope is ____: it rises eighty metres over twenty horizontal metres.",
+            "translation": "这段狭窄而坚实的岩石坡面很陡峭：水平距离二十米，高度就上升了八十米。",
+            "level": 1
+          },
+          {
+            "cloze": "This narrow hillside of solid bedrock is ____, with an eighty-degree incline rather than a gentle gradient.",
+            "translation": "这面由坚实基岩构成的狭窄山坡很陡峭，倾角达到八十度，而非平缓的坡度。",
+            "level": 2
+          },
+          {
+            "cloze": "The narrow, solid granite path is ____: its sharp upward angle makes climbing necessary.",
+            "translation": "这条狭窄而坚实的花岗岩小路很陡峭：它向上急斜，必须攀爬才能通过。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "broad",
+          "loose",
+          "equal"
+        ],
+        "collocations": [
+          "a steep slope",
+          "a steep hillside",
+          "a steep climb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "super",
+    "word": "super",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsuːpə/",
+      "us": "/ˈsuːpɚ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "super",
+        "pos": "adj.",
+        "meaning": "极好的（非正式）",
+        "contexts": [
+          {
+            "cloze": "What a ____ meal: delicious from the first bite to the last, with perfectly balanced seasoning!",
+            "translation": "多么棒的一餐啊：从第一口到最后一口都很美味，调味也恰到好处！",
+            "level": 1
+          },
+          {
+            "cloze": "We had a ____ day out: glorious sunshine, beautiful scenery, and everything exactly as planned.",
+            "translation": "我们外出度过了极好的一天：阳光灿烂，景色优美，一切都完全按计划进行。",
+            "level": 2
+          },
+          {
+            "cloze": "What a ____ cake: wonderfully light, deliciously moist, and just sweet enough!",
+            "translation": "多么棒的蛋糕啊：口感格外轻盈，湿润可口，甜度也恰到好处！",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "obvious",
+          "equal",
+          "sensitive"
+        ],
+        "collocations": [
+          "a super idea",
+          "a super meal",
+          "a super day"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "superficial",
+    "word": "superficial",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌsuːpəˈfɪʃəl/",
+      "us": "/ˌsuːpɚˈfɪʃəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "superficial",
+        "pos": "adj.",
+        "meaning": "表面的（仅涉及外表，未深入）",
+        "contexts": [
+          {
+            "cloze": "A ____ understanding, by definition, stops at appearance instead of reaching any deeper explanation.",
+            "translation": "表面的理解，顾名思义，就是停留在外表，而没有深入到任何更深层的解释。",
+            "level": 1
+          },
+          {
+            "cloze": "Calling a resemblance ____ means that appearance matches but underlying nature does not.",
+            "translation": "说某种相似是表面的，意思是外表相像，但内在本质并不相同。",
+            "level": 2
+          },
+          {
+            "cloze": "Here, a ____ analysis means examining appearance alone, without investigating the cause beneath it.",
+            "translation": "这里，表面的分析是指只考察外在表现，而不调查其背后的原因。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "broad",
+          "superior",
+          "sensitive"
+        ],
+        "collocations": [
+          "a superficial understanding",
+          "a superficial resemblance",
+          "a superficial analysis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "supreme",
+    "word": "supreme",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/suːˈpriːm/",
+      "us": "/səˈpriːm/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "supreme",
+        "pos": "adj.",
+        "meaning": "至高的（等级或权力最高的）",
+        "contexts": [
+          {
+            "cloze": "By ____ authority, the constitution means the highest authority, above every other source of power.",
+            "translation": "宪法所说的至高权力，是指高于其他一切权力来源的最高权力。",
+            "level": 1
+          },
+          {
+            "cloze": "The title of ____ commander denotes the highest military rank, with no commander above it.",
+            "translation": "最高统帅这一头衔表示最高军事等级，没有任何统帅居于其上。",
+            "level": 2
+          },
+          {
+            "cloze": "In this hierarchy, ____ means highest of all, not merely higher than one other rank.",
+            "translation": "在这个等级体系中，至高是指高于所有等级，而不只是高于另一个等级。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "superior",
+          "equal",
+          "loose"
+        ],
+        "collocations": [
+          "supreme authority",
+          "supreme power",
+          "the supreme commander"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tangible",
+    "word": "tangible",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈtændʒəbəl/",
+      "us": "/ˈtændʒəbəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "tangible",
+        "pos": "adj.",
+        "meaning": "有形的（有实体、可触摸的）",
+        "contexts": [
+          {
+            "cloze": "Calling an object ____ means it has material substance and can be touched, unlike an idea.",
+            "translation": "说一个物体是有形的，意思是它具有物质实体，可以触摸，而不像一个想法。",
+            "level": 1
+          },
+          {
+            "cloze": "A ____ asset, by definition, has touchable substance, like a building rather than a copyright.",
+            "translation": "有形资产按定义具有可触摸的实体，例如建筑物，而不是版权。",
+            "level": 2
+          },
+          {
+            "cloze": "Here, ____ property means property with a material body, not a legal right or an idea.",
+            "translation": "这里，有形财产指具有物质实体的财产，而不是一项法律权利或一个想法。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "broad",
+          "obvious",
+          "equal"
+        ],
+        "collocations": [
+          "a tangible object",
+          "a tangible asset",
+          "tangible property"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "opaque",
+    "word": "opaque",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əʊˈpeɪk/",
+      "us": "/oʊˈpeɪk/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "opaque",
+        "pos": "adj.",
+        "meaning": "不透明的",
+        "contexts": [
+          {
+            "cloze": "This glass is ____ rather than transparent: it blocks light and prevents any view through it.",
+            "translation": "这块玻璃是不透明的，而非透明的：它挡住光线，让人完全无法透过它看东西。",
+            "level": 1
+          },
+          {
+            "cloze": "Classify the plastic as ____: no light passes through, and the object behind it remains invisible.",
+            "translation": "把这种塑料归为不透明的材料：光线完全无法穿透，后面的物体也看不见。",
+            "level": 2
+          },
+          {
+            "cloze": "Here, ____ fabric means light-blocking material through which you cannot see, not merely dark cloth.",
+            "translation": "这里，不透明的织物指能遮光且无法透视的材料，而不只是深色布料。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "constant",
+          "equal",
+          "exclusive"
+        ],
+        "collocations": [
+          "opaque glass",
+          "opaque plastic",
+          "opaque fabric"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "random",
+    "word": "random",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈrændəm/",
+      "us": "/ˈrændəm/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "random",
+        "pos": "adj.",
+        "meaning": "随机的",
+        "contexts": [
+          {
+            "cloze": "By a ____ order, we mean an unpredictable sequence, not a planned arrangement.",
+            "translation": "我们所说的随机顺序，是指无法预测的次序，而不是预先安排好的次序。",
+            "level": 1
+          },
+          {
+            "cloze": "A ____ selection means chance determines the result, rather than someone deliberately choosing a particular outcome.",
+            "translation": "随机选择意味着由偶然因素决定结果，而不是由某人刻意选定某个结果。",
+            "level": 2
+          },
+          {
+            "cloze": "Call the computer's choice ____ only when chance governs it and no predetermined sequence dictates the result.",
+            "translation": "只有当电脑的选择由偶然因素支配，且没有预定次序决定结果时，才称之为随机选择。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "constant",
+          "equal",
+          "physical"
+        ],
+        "collocations": [
+          "random selection",
+          "random order",
+          "random choice"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "secular",
+    "word": "secular",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsekjələ/",
+      "us": "/ˈsekjələr/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "secular",
+        "pos": "adj.",
+        "meaning": "世俗的",
+        "contexts": [
+          {
+            "cloze": "Here, ____ education means teaching outside religious authority, without religious instruction as its foundation.",
+            "translation": "这里，世俗教育指不受宗教权威管辖、也不以宗教教导为基础的教育。",
+            "level": 1
+          },
+          {
+            "cloze": "We describe the ceremony as ____ specifically because it involves neither worship nor religious authority.",
+            "translation": "我们把这场仪式称为世俗仪式，具体是因为它既不涉及宗教崇拜，也不涉及宗教权威。",
+            "level": 2
+          },
+          {
+            "cloze": "The song is ____ rather than sacred: its subject is everyday love, and it serves no religious purpose.",
+            "translation": "这首歌是世俗歌曲而非圣乐：它的主题是日常爱情，也不服务于宗教目的。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "academic",
+          "global",
+          "exclusive"
+        ],
+        "collocations": [
+          "secular society",
+          "secular education",
+          "secular music"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tentative",
+    "word": "tentative",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈtentətɪv/",
+      "us": "/ˈtentətɪv/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "tentative",
+        "pos": "adj.",
+        "meaning": "暂定的",
+        "contexts": [
+          {
+            "cloze": "The departure date is ____ rather than confirmed: approval is pending, and revision remains possible.",
+            "translation": "出发日期是暂定的，而非已经确认：审批尚未完成，日期仍可能修改。",
+            "level": 1
+          },
+          {
+            "cloze": "By a ____ agreement, we mean one awaiting final confirmation, with its wording still open to revision.",
+            "translation": "我们所说的暂定协议，是指仍待最终确认、措辞仍可修改的协议。",
+            "level": 2
+          },
+          {
+            "cloze": "Mark the schedule as ____, meaning not yet finalized and still subject to change after consultation.",
+            "translation": "把这份日程标为暂定，意思是它尚未最终确定，协商后仍可能变更。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "grand",
+          "constant",
+          "exclusive"
+        ],
+        "collocations": [
+          "tentative plan",
+          "tentative agreement",
+          "tentative date"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "transient",
+    "word": "transient",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈtrænziənt/",
+      "us": "/ˈtrænʃənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "transient",
+        "pos": "adj.",
+        "meaning": "短暂的",
+        "contexts": [
+          {
+            "cloze": "The flash is ____ rather than lasting: it vanishes almost instantly and leaves no continuing glow.",
+            "translation": "这道闪光是短暂的，而非持久的：它几乎瞬间消失，也没有留下持续的亮光。",
+            "level": 1
+          },
+          {
+            "cloze": "Here, ____ discomfort means a sensation that lasts only a moment and then disappears completely.",
+            "translation": "这里，短暂的不适指一种只持续片刻、随后便完全消失的感觉。",
+            "level": 2
+          },
+          {
+            "cloze": "Describe the mist as ____ in duration: it forms briefly, then disappears within a minute.",
+            "translation": "就持续时间而言，这片薄雾是短暂的：它短时间形成，随后在一分钟内消失。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "constant",
+          "global",
+          "equal"
+        ],
+        "collocations": [
+          "transient effect",
+          "transient discomfort",
+          "transient phenomenon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "overweight",
+    "word": "overweight",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌəʊvəˈweɪt/",
+      "us": "/ˌoʊvərˈweɪt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "overweight",
+        "pos": "adj.",
+        "meaning": "超重的",
+        "contexts": [
+          {
+            "cloze": "At ninety kilograms, I am ten kilograms ____ for my height.",
+            "translation": "我的体重是九十公斤，按我的身高来看超重了十公斤。",
+            "level": 1
+          },
+          {
+            "cloze": "The wrestler is two kilograms ____ and must lose weight before tomorrow's weigh-in.",
+            "translation": "这名摔跤运动员超重两公斤，必须在明天称重前减重。",
+            "level": 2
+          },
+          {
+            "cloze": "The patient is five kilograms ____, not underweight, according to the clinic's healthy weight chart.",
+            "translation": "根据诊所的健康体重表，这名患者超重五公斤，而不是体重不足。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "appropriate",
+          "extreme",
+          "stable"
+        ],
+        "collocations": [
+          "be overweight",
+          "slightly overweight",
+          "overweight patients"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "carry",
+    "word": "carry",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈkæri/",
+      "us": "/ˈkæri/"
+    },
+    "forms": [
+      "carries",
+      "carried",
+      "carrying"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "carry",
+        "pos": "v.",
+        "meaning": "携带",
+        "contexts": [
+          {
+            "cloze": "I always ____ my passport in my inside pocket while travelling abroad.",
+            "translation": "在国外旅行时，我总是把护照随身带在内侧口袋里。",
+            "level": 1
+          },
+          {
+            "cloze": "I must ____ this suitcase by its handle because its wheels are broken.",
+            "translation": "我必须握着提手提这个手提箱，因为它的轮子坏了。",
+            "level": 2
+          },
+          {
+            "cloze": "We ____ our water bottles in backpacks so our hands stay free during hikes.",
+            "translation": "徒步时，我们把水瓶带在背包里，这样就能腾出双手。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "capture",
+          "launch",
+          "purchase"
+        ],
+        "collocations": [
+          "carry a suitcase",
+          "carry a passport",
+          "carry something by hand"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cancel",
+    "word": "cancel",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈkænsəl/",
+      "us": "/ˈkænsəl/"
+    },
+    "forms": [
+      "cancels",
+      "canceled",
+      "cancelled",
+      "canceling",
+      "cancelling"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "cancel",
+        "pos": "v.",
+        "meaning": "取消",
+        "contexts": [
+          {
+            "cloze": "Please ____ my appointment entirely; I no longer need treatment or want another date.",
+            "translation": "请彻底取消我的预约；我不再需要治疗，也不想另约日期。",
+            "level": 1
+          },
+          {
+            "cloze": "We must ____ tonight's concert, not reschedule it; all ticket holders will receive refunds.",
+            "translation": "我们必须取消今晚的音乐会，而不是改期；所有持票者都将获得退款。",
+            "level": 2
+          },
+          {
+            "cloze": "Please ____ my unshipped order so nothing is delivered and my payment is returned.",
+            "translation": "请取消我尚未发货的订单，不要寄出任何东西，并退还我的付款。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "transfer",
+          "recommend",
+          "launch"
+        ],
+        "collocations": [
+          "cancel an appointment",
+          "cancel a concert",
+          "cancel an order"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cease",
+    "word": "cease",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/siːs/",
+      "us": "/siːs/"
+    },
+    "forms": [
+      "ceases",
+      "ceased",
+      "ceasing"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "cease",
+        "pos": "v.",
+        "meaning": "停止",
+        "contexts": [
+          {
+            "cloze": "Under the agreement, both armies must ____ firing and leave their guns silent.",
+            "translation": "根据协议，双方军队都必须停止射击，让枪炮不再发声。",
+            "level": 1
+          },
+          {
+            "cloze": "The factory will ____ operating permanently on Friday; no production will continue after closure.",
+            "translation": "这家工厂将在星期五永久停止运营；关闭后将不再进行任何生产。",
+            "level": 2
+          },
+          {
+            "cloze": "The dripping should ____ completely after this repair, leaving the floor dry and silent.",
+            "translation": "这次修理之后，滴水应该会完全停止，地板将保持干燥，也不再有滴水声。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "transfer",
+          "launch",
+          "charge"
+        ],
+        "collocations": [
+          "cease firing",
+          "cease operating",
+          "cease production"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "concentrate",
+    "word": "concentrate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈkɒnsəntreɪt/",
+      "us": "/ˈkɑːnsəntreɪt/"
+    },
+    "forms": [
+      "concentrates"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "concentrate",
+        "pos": "n.",
+        "meaning": "浓缩物",
+        "contexts": [
+          {
+            "cloze": "This orange juice is made from ____, with the removed water added back before bottling.",
+            "translation": "这款橙汁由浓缩物制成，装瓶前会把去除的水重新加回去。",
+            "level": 1
+          },
+          {
+            "cloze": "Dilute one spoonful of the cleaning ____ in water; it is too strong for direct use.",
+            "translation": "将一勺清洁浓缩液用水稀释；它的浓度太高，不能直接使用。",
+            "level": 2
+          },
+          {
+            "cloze": "The factory removes water from tomato juice to produce a thick ____.",
+            "translation": "这家工厂去除番茄汁中的水分，制成黏稠的浓缩物。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hardware",
+          "budget",
+          "media"
+        ],
+        "collocations": [
+          "juice concentrate",
+          "cleaning concentrate",
+          "dilute the concentrate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "backup",
+    "word": "backup",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈbækʌp/",
+      "us": "/ˈbækʌp/"
+    },
+    "forms": [
+      "backups"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "backup",
+        "pos": "n.",
+        "meaning": "备份",
+        "contexts": [
+          {
+            "cloze": "Create a ____ of the folder, keeping an identical copy on a separate drive.",
+            "translation": "为这个文件夹创建备份，在另一个驱动器上保留完全相同的副本。",
+            "level": 1
+          },
+          {
+            "cloze": "Use the ____ to restore the missing file; it contains a copy of the original.",
+            "translation": "使用备份恢复丢失的文件；其中保存着原文件的副本。",
+            "level": 2
+          },
+          {
+            "cloze": "Keep yesterday's database ____ unchanged so its copied data remains available for recovery.",
+            "translation": "保持昨天的数据库备份不变，以便其中复制的数据仍可用于恢复。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "virus",
+          "insurance",
+          "guarantee"
+        ],
+        "collocations": [
+          "create a backup",
+          "restore from a backup",
+          "a backup copy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coach",
+    "word": "coach",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/kəʊtʃ/",
+      "us": "/koʊtʃ/"
+    },
+    "forms": [
+      "coaches"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "coach",
+        "pos": "n.",
+        "meaning": "教练",
+        "contexts": [
+          {
+            "cloze": "A ____ trains the team for competition rather than interviewing it for a newspaper.",
+            "translation": "教练训练球队参加比赛，而不是为报纸采访球队。",
+            "level": 1
+          },
+          {
+            "cloze": "As our swimming ____, your job is to teach stroke technique and plan daily training.",
+            "translation": "作为我们的游泳教练，你的工作是教授泳姿技巧并安排日常训练。",
+            "level": 2
+          },
+          {
+            "cloze": "The basketball ____ selects the starting team and directs its practice before each game.",
+            "translation": "篮球教练挑选首发阵容，并在每场比赛前指导球队训练。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "reporter",
+          "mission",
+          "journey"
+        ],
+        "collocations": [
+          "a football coach",
+          "a swimming coach",
+          "the head coach"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "concrete",
+    "word": "concrete",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈkɒŋkriːt/",
+      "us": "/ˈkɑːŋkriːt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "concrete",
+        "pos": "n.",
+        "meaning": "混凝土",
+        "contexts": [
+          {
+            "cloze": "Make ____ by mixing cement, sand, gravel, and water; pour it before it hardens.",
+            "translation": "将水泥、沙子、碎石和水混合制成混凝土；在它硬化前浇筑。",
+            "level": 1
+          },
+          {
+            "cloze": "Pour wet ____ into the foundation mold, then let this cement mixture harden.",
+            "translation": "把湿混凝土倒入地基模具，然后让这种水泥混合物硬化。",
+            "level": 2
+          },
+          {
+            "cloze": "Reinforce the ____ with steel so the hardened cement mixture can resist tension better.",
+            "translation": "用钢材加固混凝土，使这种硬化的水泥混合物能更好地承受拉力。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "gene",
+          "virus",
+          "guarantee"
+        ],
+        "collocations": [
+          "pour concrete",
+          "reinforced concrete",
+          "a concrete floor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mushroom",
+    "word": "mushroom",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈmʌʃruːm/",
+      "us": "/ˈmʌʃruːm/"
+    },
+    "forms": [
+      "mushrooms"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "mushroom",
+        "pos": "n.",
+        "meaning": "蘑菇",
+        "contexts": [
+          {
+            "cloze": "This ____ is a fungus with a fleshy cap and a stalk, not a plant.",
+            "translation": "这朵蘑菇是有肉质菌盖和菌柄的真菌，不是植物。",
+            "level": 1
+          },
+          {
+            "cloze": "Slice the edible ____ for soup, using both its cap and its stem.",
+            "translation": "把这朵可食用的蘑菇切片煮汤，菌盖和菌柄都用上。",
+            "level": 2
+          },
+          {
+            "cloze": "Look beneath the ____ cap to see the gills where this fungus produces spores.",
+            "translation": "看看蘑菇菌盖的下面，观察这种真菌产生孢子的菌褶。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "gene",
+          "virus",
+          "reporter"
+        ],
+        "collocations": [
+          "an edible mushroom",
+          "a wild mushroom",
+          "mushroom soup"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slot",
+    "word": "slot",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/slɒt/",
+      "us": "/slɑːt/"
+    },
+    "forms": [
+      "slots"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "slot",
+        "pos": "n.",
+        "meaning": "狭槽",
+        "contexts": [
+          {
+            "cloze": "Insert the coin edgeways through the narrow ____ on the vending machine.",
+            "translation": "把硬币侧着插入自动售货机上的狭槽。",
+            "level": 1
+          },
+          {
+            "cloze": "Slide your bank card into the ____, the thin opening below the cash machine's screen.",
+            "translation": "把银行卡插入狭槽，也就是取款机屏幕下方的细长开口。",
+            "level": 2
+          },
+          {
+            "cloze": "Cut a ____ in the box lid, just wide enough for a coin to pass through.",
+            "translation": "在盒盖上切出一道狭槽，宽度刚好能让硬币通过。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "virus",
+          "guarantee",
+          "reporter"
+        ],
+        "collocations": [
+          "a coin slot",
+          "a card slot",
+          "a narrow slot"
+        ]
+      }
+    ]
+  }
+]

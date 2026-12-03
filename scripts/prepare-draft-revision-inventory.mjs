@@ -68,7 +68,12 @@ export function planRevisionInventory({canonicalEntries=[],protectedIds=[],candi
   }
   const reachable=[...reached].filter(([hash,value])=>hash!==rootHash&&value.paths.some(p=>p.length));
   row.unreachable=eligible.filter(c=>!reached.has(c.entryHash)).map(c=>({candidateKey:c.candidateKey,parentHash:c.parentHash,entryHash:c.entryHash}));
-  let possible=reachable.map(([hash,v])=>[hash,{...v,paths:v.paths.filter(p=>selectable(p.at(-1)))}]).filter(([,v])=>v.paths.length);
+  // A later accepted review B->B validates exactly the already-reachable B.
+  // It adds acceptance evidence only; it cannot create reachability or rank.
+  let possible=reachable.map(([hash,v])=>{
+   const acceptedPaths=v.paths.filter(p=>selectable(p.at(-1))),acceptanceEvidence=eligible.filter(c=>c.acceptance==='accepted'&&c.parentHash===hash&&c.entryHash===hash);
+   return [hash,{...v,paths:acceptedPaths.length?acceptedPaths:acceptanceEvidence.length?v.paths:[],acceptanceEvidence}];
+  }).filter(([,v])=>v.paths.length);
   if(targets.has(id))possible=possible.filter(([,v])=>v.rank===priority.common&&commonMatch(v.paths[0].at(-1).entry,targets.get(id)));
   if(!possible.length){row.status=targets.has(id)?'awaiting-common-revision':all.some(c=>c.evidenceErrors.length)?'evidence-unassessed':'no-accepted-revision';rows.push(row);continue;}
   const maxRank=Math.max(...possible.map(([,v])=>v.rank));possible=possible.filter(([,v])=>v.rank===maxRank);
@@ -79,6 +84,7 @@ export function planRevisionInventory({canonicalEntries=[],protectedIds=[],candi
   const [hash,node]=leaves[0],chain=node.paths[0],selected=chain.at(-1);
   row.status='proposed-draft-change';row.selectedHash=hash;row.priority=Object.keys(priority).find(k=>priority[k]===node.rank);
   row.chain=chain.map(c=>({candidateKey:c.candidateKey,from:c.parentHash,to:c.entryHash,acceptance:c.acceptance,evidence:c.evidence}));
+  if(node.acceptanceEvidence.length)row.acceptanceEvidence=node.acceptanceEvidence.map(c=>({candidateKey:c.candidateKey,entryHash:c.entryHash,evidence:c.evidence}));
   row.alternativeEquivalentChains=node.paths.length;row.supersededHashes=reachable.map(([h])=>h).filter(h=>h!==hash);
   selections.push({id,entry:clone(selected.entry),originalEntryHash:rootHash,newEntryHash:hash,expectedAbsent:!current,targetFile:owner[0]?.file,sourceEvidence:!current?chain[0].sourceEvidence:null,chain:row.chain});rows.push(row);
  }
@@ -104,13 +110,13 @@ function entryLocations(value){
  if(Array.isArray(value))return value.flatMap((v,i)=>v?.senses?[{entry:v,pointer:'/'+i}]:v?.entry?[{entry:v.entry,pointer:'/'+i+'/entry'}]:[]);
  return [...list(value?.items).flatMap((item,i)=>item.existingEntry?[{entry:item.existingEntry,pointer:'/items/'+i+'/existingEntry'}]:[]),...['accepted','rejected'].flatMap(k=>list(value?.[k]).map((row,i)=>({entry:row.entry,pointer:'/'+k+'/'+i+'/entry'}))),...Object.entries(value?.records||{}).flatMap(([id,r])=>list(r.normalizedEntries).map((entry,i)=>({entry,pointer:'/records/'+id+'/normalizedEntries/'+i})))];
 }
-function expectedItems(stage,queue,common,commonFile){
+function expectedItems(stage,queue,common,commonFile,manifest){
  const targets=new Map(list(common.items).map(t=>[t.id,t]));let items=list(queue.items).flatMap(item=>{
   const t=targets.get(item.id??item.word);if(!t||!stage.startsWith('primary-'))return [item];
   if(stage==='primary-generation-gaps'&&['n.','v.','adj.'].includes(t.pos))return [{...item,pos:t.pos,meaning:t.meaning,hint:t.hint,reference:t.reference,commonSenseCorrectionSource:commonFile}];
   return [];
  }).filter(item=>item.runnable!==false);
- if(stage==='primary-review-gaps')items=items.map(item=>item.existingEntry);return items;
+ if(stage==='primary-review-gaps'||manifest?.reviewProjection===true)items=items.map(item=>item.existingEntry);return items;
 }
 
 /** Snapshot completed chunks; writes a new .local planning directory, never any input. */
@@ -154,8 +160,10 @@ export function main({root=PROJECT,jobDir='.local/vocabulary-openai/full-2026120
   let summary,manifest,queue,queueFile=queueFiles[stage]??SECONDARY_QUEUE_FILES[stage];
   try{summary=read(summaryFile,{mutable:true});manifest=read(manifestFile);queue=read(queueFile);}catch(error){issues.push({stage,reason:'missing-phase-binding',detail:error.message});continue;}
   const phaseErrors=[];if(summary.stage!==stage||manifest.stage!==stage||summary.manifestHash!==objectHash(manifest))phaseErrors.push('phase-manifest-mismatch');
+  if(manifest.reviewProjection===true&&(manifest.mode!=='review'||!Array.isArray(manifest.adapterItems)))phaseErrors.push('review-projection-mode-or-wrapper-mismatch');
   if(manifest.inputHash!==objectHash(queue))phaseErrors.push('source-queue-hash-mismatch');
-  if(!equal(manifest.items,expectedItems(stage,queue,common,commonTargetsFile)))phaseErrors.push('source-queue-projection-mismatch');
+  if(!equal(manifest.items,expectedItems(stage,queue,common,commonTargetsFile,manifest)))phaseErrors.push('source-queue-projection-mismatch');
+  if(manifest.reviewProjection===true&&manifest.adapterItems&&!equal(manifest.adapterItems,list(queue.items).filter(item=>item.runnable!==false)))phaseErrors.push('source-queue-adapter-items-mismatch');
   for(const [chunk,completed]of Object.entries(summary.chunks??{})){
    if(completed.status!=='complete'){skipped.push({stage,chunk,reason:'chunk-not-complete'});continue;}
    const stateFile=dir+'/'+chunk+'/state.json',locks=[stateFile+'.lock',dir+'/'+chunk+'/state.lock'];

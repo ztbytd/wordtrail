@@ -1,0 +1,47 @@
+[
+  {
+    "id": "separate",
+    "word": "separate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsep.ər.ət/",
+      "us": "/ˈsep.ɚ.ət/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "separate",
+        "pos": "adj.",
+        "meaning": "分开的",
+        "contexts": [
+          {
+            "cloze": "Keep the red panel ____ from the blue one, with a visible gap between them.",
+            "translation": "让红色面板与蓝色面板分开，两者之间留出明显的间隙。",
+            "level": 1
+          },
+          {
+            "cloze": "The garage is ____ from the house, with a garden between them and no connecting wall.",
+            "translation": "车库与房屋是分开的，中间隔着一座花园，也没有相连的墙。",
+            "level": 2
+          },
+          {
+            "cloze": "The oil must stay ____ from the water, so store each liquid in its own sealed container.",
+            "translation": "油必须与水分开，所以要将每种液体分别存放在各自的密封容器中。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "actual",
+          "raw",
+          "former"
+        ],
+        "collocations": [
+          "a separate room",
+          "a separate container",
+          "separate from"
+        ]
+      }
+    ]
+  }
+]

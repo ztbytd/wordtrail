@@ -1,0 +1,50 @@
+[
+  {
+    "id": "can",
+    "word": "can",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/kæn/",
+      "us": "/kæn/"
+    },
+    "forms": [
+      "could"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "can",
+        "pos": "aux.",
+        "meaning": "能（表示能力）",
+        "contexts": [
+          {
+            "cloze": "She ____ swim unaided, as she demonstrates every morning, can't she?",
+            "translation": "她每天早上都展示了自己独立游泳的能力，所以她能独立游泳，对吧？",
+            "level": 1
+          },
+          {
+            "cloze": "He ____ read Braille with his fingers, as he just demonstrated, can't he?",
+            "translation": "他刚刚展示了用手指摸读盲文的本领，所以他能用手指读盲文，对吧？",
+            "level": 2
+          },
+          {
+            "cloze": "They ____ lift fifty kilograms each, as today's successful test showed, can't they?",
+            "translation": "今天的测试中他们都成功了，说明他们每人都能举起五十公斤，对吧？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "could",
+          "would",
+          "should"
+        ],
+        "collocations": [
+          "can swim",
+          "can read Braille",
+          "can lift fifty kilograms"
+        ]
+      }
+    ]
+  }
+]

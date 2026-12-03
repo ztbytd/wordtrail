@@ -47,6 +47,13 @@ test('rejected/incomplete B may prove lineage to accepted D, but only accepted e
  const plan=planRevisionInventory({canonicalEntries:[canonical(a)],candidates:[candidate(a,b),candidate(b,d,{acceptance:'rejected'})]});assert.equal(plan.selections[0].newEntryHash,entryHash(b));assert.equal(plan.counts.rejected,1);
 });
 
+test('accepted B-to-B review can validate reachable rejected B without creating reachability or raising rank',()=>{
+ const a=entry(),b=revise(a,'B'),edge=candidate(a,b,{acceptance:'rejected'}),review=candidate(b,b,{priority:'manual',acceptance:'accepted',candidateKey:'same-hash-review'});
+ const plan=planRevisionInventory({canonicalEntries:[canonical(a)],candidates:[edge,review]});assert.equal(plan.selections[0].newEntryHash,entryHash(b));assert.equal(plan.entries[0].priority,'generic');assert.equal(plan.entries[0].chain.length,1);assert.equal(plan.entries[0].chain[0].acceptance,'rejected');assert.equal(plan.entries[0].acceptanceEvidence[0].candidateKey,'same-hash-review');
+ const missing=planRevisionInventory({canonicalEntries:[canonical(a)],candidates:[review]});assert.equal(missing.selections.length,0);assert.equal(missing.entries[0].unreachable.length,1);
+ const stale=planRevisionInventory({canonicalEntries:[canonical(a)],candidates:[edge,{...review,evidenceErrors:['stale-review-entry-hash']}]});assert.equal(stale.selections.length,0);
+});
+
 test('published/history/sense IDs, duplicate owners and every identity field are protected',()=>{
  const a=entry(),b=revise(a,'B');
  for(const protectedIds of [[a.id],[a.senses[0].id]])assert.equal(planRevisionInventory({canonicalEntries:[canonical(a)],protectedIds,candidates:[candidate(a,b)]}).entries[0].status,'protected');
@@ -66,8 +73,8 @@ function fixture(t){
 }
 function phase(x,stage,original,next,{acceptance='accepted',mode='repair'}={}){
  const job='.local/job',dir=job+'/secondary/'+stage,queueFile='.local/queues/'+stage+'.json';
- const input={items:[mode==='repair'?{id:original.id,word:original.word,existingEntry:original,originalEntryHash:entryHash(original)}:{id:next.id,word:next.word}]};x.put(queueFile,input);
- const manifest={stage,inputHash:objectHash(input),items:input.items,mode,batchSize:5};x.put(dir+'/manifest.json',manifest);
+ const input={items:[mode==='repair'||mode==='review'?{id:original.id,word:original.word,existingEntry:original,originalEntryHash:entryHash(original)}:{id:next.id,word:next.word}]};x.put(queueFile,input);
+ const manifest={stage,inputHash:objectHash(input),items:mode==='review'?input.items.map(i=>i.existingEntry):input.items,...mode==='review'&&{reviewProjection:true,adapterItems:input.items},mode,batchSize:5};x.put(dir+'/manifest.json',manifest);
  const row={entry:next,entryHash:entryHash(next),humanReviewed:false},record={ids:[next.id],status:'complete',normalizedEntries:[next],...mode==='repair'&&{originalHashes:[{entryId:original.id,entryHash:entryHash(original)}]}};
  const state={kind:'compact-openai-vocabulary',mode,records:{1:record},accepted:acceptance==='accepted'?[row]:[],rejected:acceptance==='rejected'?[row]:[],lastRun:{stopped:null},humanReviewed:false,publicationApproved:false};x.put(dir+'/0001/state.json',state);
  const output='content/proposals/openai-full-'+stage+'-0001.json';x.put(output,[next]);
@@ -84,6 +91,14 @@ test('filesystem inventory binds queue/state/original hashes and emits a valid d
  assert.equal(x.get('.local/inventory/merge-dry-run.json').manifestSHA,sha(fs.readFileSync(path.join(x.root,'.local/inventory/manifest.json'))));
  assert.equal(report.entries[0].candidates[0].evidence.sourceQueue.sha256,sha(fs.readFileSync(path.join(x.root,p.queueFile))));assert.equal(fs.existsSync(path.join(x.root,'.local/draft-revision-merge.lock')),false);
  assert.throws(()=>main({root:x.root,outDir:'.local/inventory'}),/已存在/);
+});
+
+test('a newly named reviewProjection phase binds original wrappers and accepts reachable B after failed repair',t=>{
+ const x=fixture(t),b=revise(x.a,'B'),p=phase(x,'legacy-repair',x.a,b,{acceptance:'rejected'}),q=phase(x,'secondary-closeout-review-published',b,b,{mode:'review'}),queues={'legacy-repair':p.queueFile,'secondary-closeout-review-published':q.queueFile};
+ const result=main({root:x.root,jobDir:'.local/job',commonTargetsFile:'.local/common.json',queueFiles:queues,outDir:'.local/inventory'});assert.equal(result.changes,1);
+ const row=x.get('.local/inventory/report.json').entries[0];assert.equal(row.selectedHash,entryHash(b));assert.equal(row.priority,'generic');assert.equal(row.acceptanceEvidence.length,1);assert(row.candidates.every(c=>c.evidenceErrors.length===0));
+ const manifest=x.get(q.dir+'/manifest.json');delete manifest.adapterItems;x.put(q.dir+'/manifest.json',manifest);const summary=x.get(q.dir+'/summary.json');summary.manifestHash=objectHash(manifest);x.put(q.dir+'/summary.json',summary);
+ assert.equal(main({root:x.root,jobDir:'.local/job',commonTargetsFile:'.local/common.json',queueFiles:queues,outDir:'.local/invalid'}).changes,0);
 });
 
 test('stale originalHashes, queue projections, quality hashes and locked chunks remain unselected',t=>{

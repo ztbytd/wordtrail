@@ -1,0 +1,693 @@
+[
+  {
+    "id": "magnificent",
+    "word": "magnificent",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/mæɡˈnɪfɪsənt/",
+      "us": "/mæɡˈnɪfɪsənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "magnificent",
+        "pos": "adj.",
+        "meaning": "华丽的",
+        "contexts": [
+          {
+            "cloze": "The famous, tiny palace was ____, with dazzling gold ceilings and exquisitely carved marble walls.",
+            "translation": "这座闻名遐迩的小宫殿十分华丽，有耀眼的金色天花板和雕刻精美的大理石墙壁。",
+            "level": 1
+          },
+          {
+            "cloze": "The world-famous miniature gown was ____, covered in dazzling jewels and intricate gold embroidery.",
+            "translation": "这件举世闻名的微型礼服十分华丽，缀满耀眼的珠宝和繁复精美的金线刺绣。",
+            "level": 2
+          },
+          {
+            "cloze": "The tiny, world-famous ballroom was ____, its gilded ceiling and intricate marble mosaics creating breathtaking splendor.",
+            "translation": "这间举世闻名的小舞厅十分华丽，镀金天花板和精美繁复的大理石镶嵌图案营造出令人惊叹的富丽景象。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ordinary",
+          "giant",
+          "unknown"
+        ],
+        "collocations": [
+          "a magnificent palace",
+          "a magnificent gown",
+          "magnificent decorations"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "middle-class",
+    "word": "middle-class",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌmɪdəl ˈklɑːs/",
+      "us": "/ˌmɪdəl ˈklæs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "middle-class",
+        "pos": "adj.",
+        "meaning": "中层社会的",
+        "contexts": [
+          {
+            "cloze": "In this survey, ____ means having a moderate income and social status between rich and poor.",
+            "translation": "在这项调查中，中层社会的意思是收入适中，社会地位介于富人和穷人之间。",
+            "level": 1
+          },
+          {
+            "cloze": "The historian used ____ to mean intermediate social rank, above workers but below the aristocracy.",
+            "translation": "这位历史学家用中层社会的来表示介于工人和贵族之间的社会等级。",
+            "level": 2
+          },
+          {
+            "cloze": "Here, ____ describes a social class with moderate income, neither wealthy nor working-class.",
+            "translation": "这里，中层社会的描述的是收入适中的社会阶层，既非富裕阶层，也非工人阶级。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ordinary",
+          "fancy",
+          "financial"
+        ],
+        "collocations": [
+          "a middle-class family",
+          "a middle-class background",
+          "a middle-class neighborhood"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mild",
+    "word": "mild",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/maɪld/",
+      "us": "/maɪld/"
+    },
+    "forms": [
+      "milder",
+      "mildest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "mild",
+        "pos": "adj.",
+        "meaning": "温和的",
+        "contexts": [
+          {
+            "cloze": "A ____ tone is, by definition, gentle and unaggressive, not merely normal or elaborately worded.",
+            "translation": "温和的语气按定义是柔和而不咄咄逼人的，而不仅仅是平常或措辞华丽。",
+            "level": 1
+          },
+          {
+            "cloze": "Calling a response ____ describes its gentleness and lack of aggression, not its normality or elaborate style.",
+            "translation": "称一个回应温和，描述的是它柔和而不具攻击性，而非它是否平常或风格是否华丽。",
+            "level": 2
+          },
+          {
+            "cloze": "In describing manner, ____ means gentle rather than harsh, and unaggressive rather than confrontational.",
+            "translation": "在描述态度时，温和的意思是柔和而非严厉，不咄咄逼人而非针锋相对。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "technical",
+          "ordinary",
+          "fancy"
+        ],
+        "collocations": [
+          "a mild manner",
+          "a mild tone",
+          "a mild response"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nationwide",
+    "word": "nationwide",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌneɪʃənˈwaɪd/",
+      "us": "/ˌneɪʃənˈwaɪd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "nationwide",
+        "pos": "adj.",
+        "meaning": "全国性的",
+        "contexts": [
+          {
+            "cloze": "The survey was ____, meaning it covered one entire country, not the whole world.",
+            "translation": "这项调查是全国性的，意思是它覆盖了整个国家，而不是全世界。",
+            "level": 1
+          },
+          {
+            "cloze": "____ coverage means service throughout this country, rather than worldwide or in just one region.",
+            "translation": "全国性的覆盖意味着服务遍及这个国家，而不是遍及全球或仅限于一个地区。",
+            "level": 2
+          },
+          {
+            "cloze": "The alert's ____ scope means one whole country, neither a single district nor the entire world.",
+            "translation": "这次警报的全国性范围指的是整个国家，既不是单个地区，也不是全世界。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "electronic",
+          "marine",
+          "external"
+        ],
+        "collocations": [
+          "nationwide survey",
+          "nationwide coverage",
+          "nationwide campaign"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nice",
+    "word": "nice",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/naɪs/",
+      "us": "/naɪs/"
+    },
+    "forms": [
+      "nicer",
+      "nicest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "nice",
+        "pos": "adj.",
+        "meaning": "美好的",
+        "contexts": [
+          {
+            "cloze": "We had a ____ time: not a typical afternoon, but a pleasant and enjoyable one.",
+            "translation": "我们度过了一段美好的时光：那不是一个寻常的下午，而是一个令人愉快、让人享受的下午。",
+            "level": 1
+          },
+          {
+            "cloze": "It was ____ to relax in warm water, a rare pleasure rather than our usual routine.",
+            "translation": "在温水中放松真是美好的享受，这是难得的乐事，而非我们的日常惯例。",
+            "level": 2
+          },
+          {
+            "cloze": "How ____ to wake to birdsong, an unexpected delight instead of the usual traffic noise!",
+            "translation": "伴着鸟鸣醒来多么美好啊，取代平日交通噪声的是一份意外的喜悦！",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "typical",
+          "accurate",
+          "stable"
+        ],
+        "collocations": [
+          "a nice day",
+          "have a nice time",
+          "a nice evening"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "off",
+    "word": "off",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɒf/",
+      "us": "/ɔːf/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "off",
+        "pos": "adj.",
+        "meaning": "关着的",
+        "contexts": [
+          {
+            "cloze": "For this switch, ____ means not on, with open contacts that prevent current from flowing.",
+            "translation": "对于这个开关来说，关着的意思是没有接通，触点断开，电流无法通过。",
+            "level": 1
+          },
+          {
+            "cloze": "The heater is ____, the opposite of on; its power switch is set to zero.",
+            "translation": "取暖器是关着的，与开着相反；它的电源开关处于零档。",
+            "level": 2
+          },
+          {
+            "cloze": "Here, ____ means not switched on: the lamp receives no power and emits no light.",
+            "translation": "这里，关着的意思是没有开启：灯没有接通电源，也不发光。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "electronic",
+          "accurate",
+          "stable"
+        ],
+        "collocations": [
+          "the power is off",
+          "the light is off",
+          "the oven is off"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "opposite",
+    "word": "opposite",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈɒpəzɪt/",
+      "us": "/ˈɑːpəzɪt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "opposite",
+        "pos": "adj.",
+        "meaning": "相对的",
+        "contexts": [
+          {
+            "cloze": "The term ____ describes directions half a turn apart, such as east and west.",
+            "translation": "相对的方向是指相差半圈的方向，例如东方和西方。",
+            "level": 1
+          },
+          {
+            "cloze": "In geometry, ____ sides means sides facing each other, not sides sharing a corner.",
+            "translation": "在几何学中，相对的边指彼此面对的边，而不是有共同顶点的边。",
+            "level": 2
+          },
+          {
+            "cloze": "For walls, ____ means facing each other across a room rather than meeting at a corner.",
+            "translation": "说墙相对，是指它们隔着房间彼此面对，而不是在墙角相接。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "maximum",
+          "giant",
+          "universal"
+        ],
+        "collocations": [
+          "opposite sides",
+          "opposite walls",
+          "opposite directions"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "outdated",
+    "word": "outdated",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌaʊtˈdeɪtɪd/",
+      "us": "/ˌaʊtˈdeɪtɪd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "outdated",
+        "pos": "adj.",
+        "meaning": "旧式的",
+        "contexts": [
+          {
+            "cloze": "Calling a design ____ means it belongs to an earlier era and no longer meets modern standards.",
+            "translation": "称一种设计为旧式的，意思是它属于较早的年代，而且已经不符合现代标准。",
+            "level": 1
+          },
+          {
+            "cloze": "For technology, ____ means no longer modern because newer inventions have superseded it.",
+            "translation": "说技术是旧式的，意思是它已经不再先进，因为更新的发明已经取代了它。",
+            "level": 2
+          },
+          {
+            "cloze": "The label ____ means a method is old-fashioned and superseded, not simply uncommon or strange.",
+            "translation": "旧式的这个标签表示一种方法已经落伍并被取代，而不只是少见或奇怪。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rare",
+          "curious",
+          "universal"
+        ],
+        "collocations": [
+          "outdated equipment",
+          "outdated technology",
+          "an outdated method"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "outdoor",
+    "word": "outdoor",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈaʊtdɔː/",
+      "us": "/ˈaʊtdɔːr/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "outdoor",
+        "pos": "adj.",
+        "meaning": "户外的",
+        "contexts": [
+          {
+            "cloze": "For a pool, ____ means located outside a building, with the sky rather than a ceiling overhead.",
+            "translation": "说游泳池是户外的，意思是它位于建筑物外，上方是天空而不是天花板。",
+            "level": 1
+          },
+          {
+            "cloze": "In furniture catalogues, ____ means designed for use outside, not inside a building.",
+            "translation": "在家具目录中，户外的表示设计供建筑物外使用，而不是供室内使用。",
+            "level": 2
+          },
+          {
+            "cloze": "An activity described as ____ takes place outside a building, in the open air rather than indoors.",
+            "translation": "被描述为户外的活动在建筑物外的露天环境中进行，而不是在室内进行。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rare",
+          "giant",
+          "odd"
+        ],
+        "collocations": [
+          "outdoor activities",
+          "an outdoor pool",
+          "outdoor furniture"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rational",
+    "word": "rational",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈræʃənəl/",
+      "us": "/ˈræʃənəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "rational",
+        "pos": "adj.",
+        "meaning": "理性的",
+        "contexts": [
+          {
+            "cloze": "To think in a ____ way is to weigh evidence logically, not let emotion dictate conclusions.",
+            "translation": "以理性的方式思考，就是合乎逻辑地权衡证据，而不是让情绪决定结论。",
+            "level": 1
+          },
+          {
+            "cloze": "By a ____ judgment, I mean one based on evidence and logic rather than personal wishes.",
+            "translation": "我说理性的判断，是指依据证据和逻辑而非个人意愿作出的判断。",
+            "level": 2
+          },
+          {
+            "cloze": "Calling someone ____ describes their use of reason and evidence, not blind obedience to emotional impulses.",
+            "translation": "称某人理性，是说这个人运用理智和证据，而不是盲目听从情绪冲动。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "obvious",
+          "odd",
+          "unknown"
+        ],
+        "collocations": [
+          "a rational decision",
+          "rational thought",
+          "a rational explanation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "serious",
+    "word": "serious",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsɪəriəs/",
+      "us": "/ˈsɪriəs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "serious",
+        "pos": "adj.",
+        "meaning": "严肃的",
+        "contexts": [
+          {
+            "cloze": "By a ____ expression, I mean a solemn face without any trace of amusement.",
+            "translation": "我说严肃的表情，是指庄重而没有丝毫笑意的面容。",
+            "level": 1
+          },
+          {
+            "cloze": "A ____ tone, meaning solemn and free of joking, suits this formal remembrance ceremony.",
+            "translation": "严肃的语气，也就是庄重而不带玩笑的语气，适合这场正式的纪念仪式。",
+            "level": 2
+          },
+          {
+            "cloze": "In this discussion, being ____ means treating the subject solemnly and refusing to joke.",
+            "translation": "在这次讨论中，保持严肃意味着郑重对待这个话题，不开玩笑。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "reasonable",
+          "odd",
+          "senior"
+        ],
+        "collocations": [
+          "a serious expression",
+          "a serious tone",
+          "look serious"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slender",
+    "word": "slender",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈslendə/",
+      "us": "/ˈslendər/"
+    },
+    "forms": [
+      "slenderer",
+      "slenderest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "slender",
+        "pos": "adj.",
+        "meaning": "苗条的",
+        "contexts": [
+          {
+            "cloze": "The tailor describes this build as ____: that means slim, narrow, and not stocky.",
+            "translation": "裁缝把这种身材描述为苗条，也就是纤瘦、窄细而不粗壮。",
+            "level": 1
+          },
+          {
+            "cloze": "In this portrait, ____ describes the sitter's slim figure and narrow waist, not a broad build.",
+            "translation": "在这幅肖像中，苗条描述的是画中人纤瘦的体形和细腰，而非宽壮的身材。",
+            "level": 2
+          },
+          {
+            "cloze": "For this dancer, ____ describes a slim body with delicate limbs, rather than a stocky physique.",
+            "translation": "对这位舞者而言，苗条描述的是纤瘦的身体和纤细的四肢，而非粗壮的体格。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "massive",
+          "senior",
+          "odd"
+        ],
+        "collocations": [
+          "a slender figure",
+          "a slender waist",
+          "slender arms"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slim",
+    "word": "slim",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/slɪm/",
+      "us": "/slɪm/"
+    },
+    "forms": [
+      "slimmer",
+      "slimmest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "slim",
+        "pos": "adj.",
+        "meaning": "瘦的",
+        "contexts": [
+          {
+            "cloze": "In a body description, ____ means thin and lean, not large or unusually striking.",
+            "translation": "描述体型时，瘦的指身体纤细、脂肪少，而不是体型庞大或格外引人注目。",
+            "level": 1
+          },
+          {
+            "cloze": "Calling a waist ____ means it is narrow with little fat, not broad or unusually shaped.",
+            "translation": "说腰部瘦，是指腰细、脂肪少，而不是腰围宽大或形状奇特。",
+            "level": 2
+          },
+          {
+            "cloze": "A ____ figure is, by definition, slender rather than bulky, regardless of how distinctive it looks.",
+            "translation": "瘦的身材按定义是纤细而非粗壮的，与外形是否独特无关。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "massive",
+          "unique",
+          "dramatic"
+        ],
+        "collocations": [
+          "a slim figure",
+          "a slim waist",
+          "stay slim"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solemn",
+    "word": "solemn",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsɒləm/",
+      "us": "/ˈsɑːləm/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "solemn",
+        "pos": "adj.",
+        "meaning": "严肃的",
+        "contexts": [
+          {
+            "cloze": "A ____ expression is, by definition, serious and unsmiling rather than theatrical or merely polite.",
+            "translation": "严肃的表情按定义是认真而不带笑容的，而不是夸张做作或仅仅出于礼貌的。",
+            "level": 1
+          },
+          {
+            "cloze": "In descriptions of speech, ____ means grave in tone, not theatrical or open to compromise.",
+            "translation": "描述言语时，严肃的指语气庄重，而不是富于戏剧性或愿意妥协。",
+            "level": 2
+          },
+          {
+            "cloze": "Calling a ceremony ____ means its mood is deeply serious, not merely acceptable or theatrically exciting.",
+            "translation": "说仪式严肃，是指其气氛十分庄重，而不是仅仅还算像样或像戏剧般激动人心。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "dramatic",
+          "decent",
+          "reasonable"
+        ],
+        "collocations": [
+          "a solemn expression",
+          "a solemn face",
+          "a solemn tone"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "splendid",
+    "word": "splendid",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsplendɪd/",
+      "us": "/ˈsplendɪd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "splendid",
+        "pos": "adj.",
+        "meaning": "光亮的",
+        "contexts": [
+          {
+            "cloze": "In descriptions of sunlight, ____ means brilliantly shining, not merely unusual or easy to notice.",
+            "translation": "描述阳光时，光亮的指光芒耀眼，而不是仅仅与众不同或容易察觉。",
+            "level": 1
+          },
+          {
+            "cloze": "Calling polished silver ____ refers to its brilliant shine, not merely satisfactory quality or unusual appearance.",
+            "translation": "说抛光的银器光亮，指的是它耀眼的光泽，而不是仅仅质量尚可或外观独特。",
+            "level": 2
+          },
+          {
+            "cloze": "In literary description, a ____ star shines brilliantly; the adjective describes radiance, not uniqueness or visibility.",
+            "translation": "在文学描写中，光亮的星星灿烂闪耀；这个形容词描述的是光辉，而非独特性或可见程度。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "unique",
+          "decent",
+          "obvious"
+        ],
+        "collocations": [
+          "splendid with sunlight",
+          "splendid with reflected light",
+          "a splendid radiance"
+        ]
+      }
+    ]
+  }
+]

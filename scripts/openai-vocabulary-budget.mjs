@@ -23,6 +23,13 @@ function price(input,output,pricing){
 }
 const add=(a,b)=>safe(BigInt(a)+BigInt(b));
 const token=value=>integer(value)?value:null;
+// Runtime admission setting only; never part of historical ledger terms.
+export function resolveUsdRequestBytesLimit(options={}){
+ if(options.requestBytesLimit===undefined)return 60000;
+ if(options.full!==true||options.unlimited!==true)throw fail('Explicit requestBytesLimit requires full + unlimited');
+ if(!Number.isSafeInteger(options.requestBytesLimit)||options.requestBytesLimit<1||options.requestBytesLimit>128000)throw fail('requestBytesLimit must be an integer from 1 to 128000');
+ return options.requestBytesLimit;
+}
 export function canonicalUsdLedger(file){
  if(typeof file!=='string'||!file)throw new Error('USD ledgerFile is required');
  const absolute=path.resolve(file);let ancestor=absolute;
@@ -138,6 +145,7 @@ export function parseUsdApprovalArgs(argv){
 
 export async function withUsdBudget(options={},work){
  if(typeof work!=='function')throw new Error('USD budget callback is required');
+ const requestBytesLimit=resolveUsdRequestBytesLimit(options);
  const binding=configuration(options);validateUsdBudgetBinding(options.boundState,options);
  const file=binding.ledgerFile,unlock=lock(file);
  try{
@@ -160,7 +168,7 @@ export async function withUsdBudget(options={},work){
   ledger.pending={};let accepting=true,stopped=null;const inFlight=new Map();
   const save=()=>{ledger.updatedAt=Date.now();try{write(file,ledger);}catch{stopped=fail('Cannot persist USD accounting; no further requests admitted');throw stopped;}};
   const reserved=()=>Object.values(ledger.pending).reduce((total,item)=>add(total,item.reservedMicros),0);
-  const snapshot=()=>({kind:KIND,currency:'USD',ledgerFile:file,model:binding.model,unlimited:binding.unlimited===true,maxUsd:binding.maxUsd,
+  const snapshot=()=>({kind:KIND,currency:'USD',ledgerFile:file,model:binding.model,unlimited:binding.unlimited===true,maxUsd:binding.maxUsd,requestBytesLimit,
    estimatedUpperBoundUsd:ledger.estimatedUpperBoundMicros/1000000,reservedUpperBoundUsd:reserved()/1000000,
    remainingUpperBoundUsd:binding.unlimited?null:Math.max(0,binding.capMicros-ledger.estimatedUpperBoundMicros-reserved())/1000000,
    usage:{...ledger.usage},budgetBinding:structuredClone(binding),stopped:stopped?.code??null});
@@ -169,7 +177,7 @@ export async function withUsdBudget(options={},work){
     // text. Only JSON request data needed for the reservation is inspected.
     if(typeof bodyString!=='string')throw fail('USD wrapper requires a JSON string body');
     const requestBytes=Buffer.byteLength(bodyString,'utf8');
-    if(requestBytes>60000)throw fail('USD wrapper limits request JSON to 60000 UTF-8 bytes');
+    if(requestBytes>requestBytesLimit)throw fail('USD wrapper limits request JSON to '+requestBytesLimit+' UTF-8 bytes');
     let body;try{body=JSON.parse(bodyString);}catch{throw fail('USD wrapper requires valid JSON');}
     if(body?.model!==binding.model)throw fail('Request model differs from the bound USD price model');
     if(body.stream||!Array.isArray(body.messages)||body.messages.length===0)throw fail('USD wrapper requires non-streaming chat messages');
@@ -234,6 +242,7 @@ export async function withUsdBudget(options={},work){
   }};
   continuations.set(guard,nextOptions=>{
    if(!accepting)throw fail('USD budget scope is closed');if(stopped)throw stopped;
+   if(resolveUsdRequestBytesLimit(nextOptions)!==requestBytesLimit)throw fail('USD continuation request byte limit changed');
    const next=configuration(nextOptions);
    if(!sameTerms(binding,next)||binding.unlimited!==next.unlimited||binding.capMicros!==next.capMicros)throw fail('USD continuation scope changed (ledger, model, rates, allowlist, or cap)');
    validateUsdBudgetBinding(nextOptions.boundState,nextOptions,ledger);validateSavedCost(nextOptions.boundState,ledger);

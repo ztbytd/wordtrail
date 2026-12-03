@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {createHash,randomBytes} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
-import {withUsdBudget,assertUsdBudgetContinuation,canonicalUsdLedger} from './openai-vocabulary-budget.mjs';
+import {withUsdBudget,assertUsdBudgetContinuation,canonicalUsdLedger,resolveUsdRequestBytesLimit} from './openai-vocabulary-budget.mjs';
 import {buildCandidateBank,compactGenerationMessages,normalizeBatch,checkReadyDraft,prepareCompactReview,parseCompactReview,compactGenerationSchema,compactReviewSchema} from './vocabulary-batch-protocol.mjs';
 import {draftItem,readDraftFiles} from './draft-content.mjs';
 import {catalog,readEntries,readBasicWords} from './validate-content.mjs';
@@ -72,9 +72,10 @@ function archiveForTransport({state,existed,stateFile,originalBytes,transport,op
  return {fromProfile:priorProfile,toProfile:transport.profile,archive:{file,sha256:proof.sha256},sourceStateFile:stateFile,sourceStateSha256:currentSHA};
 }
 function sessionBudgetOptions(options,root){
+ resolveUsdRequestBytesLimit(options);
  for(const key of ['model','inputUsdPerMillion','outputUsdPerMillion','allowedReportedModels'])if(options[key]!==undefined&&hash(options[key])!==hash(OPENAI_VOCABULARY_PRICING[key]))throw sessionError('共享session模型或价格不匹配');
  if(options.unlimited!==undefined&&typeof options.unlimited!=='boolean')throw sessionError('共享session unlimited必须为boolean');
- return {...OPENAI_VOCABULARY_PRICING,ledgerFile:localPath(options.ledgerFile||path.join(root,'.local/vocabulary-openai/cost-usd.json'),root),...options.unlimited?{unlimited:true}:{maxUsd:options.maxUsd??.10},...options.unlimited&&options.maxUsd!==undefined&&{maxUsd:options.maxUsd},reconcileApprovedCap:options.reconcileApprovedCap===true};
+ return {...OPENAI_VOCABULARY_PRICING,ledgerFile:localPath(options.ledgerFile||path.join(root,'.local/vocabulary-openai/cost-usd.json'),root),...options.unlimited?{unlimited:true}:{maxUsd:options.maxUsd??.10},...options.unlimited&&options.maxUsd!==undefined&&{maxUsd:options.maxUsd},...options.requestBytesLimit!==undefined&&{full:options.full,requestBytesLimit:options.requestBytesLimit},reconcileApprovedCap:options.reconcileApprovedCap===true};
 }
 // One real USD scope and five FIFO batch lifecycles, including generation and
 // review. Chunk states and their fingerprints remain independent.
@@ -112,6 +113,7 @@ export async function runOpenaiVocabulary(input,options={}){
  shared.assertRun(options);const job=runOpenaiVocabularyRun(input,options,shared);shared.runs.add(job);job.then(()=>shared.runs.delete(job),()=>shared.runs.delete(job));return job;
 }
 async function runOpenaiVocabularyRun(input,options={},shared=null){
+ resolveUsdRequestBytesLimit(options);
  const transport=resolveOpenaiTransport(options),pauseCallbacks=[...new Set([shared?.pauseRequested,options.pauseRequested].filter(value=>value!==undefined))];
  if(pauseCallbacks.some(callback=>typeof callback!=='function'))throw sessionError('pauseRequested必须为同步boolean callback');
  const {root=ROOT,publishedWords={},books=[],basicWords=null,reservedIds=[],fetch=globalThis.fetch,key,now=Date.now,log=()=>{}}=options;
@@ -142,7 +144,7 @@ async function runOpenaiVocabularyRun(input,options={},shared=null){
   const state=existed?JSON.parse(originalBytes.toString('utf8')):{schema:1,kind:'compact-openai-vocabulary',mode,model:OPENAI_VOCABULARY_PRICING.model,fingerprint,protocolHash:pipelineHash,...options.protocolAdapter&&{candidateBankKind:options.protocolAdapter.kind??'custom',requiresClosure:options.protocolAdapter.requiresClosure===true},createdAt:now(),records:{},accepted:[],rejected:[],requestsDispatched:0,humanReviewed:false,publicationApproved:false};
   if(state.kind!=='compact-openai-vocabulary'||state.fingerprint!==fingerprint||state.mode!==mode||state.model!==OPENAI_VOCABULARY_PRICING.model)throw new Error('输入、批次大小、模型、词库或协议已改变，不能复用该状态');
   const transportMigration=archiveForTransport({state,existed,stateFile,originalBytes,transport,options,root});
-  const budgetOptions={...OPENAI_VOCABULARY_PRICING,ledgerFile,...options.unlimited?{unlimited:true}:{maxUsd:options.maxUsd??.10},boundState:existed?state:undefined,reconcileApprovedCap:options.reconcileApprovedCap===true};
+  const budgetOptions={...OPENAI_VOCABULARY_PRICING,ledgerFile,...options.unlimited?{unlimited:true}:{maxUsd:options.maxUsd??.10},...options.requestBytesLimit!==undefined&&{full,requestBytesLimit:options.requestBytesLimit},boundState:existed?state:undefined,reconcileApprovedCap:options.reconcileApprovedCap===true};
   const useBudget=shared?async(config,work)=>{assertUsdBudgetContinuation(shared.guard,config);return work(shared.guard);}:withUsdBudget;
   return await useBudget(budgetOptions,async guard=>{
    const segment=shared?.transportSegment??transportSegment(transport,guard,now);
@@ -258,7 +260,7 @@ async function runOpenaiVocabularyRun(input,options={},shared=null){
 
 export function parseOpenaiArgs(argv){
  const args={limit:20,batchSize:5,concurrency:5,maxRequests:8,maxTokens:40000,maxUsd:.10,mode:'generate',resume:false,full:false,unlimited:false,reconcileApprovedCap:false},explicit=new Set();
- const names={'--input':'input','--run-dir':'runDir','--ledger':'ledgerFile','--limit':'limit','--batch-size':'batchSize','--concurrency':'concurrency','--max-requests':'maxRequests','--max-tokens':'maxTokens','--max-usd':'maxUsd','--mode':'mode'};
+ const names={'--input':'input','--run-dir':'runDir','--ledger':'ledgerFile','--limit':'limit','--batch-size':'batchSize','--concurrency':'concurrency','--max-requests':'maxRequests','--max-tokens':'maxTokens','--max-usd':'maxUsd','--request-bytes-limit':'requestBytesLimit','--mode':'mode'};
  const flags={'--resume':'resume','--full':'full','--no-cost-cap':'unlimited','--reconcile-approved-cap':'reconcileApprovedCap'};
  for(let i=0;i<argv.length;i++){
   const name=argv[i];if(flags[name])args[flags[name]]=true;
@@ -269,6 +271,8 @@ export function parseOpenaiArgs(argv){
  if(args.unlimited){if(explicit.has('maxUsd'))throw new Error('--no-cost-cap 不能与 --max-usd 同时使用');delete args.maxUsd;}
  if(args.full)for(const [name,value] of Object.entries({limit:20000,maxRequests:50000,maxTokens:200000000}))if(!explicit.has(name))args[name]=value;
  for(const [name,max] of Object.entries({limit:args.full?20000:100,batchSize:5,concurrency:5,maxRequests:args.full?50000:100,maxTokens:args.full?200000000:1000000}))args[name]=positive(args[name],name,max);
+ if(args.requestBytesLimit!==undefined)args.requestBytesLimit=positive(args.requestBytesLimit,'requestBytesLimit',128000);
+ resolveUsdRequestBytesLimit(args);
  return args;
 }
 export async function main(argv=process.argv.slice(2),env=process.env){
