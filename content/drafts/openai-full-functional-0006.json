@@ -1,0 +1,228 @@
+[
+  {
+    "id": "until",
+    "word": "until",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ənˈtɪl/",
+      "uk": "/ənˈtɪl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "until",
+        "pos": "prep.",
+        "meaning": "直到",
+        "contexts": [
+          {
+            "cloze": "The doors will not open ____ noon; visitors can first enter at exactly twelve.",
+            "translation": "大门直到中午才会打开；访客最早可在十二点整进入。",
+            "level": 1
+          },
+          {
+            "cloze": "No payments are due ____ Monday; the first payment falls due that morning.",
+            "translation": "直到星期一才有款项到期；第一笔款项于当天上午到期。",
+            "level": 2
+          },
+          {
+            "cloze": "The alarm must stay silent ____ midnight; it must first sound at exactly twelve.",
+            "translation": "警报器必须直到午夜都保持静默；它必须在午夜十二点整首次鸣响。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "to",
+          "upon",
+          "on"
+        ],
+        "collocations": [
+          "until noon",
+          "until Monday",
+          "until midnight"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "till",
+    "word": "till",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/tɪl/",
+      "uk": "/tɪl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "till",
+        "pos": "prep.",
+        "meaning": "直到",
+        "contexts": [
+          {
+            "cloze": "The shop stays open from dawn ____ dusk, closing exactly when the sun sets.",
+            "translation": "这家商店从黎明一直营业到黄昏，太阳落山时准时关门。",
+            "level": 1
+          },
+          {
+            "cloze": "Keep stirring continuously ____ noon, and stop exactly when the clock strikes twelve.",
+            "translation": "持续搅拌直到中午，时钟敲响十二点时立即停止。",
+            "level": 2
+          },
+          {
+            "cloze": "The vigil runs from sunset ____ midnight, ending precisely at twelve that night.",
+            "translation": "守夜活动从日落持续到午夜，在当晚十二点整结束。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "for",
+          "by",
+          "from"
+        ],
+        "collocations": [
+          "till noon",
+          "from dawn till dusk",
+          "till midnight"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "while",
+    "word": "while",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/waɪl/",
+      "uk": "/waɪl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "while",
+        "pos": "conj.",
+        "meaning": "当某事发生时",
+        "contexts": [
+          {
+            "cloze": "Never use your phone ____ driving; pull over and stop before making calls.",
+            "translation": "开车时切勿使用手机；打电话前先靠边停车。",
+            "level": 1
+          },
+          {
+            "cloze": "Keep the lid closed ____ blending; open it only after the blades stop spinning.",
+            "translation": "搅拌时保持盖子闭合；等刀片停止转动后再打开。",
+            "level": 2
+          },
+          {
+            "cloze": "Stay seated ____ eating; stand up only after you have swallowed your final mouthful.",
+            "translation": "吃东西时保持坐姿；咽下最后一口后再站起来。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "whether",
+          "than",
+          "because"
+        ],
+        "collocations": [
+          "while driving",
+          "while eating",
+          "while waiting"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whilst",
+    "word": "whilst",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/waɪlst/",
+      "uk": "/waɪlst/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "whilst",
+        "pos": "conj.",
+        "meaning": "当...的时候",
+        "contexts": [
+          {
+            "cloze": "____ waiting for the bus, I counted taxis until the bus finally arrived.",
+            "translation": "在等公共汽车的时候，我数着出租车，直到公共汽车终于到站。",
+            "level": 1
+          },
+          {
+            "cloze": "____ crossing the bridge, we paused halfway across to let a cyclist pass.",
+            "translation": "过桥的时候，我们在桥中间停下来，让一位骑自行车的人先过去。",
+            "level": 2
+          },
+          {
+            "cloze": "She burned her hand ____ removing a hot tray, just as it left the oven.",
+            "translation": "她取出滚烫的托盘时烫伤了手，就在托盘刚离开烤箱的那一刻。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "because",
+          "than",
+          "or"
+        ],
+        "collocations": [
+          "whilst waiting",
+          "whilst working",
+          "whilst travelling"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ai",
+    "word": "AI",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌeɪ ˈaɪ/",
+      "uk": "/ˌeɪ ˈaɪ/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "ai",
+        "pos": "abbr.",
+        "meaning": "人工智能",
+        "contexts": [
+          {
+            "cloze": "The abbreviation ____ stands for artificial intelligence, not the Internet of Things.",
+            "translation": "这个缩写代表人工智能，而不是物联网。",
+            "level": 1
+          },
+          {
+            "cloze": "Unlike device networking, ____ focuses on simulating human intelligence, including reasoning and language understanding.",
+            "translation": "与设备联网不同，人工智能侧重于模拟人类智能，包括推理和语言理解。",
+            "level": 2
+          },
+          {
+            "cloze": "Machine learning is a branch of ____, the field of creating systems that mimic intelligence.",
+            "translation": "机器学习是人工智能的一个分支，人工智能这一领域致力于创建模拟智能的系统。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "iot",
+          "tv",
+          "atm"
+        ],
+        "collocations": [
+          "AI systems",
+          "AI research",
+          "AI technology"
+        ]
+      }
+    ]
+  }
+]

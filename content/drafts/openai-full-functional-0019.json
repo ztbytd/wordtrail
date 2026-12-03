@@ -1,0 +1,224 @@
+[
+  {
+    "id": "furthermore",
+    "word": "furthermore",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌfɝːðɚˈmɔːr/",
+      "uk": "/ˌfɜːðəˈmɔː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "furthermore",
+        "pos": "adv.",
+        "meaning": "此外",
+        "contexts": [
+          {
+            "cloze": "Every square has four equal sides; ____, all four of its angles are always right angles.",
+            "translation": "每个正方形都有四条等长的边；此外，它的四个角始终都是直角。",
+            "level": 1
+          },
+          {
+            "cloze": "Every cube always has six square faces; ____, it always has exactly twelve edges.",
+            "translation": "每个立方体始终都有六个正方形的面；此外，它始终都恰好有十二条棱。",
+            "level": 2
+          },
+          {
+            "cloze": "Water molecules always contain oxygen; ____, each molecule always contains exactly two hydrogen atoms.",
+            "translation": "水分子始终含有氧元素；此外，每个水分子始终都恰好含有两个氢原子。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "lately",
+          "shortly",
+          "namely"
+        ],
+        "collocations": [
+          "and furthermore"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "goodbye",
+    "word": "goodbye",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɡʊdˈbaɪ/",
+      "uk": "/ˌɡʊdˈbaɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "goodbye",
+        "pos": "interj.",
+        "meaning": "再见",
+        "contexts": [
+          {
+            "cloze": "We say ____ to mean farewell when leaving, not to greet someone arriving.",
+            "translation": "我们离开时说再见来告别，而不是用它来迎接刚到的人。",
+            "level": 1
+          },
+          {
+            "cloze": "The parting word ____ ends this call; it neither greets nor answers a question.",
+            "translation": "告别用语“再见”结束了这次通话；它既不是问候，也不是对问题的回答。",
+            "level": 2
+          },
+          {
+            "cloze": "At departure, ____ is a farewell, unlike a greeting used when people first meet.",
+            "translation": "离开时说的“再见”是告别语，不同于人们初次见面时使用的问候语。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hi",
+          "hello",
+          "yes"
+        ],
+        "collocations": [
+          "goodbye for now",
+          "goodbye, everyone",
+          "goodbye and good luck"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hardly",
+    "word": "hardly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈhɑːrdli/",
+      "uk": "/ˈhɑːdli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hardly",
+        "pos": "adv.",
+        "meaning": "刚刚",
+        "contexts": [
+          {
+            "cloze": "____ had I closed my eyes when the alarm rang a second later.",
+            "translation": "我刚刚闭上眼睛，一秒钟后闹钟就响了。",
+            "level": 1
+          },
+          {
+            "cloze": "____ had the train stopped when its doors opened almost immediately.",
+            "translation": "火车刚刚停下，车门几乎马上就打开了。",
+            "level": 2
+          },
+          {
+            "cloze": "____ had the speech begun when a microphone failed within seconds.",
+            "translation": "演讲刚刚开始，几秒内一个麦克风就出了故障。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "merely",
+          "gradually",
+          "probably"
+        ],
+        "collocations": [
+          "hardly had ... when ...",
+          "hardly ... before ..."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "he",
+    "word": "he",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hiː/",
+      "uk": "/hiː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "he",
+        "pos": "pron.",
+        "meaning": "他",
+        "contexts": [
+          {
+            "cloze": "My brother says ____ is the tallest boy in his class.",
+            "translation": "我哥哥说他是班上最高的男孩。",
+            "level": 1
+          },
+          {
+            "cloze": "According to my father, ____ has two sons and a daughter.",
+            "translation": "据我父亲说，他有两个儿子和一个女儿。",
+            "level": 2
+          },
+          {
+            "cloze": "Although my uncle works late, ____ does the cooking for his wife.",
+            "translation": "虽然我叔叔工作到很晚，但他还是为妻子做饭。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "i",
+          "me",
+          "herself"
+        ],
+        "collocations": [
+          "he is",
+          "he has",
+          "he does"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hello",
+    "word": "hello",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/həˈloʊ/",
+      "uk": "/həˈləʊ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hello",
+        "pos": "interj.",
+        "meaning": "你好（招呼）",
+        "contexts": [
+          {
+            "cloze": "As a greeting, not an answer, she said \"____\" when the visitors arrived.",
+            "translation": "访客到来时，她说了声“你好”，这是问候，而不是回答。",
+            "level": 1
+          },
+          {
+            "cloze": "He opened the call with \"____,\" a greeting rather than an answer or farewell.",
+            "translation": "他以一声“你好”开始通话，这是问候，而不是回答或告别。",
+            "level": 2
+          },
+          {
+            "cloze": "Children practiced saying \"____\" as a greeting upon arrival, saving farewells and answers for later.",
+            "translation": "孩子们练习到来时说“你好”打招呼，告别和回答则留到之后再练。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "goodbye",
+          "yes",
+          "no"
+        ],
+        "collocations": [
+          "say hello",
+          "hello everyone",
+          "hello there"
+        ]
+      }
+    ]
+  }
+]

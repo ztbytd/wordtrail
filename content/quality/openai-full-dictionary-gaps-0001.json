@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "stage": "dictionary-gaps",
+  "chunk": "0001",
+  "manifestHash": "92566461185e938f10aef233ae007639d24733f58cc776662cddfd2a8b23d245",
+  "stateHash": "c73140aa0be866a89e4f3966322fc29039a934b86b96ae0c473db6260dd8546d",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "resume_e9f7b5b6",
+      "entryHash": "f5e734d38201ac77f1197d402ca1306f5d4971098960ed93c275a805dd2f6158",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04028",
+          "bookId": "cet4",
+          "scopeStatus": "extracted-count-review",
+          "raw": "résumé",
+          "headword": "résumé",
+          "variants": [],
+          "homograph": null,
+          "page": 111,
+          "pdfPage": 116,
+          "grade": "cet4"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04028",
+          "bookId": "cet6",
+          "scopeStatus": "extracted-count-review",
+          "raw": "résumé",
+          "headword": "résumé",
+          "variants": [],
+          "homograph": null,
+          "page": 111,
+          "pdfPage": 116,
+          "grade": "cet4"
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "cliche_d1cf773c",
+      "entryHash": "b0c3472c248f97d0e80ea81dd225fb3be37b9a2f31f4878c6177a6333abddacf",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00914",
+          "bookId": "cet6",
+          "scopeStatus": "extracted-count-review",
+          "raw": "★cliché",
+          "headword": "cliché",
+          "variants": [],
+          "homograph": null,
+          "page": 37,
+          "pdfPage": 42,
+          "grade": "cet6"
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00914",
+          "bookId": "cet6",
+          "scopeStatus": "extracted-count-review",
+          "raw": "★cliché",
+          "headword": "cliché",
+          "variants": [],
+          "homograph": null,
+          "page": 37,
+          "pdfPage": 42,
+          "grade": "cet6"
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "cafe_850f7dc4",
+      "entryHash": "1f3d9051d12a7769068a6c530e69f40c02e194c1470bf3052c385dac06c700d4",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00386",
+          "bookId": "gd-upgrade",
+          "scopeStatus": "extracted",
+          "raw": "café",
+          "headword": "café",
+          "variants": [],
+          "homograph": null,
+          "page": 26,
+          "pdfPage": 28,
+          "grade": "entry"
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "e-hailing",
+      "entryHash": "7921f433e52046fde8ed10e3801a292037c2433a9170559279543dd0a303d821",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00883",
+          "bookId": "gd-upgrade",
+          "scopeStatus": "extracted",
+          "raw": "E-hailing",
+          "headword": "E-hailing",
+          "variants": [],
+          "homograph": null,
+          "page": 32,
+          "pdfPage": 34,
+          "grade": "entry"
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

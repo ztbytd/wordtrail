@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "stage": "source-anomaly",
+  "chunk": "0001",
+  "manifestHash": "3f64f561e9db7429833b9ee0a365c6d12063188069d30194f33baf5425e3ea29",
+  "stateHash": "0c757b4824c9c02f6282bac47985f156e4fb80e5b6fd89ebfd3e869d85944d1a",
+  "provisional": true,
+  "sourceSenseBindingStatus": "printed-variant-unresolved",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "celsius",
+      "entryHash": "1832b38383b76bad9c28c11fa6b93f61346fe09012bea922c774266c54057698",
+      "status": "needs-repair",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00798",
+          "bookId": "cet4",
+          "scopeStatus": "extracted-count-review",
+          "raw": "Celsius/Ｇcius",
+          "headword": "Celsius",
+          "variants": [
+            "Celcius"
+          ],
+          "homograph": null,
+          "page": 34,
+          "pdfPage": 39,
+          "grade": "cet4",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "Celsius/-cius",
+            "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00798",
+          "bookId": "cet6",
+          "scopeStatus": "extracted-count-review",
+          "raw": "Celsius/Ｇcius",
+          "headword": "Celsius",
+          "variants": [
+            "Celcius"
+          ],
+          "homograph": null,
+          "page": 34,
+          "pdfPage": 39,
+          "grade": "cet4",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "Celsius/-cius",
+            "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+          }
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "sober",
+      "entryHash": "9e7e6c98818d4e599b9dab7701d91dcd385a8d0cc98a38cd36c7d8ac39c4a68d",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04400",
+          "bookId": "cet6",
+          "scopeStatus": "extracted-count-review",
+          "raw": "★sober/Ｇre",
+          "headword": "sober",
+          "variants": [
+            "sobre"
+          ],
+          "homograph": null,
+          "page": 120,
+          "pdfPage": 125,
+          "grade": "cet6",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "sober/-re",
+            "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:04400",
+          "bookId": "cet6",
+          "scopeStatus": "extracted-count-review",
+          "raw": "★sober/Ｇre",
+          "headword": "sober",
+          "variants": [
+            "sobre"
+          ],
+          "homograph": null,
+          "page": 120,
+          "pdfPage": 125,
+          "grade": "cet6",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "sober/-re",
+            "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+          }
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

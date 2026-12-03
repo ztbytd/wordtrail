@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "stage": "functional",
+  "chunk": "0007",
+  "manifestHash": "236f48c695415dda8efdeccb49a0a46340394118d99933a82dc4b43887019aef",
+  "stateHash": "f1fa3da551933594643f87f35f5323815443abbf2cc76ebeb8a5a3a646d99268",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "atm",
+      "entryHash": "0412cf422477983c3cd3df818ddc6834adbbdcfd3704c69863edd3c59fea5d6b",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00179",
+          "bookId": "gd-upgrade",
+          "raw": "ATM/Automatic Teller Machine",
+          "sourceId": "hvet-english-2021"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "iot",
+      "entryHash": "2bf05971483cc96cf41dc0f25cf0e7862e173870610e7df5bbe17b85bb7a1dbc",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01427",
+          "bookId": "gd-upgrade",
+          "raw": "*IOT/Internet of things",
+          "sourceId": "hvet-english-2021"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "mr",
+      "entryHash": "61d9e476a7af1417e80dc3d8bfa45255f4e66c7496183830934c045bcdb29563",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:01717",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:01717",
+          "raw": "Mr/Mrs/Ms",
+          "headword": "Mr",
+          "page": 43,
+          "pdfPage": 45,
+          "grade": "entry",
+          "variants": [
+            "Mrs",
+            "Ms"
+          ],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:01717",
+            "raw": "Mr/Mrs/Ms",
+            "headword": "Mr",
+            "page": 43,
+            "pdfPage": 45,
+            "grade": "entry",
+            "variants": [
+              "Mrs",
+              "Ms"
+            ],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "mrs",
+      "entryHash": "33c0b59b7a333818ffeab0487b77f95f936fbd3f5a2d02f591d096f05ac9192e",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:01717",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:01717",
+          "raw": "Mr/Mrs/Ms",
+          "headword": "Mr",
+          "page": 43,
+          "pdfPage": 45,
+          "grade": "entry",
+          "variants": [
+            "Mrs",
+            "Ms"
+          ],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:01717",
+            "raw": "Mr/Mrs/Ms",
+            "headword": "Mr",
+            "page": 43,
+            "pdfPage": 45,
+            "grade": "entry",
+            "variants": [
+              "Mrs",
+              "Ms"
+            ],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "ms",
+      "entryHash": "4c833d8d5e2957980aed19f56cf13d0afa2b0a0790ce91a344d4646ec5c67062",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:01717",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:01717",
+          "raw": "Mr/Mrs/Ms",
+          "headword": "Mr",
+          "page": 43,
+          "pdfPage": 45,
+          "grade": "entry",
+          "variants": [
+            "Mrs",
+            "Ms"
+          ],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:01717",
+            "raw": "Mr/Mrs/Ms",
+            "headword": "Mr",
+            "page": 43,
+            "pdfPage": 45,
+            "grade": "entry",
+            "variants": [
+              "Mrs",
+              "Ms"
+            ],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

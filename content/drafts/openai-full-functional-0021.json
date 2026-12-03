@@ -1,0 +1,227 @@
+[
+  {
+    "id": "herself",
+    "word": "herself",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɜːrˈself/",
+      "uk": "/hɜːˈself/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "herself",
+        "pos": "pron.",
+        "meaning": "她自己",
+        "contexts": [
+          {
+            "cloze": "She saw ____ in the mirror, not another person.",
+            "translation": "她在镜子里看到的是她自己，而不是别人。",
+            "level": 1
+          },
+          {
+            "cloze": "She taught ____ to swim, without lessons or help from anyone.",
+            "translation": "她没有上课，也没有得到任何人的帮助，自己学会了游泳。",
+            "level": 2
+          },
+          {
+            "cloze": "The girl accidentally cut ____ while trimming her own fingernails.",
+            "translation": "那个女孩修剪自己的指甲时，不小心割伤了自己。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ourselves",
+          "itself",
+          "himself"
+        ],
+        "collocations": [
+          "by herself",
+          "teach herself",
+          "introduce herself"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hi",
+    "word": "hi",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/haɪ/",
+      "uk": "/haɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hi",
+        "pos": "interj.",
+        "meaning": "嗨（问候）",
+        "contexts": [
+          {
+            "cloze": "Use '____' as a friendly greeting when friends arrive, not as an answer or farewell.",
+            "translation": "朋友到来时，用“嗨”友好地打招呼，而不是用来回答问题或道别。",
+            "level": 1
+          },
+          {
+            "cloze": "The greeting '____' opens an informal conversation; it does not mean agreement, refusal, or farewell.",
+            "translation": "“嗨”这句问候语用于开启非正式交谈，并不表示同意、拒绝或道别。",
+            "level": 2
+          },
+          {
+            "cloze": "Her message began with the greeting '____', welcoming me rather than answering a question or saying farewell.",
+            "translation": "她的信息以“嗨”这句问候开头，表示欢迎我，而不是回答问题或道别。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "goodbye",
+          "no",
+          "yes"
+        ],
+        "collocations": [
+          "say hi",
+          "hi there",
+          "hi everyone"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "him",
+    "word": "him",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɪm/",
+      "uk": "/hɪm/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "him",
+        "pos": "pron.",
+        "meaning": "他",
+        "contexts": [
+          {
+            "cloze": "My brother needed help, so I gave ____ a hand.",
+            "translation": "我哥哥需要帮助，所以我帮了他一把。",
+            "level": 1
+          },
+          {
+            "cloze": "The boy lost his ticket, so I lent ____ mine.",
+            "translation": "那个男孩把票弄丢了，所以我把自己的票借给了他。",
+            "level": 2
+          },
+          {
+            "cloze": "My father was waiting outside, but I could not see ____.",
+            "translation": "我父亲正在外面等着，但我看不见他。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "she",
+          "we",
+          "himself"
+        ],
+        "collocations": [
+          "give him a hand",
+          "listen to him",
+          "help him"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "himself",
+    "word": "himself",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɪmˈsɛlf/",
+      "uk": "/hɪmˈself/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "himself",
+        "pos": "pron.",
+        "meaning": "他自己",
+        "contexts": [
+          {
+            "cloze": "The boy saw ____ in the mirror and recognized his own face, not another person's.",
+            "translation": "男孩在镜子里看到了他自己，认出那是自己的脸，而不是别人的。",
+            "level": 1
+          },
+          {
+            "cloze": "The man introduced ____ to the class, giving his own name rather than anyone else's.",
+            "translation": "那名男子向全班介绍他自己，报的是自己的名字，而不是别人的。",
+            "level": 2
+          },
+          {
+            "cloze": "The boy did his homework by ____, without anyone helping him.",
+            "translation": "男孩独自完成了家庭作业，没有任何人帮助他。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "oneself",
+          "itself",
+          "someone"
+        ],
+        "collocations": [
+          "by himself",
+          "introduce himself",
+          "look at himself"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "his",
+    "word": "his",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɪz/",
+      "uk": "/hɪz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "his",
+        "pos": "det.",
+        "meaning": "他的",
+        "contexts": [
+          {
+            "cloze": "Tom owns only one bicycle; this is ____ bicycle, not mine.",
+            "translation": "汤姆只有一辆自行车；这是他的自行车，不是我的。",
+            "level": 1
+          },
+          {
+            "cloze": "Ben bought this coat for himself, so it is ____ coat, not mine.",
+            "translation": "本给自己买了这件外套，所以这是他的外套，不是我的。",
+            "level": 2
+          },
+          {
+            "cloze": "Only David owns this house; I rent it from him because it is ____ property.",
+            "translation": "这栋房子只属于戴维；我向他租住，因为这是他的房产。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ten",
+          "fifty",
+          "sixty"
+        ],
+        "collocations": [
+          "his bicycle",
+          "his coat",
+          "his property"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "now",
+    "word": "now",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/naʊ/",
+      "uk": "/naʊ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "now",
+        "pos": "adv.",
+        "meaning": "现在",
+        "contexts": [
+          {
+            "cloze": "The live clock shows exactly noon right ____, not the time recorded yesterday.",
+            "translation": "此刻，实时时钟显示正午十二点，而不是昨天记录的时间。",
+            "level": 1
+          },
+          {
+            "cloze": "Please answer right ____; I need your decision this instant, not tomorrow.",
+            "translation": "请现在就回答；我此刻就需要你的决定，不能等到明天。",
+            "level": 2
+          },
+          {
+            "cloze": "Until ____, nobody has entered this sealed room; I am opening it for the first time.",
+            "translation": "直到现在，还没有人进入过这间密封的房间；我正在首次打开它。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rarely",
+          "likewise",
+          "furthermore"
+        ],
+        "collocations": [
+          "right now",
+          "until now",
+          "now or never"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nowhere",
+    "word": "nowhere",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈnoʊwer/",
+      "uk": "/ˈnəʊweə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "nowhere",
+        "pos": "adv.",
+        "meaning": "无处",
+        "contexts": [
+          {
+            "cloze": "With all shelters closed and every hotel full, there was ____ to sleep.",
+            "translation": "所有收容所都关门了，每家旅馆也都客满，因此无处过夜。",
+            "level": 1
+          },
+          {
+            "cloze": "With every locker full and the cloakroom closed, there was ____ to store our bags.",
+            "translation": "每个储物柜都满了，衣帽寄存处也关门了，我们无处存放行李。",
+            "level": 2
+          },
+          {
+            "cloze": "Every parking lot was full, and street parking was forbidden, leaving ____ to park.",
+            "translation": "所有停车场都满了，街边又禁止停车，因此无处停车。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "soon",
+          "otherwise",
+          "thus"
+        ],
+        "collocations": [
+          "nowhere to go",
+          "nowhere to stay",
+          "nowhere to hide"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "o'clock",
+    "word": "o'clock",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈklɑːk/",
+      "uk": "/əˈklɒk/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "o'clock",
+        "pos": "adv.",
+        "meaning": "点钟",
+        "contexts": [
+          {
+            "cloze": "The train leaves at six ____ sharp, exactly sixty minutes after five.",
+            "translation": "火车六点钟准时发车，正好是五点过后六十分钟。",
+            "level": 1
+          },
+          {
+            "cloze": "It is now twelve ____ exactly, with both clock hands pointing straight upward.",
+            "translation": "现在正好十二点钟，时针和分针都竖直朝上。",
+            "level": 2
+          },
+          {
+            "cloze": "At three ____ sharp, the minute hand points upward and the hour hand right.",
+            "translation": "三点钟整，分针朝上，时针朝右。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "first",
+          "once",
+          "always"
+        ],
+        "collocations": [
+          "at six o'clock",
+          "seven o'clock sharp",
+          "about eight o'clock"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "of",
+    "word": "of",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əv/, /ʌv/",
+      "uk": "/əv/, /ʌv/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "of",
+        "pos": "prep.",
+        "meaning": "的",
+        "contexts": [
+          {
+            "cloze": "The diameter ____ this circle passes through its center and joins two points on its circumference.",
+            "translation": "这个圆的直径经过圆心，并连接圆周上的两个点。",
+            "level": 1
+          },
+          {
+            "cloze": "The square root ____ nine is three, because three multiplied by itself equals nine.",
+            "translation": "九的平方根是三，因为三乘以自身等于九。",
+            "level": 2
+          },
+          {
+            "cloze": "The capital ____ France is Paris, the city where the French national government is based.",
+            "translation": "法国的首都是巴黎，法国中央政府就设在那里。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "with",
+          "at",
+          "towards"
+        ],
+        "collocations": [
+          "the diameter of a circle",
+          "the square root of nine",
+          "the capital of France"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "on",
+    "word": "on",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɑːn/",
+      "uk": "/ɒn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "on",
+        "pos": "prep.",
+        "meaning": "在上面",
+        "contexts": [
+          {
+            "cloze": "The book lies flat ____ the solid desk, supported entirely by its top surface.",
+            "translation": "书平放在结实的书桌上，完全由桌面支撑着。",
+            "level": 1
+          },
+          {
+            "cloze": "The vase stands ____ the shelf, its base resting against the shelf's upper surface.",
+            "translation": "花瓶立在架子上，底座贴着架子的上表面。",
+            "level": 2
+          },
+          {
+            "cloze": "The rug lies flat ____ the floor, with its underside touching the tiles.",
+            "translation": "地毯平铺在地板上，底面贴着地砖。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "through",
+          "between",
+          "among"
+        ],
+        "collocations": [
+          "on the table",
+          "on the floor",
+          "on the shelf"
+        ]
+      }
+    ]
+  }
+]

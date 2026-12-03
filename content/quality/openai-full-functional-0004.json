@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "stage": "functional",
+  "chunk": "0004",
+  "manifestHash": "236f48c695415dda8efdeccb49a0a46340394118d99933a82dc4b43887019aef",
+  "stateHash": "da5a1a2ca08fc51ccc1d490825abe852ef1860f3d0fea261be54c80202ef5ab2",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "i",
+      "entryHash": "7918621fdc94d9cdf0e8549fe0741803f45af2c0ac1504abfd2aa38669e32cae",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "entryId": "cet-english-2016:02444",
+          "bookId": "cet4",
+          "raw": "I",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "entryId": "cet-english-2016:02444",
+          "bookId": "cet6",
+          "raw": "I",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01337",
+          "bookId": "gd-upgrade",
+          "raw": "I",
+          "sourceId": "hvet-english-2021"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "it",
+      "entryHash": "79ca8d2ea37d84d0107260debfc59ad52dda6e6c8b17d65bfd3a8b9f4190eab3",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "entryId": "cet-english-2016:02648",
+          "bookId": "cet4",
+          "raw": "it",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "entryId": "cet-english-2016:02648",
+          "bookId": "cet6",
+          "raw": "it",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01431",
+          "bookId": "gd-upgrade",
+          "raw": "it",
+          "sourceId": "hvet-english-2021"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "it_abbreviation",
+      "entryHash": "5d550d255abcfb3b5eb112372a4c1c57d0cd23f85658d2d29e6f4d95a5871e81",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01432",
+          "bookId": "gd-upgrade",
+          "raw": "IT/information technology",
+          "sourceId": "hvet-english-2021"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "may",
+      "entryHash": "f219ec581b4b515f877719689f9fe3205b9ffca2d0fa32d8628cf658e6922e04",
+      "status": "needs-repair",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "entryId": "cet-english-2016:02985",
+          "bookId": "cet4",
+          "raw": "may",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "entryId": "cet-english-2016:02985",
+          "bookId": "cet6",
+          "raw": "may",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01622",
+          "bookId": "gd-upgrade",
+          "raw": "may",
+          "sourceId": "hvet-english-2021"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "often",
+      "entryHash": "9d1faf61c7100d552ede324b68018d05614efa775e9a096d75465c12f21dc923",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "entryId": "cet-english-2016:03313",
+          "bookId": "cet4",
+          "raw": "often/oftentimes",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "entryId": "cet-english-2016:03313",
+          "bookId": "cet6",
+          "raw": "often/oftentimes",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01814",
+          "bookId": "gd-upgrade",
+          "raw": "often",
+          "sourceId": "hvet-english-2021"
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

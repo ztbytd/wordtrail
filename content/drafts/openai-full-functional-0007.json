@@ -1,0 +1,235 @@
+[
+  {
+    "id": "atm",
+    "word": "ATM",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌeɪ tiː ˈem/",
+      "uk": "/ˌeɪ tiː ˈem/"
+    },
+    "forms": [
+      "ATMs"
+    ],
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "atm",
+        "pos": "abbr.",
+        "meaning": "自动取款机",
+        "contexts": [
+          {
+            "cloze": "The ____ dispenses banknotes after customers insert a bank card and enter their PIN.",
+            "translation": "顾客插入银行卡并输入密码后，这台自动取款机就会吐出纸币。",
+            "level": 1
+          },
+          {
+            "cloze": "Insert your bank card into the ____ and withdraw cash directly from your account.",
+            "translation": "将银行卡插入自动取款机，即可直接从账户中提取现金。",
+            "level": 2
+          },
+          {
+            "cloze": "This ____ has a cash dispenser and lets customers check their bank balances.",
+            "translation": "这台自动取款机设有出钞口，还能让顾客查询银行账户余额。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "pc",
+          "iot",
+          "bbq"
+        ],
+        "collocations": [
+          "withdraw cash from an ATM",
+          "an ATM withdrawal",
+          "an ATM receipt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "iot",
+    "word": "IOT",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌaɪ oʊ ˈtiː/",
+      "uk": "/ˌaɪ əʊ ˈtiː/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "iot",
+        "pos": "abbr.",
+        "meaning": "物联网",
+        "contexts": [
+          {
+            "cloze": "____ stands for Internet of Things, a network of connected physical objects.",
+            "translation": "物联网是其英文全称的缩写，指由相互连接的实物组成的网络。",
+            "level": 1
+          },
+          {
+            "cloze": "In ____, everyday objects exchange data online, forming the Internet of Things.",
+            "translation": "在物联网中，日常物品通过互联网交换数据，形成万物互联的网络。",
+            "level": 2
+          },
+          {
+            "cloze": "____ links sensors and appliances online; its full name is Internet of Things.",
+            "translation": "物联网通过互联网连接传感器和电器；这个缩写的英文全称意为物联网。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tv",
+          "atm",
+          "apt_2259caae"
+        ],
+        "collocations": [
+          "IOT devices",
+          "IOT sensors",
+          "IOT networks"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mr",
+    "word": "Mr",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈmɪstər/",
+      "uk": "/ˈmɪstə/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "mr",
+        "pos": "abbr.",
+        "meaning": "先生（姓氏前的头衔）",
+        "contexts": [
+          {
+            "cloze": "Address this man as ____ Brown, using his surname after the title.",
+            "translation": "称呼这位男士为布朗先生，把他的姓放在头衔后面。",
+            "level": 1
+          },
+          {
+            "cloze": "The man's surname is Smith; put the title ____ immediately before it.",
+            "translation": "这位男士姓史密斯；把“先生”这一头衔紧放在他的姓前面。",
+            "level": 2
+          },
+          {
+            "cloze": "For a man named James Wilson, use ____ Wilson as his title and surname.",
+            "translation": "对于一位名叫詹姆斯·威尔逊的男士，用“威尔逊先生”这一头衔加姓氏的形式称呼他。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "mrs",
+          "a_m_7b455f2d",
+          "p_m_36e11c18"
+        ],
+        "collocations": [
+          "Mr Brown",
+          "Mr Smith",
+          "Mr Wilson"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mrs",
+    "word": "Mrs",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈmɪsɪz/",
+      "uk": "/ˈmɪsɪz/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "mrs",
+        "pos": "abbr.",
+        "meaning": "夫人（姓氏前的头衔）",
+        "contexts": [
+          {
+            "cloze": "She uses ____ Wilson, choosing a title that explicitly signals marriage rather than leaving it unspecified.",
+            "translation": "她使用“威尔逊夫人”这一称呼，选择明确表明已婚身份的头衔，而不让婚姻状况含糊不明。",
+            "level": 1
+          },
+          {
+            "cloze": "Address her as ____ Patel, using the female title that specifically indicates she is married.",
+            "translation": "请称呼她为“帕特尔夫人”，使用这个专门表明她已婚的女性头衔。",
+            "level": 2
+          },
+          {
+            "cloze": "Write ____ before her surname; this female title explicitly identifies her as a married woman.",
+            "translation": "在她的姓氏前写上“夫人”这一头衔；这个女性头衔明确表明她是一位已婚女性。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "mr",
+          "ms",
+          "pc"
+        ],
+        "collocations": [
+          "Mrs Wilson",
+          "Mrs Patel",
+          "Dear Mrs Green"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ms",
+    "word": "Ms",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/mɪz/",
+      "uk": "/mɪz/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "ms",
+        "pos": "abbr.",
+        "meaning": "女士（姓氏前的头衔）",
+        "contexts": [
+          {
+            "cloze": "For unmarried women, use the title ____ before their surname.",
+            "translation": "对于未婚女性，在她们的姓氏前使用“女士”这一头衔。",
+            "level": 1
+          },
+          {
+            "cloze": "Never married, she uses ____ Patel as her formal title.",
+            "translation": "她从未结婚，正式称谓是“帕特尔女士”。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike marriage-specific titles, ____ precedes a woman's surname without revealing her marital status.",
+            "translation": "与表明婚姻状况的头衔不同，“女士”放在女性姓氏前，不透露她的婚姻状况。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "mrs",
+          "apt_2259caae",
+          "p_m_36e11c18"
+        ],
+        "collocations": [
+          "Ms Chen",
+          "Ms Patel",
+          "Dear Ms Smith"
+        ]
+      }
+    ]
+  }
+]

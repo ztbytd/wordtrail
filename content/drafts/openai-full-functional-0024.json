@@ -1,0 +1,237 @@
+[
+  {
+    "id": "lately",
+    "word": "lately",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈleɪtli/",
+      "uk": "/ˈleɪtli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "lately",
+        "pos": "adv.",
+        "meaning": "近来",
+        "contexts": [
+          {
+            "cloze": "Only ____ have I started sleeping well; before this week, I woke hourly.",
+            "translation": "我最近才开始睡得安稳；这周之前，我每小时都会醒一次。",
+            "level": 1
+          },
+          {
+            "cloze": "Until ____, the museum charged admission; it became free just last week.",
+            "translation": "直到最近，这家博物馆还收门票；就在上周才开始免费开放。",
+            "level": 2
+          },
+          {
+            "cloze": "It is only ____ that she has worn glasses, starting just this month.",
+            "translation": "她最近才戴上眼镜，就是从这个月开始的。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "already",
+          "moreover",
+          "furthermore"
+        ],
+        "collocations": [
+          "until lately",
+          "only lately",
+          "have lately noticed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lest",
+    "word": "lest",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/lest/",
+      "uk": "/lest/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "lest",
+        "pos": "conj.",
+        "meaning": "以免",
+        "contexts": [
+          {
+            "cloze": "Keep your voice down ____ the sleeping baby wake and start crying.",
+            "translation": "说话小声点，以免熟睡的宝宝醒来哭闹。",
+            "level": 1
+          },
+          {
+            "cloze": "Hide the spare key carefully ____ a burglar find it and enter the house.",
+            "translation": "把备用钥匙藏好，以免窃贼找到后进屋。",
+            "level": 2
+          },
+          {
+            "cloze": "Check the address before posting ____ the parcel go to the wrong house.",
+            "translation": "寄出前核对一下地址，以免包裹被送错人家。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "because",
+          "although",
+          "whereas"
+        ],
+        "collocations": [
+          "lest anyone notice",
+          "lest anyone forget",
+          "lest there be any doubt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "likewise",
+    "word": "likewise",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈlaɪkwaɪz/",
+      "uk": "/ˈlaɪkwaɪz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "likewise",
+        "pos": "adv.",
+        "meaning": "同样地",
+        "contexts": [
+          {
+            "cloze": "One twin waved first; by doing ____, the other matched her gesture exactly.",
+            "translation": "双胞胎中的一个先挥了挥手，另一个也同样挥手，动作与她完全一致。",
+            "level": 1
+          },
+          {
+            "cloze": "The chef kneads rather than rolls; doing ____ gives us the same texture.",
+            "translation": "厨师用揉而不是擀的手法；我们同样操作，就能做出相同的质地。",
+            "level": 2
+          },
+          {
+            "cloze": "The first guard saluted; doing ____ allowed the second to return the identical greeting.",
+            "translation": "第一位卫兵敬了礼；第二位卫兵也同样敬礼，以完全相同的礼节作了回应。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "absolutely",
+          "perhaps",
+          "unfortunately"
+        ],
+        "collocations": [
+          "do likewise",
+          "respond likewise",
+          "behave likewise"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "little",
+    "word": "little",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈlɪtəl/",
+      "uk": "/ˈlɪtəl/"
+    },
+    "forms": [
+      "less",
+      "least"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "little",
+        "pos": "det.",
+        "meaning": "少量的",
+        "contexts": [
+          {
+            "cloze": "There is ____ water left in the tank, barely enough to fill a cup.",
+            "translation": "水箱里剩下的水很少，勉强够装满一个杯子。",
+            "level": 1
+          },
+          {
+            "cloze": "We have ____ time before departure, just thirty seconds to board the train.",
+            "translation": "离发车没多少时间了，我们只有三十秒钟上车。",
+            "level": 2
+          },
+          {
+            "cloze": "The room receives ____ sunlight, with only a faint glow reaching its shaded windows.",
+            "translation": "这个房间很少晒到太阳，只有微弱的光线照到背阴的窗户上。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "few",
+          "many",
+          "each"
+        ],
+        "collocations": [
+          "little water",
+          "little time",
+          "little sunlight"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "many",
+    "word": "many",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈmeni/",
+      "uk": "/ˈmeni/"
+    },
+    "forms": [
+      "more",
+      "most"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "many",
+        "pos": "det.",
+        "meaning": "许多",
+        "contexts": [
+          {
+            "cloze": "With three hundred guests, we needed so ____ chairs that we rented an extra truck.",
+            "translation": "有三百位客人，我们需要的椅子太多，因此又租了一辆卡车。",
+            "level": 1
+          },
+          {
+            "cloze": "At three hundred pages, the report contained too ____ details for a one-minute summary.",
+            "translation": "这份报告长达三百页，细节太多，无法在一分钟内概述完。",
+            "level": 2
+          },
+          {
+            "cloze": "The hall holds as ____ people as our theater: exactly five hundred in each.",
+            "translation": "这个大厅和我们的剧院容纳的人数一样多：各能容纳整整五百人。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "fourteen",
+          "thousand",
+          "any"
+        ],
+        "collocations": [
+          "many people",
+          "many years",
+          "so many",
+          "too many",
+          "as many as"
+        ]
+      }
+    ]
+  }
+]

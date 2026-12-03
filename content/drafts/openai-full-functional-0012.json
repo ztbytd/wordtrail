@@ -1,0 +1,230 @@
+[
+  {
+    "id": "besides",
+    "word": "besides",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bɪˈsaɪdz/",
+      "uk": "/bɪˈsaɪdz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "besides",
+        "pos": "prep.",
+        "meaning": "除...之外",
+        "contexts": [
+          {
+            "cloze": "____ teaching biology, she also teaches chemistry; these are her only two subjects.",
+            "translation": "除教生物外，她还教化学；她只教这两门学科。",
+            "level": 1
+          },
+          {
+            "cloze": "____ owning this house, she owns another; both properties belong entirely to her.",
+            "translation": "除拥有这栋房子外，她还拥有另一栋；两处房产都完全归她所有。",
+            "level": 2
+          },
+          {
+            "cloze": "____ playing the violin, he also plays the cello; he performs on both instruments.",
+            "translation": "除拉小提琴外，他还拉大提琴；这两种乐器他都用于演出。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "under",
+          "across",
+          "between"
+        ],
+        "collocations": [
+          "besides teaching",
+          "besides owning a house",
+          "besides playing the violin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "between",
+    "word": "between",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bɪˈtwiːn/",
+      "uk": "/bɪˈtwiːn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "between",
+        "pos": "prep.",
+        "meaning": "在两者之间",
+        "contexts": [
+          {
+            "cloze": "The marble rests ____ two bricks, in the gap and touching neither one.",
+            "translation": "弹珠停在两块砖之间的空隙里，两块砖都没碰到。",
+            "level": 1
+          },
+          {
+            "cloze": "The clock hangs ____ two windows, on solid wall with one window on either side.",
+            "translation": "钟挂在两扇窗户之间的实墙上，左右各有一扇窗户。",
+            "level": 2
+          },
+          {
+            "cloze": "Park ____ the red car and blue van, leaving a vehicle on either side.",
+            "translation": "把车停在红色轿车和蓝色面包车之间，让左右两边各有一辆车。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "in",
+          "across",
+          "through"
+        ],
+        "collocations": [
+          "between two buildings",
+          "between the windows",
+          "between two cars"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "billion",
+    "word": "billion",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈbɪljən/",
+      "uk": "/ˈbɪljən/"
+    },
+    "forms": [
+      "billions"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "billion",
+        "pos": "num.",
+        "meaning": "十亿",
+        "contexts": [
+          {
+            "cloze": "A ____ equals a thousand million and is written with nine zeros after the one.",
+            "translation": "十亿等于一千个一百万，写成数字就是一后面加九个零。",
+            "level": 1
+          },
+          {
+            "cloze": "The company earned one ____ dollars: a thousand payments of one million dollars each.",
+            "translation": "这家公司赚了十亿美元：共收到一千笔款项，每笔一百万美元。",
+            "level": 2
+          },
+          {
+            "cloze": "Ten batches of one hundred million cells contain one ____ cells in total.",
+            "translation": "十批细胞，每批一亿个，总共是十亿个细胞。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "fourteen",
+          "eighteen",
+          "seventy"
+        ],
+        "collocations": [
+          "a billion dollars",
+          "one billion people",
+          "half a billion"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "both",
+    "word": "both",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/boʊθ/",
+      "uk": "/bəʊθ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "both",
+        "pos": "det.",
+        "meaning": "两者都",
+        "contexts": [
+          {
+            "cloze": "There are only two exits, and ____ exits are locked; neither can be opened.",
+            "translation": "这里只有两个出口，两个出口都锁着，哪个也打不开。",
+            "level": 1
+          },
+          {
+            "cloze": "Only two students took the test, and ____ students passed; neither failed.",
+            "translation": "只有两名学生参加了考试，两人都通过了，没有人不及格。",
+            "level": 2
+          },
+          {
+            "cloze": "I own only two bicycles, and ____ bicycles need repairs; neither is safe to ride.",
+            "translation": "我只有两辆自行车，两辆都需要修理，哪辆骑起来都不安全。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "three",
+          "fourteen",
+          "sixteen"
+        ],
+        "collocations": [
+          "both sides",
+          "both hands",
+          "both parents"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "but",
+    "word": "but",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bʌt/",
+      "uk": "/bʌt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "but",
+        "pos": "conj.",
+        "meaning": "但是",
+        "contexts": [
+          {
+            "cloze": "The door looks wooden ____ is actually made entirely of steel.",
+            "translation": "这扇门看起来是木制的，但实际上完全由钢制成。",
+            "level": 1
+          },
+          {
+            "cloze": "Mia did not borrow the book ____ bought it with her own money.",
+            "translation": "米娅没有借那本书，而是用自己的钱买下了它。",
+            "level": 2
+          },
+          {
+            "cloze": "The route is short ____ requires three hours because of steep climbs.",
+            "translation": "这条路线很短，但因为沿途有陡坡要爬，需要走三个小时。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "than",
+          "because",
+          "unless"
+        ],
+        "collocations": [
+          "but still",
+          "but actually",
+          "but instead"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "hence",
+    "word": "hence",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hens/",
+      "uk": "/hens/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hence",
+        "pos": "adv.",
+        "meaning": "因此",
+        "contexts": [
+          {
+            "cloze": "The bridge has completely collapsed, ____ the impossibility of driving across it.",
+            "translation": "这座桥已经完全坍塌，因此无法驾车通过。",
+            "level": 1
+          },
+          {
+            "cloze": "The triangle has three equal sides, ____ its classification as equilateral.",
+            "translation": "这个三角形的三条边等长，因此被归类为等边三角形。",
+            "level": 2
+          },
+          {
+            "cloze": "The freezer reached room temperature overnight, ____ the melted ice cream inside.",
+            "translation": "冷冻柜内的温度一夜之间升到了室温，因此里面的冰激凌融化了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "however",
+          "thereby",
+          "probably"
+        ],
+        "collocations": [
+          "hence the need for",
+          "hence the importance of",
+          "hence the name"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "her",
+    "word": "her",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɚ/",
+      "uk": "/hɜː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "her",
+        "pos": "pron.",
+        "meaning": "她的",
+        "contexts": [
+          {
+            "cloze": "Anna is the sole owner of this bicycle; it is ____ bicycle.",
+            "translation": "安娜是这辆自行车唯一的主人；这是她的自行车。",
+            "level": 1
+          },
+          {
+            "cloze": "The passport belongs to Julia; ____ photograph appears beside the personal details.",
+            "translation": "这本护照属于朱莉娅；她的照片就在个人资料旁边。",
+            "level": 2
+          },
+          {
+            "cloze": "Mia wrote this diary herself; every page contains ____ private memories.",
+            "translation": "米娅亲手写了这本日记；每一页都记录着她的私人回忆。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "theirs",
+          "yours",
+          "hers"
+        ],
+        "collocations": [
+          "her bicycle",
+          "her photograph",
+          "her memories"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "here",
+    "word": "here",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɪr/",
+      "uk": "/hɪə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "here",
+        "pos": "adv.",
+        "meaning": "在这里",
+        "contexts": [
+          {
+            "cloze": "Is there a pharmacy near ____ within walking distance of where we are standing?",
+            "translation": "这附近有没有从我们站的地方步行就能到的药店？",
+            "level": 1
+          },
+          {
+            "cloze": "The streets around ____ form a circle surrounding the square where we are standing.",
+            "translation": "这周围的街道围成一圈，环绕着我们正站着的广场。",
+            "level": 2
+          },
+          {
+            "cloze": "The distance between ____ at our feet and that marker is exactly ten meters.",
+            "translation": "从这里我们脚下的位置到那个标记，距离正好是十米。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "sideways",
+          "aboard",
+          "yet"
+        ],
+        "collocations": [
+          "near here",
+          "around here",
+          "right here"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hereby",
+    "word": "hereby",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌhɪrˈbaɪ/",
+      "uk": "/ˌhɪəˈbaɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hereby",
+        "pos": "adv.",
+        "meaning": "因此",
+        "contexts": [
+          {
+            "cloze": "I ____ resign with immediate effect; this signed declaration itself ends my employment.",
+            "translation": "我因此辞职，即刻生效；这份签署的声明本身即终止我的雇佣关系。",
+            "level": 1
+          },
+          {
+            "cloze": "By this proclamation alone, I ____ name this previously unnamed island Hope.",
+            "translation": "仅凭这份公告，我因此将这座此前没有名字的岛屿命名为希望岛。",
+            "level": 2
+          },
+          {
+            "cloze": "With this signature, I ____ grant permission for the first time, effective immediately.",
+            "translation": "凭此签名，我因此首次给予许可，即刻生效。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "why",
+          "how",
+          "hitherto"
+        ],
+        "collocations": [
+          "hereby resign",
+          "hereby declare",
+          "hereby grant permission"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hers",
+    "word": "hers",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/hɜːrz/",
+      "uk": "/hɜːz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "hers",
+        "pos": "pron.",
+        "meaning": "她的",
+        "contexts": [
+          {
+            "cloze": "My sister owns this bicycle alone; it is ____, not yours or theirs.",
+            "translation": "这辆自行车归我姐姐一人所有；它是她的，不是你的，也不是他们的。",
+            "level": 1
+          },
+          {
+            "cloze": "The suitcase is ____; it belongs exclusively to my mother, not you or them.",
+            "translation": "这个行李箱是她的；它只属于我母亲，不属于你或他们。",
+            "level": 2
+          },
+          {
+            "cloze": "That garden is ____, owned solely by Mrs. Green, rather than you or them.",
+            "translation": "那座花园是她的，仅归格林夫人所有，而不属于你或他们。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "theirs",
+          "yours",
+          "she"
+        ],
+        "collocations": [
+          "a friend of hers",
+          "a cousin of hers",
+          "a neighbor of hers"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "stage": "functional",
+  "chunk": "0008",
+  "manifestHash": "236f48c695415dda8efdeccb49a0a46340394118d99933a82dc4b43887019aef",
+  "stateHash": "63625157c58474f78b5abf61493b80b5a27b5e0758a9dba2f3fd51ba09a2c448",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "pc",
+      "entryHash": "ec645804703af86c2a41190b632614bc4800112f9e20b6f7056b43f565bf8c91",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01912",
+          "bookId": "gd-upgrade",
+          "raw": "*PC/personal computer",
+          "sourceId": "hvet-english-2021"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "pe",
+      "entryHash": "bcec037a9db5d9c8e32d7717eb42a4e8cb0f1d5afcde5b85d9ec17bd91b7c4ce",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:01913",
+          "bookId": "gd-upgrade",
+          "raw": "*PE/physical education",
+          "sourceId": "hvet-english-2021"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "p_m_36e11c18",
+      "entryHash": "fae85806bdb6edeba0fd9583b449758ce2035f7651c75a4e8d9c1b74639ff3a0",
+      "status": "needs-repair",
+      "sourceRefs": [
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:01983",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:01983",
+          "raw": "p.m.",
+          "headword": "p.m.",
+          "page": 46,
+          "pdfPage": 48,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:01983",
+            "raw": "p.m.",
+            "headword": "p.m.",
+            "page": 46,
+            "pdfPage": 48,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "aboard",
+      "entryHash": "a2c9e3644d17f33cfc26e0304133ca8623933735b870095e488294c7d3a32b50",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:00007",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:00007",
+          "raw": "aboard",
+          "headword": "aboard",
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:00007",
+            "raw": "aboard",
+            "headword": "aboard",
+            "page": 16,
+            "pdfPage": 21,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:00007",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:00007",
+          "raw": "aboard",
+          "headword": "aboard",
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:00007",
+            "raw": "aboard",
+            "headword": "aboard",
+            "page": 16,
+            "pdfPage": 21,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:00005",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:00005",
+          "raw": "*aboard",
+          "headword": "aboard",
+          "page": 21,
+          "pdfPage": 23,
+          "grade": "foundation",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:00005",
+            "raw": "*aboard",
+            "headword": "aboard",
+            "page": 21,
+            "pdfPage": 23,
+            "grade": "foundation",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "above",
+      "entryHash": "8c254f4abfecd5e7c44c02e46300894128e2cd859b5ef9409df1be84f0849e2b",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "entryId": "cet-english-2016:00011",
+          "bookId": "cet4",
+          "raw": "above",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "entryId": "cet-english-2016:00011",
+          "bookId": "cet6",
+          "raw": "above",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:00007",
+          "bookId": "gd-upgrade",
+          "raw": "above",
+          "sourceId": "hvet-english-2021"
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+[
+  {
+    "id": "oftentimes",
+    "word": "oftentimes",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈɔːfənˌtaɪmz/",
+      "uk": "/ˈɒfənˌtaɪmz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "oftentimes",
+        "pos": "adv.",
+        "meaning": "时常地",
+        "contexts": [
+          {
+            "cloze": "Starting next week, I will ____ cycle to work, usually four days out of five.",
+            "translation": "从下周开始，我会经常骑自行车上班，通常五天中有四天如此。",
+            "level": 1
+          },
+          {
+            "cloze": "Next winter, buses will ____ arrive late; delays are predicted on four mornings out of five.",
+            "translation": "明年冬天，公交车会经常晚点；预计每五个早晨就有四个会出现延误。",
+            "level": 2
+          },
+          {
+            "cloze": "During next year's course, students will ____ debate in class, typically three lessons each week.",
+            "translation": "在明年的课程中，学生们会经常进行课堂辩论，通常每周有三节课安排辩论。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "never",
+          "hitherto",
+          "extremely"
+        ],
+        "collocations": [
+          "oftentimes find",
+          "oftentimes occur",
+          "oftentimes return"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "someone",
+    "word": "someone",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsʌmwʌn/",
+      "uk": "/ˈsʌmwʌn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "someone",
+        "pos": "pron.",
+        "meaning": "有人",
+        "contexts": [
+          {
+            "cloze": "Although I cannot identify the visitor, ____ is knocking on the front door.",
+            "translation": "虽然我认不出来访者是谁，但有人正在敲前门。",
+            "level": 1
+          },
+          {
+            "cloze": "The unsigned note proves that ____ has entered this room without revealing their identity.",
+            "translation": "这张未署名的便条证明，有人进过这个房间，却没有透露自己的身份。",
+            "level": 2
+          },
+          {
+            "cloze": "An unidentified caller rang twice, so ____ is trying to reach us by telephone.",
+            "translation": "一位身份不明的来电者打了两次电话，所以有人正试图通过电话联系我们。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "we",
+          "you",
+          "they"
+        ],
+        "collocations": [
+          "someone else",
+          "someone special",
+          "ask someone for help"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tv",
+    "word": "TV",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌtiːˈviː/",
+      "uk": "/ˌtiːˈviː/"
+    },
+    "forms": [
+      "TVs"
+    ],
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "tv",
+        "pos": "abbr.",
+        "meaning": "电视",
+        "contexts": [
+          {
+            "cloze": "The ____ has a cracked screen and receives over fifty broadcast channels.",
+            "translation": "这台电视的屏幕裂了，但能接收五十多个广播电视频道。",
+            "level": 1
+          },
+          {
+            "cloze": "We watch live football on ____ and switch channels with a remote.",
+            "translation": "我们通过电视观看足球直播，并用遥控器切换频道。",
+            "level": 2
+          },
+          {
+            "cloze": "The kitchen ____ has a twenty-inch screen and a built-in channel tuner.",
+            "translation": "厨房里的电视配有二十英寸的屏幕和内置频道调谐器。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "iot",
+          "bbq",
+          "apt_2259caae"
+        ],
+        "collocations": [
+          "watch TV",
+          "turn on the TV",
+          "a TV channel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toward",
+    "word": "toward",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/tɔːrd/",
+      "uk": "/təˈwɔːd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "toward",
+        "pos": "prep.",
+        "meaning": "向",
+        "contexts": [
+          {
+            "cloze": "Turn your head ____ the distant bell; face the sound while keeping your feet still.",
+            "translation": "把头转向远处的钟声；面朝声音传来的方向，双脚保持不动。",
+            "level": 1
+          },
+          {
+            "cloze": "She leans ____ his voice to hear better, bringing her ear closer without touching him.",
+            "translation": "她朝他声音传来的方向倾身，把耳朵凑近以便听得更清楚，但没有碰到他。",
+            "level": 2
+          },
+          {
+            "cloze": "She turns her face ____ the sunrise, looking east rather than west without stepping forward.",
+            "translation": "她把脸转向日出的方向，望着东方而非西方，没有向前迈步。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "through",
+          "onto",
+          "across"
+        ],
+        "collocations": [
+          "move toward",
+          "turn toward",
+          "head toward"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "towards",
+    "word": "towards",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/tɔːrdz/",
+      "uk": "/təˈwɔːdz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "towards",
+        "pos": "prep.",
+        "meaning": "向",
+        "contexts": [
+          {
+            "cloze": "The hikers walk ____ the cabin, getting closer but never reaching it.",
+            "translation": "徒步者们向小屋走去，越走越近，却始终没有到达。",
+            "level": 1
+          },
+          {
+            "cloze": "Each step takes us ____ the castle, although we remain outside and far from its walls.",
+            "translation": "我们每走一步都在向城堡靠近，不过仍在城外，离城墙很远。",
+            "level": 2
+          },
+          {
+            "cloze": "The current carries us ____ the island, steadily closer but still a kilometer offshore.",
+            "translation": "水流带着我们向小岛漂去，距离不断缩短，但离岸仍有一公里。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "at",
+          "into",
+          "on"
+        ],
+        "collocations": [
+          "walk towards the station",
+          "move towards the door",
+          "head towards the coast"
+        ]
+      }
+    ]
+  }
+]

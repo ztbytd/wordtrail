@@ -1,0 +1,949 @@
+[
+  {
+    "id": "lead",
+    "word": "lead",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/led/",
+      "uk": "/led/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "lead",
+        "pos": "n.",
+        "meaning": "铅",
+        "contexts": [
+          {
+            "cloze": "____ is a soft, heavy metal with atomic number eighty-two.",
+            "translation": "铅是一种质软的重金属，原子序数为八十二。",
+            "level": 1
+          },
+          {
+            "cloze": "Because ____ is a toxic metal, it is no longer added to household paint.",
+            "translation": "由于铅是一种有毒金属，如今不再将其添加到家用油漆中。",
+            "level": 2
+          },
+          {
+            "cloze": "Dense sheets of ____ shield against radiation; this metal is also used in car batteries.",
+            "translation": "致密的铅板能屏蔽辐射；这种金属也用于汽车蓄电池。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "collection",
+          "maintenance",
+          "entrance"
+        ],
+        "collocations": [
+          "lead poisoning",
+          "lead paint",
+          "a sheet of lead"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lie",
+    "word": "lie",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/laɪ/",
+      "uk": "/laɪ/"
+    },
+    "forms": [
+      "lies"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "lie",
+        "pos": "n.",
+        "meaning": "谎言",
+        "contexts": [
+          {
+            "cloze": "He told a ____: he claimed to be home, but security footage showed him elsewhere.",
+            "translation": "他说了一个谎：他声称自己在家，但监控录像显示他在别处。",
+            "level": 1
+          },
+          {
+            "cloze": "She admitted her story was a ____; she had invented it to deceive the police.",
+            "translation": "她承认自己的故事是个谎言，是她为了欺骗警方而编造的。",
+            "level": 2
+          },
+          {
+            "cloze": "Calling it a ____ means the speaker knowingly said something untrue, rather than making a mistake.",
+            "translation": "称其为谎言，意味着说话者明知不实却故意说出来，而非弄错了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "vision",
+          "fortune",
+          "maintenance"
+        ],
+        "collocations": [
+          "tell a lie",
+          "a deliberate lie",
+          "a complete lie"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "light",
+    "word": "light",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/laɪt/",
+      "uk": "/laɪt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "light",
+        "pos": "n.",
+        "meaning": "光",
+        "contexts": [
+          {
+            "cloze": "____ travels through a vacuum at about three hundred thousand kilometers per second.",
+            "translation": "光在真空中的传播速度约为每秒三十万千米。",
+            "level": 1
+          },
+          {
+            "cloze": "A prism splits white ____ into colors, producing a spectrum from red to violet.",
+            "translation": "棱镜将白光分解成多种颜色，形成从红到紫的光谱。",
+            "level": 2
+          },
+          {
+            "cloze": "Plants absorb ____ from the sun, using its energy to turn water and carbon dioxide into sugar.",
+            "translation": "植物吸收来自太阳的光，利用其能量将水和二氧化碳转化为糖。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "vision",
+          "midnight",
+          "entrance"
+        ],
+        "collocations": [
+          "visible light",
+          "natural light",
+          "a ray of light"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "like",
+    "word": "like",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/laɪk/",
+      "uk": "/laɪk/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "like",
+        "pos": "adj.",
+        "meaning": "相似的",
+        "contexts": [
+          {
+            "cloze": "In arithmetic, ____ fractions have the same denominator, even when their numerators differ.",
+            "translation": "在算术中，同类分数的分母相同，即使它们的分子不同。",
+            "level": 1
+          },
+          {
+            "cloze": "Two ____ magnetic poles repel each other, while opposite poles attract.",
+            "translation": "两个同类磁极相互排斥，而异类磁极相互吸引。",
+            "level": 2
+          },
+          {
+            "cloze": "For a fair comparison, match objects of ____ size rather than comparing tiny and huge ones.",
+            "translation": "为了公平比较，应将大小相近的物体配在一起，而不是比较极小和巨大的物体。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "urban",
+          "musical",
+          "romantic"
+        ],
+        "collocations": [
+          "of like mind",
+          "of like size",
+          "like poles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "live",
+    "word": "live",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/laɪv/",
+      "uk": "/laɪv/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "live",
+        "pos": "adj.",
+        "meaning": "活的",
+        "contexts": [
+          {
+            "cloze": "The vet confirmed the mouse was ____: its heart was beating and it was breathing.",
+            "translation": "兽医确认这只老鼠还活着：它的心脏在跳动，而且还在呼吸。",
+            "level": 1
+          },
+          {
+            "cloze": "Unlike dead bait, ____ bait moves by itself and must be kept breathing.",
+            "translation": "与死饵不同，活饵会自行活动，而且必须让它保持呼吸。",
+            "level": 2
+          },
+          {
+            "cloze": "The laboratory needs ____ tissue with functioning cells, not dead samples preserved in alcohol.",
+            "translation": "实验室需要细胞功能正常的活组织，而不是保存在酒精中的死亡样本。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "broad",
+          "chief",
+          "digital"
+        ],
+        "collocations": [
+          "live animals",
+          "live tissue",
+          "live bait"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "long",
+    "word": "long",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/lɔːŋ/",
+      "uk": "/lɒŋ/"
+    },
+    "forms": [
+      "longer",
+      "longest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "long",
+        "pos": "adj.",
+        "meaning": "长的",
+        "contexts": [
+          {
+            "cloze": "The scarf is three meters ____, reaching from my neck to the floor.",
+            "translation": "这条围巾有三米长，从我的脖子一直垂到地板。",
+            "level": 1
+          },
+          {
+            "cloze": "This tunnel is five kilometers ____, connecting opposite sides of the mountain.",
+            "translation": "这条隧道长五公里，连接着山的两侧。",
+            "level": 2
+          },
+          {
+            "cloze": "This snake is unusually ____, measuring six meters from head to tail.",
+            "translation": "这条蛇异常长，从头到尾足有六米。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "additional",
+          "immediate",
+          "aware"
+        ],
+        "collocations": [
+          "a long rope",
+          "a long tunnel",
+          "long hair"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mean",
+    "word": "mean",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/miːn/",
+      "uk": "/miːn/"
+    },
+    "forms": [
+      "meaner",
+      "meanest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "mean",
+        "pos": "adj.",
+        "meaning": "低劣的",
+        "contexts": [
+          {
+            "cloze": "They lived in a ____ hut, crudely built from scraps rather than proper timber.",
+            "translation": "他们住在一间简陋的小屋里，那是用边角废料而非合格木材粗制而成的。",
+            "level": 1
+          },
+          {
+            "cloze": "He wore ____ clothes of coarse cloth, badly stitched and already falling apart.",
+            "translation": "他穿着劣质粗布衣服，针脚粗糙，而且已经破烂不堪。",
+            "level": 2
+          },
+          {
+            "cloze": "The inn offered only ____ accommodation: dirty bedding, broken furniture, and no running water.",
+            "translation": "这家旅店只提供低劣的住宿条件：被褥肮脏、家具破损，而且没有自来水。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "prior",
+          "instant",
+          "aware"
+        ],
+        "collocations": [
+          "a mean hut",
+          "mean clothing",
+          "mean accommodation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mine",
+    "word": "mine",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/maɪn/",
+      "uk": "/maɪn/"
+    },
+    "forms": [
+      "mines"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "mine",
+        "pos": "n.",
+        "meaning": "矿",
+        "contexts": [
+          {
+            "cloze": "The coal ____ extends deep underground, where miners extract fuel from rock seams.",
+            "translation": "这座煤矿深入地下，矿工在那里从岩层中开采燃料。",
+            "level": 1
+          },
+          {
+            "cloze": "Workers descend into the copper ____ by shaft to extract ore from underground tunnels.",
+            "translation": "工人沿竖井下到铜矿，在地下巷道中开采矿石。",
+            "level": 2
+          },
+          {
+            "cloze": "This diamond ____ is an open pit where workers dig gemstones from the earth.",
+            "translation": "这座钻石矿是一个露天矿坑，工人在那里从地下挖掘宝石。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "resort",
+          "stock",
+          "volume"
+        ],
+        "collocations": [
+          "a coal mine",
+          "a copper mine",
+          "a diamond mine"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "minute",
+    "word": "minute",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈmɪnɪt/",
+      "uk": "/ˈmɪnɪt/"
+    },
+    "forms": [
+      "minutes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "minute",
+        "pos": "n.",
+        "meaning": "分",
+        "contexts": [
+          {
+            "cloze": "Each ____ contains sixty seconds, and an hour contains sixty of these units.",
+            "translation": "每分钟有六十秒，而一小时有六十个这样的时间单位。",
+            "level": 1
+          },
+          {
+            "cloze": "Half a ____ lasts thirty seconds, exactly one hundred twentieth of an hour.",
+            "translation": "半分钟有三十秒，恰好是一小时的一百二十分之一。",
+            "level": 2
+          },
+          {
+            "cloze": "Allow one ____ per speaker; sixty such speaking slots fill exactly one hour.",
+            "translation": "每位发言者限时一分钟，六十个这样的发言时段恰好占满一小时。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "volume",
+          "stock",
+          "trace"
+        ],
+        "collocations": [
+          "one minute",
+          "half a minute",
+          "per minute"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "miss",
+    "word": "miss",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/mɪs/",
+      "uk": "/mɪs/"
+    },
+    "forms": [
+      "misses"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "miss",
+        "pos": "n.",
+        "meaning": "失误",
+        "contexts": [
+          {
+            "cloze": "The archer's shot was a ____, landing outside every scoring ring without hitting the target.",
+            "translation": "这位射箭选手的这一箭是一次失误，落在所有计分环之外，没有射中靶子。",
+            "level": 1
+          },
+          {
+            "cloze": "The penalty kick was a ____, flying wide without touching either post or the net.",
+            "translation": "这次点球是一次失误，球踢偏了，既没有碰到门柱，也没有碰到球网。",
+            "level": 2
+          },
+          {
+            "cloze": "His hammer swing was a ____, passing beside the nail without touching it.",
+            "translation": "他这次挥锤是一次失误，锤子从钉子旁边掠过，没有碰到钉子。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "analysis",
+          "harm",
+          "trace"
+        ],
+        "collocations": [
+          "a complete miss",
+          "a costly miss",
+          "a narrow miss"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pound",
+    "word": "pound",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/paʊnd/",
+      "uk": "/paʊnd/"
+    },
+    "forms": [
+      "pounds"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "pound",
+        "pos": "n.",
+        "meaning": "磅",
+        "contexts": [
+          {
+            "cloze": "A ____ is a unit of weight equal to sixteen ounces.",
+            "translation": "一磅是一个重量单位，等于十六盎司。",
+            "level": 1
+          },
+          {
+            "cloze": "The butcher sells beef by the ____, with sixteen ounces in each unit.",
+            "translation": "肉贩按磅出售牛肉，每磅十六盎司。",
+            "level": 2
+          },
+          {
+            "cloze": "On this scale, one ____ equals sixteen ounces, or roughly four hundred fifty grams.",
+            "translation": "在这台秤上，一磅等于十六盎司，约合四百五十克。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "movement",
+          "growth",
+          "species"
+        ],
+        "collocations": [
+          "a pound of beef",
+          "half a pound",
+          "weigh one pound"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "present",
+    "word": "present",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈprezənt/",
+      "uk": "/ˈprezənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "present",
+        "pos": "n.",
+        "meaning": "现在",
+        "contexts": [
+          {
+            "cloze": "Unlike the past and future, the ____ is the time happening now.",
+            "translation": "与过去和未来不同，现在就是此刻正在经历的时间。",
+            "level": 1
+          },
+          {
+            "cloze": "In grammar class, we call the time happening now the ____, contrasting it with the past.",
+            "translation": "在语法课上，我们把此刻的时间称为现在，将它与过去作对比。",
+            "level": 2
+          },
+          {
+            "cloze": "During meditation, focus on the ____, meaning this moment rather than yesterday or tomorrow.",
+            "translation": "冥想时，专注于现在，也就是此时此刻，而不是昨天或明天。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "movement",
+          "poetry",
+          "impact"
+        ],
+        "collocations": [
+          "at present",
+          "live in the present",
+          "focus on the present"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "press",
+    "word": "press",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/pres/",
+      "uk": "/pres/"
+    },
+    "forms": [
+      "presses"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "press",
+        "pos": "n.",
+        "meaning": "压",
+        "contexts": [
+          {
+            "cloze": "Unlocking this screen requires a long ____, holding your finger still rather than tapping.",
+            "translation": "解锁这个屏幕需要长按，手指要保持不动，而不是轻点。",
+            "level": 1
+          },
+          {
+            "cloze": "Give the stamp a firm ____, applying steady downward pressure without movement or impact.",
+            "translation": "用力压一下印章，持续向下施力，不要移动或撞击。",
+            "level": 2
+          },
+          {
+            "cloze": "A continuous ____ keeps the doorbell button depressed, with steady pressure but no movement.",
+            "translation": "持续按压能使门铃按钮保持按下的状态，压力稳定，但没有移动。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "movement",
+          "impact",
+          "growth"
+        ],
+        "collocations": [
+          "a long press",
+          "a firm press",
+          "a single press"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "project",
+    "word": "project",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈprɑːdʒekt/",
+      "uk": "/ˈprɒdʒekt/"
+    },
+    "forms": [
+      "projects"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "project",
+        "pos": "n.",
+        "meaning": "计划",
+        "contexts": [
+          {
+            "cloze": "Our school ____ consists of researching local wildlife and writing a report by Friday.",
+            "translation": "我们的学校计划包括研究当地野生动物，并在星期五之前写出报告。",
+            "level": 1
+          },
+          {
+            "cloze": "Divided into design and construction phases, this bridge ____ is scheduled for completion in June.",
+            "translation": "这项桥梁计划分为设计和施工两个阶段，预定于六月完成。",
+            "level": 2
+          },
+          {
+            "cloze": "The community ____ consists of planning, fundraising, and building a new public garden.",
+            "translation": "这项社区计划包括规划、筹款以及建造一座新的公共花园。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "crew",
+          "growth",
+          "impact"
+        ],
+        "collocations": [
+          "a school project",
+          "a construction project",
+          "complete a project"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "race",
+    "word": "race",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/reɪs/",
+      "uk": "/reɪs/"
+    },
+    "forms": [
+      "races"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "race",
+        "pos": "n.",
+        "meaning": "种族",
+        "contexts": [
+          {
+            "cloze": "The form asks for your ____, such as Black or White, separately from nationality.",
+            "translation": "表格要求填写你的种族，例如黑人或白人，并将其与国籍分开填写。",
+            "level": 1
+          },
+          {
+            "cloze": "Housing laws prohibit discrimination by ____, including treating Black and White applicants differently.",
+            "translation": "住房法律禁止种族歧视，包括区别对待黑人和白人申请者。",
+            "level": 2
+          },
+          {
+            "cloze": "As a social category, ____ groups people by ancestry and perceived physical traits, not nationality.",
+            "translation": "作为一种社会类别，种族按血统和人们所认为的身体特征划分人群，而不是按国籍划分。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "species",
+          "crew",
+          "victim"
+        ],
+        "collocations": [
+          "regardless of race",
+          "discrimination based on race",
+          "people of every race"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rest",
+    "word": "rest",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/rest/",
+      "uk": "/rest/"
+    },
+    "forms": [
+      "rests"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "rest",
+        "pos": "n.",
+        "meaning": "休息",
+        "contexts": [
+          {
+            "cloze": "During our hike, we took a ten-minute ____ to sit and recover.",
+            "translation": "徒步途中，我们休息了十分钟，坐下来恢复体力。",
+            "level": 1
+          },
+          {
+            "cloze": "Between piano exercises, give your tired fingers a ____ by keeping them still.",
+            "translation": "在钢琴练习的间隙，让疲劳的手指保持不动，休息一下。",
+            "level": 2
+          },
+          {
+            "cloze": "The doctor prescribed bed ____ so his injured back could recover without movement.",
+            "translation": "医生嘱咐他卧床休息，让受伤的背部在不活动的情况下恢复。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "assistance",
+          "length",
+          "version"
+        ],
+        "collocations": [
+          "take a rest",
+          "bed rest",
+          "a short rest"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "row",
+    "word": "row",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/roʊ/",
+      "uk": "/rəʊ/"
+    },
+    "forms": [
+      "rows"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "row",
+        "pos": "n.",
+        "meaning": "排",
+        "contexts": [
+          {
+            "cloze": "We sat in the front ____, with ten seats arranged side by side.",
+            "translation": "我们坐在前排，这一排有十个并排排列的座位。",
+            "level": 1
+          },
+          {
+            "cloze": "The spreadsheet's fifth ____ runs horizontally, while its fifth column runs vertically.",
+            "translation": "电子表格的第五排是横向的，而第五列是纵向的。",
+            "level": 2
+          },
+          {
+            "cloze": "Knit one more ____ across these stitches before turning the needles around.",
+            "translation": "先沿着这些针目再织一排，然后把织针转过来。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "angle",
+          "length",
+          "union"
+        ],
+        "collocations": [
+          "the front row",
+          "a row of seats",
+          "a horizontal row"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "second",
+    "word": "second",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsekənd/",
+      "uk": "/ˈsekənd/"
+    },
+    "forms": [
+      "seconds"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "second",
+        "pos": "n.",
+        "meaning": "秒",
+        "contexts": [
+          {
+            "cloze": "A minute contains sixty equal units of time; each unit is one ____.",
+            "translation": "一分钟包含六十个相等的时间单位，每个单位是一秒。",
+            "level": 1
+          },
+          {
+            "cloze": "The clock's hand advances one tick per ____, completing sixty ticks every minute.",
+            "translation": "时钟的指针每秒走一格，每分钟一共走六十格。",
+            "level": 2
+          },
+          {
+            "cloze": "The race timer displayed one ____ as one thousand milliseconds, confirming its time unit.",
+            "translation": "比赛计时器将一秒显示为一千毫秒，明确了它的时间单位。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "length",
+          "angle",
+          "version"
+        ],
+        "collocations": [
+          "one second",
+          "per second",
+          "a split second"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sound",
+    "word": "sound",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/saʊnd/",
+      "uk": "/saʊnd/"
+    },
+    "forms": [
+      "sounds"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "sound",
+        "pos": "n.",
+        "meaning": "声音",
+        "contexts": [
+          {
+            "cloze": "Unlike light, ____ needs matter to travel, so nobody hears explosions in a vacuum.",
+            "translation": "与光不同，声音需要物质才能传播，所以在真空中谁也听不到爆炸声。",
+            "level": 1
+          },
+          {
+            "cloze": "The microphone converts ____ into electrical signals by responding to vibrations in the air.",
+            "translation": "麦克风通过感应空气中的振动，将声音转换成电信号。",
+            "level": 2
+          },
+          {
+            "cloze": "The vibrating guitar string created ____, which traveled through the air to our ears.",
+            "translation": "振动的吉他弦发出了声音，声音通过空气传到了我们的耳朵里。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "motor",
+          "version",
+          "assistance"
+        ],
+        "collocations": [
+          "a loud sound",
+          "the sound of rain",
+          "sound waves"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stamp",
+    "word": "stamp",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/stæmp/",
+      "uk": "/stæmp/"
+    },
+    "forms": [
+      "stamps"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "stamp",
+        "pos": "n.",
+        "meaning": "印",
+        "contexts": [
+          {
+            "cloze": "The ____ left by the rubber seal showed our company name in blue ink.",
+            "translation": "橡皮图章留下的印用蓝色印油显示出我们的公司名称。",
+            "level": 1
+          },
+          {
+            "cloze": "Ink from the rubber seal formed a round ____ beside the signature.",
+            "translation": "橡皮图章上的印油在签名旁形成了一个圆印。",
+            "level": 2
+          },
+          {
+            "cloze": "Her passport bore a blue entry ____, made with an inked rubber seal.",
+            "translation": "她的护照上有一个蓝色入境印，是用蘸了印油的橡皮图章盖上的。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "angle",
+          "version",
+          "motor"
+        ],
+        "collocations": [
+          "an entry stamp",
+          "an official stamp",
+          "a blue ink stamp"
+        ]
+      }
+    ]
+  }
+]

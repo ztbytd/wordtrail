@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ought_to",
+    "word": "ought to",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈɔːt tə/",
+      "uk": "/ˈɔːt tə/"
+    },
+    "kind": "phrase",
+    "senses": [
+      {
+        "id": "ought_to",
+        "pos": "aux.",
+        "meaning": "应该",
+        "contexts": [
+          {
+            "cloze": "We ____ return this lost wallet to its owner, oughtn't we?",
+            "translation": "我们应该把这个丢失的钱包还给失主，对吧？",
+            "level": 1
+          },
+          {
+            "cloze": "You ____ apologize for breaking her window, oughtn't you?",
+            "translation": "你打破了她的窗户，应该道歉，对吧？",
+            "level": 2
+          },
+          {
+            "cloze": "They ____ keep their promise to repay her, oughtn't they?",
+            "translation": "他们应该信守承诺，把钱还给她，对吧？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "would",
+          "may",
+          "can"
+        ],
+        "collocations": [
+          "ought to apologize",
+          "ought to keep a promise",
+          "ought to tell the truth"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "our",
+    "word": "our",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/aʊr/",
+      "uk": "/aʊə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "our",
+        "pos": "det.",
+        "meaning": "我们的",
+        "contexts": [
+          {
+            "cloze": "We own this house together; it is ____ home, not his.",
+            "translation": "我们共同拥有这栋房子；这是我们的家，不是他的。",
+            "level": 1
+          },
+          {
+            "cloze": "That is ____ only car; we bought it jointly, and he owns no share.",
+            "translation": "那是我们唯一的汽车；我们共同出资购买，他不占任何份额。",
+            "level": 2
+          },
+          {
+            "cloze": "We sign as joint owners because this is ____ account, not his.",
+            "translation": "我们以共同所有人的身份签字，因为这是我们的账户，不是他的。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "his",
+          "any",
+          "both"
+        ],
+        "collocations": [
+          "our home",
+          "our family",
+          "our future"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ours",
+    "word": "ours",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/aʊrz/",
+      "uk": "/aʊəz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ours",
+        "pos": "pron.",
+        "meaning": "我们的",
+        "contexts": [
+          {
+            "cloze": "This house belongs to us, so it is ____, not yours.",
+            "translation": "这栋房子归我们所有，所以它是我们的，不是你的。",
+            "level": 1
+          },
+          {
+            "cloze": "The blue tent is ____: we own it, and you own the red one.",
+            "translation": "蓝色帐篷是我们的：它归我们所有，红色的那顶归你所有。",
+            "level": 2
+          },
+          {
+            "cloze": "Both bicycles are ____; we own them, and neither belongs to you.",
+            "translation": "两辆自行车都是我们的；它们归我们所有，没有一辆属于你。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "yours",
+          "her",
+          "ourselves"
+        ],
+        "collocations": [
+          "a friend of ours",
+          "a neighbor of ours"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ourselves",
+    "word": "ourselves",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/aʊərˈselvz/",
+      "uk": "/aʊəˈselvz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ourselves",
+        "pos": "pron.",
+        "meaning": "我们自己",
+        "contexts": [
+          {
+            "cloze": "We introduced ____ using our own names, with each speaker describing their own background.",
+            "translation": "我们用各自的姓名介绍自己，每个人都讲述了自己的背景。",
+            "level": 1
+          },
+          {
+            "cloze": "We washed ____ from head to toe, cleaning our own bodies rather than anyone else's.",
+            "translation": "我们把自己从头到脚洗干净，清洗的是我们自己的身体，而不是别人的。",
+            "level": 2
+          },
+          {
+            "cloze": "We blamed ____ for our own mistakes, accepting personal responsibility instead of accusing others.",
+            "translation": "我们因自己的错误而责备自己，主动承担个人责任，而不是指责别人。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "themselves",
+          "her",
+          "him"
+        ],
+        "collocations": [
+          "by ourselves",
+          "for ourselves",
+          "introduce ourselves"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "over",
+    "word": "over",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈoʊvɚ/",
+      "uk": "/ˈəʊvə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "over",
+        "pos": "adv.",
+        "meaning": "结束",
+        "contexts": [
+          {
+            "cloze": "The match is ____; the final whistle has sounded, and no playing time remains.",
+            "translation": "比赛结束了；终场哨已经吹响，比赛时间也已全部用完。",
+            "level": 1
+          },
+          {
+            "cloze": "The exam is ____; the allotted time has expired, and no further answers are accepted.",
+            "translation": "考试结束了；规定时间已到，不再接受作答。",
+            "level": 2
+          },
+          {
+            "cloze": "The auction is ____; bidding has closed, and no further offers can be submitted.",
+            "translation": "拍卖结束了；竞价已经截止，不能再提交报价。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "instead",
+          "likewise",
+          "notwithstanding"
+        ],
+        "collocations": [
+          "be over",
+          "almost over",
+          "completely over"
+        ]
+      }
+    ]
+  }
+]

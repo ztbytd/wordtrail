@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "kind": "agent-review",
+  "reviewType": "independent-family-production-metadata-input-check",
+  "frozen": true,
+  "createdAt": "2026-12-03T07:19:04.170Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "canonicalReplacementApproved": false,
+  "paidApiCalls": 0,
+  "sources": {
+    "base": {
+      "path": ".local/vocabulary-openai/family-targets.json",
+      "sha256": "f1a86fd337d488bcc54ea4e3edc88078e7020126e9f78335b17ee1a66c83f583"
+    },
+    "overrides": {
+      "path": ".local/vocabulary-openai/family-metadata-reviewed-overrides.json",
+      "sha256": "29df7f940672e67d51cc75e49fe9d67d011c9ee3acdeef1fd765209826960555"
+    },
+    "boundedReview": {
+      "path": "content/quality/openai-family-metadata-preflight-20261203.json",
+      "sha256": "f80a4a11c0dd84b8c416263911092a60f97b6c808f94cbf60046c7f13ac8c9dc"
+    }
+  },
+  "method": "Five remaining dictionary senses independently checked against Cambridge official dictionary search results. Direct opens failed; no complete HTML or HTML SHA is claimed. The other five were independently checked by PWA and recorded in the bounded review.",
+  "rows": [
+    {
+      "id": "animated",
+      "word": "animated",
+      "originalTargetHash": "83c689ee8cc7f94261fd73c17d872f9dea10f97eb59a6448c3a8fdc37b9c8ee0",
+      "decision": "approved-for-draft-generation-input",
+      "posUnchanged": true,
+      "pos": "adj.",
+      "meaning": "生气勃勃的",
+      "reason": "The independent adjective concerns lively interest and energy. The separate moving-image sense is excluded.",
+      "evidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/animated?topic=excited-interested-and-enthusiastic",
+        "title": "Cambridge Dictionary: animated",
+        "accessMethod": "official-dictionary-search-result",
+        "directOpenSucceeded": false,
+        "completeHtmlCaptured": false,
+        "htmlSha256": null
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "challenging",
+      "word": "challenging",
+      "originalTargetHash": "4da180ee17e8006aebb88882293a423a2c005d9b94b37b51285f44e825287419",
+      "decision": "approved-for-draft-generation-input",
+      "posUnchanged": true,
+      "pos": "adj.",
+      "meaning": "有挑战性的",
+      "reason": "The adjective describes difficulty that tests ability or determination, rather than the act of issuing a challenge.",
+      "evidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/challenging",
+        "title": "Cambridge Dictionary: challenging",
+        "accessMethod": "official-dictionary-search-result",
+        "directOpenSucceeded": false,
+        "completeHtmlCaptured": false,
+        "htmlSha256": null
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "offering",
+      "word": "offering",
+      "originalTargetHash": "1ea1da90974d51576996c50030b882042c5645c5129a42182c52a92c74967728",
+      "decision": "approved-for-draft-generation-input",
+      "posUnchanged": true,
+      "pos": "n.",
+      "meaning": "提供的产品或服务",
+      "reason": "The Business English noun has a marketing/commerce sense for a product or service available for purchase. Religious gifts and securities issuance are separate senses.",
+      "evidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/offering",
+        "title": "Cambridge Dictionary: offering",
+        "accessMethod": "official-dictionary-search-result",
+        "directOpenSucceeded": false,
+        "completeHtmlCaptured": false,
+        "htmlSha256": null
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "trying",
+      "word": "trying",
+      "originalTargetHash": "4b15e536c0a06184ae24bcc2d48515ec9ce4b2aa549dedca0f86178b9a29934b",
+      "decision": "approved-for-draft-generation-input",
+      "posUnchanged": true,
+      "pos": "adj.",
+      "meaning": "令人烦恼且难以应付的",
+      "reason": "The independent adjective describes something or someone irritating and difficult to deal with, rather than the experiencer merely feeling uncomfortable.",
+      "evidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/trying?topic=annoying",
+        "title": "Cambridge Dictionary: trying",
+        "accessMethod": "official-dictionary-search-result",
+        "directOpenSucceeded": false,
+        "completeHtmlCaptured": false,
+        "htmlSha256": null
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "obsessive",
+      "word": "obsessive",
+      "originalTargetHash": "047e2a40f99d26fdf4a63290635a4841943f5f4b03e77148c0cb98f05f166ba3",
+      "decision": "approved-for-draft-generation-input",
+      "posUnchanged": true,
+      "pos": "adj.",
+      "meaning": "过分着迷的",
+      "reason": "The adjective includes excessive or persistent attention, thought or activity. The proposed teaching hint preserves excess without inferring a clinical diagnosis.",
+      "evidence": {
+        "url": "https://dictionary.cambridge.org/dictionary/english/obsessive",
+        "title": "Cambridge Dictionary: obsessive",
+        "accessMethod": "official-dictionary-search-result",
+        "directOpenSucceeded": false,
+        "completeHtmlCaptured": false,
+        "htmlSha256": null
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "validation": {
+    "frozenOverrideRows": 10,
+    "uniqueIds": 10,
+    "allOriginalTargetHashesMatch": true,
+    "allSourceRefsMatch": true,
+    "allPosUnchanged": true,
+    "baseItems": 2282,
+    "extraItemsSeparate": 6,
+    "sourceOrdinalResolutionUnchanged": true
+  },
+  "limitations": [
+    "This approves draft input selection only, not generated sentences, pronunciations, forms, distractors or publication.",
+    "New Chinese glosses are editorial renderings supported by the cited dictionary senses; unchanged ECDICT raw text is not relabelled as supplying those exact Chinese words.",
+    "Family role and pending source-ordinal status are preserved."
+  ]
+}

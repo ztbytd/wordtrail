@@ -1,0 +1,227 @@
+[
+  {
+    "id": "by",
+    "word": "by",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/baɪ/",
+      "uk": "/baɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "by",
+        "pos": "prep.",
+        "meaning": "被",
+        "contexts": [
+          {
+            "cloze": "The window was broken ____ Jack; he smashed the glass with his hammer.",
+            "translation": "窗户被杰克打破了；他用自己的锤子砸碎了玻璃。",
+            "level": 1
+          },
+          {
+            "cloze": "The cake was baked ____ Mia, who mixed and cooked it herself.",
+            "translation": "蛋糕是被米娅烤出来的，原料是她亲手搅拌的，蛋糕也是她亲自烤的。",
+            "level": 2
+          },
+          {
+            "cloze": "The suspect was arrested ____ police officers, who took him into custody.",
+            "translation": "嫌疑人被警察逮捕了，随后被他们拘押。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "to",
+          "of",
+          "at"
+        ],
+        "collocations": [
+          "be broken by",
+          "be baked by",
+          "be arrested by"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "could",
+    "word": "could",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kʊd/",
+      "uk": "/kʊd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "could",
+        "pos": "aux.",
+        "meaning": "可以",
+        "contexts": [
+          {
+            "cloze": "____ you please pass me the salt as a favor?",
+            "translation": "可以请你帮忙把盐递给我吗？",
+            "level": 1
+          },
+          {
+            "cloze": "____ you please speak more slowly so I can follow your instructions?",
+            "translation": "可以请你说慢一点，好让我听懂你的指示吗？",
+            "level": 2
+          },
+          {
+            "cloze": "____ you please hold the door for me while I carry these boxes?",
+            "translation": "我搬这些箱子时，可以请你帮我扶住门吗？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "shall",
+          "may",
+          "ought_to"
+        ],
+        "collocations": [
+          "could you please",
+          "could you help me",
+          "could I borrow"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "during",
+    "word": "during",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈdʊrɪŋ/",
+      "uk": "/ˈdjʊərɪŋ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "during",
+        "pos": "prep.",
+        "meaning": "在...的时候",
+        "contexts": [
+          {
+            "cloze": "The lights failed ____ the concert, after its first song but before its final song.",
+            "translation": "音乐会进行时，第一首歌结束后、最后一首歌开始前，灯突然灭了。",
+            "level": 1
+          },
+          {
+            "cloze": "She coughed ____ the speech, interrupting its opening sentence before the speaker reached his conclusion.",
+            "translation": "她在演讲时咳嗽了，打断了开场的第一句话，当时演讲者还远未讲到结尾。",
+            "level": 2
+          },
+          {
+            "cloze": "We heard thunder ____ the storm, ten minutes after it began and well before it ended.",
+            "translation": "我们在暴风雨开始十分钟后听到了雷声，当时离暴风雨结束还早。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "on",
+          "after",
+          "since"
+        ],
+        "collocations": [
+          "during the day",
+          "during the meeting",
+          "during the summer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "each",
+    "word": "each",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/iːtʃ/",
+      "uk": "/iːtʃ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "each",
+        "pos": "det.",
+        "meaning": "每一个",
+        "contexts": [
+          {
+            "cloze": "The school gave all thirty students individual lockers, assigning one locker to ____ student.",
+            "translation": "学校给全部三十名学生都配了独立储物柜，每名学生一个。",
+            "level": 1
+          },
+          {
+            "cloze": "All eight wheels need replacing, so please replace ____ wheel, leaving none of the old ones.",
+            "translation": "八个轮子全都需要更换，所以请把每一个都换掉，一个旧的也别留下。",
+            "level": 2
+          },
+          {
+            "cloze": "The calendar has seven labeled columns, one for ____ day of the week.",
+            "translation": "这张日历有七个标明名称的栏，一周中的每一天各占一栏。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "most",
+          "neither",
+          "either"
+        ],
+        "collocations": [
+          "each student",
+          "each day",
+          "each time"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eight",
+    "word": "eight",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/eɪt/",
+      "uk": "/eɪt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "eight",
+        "pos": "num.",
+        "meaning": "八",
+        "contexts": [
+          {
+            "cloze": "A normal adult spider has ____ legs, arranged in four pairs.",
+            "translation": "一只正常的成年蜘蛛有八条腿，分为四对。",
+            "level": 1
+          },
+          {
+            "cloze": "An octagon has ____ sides, twice as many as a square.",
+            "translation": "八边形有八条边，边数是正方形的两倍。",
+            "level": 2
+          },
+          {
+            "cloze": "Two groups of four contain ____ people altogether, one fewer than nine.",
+            "translation": "两组人，每组四人，共有八人，比九人少一人。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "seven",
+          "sixteen",
+          "five"
+        ],
+        "collocations": [
+          "eight years old",
+          "at eight o'clock",
+          "eight people"
+        ]
+      }
+    ]
+  }
+]

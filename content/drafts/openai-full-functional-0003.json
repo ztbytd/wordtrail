@@ -1,0 +1,228 @@
+[
+  {
+    "id": "apt_2259caae",
+    "word": "apt.",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈpɑːrtmənt/",
+      "uk": "/əˈpɑːtmənt/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": false,
+    "senses": [
+      {
+        "id": "apt_2259caae",
+        "pos": "abbr.",
+        "meaning": "公寓",
+        "contexts": [
+          {
+            "cloze": "Send my mail to ____ 12, the separate dwelling inside that residential building.",
+            "translation": "请把我的邮件寄到12号公寓，那是那栋住宅楼内的一套独立住所。",
+            "level": 1
+          },
+          {
+            "cloze": "The lease identifies our self-contained home as ____ 8 in a six-story residential block.",
+            "translation": "租约注明，我们这套设施齐全的独立住所是六层住宅楼里的8号公寓。",
+            "level": 2
+          },
+          {
+            "cloze": "The rental advertisement offers ____ 3, a private dwelling with its own kitchen and bathroom.",
+            "translation": "出租广告提供的是3号公寓，一套带独立厨房和卫生间的私人住所。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "a_m_7b455f2d",
+          "dr_894e2382",
+          "ms"
+        ],
+        "collocations": [
+          "rent an apt.",
+          "a furnished apt.",
+          "a two-bedroom apt."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bbq",
+    "word": "BBQ",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌbiː biː ˈkjuː/",
+      "uk": "/ˌbiː biː ˈkjuː/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "bbq",
+        "pos": "abbr.",
+        "meaning": "烧烤",
+        "contexts": [
+          {
+            "cloze": "For lunch, we ate ____: ribs cooked over charcoal and brushed with smoky sauce.",
+            "translation": "午餐我们吃了烧烤：用炭火烤熟、刷上烟熏风味酱汁的排骨。",
+            "level": 1
+          },
+          {
+            "cloze": "The chef serves ____ hot from the grill, with charred ribs and smoked chicken.",
+            "translation": "厨师端上刚出烤架的热烧烤，有表面烤焦的排骨和烟熏鸡肉。",
+            "level": 2
+          },
+          {
+            "cloze": "Their ____ tastes smoky because the meat cooks slowly over burning wood.",
+            "translation": "他们的烧烤带有烟熏味，因为肉是在燃烧的木柴上慢慢烤熟的。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "pc",
+          "tv",
+          "pe"
+        ],
+        "collocations": [
+          "BBQ ribs",
+          "BBQ chicken",
+          "BBQ sauce"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dr_894e2382",
+    "word": "Dr.",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈdɑːktər/",
+      "uk": "/ˈdɒktə/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "dr_894e2382",
+        "pos": "abbr.",
+        "meaning": "博士或医生的头衔",
+        "contexts": [
+          {
+            "cloze": "Write ____ before his surname to show he is a physician, not merely a gentleman.",
+            "translation": "在他的姓氏前写上医生头衔，表明他是一名医生，而不只是泛称的先生。",
+            "level": 1
+          },
+          {
+            "cloze": "His doctorate entitles him to use ____ before his surname instead of Mr.",
+            "translation": "他获得了博士学位，因此可以在姓氏前使用博士头衔，而不是先生。",
+            "level": 2
+          },
+          {
+            "cloze": "The male surgeon signs as ____ Chen, using the standard abbreviation for Doctor.",
+            "translation": "这位男外科医生签名时，在陈这个姓氏前使用了医生头衔的标准缩写。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ms",
+          "ad_abbreviation",
+          "apt_2259caae"
+        ],
+        "collocations": [
+          "Dr. Smith",
+          "Dear Dr. Smith"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "everyone",
+    "word": "everyone",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈevriwʌn/",
+      "uk": "/ˈevriwʌn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "everyone",
+        "pos": "pron.",
+        "meaning": "每个人",
+        "contexts": [
+          {
+            "cloze": "The teacher thanked ____ individually, including every girl and every boy.",
+            "translation": "老师逐一感谢了每个人，包括所有女孩和男孩。",
+            "level": 1
+          },
+          {
+            "cloze": "The nurse gave ____ a numbered ticket, including all the men and women.",
+            "translation": "护士给每个人发了一张号码票，包括所有男士和女士。",
+            "level": 2
+          },
+          {
+            "cloze": "The guide welcomed ____ personally, including all thirty visitors from both tour groups.",
+            "translation": "导游亲自欢迎了每个人，包括两个旅行团的全部三十名游客。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "he",
+          "herself",
+          "they"
+        ],
+        "collocations": [
+          "everyone else",
+          "almost everyone",
+          "everyone present"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "everybody",
+    "word": "everybody",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈevribɑːdi/",
+      "uk": "/ˈevribɒdi/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "everybody",
+        "pos": "pron.",
+        "meaning": "每个人",
+        "contexts": [
+          {
+            "cloze": "____ is required to register individually; this rule applies to all participants without exception.",
+            "translation": "每个人都必须单独登记；这项规定适用于所有参与者，无一例外。",
+            "level": 1
+          },
+          {
+            "cloze": "____ has an assigned seat; every guest's name appears on the seating chart.",
+            "translation": "每个人都有指定的座位；每位客人的名字都列在座位表上。",
+            "level": 2
+          },
+          {
+            "cloze": "____ is invited to the village feast; no villager is excluded, young or old.",
+            "translation": "每个人都受邀参加村里的宴席；无论老少，没有一个村民被排除在外。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "we",
+          "us",
+          "me"
+        ],
+        "collocations": [
+          "everybody else",
+          "everybody involved"
+        ]
+      }
+    ]
+  }
+]

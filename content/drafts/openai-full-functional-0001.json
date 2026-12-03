@@ -1,0 +1,227 @@
+[
+  {
+    "id": "a",
+    "word": "a",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ə; eɪ/",
+      "uk": "/ə; eɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "a",
+        "pos": "art.",
+        "meaning": "一个（用于辅音音素前）",
+        "contexts": [
+          {
+            "cloze": "I bought ____ pencil, just one, because I needed no more.",
+            "translation": "我买了一支铅笔，只买了一支，因为不需要更多。",
+            "level": 1
+          },
+          {
+            "cloze": "He carried ____ suitcase, and that single bag held all his clothes.",
+            "translation": "他提着一个手提箱，那一个箱子就装下了他所有的衣服。",
+            "level": 2
+          },
+          {
+            "cloze": "We need ____ chair for our only guest, not several chairs.",
+            "translation": "我们只需要一把椅子给唯一的客人，不需要好几把。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "seventeen",
+          "nine",
+          "seven"
+        ],
+        "collocations": [
+          "a pencil",
+          "a suitcase",
+          "a chair"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "an",
+    "word": "an",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ən, æn/",
+      "uk": "/ən, æn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "an",
+        "pos": "art.",
+        "meaning": "一个（用于元音音素前）",
+        "contexts": [
+          {
+            "cloze": "She bought ____ umbrella, just one, because the shop had only one left.",
+            "translation": "她买了一把雨伞，只买了一把，因为店里只剩一把了。",
+            "level": 1
+          },
+          {
+            "cloze": "He ate ____ apple, exactly one whole fruit, with his lunch.",
+            "translation": "他吃午饭时吃了一个苹果，不多不少，正好一整个。",
+            "level": 2
+          },
+          {
+            "cloze": "We waited for ____ hour, exactly sixty minutes, before the bus arrived.",
+            "translation": "我们等了一个小时，整整六十分钟，公共汽车才到。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "seven",
+          "four",
+          "ten"
+        ],
+        "collocations": [
+          "an umbrella",
+          "an apple",
+          "an hour"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "afterward",
+    "word": "afterward",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈæftərwərd/",
+      "uk": "/ˈɑːftəwəd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "afterward",
+        "pos": "adv.",
+        "meaning": "然后",
+        "contexts": [
+          {
+            "cloze": "Yesterday, lunch ended at noon; immediately ____, at twelve oh one, we left.",
+            "translation": "昨天午餐在中午十二点结束；然后我们紧接着在十二点零一分离开了。",
+            "level": 1
+          },
+          {
+            "cloze": "The alarm rang at six yesterday, and shortly ____, at six ten, we evacuated.",
+            "translation": "昨天六点警报响了，然后没过多久，我们在六点十分撤离了。",
+            "level": 2
+          },
+          {
+            "cloze": "We signed before lunch; only ____ did we celebrate, after eating our sandwiches.",
+            "translation": "我们在午餐前签了字，然后吃完三明治才庆祝。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "never",
+          "hence",
+          "namely"
+        ],
+        "collocations": [
+          "immediately afterward",
+          "shortly afterward",
+          "soon afterward"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "afterwards",
+    "word": "afterwards",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈæftərwərdz/",
+      "uk": "/ˈɑːftəwədz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "afterwards",
+        "pos": "adv.",
+        "meaning": "然后",
+        "contexts": [
+          {
+            "cloze": "First came lightning; two seconds ____, thunder followed with one sudden crash.",
+            "translation": "先是一道闪电，然后两秒钟后，突然响起了一声雷鸣。",
+            "level": 1
+          },
+          {
+            "cloze": "The race ended at noon; five minutes ____, at 12:05, prizes were awarded.",
+            "translation": "比赛在中午结束，然后过了五分钟，也就是十二点零五分，举行了颁奖。",
+            "level": 2
+          },
+          {
+            "cloze": "The switch clicked first; immediately ____, the lamp flashed on in one sudden burst.",
+            "translation": "开关先咔嗒响了一声，然后灯立刻猛地亮了起来。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "once",
+          "oftentimes",
+          "gradually"
+        ],
+        "collocations": [
+          "immediately afterwards",
+          "shortly afterwards",
+          "soon afterwards"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amid",
+    "word": "amid",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈmɪd/",
+      "uk": "/əˈmɪd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "amid",
+        "pos": "prep.",
+        "meaning": "在其间",
+        "contexts": [
+          {
+            "cloze": "The tent stood ____ dense forest, beneath its canopy and surrounded by trees.",
+            "translation": "帐篷搭在茂密的森林中，上有树冠遮蔽，四周树木环绕。",
+            "level": 1
+          },
+          {
+            "cloze": "The hikers walked ____ thick fog, enveloped in it and unable to see their own feet.",
+            "translation": "徒步者在浓雾中行走，周身被雾笼罩，连自己的脚都看不见。",
+            "level": 2
+          },
+          {
+            "cloze": "The stranded car sat ____ floodwater, its wheels submerged and water surrounding it on every side.",
+            "translation": "被困的汽车停在洪水中，车轮被淹，四面都是水。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "at",
+          "above",
+          "beside"
+        ],
+        "collocations": [
+          "amid dense forest",
+          "amid thick fog",
+          "amid the floodwater"
+        ]
+      }
+    ]
+  }
+]

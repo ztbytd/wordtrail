@@ -1,0 +1,229 @@
+[
+  {
+    "id": "i",
+    "word": "I",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/aɪ/",
+      "uk": "/aɪ/"
+    },
+    "kind": "word",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "i",
+        "pos": "pron.",
+        "meaning": "我",
+        "contexts": [
+          {
+            "cloze": "____ am speaking for myself, not on behalf of anyone else.",
+            "translation": "我是在为自己说话，并不代表其他任何人。",
+            "level": 1
+          },
+          {
+            "cloze": "____ am the author of this diary, recording my own experiences.",
+            "translation": "我是这本日记的作者，记录的是我自己的经历。",
+            "level": 2
+          },
+          {
+            "cloze": "____ am introducing myself now; please call me by my first name.",
+            "translation": "我现在正在做自我介绍；请直接叫我的名字。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "they",
+          "anybody",
+          "himself"
+        ],
+        "collocations": [
+          "I am",
+          "I think",
+          "I know"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "it",
+    "word": "it",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɪt/",
+      "uk": "/ɪt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "it",
+        "pos": "pron.",
+        "meaning": "它",
+        "contexts": [
+          {
+            "cloze": "The vase has no handles, but ____ holds two liters of water.",
+            "translation": "这个花瓶没有把手，但它能装两升水。",
+            "level": 1
+          },
+          {
+            "cloze": "The clock needs a battery because ____ uses electricity to move its hands.",
+            "translation": "这个钟需要一节电池，因为它靠电力驱动指针。",
+            "level": 2
+          },
+          {
+            "cloze": "The key is brass, and ____ fits the lock on this wooden box.",
+            "translation": "这把钥匙是黄铜制的，而且它能打开这个木盒上的锁。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "yourself",
+          "herself",
+          "myself"
+        ],
+        "collocations": [
+          "open it",
+          "use it",
+          "put it away"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "it_abbreviation",
+    "word": "IT",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌaɪ ˈtiː/",
+      "uk": "/ˌaɪ ˈtiː/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "it_abbreviation",
+        "pos": "abbr.",
+        "meaning": "信息技术",
+        "contexts": [
+          {
+            "cloze": "____ stands for information technology, covering computer systems and digital data management.",
+            "translation": "信息技术涵盖计算机系统和数字数据管理，其英文缩写由两个字母组成。",
+            "level": 1
+          },
+          {
+            "cloze": "We study ____, or information technology, to understand computer networks and data storage.",
+            "translation": "我们学习信息技术，以了解计算机网络和数据存储。",
+            "level": 2
+          },
+          {
+            "cloze": "The college defines ____ as information technology, with courses in computing rather than broadcasting or sports.",
+            "translation": "这所学院将这个缩写定义为信息技术，开设的是计算机相关课程，而非广播或体育课程。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "pe",
+          "tv",
+          "bbq"
+        ],
+        "collocations": [
+          "IT department",
+          "IT support",
+          "IT skills"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "may",
+    "word": "may",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/meɪ/",
+      "uk": "/meɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "may",
+        "pos": "aux.",
+        "meaning": "可能",
+        "contexts": [
+          {
+            "cloze": "Although extremely unlikely, the dormant volcano ____ have erupted yesterday; scientists cannot yet exclude that possibility.",
+            "translation": "虽然可能性极低，但这座休眠火山昨天可能喷发过；科学家目前还无法排除这种可能。",
+            "level": 1
+          },
+          {
+            "cloze": "The faint signal ____ have come from space last night, although that remains unlikely and unconfirmed.",
+            "translation": "昨晚那个微弱的信号可能来自太空，不过这种可能性不大，而且尚未得到证实。",
+            "level": 2
+          },
+          {
+            "cloze": "A brief frost ____ have occurred here last night, although meteorologists consider that unlikely and unproven.",
+            "translation": "昨晚这里可能短暂出现过霜冻，不过气象学家认为这种可能性不大，也尚无证据证实。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ought_to",
+          "should",
+          "shall"
+        ],
+        "collocations": [
+          "may have happened",
+          "may be true",
+          "may occur"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "often",
+    "word": "often",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈɔːfən/",
+      "uk": "/ˈɒfən/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "often",
+        "pos": "adv.",
+        "meaning": "经常",
+        "contexts": [
+          {
+            "cloze": "Trains arrive as ____ as every five minutes, with dozens of daily departures.",
+            "translation": "列车到站十分频繁，每五分钟就有一班，每天有数十班。",
+            "level": 1
+          },
+          {
+            "cloze": "The alarm rings so ____ that we hear it several times every hour.",
+            "translation": "警报响得太频繁了，我们每小时都能听到好几次。",
+            "level": 2
+          },
+          {
+            "cloze": "We visit more ____ than monthly, usually three times each week.",
+            "translation": "我们去的次数不止每月一次，通常每周去三次。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "once",
+          "then",
+          "ultimately"
+        ],
+        "collocations": [
+          "very often",
+          "often enough",
+          "as often as"
+        ]
+      }
+    ]
+  }
+]
