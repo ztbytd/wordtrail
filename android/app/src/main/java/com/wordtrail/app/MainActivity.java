@@ -1,7 +1,6 @@
 package com.wordtrail.app;
 
 import android.annotation.SuppressLint;
-import android.app.Activity;
 import android.content.Intent;
 import android.content.res.Configuration;
 import android.graphics.Color;
@@ -28,7 +27,9 @@ import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.ProgressBar;
 import android.widget.TextView;
-import android.window.OnBackInvokedDispatcher;
+
+import androidx.activity.ComponentActivity;
+import androidx.activity.OnBackPressedCallback;
 
 import androidx.webkit.WebViewCompat;
 import androidx.webkit.WebViewFeature;
@@ -40,7 +41,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import org.json.JSONObject;
 
-public final class MainActivity extends Activity {
+public final class MainActivity extends ComponentActivity {
     private FrameLayout root;
     private WebView webView;
     private ProgressBar progress;
@@ -146,7 +147,9 @@ public final class MainActivity extends Activity {
                 showError("应用资源无法读取", "请重新安装词途。");
             }
         }
-        if (Build.VERSION.SDK_INT >= 33) getOnBackInvokedDispatcher().registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::navigateBack);
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override public void handleOnBackPressed() { navigateBack(); }
+        });
     }
 
     private boolean supportsCurrentWebView() {
@@ -159,7 +162,6 @@ public final class MainActivity extends Activity {
         if (speech != null) speech.cancel();
         if (supported && webView.canGoBack()) webView.goBack(); else finish();
     }
-    @Override public void onBackPressed() { navigateBack(); }
 
     private void configureInsets() {
         if (Build.VERSION.SDK_INT >= 30) getWindow().setDecorFitsSystemWindows(false);
