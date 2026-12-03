@@ -1,0 +1,240 @@
+[
+  {
+    "id": "comment",
+    "word": "comment",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkɑːment/",
+      "uk": "/ˈkɒment/"
+    },
+    "forms": [
+      "comments"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "comment",
+        "pos": "n.",
+        "meaning": "注解",
+        "contexts": [
+          {
+            "cloze": "This ____ is a programmer's explanatory note, ignored completely by the compiler.",
+            "translation": "这条注解是程序员写的解释性文字，编译器会完全忽略它。",
+            "level": 1
+          },
+          {
+            "cloze": "The marginal ____ reads, 'This ancient word means winter,' explaining the poem's unusual vocabulary.",
+            "translation": "页边的注解写着：“这个古词意为冬天”，解释了诗中不常见的词语。",
+            "level": 2
+          },
+          {
+            "cloze": "The translator's ____ reads, 'Literally, son of the sea,' clarifying the name in a footnote.",
+            "translation": "译者的注解写着：“字面意思是海之子”，在脚注中阐明了这个名字的含义。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "category",
+          "signal",
+          "trick"
+        ],
+        "collocations": [
+          "an explanatory comment",
+          "a marginal comment",
+          "a code comment"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "commerce",
+    "word": "commerce",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkɑːmɝːs/",
+      "uk": "/ˈkɒmɜːs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "commerce",
+        "pos": "n.",
+        "meaning": "商业",
+        "contexts": [
+          {
+            "cloze": "Online ____ is the buying and selling of goods through websites.",
+            "translation": "网上商业是通过网站买卖商品的活动。",
+            "level": 1
+          },
+          {
+            "cloze": "Cross-border ____ means trade between countries, not the movement of tourists.",
+            "translation": "跨境商业指的是国家之间的贸易，而不是游客的流动。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike household production for personal use, ____ involves buying and selling for profit.",
+            "translation": "与供自家使用的家庭生产不同，商业涉及以营利为目的的买卖。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "combination",
+          "profile",
+          "counter"
+        ],
+        "collocations": [
+          "international commerce",
+          "electronic commerce",
+          "a chamber of commerce"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "commission",
+    "word": "commission",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kəˈmɪʃən/",
+      "uk": "/kəˈmɪʃən/"
+    },
+    "forms": [
+      "commissions"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "commission",
+        "pos": "n.",
+        "meaning": "佣金（按成交额或业务金额的一定比例支付的报酬）",
+        "contexts": [
+          {
+            "cloze": "The property agent earns ____ of three percent per sale, with no fixed salary.",
+            "translation": "这名房产经纪人每笔交易赚取成交额百分之三的佣金，没有固定工资。",
+            "level": 1
+          },
+          {
+            "cloze": "Her only pay is ____, calculated as five percent of each insurance policy sold.",
+            "translation": "她唯一的报酬是佣金，按每份售出保单金额的百分之五计算。",
+            "level": 2
+          },
+          {
+            "cloze": "The broker receives ____ from completed stock trades, charged at one percent of their value.",
+            "translation": "这名经纪人从已完成的股票交易中收取佣金，费率为交易额的百分之一。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rental",
+          "commitment",
+          "mode"
+        ],
+        "collocations": [
+          "earn commission",
+          "pay commission",
+          "commission rate",
+          "a five percent commission"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "commodity",
+    "word": "commodity",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kəˈmɑːdəti/",
+      "uk": "/kəˈmɒdəti/"
+    },
+    "forms": [
+      "commodities"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "commodity",
+        "pos": "n.",
+        "meaning": "农产品",
+        "contexts": [
+          {
+            "cloze": "Wheat is an agricultural ____ grown in fields and traded by the tonne.",
+            "translation": "小麦是一种种植于田间、按吨交易的农产品。",
+            "level": 1
+          },
+          {
+            "cloze": "The harvested coffee beans become a marketable ____, sold by weight rather than individually.",
+            "translation": "收获的咖啡豆成为可供销售的农产品，按重量而非逐颗出售。",
+            "level": 2
+          },
+          {
+            "cloze": "Raw cotton is a farm ____, picked from plants and sold to textile mills.",
+            "translation": "原棉是一种农产品，从植株上采摘后出售给纺织厂。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "discount",
+          "crisis",
+          "organization"
+        ],
+        "collocations": [
+          "agricultural commodity",
+          "commodity prices",
+          "commodity market"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "commonplace",
+    "word": "commonplace",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkɑːmənpleɪs/",
+      "uk": "/ˈkɒmənpleɪs/"
+    },
+    "forms": [
+      "commonplaces"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "commonplace",
+        "pos": "n.",
+        "meaning": "寻常事",
+        "contexts": [
+          {
+            "cloze": "Once a novelty, video calling is now a ____, an unremarkable part of daily life.",
+            "translation": "视频通话曾经是新鲜事，如今已是寻常事，成了日常生活中毫不起眼的一部分。",
+            "level": 1
+          },
+          {
+            "cloze": "Calling air travel a ____ means describing it as an ordinary experience rather than something exceptional.",
+            "translation": "把乘飞机出行称为寻常事，就是说它是一种普通的经历，而非什么特别的事。",
+            "level": 2
+          },
+          {
+            "cloze": "Once considered a luxury, indoor plumbing is now a ____, meaning an ordinary household feature.",
+            "translation": "室内给排水设施曾被视为奢侈品，如今已是寻常事，也就是普通家庭的常见设施。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "incident",
+          "disaster",
+          "status"
+        ],
+        "collocations": [
+          "become a commonplace",
+          "a commonplace of modern life",
+          "regard something as a commonplace"
+        ]
+      }
+    ]
+  }
+]

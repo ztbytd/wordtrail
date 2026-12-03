@@ -1,0 +1,54 @@
+[
+  {
+    "id": "x-ray",
+    "word": "x-ray",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈeks reɪ/",
+      "uk": "/ˈeks reɪ/"
+    },
+    "forms": [
+      "x-rays",
+      "x-rayed",
+      "x-raying"
+    ],
+    "kind": "word",
+    "caseSensitive": false,
+    "variants": [],
+    "senses": [
+      {
+        "id": "x-ray",
+        "pos": "v.",
+        "meaning": "用X射线检查",
+        "contexts": [
+          {
+            "cloze": "To reveal hidden fractures, technicians ____ wrists using penetrating radiation.",
+            "translation": "为了发现隐蔽的骨折，技术人员利用具有穿透力的辐射对手腕进行X射线检查。",
+            "level": 1
+          },
+          {
+            "cloze": "Dentists ____ teeth with radiation to reveal decay beneath intact enamel.",
+            "translation": "牙医用X射线检查牙齿，以发现完整牙釉质下的龋坏。",
+            "level": 2
+          },
+          {
+            "cloze": "Airport inspectors ____ closed suitcases, using radiation to display their hidden contents.",
+            "translation": "机场安检人员用X射线检查合着的行李箱，利用辐射显示箱内隐藏的物品。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "replace",
+          "reduce",
+          "protect"
+        ],
+        "collocations": [
+          "x-ray a wrist",
+          "x-ray teeth",
+          "x-ray luggage"
+        ]
+      }
+    ]
+  }
+]

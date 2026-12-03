@@ -1,0 +1,143 @@
+[
+  {
+    "id": "discipline",
+    "word": "discipline",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈdɪsəplɪn/",
+      "uk": "/ˈdɪsəplɪn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "discipline",
+        "pos": "n.",
+        "meaning": "训练",
+        "contexts": [
+          {
+            "cloze": "Army recruits undergo strict ____ through repeated drills that train them to obey commands.",
+            "translation": "陆军新兵接受严格训练，通过反复操练学会服从命令。",
+            "level": 1
+          },
+          {
+            "cloze": "The young horse's ____ consists of repeated exercises that train it to obey its rider.",
+            "translation": "这匹年轻的马所接受的训练包括反复练习，使它学会听从骑手的指令。",
+            "level": 2
+          },
+          {
+            "cloze": "The dancers undergo rigorous ____, repeating basic exercises daily to develop precise control of movement.",
+            "translation": "舞者们接受严格训练，每天反复做基本练习，以培养精准控制动作的能力。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "concept",
+          "reference",
+          "leadership"
+        ],
+        "collocations": [
+          "strict discipline",
+          "rigorous discipline",
+          "undergo discipline"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disco",
+    "word": "disco",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈdɪs.koʊ/",
+      "uk": "/ˈdɪs.kəʊ/"
+    },
+    "forms": [
+      "discos"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "disco",
+        "pos": "n.",
+        "meaning": "夜总会",
+        "contexts": [
+          {
+            "cloze": "This ____ has a dance floor and stays open until three every morning.",
+            "translation": "这家夜总会设有舞池，每天营业到凌晨三点。",
+            "level": 1
+          },
+          {
+            "cloze": "We entered the ____ after midnight and danced under flashing lights beside the DJ.",
+            "translation": "午夜过后，我们走进夜总会，在打碟师旁边闪烁的灯光下跳舞。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ admits only adults and plays loud dance music until dawn.",
+            "translation": "这家夜总会只允许成年人入内，并且播放响亮的舞曲直到黎明。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "fantasy",
+          "series",
+          "range"
+        ],
+        "collocations": [
+          "go to a disco",
+          "a crowded disco",
+          "a local disco"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disease",
+    "word": "disease",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/dɪˈziːz/",
+      "uk": "/dɪˈziːz/"
+    },
+    "forms": [
+      "diseases"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "disease",
+        "pos": "n.",
+        "meaning": "疾病",
+        "contexts": [
+          {
+            "cloze": "Malaria is a mosquito-borne ____ caused by parasites that infect red blood cells.",
+            "translation": "疟疾是一种由蚊子传播的疾病，由感染红细胞的寄生虫引起。",
+            "level": 1
+          },
+          {
+            "cloze": "Tuberculosis is an infectious ____ that usually attacks the lungs and requires antibiotics.",
+            "translation": "结核病是一种通常侵袭肺部、需要用抗生素治疗的传染性疾病。",
+            "level": 2
+          },
+          {
+            "cloze": "Cystic fibrosis is an inherited ____ that produces thick mucus in the lungs.",
+            "translation": "囊性纤维化是一种会导致肺部产生黏稠黏液的遗传性疾病。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "surgery",
+          "channel",
+          "chain"
+        ],
+        "collocations": [
+          "infectious disease",
+          "chronic disease",
+          "prevent disease"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,349 @@
+{
+  "schema": 1,
+  "stage": "functional",
+  "chunk": "0049",
+  "manifestHash": "236f48c695415dda8efdeccb49a0a46340394118d99933a82dc4b43887019aef",
+  "stateHash": "2535628dd3536a56387ea6f2a1cb71f455471cb49d3e0336f8dadc8ce5117e0c",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "you",
+      "entryHash": "5c440a6475b189ee7f9b98a003e6ba69ef79aa446ad28093706fe6a164dcbf2f",
+      "status": "needs-repair",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "entryId": "cet-english-2016:05363",
+          "bookId": "cet4",
+          "raw": "you",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "entryId": "cet-english-2016:05363",
+          "bookId": "cet6",
+          "raw": "you",
+          "sourceId": "cet-english-2016"
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02991",
+          "bookId": "gd-upgrade",
+          "raw": "you",
+          "sourceId": "hvet-english-2021"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "your",
+      "entryHash": "acf5f2700457abaf95291d6a5167050f3c22b9465fcbe97b10edf90986f3fe96",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:05366",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05366",
+          "raw": "your",
+          "headword": "your",
+          "page": 143,
+          "pdfPage": 148,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05366",
+            "raw": "your",
+            "headword": "your",
+            "page": 143,
+            "pdfPage": 148,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:05366",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05366",
+          "raw": "your",
+          "headword": "your",
+          "page": 143,
+          "pdfPage": 148,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05366",
+            "raw": "your",
+            "headword": "your",
+            "page": 143,
+            "pdfPage": 148,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02993",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02993",
+          "raw": "your",
+          "headword": "your",
+          "page": 59,
+          "pdfPage": 61,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02993",
+            "raw": "your",
+            "headword": "your",
+            "page": 59,
+            "pdfPage": 61,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "yours",
+      "entryHash": "7bdd2f6b4ce8168f575c3aa5f38806463c053867b9141067edd3b1e0d2bc8b73",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:05367",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05367",
+          "raw": "yours",
+          "headword": "yours",
+          "page": 143,
+          "pdfPage": 148,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05367",
+            "raw": "yours",
+            "headword": "yours",
+            "page": 143,
+            "pdfPage": 148,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:05367",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05367",
+          "raw": "yours",
+          "headword": "yours",
+          "page": 143,
+          "pdfPage": 148,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05367",
+            "raw": "yours",
+            "headword": "yours",
+            "page": 143,
+            "pdfPage": 148,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02994",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02994",
+          "raw": "yours",
+          "headword": "yours",
+          "page": 59,
+          "pdfPage": 61,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02994",
+            "raw": "yours",
+            "headword": "yours",
+            "page": 59,
+            "pdfPage": 61,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "yourself",
+      "entryHash": "1925577d3627b614807a33a60eb49d971dcddc1382af106e61380cc107db4647",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:05368",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05368",
+          "raw": "yourself",
+          "headword": "yourself",
+          "page": 143,
+          "pdfPage": 148,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05368",
+            "raw": "yourself",
+            "headword": "yourself",
+            "page": 143,
+            "pdfPage": 148,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:05368",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:05368",
+          "raw": "yourself",
+          "headword": "yourself",
+          "page": 143,
+          "pdfPage": 148,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:05368",
+            "raw": "yourself",
+            "headword": "yourself",
+            "page": 143,
+            "pdfPage": 148,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02995",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02995",
+          "raw": "yourself",
+          "headword": "yourself",
+          "page": 59,
+          "pdfPage": 61,
+          "grade": "entry",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02995",
+            "raw": "yourself",
+            "headword": "yourself",
+            "page": 59,
+            "pdfPage": 61,
+            "grade": "entry",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "abreast",
+      "entryHash": "c2db92bf56287df2aaa12aa183f8acc80e411f12389b5986606e2e4e15d877f4",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:00012",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:00012",
+          "raw": "★abreast",
+          "headword": "abreast",
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:00012",
+            "raw": "★abreast",
+            "headword": "abreast",
+            "page": 16,
+            "pdfPage": 21,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:00012",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:00012",
+          "raw": "★abreast",
+          "headword": "abreast",
+          "page": 16,
+          "pdfPage": 21,
+          "grade": "cet6",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:00012",
+            "raw": "★abreast",
+            "headword": "abreast",
+            "page": 16,
+            "pdfPage": 21,
+            "grade": "cet6",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

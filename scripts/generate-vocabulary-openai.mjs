@@ -11,11 +11,24 @@ import {validateEntries} from '../shared/core.mjs';
 import {entryHash} from './content-workbench.mjs';
 
 const ROOT=fileURLToPath(new URL('../',import.meta.url));
-const ENDPOINT='https://api.openai.com/v1/chat/completions';
 export const OPENAI_VOCABULARY_PRICING=Object.freeze({model:'gpt-6.1-sol',inputUsdPerMillion:2.5,outputUsdPerMillion:10,allowedReportedModels:['gpt-6.1-sol'],source:'https://developers.openai.com/api/docs/models/gpt-6.1-sol',verifiedAt:'2026-12-03',inputIncludesCacheWriteUpperBound:true});
+export const OPENAI_VOCABULARY_TRANSPORT_PROFILES=Object.freeze({
+ 'openai-official':'https://api.openai.com/v1/chat/completions',
+ 'xigong-us':'https://us.xigong.cloud/v1/chat/completions'
+});
 const GENERATE_TOKENS=5000,REVIEW_TOKENS=3000,REASONING='medium';
 const DEFAULT_PROTOCOL=Object.freeze({buildCandidateBank,compactGenerationMessages,normalizeBatch,checkReadyDraft,prepareCompactReview,parseCompactReview,compactGenerationSchema,compactReviewSchema});
 const hash=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
+const byteHash=value=>createHash('sha256').update(value).digest('hex');
+// Transport is a separate binding. Never add it to the historical content
+// fingerprint or USD ledger terms: those remain the original reference prices.
+export function resolveOpenaiTransport(options={}){
+ const profile=options.transportProfile===undefined?'openai-official':options.transportProfile,endpoint=OPENAI_VOCABULARY_TRANSPORT_PROFILES[profile];
+ if(typeof profile!=='string'||!Object.hasOwn(OPENAI_VOCABULARY_TRANSPORT_PROFILES,profile)||options.endpoint!==undefined&&options.endpoint!==endpoint)throw sessionError('传输profile或endpoint不在明确白名单');
+ const url=new URL(endpoint);if(url.protocol!=='https:'||url.username||url.password||url.search||url.hash)throw sessionError('传输endpoint必须为固定HTTPS地址');
+ if(profile!=='openai-official'&&options.unlimited!==true)throw sessionError('非官方profile仅允许unlimited；官网参考估算不能作为网关金额上限');
+ return Object.freeze({profile,endpoint,model:OPENAI_VOCABULARY_PRICING.model,referencePricing:{inputUsdPerMillion:OPENAI_VOCABULARY_PRICING.inputUsdPerMillion,outputUsdPerMillion:OPENAI_VOCABULARY_PRICING.outputUsdPerMillion,source:OPENAI_VOCABULARY_PRICING.source},estimateBasis:profile==='openai-official'?'official-price-conservative-estimate-not-actual-bill':'official-price-reference-estimate-not-gateway-bill',providerActualBill:false,providerActualPriceKnown:false,referenceIsProviderUpperBound:profile==='openai-official'});
+}
 const REPAIR_IDENTITY_DEFAULTS=Object.freeze({kind:'word',caseSensitive:false,variants:[]});
 // Legacy JSON may omit optional identity fields. Compare their legal defaults,
 // but retain the original field presence in the repaired draft and its hash.
@@ -40,6 +53,24 @@ function localPath(file,root=ROOT){const base=path.resolve(root,'.local'),absolu
 const safeError=error=>{const text=String(error?.message||error);const status=/OpenAI HTTP (\d{3})/.exec(text);return status?'OpenAI HTTP '+status[1]:text.replace(/sk-[A-Za-z0-9_-]+/g,'[redacted]').replace(/Bearer\s+\S+/gi,'Bearer [redacted]').slice(0,400);};
 const sharedSessions=new WeakMap();
 const sessionError=message=>Object.assign(new Error(message),{fatal:true,code:'OPENAI_SESSION_STOPPED'});
+function transportSegment(transport,guard,now=Date.now){
+ const snapshot=guard.snapshot();return {id:randomBytes(12).toString('hex'),startedAt:now(),transport:structuredClone(transport),referenceEstimateStartUsd:snapshot.estimatedUpperBoundUsd,referenceUsageStart:structuredClone(snapshot.usage),startsAfterCrashReservationRecovery:true,providerActualCost:null,providerBillingScope:'separate-account-observations-not-a-job-invoice'};
+}
+function archiveForTransport({state,existed,stateFile,originalBytes,transport,options,root}){
+ const previous=state.transportBinding;
+ if(Object.hasOwn(state,'transportBinding')&&(!previous||typeof previous!=='object'||Array.isArray(previous)))throw sessionError('保存的transport binding无效');
+ if(previous){const known=resolveOpenaiTransport({transportProfile:previous.profile,endpoint:previous.endpoint,unlimited:true});if(hash(known)!==hash(previous))throw sessionError('保存的transport binding无效');}
+ for(const field of ['transportHistory','transportSegments'])if(state[field]!==undefined&&!Array.isArray(state[field]))throw sessionError('保存的transport记录无效');
+ const priorProfile=previous?.profile??'openai-official';if(!existed||priorProfile===transport.profile)return null;
+ if(!Object.hasOwn(options,'transportProfile'))throw sessionError('切换保存的transport必须显式指定profile和原state归档');
+ const proof=options.transportArchiveProof;
+ if(!proof||Object.keys(proof).some(key=>!['file','sha256'].includes(key))||typeof proof.file!=='string'||!/^[a-f0-9]{64}$/.test(proof.sha256??''))throw sessionError('切换transport需要transportArchiveProof {file,sha256}');
+ const file=localPath(path.isAbsolute(proof.file)?proof.file:path.resolve(root,proof.file),root);
+ if(!fs.existsSync(file)||!fs.statSync(file).isFile()||fs.realpathSync(file)===fs.realpathSync(stateFile))throw sessionError('transport归档必须为.local中独立的原state文件');
+ const bytes=fs.readFileSync(file),currentSHA=byteHash(originalBytes);
+ if(byteHash(bytes)!==proof.sha256||proof.sha256!==currentSHA)throw sessionError('transport归档SHA与当前旧state原始字节不一致');
+ return {fromProfile:priorProfile,toProfile:transport.profile,archive:{file,sha256:proof.sha256},sourceStateFile:stateFile,sourceStateSha256:currentSHA};
+}
 function sessionBudgetOptions(options,root){
  for(const key of ['model','inputUsdPerMillion','outputUsdPerMillion','allowedReportedModels'])if(options[key]!==undefined&&hash(options[key])!==hash(OPENAI_VOCABULARY_PRICING[key]))throw sessionError('共享session模型或价格不匹配');
  if(options.unlimited!==undefined&&typeof options.unlimited!=='boolean')throw sessionError('共享session unlimited必须为boolean');
@@ -49,23 +80,25 @@ function sessionBudgetOptions(options,root){
 // review. Chunk states and their fingerprints remain independent.
 export async function withOpenaiVocabularySession(options={},work){
  if(typeof work!=='function')throw new Error('共享session需要callback');
+ const transport=resolveOpenaiTransport(options);if(options.pauseRequested!==undefined&&typeof options.pauseRequested!=='function')throw sessionError('pauseRequested必须为同步boolean callback');
  const root=fs.realpathSync(options.root??ROOT),budgetOptions=sessionBudgetOptions(options,root),full=options.full===true;
  if(!fs.existsSync(budgetOptions.ledgerFile))throw sessionError('共享session仅续用已有USD账本，拒绝创建或重置缺失账本');
  const maxRequests=positive(options.maxRequests??8,'maxRequests',full?50000:100),maxTokens=positive(options.maxTokens??40000,'maxTokens',full?200000000:1000000);
  return withUsdBudget({...budgetOptions,requireExistingLedger:true,requireExactCap:true},async guard=>{
-  const shared={root,guard,acceptingRuns:true,open:true,stopped:null,active:0,queue:[],runs:new Set(),reservedTokens:0,admission:Promise.resolve()};
+  const shared={root,guard,transport,transportSegment:transportSegment(transport,guard,options.now),pauseRequested:options.pauseRequested,acceptingRuns:true,open:true,stopped:null,active:0,queue:[],runs:new Set(),reservedTokens:0,admission:Promise.resolve()};
   const check=()=>{if(!shared.open)throw sessionError('共享session已关闭');if(shared.stopped)throw shared.stopped;assertUsdBudgetContinuation(guard,budgetOptions);};
   const pump=()=>{let failure;try{check();}catch(error){failure=error;}if(failure){for(const waiter of shared.queue.splice(0))waiter.reject(failure);return;}while(shared.active<5&&shared.queue.length){const waiter=shared.queue.shift();shared.active++;let released=false;waiter.resolve(()=>{if(released)return;released=true;shared.active--;pump();});}};
   shared.stop=error=>{shared.stopped??=sessionError(safeError(error));pump();};
   shared.acquire=()=>new Promise((resolve,reject)=>{shared.queue.push({resolve,reject});pump();});
   shared.assertRun=runOptions=>{
    if(!shared.acceptingRuns)throw sessionError('共享session已关闭，不再接受新run');check();
+   if(hash(resolveOpenaiTransport(runOptions))!==hash(transport))throw sessionError('共享session transport profile不匹配');
    const runRoot=fs.realpathSync(runOptions.root??ROOT);if(runRoot!==root)throw sessionError('共享session root不匹配');
    assertUsdBudgetContinuation(guard,sessionBudgetOptions(runOptions,runRoot));
    const runFull=runOptions.full===true,requests=positive(runOptions.maxRequests??8,'maxRequests',runFull?50000:100),tokens=positive(runOptions.maxTokens??40000,'maxTokens',runFull?200000000:1000000);
    if(requests!==maxRequests||tokens!==maxTokens)throw sessionError('共享session请求或Token限额不匹配');
   };
-  const capability=Object.freeze({snapshot:()=>({...guard.snapshot(),acceptingRuns:shared.acceptingRuns,activeBatches:shared.active,queuedBatches:shared.queue.length,activeRuns:shared.runs.size,stopped:guard.snapshot().stopped??shared.stopped?.code??null,stopReason:shared.stopped?.message??null})});
+  const capability=Object.freeze({snapshot:()=>({...guard.snapshot(),transportBinding:structuredClone(transport),transportSegment:structuredClone(shared.transportSegment),acceptingRuns:shared.acceptingRuns,activeBatches:shared.active,queuedBatches:shared.queue.length,activeRuns:shared.runs.size,stopped:guard.snapshot().stopped??shared.stopped?.code??null,stopReason:shared.stopped?.message??null})});
   sharedSessions.set(capability,shared);
   try{return await work(capability);}catch(error){shared.stop(error);throw error;}
   finally{shared.acceptingRuns=false;await Promise.allSettled([...shared.runs]);shared.open=false;pump();}
@@ -79,6 +112,8 @@ export async function runOpenaiVocabulary(input,options={}){
  shared.assertRun(options);const job=runOpenaiVocabularyRun(input,options,shared);shared.runs.add(job);job.then(()=>shared.runs.delete(job),()=>shared.runs.delete(job));return job;
 }
 async function runOpenaiVocabularyRun(input,options={},shared=null){
+ const transport=resolveOpenaiTransport(options),pauseCallbacks=[...new Set([shared?.pauseRequested,options.pauseRequested].filter(value=>value!==undefined))];
+ if(pauseCallbacks.some(callback=>typeof callback!=='function'))throw sessionError('pauseRequested必须为同步boolean callback');
  const {root=ROOT,publishedWords={},books=[],basicWords=null,reservedIds=[],fetch=globalThis.fetch,key,now=Date.now,log=()=>{}}=options;
  const {buildCandidateBank,compactGenerationMessages,normalizeBatch,checkReadyDraft,prepareCompactReview,parseCompactReview,compactGenerationSchema,compactReviewSchema}=options.protocolAdapter??DEFAULT_PROTOCOL;
  const pipelineHash=options.protocolAdapter?.hash??protocolHash();
@@ -103,12 +138,16 @@ async function runOpenaiVocabularyRun(input,options={},shared=null){
  try{
   handle=fs.openSync(lock,'wx');fs.writeFileSync(handle,JSON.stringify({pid:process.pid,at:now()}));
   const existed=fs.existsSync(stateFile);if(existed&&!options.resume)throw new Error('运行状态已存在，需使用 --resume');
-  const state=existed?read(stateFile):{schema:1,kind:'compact-openai-vocabulary',mode,model:OPENAI_VOCABULARY_PRICING.model,fingerprint,protocolHash:pipelineHash,...options.protocolAdapter&&{candidateBankKind:options.protocolAdapter.kind??'custom',requiresClosure:options.protocolAdapter.requiresClosure===true},createdAt:now(),records:{},accepted:[],rejected:[],requestsDispatched:0,humanReviewed:false,publicationApproved:false};
+  const originalBytes=existed?fs.readFileSync(stateFile):null;
+  const state=existed?JSON.parse(originalBytes.toString('utf8')):{schema:1,kind:'compact-openai-vocabulary',mode,model:OPENAI_VOCABULARY_PRICING.model,fingerprint,protocolHash:pipelineHash,...options.protocolAdapter&&{candidateBankKind:options.protocolAdapter.kind??'custom',requiresClosure:options.protocolAdapter.requiresClosure===true},createdAt:now(),records:{},accepted:[],rejected:[],requestsDispatched:0,humanReviewed:false,publicationApproved:false};
   if(state.kind!=='compact-openai-vocabulary'||state.fingerprint!==fingerprint||state.mode!==mode||state.model!==OPENAI_VOCABULARY_PRICING.model)throw new Error('输入、批次大小、模型、词库或协议已改变，不能复用该状态');
+  const transportMigration=archiveForTransport({state,existed,stateFile,originalBytes,transport,options,root});
   const budgetOptions={...OPENAI_VOCABULARY_PRICING,ledgerFile,...options.unlimited?{unlimited:true}:{maxUsd:options.maxUsd??.10},boundState:existed?state:undefined,reconcileApprovedCap:options.reconcileApprovedCap===true};
   const useBudget=shared?async(config,work)=>{assertUsdBudgetContinuation(shared.guard,config);return work(shared.guard);}:withUsdBudget;
   return await useBudget(budgetOptions,async guard=>{
-   const save=()=>{state.updatedAt=now();state.costBudget=guard.snapshot().budgetBinding;state.costEstimate=guard.snapshot();write(stateFile,state);};
+   const segment=shared?.transportSegment??transportSegment(transport,guard,now);
+   const save=()=>{state.updatedAt=now();state.costBudget=guard.snapshot().budgetBinding;state.costEstimate=guard.snapshot();if(state.transportBinding?.profile==='xigong-us')state.costEstimate={...state.costEstimate,estimateBasis:'official-price-reference-estimate-not-gateway-bill',providerActualBill:false,referenceIsProviderUpperBound:false};write(stateFile,state);};
+   const checkPause=()=>{for(const callback of pauseCallbacks){let paused;try{paused=callback();}catch{paused=true;}if(typeof paused!=='boolean'||paused){const error=sessionError('运行已暂停：用户暂停标记或暂停检查不可用');shared?.stop(error);throw error;}}};
    let stopped=null;const requests=shared??{reservedTokens:0,admission:Promise.resolve()};
    state.concurrency=concurrency;
    async function request(messages,phase,record,schema){
@@ -117,19 +156,31 @@ async function runOpenaiVocabularyRun(input,options={},shared=null){
     let release,pending,admitted=false;const previous=requests.admission;requests.admission=new Promise(resolve=>{release=resolve;});
     await previous;
     try{
+     checkPause();
      if(stopped)throw new Error('运行已暂停：'+stopped);
      if(shared?.stopped)throw shared.stopped;
      await guard.waitForCapacity(encoded);
+     checkPause();
      if(stopped)throw new Error('运行已暂停：'+stopped);
      if(shared?.stopped)throw shared.stopped;
      const usage=guard.snapshot().usage;
      if(Math.max(state.requestsDispatched,usage?.requests||0)>=maxRequests)throw new Error('累计请求次数上限已达到');
      if(Number(usage?.promptTokens||0)+Number(usage?.completionTokens||0)+Number(usage?.unknownTokens||0)+requests.reservedTokens+tokenReservation>maxTokens)throw new Error('Token上限不足以预留本次请求');
      state.requestsDispatched++;requests.reservedTokens+=tokenReservation;admitted=true;record.phase=phase;save();
-     const transport=guard.wrapFetch(fetch,{onRequest:event=>{save();log({...event,phase,batchIds:record.ids});}});
+     const guardedTransport=guard.wrapFetch((url,init)=>{
+      // Only a new dispatch receives provenance. Cached generation/review
+      // responses retain their original (possibly legacy) origin.
+      if(!state.transportBinding||hash(state.transportBinding)!==hash(transport)){
+       state.transportBinding=structuredClone(transport);
+       if(transportMigration)state.transportHistory=[...(state.transportHistory??[]),{...transportMigration,at:now()}];
+      }
+      if(!state.transportSegments?.some(item=>item.id===segment.id))state.transportSegments=[...(state.transportSegments??[]),structuredClone(segment)];
+      record.phaseTransports={...(record.phaseTransports??{}),[phase]:{...structuredClone(transport),segmentId:segment.id,dispatchedAt:now()}};save();
+      return fetch(url,init);
+     },{onRequest:event=>{save();log({...event,phase,batchIds:record.ids,transportBinding:structuredClone(transport),transportSegmentId:segment.id,estimateBasis:transport.estimateBasis,providerActualBill:false});}});
      // wrapFetch reserves synchronously before its first await. Release only
      // the admission gate here; the HTTP request can run alongside four peers.
-     pending=transport(ENDPOINT,{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+key},body:encoded,signal:AbortSignal.timeout(options.timeoutMs??90000)});
+     pending=guardedTransport(transport.endpoint,{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+key},body:encoded,redirect:'error',signal:AbortSignal.timeout(options.timeoutMs??90000)});
     }catch(error){if(admitted){requests.reservedTokens-=tokenReservation;admitted=false;}throw error;}finally{release();}
     try{
      const response=await pending;if(!response.ok)throw new Error('OpenAI HTTP '+response.status);

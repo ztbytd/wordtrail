@@ -1,0 +1,225 @@
+[
+  {
+    "id": "what",
+    "word": "what",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/wʌt/",
+      "uk": "/wɒt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "what",
+        "pos": "pron.",
+        "meaning": "什么",
+        "contexts": [
+          {
+            "cloze": "Tell me ____ H2O represents: water or carbon dioxide.",
+            "translation": "告诉我，化学式H₂O代表什么：水还是二氧化碳。",
+            "level": 1
+          },
+          {
+            "cloze": "Please explain ____ a thermometer measures: temperature, not weight.",
+            "translation": "请解释一下温度计测量的是什么：是温度，而不是重量。",
+            "level": 2
+          },
+          {
+            "cloze": "From flower nectar, ____ do bees produce: honey or silk?",
+            "translation": "蜜蜂用花蜜酿出什么：蜂蜜还是丝？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "whom",
+          "himself",
+          "anyone"
+        ],
+        "collocations": [
+          "what to do",
+          "what it means",
+          "what happened"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "when",
+    "word": "when",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/wen/",
+      "uk": "/wen/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "when",
+        "pos": "conj.",
+        "meaning": "当...的时候",
+        "contexts": [
+          {
+            "cloze": "Hardly had the race begun ____ a runner fell, just two seconds after the starting gun.",
+            "translation": "比赛刚开始，就有一名选手摔倒了，那时距离发令枪响才两秒。",
+            "level": 1
+          },
+          {
+            "cloze": "Scarcely had I closed my eyes ____ the alarm rang, only a second later.",
+            "translation": "我刚闭上眼睛，才过了一秒，闹钟就响了。",
+            "level": 2
+          },
+          {
+            "cloze": "Barely had the curtain risen ____ an actor sneezed, just seconds into the performance.",
+            "translation": "幕布刚升起，一名演员就打了个喷嚏，那时演出才开始几秒钟。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "than",
+          "whether",
+          "if"
+        ],
+        "collocations": [
+          "when the bell rings",
+          "when I get home",
+          "when the rain stops"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "where",
+    "word": "where",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/wer/",
+      "uk": "/weə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "where",
+        "pos": "adv.",
+        "meaning": "在哪里",
+        "contexts": [
+          {
+            "cloze": "Please tell me ____ the station is; I need its exact location.",
+            "translation": "请告诉我车站在哪里；我需要知道它的确切位置。",
+            "level": 1
+          },
+          {
+            "cloze": "Please specify ____ Maya lives; give her street name and house number.",
+            "translation": "请说明玛雅住在哪里，并提供她所在街道的名称和门牌号。",
+            "level": 2
+          },
+          {
+            "cloze": "Can you tell me ____ we are, using this map to identify our location?",
+            "translation": "你能用这张地图确定我们的位置，告诉我我们在哪里吗？",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "whereby",
+          "underneath",
+          "over"
+        ],
+        "collocations": [
+          "where you live",
+          "where it is"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whereas",
+    "word": "whereas",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/werˈæz/",
+      "uk": "/weərˈæz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "whereas",
+        "pos": "conj.",
+        "meaning": "然而",
+        "contexts": [
+          {
+            "cloze": "____ copper conducts electricity, rubber resists current and is commonly used as an electrical insulator.",
+            "translation": "铜能导电，然而橡胶阻碍电流，常被用作电绝缘材料。",
+            "level": 1
+          },
+          {
+            "cloze": "____ a triangle has three sides, a square has four, so their shapes differ.",
+            "translation": "三角形有三条边，然而正方形有四条边，因此它们的形状不同。",
+            "level": 2
+          },
+          {
+            "cloze": "____ Earth orbits the Sun, the Moon orbits Earth, making it our planet's natural satellite.",
+            "translation": "地球绕太阳运行，然而月球绕地球运行，是地球的天然卫星。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "lest",
+          "whether",
+          "nor"
+        ],
+        "collocations": [
+          "whereas the former",
+          "whereas the latter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whether",
+    "word": "whether",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈweðər/",
+      "uk": "/ˈweðə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "whether",
+        "pos": "conj.",
+        "meaning": "是否",
+        "contexts": [
+          {
+            "cloze": "We disagreed about ____ to accept the offer or reject it.",
+            "translation": "我们对接受还是拒绝这份提议意见不一。",
+            "level": 1
+          },
+          {
+            "cloze": "____ to repair the bridge or replace it remains an open question.",
+            "translation": "这座桥是该修缮还是该换新，仍然没有定论。",
+            "level": 2
+          },
+          {
+            "cloze": "The committee must decide ____ or not to release the confidential report.",
+            "translation": "委员会必须决定是否公开这份机密报告。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "if",
+          "although",
+          "provided"
+        ],
+        "collocations": [
+          "whether or not",
+          "whether to accept",
+          "decide whether"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "through",
+    "word": "through",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/θruː/",
+      "uk": "/θruː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "through",
+        "pos": "prep.",
+        "meaning": "穿过",
+        "contexts": [
+          {
+            "cloze": "The train passed ____ the tunnel, entering one end and emerging from the other.",
+            "translation": "火车穿过隧道，从一端驶入，从另一端驶出。",
+            "level": 1
+          },
+          {
+            "cloze": "Water flowed ____ the pipe, entering its inlet and leaving its outlet.",
+            "translation": "水流过管道，从进水口流入，从出水口流出。",
+            "level": 2
+          },
+          {
+            "cloze": "Sunlight streamed ____ the closed window, crossing the glass and lighting the room.",
+            "translation": "阳光穿过紧闭的窗户，透过玻璃，照亮了房间。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "at",
+          "amid",
+          "among"
+        ],
+        "collocations": [
+          "pass through a tunnel",
+          "flow through a pipe",
+          "shine through a window"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "throughout",
+    "word": "throughout",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/θruːˈaʊt/",
+      "uk": "/θruːˈaʊt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "throughout",
+        "pos": "adv.",
+        "meaning": "到处",
+        "contexts": [
+          {
+            "cloze": "The cloth is black ____, with every fiber pure black and no lighter patches.",
+            "translation": "这块布通体都是黑色，每根纤维都是纯黑的，没有颜色较浅的斑块。",
+            "level": 1
+          },
+          {
+            "cloze": "The apple is rotten ____, with completely decayed flesh from its skin to its core.",
+            "translation": "这个苹果已经烂透了，从果皮到果核，果肉全都腐烂了。",
+            "level": 2
+          },
+          {
+            "cloze": "The sponge is wet ____, with every pore completely full of water, even at its center.",
+            "translation": "这块海绵处处都湿透了，每个孔隙都吸满了水，连中心也不例外。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "almost",
+          "barely",
+          "twice"
+        ],
+        "collocations": [
+          "black throughout",
+          "rotten throughout",
+          "wet throughout"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thus",
+    "word": "thus",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ðʌs/",
+      "uk": "/ðʌs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "thus",
+        "pos": "adv.",
+        "meaning": "如此",
+        "contexts": [
+          {
+            "cloze": "Hold both hands exactly ____, palms upward and all ten fingers fully extended.",
+            "translation": "双手就这样保持着，掌心向上，十根手指全部伸直。",
+            "level": 1
+          },
+          {
+            "cloze": "Arrange every tile exactly ____, alternating black and white in one continuous row.",
+            "translation": "把每块瓷砖都严格照这样排列，黑白相间，排成连续的一行。",
+            "level": 2
+          },
+          {
+            "cloze": "Copy the symbol exactly ____, with three parallel lines crossed by one vertical stroke.",
+            "translation": "严格照这样临摹这个符号，用一条竖线穿过三条平行线。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "namely",
+          "partly",
+          "twice"
+        ],
+        "collocations": [
+          "arranged thus",
+          "positioned thus",
+          "shaped thus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "to",
+    "word": "to",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/tuː; tə/",
+      "uk": "/tuː; tə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "to",
+        "pos": "prep.",
+        "meaning": "到",
+        "contexts": [
+          {
+            "cloze": "The ladder reaches from the floor ____ the ceiling, touching it without passing beyond.",
+            "translation": "梯子从地板一直伸到天花板，碰到天花板但没有穿过去。",
+            "level": 1
+          },
+          {
+            "cloze": "Fill the bowl ____ the brim, stopping when the water reaches its upper edge.",
+            "translation": "把碗里的水加到碗沿，水面达到碗口上缘时就停下。",
+            "level": 2
+          },
+          {
+            "cloze": "Draw a line from this dot ____ that dot, ending there without crossing it.",
+            "translation": "从这个点画一条线到那个点，在那里收笔，不要越过那个点。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "between",
+          "amid",
+          "through"
+        ],
+        "collocations": [
+          "from the floor to the ceiling",
+          "to the brim",
+          "from this dot to that dot"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "together",
+    "word": "together",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/təˈɡeðər/",
+      "uk": "/təˈɡeðə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "together",
+        "pos": "adv.",
+        "meaning": "一起",
+        "contexts": [
+          {
+            "cloze": "We always live ____ under one roof, spending every night in the same home.",
+            "translation": "我们一直住在同一个屋檐下，每晚都一起住在同一个家里。",
+            "level": 1
+          },
+          {
+            "cloze": "Both children always play ____, sharing every game and never playing alone or in separate groups.",
+            "translation": "这两个孩子总是一起玩，每个游戏都共同参与，从不独自玩，也不分到不同的小组玩。",
+            "level": 2
+          },
+          {
+            "cloze": "The inseparable twins always go everywhere ____, never alone and never in separate groups.",
+            "translation": "这对形影不离的双胞胎无论去哪儿都一起，从不单独行动，也从不分到不同的小组行动。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rarely",
+          "precisely",
+          "partly"
+        ],
+        "collocations": [
+          "live together",
+          "play together",
+          "go together"
+        ]
+      }
+    ]
+  }
+]

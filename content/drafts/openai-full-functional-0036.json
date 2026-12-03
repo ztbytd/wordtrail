@@ -1,0 +1,227 @@
+[
+  {
+    "id": "sixty",
+    "word": "sixty",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsɪksti/",
+      "uk": "/ˈsɪksti/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "sixty",
+        "pos": "num.",
+        "meaning": "六十",
+        "contexts": [
+          {
+            "cloze": "An hour contains ____ minutes, and half of those minutes total thirty.",
+            "translation": "一小时有六十分钟，其中的一半是三十分钟。",
+            "level": 1
+          },
+          {
+            "cloze": "She packed ____ eggs: five dozen in total, or six groups of ten.",
+            "translation": "她装了六十个鸡蛋：总共五打，也就是六组，每组十个。",
+            "level": 2
+          },
+          {
+            "cloze": "The angle measures ____ degrees, one sixth of a full turn and twice thirty degrees.",
+            "translation": "这个角是六十度，既是周角的六分之一，也是三十度的两倍。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "five",
+          "ten",
+          "seventy"
+        ],
+        "collocations": [
+          "sixty minutes",
+          "sixty years old",
+          "sixty percent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "so",
+    "word": "so",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/soʊ/",
+      "uk": "/səʊ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "so",
+        "pos": "adv.",
+        "meaning": "如此",
+        "contexts": [
+          {
+            "cloze": "The suitcase was ____ heavy that two adults could barely lift it.",
+            "translation": "这个手提箱如此沉重，以至于两个成年人都几乎抬不动它。",
+            "level": 1
+          },
+          {
+            "cloze": "Her whisper was ____ quiet that only the nearest listener heard it.",
+            "translation": "她的低语声如此轻，以至于只有离她最近的人听见了。",
+            "level": 2
+          },
+          {
+            "cloze": "The print was ____ tiny that I needed a magnifying glass to read it.",
+            "translation": "印刷的字如此小，以至于我需要用放大镜才能看清。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "very",
+          "quite",
+          "thus"
+        ],
+        "collocations": [
+          "so heavy that",
+          "so quiet that",
+          "so tiny that"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "some",
+    "word": "some",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/səm; sʌm/",
+      "uk": "/səm; sʌm/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "some",
+        "pos": "det.",
+        "meaning": "一些",
+        "contexts": [
+          {
+            "cloze": "After we ate ninety percent of the rice, ____ rice remained in the bowl.",
+            "translation": "我们吃掉百分之九十的米饭后，碗里还剩下一些米饭。",
+            "level": 1
+          },
+          {
+            "cloze": "Only a quarter of the milk remained; there was still ____ milk to drink.",
+            "translation": "牛奶只剩下四分之一了，但还有一些牛奶可以喝。",
+            "level": 2
+          },
+          {
+            "cloze": "After ninety percent of the water evaporated, ____ water remained as a small puddle.",
+            "translation": "百分之九十的水蒸发后，还剩下一些水，形成了一个小水洼。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "an",
+          "thirteen",
+          "most"
+        ],
+        "collocations": [
+          "some rice",
+          "some milk",
+          "some water"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "somehow",
+    "word": "somehow",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsʌmhaʊ/",
+      "uk": "/ˈsʌmhaʊ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "somehow",
+        "pos": "adv.",
+        "meaning": "不知何故",
+        "contexts": [
+          {
+            "cloze": "____, this tank has definitely leaked continuously since installation; nobody can explain why.",
+            "translation": "不知何故，这个水箱自安装以来确实一直在漏水；没人能解释原因。",
+            "level": 1
+          },
+          {
+            "cloze": "____, I have definitely felt cold every second since arriving; doctors cannot identify the cause.",
+            "translation": "不知何故，我到这里后确实每时每刻都觉得冷；医生也查不出原因。",
+            "level": 2
+          },
+          {
+            "cloze": "____, these identical keys have definitely never fitted this lock; nobody can explain the mismatch.",
+            "translation": "不知何故，这些一模一样的钥匙确实从来都插不进这把锁；没人能解释为什么不匹配。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "sometimes",
+          "rarely",
+          "probably"
+        ],
+        "collocations": [
+          "somehow feel uneasy",
+          "somehow seem different",
+          "somehow look familiar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "something",
+    "word": "something",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsʌmθɪŋ/",
+      "uk": "/ˈsʌmθɪŋ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "something",
+        "pos": "pron.",
+        "meaning": "某事",
+        "contexts": [
+          {
+            "cloze": "I need to tell you ____ confidential, so please close the door.",
+            "translation": "我需要告诉你某件保密的事，所以请把门关上。",
+            "level": 1
+          },
+          {
+            "cloze": "Please tell me ____ true about yesterday, rather than another invented story.",
+            "translation": "请告诉我昨天发生的某件真事，而不是又一个编造的故事。",
+            "level": 2
+          },
+          {
+            "cloze": "We need to discuss ____ urgent before the deadline, not the routine updates.",
+            "translation": "我们需要在截止日期前讨论某件紧急的事，而不是那些例行的进展汇报。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "it",
+          "what",
+          "none"
+        ],
+        "collocations": [
+          "something important",
+          "something to discuss",
+          "something urgent"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "seminar",
+    "word": "seminar",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsemɪnɑː/",
+      "us": "/ˈsemɪnɑːr/"
+    },
+    "forms": [
+      "seminars"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "seminar",
+        "pos": "n.",
+        "meaning": "研究班",
+        "contexts": [
+          {
+            "cloze": "A ____ is a small university class in which students discuss research with a tutor.",
+            "translation": "研究班是大学里的一种小班课程，学生在其中与导师讨论研究。",
+            "level": 1
+          },
+          {
+            "cloze": "Our history ____ is a discussion-based class, with ten students examining original letters each week.",
+            "translation": "我们的历史研究班是一门以讨论为主的课程，十名学生每周研读原始信件。",
+            "level": 2
+          },
+          {
+            "cloze": "For course credit, she chose a ____: a small postgraduate class devoted to discussing scientific papers.",
+            "translation": "为了获得课程学分，她选了一个研究班：专门讨论科学论文的研究生小班课程。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "contest",
+          "organization",
+          "input"
+        ],
+        "collocations": [
+          "attend a seminar",
+          "a history seminar",
+          "a postgraduate seminar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "senate",
+    "word": "senate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsenət/",
+      "us": "/ˈsenət/"
+    },
+    "forms": [
+      "senates"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "senate",
+        "pos": "n.",
+        "meaning": "参议院",
+        "contexts": [
+          {
+            "cloze": "The ____ has one hundred senators, two representing each American state.",
+            "translation": "参议院有一百名参议员，美国每个州各有两名代表。",
+            "level": 1
+          },
+          {
+            "cloze": "Unlike the lower house, the ____ is the upper chamber of this country's legislature.",
+            "translation": "与下议院不同，参议院是这个国家立法机构的上议院。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ debated the treaty before its members voted to ratify it.",
+            "translation": "参议院先就该条约展开辩论，随后其议员投票批准了条约。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "proposal",
+          "collection",
+          "connection"
+        ],
+        "collocations": [
+          "senate approval",
+          "a senate seat",
+          "a senate committee"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sense",
+    "word": "sense",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/sens/",
+      "us": "/sens/"
+    },
+    "forms": [
+      "senses"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "sense",
+        "pos": "n.",
+        "meaning": "感应",
+        "contexts": [
+          {
+            "cloze": "A shark's ____ of smell detects tiny traces of blood in water.",
+            "translation": "鲨鱼的嗅觉感应能力能探测到水中微量的血液。",
+            "level": 1
+          },
+          {
+            "cloze": "The skin's ____ of touch detects pressure through specialized nerve endings.",
+            "translation": "皮肤的触觉感应能力通过专门的神经末梢探测压力。",
+            "level": 2
+          },
+          {
+            "cloze": "A snake's heat ____ detects infrared radiation from warm prey, even in complete darkness.",
+            "translation": "蛇的热感应能力即使在完全黑暗中也能探测到温热猎物发出的红外辐射。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "network",
+          "media",
+          "satellite"
+        ],
+        "collocations": [
+          "sense of smell",
+          "sense of touch",
+          "heat sense"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sentence",
+    "word": "sentence",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsentəns/",
+      "us": "/ˈsentəns/"
+    },
+    "forms": [
+      "sentences"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "sentence",
+        "pos": "n.",
+        "meaning": "句子",
+        "contexts": [
+          {
+            "cloze": "A simple ____ has one independent clause and expresses a complete thought.",
+            "translation": "一个简单句包含一个独立分句，并表达一个完整的意思。",
+            "level": 1
+          },
+          {
+            "cloze": "Turn this declarative ____ into a question by moving its auxiliary verb before the subject.",
+            "translation": "把这个陈述句的助动词移到主语前，将其改为疑问句。",
+            "level": 2
+          },
+          {
+            "cloze": "This interrogative ____ asks a question and ends with a question mark.",
+            "translation": "这个疑问句提出一个问题，并以问号结尾。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "signature",
+          "category",
+          "certificate"
+        ],
+        "collocations": [
+          "a complete sentence",
+          "a simple sentence",
+          "write a sentence"
+        ]
+      }
+    ]
+  }
+]

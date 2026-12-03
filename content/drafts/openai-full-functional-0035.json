@@ -1,0 +1,227 @@
+[
+  {
+    "id": "should",
+    "word": "should",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ʃʊd/",
+      "uk": "/ʃʊd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "should",
+        "pos": "aux.",
+        "meaning": "应该",
+        "contexts": [
+          {
+            "cloze": "The dentist recommended that I ____ brush twice daily to prevent cavities.",
+            "translation": "牙医建议我应该每天刷牙两次，以预防蛀牙。",
+            "level": 1
+          },
+          {
+            "cloze": "The mechanic recommended that we ____ replace the cracked brake hose before driving.",
+            "translation": "修理工建议我们应该在开车前更换有裂纹的刹车软管。",
+            "level": 2
+          },
+          {
+            "cloze": "The pharmacist recommended that she ____ take this medicine with food to protect her stomach.",
+            "translation": "药剂师建议她应该随餐服用这种药，以保护胃部。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "can",
+          "may",
+          "would"
+        ],
+        "collocations": [
+          "should do",
+          "should not do",
+          "should take care"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sideways",
+    "word": "sideways",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsaɪdweɪz/",
+      "uk": "/ˈsaɪdweɪz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "sideways",
+        "pos": "adv.",
+        "meaning": "向旁边",
+        "contexts": [
+          {
+            "cloze": "The lone dancer slid ____ along the floor toward the left, away from here.",
+            "translation": "那位独自起舞的舞者沿着地板向左侧滑去，离开了这里。",
+            "level": 1
+          },
+          {
+            "cloze": "The lone crab moved ____ rather than forward, staying on the sand and heading away from here.",
+            "translation": "那只独处的螃蟹没有向前爬，而是贴着沙地向旁边爬去，离开了这里。",
+            "level": 2
+          },
+          {
+            "cloze": "Slide this one tile ____ along the floor toward your left, away from here.",
+            "translation": "把这单独的一块瓷砖沿着地板向你的左侧滑动，移离这里。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "abreast",
+          "aloft",
+          "here"
+        ],
+        "collocations": [
+          "move sideways",
+          "step sideways",
+          "slide sideways"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "since",
+    "word": "since",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/sɪns/",
+      "uk": "/sɪns/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "since",
+        "pos": "prep.",
+        "meaning": "自...以后",
+        "contexts": [
+          {
+            "cloze": "We have lived here ____ 2015, when we moved in, and still live here today.",
+            "translation": "我们自2015年搬进来以后就一直住在这里，如今仍住在这里。",
+            "level": 1
+          },
+          {
+            "cloze": "The museum has remained closed ____ 2020, without reopening at any point up to today.",
+            "translation": "这家博物馆自2020年以后一直闭馆，直到今天都没有重新开放过。",
+            "level": 2
+          },
+          {
+            "cloze": "I have known her ____ 2012, when we first met, and we remain friends today.",
+            "translation": "自2012年初次见面以后，我就一直认识她，如今我们仍是朋友。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "by",
+          "on",
+          "towards"
+        ],
+        "collocations": [
+          "since then",
+          "since childhood",
+          "since last year"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "six",
+    "word": "six",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/sɪks/",
+      "uk": "/sɪks/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "six",
+        "pos": "num.",
+        "meaning": "六",
+        "contexts": [
+          {
+            "cloze": "The number ____ equals three plus three and is half of twelve.",
+            "translation": "六这个数等于三加三，也是十二的一半。",
+            "level": 1
+          },
+          {
+            "cloze": "A standard cube has ____ faces, arranged in three pairs of opposite squares.",
+            "translation": "一个标准的正方体有六个面，分为三对相对的正方形。",
+            "level": 2
+          },
+          {
+            "cloze": "An insect has exactly ____ legs: three on each side, forming three pairs.",
+            "translation": "昆虫恰好有六条腿：身体两侧各三条，共三对。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "three",
+          "twelve",
+          "two"
+        ],
+        "collocations": [
+          "six days",
+          "six people",
+          "six o'clock"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sixteen",
+    "word": "sixteen",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌsɪksˈtiːn/",
+      "uk": "/ˌsɪksˈtiːn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "sixteen",
+        "pos": "num.",
+        "meaning": "十六",
+        "contexts": [
+          {
+            "cloze": "We have ____ chairs, arranged in four rows of four, exactly twice yesterday's eight.",
+            "translation": "我们有十六把椅子，排成四行，每行四把，正好是昨天八把的两倍。",
+            "level": 1
+          },
+          {
+            "cloze": "She bought ____ eggs: a dozen plus four, enough for eight pairs.",
+            "translation": "她买了十六个鸡蛋：一打再加四个，刚好能配成八对。",
+            "level": 2
+          },
+          {
+            "cloze": "He turned ____ today, four years after turning twelve and two years before eighteen.",
+            "translation": "他今天满十六岁，距十二岁生日过去了四年，距十八岁生日还有两年。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "five",
+          "seventeen",
+          "fifty"
+        ],
+        "collocations": [
+          "sixteen years old",
+          "sixteen students",
+          "sixteen pages"
+        ]
+      }
+    ]
+  }
+]

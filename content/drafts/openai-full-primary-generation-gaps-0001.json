@@ -1,0 +1,243 @@
+[
+  {
+    "id": "circumstance",
+    "word": "circumstance",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsɝːkəmstæns/",
+      "uk": "/ˈsɜːkəmstəns/"
+    },
+    "forms": [
+      "circumstances"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "circumstance",
+        "pos": "n.",
+        "meaning": "环境",
+        "contexts": [
+          {
+            "cloze": "Under no ____ may emergency exits be locked, even during a security alert.",
+            "translation": "在任何情况下都不得锁闭紧急出口，即使在安全警报期间也不例外。",
+            "level": 1
+          },
+          {
+            "cloze": "By force of ____, not personal choice, refugees often leave home when war erupts.",
+            "translation": "战争爆发时，难民往往迫于环境而离开家园，并非出于个人选择。",
+            "level": 2
+          },
+          {
+            "cloze": "A ____ is a surrounding condition, such as poverty, rather than someone's chosen behavior.",
+            "translation": "环境是指贫困等周围的客观状况，而不是某人主动选择的行为。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "adventure",
+          "contest",
+          "behavior"
+        ],
+        "collocations": [
+          "force of circumstance",
+          "in any circumstance",
+          "external circumstances"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "circus",
+    "word": "circus",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsɝːkəs/",
+      "uk": "/ˈsɜːkəs/"
+    },
+    "forms": [
+      "circuses"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "circus",
+        "pos": "n.",
+        "meaning": "马戏团",
+        "contexts": [
+          {
+            "cloze": "Our family watched the ____ perform clown acts and trapeze routines under its striped tent.",
+            "translation": "我们全家在条纹帐篷里观看了马戏团的小丑表演和空中飞人节目。",
+            "level": 1
+          },
+          {
+            "cloze": "A ____ is a traveling company of performers, including clowns, acrobats, and jugglers.",
+            "translation": "马戏团是巡回演出的表演团体，成员包括小丑、杂技演员和杂耍演员。",
+            "level": 2
+          },
+          {
+            "cloze": "The ____ hired two trapeze artists and packed its big top before leaving town.",
+            "translation": "马戏团雇用了两名空中飞人演员，并在离开小镇前收起了演出大帐篷。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "branch",
+          "entry",
+          "option"
+        ],
+        "collocations": [
+          "a traveling circus",
+          "join a circus",
+          "a circus performer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "city",
+    "word": "city",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsɪti/",
+      "uk": "/ˈsɪti/"
+    },
+    "forms": [
+      "cities"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "city",
+        "pos": "n.",
+        "meaning": "城市",
+        "contexts": [
+          {
+            "cloze": "The ____ has two million residents and a subway linking its downtown districts.",
+            "translation": "这座城市有两百万居民，还有连接市中心各区的地铁。",
+            "level": 1
+          },
+          {
+            "cloze": "Our ____ is larger than any nearby town and elects its own mayor.",
+            "translation": "我们的城市比附近任何城镇都大，而且选举自己的市长。",
+            "level": 2
+          },
+          {
+            "cloze": "This ____ covers both riverbanks, with bridges connecting its busy urban neighborhoods.",
+            "translation": "这座城市横跨河流两岸，桥梁连接着繁忙的城区街区。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "victim",
+          "gene",
+          "muscle"
+        ],
+        "collocations": [
+          "big city",
+          "city center",
+          "city life"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civilian",
+    "word": "civilian",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/səˈvɪljən/",
+      "uk": "/səˈvɪljən/"
+    },
+    "forms": [
+      "civilians"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "civilian",
+        "pos": "n.",
+        "meaning": "平民",
+        "contexts": [
+          {
+            "cloze": "A ____ is a person who is not a member of the armed forces.",
+            "translation": "平民是指不属于武装部队的人。",
+            "level": 1
+          },
+          {
+            "cloze": "The rescued ____ was a local shopkeeper, not a member of any armed force.",
+            "translation": "获救的平民是当地的一名店主，不属于任何武装部队。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike the soldiers, this ____ had never enlisted and worked as a baker.",
+            "translation": "与那些士兵不同，这名平民从未参军，职业是面包师。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "agency",
+          "description",
+          "sample"
+        ],
+        "collocations": [
+          "unarmed civilian",
+          "civilian casualties",
+          "protect civilians"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "claim",
+    "word": "claim",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kleɪm/",
+      "uk": "/kleɪm/"
+    },
+    "forms": [
+      "claims"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "claim",
+        "pos": "n.",
+        "meaning": "要求",
+        "contexts": [
+          {
+            "cloze": "The passenger filed a ____ for compensation, formally requesting repayment for a lost suitcase.",
+            "translation": "这名乘客提出了赔偿要求，正式要求赔付丢失的行李箱。",
+            "level": 1
+          },
+          {
+            "cloze": "The union presented a pay ____, formally demanding higher wages under the new contract.",
+            "translation": "工会提出了工资要求，正式要求在新合同中提高工资。",
+            "level": 2
+          },
+          {
+            "cloze": "The heir submitted a ____ for his inheritance, formally requesting his share of the estate.",
+            "translation": "这名继承人提交了继承遗产的要求，正式要求获得属于他的那份遗产。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "guarantee",
+          "relief",
+          "protection"
+        ],
+        "collocations": [
+          "make a claim",
+          "a claim for compensation",
+          "submit a claim",
+          "a pay claim"
+        ]
+      }
+    ]
+  }
+]

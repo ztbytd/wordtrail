@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "stage": "x-ray",
+  "chunk": "0001",
+  "manifestHash": "2fdf8f63189ec4f2a6a509ab138df2c2135e8b22e5f55fd3508517d5433dd2ad",
+  "stateHash": "748cc22f06108c4e0068df3b4093f56a31eeb9ae30318893ba0779cbba6a7eaa",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "x-ray",
+      "entryHash": "8a2299a6f9f3039a6f014917048eb5740c1172bf28818db94dd4d4e2997a4b0f",
+      "status": "needs-repair",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05349",
+          "bookId": "cet4",
+          "scopeStatus": "extracted-count-review",
+          "raw": "xＧray",
+          "headword": "x-ray",
+          "variants": [],
+          "homograph": null,
+          "page": 143,
+          "pdfPage": 148,
+          "grade": "cet4"
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:05349",
+          "bookId": "cet6",
+          "scopeStatus": "extracted-count-review",
+          "raw": "xＧray",
+          "headword": "x-ray",
+          "variants": [],
+          "homograph": null,
+          "page": 143,
+          "pdfPage": 148,
+          "grade": "cet4"
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "entryId": "hvet-english-2021:02982",
+          "bookId": "gd-upgrade",
+          "scopeStatus": "extracted",
+          "raw": "x-ray",
+          "headword": "x-ray",
+          "variants": [],
+          "homograph": null,
+          "page": 59,
+          "pdfPage": 61,
+          "grade": "entry"
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

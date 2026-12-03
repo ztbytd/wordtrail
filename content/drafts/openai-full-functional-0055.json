@@ -1,0 +1,136 @@
+[
+  {
+    "id": "unfortunately",
+    "word": "unfortunately",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ʌnˈfɔːrtʃənətli/",
+      "uk": "/ʌnˈfɔːtʃənətli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "unfortunately",
+        "pos": "adv.",
+        "meaning": "恐怕",
+        "contexts": [
+          {
+            "cloze": "The deadline was, ____, yesterday, so your application is too late.",
+            "translation": "恐怕昨天就已经截止了，所以你现在申请已经太晚了。",
+            "level": 1
+          },
+          {
+            "cloze": "On yesterday's exam, your final score was, ____, 49; you needed 50 to pass.",
+            "translation": "昨天的考试，你的最终成绩恐怕只有四十九分；五十分才及格。",
+            "level": 2
+          },
+          {
+            "cloze": "The minimum age is eighteen; your sixteenth birthday is, ____, tomorrow, so you cannot enter.",
+            "translation": "最低年龄要求是十八岁；恐怕明天才是你十六岁的生日，所以你不能参加。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "often",
+          "gradually",
+          "shortly"
+        ],
+        "collocations": [
+          "unfortunately for us",
+          "but unfortunately"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yeah",
+    "word": "yeah",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/jeə/",
+      "uk": "/jeə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "yeah",
+        "pos": "adv.",
+        "meaning": "(非正式)是",
+        "contexts": [
+          {
+            "cloze": "'Were you born in Paris?' '____, Paris is my one and only birthplace.'",
+            "translation": "“你是在巴黎出生的吗？”“是啊，巴黎是我唯一的出生地。”",
+            "level": 1
+          },
+          {
+            "cloze": "'Is seventeen a prime number?' '____, its only positive divisors are one and seventeen.'",
+            "translation": "“十七是质数吗？”“是啊，它的正因数只有一和十七。”",
+            "level": 2
+          },
+          {
+            "cloze": "'Is this ring entirely gold?' '____, it's pure gold, with no other metals.'",
+            "translation": "“这枚戒指全是金子做的吗？”“是啊，是纯金的，不含其他金属。”",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "sometimes",
+          "partly",
+          "otherwise"
+        ],
+        "collocations": [
+          "oh yeah",
+          "yeah, sure",
+          "yeah, exactly"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rarely",
+    "word": "rarely",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈrerli/",
+      "uk": "/ˈreəli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "rarely",
+        "pos": "adv.",
+        "meaning": "很少地",
+        "contexts": [
+          {
+            "cloze": "____ do winters here bring snow; records show snowfall only twice in a century.",
+            "translation": "这里的冬天很少下雪；记录显示，一百年间只下过两次雪。",
+            "level": 1
+          },
+          {
+            "cloze": "____ does this geyser erupt; decades usually pass between eruptions.",
+            "translation": "这处间歇泉很少喷发；两次喷发之间通常相隔数十年。",
+            "level": 2
+          },
+          {
+            "cloze": "____ do I eat meat; my diary records just one serving last year.",
+            "translation": "我很少吃肉；我的日记记载，我去年只吃过一份肉。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "now",
+          "almost",
+          "already"
+        ],
+        "collocations": [
+          "rarely occur",
+          "rarely seen",
+          "rarely used"
+        ]
+      }
+    ]
+  }
+]

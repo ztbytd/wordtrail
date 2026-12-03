@@ -1,0 +1,227 @@
+[
+  {
+    "id": "themselves",
+    "word": "themselves",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ðəmˈselvz/",
+      "uk": "/ðəmˈselvz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "themselves",
+        "pos": "pron.",
+        "meaning": "他们自己",
+        "contexts": [
+          {
+            "cloze": "The boys washed ____ before breakfast, each carefully cleaning his own body.",
+            "translation": "男孩们早饭前给自己洗了澡，每个人都仔细清洗了自己的身体。",
+            "level": 1
+          },
+          {
+            "cloze": "The injured men hurt ____, not anyone else, when they fell.",
+            "translation": "那些受伤的男子摔倒时伤到了他们自己，而不是别人。",
+            "level": 2
+          },
+          {
+            "cloze": "The brothers introduced ____ one at a time, each stating his own name.",
+            "translation": "兄弟几个逐一介绍了自己，每个人都报出了自己的名字。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "they",
+          "whom",
+          "whose"
+        ],
+        "collocations": [
+          "introduce themselves",
+          "hurt themselves",
+          "look after themselves"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "then",
+    "word": "then",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ðen/",
+      "uk": "/ðen/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "then",
+        "pos": "adv.",
+        "meaning": "然后",
+        "contexts": [
+          {
+            "cloze": "First unlock the door, and ____ you can open it.",
+            "translation": "先把门锁打开，然后就可以开门了。",
+            "level": 1
+          },
+          {
+            "cloze": "Enter your password first; ____ you can access your account.",
+            "translation": "先输入密码，然后就可以进入你的账户了。",
+            "level": 2
+          },
+          {
+            "cloze": "First remove the cap, and ____ you can drink from the bottle.",
+            "translation": "先取下瓶盖，然后就可以喝瓶子里的饮料了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "where",
+          "hardly",
+          "nowhere"
+        ],
+        "collocations": [
+          "and then",
+          "then add",
+          "then continue"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "there",
+    "word": "there",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ðer/",
+      "uk": "/ðeə/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "there",
+        "pos": "adv.",
+        "meaning": "在那里",
+        "contexts": [
+          {
+            "cloze": "Wait right ____ by that distant gate; I will stay here.",
+            "translation": "就在远处那扇大门旁边等着；我会留在这里。",
+            "level": 1
+          },
+          {
+            "cloze": "My keys are right ____ beside you, not here beside me.",
+            "translation": "我的钥匙就在你旁边那里，不在我身边这里。",
+            "level": 2
+          },
+          {
+            "cloze": "From here, I can see you standing right ____ across the river.",
+            "translation": "从这里，我能看见你就站在河对岸那里。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "here",
+          "somewhere",
+          "where"
+        ],
+        "collocations": [
+          "right there",
+          "over there",
+          "stay there"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thereby",
+    "word": "thereby",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌðerˈbaɪ/",
+      "uk": "/ˌðeəˈbaɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "thereby",
+        "pos": "adv.",
+        "meaning": "因此",
+        "contexts": [
+          {
+            "cloze": "We must turn both keys simultaneously; only ____ can we release this double lock.",
+            "translation": "我们必须同时转动两把钥匙；只有这样才能打开这把双重锁。",
+            "level": 1
+          },
+          {
+            "cloze": "Only ____ can we decrypt this file: by entering its sole valid password.",
+            "translation": "只有输入唯一有效的密码，我们才能解密这个文件。",
+            "level": 2
+          },
+          {
+            "cloze": "We must remove every oxygen molecule; only ____ can we guarantee an oxygen-free chamber.",
+            "translation": "我们必须清除每一个氧分子；只有这样才能确保舱内完全无氧。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "however",
+          "nevertheless",
+          "likewise"
+        ],
+        "collocations": [
+          "thereby enabling",
+          "thereby ensuring",
+          "thereby reducing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "therefore",
+    "word": "therefore",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈðer.fɔːr/",
+      "uk": "/ˈðeə.fɔː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "therefore",
+        "pos": "adv.",
+        "meaning": "因此",
+        "contexts": [
+          {
+            "cloze": "Each ticket costs exactly ten dollars; two tickets ____ cost exactly twenty dollars.",
+            "translation": "每张票的价格正好是十美元，因此两张票的价格正好是二十美元。",
+            "level": 1
+          },
+          {
+            "cloze": "The rectangle measures three meters by four meters; its area is ____ twelve square meters.",
+            "translation": "这个长方形长四米、宽三米，因此面积是十二平方米。",
+            "level": 2
+          },
+          {
+            "cloze": "The tank holds ten liters and contains six; filling it ____ requires four more liters.",
+            "translation": "这个水箱的容量是十升，里面已有六升水，因此再加四升水就能装满。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "otherwise",
+          "however",
+          "almost"
+        ],
+        "collocations": [
+          "and therefore",
+          "therefore conclude",
+          "therefore necessary"
+        ]
+      }
+    ]
+  }
+]
