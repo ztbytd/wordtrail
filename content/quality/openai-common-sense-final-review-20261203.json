@@ -1,0 +1,1871 @@
+{
+  "schema": 1,
+  "kind": "agent-review",
+  "date": "2026-12-03",
+  "reviewType": "independent-default-sense-priority-supplement-and-final-target-selection",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "canonicalReplacementApproved": false,
+  "paidApiCalls": 0,
+  "summary": {
+    "baseReviewedTargets": 74,
+    "edgeReviewedTargets": 7,
+    "edgeApproved": 7,
+    "replacedPriorNounSelections": 6,
+    "newlyAdded": [
+      "faint"
+    ],
+    "finalTargets": 75,
+    "byPos": {
+      "adj.": 47,
+      "adv.": 5,
+      "v.": 5,
+      "n.": 18
+    },
+    "nva": 70,
+    "referenceAdverbs": 5,
+    "dailyExcludedAlreadyCorrect": true,
+    "metadataStillRequiresFreshDraftReview": 75
+  },
+  "sourceBindings": [
+    {
+      "path": ".local/vocabulary-openai/common-sense-priority-reviewed-targets.json",
+      "sha256": "e62026fb14bf36002c64007a88d1afb932aff0c009005e2ff0c27b14c588f0e6"
+    },
+    {
+      "path": "content/quality/openai-common-sense-priority-review-20261203.json",
+      "sha256": "89871bd2360d2abed122b3c9cdc14e25ad9437bde7fbe248945c6e4bf473dea8"
+    },
+    {
+      "path": ".local/vocabulary-openai/common-sense-edge-targets.json",
+      "sha256": "951826623a0c013553ecdd172b134b9acc7e2bcf466a436203039c3b6efc2bb2"
+    },
+    {
+      "path": "content/quality/openai-default-sense-edge-review-20261203.json",
+      "sha256": "dcfb5c56830ccce93912c98ec99579c52fa0c94bcf5f1607702b47bd1860470d"
+    },
+    {
+      "path": "content/reference/ecdict.json",
+      "sha256": "cc96690d1cb65b4567a54da8aa00cff55e6ab4bd6c53d0ca0b17e2bc7c4a890a"
+    },
+    {
+      "path": ".local/vocabulary-openai/full-20261203/primary-manifest.json",
+      "sha256": "5b95103847477a4abccac54e9a7327acc46db66d7d8ae49545e13904c26ab60d"
+    },
+    {
+      "path": ".local/vocabulary-openai/reference-stage-plan.json",
+      "sha256": "2209482468f39ed94b548ef108483b41adb64cfa0dbd9e2b6d973f4fedc87260"
+    }
+  ],
+  "finalTargetsPath": ".local/vocabulary-openai/common-sense-final-targets.json",
+  "scope": "This supplement selects one broadly useful default teaching sense for general CET study. It does not decide that another real noun sense is invalid. Previous reports remain frozen.",
+  "precedence": "For the seven reviewed edge IDs, the independently accepted edge target replaces the previous selected noun target, or adds faint. Every other item retains its previously reviewed target selection.",
+  "sourceBoundary": {
+    "officialScopesModified": false,
+    "sourceRefsModified": false,
+    "sourceCoverageResolved": false,
+    "homographOrdinalResolved": false,
+    "sourceCountReviewAndGdProvisionalUnchanged": true
+  },
+  "edgeDecisions": [
+    {
+      "id": "meet",
+      "word": "meet",
+      "decision": "approved-for-draft-repair",
+      "approvalScope": "general-CET-default-teaching-sense-only",
+      "approvedTarget": {
+        "pos": "v.",
+        "meaning": "遇见"
+      },
+      "reason": "同意通用默认教学义为人与人遇见/相遇。体育运动会名词有用但领域较窄；这次是教学代表性选择，不是否定名词。遇见可以是约好见面，不限偶遇。",
+      "previousReviewedTarget": {
+        "pos": "n.",
+        "meaning": "运动会",
+        "itemHash": "dec0638f4ddb8ab96b14e352a5a4cd35aeab1fb2102a4477fe86f22a28987ef0"
+      },
+      "operation": "replace-prior-selected-noun-target",
+      "sourceRefsHash": "9e9b2998c04e5705c173fbbd7033b4ae6ef12fd51329ce03fe909786dd7a84ff",
+      "sourceCoverageResolved": false,
+      "sourceOrdinalResolution": "unchanged-not-adjudicated",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "sharp",
+      "word": "sharp",
+      "decision": "approved-for-draft-repair",
+      "approvalScope": "general-CET-default-teaching-sense-only",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "锋利的"
+      },
+      "reason": "同意先教刀刃或工具锋利的物理形容词，较音乐升号名词更适合作通用起点；音乐术语仍可后续分义教学。",
+      "previousReviewedTarget": {
+        "pos": "n.",
+        "meaning": "升号",
+        "itemHash": "4057987265fb693ca3b333faf084a25d81a1038351f51d87d69bafc898119e45"
+      },
+      "operation": "replace-prior-selected-noun-target",
+      "sourceRefsHash": "e38a094f671f1af5ecb353e99f04cfadfcb6228ef6bd75d761ff58a2db066926",
+      "sourceCoverageResolved": false,
+      "sourceOrdinalResolution": "unchanged-not-adjudicated",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "integral",
+      "word": "integral",
+      "decision": "approved-for-draft-repair",
+      "approvalScope": "general-CET-default-teaching-sense-only",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "不可或缺的"
+      },
+      "reason": "同意先教构成整体所必需的形容词。Cambridge独立英文证据明确支持必要组成部分；不可或缺的是本次原创中文译义，不是假称固定ECDICT已有该逐字中文。",
+      "previousReviewedTarget": {
+        "pos": "n.",
+        "meaning": "积分",
+        "itemHash": "f40178e77ba499b981c12e5e39f02ec84006304708642b22d8a4ab2a8f3e1fbb"
+      },
+      "operation": "replace-prior-selected-noun-target",
+      "sourceRefsHash": "75d846ccfdc678526e19724c907bb080cd65223d8da9336f6d01646101caa33f",
+      "sourceCoverageResolved": false,
+      "sourceOrdinalResolution": "unchanged-not-adjudicated",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "supplementalEnglishEvidence": {
+        "sourceId": "cambridge-dictionary",
+        "publisher": "Cambridge University Press",
+        "url": "https://dictionary.cambridge.org/dictionary/english/integral?a=british",
+        "retrievalDate": "2026-12-03",
+        "evidenceType": "search-result-page-text",
+        "directOpenResult": "tool-internal-error",
+        "completeHtmlRetrieved": false,
+        "completeHtmlSha256": null,
+        "pos": "adj.",
+        "quotedSupport": "necessary and important as a part of a whole",
+        "chineseGloss": "不可或缺的",
+        "chineseGlossEditorialRendering": true,
+        "isVerbatimEcdictChinese": false,
+        "interpretation": "在构成某一整体的必要、重要组成部分意义上译为不可或缺的；不把所有重要事物、不相关的必要性或数学积分混作此义。",
+        "noDictionaryExamplesCopied": true
+      }
+    },
+    {
+      "id": "special",
+      "word": "special",
+      "decision": "approved-for-draft-repair",
+      "approvalScope": "general-CET-default-teaching-sense-only",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "特别的"
+      },
+      "reason": "同意先教区别于通常情况、具有特殊性质或用途的形容词。特别节目、特餐等名词仍正常，但每项需专门场景，不必占用单一通用默认义。",
+      "previousReviewedTarget": {
+        "pos": "n.",
+        "meaning": "特别节目",
+        "itemHash": "9e37f851091ec71e9c138e371c21e69e564320f49755029515e43c3352f35676"
+      },
+      "operation": "replace-prior-selected-noun-target",
+      "sourceRefsHash": "55cf755087fb7ce49f4f649557118c48ae6a7e6919bd270f69b41f9c48e962be",
+      "sourceCoverageResolved": false,
+      "sourceOrdinalResolution": "unchanged-not-adjudicated",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "spare",
+      "word": "spare",
+      "decision": "approved-for-draft-repair",
+      "approvalScope": "general-CET-default-teaching-sense-only",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "备用的"
+      },
+      "reason": "同意先教物品额外留作替换的备用的形容词。备件名词正常，但形容词可跨钥匙、轮胎等对象使用；不要混空闲时间或饶恕动词。",
+      "previousReviewedTarget": {
+        "pos": "n.",
+        "meaning": "备用品",
+        "itemHash": "5ed6901644c16e1e647199307f5f00da858ff0b380a3d8c47716b31b1a748d8a"
+      },
+      "operation": "replace-prior-selected-noun-target",
+      "sourceRefsHash": "9ae6644252881b37ace8890c1caa11c35b4bd45aa419a3da14b314e03000b4f8",
+      "sourceCoverageResolved": false,
+      "sourceOrdinalResolution": "unchanged-not-adjudicated",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "stern",
+      "word": "stern",
+      "decision": "approved-for-draft-repair",
+      "approvalScope": "general-CET-default-teaching-sense-only",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "严厉的"
+      },
+      "reason": "同意先教表情、语气或要求严肃严格的形容词；船尾名词在航海场景真实，但不是本轮通用教学起点。",
+      "previousReviewedTarget": {
+        "pos": "n.",
+        "meaning": "船尾",
+        "itemHash": "644ed1132a159172c81a84fd4a1f993673a49d7ce86ce92add84200dc01bd1fb"
+      },
+      "operation": "replace-prior-selected-noun-target",
+      "sourceRefsHash": "92a345e36e5e7c9297f8065a711585a4cb4bd0afe288b5dac56208f9822376b5",
+      "sourceCoverageResolved": false,
+      "sourceOrdinalResolution": "unchanged-not-adjudicated",
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "faint",
+      "word": "faint",
+      "decision": "approved-for-draft-repair",
+      "approvalScope": "general-CET-default-teaching-sense-only",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "微弱的"
+      },
+      "reason": "同意先教声音、光等低强度、难以察觉的形容词。昏倒动词与昏厥名词仍有效；选择微弱的不宣称它们罕见或错误。",
+      "previousReviewedTarget": null,
+      "operation": "add-previously-unselected-target",
+      "sourceRefsHash": "5f4079c1da22757841cb6b7d98a36253cb0b159a139131063c8b6e7aaaf7df22",
+      "sourceCoverageResolved": false,
+      "sourceOrdinalResolution": "unchanged-not-adjudicated",
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "dailyDecision": {
+    "id": "daily",
+    "decision": "retain-current-default-no-repair",
+    "pos": "adj.",
+    "meaning": "每日的",
+    "reason": "The frozen primary manifest already chooses this adjective; do not pay to repair an assumed noun default.",
+    "humanReviewed": false,
+    "publicationApproved": false
+  },
+  "independentSecondAgentCheck": {
+    "kind": "agent-review",
+    "humanReviewed": false,
+    "publicationApproved": false,
+    "targets": 7,
+    "substantiveDisagreements": 0,
+    "conditions": [
+      "Meet includes arranged meetings, not only accidental encounters.",
+      "Integral must mean necessary as a component of a whole, not merely important.",
+      "Faint stays barely perceptible in sound/light, not dizziness.",
+      "Drop old noun plurals and verb inflections from adjective senses."
+    ]
+  },
+  "integralEnglishEvidence": {
+    "sourceId": "cambridge-dictionary",
+    "publisher": "Cambridge University Press",
+    "url": "https://dictionary.cambridge.org/dictionary/english/integral?a=british",
+    "retrievalDate": "2026-12-03",
+    "evidenceType": "search-result-page-text",
+    "directOpenResult": "tool-internal-error",
+    "completeHtmlRetrieved": false,
+    "completeHtmlSha256": null,
+    "pos": "adj.",
+    "quotedSupport": "necessary and important as a part of a whole",
+    "chineseGloss": "不可或缺的",
+    "chineseGlossEditorialRendering": true,
+    "isVerbatimEcdictChinese": false,
+    "interpretation": "在构成某一整体的必要、重要组成部分意义上译为不可或缺的；不把所有重要事物、不相关的必要性或数学积分混作此义。",
+    "noDictionaryExamplesCopied": true
+  },
+  "decisions": [
+    {
+      "id": "modern",
+      "word": "modern",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "现代的"
+      },
+      "reason": "现代的为普通形容词；当前现代人是特定古今人物对照名词，不宜作为一般默认义。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "due",
+      "word": "due",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "到期的"
+      },
+      "reason": "到期的与付款期限有明确固定参考；当前应得的东西主要依赖受限名词构式，不将其误判不存在。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "enough",
+      "word": "enough",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adv.",
+        "meaning": "足够"
+      },
+      "reason": "固定参考明确支持程度副词；充足不是清晰的数量名词中文。仅生成形容词/副词后的enough，不混数量限定词。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "downstairs",
+      "word": "downstairs",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adv.",
+        "meaning": "在楼下"
+      },
+      "reason": "日常位置副词有直接固定释义；楼下部分的名词可用，但不是这次选择的普通位置用法。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "automatic",
+      "word": "automatic",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "自动的"
+      },
+      "reason": "自动手枪是特定物品名词；无需人工控制的形容词跨场景通用且有明确参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "stale",
+      "word": "stale",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "不新鲜的"
+      },
+      "reason": "食品不新鲜的为普通形容词；尿或牲畜排尿不能代表其通用食品义。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "tidy",
+      "word": "tidy",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "整齐的"
+      },
+      "reason": "当前背罩为受限旧物名称；整齐的为固定参考明确的普通形容词。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "earnest",
+      "word": "earnest",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "认真的"
+      },
+      "reason": "当前定金限于特定交易名词；态度认真的形容词有直接参考，适合作通用首课。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "medical",
+      "word": "medical",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "医学的"
+      },
+      "reason": "medical不能在一般语境中自由替代doctor；医学的/医疗的形容词有直接参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "mere",
+      "word": "mere",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "仅仅的"
+      },
+      "reason": "小湖是地域性名词；仅仅的限制形容词更适合一般词汇默认义，须置于名词前。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "general",
+      "word": "general",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "一般的"
+      },
+      "reason": "当前n.一般的标签过泛；所选与特殊相对的一般的为形容词，不借此否定将军这个普通名词义。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "full",
+      "word": "full",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "充满的"
+      },
+      "reason": "当前全部为受限名词化译法；容器装满的形容词有直接英文和中文参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "ill",
+      "word": "ill",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "生病的"
+      },
+      "reason": "当前名词疾病不宜作为自由单数普通病名教法；身体生病的形容词明确。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "indispensable",
+      "word": "indispensable",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "不可缺少的"
+      },
+      "reason": "不可缺少之物为少见名物化；不可缺少的形容词是直接、可生产使用的目标。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "infinite",
+      "word": "infinite",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "无限的"
+      },
+      "reason": "当前无限的名词通常依赖the infinite等抽象构式；无限的形容词有明确一般用法。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "initiate",
+      "word": "initiate",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "v.",
+        "meaning": "开始"
+      },
+      "reason": "真实名词指新入会者，当前入会误用动作译义；选择主动开始过程的动词有明确固定参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "intermediate",
+      "word": "intermediate",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "中级的"
+      },
+      "reason": "当前中间物偏化学产品；水平中级的有直接形容词参考，不混调停者等名词。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "irregular",
+      "word": "irregular",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "不规则的"
+      },
+      "reason": "当前不规则物偏不合规格商品；形状或排列不规则的形容词有明确参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "main",
+      "word": "main",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "主要的"
+      },
+      "reason": "主要部分的裸名词不是通用的main教学方式；主要的前置修饰义明确。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "meanwhile",
+      "word": "meanwhile",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adv.",
+        "meaning": "同时"
+      },
+      "reason": "同时发生的时间副词有直接英文释义；其时的名词标签不应驱动普通名词槽位。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "nowadays",
+      "word": "nowadays",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adv.",
+        "meaning": "现今"
+      },
+      "reason": "固定英文将其列作表示现今的副词；不能因中文现在可作名词而教英语普通名词。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "old",
+      "word": "old",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "老的"
+      },
+      "reason": "以前的名词主要在of old等受限表达；年龄老的形容词为明确普通用法。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "pale",
+      "word": "pale",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "苍白的"
+      },
+      "reason": "栅栏名词为受限用法；脸色苍白的形容词适合一般默认义。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "primary",
+      "word": "primary",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "主要的"
+      },
+      "reason": "当前最主要者是名物化解释；主要的/首要的形容词明确，不混初选或原色名词。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "proficient",
+      "word": "proficient",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "熟练的"
+      },
+      "reason": "高手的名词较少见；熟练的形容词有直接参考，须说明proficient in/at搭配。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "ready",
+      "word": "ready",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "准备好的"
+      },
+      "reason": "当前预备好的状态是解释性名词化；准备好的形容词是普通直接用法。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "royal",
+      "word": "royal",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "皇家的"
+      },
+      "reason": "裸单数royal不是王室整个家族的通常名词名称；皇家的形容词有直接参考，不否定a royal指王室成员。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "separate",
+      "word": "separate",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "分开的"
+      },
+      "reason": "当前独立件偏专门名词；分开的形容词明确，但必须使用形容词末尾/ət/读音。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "shy",
+      "word": "shy",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "羞怯的"
+      },
+      "reason": "当前惊跳为马等惊避的特定动作名词；羞怯的形容词为普通目标。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "somewhat",
+      "word": "somewhat",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adv.",
+        "meaning": "稍微"
+      },
+      "reason": "固定英文明确为程度副词；某物的旧名词用法不宜驱动普通首课。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "specific",
+      "word": "specific",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "具体的"
+      },
+      "reason": "特效药为特定医疗名词；明确/具体的形容词有直接参考，避免把中文具体地副词照抄。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "steep",
+      "word": "steep",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "陡峭的"
+      },
+      "reason": "浸渍的名词偏工艺；陡峭的地形形容词有直接参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "super",
+      "word": "super",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "极好的"
+      },
+      "reason": "跑龙套为特定戏剧名词；极好的非正式评价形容词明确，需保留语体限制。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "superficial",
+      "word": "superficial",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "表面的"
+      },
+      "reason": "当前表面的裸名词不宜当通用物品名词；位于表面或表层的形容词有直接参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "supreme",
+      "word": "supreme",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "至高的"
+      },
+      "reason": "当前至高的裸名词是解释性名物化；至高的形容词有直接参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "tangible",
+      "word": "tangible",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "有形的"
+      },
+      "reason": "当前可触知的东西是解释性名物化；有形的形容词有明确物理实体释义。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "worthy",
+      "word": "worthy",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "值得的"
+      },
+      "reason": "地方名流的名词常带幽默色彩；worthy of中的值得的形容词有直接参考，必须保留of结构。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "concurrent",
+      "word": "concurrent",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "同时发生的"
+      },
+      "reason": "当前同时发生的事件为少见名物化；同时发生的形容词有直接参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "cordial",
+      "word": "cordial",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "热忱的"
+      },
+      "reason": "当前兴奋剂偏旧药物名词；待人友好礼貌的形容词明确，不能把热忱教成不受限制的强烈热情。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "edible",
+      "word": "edible",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "可食用的"
+      },
+      "reason": "食品的裸名词通常是特殊名物化；可食用的形容词有直接参考，不能从edibles专门产品义扩大。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "metropolitan",
+      "word": "metropolitan",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "大都市的"
+      },
+      "reason": "大都市居民为较少见名词；大都市的形容词有直接参考，不混宗教职位。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "opaque",
+      "word": "opaque",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "不透明的"
+      },
+      "reason": "不透明物为少见名物化；不透明的物理形容词有直接参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "random",
+      "word": "random",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "随机的"
+      },
+      "reason": "裸名词随意主要依赖at random等构式；随机选择/顺序的形容词明确。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "secular",
+      "word": "secular",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "世俗的"
+      },
+      "reason": "修道院外教士为特定宗教名词；世俗的形容词有直接一般释义。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "tentative",
+      "word": "tentative",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "暂定的"
+      },
+      "reason": "原提案暂时的容易误教temporary；固定英文是尚未最终商定。按root认可纠正为暂定的，保留未确定的计划义。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "transient",
+      "word": "transient",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "短暂的"
+      },
+      "reason": "当前瞬的名词中文不清楚；短暂的形容词有直接参考，不混暂住者或电学瞬变名词。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "overweight",
+      "word": "overweight",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "超重的"
+      },
+      "reason": "当前超过重量是动作/描述式中文；超重的形容词有直接参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "carry",
+      "word": "carry",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "v.",
+        "meaning": "携带"
+      },
+      "reason": "进位为特定计算名词；携带的动词有明确跨场景一般用法。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "cancel",
+      "word": "cancel",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "v.",
+        "meaning": "取消"
+      },
+      "reason": "当前取消的自由名词用法受限；撤销已安排事情的动词有明确参考，不混取消按钮的省略名称。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "cease",
+      "word": "cease",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "v.",
+        "meaning": "停止"
+      },
+      "reason": "固定英文明确指出名词只在without cease中；普通停止用法应教动词。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "concentrate",
+      "word": "concentrate",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "浓缩物"
+      },
+      "reason": "浓缩物和专心动词都普通，不以顺序强换词性。当前n.浓缩应纠正为表示物质的浓缩物，固定英文直接支持。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "backup",
+      "word": "backup",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "备份"
+      },
+      "reason": "当前倒车偏back up短语动作；固定英文明确支持文件副本的名词备份，一词backup不当作动词短语。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "coach",
+      "word": "coach",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "教练"
+      },
+      "reason": "当前四轮大马车不是一般教学默认人物义；教练的同词性普通义有明确参考，不否定大客车等其他普通义。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "concrete",
+      "word": "concrete",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "混凝土"
+      },
+      "reason": "凝结物过泛；混凝土为固定参考明确的实体材料名词，保持物质名词用法。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "coordinate",
+      "word": "coordinate",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "坐标"
+      },
+      "reason": "同等的人或物为受限名词义；坐标是明确数学名词，但固定参考音标是动词，须改为名词末尾/ət/。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "mushroom",
+      "word": "mushroom",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "蘑菇"
+      },
+      "reason": "当前蘑菇形物是次要形状转喻；蘑菇实体名词有直接参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "slot",
+      "word": "slot",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "狭槽"
+      },
+      "reason": "水沟不代表普通slot开口义；可插入卡片/硬币的狭槽有直接参考。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "stereotype",
+      "word": "stereotype",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "刻板印象"
+      },
+      "reason": "铅版是历史印刷专门义；固定英文明确支持惯常刻板观念，刻板印象为准确中文。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "voucher",
+      "word": "voucher",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "凭证"
+      },
+      "reason": "当前证人/保证人是较旧人称名词；作为支出证据的凭证有明确英文释义。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "zip",
+      "word": "zip",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "拉链"
+      },
+      "reason": "尖啸声为次要拟声义；衣物或包袋的拉链为明确普通名词，须保留英语地区差异但不否定该义。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "rape",
+      "word": "rape",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "强奸"
+      },
+      "reason": "当前抢夺为旧宽义；性暴力犯罪名词为现代明确用法。生成使用非露骨社会语境，不照抄固定参考过时的仅限女性定义或声称统一法律要件。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "renaissance",
+      "word": "renaissance",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "复兴"
+      },
+      "reason": "复活易误解为死后复生；文化等复兴有固定中文支持；历史专名Renaissance另须大小写区分。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "protocol",
+      "word": "protocol",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "协议"
+      },
+      "reason": "当前草案不代表通信protocol规则义；系统通信协议有直接英文参考，保持该单一名词义。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "variable",
+      "word": "variable",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "变量"
+      },
+      "reason": "易变的事物过泛；可取不同数值的变量有直接数学名词参考，不强换同样普通的形容词。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "commission",
+      "word": "commission",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "佣金"
+      },
+      "reason": "当前委任状为特定文书；按服务/成交金额计取的佣金有直接英文参考，保持名词。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "upgrade",
+      "word": "upgrade",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "升级"
+      },
+      "reason": "当前上坡为特定地形名词；提高软件或设备版本的升级名词有直接英文参考，不强换同样普通的动词。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "intellectual",
+      "word": "intellectual",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "知识分子"
+      },
+      "reason": "同POS改为知识分子，有固定中文直接支持；有知识者过于宽泛。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "major",
+      "word": "major",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "n.",
+        "meaning": "主修专业"
+      },
+      "reason": "同POS修正；固定英文指主要学习领域，不能与一门主修课等同。",
+      "origin": "retained-previously-reviewed-target",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "meet",
+      "word": "meet",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "v.",
+        "meaning": "遇见"
+      },
+      "reason": "同意通用默认教学义为人与人遇见/相遇。体育运动会名词有用但领域较窄；这次是教学代表性选择，不是否定名词。遇见可以是约好见面，不限偶遇。",
+      "origin": "independent-edge-default-priority",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "sharp",
+      "word": "sharp",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "锋利的"
+      },
+      "reason": "同意先教刀刃或工具锋利的物理形容词，较音乐升号名词更适合作通用起点；音乐术语仍可后续分义教学。",
+      "origin": "independent-edge-default-priority",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "spare",
+      "word": "spare",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "备用的"
+      },
+      "reason": "同意先教物品额外留作替换的备用的形容词。备件名词正常，但形容词可跨钥匙、轮胎等对象使用；不要混空闲时间或饶恕动词。",
+      "origin": "independent-edge-default-priority",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "special",
+      "word": "special",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "特别的"
+      },
+      "reason": "同意先教区别于通常情况、具有特殊性质或用途的形容词。特别节目、特餐等名词仍正常，但每项需专门场景，不必占用单一通用默认义。",
+      "origin": "independent-edge-default-priority",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "stern",
+      "word": "stern",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "严厉的"
+      },
+      "reason": "同意先教表情、语气或要求严肃严格的形容词；船尾名词在航海场景真实，但不是本轮通用教学起点。",
+      "origin": "independent-edge-default-priority",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "integral",
+      "word": "integral",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "不可或缺的"
+      },
+      "reason": "同意先教构成整体所必需的形容词。Cambridge独立英文证据明确支持必要组成部分；不可或缺的是本次原创中文译义，不是假称固定ECDICT已有该逐字中文。",
+      "origin": "independent-edge-default-priority",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    },
+    {
+      "id": "faint",
+      "word": "faint",
+      "decision": "approved-for-draft-repair",
+      "approvedTarget": {
+        "pos": "adj.",
+        "meaning": "微弱的"
+      },
+      "reason": "同意先教声音、光等低强度、难以察觉的形容词。昏倒动词与昏厥名词仍有效；选择微弱的不宣称它们罕见或错误。",
+      "origin": "independent-edge-default-priority",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "sourceCoverageResolved": false
+    }
+  ],
+  "offlinePreflight": [
+    {
+      "id": "modern",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "due",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "enough",
+      "pos": "adv.",
+      "draftItemValid": true,
+      "route": "reference",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "downstairs",
+      "pos": "adv.",
+      "draftItemValid": true,
+      "route": "reference",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "automatic",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "stale",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "tidy",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "earnest",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "medical",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "mere",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "general",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "full",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "ill",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "indispensable",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "infinite",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "initiate",
+      "pos": "v.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "intermediate",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "irregular",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "main",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "meanwhile",
+      "pos": "adv.",
+      "draftItemValid": true,
+      "route": "reference",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "nowadays",
+      "pos": "adv.",
+      "draftItemValid": true,
+      "route": "reference",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "old",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "pale",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "primary",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "proficient",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "ready",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "royal",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "separate",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "shy",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "somewhat",
+      "pos": "adv.",
+      "draftItemValid": true,
+      "route": "reference",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "specific",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "steep",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "super",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "superficial",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "supreme",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "tangible",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "worthy",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "concurrent",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "cordial",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "edible",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "metropolitan",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "opaque",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "random",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "secular",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "tentative",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "transient",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "overweight",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "carry",
+      "pos": "v.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "cancel",
+      "pos": "v.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "cease",
+      "pos": "v.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "concentrate",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "backup",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "coach",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "concrete",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "coordinate",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "mushroom",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "slot",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "stereotype",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "voucher",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "zip",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "rape",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "renaissance",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "protocol",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "variable",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "commission",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "upgrade",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "intellectual",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "major",
+      "pos": "n.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "meet",
+      "pos": "v.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "sharp",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "spare",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "special",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "stern",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "integral",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    },
+    {
+      "id": "faint",
+      "pos": "adj.",
+      "draftItemValid": true,
+      "route": "published-nva",
+      "samePosCandidates": 8
+    }
+  ],
+  "retainedCriticalMetadataGates": [
+    "initiate: selected verb /eɪt/, not noun /ət/.",
+    "separate: selected adjective /ət/, not verb /eɪt/.",
+    "coordinate: selected noun /ət/ in cited dictionary, not the fixed legacy verb transcription.",
+    "All old fields for these three remain unchanged in the final targets; hints survive protocol truncation.",
+    "Five adverbs use same-POS reference candidate pools."
+  ],
+  "limits": [
+    "No automatic canonical replacement, publication, or human review is authorized.",
+    "No paid API was called and no live generation state or ledger was read or changed.",
+    "Default teaching priority is an editorial judgment, not a measured frequency ranking.",
+    "All proposed new drafts still require correct metadata and independent exact-substitution/content review.",
+    "The integral evidence is a primary-publisher search retrieval; direct open failed and no complete HTML hash is claimed."
+  ]
+}

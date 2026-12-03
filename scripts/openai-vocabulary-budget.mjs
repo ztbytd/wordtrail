@@ -7,6 +7,7 @@ import {fileURLToPath} from 'node:url';
 
 const SCALE=1000000n;
 const KIND='estimated-upper-bound-not-actual-bill';
+const continuations=new WeakMap();
 const integer=value=>Number.isSafeInteger(value)&&value>=0;
 const fail=(message,code='USD_BUDGET_STOPPED')=>Object.assign(new Error(message),{budget:true,fatal:true,code});
 const safe=value=>{if(value<0n||value>BigInt(Number.MAX_SAFE_INTEGER))throw new Error('USD budget integer overflow');return Number(value);};
@@ -58,6 +59,16 @@ export function validateUsdBudgetBinding(boundState,options,lockedLedger){
   const ledger=lockedLedger??JSON.parse(fs.readFileSync(next.ledgerFile,'utf8'));validateLedger(ledger,next);
   if(elevated(next,ledger.budgetBinding)||!approvedPath(ledger.approvalHistory??[],binding,next))throw fail('USD cap increase has no matching approval history');
  }
+}
+function validateSavedCost(boundState,ledger){
+ const savedEstimate=boundState?.costEstimate;
+ const savedUsd=savedEstimate&&Object.hasOwn(savedEstimate,'estimatedUpperBoundUsd')?savedEstimate.estimatedUpperBoundUsd:boundState?.estimatedUpperBoundUsd;
+ if(savedUsd!==undefined&&ledger.estimatedUpperBoundMicros<decimal(savedUsd,'Saved USD cost estimate',true).units)throw fail('USD ledger cost is behind the saved run estimate; refusing cost rollback');
+}
+// A live guard is an unforgeable capability. Continuation shares its real lock
+// and ledger, while applying the same saved-state checks as a new budget scope.
+export function assertUsdBudgetContinuation(guard,options){
+ const assert=continuations.get(guard);if(!assert)throw fail('Invalid USD continuation capability');assert(options);
 }
 function write(file,value){
  const temporary=file+'.'+randomUUID()+'.tmp';let descriptor;
@@ -130,8 +141,10 @@ export async function withUsdBudget(options={},work){
  const binding=configuration(options);validateUsdBudgetBinding(options.boundState,options);
  const file=binding.ledgerFile,unlock=lock(file);
  try{
+  if(options.requireExistingLedger===true&&!fs.existsSync(file))throw fail('Existing USD ledger is required; refusing to recreate it');
   const ledger=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{schema:1,kind:KIND,budgetBinding:binding,estimatedUpperBoundMicros:0,usage:{requests:0,promptTokens:0,completionTokens:0,unknownTokens:0},pending:{},createdAt:Date.now()};
   validateLedger(ledger,binding);
+  if(options.requireExactCap===true&&(binding.unlimited!==ledger.budgetBinding.unlimited||binding.capMicros!==ledger.budgetBinding.capMicros))throw fail('USD shared scope cap binding does not match the existing ledger');
   validateUsdBudgetBinding(options.boundState,options,ledger);
   if(elevated(binding,ledger.budgetBinding))throw fail('Cannot raise an existing USD ledger cap');
   ledger.budgetBinding=binding;
@@ -143,9 +156,7 @@ export async function withUsdBudget(options={},work){
   }
   // A same-path backup can satisfy every pricing binding yet be older than
   // the run state. Check after crash recovery, before writing any ledger bytes.
-  const savedEstimate=options.boundState?.costEstimate;
-  const savedUsd=savedEstimate&&Object.hasOwn(savedEstimate,'estimatedUpperBoundUsd')?savedEstimate.estimatedUpperBoundUsd:options.boundState?.estimatedUpperBoundUsd;
-  if(savedUsd!==undefined&&ledger.estimatedUpperBoundMicros<decimal(savedUsd,'Saved USD cost estimate',true).units)throw fail('USD ledger cost is behind the saved run estimate; refusing cost rollback');
+  validateSavedCost(options.boundState,ledger);
   ledger.pending={};let accepting=true,stopped=null;const inFlight=new Map();
   const save=()=>{ledger.updatedAt=Date.now();try{write(file,ledger);}catch{stopped=fail('Cannot persist USD accounting; no further requests admitted');throw stopped;}};
   const reserved=()=>Object.values(ledger.pending).reduce((total,item)=>add(total,item.reservedMicros),0);
@@ -221,6 +232,12 @@ export async function withUsdBudget(options={},work){
     finally{inFlight.delete(id);completion.resolve();}
    };
   }};
+  continuations.set(guard,nextOptions=>{
+   if(!accepting)throw fail('USD budget scope is closed');if(stopped)throw stopped;
+   const next=configuration(nextOptions);
+   if(!sameTerms(binding,next)||binding.unlimited!==next.unlimited||binding.capMicros!==next.capMicros)throw fail('USD continuation scope changed (ledger, model, rates, allowlist, or cap)');
+   validateUsdBudgetBinding(nextOptions.boundState,nextOptions,ledger);validateSavedCost(nextOptions.boundState,ledger);
+  });
   save();try{return await work(guard);}finally{accepting=false;await Promise.allSettled([...inFlight.values()].map(item=>item.promise));}
  }finally{unlock();}
 }

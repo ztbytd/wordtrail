@@ -1,0 +1,953 @@
+[
+  {
+    "id": "spot",
+    "word": "spot",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/spɑːt/",
+      "uk": "/spɒt/"
+    },
+    "forms": [
+      "spots"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "spot",
+        "pos": "n.",
+        "meaning": "污点",
+        "contexts": [
+          {
+            "cloze": "The ink left a small black ____ on his sleeve, which needed washing.",
+            "translation": "墨水在他的袖子上留下了一小块黑色污点，需要清洗。",
+            "level": 1
+          },
+          {
+            "cloze": "She scrubbed the greasy ____ on the table until the dark stain disappeared.",
+            "translation": "她擦洗桌上那块油腻的污点，直到深色的污渍消失。",
+            "level": 2
+          },
+          {
+            "cloze": "One muddy ____ stained the pale carpet, but a damp cloth removed it.",
+            "translation": "一块泥污弄脏了浅色地毯，不过用湿布就擦掉了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "flash",
+          "application",
+          "addition"
+        ],
+        "collocations": [
+          "an ink spot",
+          "a greasy spot",
+          "remove a spot"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spouse",
+    "word": "spouse",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/spaʊs/",
+      "uk": "/spaʊs/"
+    },
+    "forms": [
+      "spouses"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "spouse",
+        "pos": "n.",
+        "meaning": "配偶",
+        "contexts": [
+          {
+            "cloze": "A ____ is someone's legally married partner, whether a husband or a wife.",
+            "translation": "配偶是一个人的合法婚姻伴侣，可以是丈夫，也可以是妻子。",
+            "level": 1
+          },
+          {
+            "cloze": "Enter your ____ under emergency contact if you want us to call your husband or wife.",
+            "translation": "如果你希望我们致电你的丈夫或妻子，请在紧急联系人一栏填写你的配偶。",
+            "level": 2
+          },
+          {
+            "cloze": "Only her ____ qualified for the payment reserved for the person she had legally married.",
+            "translation": "只有她的配偶才有资格领取那笔专门支付给与她合法结婚之人的款项。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "committee",
+          "agency",
+          "addition"
+        ],
+        "collocations": [
+          "a surviving spouse",
+          "a former spouse",
+          "your spouse"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spray",
+    "word": "spray",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/spreɪ/",
+      "uk": "/spreɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "spray",
+        "pos": "n.",
+        "meaning": "水沫",
+        "contexts": [
+          {
+            "cloze": "Waves burst against the rocks, throwing salty ____ that wet our faces.",
+            "translation": "海浪猛烈撞击岩石，溅起咸咸的水沫，打湿了我们的脸。",
+            "level": 1
+          },
+          {
+            "cloze": "The waterfall's ____ hung as tiny water droplets, soaking our clothes without rain.",
+            "translation": "瀑布的水沫化作细小水滴悬浮在空中，虽然没下雨，却浸湿了我们的衣服。",
+            "level": 2
+          },
+          {
+            "cloze": "Fine ____ from the churning propeller blew aboard, leaving tiny seawater droplets on our glasses.",
+            "translation": "翻搅的螺旋桨激起细密水沫，吹到船上，在我们的眼镜上留下细小的海水水滴。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "flash",
+          "channel",
+          "cable"
+        ],
+        "collocations": [
+          "sea spray",
+          "fine spray",
+          "a cloud of spray"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spread",
+    "word": "spread",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/spred/",
+      "uk": "/spred/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "spread",
+        "pos": "n.",
+        "meaning": "传播",
+        "contexts": [
+          {
+            "cloze": "Quarantine slowed the ____ of infection, reducing how quickly it reached new patients.",
+            "translation": "隔离减缓了感染的传播，降低了它传至新患者的速度。",
+            "level": 1
+          },
+          {
+            "cloze": "The firebreak prevented the fire's ____, keeping flames from advancing into unburned woodland.",
+            "translation": "防火隔离带阻止了火势的传播，使火焰无法蔓延到尚未燃烧的林地。",
+            "level": 2
+          },
+          {
+            "cloze": "The rumor's ____ accelerated as more people repeated it to previously uninformed neighbors.",
+            "translation": "随着更多人向原先不知情的邻居转述，谣言的传播加快了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "application",
+          "channel",
+          "addition"
+        ],
+        "collocations": [
+          "the spread of disease",
+          "prevent the spread",
+          "rapid spread"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spring",
+    "word": "spring",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/sprɪŋ/",
+      "uk": "/sprɪŋ/"
+    },
+    "forms": [
+      "springs"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "spring",
+        "pos": "n.",
+        "meaning": "春天",
+        "contexts": [
+          {
+            "cloze": "In the Northern Hemisphere, ____ follows winter and brings longer days before summer.",
+            "translation": "在北半球，春天紧随冬天而来，在夏天到来之前带来更长的白昼。",
+            "level": 1
+          },
+          {
+            "cloze": "Cherry trees flower here in ____, the season between winter and summer.",
+            "translation": "这里的樱花树在春天开花，也就是冬夏之间的季节。",
+            "level": 2
+          },
+          {
+            "cloze": "We plant peas each ____, after winter ends but before summer heat arrives.",
+            "translation": "我们每年春天种豌豆，在冬天结束之后、夏日炎热到来之前播种。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "application",
+          "flash",
+          "channel"
+        ],
+        "collocations": [
+          "early spring",
+          "in spring",
+          "next spring"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spur",
+    "word": "spur",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/spɝː/",
+      "uk": "/spɜː/"
+    },
+    "forms": [
+      "spurs"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "spur",
+        "pos": "n.",
+        "meaning": "马刺",
+        "contexts": [
+          {
+            "cloze": "Fasten the ____ around your riding boot, with its small toothed wheel pointing backward.",
+            "translation": "把马刺扣在骑靴上，让它的小齿轮朝后。",
+            "level": 1
+          },
+          {
+            "cloze": "Use the boot's ____ to urge the horse forward with a gentle heel touch.",
+            "translation": "用靴子上的马刺轻触马腹，催马前进。",
+            "level": 2
+          },
+          {
+            "cloze": "Display the cowboy's ____ beside his boot, showing its heel strap and metal point.",
+            "translation": "把牛仔的马刺放在他的靴子旁展示，露出固定脚跟的带子和金属尖端。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "wire",
+          "connection",
+          "pattern"
+        ],
+        "collocations": [
+          "wear a spur",
+          "a riding spur",
+          "a boot spur"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spy",
+    "word": "spy",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/spaɪ/",
+      "uk": "/spaɪ/"
+    },
+    "forms": [
+      "spies"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "spy",
+        "pos": "n.",
+        "meaning": "间谍",
+        "contexts": [
+          {
+            "cloze": "Identify the ____ who steals military secrets while posing as a foreign diplomat.",
+            "translation": "找出那个冒充外国外交官窃取军事机密的间谍。",
+            "level": 1
+          },
+          {
+            "cloze": "Arrest the ____ secretly photographing missile plans for an enemy intelligence agency.",
+            "translation": "逮捕那个为敌方情报机构秘密拍摄导弹图纸的间谍。",
+            "level": 2
+          },
+          {
+            "cloze": "Play a ____ who infiltrates an enemy base and secretly reports troop movements.",
+            "translation": "扮演一名潜入敌方基地并秘密报告部队动向的间谍。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "connection",
+          "theory",
+          "resistance"
+        ],
+        "collocations": [
+          "an enemy spy",
+          "an undercover spy",
+          "a spy network"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "square",
+    "word": "square",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/skwer/",
+      "uk": "/skweə/"
+    },
+    "forms": [
+      "squares"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "square",
+        "pos": "n.",
+        "meaning": "正方形",
+        "contexts": [
+          {
+            "cloze": "In geometry, a ____ is a flat shape with four equal sides and four right angles.",
+            "translation": "在几何学中，正方形是有四条等长边和四个直角的平面图形。",
+            "level": 1
+          },
+          {
+            "cloze": "Label this tile's outline a ____ because all four sides match and every corner measures ninety degrees.",
+            "translation": "把这块瓷砖的轮廓标为正方形，因为四条边等长，每个角都是九十度。",
+            "level": 2
+          },
+          {
+            "cloze": "Unlike a nonsquare rectangle, every ____ has four equal sides as well as four right angles.",
+            "translation": "与非正方形的长方形不同，每个正方形不仅有四个直角，还有四条等长的边。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "pattern",
+          "wire",
+          "connection"
+        ],
+        "collocations": [
+          "draw a square",
+          "a perfect square",
+          "the area of a square"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "squeeze",
+    "word": "squeeze",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/skwiːz/",
+      "uk": "/skwiːz/"
+    },
+    "forms": [
+      "squeezes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "squeeze",
+        "pos": "n.",
+        "meaning": "紧握",
+        "contexts": [
+          {
+            "cloze": "Give my hand a reassuring ____, closing your fingers firmly around it before surgery.",
+            "translation": "手术前，用手指牢牢握住我的手，给我安慰。",
+            "level": 1
+          },
+          {
+            "cloze": "Return her handshake with a brief ____, tightening your grip before letting go.",
+            "translation": "回应她的握手时，短暂地握紧一下再松开。",
+            "level": 2
+          },
+          {
+            "cloze": "Before saying goodbye, give his hand an affectionate ____ without releasing your grip immediately.",
+            "translation": "道别前，亲切地紧握一下他的手，不要立刻松开。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "resistance",
+          "connection",
+          "mood"
+        ],
+        "collocations": [
+          "a firm squeeze",
+          "a gentle squeeze",
+          "give someone's hand a squeeze"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stack",
+    "word": "stack",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/stæk/",
+      "uk": "/stæk/"
+    },
+    "forms": [
+      "stacks"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "stack",
+        "pos": "n.",
+        "meaning": "堆叠",
+        "contexts": [
+          {
+            "cloze": "Arrange the plates in a neat ____, one directly on top of another.",
+            "translation": "把盘子一个叠在另一个上面，整齐地摞成一叠。",
+            "level": 1
+          },
+          {
+            "cloze": "Take the top book from the ____, leaving the books underneath in place.",
+            "translation": "从那摞书的最上面拿走一本，让下面的书保持原位。",
+            "level": 2
+          },
+          {
+            "cloze": "Build a vertical ____ of wooden blocks, balancing each new block on the one below.",
+            "translation": "把积木竖着堆起来，让每块新积木都平稳地放在下面那块上。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "pattern",
+          "wire",
+          "debt"
+        ],
+        "collocations": [
+          "a stack of books",
+          "a neat stack",
+          "the top of the stack"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "staircase",
+    "word": "staircase",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsterkeɪs/",
+      "uk": "/ˈsteəkeɪs/"
+    },
+    "forms": [
+      "staircases"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "staircase",
+        "pos": "n.",
+        "meaning": "楼梯",
+        "contexts": [
+          {
+            "cloze": "The ____ has twelve steps and connects the kitchen directly to the bedroom upstairs.",
+            "translation": "这座楼梯有十二级台阶，把厨房直接连到楼上的卧室。",
+            "level": 1
+          },
+          {
+            "cloze": "The spiral ____ winds around a central pole, with steps leading up the tower.",
+            "translation": "这座螺旋楼梯绕着中心柱盘旋，台阶通向塔的上部。",
+            "level": 2
+          },
+          {
+            "cloze": "We descended the ____ one step at a time to reach the ground floor.",
+            "translation": "我们沿着楼梯一级一级往下走，到达底层。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "counter",
+          "crown",
+          "personnel"
+        ],
+        "collocations": [
+          "spiral staircase",
+          "wooden staircase",
+          "climb the staircase"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stake",
+    "word": "stake",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/steɪk/",
+      "uk": "/steɪk/"
+    },
+    "forms": [
+      "stakes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "stake",
+        "pos": "n.",
+        "meaning": "桩",
+        "contexts": [
+          {
+            "cloze": "Hammer the pointed ____ into the ground, then tie the tent rope around it.",
+            "translation": "把尖头桩敲进地里，再把帐篷绳系在上面。",
+            "level": 1
+          },
+          {
+            "cloze": "Drive a wooden ____ beside the tomato plant and tie its stem upright.",
+            "translation": "在番茄植株旁打入一根木桩，再把茎绑直。",
+            "level": 2
+          },
+          {
+            "cloze": "The surveyor drove a pointed ____ into the soil to mark the boundary.",
+            "translation": "测量员把一根尖头桩打进土里，标出边界。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "counter",
+          "crown",
+          "luxury"
+        ],
+        "collocations": [
+          "wooden stake",
+          "pointed stake",
+          "drive in a stake"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stale",
+    "word": "stale",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/steɪl/",
+      "uk": "/steɪl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "stale",
+        "pos": "n.",
+        "meaning": "尿（古语）",
+        "contexts": [
+          {
+            "cloze": "The old manual called liquid waste released from a horse's bladder ____.",
+            "translation": "那本旧手册把马从膀胱排出的液体废物称为尿。",
+            "level": 1
+          },
+          {
+            "cloze": "Before modern chemicals, dyers fermented animal ____ collected when livestock emptied their bladders.",
+            "translation": "在现代化学制剂出现之前，染匠会收集牲畜排尿时的尿液并使其发酵。",
+            "level": 2
+          },
+          {
+            "cloze": "The historical recipe required horse ____, the yellowish liquid passed during urination.",
+            "translation": "这份古代配方需要马尿，也就是排尿时排出的淡黄色液体。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "electricity",
+          "harm",
+          "luxury"
+        ],
+        "collocations": [
+          "horse stale",
+          "collect stale",
+          "fermented stale"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stand",
+    "word": "stand",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/stænd/",
+      "uk": "/stænd/"
+    },
+    "forms": [
+      "stands"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "stand",
+        "pos": "n.",
+        "meaning": "站立",
+        "contexts": [
+          {
+            "cloze": "The guard endured a two-hour ____ on his feet, with no chance to sit.",
+            "translation": "警卫忍受了两小时的站立，期间没有机会坐下。",
+            "level": 1
+          },
+          {
+            "cloze": "Her longest ____ on one leg lasted three minutes before she put her other foot down.",
+            "translation": "她最长的一次单腿站立持续了三分钟，随后她把另一只脚放了下来。",
+            "level": 2
+          },
+          {
+            "cloze": "After a long ____ in the queue, sitting down relieved the pressure on his feet.",
+            "translation": "排队站了很久之后，坐下来减轻了他双脚承受的压力。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "favor",
+          "harm",
+          "personnel"
+        ],
+        "collocations": [
+          "a long stand",
+          "a prolonged stand",
+          "a stand on one leg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "standard",
+    "word": "standard",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈstændɚd/",
+      "uk": "/ˈstændəd/"
+    },
+    "forms": [
+      "standards"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "standard",
+        "pos": "n.",
+        "meaning": "标准",
+        "contexts": [
+          {
+            "cloze": "Drinking water must meet a purity ____ of fewer than ten bacteria per milliliter.",
+            "translation": "饮用水必须达到每毫升少于十个细菌的纯度标准。",
+            "level": 1
+          },
+          {
+            "cloze": "The factory uses a quality ____ of zero visible cracks in each finished lens.",
+            "translation": "这家工厂采用的质量标准是每片成品镜片都没有可见裂纹。",
+            "level": 2
+          },
+          {
+            "cloze": "Applicants must meet the minimum ____ of typing forty words per minute without errors.",
+            "translation": "申请者必须达到每分钟准确打出四十个单词的最低标准。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "judge",
+          "counter",
+          "crown"
+        ],
+        "collocations": [
+          "meet a standard",
+          "quality standard",
+          "minimum standard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "standpoint",
+    "word": "standpoint",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈstændpɔɪnt/",
+      "uk": "/ˈstændpɔɪnt/"
+    },
+    "forms": [
+      "standpoints"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "standpoint",
+        "pos": "n.",
+        "meaning": "立场",
+        "contexts": [
+          {
+            "cloze": "From a legal ____, the agreement is valid, whatever our personal objections.",
+            "translation": "从法律立场来看，无论我们个人有何异议，这份协议都是有效的。",
+            "level": 1
+          },
+          {
+            "cloze": "Her ____ on taxation reflects whose interests she defends, not where she lives.",
+            "translation": "她在税收问题上的立场反映了她维护谁的利益，而不是她住在哪里。",
+            "level": 2
+          },
+          {
+            "cloze": "From the patient's ____, shorter waiting times matter more than the hospital's reputation.",
+            "translation": "站在病人的立场上，缩短等候时间比医院的名气更重要。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "description",
+          "tradition",
+          "signature"
+        ],
+        "collocations": [
+          "from a legal standpoint",
+          "from my standpoint",
+          "a moral standpoint"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "star",
+    "word": "star",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/stɑr/",
+      "uk": "/stɑː/"
+    },
+    "forms": [
+      "stars"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "star",
+        "pos": "n.",
+        "meaning": "星",
+        "contexts": [
+          {
+            "cloze": "The Sun is a ____, producing its own light through nuclear fusion.",
+            "translation": "太阳是一颗星，通过核聚变产生自身的光。",
+            "level": 1
+          },
+          {
+            "cloze": "Unlike a planet, a ____ generates light rather than merely reflecting sunlight.",
+            "translation": "与行星不同，星会产生光，而不只是反射阳光。",
+            "level": 2
+          },
+          {
+            "cloze": "Sirius is a ____ in our galaxy, a luminous sphere of hot gas.",
+            "translation": "天狼星是我们银河系中的一颗星，是一个发光的炽热气体球。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "chamber",
+          "signature",
+          "port"
+        ],
+        "collocations": [
+          "a bright star",
+          "a distant star",
+          "the nearest star"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "start",
+    "word": "start",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/stɑrt/",
+      "uk": "/stɑːt/"
+    },
+    "forms": [
+      "starts"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "start",
+        "pos": "n.",
+        "meaning": "惊起",
+        "contexts": [
+          {
+            "cloze": "He woke with a ____ when thunder boomed, suddenly jerking upright.",
+            "translation": "雷声轰鸣时，他猛然惊起，突然挺身坐直。",
+            "level": 1
+          },
+          {
+            "cloze": "She gave a ____ at the unexpected bang, her whole body briefly jolting.",
+            "translation": "突如其来的砰响使她猛然惊起，全身短暂地一震。",
+            "level": 2
+          },
+          {
+            "cloze": "His sudden ____ made the chair shake when someone shouted behind him.",
+            "translation": "有人在他身后大喊时，他突然惊起，带得椅子一晃。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "signature",
+          "anniversary",
+          "tradition"
+        ],
+        "collocations": [
+          "with a start",
+          "give a start",
+          "a sudden start"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "startle",
+    "word": "startle",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈstɑrtəl/",
+      "uk": "/ˈstɑːtəl/"
+    },
+    "forms": [
+      "startles"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "startle",
+        "pos": "n.",
+        "meaning": "惊愕",
+        "contexts": [
+          {
+            "cloze": "The baby's ____ was a brief, involuntary jerk in response to a loud clap.",
+            "translation": "一声响亮的拍手使婴儿产生惊愕反应，身体短暂而不由自主地一颤。",
+            "level": 1
+          },
+          {
+            "cloze": "Doctors observed a ____: a sudden bodily flinch caused by an unexpected noise.",
+            "translation": "医生观察到一次惊愕反应：意外的声响引起了身体的突然退缩。",
+            "level": 2
+          },
+          {
+            "cloze": "The sudden flash triggered a ____, an automatic jump rather than a deliberate movement.",
+            "translation": "突然的闪光引发了一次惊愕反应，那是不由自主的一跳，而非有意的动作。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "audience",
+          "description",
+          "anniversary"
+        ],
+        "collocations": [
+          "a sudden startle",
+          "an involuntary startle",
+          "startle response"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "state",
+    "word": "state",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/steɪt/",
+      "uk": "/steɪt/"
+    },
+    "forms": [
+      "states"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "state",
+        "pos": "n.",
+        "meaning": "州",
+        "contexts": [
+          {
+            "cloze": "Texas is a ____ of the United States, with Austin as its capital.",
+            "translation": "得克萨斯是美国的一个州，首府为奥斯汀。",
+            "level": 1
+          },
+          {
+            "cloze": "Each American ____ elects two senators, regardless of its population.",
+            "translation": "美国每个州无论人口多少，都选举两名参议员。",
+            "level": 2
+          },
+          {
+            "cloze": "Alaska became the forty-ninth American ____ in nineteen fifty-nine, before Hawaii joined.",
+            "translation": "阿拉斯加于一九五九年成为美国第四十九个州，早于夏威夷加入。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "chamber",
+          "channel",
+          "port"
+        ],
+        "collocations": [
+          "a neighboring state",
+          "state capital",
+          "state government"
+        ]
+      }
+    ]
+  }
+]
