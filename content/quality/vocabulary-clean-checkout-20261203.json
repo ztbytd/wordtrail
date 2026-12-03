@@ -1,0 +1,779 @@
+{
+  "schema": 1,
+  "kind": "vocabulary-clean-checkout-byte-audit",
+  "label": "检出字节一致性检查",
+  "frozen": true,
+  "checkedAt": "2026-12-03T14:40:21.399Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "passed": true,
+  "issues": [],
+  "apiCalls": 0,
+  "productionFilesChanged": false,
+  "gitInputsCommit": "505c6d269c5914a37666b4c960cffc9d4a409423",
+  "pendingAttributesCommit": {
+    "file": ".gitattributes",
+    "sha256": "b47e56e1ba3a0293f06db5808b3300d5866dee05c4e98573549d9c1248403d1e",
+    "expectedGitBlobId": "da92d76e52a9c7c7a9629b9da4e79ae2b3df2efa",
+    "note": "Only the added LF attributes await the final report commit; every audited production/review source byte already equals this commit Git blob."
+  },
+  "historicalEvidence": {
+    "documents": [
+      {
+        "file": "content/quality/vocabulary-application-release-20261203.json",
+        "sha256": "1c3f84e021102b80412a3306c3cca75fcfce83431aa74ae5faefab6b7183f7d4"
+      },
+      {
+        "file": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "sha256": "44707c38ecb11490ec57a07f2332ed7579da35be168240fb60f137a9d26d6f3a"
+      },
+      {
+        "file": "content/review-evidence/curriculum-memberships-20261203.json",
+        "sha256": "740ee26c551c4817f56343f1e744b3486d46cb98cc507d35a768c859bd70d8c8"
+      }
+    ],
+    "byteOnlyMismatches": [
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-campus.json",
+        "historicalRawSHA256": "769034ff4f77ca6ca85e8d4d720f5ab15dc9b28fc502e625b9467964ac269307",
+        "currentRawSHA256": "8315b838e1ee749461a46bd8b41ce342aece6be0efaa3498f1a5ecff837b3399",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core01.json",
+        "historicalRawSHA256": "dc4ecf73d4fb1bd567beb7e152f9fe6d8e753bf06898cb4d80089eb461e9bc46",
+        "currentRawSHA256": "367ab419dcd276d42446349a9900bd171942fea8aa7ff60a7263506bb45bedf6",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core02.json",
+        "historicalRawSHA256": "a6d02ba5b3f3a523520bed6c5bc1953a6bd16635e0359ff44f6627ee22e9511d",
+        "currentRawSHA256": "847c63a956c8ecd621b573421da6f9b05df9a6560b566f920288cd505f60988d",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core03.json",
+        "historicalRawSHA256": "f9963e7144de6350f538324ead70382168924a27d7eaebd080b5920b96c3f9ca",
+        "currentRawSHA256": "7f413ed4d61d6899110e8f851378ee75238b667212b71fa946baacae94ac5ac5",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core04.json",
+        "historicalRawSHA256": "310bec8d88f8661752fab71a1dd18ee3dfba7e531d449966e99fe2406a425c8a",
+        "currentRawSHA256": "adbf54befa723c14ae13c3543cef5092f12ac56e28b4972de636627888cb5f1b",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core05.json",
+        "historicalRawSHA256": "8059c78c6382326830e24b1309c2b0a99f1b01e84c870dba67661bbc66b531d2",
+        "currentRawSHA256": "57fc95153ba302b16b1d892c60af30d618ff5fd3c110be73120eaf1358aeec4a",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core06.json",
+        "historicalRawSHA256": "461c67f48390dee2372fa3805184e55e2fe7fb63b836adfa2d83608358cbd651",
+        "currentRawSHA256": "a069bfc85ad053a05261347a2b85ecff027d33a5b325cb765fbfa1d0d4b0a889",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core07.json",
+        "historicalRawSHA256": "157f03658c82b1e0e9f4d7bbbf08895274ab3d67c8f06da47708ae87641c42c9",
+        "currentRawSHA256": "b64e763729f56723b052b41bb2acd2bc6567698d4b893d1aa0b0936c6013a29d",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core08.json",
+        "historicalRawSHA256": "5755616674b116d0664ba025501e02c68a5f11f7b3f0ecb30fb3fe3e01670904",
+        "currentRawSHA256": "6ada0f01f354e078a1e3354889a623a4fe52e5b04dc498b5d5c18d7966dcf8b2",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core09.json",
+        "historicalRawSHA256": "7c302cd30f999a9696673ada917949c5c78f92bbeb1568e7ef5ee4e330ea751e",
+        "currentRawSHA256": "c1a5a4825b5f1ccbc1881cc2d6eb9046af6aee26a8bb41d435b1652de7a99f5a",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core10.json",
+        "historicalRawSHA256": "090039206164400035171c7b80fd09f3915bea1f32ca698b8d91ad942a45fe8f",
+        "currentRawSHA256": "2a663ac72ab502066528508458d935bedcce7a7b4cd707e0aca9d4f91ef0d8d7",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core11.json",
+        "historicalRawSHA256": "6d9a179adc7af41451ffeb72b3b23711597d9079fc133cea8cb17ec49adb1ac1",
+        "currentRawSHA256": "7d78ff1587e0306d3898eaa98384f4ac025f9bfd3381252a5794635776db4bd3",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core12.json",
+        "historicalRawSHA256": "224d0d52ea6ba0daf136b61eb91162495a38e5172f818d780beea3fcbc94747a",
+        "currentRawSHA256": "d28509faafc1380b20175b9a698a371dadcfb9a9d365e90d3eb68aba7ce62a58",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core13.json",
+        "historicalRawSHA256": "56fd6cd19fee376d417b8929c9282001a2c914fcc3712e0255939b17477b1612",
+        "currentRawSHA256": "32b26ced780f9ca0f6208ea74e72b66e8962152a20bd2ade42af86b6cb0c68dd",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core14.json",
+        "historicalRawSHA256": "d24954f2c9505e84f2f410545561f46f7a225c2f78e12fa1e188bba075fde34e",
+        "currentRawSHA256": "710d478f27d6f2098d7683257a8e08df16cf651f47b95e65fc4bec2efe0547de",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core15.json",
+        "historicalRawSHA256": "46a3c423b4f058b7b4754e3c21db8ae5695e91f1f4609efbece9dcd8d33a5510",
+        "currentRawSHA256": "0a39ba6090cfb187491499e046d4b5070dfddd11a88979b9b62a06c476b0dedd",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core16.json",
+        "historicalRawSHA256": "acb92fdcbff48170c01031c5cba6a670521046e8094c22418f0bf76772beae17",
+        "currentRawSHA256": "15309e90680dc86278d6842ba177f758e5b74e007ed180b6795ae7e4e7419ad6",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core17.json",
+        "historicalRawSHA256": "c3c475b9ae1d2af6cc226b28b4a4054f06f7203954b74d876435868a7c9b2089",
+        "currentRawSHA256": "902554f696bfe77d5107007498a3f680ee44c4689f39c2b328080f186f0e8d73",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core18.json",
+        "historicalRawSHA256": "d9ca1297b62024e60c8b218e51d93e5731c2590d15ba0dd94369def72f2eca00",
+        "currentRawSHA256": "c7f70b10c323764c52680f951ca2aa7300d264799c860c494fac5b3afb2e7e69",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core19.json",
+        "historicalRawSHA256": "8376ae2ae93a6ce7e2a6106fdab639cb2741874a6d96dd7dab368e8eafa18e13",
+        "currentRawSHA256": "2e44e2d53b89ec64588f2cdc08d6699469c23699bbf854b44d55edceb148cb93",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core20.json",
+        "historicalRawSHA256": "5b8ebd9065ea8b0914391bd1be584238b478cc82274211f6b7806c84a7d35139",
+        "currentRawSHA256": "e3d22db0324f0f2201ac9380fa99020737c31cb5ef25a83d43eb084f537f494c",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core21.json",
+        "historicalRawSHA256": "f256adb98f1fe641562f4a1ee315dbcc3a54457a128d860905c173020f2607c1",
+        "currentRawSHA256": "8f93dd85f97a1029ebfc1d92ce25fb0489247f8740bbe6c379b59fbb92c4d427",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core22.json",
+        "historicalRawSHA256": "a4c896ac29d4db024fb24a6fe7ea52ffa51e7fcd1831e86de683b9403cce245a",
+        "currentRawSHA256": "43875082ca5d185d733036e055a4cf67375df1bdd160cd82162dad8b47b7721b",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core23.json",
+        "historicalRawSHA256": "fe1fdc8e7313a44f83cb836ae231e0886c4f0819a3c896318be218f69ece987c",
+        "currentRawSHA256": "7741f596776368df229044443c76f590369854c6ce73e0ecac56bc0c933ca9b5",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core24.json",
+        "historicalRawSHA256": "e38627d62ed602afdc487c0e06ba92a23f13a9dbed33e08ce2ceb15fb72a00ce",
+        "currentRawSHA256": "34e0646e94dcca2aae8879ee190194441090ffacb8ff41f1785fdc6bf78d3a49",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-core25.json",
+        "historicalRawSHA256": "34a2e57b34b5f3fa30e2eaaad6e1b188cb22bba9c2331633076d48d3b4ca3abc",
+        "currentRawSHA256": "8ec42a2174eb4339cf3459a9dc650c4692f6da3b88617004fdf5f813bf4532fc",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet4-society.json",
+        "historicalRawSHA256": "9e58f5745d79b7df230b0784ca5de0be36bafcd09ad9629b1dabe3dddfa357d8",
+        "currentRawSHA256": "c111bed874cb93f21988e244f195c8b0791d0462277bd757207a069a7a644703",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet6-research.json",
+        "historicalRawSHA256": "bf2b55ee780030f509a695a6a1d371a95cfe23f4527cbb9ae52c001a4b88fd8c",
+        "currentRawSHA256": "50d663b01feb562027709a2e54b7b4bd9862a094e7968ef1f759473f3589fea7",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/review-evidence/curriculum-memberships-20261203-final.json",
+        "file": "content/words/cet6-world.json",
+        "historicalRawSHA256": "ee969c2c00b8852a505218b7493600298d674d5b0ba488ecfe1230864e456e6c",
+        "currentRawSHA256": "55af0bd4812758104a4cf86dabf95bcf3d51180ace9b5d0f3edbce0acf2f1891",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/aliases.json",
+        "historicalRawSHA256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "currentRawSHA256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-campus.json",
+        "historicalRawSHA256": "769034ff4f77ca6ca85e8d4d720f5ab15dc9b28fc502e625b9467964ac269307",
+        "currentRawSHA256": "8315b838e1ee749461a46bd8b41ce342aece6be0efaa3498f1a5ecff837b3399",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core01.json",
+        "historicalRawSHA256": "dc4ecf73d4fb1bd567beb7e152f9fe6d8e753bf06898cb4d80089eb461e9bc46",
+        "currentRawSHA256": "367ab419dcd276d42446349a9900bd171942fea8aa7ff60a7263506bb45bedf6",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core02.json",
+        "historicalRawSHA256": "a6d02ba5b3f3a523520bed6c5bc1953a6bd16635e0359ff44f6627ee22e9511d",
+        "currentRawSHA256": "847c63a956c8ecd621b573421da6f9b05df9a6560b566f920288cd505f60988d",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core03.json",
+        "historicalRawSHA256": "f9963e7144de6350f538324ead70382168924a27d7eaebd080b5920b96c3f9ca",
+        "currentRawSHA256": "7f413ed4d61d6899110e8f851378ee75238b667212b71fa946baacae94ac5ac5",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core04.json",
+        "historicalRawSHA256": "310bec8d88f8661752fab71a1dd18ee3dfba7e531d449966e99fe2406a425c8a",
+        "currentRawSHA256": "adbf54befa723c14ae13c3543cef5092f12ac56e28b4972de636627888cb5f1b",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core05.json",
+        "historicalRawSHA256": "8059c78c6382326830e24b1309c2b0a99f1b01e84c870dba67661bbc66b531d2",
+        "currentRawSHA256": "57fc95153ba302b16b1d892c60af30d618ff5fd3c110be73120eaf1358aeec4a",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core06.json",
+        "historicalRawSHA256": "461c67f48390dee2372fa3805184e55e2fe7fb63b836adfa2d83608358cbd651",
+        "currentRawSHA256": "a069bfc85ad053a05261347a2b85ecff027d33a5b325cb765fbfa1d0d4b0a889",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core07.json",
+        "historicalRawSHA256": "157f03658c82b1e0e9f4d7bbbf08895274ab3d67c8f06da47708ae87641c42c9",
+        "currentRawSHA256": "b64e763729f56723b052b41bb2acd2bc6567698d4b893d1aa0b0936c6013a29d",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core08.json",
+        "historicalRawSHA256": "5755616674b116d0664ba025501e02c68a5f11f7b3f0ecb30fb3fe3e01670904",
+        "currentRawSHA256": "6ada0f01f354e078a1e3354889a623a4fe52e5b04dc498b5d5c18d7966dcf8b2",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core09.json",
+        "historicalRawSHA256": "7c302cd30f999a9696673ada917949c5c78f92bbeb1568e7ef5ee4e330ea751e",
+        "currentRawSHA256": "c1a5a4825b5f1ccbc1881cc2d6eb9046af6aee26a8bb41d435b1652de7a99f5a",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core10.json",
+        "historicalRawSHA256": "090039206164400035171c7b80fd09f3915bea1f32ca698b8d91ad942a45fe8f",
+        "currentRawSHA256": "2a663ac72ab502066528508458d935bedcce7a7b4cd707e0aca9d4f91ef0d8d7",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core11.json",
+        "historicalRawSHA256": "6d9a179adc7af41451ffeb72b3b23711597d9079fc133cea8cb17ec49adb1ac1",
+        "currentRawSHA256": "7d78ff1587e0306d3898eaa98384f4ac025f9bfd3381252a5794635776db4bd3",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core12.json",
+        "historicalRawSHA256": "224d0d52ea6ba0daf136b61eb91162495a38e5172f818d780beea3fcbc94747a",
+        "currentRawSHA256": "d28509faafc1380b20175b9a698a371dadcfb9a9d365e90d3eb68aba7ce62a58",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core13.json",
+        "historicalRawSHA256": "56fd6cd19fee376d417b8929c9282001a2c914fcc3712e0255939b17477b1612",
+        "currentRawSHA256": "32b26ced780f9ca0f6208ea74e72b66e8962152a20bd2ade42af86b6cb0c68dd",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core14.json",
+        "historicalRawSHA256": "d24954f2c9505e84f2f410545561f46f7a225c2f78e12fa1e188bba075fde34e",
+        "currentRawSHA256": "710d478f27d6f2098d7683257a8e08df16cf651f47b95e65fc4bec2efe0547de",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core15.json",
+        "historicalRawSHA256": "46a3c423b4f058b7b4754e3c21db8ae5695e91f1f4609efbece9dcd8d33a5510",
+        "currentRawSHA256": "0a39ba6090cfb187491499e046d4b5070dfddd11a88979b9b62a06c476b0dedd",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core16.json",
+        "historicalRawSHA256": "acb92fdcbff48170c01031c5cba6a670521046e8094c22418f0bf76772beae17",
+        "currentRawSHA256": "15309e90680dc86278d6842ba177f758e5b74e007ed180b6795ae7e4e7419ad6",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core17.json",
+        "historicalRawSHA256": "c3c475b9ae1d2af6cc226b28b4a4054f06f7203954b74d876435868a7c9b2089",
+        "currentRawSHA256": "902554f696bfe77d5107007498a3f680ee44c4689f39c2b328080f186f0e8d73",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core18.json",
+        "historicalRawSHA256": "d9ca1297b62024e60c8b218e51d93e5731c2590d15ba0dd94369def72f2eca00",
+        "currentRawSHA256": "c7f70b10c323764c52680f951ca2aa7300d264799c860c494fac5b3afb2e7e69",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core19.json",
+        "historicalRawSHA256": "8376ae2ae93a6ce7e2a6106fdab639cb2741874a6d96dd7dab368e8eafa18e13",
+        "currentRawSHA256": "2e44e2d53b89ec64588f2cdc08d6699469c23699bbf854b44d55edceb148cb93",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core20.json",
+        "historicalRawSHA256": "5b8ebd9065ea8b0914391bd1be584238b478cc82274211f6b7806c84a7d35139",
+        "currentRawSHA256": "e3d22db0324f0f2201ac9380fa99020737c31cb5ef25a83d43eb084f537f494c",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core21.json",
+        "historicalRawSHA256": "f256adb98f1fe641562f4a1ee315dbcc3a54457a128d860905c173020f2607c1",
+        "currentRawSHA256": "8f93dd85f97a1029ebfc1d92ce25fb0489247f8740bbe6c379b59fbb92c4d427",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core22.json",
+        "historicalRawSHA256": "a4c896ac29d4db024fb24a6fe7ea52ffa51e7fcd1831e86de683b9403cce245a",
+        "currentRawSHA256": "43875082ca5d185d733036e055a4cf67375df1bdd160cd82162dad8b47b7721b",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core23.json",
+        "historicalRawSHA256": "fe1fdc8e7313a44f83cb836ae231e0886c4f0819a3c896318be218f69ece987c",
+        "currentRawSHA256": "7741f596776368df229044443c76f590369854c6ce73e0ecac56bc0c933ca9b5",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core24.json",
+        "historicalRawSHA256": "e38627d62ed602afdc487c0e06ba92a23f13a9dbed33e08ce2ceb15fb72a00ce",
+        "currentRawSHA256": "34e0646e94dcca2aae8879ee190194441090ffacb8ff41f1785fdc6bf78d3a49",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-core25.json",
+        "historicalRawSHA256": "34a2e57b34b5f3fa30e2eaaad6e1b188cb22bba9c2331633076d48d3b4ca3abc",
+        "currentRawSHA256": "8ec42a2174eb4339cf3459a9dc650c4692f6da3b88617004fdf5f813bf4532fc",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet4-society.json",
+        "historicalRawSHA256": "9e58f5745d79b7df230b0784ca5de0be36bafcd09ad9629b1dabe3dddfa357d8",
+        "currentRawSHA256": "c111bed874cb93f21988e244f195c8b0791d0462277bd757207a069a7a644703",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet6-research.json",
+        "historicalRawSHA256": "bf2b55ee780030f509a695a6a1d371a95cfe23f4527cbb9ae52c001a4b88fd8c",
+        "currentRawSHA256": "50d663b01feb562027709a2e54b7b4bd9862a094e7968ef1f759473f3589fea7",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      },
+      {
+        "document": "content/quality/vocabulary-application-release-20261203.json",
+        "file": "content/words/cet6-world.json",
+        "historicalRawSHA256": "ee969c2c00b8852a505218b7493600298d674d5b0ba488ecfe1230864e456e6c",
+        "currentRawSHA256": "55af0bd4812758104a4cf86dabf95bcf3d51180ace9b5d0f3edbce0acf2f1891",
+        "difference": "historical CRLF -> clean Git LF",
+        "reverseCRLFRestoresHistoricalSHA": true
+      }
+    ],
+    "uniqueFiles": 30,
+    "finalMembershipMismatchCount": 29,
+    "applicationQAMismatchCount": 30,
+    "unexplainedCurrentEvidenceMismatches": 0,
+    "earlierMembershipContentChanges": {
+      "note": "The earlier 740e membership intentionally predates 235 semantic corrections; its 173 content-file differences were already recorded by the frozen final refresh and are not misclassified as newline differences.",
+      "refreshFile": "content/review-evidence/curriculum-memberships-20261203-final.json",
+      "changedEntryHashes": 235,
+      "changedContentFiles": 173
+    }
+  },
+  "checks": {
+    "actualGitBlobBytesEqualWorkingInputs": 7524,
+    "sourceGitBlobBindings": [
+      {
+        "file": "content/books.json",
+        "gitBlobId": "ba5ff5d331ebb0dfdacf3ca495ee5d42515717a3",
+        "sha256": "bd298a60d00d6b87c16ec01bd1211d630e94ce1fb3f11c5dd825ddf445d74363",
+        "bytes": 490675
+      },
+      {
+        "file": "content/aliases.json",
+        "gitBlobId": "0967ef424bce6791893e9a57bb952f80fd536e93",
+        "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "bytes": 3
+      },
+      {
+        "file": "content/published-ids.json",
+        "gitBlobId": "cd9e8fe43020419f9a413ea33d90b8a2cf32fac0",
+        "sha256": "1bee2a50508dd5d0aef17ca48e289c54574e26fe7d3b3c752e7c1e66880f4abf",
+        "bytes": 98527
+      },
+      {
+        "file": "content/words/cet4-campus.json",
+        "gitBlobId": "bc94200a44f7560b5a5fbc2009dd1f4421d8fb57",
+        "sha256": "8315b838e1ee749461a46bd8b41ce342aece6be0efaa3498f1a5ecff837b3399",
+        "bytes": 12822
+      },
+      {
+        "file": "content/words/cet4-core01.json",
+        "gitBlobId": "9ea4c5f2e06514b79e3e0e64a18f2c78df46c03b",
+        "sha256": "367ab419dcd276d42446349a9900bd171942fea8aa7ff60a7263506bb45bedf6",
+        "bytes": 18863
+      },
+      {
+        "file": "content/words/cet4-core02.json",
+        "gitBlobId": "2259aa222be1e29b9dee9c359ee1e3f8ec5bd260",
+        "sha256": "847c63a956c8ecd621b573421da6f9b05df9a6560b566f920288cd505f60988d",
+        "bytes": 18771
+      },
+      {
+        "file": "content/words/cet4-core03.json",
+        "gitBlobId": "86d2e4d50d399c517aa40df4d185c679f87152ee",
+        "sha256": "7f413ed4d61d6899110e8f851378ee75238b667212b71fa946baacae94ac5ac5",
+        "bytes": 19426
+      },
+      {
+        "file": "content/words/cet4-core04.json",
+        "gitBlobId": "a3c1a7eaac60d3940926b915afc90e949a238be5",
+        "sha256": "adbf54befa723c14ae13c3543cef5092f12ac56e28b4972de636627888cb5f1b",
+        "bytes": 19239
+      },
+      {
+        "file": "content/words/cet4-core05.json",
+        "gitBlobId": "4e3f43db0381cd25442ffe77fbdd477f35ffe66a",
+        "sha256": "57fc95153ba302b16b1d892c60af30d618ff5fd3c110be73120eaf1358aeec4a",
+        "bytes": 19185
+      },
+      {
+        "file": "content/words/cet4-core06.json",
+        "gitBlobId": "c9ef068a9a2af153838960bdc09fed3775611d59",
+        "sha256": "a069bfc85ad053a05261347a2b85ecff027d33a5b325cb765fbfa1d0d4b0a889",
+        "bytes": 19198
+      },
+      {
+        "file": "content/words/cet4-core07.json",
+        "gitBlobId": "e01eed4f29ce285cb7ff0d2e6daaacc8ea3e5ae3",
+        "sha256": "b64e763729f56723b052b41bb2acd2bc6567698d4b893d1aa0b0936c6013a29d",
+        "bytes": 19610
+      },
+      {
+        "file": "content/words/cet4-core08.json",
+        "gitBlobId": "b2bbef5bf439a20de67c9dfa5c7cc8fe9601cdab",
+        "sha256": "6ada0f01f354e078a1e3354889a623a4fe52e5b04dc498b5d5c18d7966dcf8b2",
+        "bytes": 19843
+      },
+      {
+        "file": "content/words/cet4-core09.json",
+        "gitBlobId": "fe85ef376599b9829568f9af2f935341705820db",
+        "sha256": "c1a5a4825b5f1ccbc1881cc2d6eb9046af6aee26a8bb41d435b1652de7a99f5a",
+        "bytes": 19413
+      },
+      {
+        "file": "content/words/cet4-core10.json",
+        "gitBlobId": "0c6b5c34098eea2db2f77e5eaeb4597f8a91b1dc",
+        "sha256": "2a663ac72ab502066528508458d935bedcce7a7b4cd707e0aca9d4f91ef0d8d7",
+        "bytes": 18986
+      },
+      {
+        "file": "content/words/cet4-core11.json",
+        "gitBlobId": "32cd28d852045ea4f2654b2ebb6493f8e7834a3a",
+        "sha256": "7d78ff1587e0306d3898eaa98384f4ac025f9bfd3381252a5794635776db4bd3",
+        "bytes": 19230
+      },
+      {
+        "file": "content/words/cet4-core12.json",
+        "gitBlobId": "10d6650da5f3cfe4d56a42a3f2b02875c3ce69b7",
+        "sha256": "d28509faafc1380b20175b9a698a371dadcfb9a9d365e90d3eb68aba7ce62a58",
+        "bytes": 19393
+      },
+      {
+        "file": "content/words/cet4-core13.json",
+        "gitBlobId": "98f4ecadb9e9deb845e959beae83788932a7a1ea",
+        "sha256": "32b26ced780f9ca0f6208ea74e72b66e8962152a20bd2ade42af86b6cb0c68dd",
+        "bytes": 19300
+      },
+      {
+        "file": "content/words/cet4-core14.json",
+        "gitBlobId": "ac7743b96141f5768248c0d049bd0a0edd11de4b",
+        "sha256": "710d478f27d6f2098d7683257a8e08df16cf651f47b95e65fc4bec2efe0547de",
+        "bytes": 19412
+      },
+      {
+        "file": "content/words/cet4-core15.json",
+        "gitBlobId": "3bd33c80eebbc8ae768e39a193f74636eb170221",
+        "sha256": "0a39ba6090cfb187491499e046d4b5070dfddd11a88979b9b62a06c476b0dedd",
+        "bytes": 19231
+      },
+      {
+        "file": "content/words/cet4-core16.json",
+        "gitBlobId": "041be64dcf65cffcd43bf30f2322d2ab1471c8b1",
+        "sha256": "15309e90680dc86278d6842ba177f758e5b74e007ed180b6795ae7e4e7419ad6",
+        "bytes": 19381
+      },
+      {
+        "file": "content/words/cet4-core17.json",
+        "gitBlobId": "f9eec5854ad87bb4494d1495b9cbfb0e0e6d7165",
+        "sha256": "902554f696bfe77d5107007498a3f680ee44c4689f39c2b328080f186f0e8d73",
+        "bytes": 19412
+      },
+      {
+        "file": "content/words/cet4-core18.json",
+        "gitBlobId": "3c7cc148a813a50317a0885034f5f4321b2f5f0c",
+        "sha256": "c7f70b10c323764c52680f951ca2aa7300d264799c860c494fac5b3afb2e7e69",
+        "bytes": 19644
+      },
+      {
+        "file": "content/words/cet4-core19.json",
+        "gitBlobId": "f4975acb35e3795309461350ffc14dbdaa2fe95c",
+        "sha256": "2e44e2d53b89ec64588f2cdc08d6699469c23699bbf854b44d55edceb148cb93",
+        "bytes": 19319
+      },
+      {
+        "file": "content/words/cet4-core20.json",
+        "gitBlobId": "6202e2c10a496e3d9a473760de2d536aee2beaaf",
+        "sha256": "e3d22db0324f0f2201ac9380fa99020737c31cb5ef25a83d43eb084f537f494c",
+        "bytes": 18815
+      },
+      {
+        "file": "content/words/cet4-core21.json",
+        "gitBlobId": "8bf1edfac4333ffba65edb06e39c278c02199baa",
+        "sha256": "8f93dd85f97a1029ebfc1d92ce25fb0489247f8740bbe6c379b59fbb92c4d427",
+        "bytes": 19454
+      },
+      {
+        "file": "content/words/cet4-core22.json",
+        "gitBlobId": "63f070aa61ff5058a7d295ede612f129f0df337d",
+        "sha256": "43875082ca5d185d733036e055a4cf67375df1bdd160cd82162dad8b47b7721b",
+        "bytes": 19285
+      },
+      {
+        "file": "content/words/cet4-core23.json",
+        "gitBlobId": "9c2af0d0a15b9e54793620201560e292de9ab747",
+        "sha256": "7741f596776368df229044443c76f590369854c6ce73e0ecac56bc0c933ca9b5",
+        "bytes": 19105
+      },
+      {
+        "file": "content/words/cet4-core24.json",
+        "gitBlobId": "c5e800f75ac6d343010a3872d87b044cc60e6ae6",
+        "sha256": "34e0646e94dcca2aae8879ee190194441090ffacb8ff41f1785fdc6bf78d3a49",
+        "bytes": 19371
+      },
+      {
+        "file": "content/words/cet4-core25.json",
+        "gitBlobId": "9028551a17f0b0207971e570ea488782c9f0d7a1",
+        "sha256": "8ec42a2174eb4339cf3459a9dc650c4692f6da3b88617004fdf5f813bf4532fc",
+        "bytes": 19065
+      },
+      {
+        "file": "content/words/cet4-society.json",
+        "gitBlobId": "d0544c7019c910d8fcdd63bd88c00e62408fc8b4",
+        "sha256": "c111bed874cb93f21988e244f195c8b0791d0462277bd757207a069a7a644703",
+        "bytes": 13044
+      },
+      {
+        "file": "content/words/cet6-research.json",
+        "gitBlobId": "f41217907ff4d7b64c906a7fb05d6a46f49a2c57",
+        "sha256": "50d663b01feb562027709a2e54b7b4bd9862a094e7968ef1f759473f3589fea7",
+        "bytes": 13297
+      },
+      {
+        "file": "content/words/cet6-world.json",
+        "gitBlobId": "40d3133dee424c46919a7065e577150f75d5e1f2",
+        "sha256": "55af0bd4812758104a4cf86dabf95bcf3d51180ace9b5d0f3edbce0acf2f1891",
+        "bytes": 10181
+      },
+      {
+        "file": "content/words/reviewed-c672e54f9683db546c42.json",
+        "gitBlobId": "1dce71645328f27e084cc8db81e652262e953003",
+        "sha256": "12b9663be4c7395e192daf632395b7ca357eabc380810968b50111d174bb3ec1",
+        "bytes": 10548176
+      },
+      {
+        "file": "content/review-evidence/content-release-20261203-authorization.json",
+        "gitBlobId": "387d54c6213e1fad4e870c91b19037aecf120d98",
+        "sha256": "2a1680b8c5427e569d7f9e8515a9831eac30ec9f6bc1a412291ee2ace750afd8",
+        "bytes": 968325
+      },
+      {
+        "file": "content/review-evidence/content-release-20261203-evidence.json",
+        "gitBlobId": "71d59359499924d04aa2f793bc19558f3ad7d102",
+        "sha256": "c255a79c00d1f3aabe3384f0085c524cd518021d8cf58b962a316a7216cf4d03",
+        "bytes": 15247721
+      }
+    ],
+    "reviewGitBlobIndexSHA256": "6fea84295da278d05b5bd982e1ecc4777006552e9c51b080976dcfe16338ff20",
+    "freshGitBytePublicationRecordsValid": 7489,
+    "reviewVerifierSourcesRechecked": true,
+    "canonicalDraftEntryHashesUnchanged": 7489,
+    "legacyBaselineEntryHashesUnchanged": 575,
+    "uniquePublishedEntryHashesChecked": 8064,
+    "finalMembershipEntryHashesUnchanged": 7970,
+    "allStatsUnchanged": true,
+    "lessonCountUnchanged": 5073,
+    "booksAliasesPublishedIdsReversibleAndGitEqual": true
+  },
+  "computedStats": {
+    "books": 3,
+    "wordsPerBook": {
+      "cet4": 6122,
+      "cet6": 7707,
+      "gd-upgrade": 3052
+    },
+    "lexemesPerBook": {
+      "cet4": 6112,
+      "cet6": 7697,
+      "gd-upgrade": 3044
+    },
+    "sensesPerBook": {
+      "cet4": 6122,
+      "cet6": 7707,
+      "gd-upgrade": 3052
+    },
+    "phrasesPerBook": {
+      "cet4": 5,
+      "cet6": 5,
+      "gd-upgrade": 6
+    },
+    "uniqueLexemes": 8064,
+    "uniqueSenses": 8074,
+    "contexts": 24147,
+    "lessons": 5073,
+    "contentVersion": "40a33982e5e1"
+  },
+  "scope": {
+    "guangdongBaseline": "2021高职英语课标",
+    "guangdong2027OfficialScopeConfirmed": false,
+    "sourceSenseCoverage": "not-certified"
+  },
+  "limits": "Byte/semantic-hash and publication-proof verification only. Existing runtime QA is linked, no full test suite, model request or deployment was run."
+}
