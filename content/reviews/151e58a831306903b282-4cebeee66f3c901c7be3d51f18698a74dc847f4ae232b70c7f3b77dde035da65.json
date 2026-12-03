@@ -1,0 +1,22 @@
+{
+  "entryId": "they",
+  "contentHash": "4cebeee66f3c901c7be3d51f18698a74dc847f4ae232b70c7f3b77dde035da65",
+  "reviewer": "内容审核",
+  "reviewedAt": "2026-12-03T14:20:08.506Z",
+  "notes": "当前内容审核通过；依据本包语义复核、明确问题裁决、英文候选检查与完整发布快照。",
+  "kind": "content-review",
+  "humanReviewed": false,
+  "label": "内容审核",
+  "decision": "approved",
+  "result": "通过",
+  "authorization": {
+    "file": "content/review-evidence/content-release-20261203-authorization.json",
+    "sha256": "2a1680b8c5427e569d7f9e8515a9831eac30ec9f6bc1a412291ee2ace750afd8"
+  },
+  "evidence": {
+    "file": "content/review-evidence/content-release-20261203-evidence.json",
+    "sha256": "c255a79c00d1f3aabe3384f0085c524cd518021d8cf58b962a316a7216cf4d03"
+  },
+  "checksSnapshotHash": "49e435daeb97523d7f01bd36a36f13b8c616f00b4c61341e722ff5fa9615dbbd",
+  "evidenceEntryHash": "dd08d36a0bf6f5ea99a8c60a5e14b94eb1acc8e1e3812cf8bb1e74d2ee06caf9"
+}

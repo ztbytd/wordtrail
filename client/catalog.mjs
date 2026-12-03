@@ -3,7 +3,8 @@
 // the result is the catalog object the app already expects. Later shards
 // (switching books, records synced from another device) are added to the same
 // object, so every module holding C sees them.
-import {mergeCatalog,currentBook,shardsFor,bookShards,wordShards} from '../shared/catalog.mjs';
+import {mergeCatalog,currentBook,shardsFor,bookShards,wordShards,lazyBook,unitWords} from '../shared/catalog.mjs';
+import {lessonsFor,placementWords} from '../shared/core.mjs';
 import {searchCatalog,buildSearchIndex} from '../shared/catalog-search.mjs';
 import {storageScope} from './storage.mjs';
 import {readLastSession} from './network.mjs';
@@ -13,6 +14,13 @@ export function readRecords(storage,userId){
  const read=key=>{try{return JSON.parse(storage?.getItem(key)||'null');}catch{return null;}};
  const saved=read('wordtrail:events:'+scope),records=read('wordtrail:draft-records:'+scope);
  return {events:Array.isArray(saved?.events)?saved.events:[],records:Array.isArray(records)?records:[],legacy:read('wordtrail:draft:'+scope)};
+}
+export function practiceWordIds(index,{kind='lesson',bookId,lessonId,unitIndex=0,wordIds=[],seed}={}){
+ const book=index.books.find(book=>book.id===bookId);if(!book)throw new Error('未知词书');
+ if(kind==='placement')return placementWords(book,seed);
+ if(kind==='challenge')return unitWords(index,bookId,Math.max(0,unitIndex-1));
+ if(kind==='review')return wordIds;
+ const lesson=lessonsFor(book).find(lesson=>lesson.id===lessonId);if(!lesson)throw new Error('未知课程');return lesson.words;
 }
 
 export function createCatalogLoader({index,fetch,basePath=''}){
@@ -60,11 +68,17 @@ export function createCatalogLoader({index,fetch,basePath=''}){
   return searchPending;
  }
  const loadWords=ids=>load(wordShards(index,ids));
+ const startShards=id=>lazyBook(index,id)?wordShards(index,unitWords(index,id)):bookShards(index,id);
  return {C,index,loaded,load,url,
   has:ids=>!missing(ids).length,
   hasBook:id=>!missing(bookShards(index,id)).length,
   loadBook:id=>load(bookShards(index,id)),
+  hasBookStart:id=>!missing(startShards(id)).length,
+  loadBookStart:id=>load(startShards(id)),
+  loadUnit:(id,unitIndex)=>loadWords(unitWords(index,id,unitIndex)),
+  practiceWordIds:options=>practiceWordIds(index,options),
   loadWords,
+  hasWords:ids=>!missing(wordShards(index,ids)).length,
   async loadWord(id){
    const target=index.aliases?.[id]||id,entry=target.split('~')[0];await loadWords(index.entrySenses?.[entry]||[target]);
    return C.words[id]??C.words[target]??null;
@@ -77,7 +91,7 @@ export function createCatalogLoader({index,fetch,basePath=''}){
   warm:()=>Promise.allSettled([...loaded].map(url).concat(searchIndex&&index.search?[basePath+'/'+index.search.path]:[]).map(path=>fetch(path,{credentials:'same-origin'}))),
   async boot(storage){
    const session=storage?readLastSession(storage):{signedIn:false,userId:null},userId=session.signedIn?session.userId:null;
-   await load(bookShards(index,currentBook(index,readRecords(storage,userId).events)));
+   await load(startShards(currentBook(index,readRecords(storage,userId).events)));
    const needed=new Set();
    if(storage)for(const scope of new Set([null,userId]))for(const id of shardsFor(index,readRecords(storage,scope)))needed.add(id);
    await load([...needed]);

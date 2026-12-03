@@ -13,7 +13,7 @@ const c=catalog(),lesson=lessonsFor(c.books[0])[0],shards=catalogFiles(c),serveC
 
 // Exercise the real client routing and playback callbacks without replacing the
 // production navigation, audio, persistence, or learning modules.
-async function client(t,{config,request,location,storage:providedStorage}={}){
+async function client(t,{config,request,location,storage:providedStorage,catalogData=shards}={}){
  let source=fs.readFileSync(new URL('../client/app.mjs',import.meta.url),'utf8');
  const bindings={};
  for(const match of source.matchAll(/^import\s+\{([^}]+)\}\s+from\s+['"]([^'"]+)['"];?\r?$/gm)){
@@ -44,9 +44,10 @@ async function client(t,{config,request,location,storage:providedStorage}={}){
   },querySelectorAll:()=>[],getElementById:()=>null};
  const ui={reactive:value=>value,computed:get=>({get value(){return get();}}),h:(type,props,children)=>({type,props,children}),onMounted:()=>{},nextTick:fn=>Promise.resolve().then(fn),createApp:()=>({mount(){}})};
  for(const name of ['Button','Popup','Search','Progress','Tabbar','TabbarItem','ConfigProvider','Icon','Field'])ui[name]=name;
- const window={location,WORDTRAIL_CATALOG_INDEX:shards.index,WORDTRAIL_CONFIG:config,WTUi:ui,history,speechSynthesis:synth,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},
+ const window={location,WORDTRAIL_CATALOG_INDEX:catalogData.index,WORDTRAIL_CONFIG:config,WTUi:ui,history,speechSynthesis:synth,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},
   addEventListener:(type,fn)=>add(listeners,type,fn),removeEventListener:(type,fn)=>listeners.get(type)?.delete(fn),scrollTo(){}};
- const context={...bindings,console,URL,URLSearchParams,Headers,Request,Response,AbortController,Date,Intl,Set,Map,JSON,Math,Object,Number,String,Array,Promise,structuredClone,crypto:{randomUUID},localStorage:storage,window,document,navigator:{get onLine(){return connection.online;},serviceWorker:{register:(url,options)=>{registrations.push({url,options});return Promise.resolve();}}},fetch:async(path,options)=>{const shard=serveCatalog(path);if(shard){catalogRequests.push(path);return shard;}requests.push({path,options});if(request)return request(path,options);assert.equal(path,'/api/session');return new Response(JSON.stringify({signedIn:false,userId:null}),{headers:{'content-type':'application/json'}});},
+ const catalogResponse=catalogResponder(catalogData.files);
+ const context={...bindings,console,URL,URLSearchParams,Headers,Request,Response,AbortController,Date,Intl,Set,Map,JSON,Math,Object,Number,String,Array,Promise,structuredClone,crypto:{randomUUID},localStorage:storage,window,document,navigator:{get onLine(){return connection.online;},serviceWorker:{register:(url,options)=>{registrations.push({url,options});return Promise.resolve();}}},fetch:async(path,options)=>{const shard=catalogResponse(path);if(shard){catalogRequests.push(path);return shard;}requests.push({path,options});if(request)return request(path,options);assert.equal(path,'/api/session');return new Response(JSON.stringify({signedIn:false,userId:null}),{headers:{'content-type':'application/json'}});},
   setTimeout(fn,delay=0,...args){const id=++timerId;timers.set(id,{fn,delay,args});return id;},clearTimeout:id=>timers.delete(id),setInterval:()=>++timerId,clearInterval(){},requestAnimationFrame:fn=>{frames.push(fn);return frames.length;},cancelAnimationFrame(){}};
  vm.createContext(context);
  vm.runInContext(source+'\nglobalThis.__testApp={s,contentReady,catalogLoader,initialize,reconnect,sync,go,openPopup,closePopup,startDirect,createRun,resume,exitRun,endRun,submit,advance,intro,exercise,say,speech,acceptRemoteDrafts,persistLocal,routeContext,openAuth,submitAuth,logout,authForm,profile,changeAuthMode,changePassword,openPasswordForm,openDevices,revokeDevice,resendVerification,deviceList,passwordForm,searchDictionary,openDictionary,openDictionaryWord,dictionary};',context,{filename:'client/app.mjs'});
@@ -74,6 +75,13 @@ test('starting a lesson replaces preview history and Back never returns to an in
  assert.equal(x.app.s.run.preview,false);x.history.back();x.flushHistory();
  assert.equal(x.app.s.view,'home');
  x.history.forward();x.flushHistory();assert.equal(x.app.s.view,'exercise');
+});
+
+test('a large catalog defers a distant lesson until its block arrives and starts it only once',async t=>{
+ const expanded=structuredClone(c),book=expanded.books[0];for(let unit=0;unit<60;unit++){const words=[];for(let n=0;n<20;n++){const id='lazy'+unit+'x'+n;words.push(id);expanded.words[id]={...structuredClone(c.words[book.units[0].words[0]]),id,entryId:id,word:id};}book.units.push({id:'lazy'+unit,name:'扩展单元'+unit,words});}
+ const x=await client(t,{catalogData:catalogFiles(expanded)}),before=x.catalogRequests.length,later=lessonsFor(book).find(l=>l.id===book.id+'.lazy20.0');assert.equal(x.app.catalogLoader.C.words[later.words[0]],undefined);assert(before<10);
+ const pending=x.app.createRun({lessonId:later.id,unitIndex:later.unitIndex});assert.equal(x.app.s.run,null);void x.app.createRun({lessonId:later.id,unitIndex:later.unitIndex});await pending;
+ assert.equal(x.app.s.view,'intro');assert.deepEqual([...new Set(x.app.s.run.queue.map(q=>q.wordId))],later.words);assert.equal(x.catalogRequests.length,before+1);
 });
 
 test('an old preview history entry is normalized after the lesson has begun',async t=>{

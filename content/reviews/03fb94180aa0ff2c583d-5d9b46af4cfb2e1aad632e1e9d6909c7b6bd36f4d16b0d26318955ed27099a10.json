@@ -1,0 +1,22 @@
+{
+  "entryId": "cook",
+  "contentHash": "5d9b46af4cfb2e1aad632e1e9d6909c7b6bd36f4d16b0d26318955ed27099a10",
+  "reviewer": "内容审核",
+  "reviewedAt": "2026-12-03T14:20:08.506Z",
+  "notes": "当前内容审核通过；依据本包语义复核、明确问题裁决、英文候选检查与完整发布快照。",
+  "kind": "content-review",
+  "humanReviewed": false,
+  "label": "内容审核",
+  "decision": "approved",
+  "result": "通过",
+  "authorization": {
+    "file": "content/review-evidence/content-release-20261203-authorization.json",
+    "sha256": "2a1680b8c5427e569d7f9e8515a9831eac30ec9f6bc1a412291ee2ace750afd8"
+  },
+  "evidence": {
+    "file": "content/review-evidence/content-release-20261203-evidence.json",
+    "sha256": "c255a79c00d1f3aabe3384f0085c524cd518021d8cf58b962a316a7216cf4d03"
+  },
+  "checksSnapshotHash": "49e435daeb97523d7f01bd36a36f13b8c616f00b4c61341e722ff5fa9615dbbd",
+  "evidenceEntryHash": "fe72a0fbe107685a220383332bfbe2cc58d65eeec2ab9c20c607ff3d886edcc6"
+}

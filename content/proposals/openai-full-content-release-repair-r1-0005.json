@@ -1,0 +1,239 @@
+[
+  {
+    "id": "guard",
+    "word": "guard",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɡɑːd/",
+      "us": "/ɡɑːrd/"
+    },
+    "forms": [
+      "guards"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "guard",
+        "pos": "n.",
+        "meaning": "守卫者",
+        "contexts": [
+          {
+            "cloze": "The factory ____ checked my badge before allowing me through the locked gate.",
+            "translation": "工厂的守卫检查了我的证件，才让我通过上锁的大门。",
+            "level": 1
+          },
+          {
+            "cloze": "A uniformed prison ____ stood beside the prisoner throughout the court hearing.",
+            "translation": "在整个庭审期间，一名穿制服的监狱守卫一直站在囚犯旁边。",
+            "level": 2
+          },
+          {
+            "cloze": "The museum ____ warned visitors not to step over the protective rope.",
+            "translation": "博物馆的守卫告诫参观者不要跨过防护绳。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "citizen",
+          "castle",
+          "resort"
+        ],
+        "collocations": [
+          "security guard",
+          "prison guard",
+          "armed guard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "floor",
+    "word": "floor",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/flɔː/",
+      "us": "/flɔːr/"
+    },
+    "forms": [
+      "floors"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "floor",
+        "pos": "n.",
+        "meaning": "地板",
+        "contexts": [
+          {
+            "cloze": "She dropped the plate, and it shattered on the kitchen ____.",
+            "translation": "她把盘子掉在了厨房地板上，盘子摔碎了。",
+            "level": 1
+          },
+          {
+            "cloze": "We laid a carpet over the wooden ____ beneath our feet.",
+            "translation": "我们在脚下的木地板上铺了一张地毯。",
+            "level": 2
+          },
+          {
+            "cloze": "The chair legs scratched the ____ as we dragged it across the room.",
+            "translation": "我们把椅子拖过房间时，椅子腿划伤了地板。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "diamond",
+          "edition",
+          "content"
+        ],
+        "collocations": [
+          "a wooden floor",
+          "sweep the floor",
+          "mop the floor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "folk",
+    "word": "folk",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/fəʊk/",
+      "us": "/foʊk/"
+    },
+    "forms": [
+      "folks"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "folk",
+        "pos": "n.",
+        "meaning": "人们",
+        "contexts": [
+          {
+            "cloze": "Many local ____ are gathering in the square to discuss village affairs.",
+            "translation": "许多当地人正聚集在广场上讨论村里的事务。",
+            "level": 1
+          },
+          {
+            "cloze": "These ordinary ____ tell the reporter how rising prices affect their daily lives.",
+            "translation": "这些普通人向记者讲述物价上涨如何影响他们的日常生活。",
+            "level": 2
+          },
+          {
+            "cloze": "Those country ____ often know their neighbors by name and greet them warmly.",
+            "translation": "那些乡下人往往叫得出邻居的名字，也会热情地打招呼。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "candidate",
+          "generation",
+          "customer"
+        ],
+        "collocations": [
+          "local folk",
+          "ordinary folk",
+          "country folk"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drift",
+    "word": "drift",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/drɪft/",
+      "us": "/drɪft/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "drift",
+        "pos": "n.",
+        "meaning": "漂流物",
+        "contexts": [
+          {
+            "cloze": "The river's floating ____ consisted of fallen branches and uprooted reeds.",
+            "translation": "河上的漂流物由掉落的树枝和连根拔起的芦苇组成。",
+            "level": 1
+          },
+          {
+            "cloze": "The current carried woody ____ downstream, piling branches against the bridge.",
+            "translation": "水流把木质漂流物带向下游，使树枝堆积在桥边。",
+            "level": 2
+          },
+          {
+            "cloze": "We collected river ____ washed ashore, mostly twigs and broken branches.",
+            "translation": "我们收集了河水冲上岸的漂流物，大多是细枝和断枝。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "apartment",
+          "tank",
+          "contract"
+        ],
+        "collocations": [
+          "floating drift",
+          "river drift",
+          "woody drift"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enterprise",
+    "word": "enterprise",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈentəpraɪz/",
+      "us": "/ˈentərpraɪz/"
+    },
+    "forms": [
+      "enterprises"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "enterprise",
+        "pos": "n.",
+        "meaning": "企业",
+        "contexts": [
+          {
+            "cloze": "The furniture shop is an ____, an independent business employing six people.",
+            "translation": "这家家具店是一家企业，是雇用六个人的独立商家。",
+            "level": 1
+          },
+          {
+            "cloze": "She owns an ____ that manufactures soap, registered as a company rather than a charity.",
+            "translation": "她拥有一家生产肥皂的企业，注册为公司而非慈善机构。",
+            "level": 2
+          },
+          {
+            "cloze": "They bought an ____, acquiring the entire furniture company rather than just one department.",
+            "translation": "他们买下了一家企业，收购的是整个家具公司，而非仅仅一个部门。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "section",
+          "network",
+          "candidate"
+        ],
+        "collocations": [
+          "small enterprise",
+          "private enterprise",
+          "state-owned enterprise"
+        ]
+      }
+    ]
+  }
+]

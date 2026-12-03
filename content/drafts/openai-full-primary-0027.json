@@ -157,7 +157,7 @@
       {
         "id": "fit",
         "pos": "n.",
-        "meaning": "适宜",
+        "meaning": "合身程度",
         "contexts": [
           {
             "cloze": "The jacket is a poor ____ because it pinches both shoulders.",
@@ -574,8 +574,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/flɔːr/",
-      "uk": "/flɔː/"
+      "uk": "/flɔː/",
+      "us": "/flɔːr/"
     },
     "forms": [
       "floors"
@@ -589,7 +589,7 @@
         "contexts": [
           {
             "cloze": "She dropped the plate, and it shattered on the kitchen ____.",
-            "translation": "她不小心把盘子掉了，盘子在厨房地板上摔碎了。",
+            "translation": "她把盘子掉在了厨房地板上，盘子摔碎了。",
             "level": 1
           },
           {
@@ -604,9 +604,9 @@
           }
         ],
         "distractors": [
-          "column",
-          "apartment",
-          "diamond"
+          "diamond",
+          "edition",
+          "content"
         ],
         "collocations": [
           "a wooden floor",
@@ -814,8 +814,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/foʊk/",
-      "uk": "/fəʊk/"
+      "uk": "/fəʊk/",
+      "us": "/foʊk/"
     },
     "forms": [
       "folks"
@@ -828,25 +828,25 @@
         "meaning": "人们",
         "contexts": [
           {
-            "cloze": "The local ____ gathered in the square to discuss village affairs.",
-            "translation": "当地人聚集在广场上讨论村里的事务。",
+            "cloze": "Many local ____ are gathering in the square to discuss village affairs.",
+            "translation": "许多当地人正聚集在广场上讨论村里的事务。",
             "level": 1
           },
           {
-            "cloze": "Ordinary ____ told the reporter how rising prices affected their daily lives.",
-            "translation": "普通人向记者讲述了物价上涨如何影响他们的日常生活。",
+            "cloze": "These ordinary ____ tell the reporter how rising prices affect their daily lives.",
+            "translation": "这些普通人向记者讲述物价上涨如何影响他们的日常生活。",
             "level": 2
           },
           {
-            "cloze": "Country ____ often know their neighbors by name and greet them warmly.",
-            "translation": "乡下人往往叫得出邻居的名字，也会热情地打招呼。",
+            "cloze": "Those country ____ often know their neighbors by name and greet them warmly.",
+            "translation": "那些乡下人往往叫得出邻居的名字，也会热情地打招呼。",
             "level": 3
           }
         ],
         "distractors": [
-          "temple",
-          "distribution",
-          "passion"
+          "candidate",
+          "generation",
+          "customer"
         ],
         "collocations": [
           "local folk",

@@ -127,10 +127,14 @@ function pageCatalog(html){
 // Resolve old large-shard words against the new stable layout. Merely matching
 // shard IDs would miss every dependency when a legacy `shared` file is split.
 function pageWordShards(index){
- const result=new Map();if(index?.shardLayout?.algorithm!=='owner-fnv1a-v1')return result;
+ const result=new Map(),layout=index?.shardLayout;if(!['owner-fnv1a-v1','owner-unit-v2'].includes(layout?.algorithm))return result;
  const owners=new Map();
  for(const book of index.books||[])for(const unit of book.units||[])for(const id of unit.words||[]){if(!owners.has(id))owners.set(id,new Set());owners.get(id).add(book.id);}
+ if(layout.algorithm==='owner-unit-v2')for(const book of [...index.books].sort((a,b)=>a.id.localeCompare(b.id)))for(const [unitIndex,unit]of book.units.entries())for(const id of unit.words)if(!result.has(id))result.set(id,'words-'+[...owners.get(id)].sort().map(book=>book.length+'_'+book).join('_')+'-part-'+String(Math.floor(unitIndex/layout.unitsPerShard)).padStart(4,'0'));
  function shard(id){
+  if(layout.algorithm==='owner-unit-v2'){
+   if(result.has(id))return result.get(id);const count=layout.extraBuckets;if(!count)return null;let value=2166136261;for(const char of id)value=Math.imul(value^char.charCodeAt(0),16777619);const name=count===1?'extra':'extra-'+String((value>>>0)%count).padStart(2,'0');return Object.hasOwn(index.shards||{},name)?name:null;
+  }
   const group=owners.has(id)?'words-'+[...owners.get(id)].sort().map(book=>book.length+'_'+book).join('_'):'extra',count=index.shardLayout.groups[group];
   if(!count)return null;let value=2166136261;for(const char of id)value=Math.imul(value^char.charCodeAt(0),16777619);
   const name=count===1?group:group+'-'+String((value>>>0)%count).padStart(2,'0');

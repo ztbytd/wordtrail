@@ -557,32 +557,34 @@
       {
         "id": "retarded",
         "pos": "adj.",
-        "meaning": "智力上迟钝的（过时且具冒犯性的说法，不宜用于称呼他人）",
+        "meaning": "延后的（发动机点火用语）",
         "contexts": [
           {
-            "cloze": "Old records called children with intellectual disabilities 'mentally ____,' a label now considered offensive.",
-            "translation": "旧档案把有智力障碍的儿童称为“智力迟钝的”，这一标签如今被认为具有冒犯性。",
+            "cloze": "The engine uses ____ ignition: the spark fires later in the cycle, reducing knocking.",
+            "translation": "发动机采用延后点火：火花在循环中更晚产生，从而减少爆震。",
             "level": 1
           },
           {
-            "cloze": "The dictionary marks ____ as offensive when it describes someone with an intellectual disability.",
-            "translation": "词典将“智力迟钝的”这一形容智力障碍人士的用语标为冒犯性用语。",
+            "cloze": "With ____ timing, the spark occurs later than the standard setting, rather than earlier.",
+            "translation": "点火正时延后时，火花比标准设置更晚产生，而不是更早。",
             "level": 2
           },
           {
-            "cloze": "Today's clinician says 'intellectual disability,' not 'mentally ____,' when discussing limitations in reasoning and learning.",
-            "translation": "如今的临床医生讨论推理和学习能力的局限时，会说“智力障碍”，而不说“智力迟钝的”。",
+            "cloze": "The test recorded ____ ignition after adjustment: combustion began later, while engine speed stayed constant.",
+            "translation": "试验记录到调整后点火延后了：燃烧开始得更晚，而发动机转速保持不变。",
             "level": 3
           }
         ],
         "distractors": [
-          "financial",
-          "legal",
-          "manual"
+          "renewable",
+          "tropical",
+          "verbal",
+          "shallow"
         ],
         "collocations": [
-          "mentally retarded（过时且冒犯）",
-          "intellectually retarded（过时且冒犯）"
+          "retarded ignition",
+          "retarded ignition timing",
+          "retarded spark timing"
         ]
       }
     ]

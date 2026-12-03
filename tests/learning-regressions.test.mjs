@@ -69,7 +69,7 @@ test('default early review remains mixed and ignores unselected due skills',()=>
  const queue=makeQueue(c,{kind:'review',bookId:'cet4',wordIds:['attend'],dueSkills:[{wordId:'lecture',skill:'listening',dueAt:NOW-1000}],seed:'early'});
  assert.deepEqual(queue.map(q=>q.skill),['context','meaning']);
  assert.equal(new Set(queue.map(q=>q.id)).size,2);
- assert.throws(()=>makeQueue(c,{kind:'review',bookId:'cet4',wordIds:['missing']}),/未知复习词条/);
+ assert.throws(()=>makeQueue(c,{kind:'review',bookId:'cet4',wordIds:['__missing_review_fixture__']}),/未知复习词条/);
  assert.throws(()=>makeQueue(c,{kind:'review',bookId:'cet4',wordIds:['attend'],dueSkills:[{wordId:'attend',skill:'missing'}]}),/未知复习能力/);
 });
 

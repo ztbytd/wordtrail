@@ -1,0 +1,22 @@
+{
+  "entryId": "celebrity",
+  "contentHash": "b15f2bc0cdec8b7a5a2a85e9a52422e50c30ecf1b2ed5c06d0777cf6e1d07566",
+  "reviewer": "内容审核",
+  "reviewedAt": "2026-12-03T14:20:08.506Z",
+  "notes": "当前内容审核通过；依据本包语义复核、明确问题裁决、英文候选检查与完整发布快照。",
+  "kind": "content-review",
+  "humanReviewed": false,
+  "label": "内容审核",
+  "decision": "approved",
+  "result": "通过",
+  "authorization": {
+    "file": "content/review-evidence/content-release-20261203-authorization.json",
+    "sha256": "2a1680b8c5427e569d7f9e8515a9831eac30ec9f6bc1a412291ee2ace750afd8"
+  },
+  "evidence": {
+    "file": "content/review-evidence/content-release-20261203-evidence.json",
+    "sha256": "c255a79c00d1f3aabe3384f0085c524cd518021d8cf58b962a316a7216cf4d03"
+  },
+  "checksSnapshotHash": "49e435daeb97523d7f01bd36a36f13b8c616f00b4c61341e722ff5fa9615dbbd",
+  "evidenceEntryHash": "8669b37b0cda2ea94cb832e79d67aa884c101fa69cc3eeb5022f1326eec32985"
+}

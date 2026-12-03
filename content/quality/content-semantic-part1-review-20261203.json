@@ -1,0 +1,4789 @@
+{
+  "schema": 1,
+  "kind": "content-review",
+  "label": "内容审核",
+  "part": 1,
+  "frozen": true,
+  "assignmentComplete": true,
+  "updatedAt": "2026-12-03T14:07:09.786Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "paidApiCalls": 0,
+  "sourceInputs": [
+    {
+      "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+      "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+    },
+    {
+      "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+      "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+    },
+    {
+      "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+      "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+    },
+    {
+      "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add3-final.json",
+      "sha256": "b465b0ad079b1447447944b59ccede0fdf55dee88218ccf1e06f1855c2415bef"
+    }
+  ],
+  "sourceHash": "7440e442ae729191fda93e13bcad706b081b0a672c046ee950e063278c9b7dd7",
+  "sourceHashFormat": "SHA256(JSON.stringify(sourceInputs in listed order))",
+  "proposal": {
+    "file": "content/proposals/content-semantic-part1-repairs-20261203.json",
+    "sha256": "69f25493955743e6827b2701dd7bf34ffeb9069a7bfe784229162f4065835e1d"
+  },
+  "hashFormats": {
+    "entryHash": "scripts/content-workbench.mjs entryHash (canonical content excluding status)",
+    "objectSHA256": "SHA256(JSON.stringify(object))",
+    "fileSHA256": "SHA256(raw UTF-8 file bytes)"
+  },
+  "method": "逐条核原上下文；真正词义、译文事实或语法问题与合法词形、精度澄清分开。罕见义及词形采用官方词典原页或官方搜索正文；未按模型flag直接改义。改变英语或选项池的句子重新逐字替换完整选项池，不继承旧付费QA覆盖新哈希。",
+  "limits": [
+    "本分片不是全库语义准确率统计。",
+    "原既有中文短释的精度修订不等同于声称该译法从无词典依据。",
+    "未变英语不重新购买生成或复核；无真实API调用。",
+    "此前12词审核报告、canonical、paid state、ledger和源scope均未修改。"
+  ],
+  "counts": {
+    "assignedEntries": 75,
+    "remainingEntries": 0,
+    "modelFlags": 96,
+    "changedEntries": 71,
+    "retainedEntries": 4,
+    "decisions": {
+      "clarification-edit": 5,
+      "confirmed-error": 23,
+      "retained-valid": 4,
+      "precision-edit": 17,
+      "label-precision": 24,
+      "metadata-correction": 1,
+      "source-sense-repair": 1
+    },
+    "newEnglishContexts": 6,
+    "newEnglishSubstitutions": 24,
+    "strictErrors": 0,
+    "identityErrors": 0
+  },
+  "checks": {
+    "structureErrors": [],
+    "strictChecks": [
+      {
+        "id": "adverb",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "affordable",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "alleged",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "bleak",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "blow",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "brag",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "bulb",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "centimetre",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "coherent",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "commemorate",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "companion",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "contagious",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "convenience",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "cream",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "crunch",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "depletion",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "desertion",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "desirability",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "disappearance",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "disastrous",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "dismantle",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "entertaining",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "epidemic",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "extinction",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "faulty",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "finalize",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "flexibility",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "from",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "hazard",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "hibernate",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "hibernation",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "icy",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "implicit",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "irritate",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "infringe",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "intrigue",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "jewel",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "jewellery",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "junction",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "knowhow",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "lottery",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "memo",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "mentor",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "mother",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "nerve",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "nicety",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "old",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "organic",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "painful",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "plain",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "product",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "raise",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "reinforcement",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "renovation",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "resolution",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "robotic",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "roughly",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "rug",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "sauce",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "sceptical",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "serial",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "sexy",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "simplify",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "stall",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "them",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "thrust",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "thunderous",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "touch",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "wake",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "we",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "id": "secretive",
+        "errors": [],
+        "warnings": []
+      }
+    ],
+    "contentErrors": [],
+    "contentWarnings": [],
+    "scopeNotes": [
+      "未提供基础词表 content/basic-words.txt，已跳过超纲词检查。"
+    ],
+    "identityErrors": []
+  },
+  "evidence": [
+    {
+      "id": "blank-forms",
+      "url": "https://www.collinsdictionary.com/dictionary/english/blank",
+      "publisher": "Collins",
+      "excerpt": "present participle blanking, past tense, past participle blanked",
+      "finding": "Directly confirms real verb forms; the page also explicitly gives adjective -er/-est. Prior dual-sense report remains frozen and unchanged.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "alleged-attributive",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/alleged",
+      "publisher": "Cambridge",
+      "excerpt": "adjective [ always before noun ]",
+      "finding": "Supports teaching the unproved adjective before miracle. Search returned official page text; direct base-page opens failed.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "coherent-physics",
+      "url": "https://www.collinsdictionary.com/dictionary/english/coherent",
+      "publisher": "Collins",
+      "excerpt": "having the same phase or a fixed phase difference",
+      "finding": "Physics sense is coherence of phase, not merely coupling between oscillators.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "blow-air-action",
+      "url": "https://www.collinsdictionary.com/dictionary/english/blow",
+      "publisher": "Collins",
+      "excerpt": "the act or an instance of blowing",
+      "finding": "Noun action is real; the same page confirms forcing air through the nose to clear it. This is a short-label clarification, not a fabricated extra sense.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "cream-dairy",
+      "url": "https://www.collinsdictionary.com/dictionary/english/cream",
+      "publisher": "Collins",
+      "excerpt": "a thick yellowish-white liquid taken from milk",
+      "finding": "The existing contexts concern the dairy liquid, not cheese.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "desirability-noun",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/desirability",
+      "publisher": "Oxford",
+      "excerpt": "the quality of being wanted a lot",
+      "finding": "Official search text confirms the nominal wanted/worth-having quality. Direct base-page open was unavailable.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "extinction-fire",
+      "url": "https://www.collinsdictionary.com/dictionary/english/extinction",
+      "publisher": "Collins",
+      "excerpt": "a putting out or being put out, as of a fire",
+      "finding": "Direct fire-extinguishing sense; do not falsely reject this example for only knowing biological extinction.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "flexibility-bending",
+      "url": "https://www.collinsdictionary.com/dictionary/english/flexible",
+      "publisher": "Collins",
+      "excerpt": "can be bent easily without breaking",
+      "finding": "The derived noun flexibility is explicitly present. This supports the narrower material-context Chinese label without claiming elastic is never related.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "from-uk-strong",
+      "url": "https://dictionary.cambridge.org/us/pronunciation/english/from",
+      "publisher": "Cambridge",
+      "excerpt": "UK strong /frɒm/ weak /frəm/; US strong /frʌm/ weak /frəm/",
+      "finding": "Keep US and weak forms; correct only UK strong form.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "glider-person",
+      "url": "https://www.collinsdictionary.com/dictionary/english/glider",
+      "publisher": "Collins",
+      "excerpt": "a person who pilots a glider",
+      "finding": "Explicit American dictionary sense 4, rather than an inference from the more general person or thing that glides.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "hazard-risk",
+      "url": "https://www.collinsdictionary.com/dictionary/english/hazard",
+      "publisher": "Collins",
+      "excerpt": "risk; peril; danger; jeopardy",
+      "finding": "Direct noun sense; British entry links at hazard as a recognised expression.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "nicety-feature",
+      "url": "https://www.merriam-webster.com/dictionary/nicety",
+      "publisher": "Merriam-Webster",
+      "excerpt": "an elegant, delicate, or civilized feature",
+      "finding": "Supports current small pleasurable refinements without inventing a new word or forcing the distinction-only sense.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "solid-strong",
+      "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/solid",
+      "publisher": "Cambridge",
+      "excerpt": "strong and not easily broken or damaged",
+      "finding": "Direct normal adjective STRONG sense; this is a legitimate translation of solid object, not an inference that all steel objects must be strong.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "organic-structural",
+      "url": "https://www.collinsdictionary.com/dictionary/english/organic",
+      "publisher": "Collins",
+      "excerpt": "producing or involving alteration in the structure of an organ",
+      "finding": "Medicine sense 8b expressly concerns structural change and compares functional. This is lexicographic evidence, not a clinical diagnosis.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "plain-flat",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/plain_2",
+      "publisher": "Oxford",
+      "excerpt": "a large area of flat land",
+      "finding": "Definition has no universal low-altitude restriction.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "great-plains-high",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/the-great-plains",
+      "publisher": "Oxford",
+      "excerpt": "the land is high and flat",
+      "finding": "Official counterexample to the original universal low-elevation rule; no geography textbook threshold is invented.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "postponement-variant",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/postponement",
+      "publisher": "Oxford",
+      "excerpt": "/pəˈspəʊnmənt/; /pəʊˈspəʊnmənt/",
+      "finding": "Official search text explicitly gives the original no-t variants. Cambridge separately gives /stˈp/; variant coexistence is not an error.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "renovation-ipa",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/renovation",
+      "publisher": "Cambridge",
+      "excerpt": "UK /ˌren.əˈveɪ.ʃən/; US /ˌren.əˈveɪ.ʃən/",
+      "finding": "Direct official noun pronunciation. Collins renovate also uses schwa; no verified primary support was found here for the original UK GOAT vowel.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "resolution-optical",
+      "url": "https://www.collinsdictionary.com/dictionary/english/resolving-power",
+      "publisher": "Collins",
+      "excerpt": "Also called: resolution",
+      "finding": "Explicit optical ability to distinguish close points and photographic fine detail; 解析度 is also a legitimate Chinese term, while bare 解析 is imprecise.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    },
+    {
+      "id": "thunderous-loud",
+      "url": "https://www.merriam-webster.com/dictionary/thunderous",
+      "publisher": "Merriam-Webster",
+      "excerpt": "making or accompanied by a noise like thunder",
+      "finding": "Direct verified loud-sound sense. Independently checked Collins definitions agree; no verified future-only meaning is asserted.",
+      "retrievedDate": "2026-12-03",
+      "humanReviewed": false,
+      "sourceClaimsExternallyCertified": false
+    }
+  ],
+  "rows": [
+    {
+      "id": "adverb",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/generated-c39854707bba-00001.json",
+        "sha256": "42e288c4b39c0120b7524609d0f50ee97ce33f4964de857196587686ce7976d4",
+        "entryHash": "f76071ef0306d6cb4ff347132ce05fedc1eb994f22efca448d5ae6483f1039f3",
+        "objectSHA256": "49a05ccd8c352aa4a44202678eadb7cd6734b13df41092e535fa7dc7b2f0130b"
+      },
+      "newEntryHash": "ef7ea647b99511907ecfbb4626fa899b9f1bab8e41c3f2d18ffadd0a4170383f",
+      "newObjectSHA256": "6fc9585581c090508b639954fa87f84601e1c03c9925350f3c54f45050a5a0bb",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "clarification-edit",
+        "reason": "英语中 tomorrow 在此确实作副词，原英文无需改动。中文直译了被讨论的英语例子，容易被误读为汉语词类判断；将三句都显式指向英语原词。这是指称澄清，不是原英文的语法错误。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "译文把英语 tomorrow 的词性判断改成了汉语“明天”的词性判断；汉语“明天”通常是时间名词，不能据此称为副词。",
+            "field": "translation",
+            "senseId": "adverb",
+            "suggestion": "改为：在英语短语“arrive tomorrow”（明天到达）中，“tomorrow”是说明动作何时发生的副词。"
+          },
+          "verdict": "clarification-edit",
+          "reason": "英语中 tomorrow 在此确实作副词，原英文无需改动。中文直译了被讨论的英语例子，容易被误读为汉语词类判断；将三句都显式指向英语原词。这是指称澄清，不是原英文的语法错误。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "adverb",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "affordable",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-raw-recovered-drafts-20261203.json",
+        "sha256": "d96d10b57d6b9554fba4613f50e2fab79684501406c398bb0fb7249da21952bc",
+        "entryHash": "7f4a319d8493b31f6a6e6df159c44fba8c6d5166f07893e825f59c4a96a2035a",
+        "objectSHA256": "15304b5df3b9e18329e0f50d4ae52a766018c78993c025be43dc5eb739469399"
+      },
+      "newEntryHash": "faf65538a389d024c4a67d1c299ca353c2865b66379a22eb7ccd93432dfb25df",
+      "newObjectSHA256": "d337bf57a82fb40d4d4d4a05dc321414d655413bf4d46f3ef09b82012890446c",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "普及型是面向大众的产品类型，不等同于价格处于购买者可负担范围。现三句均明确教授价格可负担义，改为买得起的；不重写英文。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "“普及型”表示面向大众的产品类型，不必然表示价格负担得起；本义项及三个语境实际都在教授价格可负担这一含义。",
+            "field": "meaning",
+            "senseId": "affordable",
+            "suggestion": "将释义改为“价格可负担的；买得起的”，并将三个译句中的“普及型”相应改为“价格可负担的”或“买得起的”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "普及型是面向大众的产品类型，不等同于价格处于购买者可负担范围。现三句均明确教授价格可负担义，改为买得起的；不重写英文。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "affordable",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "alleged",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0003.json",
+        "sha256": "defc3688045cb00f25ade4327799616d968c96f7f3e9881b7893452f5e862eee",
+        "entryHash": "5eece4b55f6f967d47ec86cd9c3ac03804de236fa9ac086a9e58fe309b7b98e8",
+        "objectSHA256": "35dcf895a5524e66f0eda21c82eba3d74a95dd2b968acafd25d406c5da62ca83"
+      },
+      "newEntryHash": "dcdea383286689dc5c462e7e12f70dc98683859f79bb08109a3695c15bd86f78",
+      "newObjectSHA256": "3abf4c2887de662f4961909a6d9a4368bf2c5038ad94bece298c4136b7832dbd",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "当前所教的 alleged 是名词前的未经证实义。改为 an alleged miracle 的定语位置，避免以 calling the miracle alleged 作为普通学习搭配。实际分词在其他句法结构中的可能性不等于本例适合直接教作表语。",
+        "evidence": [
+          "alleged-attributive"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "表示“所谓的、未经证实的”时，alleged 通常作名词前的定语；此处直接放在 calling the miracle 后作宾语补足语，不适合所教的形容词用法。",
+            "field": "grammar",
+            "senseId": "alleged",
+            "suggestion": "改为“Calling it an ____ miracle expresses doubt about its reality, rather than confirming it happened.”"
+          },
+          "verdict": "confirmed-error",
+          "reason": "当前所教的 alleged 是名词前的未经证实义。改为 an alleged miracle 的定语位置，避免以 calling the miracle alleged 作为普通学习搭配。实际分词在其他句法结构中的可能性不等于本例适合直接教作表语。",
+          "evidence": [
+            "alleged-attributive"
+          ]
+        }
+      ],
+      "newEnglishChecks": [
+        {
+          "senseId": "alleged",
+          "context": 3,
+          "originalCloze": "Calling the miracle ____ expresses doubt about its reality, rather than confirming it happened.",
+          "cloze": "Calling it an ____ miracle expresses doubt about its reality, rather than confirming it happened.",
+          "translation": "把这个奇迹称为所谓的奇迹，是在质疑其真实性，而不是确认它发生过。",
+          "chosen": [
+            "alleged"
+          ],
+          "substitutions": [
+            {
+              "id": "alleged",
+              "word": "alleged",
+              "pos": "adj.",
+              "meaning": "所谓的",
+              "filled": "Calling it an alleged miracle expresses doubt about its reality, rather than confirming it happened.",
+              "plausible": true,
+              "reason": "The before-noun unproved label conveys doubt about the miracle."
+            },
+            {
+              "id": "accurate",
+              "word": "accurate",
+              "pos": "adj.",
+              "meaning": "准确的；精确的",
+              "filled": "Calling it an accurate miracle expresses doubt about its reality, rather than confirming it happened.",
+              "plausible": false,
+              "reason": "This adjective does not normally convey unproved reality or doubt; article mismatch is additional for significant/superior, not the sole check.",
+              "source": {
+                "file": "content/words/cet4-core25.json",
+                "sha256": "34a2e57b34b5f3fa30e2eaaad6e1b188cb22bba9c2331633076d48d3b4ca3abc",
+                "entryHash": "18057670f5613fb7196ed4443c7b98fc32fe8f3441e716573b83247c0fb8e7e5"
+              }
+            },
+            {
+              "id": "significant",
+              "word": "significant",
+              "pos": "adj.",
+              "meaning": "重要的；显著的",
+              "filled": "Calling it an significant miracle expresses doubt about its reality, rather than confirming it happened.",
+              "plausible": false,
+              "reason": "This adjective does not normally convey unproved reality or doubt; article mismatch is additional for significant/superior, not the sole check.",
+              "source": {
+                "file": "content/words/cet4-core12.json",
+                "sha256": "224d0d52ea6ba0daf136b61eb91162495a38e5172f818d780beea3fcbc94747a",
+                "entryHash": "1ab505a616381d3f73f72ad1c7abbde94be0037523eb9dd06b4b7ffff6047f66"
+              }
+            },
+            {
+              "id": "superior",
+              "word": "superior",
+              "pos": "adj.",
+              "meaning": "更好的；上级的",
+              "filled": "Calling it an superior miracle expresses doubt about its reality, rather than confirming it happened.",
+              "plausible": false,
+              "reason": "This adjective does not normally convey unproved reality or doubt; article mismatch is additional for significant/superior, not the sole check.",
+              "source": {
+                "file": "content/words/cet4-core23.json",
+                "sha256": "fe1fdc8e7313a44f83cb836ae231e0886c4f0819a3c896318be218f69ece987c",
+                "entryHash": "8cb2d3966eaa1262e2c865d32e63d505e668adc682e37e25d3014e77e0d0a7cd"
+              }
+            }
+          ]
+        }
+      ],
+      "strictCheck": {
+        "id": "alleged",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "blank",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/generated-c39854707bba-00002.json",
+        "sha256": "54535f50c9fa1da5d80d1e6f5a6e68dc3694ccbba16c26a93ffc96bab3a1e483",
+        "entryHash": "747915c46423dbd48dac4df43cc507829ca23077d3e4ca6bd5ba3433b37d5a67",
+        "objectSHA256": "489b33170fff5c95e41d2ee5ccee67a2ba16c6bd1d5ff11df225439910472b2f"
+      },
+      "newEntryHash": "747915c46423dbd48dac4df43cc507829ca23077d3e4ca6bd5ba3433b37d5a67",
+      "newObjectSHA256": "489b33170fff5c95e41d2ee5ccee67a2ba16c6bd1d5ff11df225439910472b2f",
+      "changed": false,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "retained-valid",
+        "reason": "blanked、blanking 是同一词条的真实动词屈折形式；forms 是词条级字段，本例只列两个教学义项并不把其他真实屈折形式变成伪造。保留 blanks/blanked/blanking/blanker/blankest，不新增动词教学义项。",
+        "evidence": [
+          "blank-forms"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "blanked、blanking 是动词屈折形式，但本条仅收录名词和形容词义项，无法对应已收录词性。",
+            "field": "metadata",
+            "senseId": "blank",
+            "suggestion": "从 forms 中删除 blanked、blanking；保留 blanks、blanker、blankest。"
+          },
+          "verdict": "retained-valid",
+          "reason": "blanked、blanking 是同一词条的真实动词屈折形式；forms 是词条级字段，本例只列两个教学义项并不把其他真实屈折形式变成伪造。保留 blanks/blanked/blanking/blanker/blankest，不新增动词教学义项。",
+          "evidence": [
+            "blank-forms"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": null,
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "bleak",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0167.json",
+        "sha256": "e3dd95812193d294c46f694aa9b87414b26196416a6b1f3051d8bdbf08e0a2e9",
+        "entryHash": "226d18197ea51df8a03ae1dd92abb0ed976be329bba7eba34906582c6827f608",
+        "objectSHA256": "1346838900ee5338c9f58f5435741d9ec0024462db12645298ec519950d43a2d"
+      },
+      "newEntryHash": "4f3cb3d28ac9c9ddb3b6e9e5d9d609f1df0fd9773989fad028ebd2477bf56aad",
+      "newObjectSHA256": "eb92f3a40c26f0490bffbaa421913f7817187114fa5593e218508398561e705b",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "bleak 常有寒冷荒凉的语感，不能据此说原译毫无依据；但 windswept 本身没有限定风温。改用暴露在风中，避免把语感进一步写成独立的寒风事实。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 2,
+            "detail": "“Windswept”表示受风吹袭，并未说明风是寒冷的；“寒风”增加了温度信息。",
+            "field": "translation",
+            "senseId": "bleak",
+            "suggestion": "将“寒风肆虐”改为“风吹不息”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "bleak 常有寒冷荒凉的语感，不能据此说原译毫无依据；但 windswept 本身没有限定风温。改用暴露在风中，避免把语感进一步写成独立的寒风事实。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "bleak",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "blow",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0004.json",
+        "sha256": "b008630a024fd573493c86534ea2717bcd1cda7a91a58f391c073cdde481e9a9",
+        "entryHash": "9e8ca6f171c67246c3c4187c98ebce6518921f1ce187f4e6ffa2957fe73bfdbf",
+        "objectSHA256": "e42cb15225218cb6cb3ca3356bf69c0037351ad2b2a05173097a347845067e40"
+      },
+      "newEntryHash": "3bb1f81a647b56f83506505ef49e0950b435a5daabe821727329ff6a77d7a9c5",
+      "newObjectSHA256": "44aec2ab7ea5284a367b378e8eb24507187c7ad8d5583b90228c0d965488b497",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "吹作为原词典短释并非不存在，但该名词义的三句同时包括从嘴吹气及擤鼻子动作。补足动作名词释义以匹配 C1；原三句翻译已正确，英文不改。",
+        "evidence": [
+          "blow-air-action"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "“Give your nose a blow”中的 blow 指擤鼻子的动作，不是释义所教的普通“吹”；句子翻译本身正确。",
+            "field": "meaning",
+            "senseId": "blow",
+            "suggestion": "将释义扩充为“吹气；擤鼻子（的动作）”。"
+          },
+          "verdict": "label-precision",
+          "reason": "吹作为原词典短释并非不存在，但该名词义的三句同时包括从嘴吹气及擤鼻子动作。补足动作名词释义以匹配 C1；原三句翻译已正确，英文不改。",
+          "evidence": [
+            "blow-air-action"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "blow",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "brag",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0005.json",
+        "sha256": "db044a87bff78edb035acc1994fa71a9e73a8ef547f420cff4c3e1c8744b68d2",
+        "entryHash": "3975d724a161d92cde9eb3d379dcb394612b980a7b0520d7cfb28701c9d89343",
+        "objectSHA256": "a1b52b99d6280ae46804f97e6f20e3983b59ee41aa798a059220cd64e9340647"
+      },
+      "newEntryHash": "5078827ad76df9fd0852c1a38e93d447b479bc090a2d620a1e7a9bfdc7fbd812",
+      "newObjectSHA256": "d0b495fa5a5a615d305aec173fa4003d292c0b0f32a1095faccc3544007de22a",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "夸口举起卡车容易使人联想到徒手，但原句没有明说工具或方式。删去这一推定，保留举起卡车与夸口两项实际信息。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "原文只说举起卡车，未说明是“徒手”；译文增加了举起卡车的方式。",
+            "field": "translation",
+            "senseId": "brag",
+            "suggestion": "删除“徒手”，改为“他讲的举起卡车的故事简直是荒唐的吹牛。”"
+          },
+          "verdict": "precision-edit",
+          "reason": "夸口举起卡车容易使人联想到徒手，但原句没有明说工具或方式。删去这一推定，保留举起卡车与夸口两项实际信息。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "brag",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "bulb",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0006.json",
+        "sha256": "3f5f1e88ae3179d8380f8a6173a362d2f26878ccbc4a6c958849f6f388fe0b45",
+        "entryHash": "18ab61c41aeab2559a1715dc894a3d5064367018e3bf41d44f5c4e7bc6568ace",
+        "objectSHA256": "56b018a852f6a53fc5e4879c9edb4daa21fcf506b1c3f7a97340b19fd9315467"
+      },
+      "newEntryHash": "1414f349066b87f77a68753ebed58bd76d965d7ae97118e47ce05d9930b89f13",
+      "newObjectSHA256": "7186cad5bfe08de0933a04b36e5aef09a0f346bd64eafb2164e1c8202125d07a",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "原译储存在地下养分的球茎定中关系错误。改为球茎在地下储存养分，与 that stores nutrients underground 对应；不改变植物词义或英语。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 2,
+            "detail": "“储存在地下养分的球茎”语法不通，未正确表达球茎在地下储存养分。",
+            "field": "translation",
+            "senseId": "bulb",
+            "suggestion": "水仙从在地下储存养分的球茎中生长出来。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "原译储存在地下养分的球茎定中关系错误。改为球茎在地下储存养分，与 that stores nutrients underground 对应；不改变植物词义或英语。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "bulb",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "centimetre",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0116.json",
+        "sha256": "1c92b86a732c9783e4410a2c0dc0965e185329efc1792601e8f959737803b556",
+        "entryHash": "da82c7f8f9f22a0478993471bd2ee93d058ad9dcac1b67ebee92d195e9ef3377",
+        "objectSHA256": "82fef6939a355e03220e80d6adcc817e98bd92369075a9315ac643a4d049b629"
+      },
+      "newEntryHash": "6fd511373de83e9c903b8f1911cdadba348fb8b927843a2e4c848d641f1205e7",
+      "newObjectSHA256": "2cfc8f215c3e1e59f13742b285c69407f97816a8f0d00eede1003021b2c383ce",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "clarification-edit",
+        "reason": "原译的计量单位和比例并未错；省略具体符号只影响信息完整性。保留原英语中的 cm，作为单位符号补回中文，不把这判成英语或单位换算错误。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 2,
+            "detail": "译文仅说用字母缩写表示，遗漏了原文明确给出的单位符号 cm。",
+            "field": "translation",
+            "senseId": "centimetre",
+            "suggestion": "改为“厘米写作 cm，是一米的百分之一。”"
+          },
+          "verdict": "clarification-edit",
+          "reason": "原译的计量单位和比例并未错；省略具体符号只影响信息完整性。保留原英语中的 cm，作为单位符号补回中文，不把这判成英语或单位换算错误。",
+          "evidence": []
+        },
+        {
+          "index": 1,
+          "originalFinding": {
+            "context": 3,
+            "detail": "译文将明确的缩写 cm 泛化为“相应的字母缩写”，丢失了具体符号。",
+            "field": "translation",
+            "senseId": "centimetre",
+            "suggestion": "将“有相应的字母缩写”改为“缩写为 cm”。"
+          },
+          "verdict": "clarification-edit",
+          "reason": "原译的计量单位和比例并未错；省略具体符号只影响信息完整性。保留原英语中的 cm，作为单位符号补回中文，不把这判成英语或单位换算错误。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "centimetre",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "coherent",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0152.json",
+        "sha256": "78754aefef99da075eb4970c85beb0379aec8354ff73d2a64b4ddc2e8388339b",
+        "entryHash": "77b3819acfd892027b19cd464579dd8ff55d18acfa4f684d38199ac6990fdda2",
+        "objectSHA256": "b3e427a5a6ab5f838a6eb47b86334567e8d1316e2b4284d0cfdd38754d264d9b"
+      },
+      "newEntryHash": "2c1c57a68de9453be72a05f329c2742bc83205bcdf8c97c473fdca64bd0f0f08",
+      "newObjectSHA256": "ed8da56f4cbfef049940549151f2974380d400455cef3553cb9d9cf9835b1bb3",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "物理学 coherent 是波具有相同相位或固定相位差；coupled 才是系统相互耦合。三句已明确 phase relationship/phase synchronization/phase-locked，原中文将两个概念混同。仅修成相干，保留本已选择的物理义，不扩展连贯义。",
+        "evidence": [
+          "coherent-physics"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "所教释义“互相耦合的”混淆了耦合与相干。这里 coherent 表示保持固定相位关系；振荡器存在耦合并不等于它们相干。",
+            "field": "meaning",
+            "senseId": "coherent",
+            "suggestion": "将本义释义改为“相干的（具有固定相位关系的）”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "物理学 coherent 是波具有相同相位或固定相位差；coupled 才是系统相互耦合。三句已明确 phase relationship/phase synchronization/phase-locked，原中文将两个概念混同。仅修成相干，保留本已选择的物理义，不扩展连贯义。",
+          "evidence": [
+            "coherent-physics"
+          ]
+        },
+        {
+          "index": 1,
+          "originalFinding": {
+            "context": 1,
+            "detail": "译文用“互相耦合”对应 coherent，但英文区分了系统的耦合与振荡的相干性。",
+            "field": "translation",
+            "senseId": "coherent",
+            "suggestion": "将“互相耦合指”改为“相干指”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "物理学 coherent 是波具有相同相位或固定相位差；coupled 才是系统相互耦合。三句已明确 phase relationship/phase synchronization/phase-locked，原中文将两个概念混同。仅修成相干，保留本已选择的物理义，不扩展连贯义。",
+          "evidence": [
+            "coherent-physics"
+          ]
+        },
+        {
+          "index": 2,
+          "originalFinding": {
+            "context": 2,
+            "detail": "译文将 coherent 译成“互相耦合”，混淆了相位同步与振荡器之间的耦合。",
+            "field": "translation",
+            "senseId": "coherent",
+            "suggestion": "将“互相耦合描述的是”改为“相干描述的是”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "物理学 coherent 是波具有相同相位或固定相位差；coupled 才是系统相互耦合。三句已明确 phase relationship/phase synchronization/phase-locked，原中文将两个概念混同。仅修成相干，保留本已选择的物理义，不扩展连贯义。",
+          "evidence": [
+            "coherent-physics"
+          ]
+        },
+        {
+          "index": 3,
+          "originalFinding": {
+            "context": 3,
+            "detail": "coherent vibration 是“相干振动”，不是“互相耦合的振动”；后文的 coupled system 才对应耦合系统。",
+            "field": "translation",
+            "senseId": "coherent",
+            "suggestion": "将“互相耦合的振动”改为“相干振动”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "物理学 coherent 是波具有相同相位或固定相位差；coupled 才是系统相互耦合。三句已明确 phase relationship/phase synchronization/phase-locked，原中文将两个概念混同。仅修成相干，保留本已选择的物理义，不扩展连贯义。",
+          "evidence": [
+            "coherent-physics"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "coherent",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "commemorate",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0142.json",
+        "sha256": "cbfee7062547c15128cf7cf9761ed2927ded271d3787a68051051b346fee5d82",
+        "entryHash": "f223c25276b1cc12bc0b004d890bcf5b0d81cfc74ebc2aa74342ce664c36813a",
+        "objectSHA256": "c001a2edb39c558dc72011d0d304e54b52bd72b0345a8deddd6b84ce76821d07"
+      },
+      "newEntryHash": "5a22ee0fa773bfe30f9322057e449bde10afacaa1c8d972d579d86377d97b258",
+      "newObjectSHA256": "e44f6d1e1d646d9a04a1589dacc72163bce1781711be9218c1ecc2e9ee6ed37e",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "dead sailors 只说明已故；周年追思并不保证因事故遇难。把遇难改为已故，保留纪念仪式事实。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "“dead sailors”只说明水手已经去世；“遇难”额外断定他们死于灾难或意外。",
+            "field": "translation",
+            "senseId": "commemorate",
+            "suggestion": "将“那些遇难的水手”改为“那些已故的水手”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "dead sailors 只说明已故；周年追思并不保证因事故遇难。把遇难改为已故，保留纪念仪式事实。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "commemorate",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "companion",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-generation-gaps-0004.json",
+        "sha256": "32e7542d86133be6217f72082bbcbf1d56760c6a4fea3a60bf9841e83571dcf3",
+        "entryHash": "582ef558e0de479a6c1c9dfbc2a10b49e747269e668f34289f2ea55bf36900c5",
+        "objectSHA256": "16328fed667b475b12ec88aa67ccde829d8f25038ceab9e0b915bc52873c24a6"
+      },
+      "newEntryHash": "5d8ee4881ccb5d745decafa882ca9326c684126473e1b25df5e53158dc861087",
+      "newObjectSHA256": "c1aecf7aa7932db505dde054813fc4f855a15c3679d330d48f824fecdd35a61b",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "became friends 是成为朋友，不是首次相识。两人可能早已认识，原译改变关系发展的事件；以在学校结下友谊准确对应。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "“became friends at school”说明在学校成为朋友，不是说明在学校初次相识；译文改变了所述关系发展的事实。",
+            "field": "translation",
+            "senseId": "companion",
+            "suggestion": "将“我和我的朋友在学校相识”改为“我和我的朋友在学校成为朋友”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "became friends 是成为朋友，不是首次相识。两人可能早已认识，原译改变关系发展的事件；以在学校结下友谊准确对应。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "companion",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "contagious",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0167.json",
+        "sha256": "e3dd95812193d294c46f694aa9b87414b26196416a6b1f3051d8bdbf08e0a2e9",
+        "entryHash": "8394938e3d8ddc9640f415392803bbfce8221405388c9a35d2a2d217becf3425",
+        "objectSHA256": "c8f054e1070e1d58885c32c6d3d604929ca8c63b76249f72c1945ee64ce2b897"
+      },
+      "newEntryHash": "4f5bc08f9c9bf22ad6f521f4c58b07b93e94258c4e4a78f595999dd25c9052fe",
+      "newObjectSHA256": "004a82a7630816fdd45fac207cf6af8c29b5d213c0aef752422ae4d4333378ca",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "触染性的旧式短释可能使接触传播成为不必要的限制；当前 C1 明示经空气传播，三句均为一般可传染义。采用有传染性的，不改既正确的译句。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "“触染性的”将传播方式限定为接触传染，而本句明确描述通过空气传播；此处 contagious 使用的是一般的“有传染性的”含义。",
+            "field": "meaning",
+            "senseId": "contagious",
+            "suggestion": "将本义项释义改为“有传染性的”，以涵盖三个例句。"
+          },
+          "verdict": "label-precision",
+          "reason": "触染性的旧式短释可能使接触传播成为不必要的限制；当前 C1 明示经空气传播，三句均为一般可传染义。采用有传染性的，不改既正确的译句。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "contagious",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "convenience",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0013.json",
+        "sha256": "e0279ee048c2ea0caa8d8dba9a88756b1b3e110179b709856f1706e688117230",
+        "entryHash": "bcdd8189d69a559ebb6e20141b2cc2a2bc38439e4098bc099b809f5e520d95c7",
+        "objectSHA256": "026d311af849adbdf8d60afd77430d220593b9f7ff271be7cb6186d93ca1e396"
+      },
+      "newEntryHash": "e25514bf6247f327efeefc9f4cacf8e732f3dab82dce6365e233bb4975cca758",
+      "newObjectSHA256": "a5deb250eee1d67a549b63436e7a62674e3e55f091be1713f2f131f4f90687d2",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "access 可指接近、获取或使用的可能性，不必是授权权限。当前未给权限管理信息，采用中性的可及性；英文仍保留省力与获取条件的区别。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "“access”未指明授权或权限；译为“使用权限”无依据地引入了权限管理这一具体含义。",
+            "field": "translation",
+            "senseId": "convenience",
+            "suggestion": "将“而不是改善使用权限”改为“而不是提高可及性”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "access 可指接近、获取或使用的可能性，不必是授权权限。当前未给权限管理信息，采用中性的可及性；英文仍保留省力与获取条件的区别。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "convenience",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "cream",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0016.json",
+        "sha256": "a1c2af289b94af1c0388067b76140aa8582d0e81eff73c6a582471a590797c4b",
+        "entryHash": "d0aeacb2d5804d2af56a88152c8a691e007b2dce5157b73fd4857c1c8fab7892",
+        "objectSHA256": "a8c319ad5ec904d7f04a1b0cc42e5557353cc9fb4a8ed2cc02c3e5c01a7f4cc3"
+      },
+      "newEntryHash": "fe13db9cb3695bd5aec5a2334536eb238d56e3de0f0b66ea97ead433dcc80ac7",
+      "newObjectSHA256": "8c1479e8a6048f2303fa743870c47a391e1c939c111ab90b7749c377cc318d94",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "牛奶分离上浮、打发、加入咖啡的 cream 是乳脂液体制品，不是 cheese 乳酪。改为明确的稀奶油，三句译文同步。",
+        "evidence": [
+          "cream-dairy"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "此处 cream 指牛奶中分离出的乳脂制品，即稀奶油；“乳酪”通常指 cheese，与三个例句中的用法不符。",
+            "field": "meaning",
+            "senseId": "cream",
+            "suggestion": "将释义“乳酪”改为“稀奶油；奶油”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "牛奶分离上浮、打发、加入咖啡的 cream 是乳脂液体制品，不是 cheese 乳酪。改为明确的稀奶油，三句译文同步。",
+          "evidence": [
+            "cream-dairy"
+          ]
+        },
+        {
+          "index": 1,
+          "originalFinding": {
+            "context": 1,
+            "detail": "浮到牛奶表面的 cream 是稀奶油，不是乳酪。",
+            "field": "translation",
+            "senseId": "cream",
+            "suggestion": "将“浓稠的乳酪”改为“浓稠的稀奶油”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "牛奶分离上浮、打发、加入咖啡的 cream 是乳脂液体制品，不是 cheese 乳酪。改为明确的稀奶油，三句译文同步。",
+          "evidence": [
+            "cream-dairy"
+          ]
+        },
+        {
+          "index": 2,
+          "originalFinding": {
+            "context": 2,
+            "detail": "此处打发至软性尖峰的是稀奶油，译为“乳酪”误换了食材。",
+            "field": "translation",
+            "senseId": "cream",
+            "suggestion": "将“冷藏的乳酪”改为“冷藏的稀奶油”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "牛奶分离上浮、打发、加入咖啡的 cream 是乳脂液体制品，不是 cheese 乳酪。改为明确的稀奶油，三句译文同步。",
+          "evidence": [
+            "cream-dairy"
+          ]
+        },
+        {
+          "index": 3,
+          "originalFinding": {
+            "context": 3,
+            "detail": "加入咖啡的 cream 指稀奶油，不是乳酪。",
+            "field": "translation",
+            "senseId": "cream",
+            "suggestion": "将“一勺乳酪”改为“一勺稀奶油”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "牛奶分离上浮、打发、加入咖啡的 cream 是乳脂液体制品，不是 cheese 乳酪。改为明确的稀奶油，三句译文同步。",
+          "evidence": [
+            "cream-dairy"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "cream",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "crunch",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0143.json",
+        "sha256": "375d49a806287f83c3e311d07d247a1d7d6ca121ac9ab94320243f77b7c10a14",
+        "entryHash": "2fe8e67265dd2d6238f3af5c4a8f94173fd48df50aaf849067219ff5c7158f19",
+        "objectSHA256": "45f16810017864da2d7edda30a681efbda2fbdd8651ee8d71ae26f9e2947a374"
+      },
+      "newEntryHash": "26294ac0ea0fa8def078b8d5f9e52f2261bcae4f0325324ac2194e5cd3c9a0b4",
+      "newObjectSHA256": "27fd445d47f6feaca99a3badec2c71f4504e8d51a835ac5f3a4f83722a6804e0",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "拟声状语修饰咬嚼，使用地；这是中文助词错误，英语和词形不变。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "动词释义中，“嘎吱嘎吱”修饰“咬嚼”，应使用状语助词“地”，而不是“的”。",
+            "field": "grammar",
+            "senseId": "crunch",
+            "suggestion": "将释义改为“嘎吱嘎吱地咬嚼”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "拟声状语修饰咬嚼，使用地；这是中文助词错误，英语和词形不变。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "crunch",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "depletion",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0075.json",
+        "sha256": "451caa13c8ec254ee639193ef14051e2527cab22f459babc4d016d3270a2aca3",
+        "entryHash": "e3f642b7c770066254ceb74e844e7bee5b334c43cebc065dbc62ac264cd9be5d",
+        "objectSHA256": "ce7bc125fa1aceddbeb918dd0ea37ab383fa4fbefdc4c4dceffccd06fd511a41"
+      },
+      "newEntryHash": "d93f595396e15613bfa07c709ca6bbc35380769a0496d5e98a5373530254e788",
+      "newObjectSHA256": "c7a767e70d218f5fbc51270007cf568d18a6b5e18392205ad03431adcade9364",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "tank 可能是水箱或气体等储罐，原句没有指定装水。改为储罐避免擅加用途；并不否认特定水箱里也可能存在溶解氧。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 2,
+            "detail": "tank 在此未指明为水箱；译成“水箱”添加了容器用途这一未陈述事实。",
+            "field": "translation",
+            "senseId": "depletion",
+            "suggestion": "将“水箱中的氧气”改为“储罐中的氧气”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "tank 可能是水箱或气体等储罐，原句没有指定装水。改为储罐避免擅加用途；并不否认特定水箱里也可能存在溶解氧。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "depletion",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "desertion",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0017.json",
+        "sha256": "af51317faa4d96b163079907009686f600f2f8de729d2cbcba4a797f23a15a86",
+        "entryHash": "46de61828d8a24aaab11a24d6259e982aefe0f5ffa6a01183fbed155ec17ee0a",
+        "objectSHA256": "68af4d708dc0203610a711d9912021c13486c297b34d6014f1d52bf9b129d63a"
+      },
+      "newEntryHash": "c2d4c189f0b50f080abe8ccc9a0690cb81c8a4376a6fe86593358708b43ffcbb",
+      "newObjectSHA256": "acef42fce14440a0a89611e9af83ad0a5c368fb50b34341e6c4a828a36e26d7a",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "当前三句讲家庭关系中的遗弃，单写丢掉容易被理解为扔掉物品，未传达该名词行为义。改为遗弃；抛弃并同步名词表达；不对任何具体司法辖区提供法律解释。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句中的 desertion 都指遗弃配偶、伴侣或孩子，而不是丢掉物品；释义“丢掉”未准确表达这里的法律及家庭关系含义。",
+            "field": "meaning",
+            "senseId": "desertion",
+            "suggestion": "将释义改为“遗弃；抛弃”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "当前三句讲家庭关系中的遗弃，单写丢掉容易被理解为扔掉物品，未传达该名词行为义。改为遗弃；抛弃并同步名词表达；不对任何具体司法辖区提供法律解释。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "desertion",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "desirability",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0017.json",
+        "sha256": "af51317faa4d96b163079907009686f600f2f8de729d2cbcba4a797f23a15a86",
+        "entryHash": "265fcd1249710bfda9be11734c95aca1e13aa28ade140d4ce28c01baf0543621",
+        "objectSHA256": "3ae6b5cd21528de2b94f2df0ad230581f1afa1b843a1277d87553477dc2ff467"
+      },
+      "newEntryHash": "d073653daf86819c2445556ff4f6cf7d7d6d8ec4a96c3fe1768cab7120f6a204",
+      "newObjectSHA256": "6fd2ae0651d75f71a0479095b4704a3b73ac4e2ea2f4b0682c76f06612d7ef24",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "值得想望是旧式、非名词化短释，导致高度的值得想望这一不自然汉语。所教的是被渴望的程度、值得追求的性质，以吸引力；可取性覆盖现三句，不扩展性吸引义。",
+        "evidence": [
+          "desirability-noun"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "desirability 是表示某事物值得向往的性质或程度的名词；“值得想望”只表达性质，未体现名词含义，也导致第一句译文出现“高度的值得想望”的不成立搭配。",
+            "field": "meaning",
+            "senseId": "desirability",
+            "suggestion": "将释义改为“吸引力；值得向往的程度”，第一句相应改为“很强的吸引力意味着：人们想要这种产品，而不是避开它”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "值得想望是旧式、非名词化短释，导致高度的值得想望这一不自然汉语。所教的是被渴望的程度、值得追求的性质，以吸引力；可取性覆盖现三句，不扩展性吸引义。",
+          "evidence": [
+            "desirability-noun"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "desirability",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "disappearance",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0018.json",
+        "sha256": "64363634ea90d4c6b1b69c931e58ac8d8d4ec75fa7844339269e3580267834fa",
+        "entryHash": "75991502f8ac9fdd3459d3062c681084b88f2337b9f3018abfa38b36395d616a",
+        "objectSHA256": "49b0c7afd5bbff0ae2b11eb833fea5bdc4e1dd471c12574b9a4adf763ae3da71"
+      },
+      "newEntryHash": "d334c0bdad82d4bb4755ca9b7b98c36148a0bbdea5c8cc5675dbfe004753289c",
+      "newObjectSHA256": "ec523d285473abc7d40adf784066f53e1e8bced9eb22dbb87cbd6b8173cae787",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "该名词指从视野中消失的事件，不是观察者无法看见的能力或状态。以消失；隐没精确表达三句，原译句可保留。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "“看不见”表示无法看见的状态，未准确表达 disappearance 在这些例句中所指的消失或隐没这一事件。",
+            "field": "meaning",
+            "senseId": "disappearance",
+            "suggestion": "将释义改为“消失；隐没”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "该名词指从视野中消失的事件，不是观察者无法看见的能力或状态。以消失；隐没精确表达三句，原译句可保留。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "disappearance",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "disastrous",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0018.json",
+        "sha256": "64363634ea90d4c6b1b69c931e58ac8d8d4ec75fa7844339269e3580267834fa",
+        "entryHash": "c7bf4dda5b0943fc0bdbfb545eabbcd7973388639716e5921626317109ec4f07",
+        "objectSHA256": "a50db57c49e15d2be7920ff8f914848382736ab913bc6e97bd67d1844a3d1bb0"
+      },
+      "newEntryHash": "71fc1b959c78f2fd00f004d2142c00257144579b6cacd0db2cfbfd26c1ccaa3e",
+      "newObjectSHA256": "2c5a7aba72f09c893365f6082ae3fa1aeb0f838bbabcfeacb5e1e477d6b29dee",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "整个作物收成失败并伴随所有农场永久关闭，比一般歉收强得多。以全部绝收对应本句极端损失；不据此把所有 crop failure 都定义为绝对零产量。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "the entire crop failed 表示作物全部收成失败；“歉收”仅表示收成不好，弱化了全部损失的程度。",
+            "field": "translation",
+            "senseId": "disastrous",
+            "suggestion": "将“作物全部歉收”改为“作物全部绝收”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "整个作物收成失败并伴随所有农场永久关闭，比一般歉收强得多。以全部绝收对应本句极端损失；不据此把所有 crop failure 都定义为绝对零产量。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "disastrous",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "dismantle",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-initial.json",
+        "sha256": "398c470b497997f27574725f12e4c9ad6967bd25aca1568db6060a3931220c0a"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0144.json",
+        "sha256": "be7465b0e2c6e0820edeb2b93427f58499138d2c556a425e0d355677c599310d",
+        "entryHash": "c8fa7602268ab1faaa3ac1527c6f68c7e264b0f28d6948a7f72aadf3bf0c9d15",
+        "objectSHA256": "8a76dd1a2db5f4f1d1df5e70374bd9be909cbd3ca8fae7c564ff207259679715"
+      },
+      "newEntryHash": "ef4d000e8bdd426f710e1c2caf37dcb4b6fbaa1a25a53d7cbce9ec4c5ec437d2",
+      "newObjectSHA256": "2766625ecea834fb7d888e57a4c4c6113cdbf5bece8963847b72d6c2d234e3a3",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "拆除……的设备是另一种旧释，读作移走附属设备；当前三句均把机器本体拆成零件。以拆卸；拆开对应实际所教动词意义，身份和语境不变。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "“拆除……的设备”表示移除某物的设备，但三个例句均指把起重机、车床或泵本身拆成零部件，所教释义与实际用法不符。",
+            "field": "meaning",
+            "senseId": "dismantle",
+            "suggestion": "将释义改为“拆卸；拆开”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "拆除……的设备是另一种旧释，读作移走附属设备；当前三句均把机器本体拆成零件。以拆卸；拆开对应实际所教动词意义，身份和语境不变。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "dismantle",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "entertaining",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0022.json",
+        "sha256": "61eb8a4e8aeb2cf6fa74f19e3e8dd33e1b262b82c8018114d3ffa93706cc536b",
+        "entryHash": "5cd8e2a4160fdd685191249b8513306145a8f0a87698a37178ab795a7f46ced7",
+        "objectSHA256": "545d667bb98cb290c9805dd3bf1d16601904f5ad30385423a3c4120347067f1e"
+      },
+      "newEntryHash": "c67e4b5538a9ef37b136d627b35c94d7ddf1b4247b0408ffd806b6e131251da5",
+      "newObjectSHA256": "9991a64816490fe1e392efe22a8b2ed73b093650d6f64b6d2f2fe25d59f6508a",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "单数可数 performance 与后面的 one 对应，原 By entertaining performance 缺少限定词。加 an，保留其他语义；不改变 enjoyment 这一已选义。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "Inserting 'entertaining' leaves the singular count noun 'performance' without a determiner; 'one' later in the sentence confirms the countable reading.",
+            "field": "grammar",
+            "senseId": "entertaining",
+            "suggestion": "Change the opening to 'By an ____ performance, we mean one that…'."
+          },
+          "verdict": "confirmed-error",
+          "reason": "单数可数 performance 与后面的 one 对应，原 By entertaining performance 缺少限定词。加 an，保留其他语义；不改变 enjoyment 这一已选义。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [
+        {
+          "senseId": "entertaining",
+          "context": 3,
+          "originalCloze": "By ____ performance, we mean one that amuses the audience and makes watching it a pleasure.",
+          "cloze": "By an ____ performance, we mean one that amuses the audience and makes watching it a pleasure.",
+          "translation": "我们说表演使人愉快，是指它能逗乐观众，让观看成为一种享受。",
+          "chosen": [
+            "entertaining"
+          ],
+          "substitutions": [
+            {
+              "id": "entertaining",
+              "word": "entertaining",
+              "pos": "adj.",
+              "meaning": "使人愉快的",
+              "filled": "By an entertaining performance, we mean one that amuses the audience and makes watching it a pleasure.",
+              "plausible": true,
+              "reason": "An entertaining performance is naturally defined by amusement and enjoyable viewing."
+            },
+            {
+              "id": "intelligent",
+              "word": "intelligent",
+              "pos": "adj.",
+              "meaning": "聪明的；有智慧的",
+              "filled": "By an intelligent performance, we mean one that amuses the audience and makes watching it a pleasure.",
+              "plausible": false,
+              "reason": "Intelligent/odd/superior do not, by their normal meanings, define providing amusement and enjoyable viewing; superior additionally does not follow an. An invented local redefinition is not used to rescue it.",
+              "source": {
+                "file": "content/words/cet4-core25.json",
+                "sha256": "34a2e57b34b5f3fa30e2eaaad6e1b188cb22bba9c2331633076d48d3b4ca3abc",
+                "entryHash": "3de79fec0bcfffbaac5ce65514fdabbcd5108080a7eb7f7f481fdd9dc371a544"
+              }
+            },
+            {
+              "id": "odd",
+              "word": "odd",
+              "pos": "adj.",
+              "meaning": "奇怪的；奇数的",
+              "filled": "By an odd performance, we mean one that amuses the audience and makes watching it a pleasure.",
+              "plausible": false,
+              "reason": "Intelligent/odd/superior do not, by their normal meanings, define providing amusement and enjoyable viewing; superior additionally does not follow an. An invented local redefinition is not used to rescue it.",
+              "source": {
+                "file": "content/words/cet4-core19.json",
+                "sha256": "8376ae2ae93a6ce7e2a6106fdab639cb2741874a6d96dd7dab368e8eafa18e13",
+                "entryHash": "06988a29b4174e98bb89d5673e3fb60eb2a18297a80690e8a6bf5faabd4df105"
+              }
+            },
+            {
+              "id": "superior",
+              "word": "superior",
+              "pos": "adj.",
+              "meaning": "更好的；上级的",
+              "filled": "By an superior performance, we mean one that amuses the audience and makes watching it a pleasure.",
+              "plausible": false,
+              "reason": "Intelligent/odd/superior do not, by their normal meanings, define providing amusement and enjoyable viewing; superior additionally does not follow an. An invented local redefinition is not used to rescue it.",
+              "source": {
+                "file": "content/words/cet4-core23.json",
+                "sha256": "fe1fdc8e7313a44f83cb836ae231e0886c4f0819a3c896318be218f69ece987c",
+                "entryHash": "8cb2d3966eaa1262e2c865d32e63d505e668adc682e37e25d3014e77e0d0a7cd"
+              }
+            }
+          ]
+        }
+      ],
+      "strictCheck": {
+        "id": "entertaining",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "epidemic",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0094.json",
+        "sha256": "5f140b934dc5e1a6ef68c233ab56d71e8e037ff2f43212613da9b7d5f8a7302e",
+        "entryHash": "09416ee51a03192fa9e1abc1c18ea28dc48bb1b828ab0dc2f50f0b3cb2cfa126",
+        "objectSHA256": "53ccbdf50f744c77df34046e2329a0eb14443cfd060481d4265529cb06766fef"
+      },
+      "newEntryHash": "3d730f8cd670cf1e4f1a6b078c5fe5cbe7b2536a54658946eef62eba5cd97618",
+      "newObjectSHA256": "f32a6f67e4b5e7a5f5543311a8c3cdfa6fbf61b31b459cb75f264acd4b66a648",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "名词在当前三句指疾病大规模流行的事件，而非疾病本身。用流行；暴发，具体传染病限定由原三句和搭配给出。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "名词 epidemic 指疾病在某地区或人群中的流行、暴发，而不是传染病本身；三个例句教的都是流行事件。",
+            "field": "meaning",
+            "senseId": "epidemic",
+            "suggestion": "将释义“传染病”改为“（传染病的）流行；暴发”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "名词在当前三句指疾病大规模流行的事件，而非疾病本身。用流行；暴发，具体传染病限定由原三句和搭配给出。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "epidemic",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "extinction",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0118.json",
+        "sha256": "9b8a1de7c57806b46aea93506ea9c9a5bccd0ead459647583968a89e2e70defb",
+        "entryHash": "e75f661eca25e71b625dbffeee810ab02dd884cfa4e4356744b8a6356a04d229",
+        "objectSHA256": "081b193f6ab6b207dc9e17df718ff0b65c580d6d2c99eae29c7b942cab09976e"
+      },
+      "newEntryHash": "6d35873cd1552980ba57adfac5fec4283b988e575fe9fdffe4e91e218f2fc06e",
+      "newObjectSHA256": "84b5d05ab049341dd06fd1afd2053292d032853676e6aa180673f080f44f6adf",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "火的 extinction 是词典明确收录的 extinguishing，不是英语误用。原消失短释覆盖 C1/C3 但不能清楚解释 C2 的火熄灭；补齐熄灭，保留现三个用法，不增加新语境或生物学义。",
+        "evidence": [
+          "extinction-fire"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 2,
+            "detail": "此处 extinction 指火的“熄灭”，中文例句也如此翻译；仅有“消失”的义项释义没有覆盖这个实际教授的含义。",
+            "field": "meaning",
+            "senseId": "extinction",
+            "suggestion": "将释义补充为“消失；熄灭”。"
+          },
+          "verdict": "label-precision",
+          "reason": "火的 extinction 是词典明确收录的 extinguishing，不是英语误用。原消失短释覆盖 C1/C3 但不能清楚解释 C2 的火熄灭；补齐熄灭，保留现三个用法，不增加新语境或生物学义。",
+          "evidence": [
+            "extinction-fire"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "extinction",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "faulty",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0025.json",
+        "sha256": "9adf289e2ea816a18e6ce10cad1dd190efdefec2eb4a7723931fe57c8e60a2a3",
+        "entryHash": "4c3cd614b09421c4fdf64225a01311de272cde7694ecc9fa3329c1734b32c07e",
+        "objectSHA256": "20a4eef88922a05e267a9fba42edcd7c7a7d3bb695289d6c6af59e66864cfa49"
+      },
+      "newEntryHash": "ad8323155ea7be00a210857f0a2e1d3ae1a5f3cd831e406860df47ef11e5e3a4",
+      "newObjectSHA256": "ec5e76bc041607e9ccc965f5d7c694253368403a15e1b4e79c77f965582688aa",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "有过失的可作为旧词典宽泛释义，但当前对象均为证明、论证、计算，谈的是逻辑或数值错误，而非人的过错责任。改为有错误的并同步译文。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三句中的 faulty 均指证明、论证或计算有错误，而“有过失的”通常指有过错或责任，不能准确表达这里的逻辑或计算错误。",
+            "field": "meaning",
+            "senseId": "faulty",
+            "suggestion": "将释义改为“有错误的”。"
+          },
+          "verdict": "label-precision",
+          "reason": "有过失的可作为旧词典宽泛释义，但当前对象均为证明、论证、计算，谈的是逻辑或数值错误，而非人的过错责任。改为有错误的并同步译文。",
+          "evidence": []
+        },
+        {
+          "index": 1,
+          "originalFinding": {
+            "context": 1,
+            "detail": "证明自相矛盾说明其“有错误”，不是“有过失”。",
+            "field": "translation",
+            "senseId": "faulty",
+            "suggestion": "将“是有过失的”改为“是有错误的”。"
+          },
+          "verdict": "label-precision",
+          "reason": "有过失的可作为旧词典宽泛释义，但当前对象均为证明、论证、计算，谈的是逻辑或数值错误，而非人的过错责任。改为有错误的并同步译文。",
+          "evidence": []
+        },
+        {
+          "index": 2,
+          "originalFinding": {
+            "context": 2,
+            "detail": "论证的结论违背前提说明其“有错误”，不是“有过失”。",
+            "field": "translation",
+            "senseId": "faulty",
+            "suggestion": "将“是有过失的”改为“是有错误的”。"
+          },
+          "verdict": "label-precision",
+          "reason": "有过失的可作为旧词典宽泛释义，但当前对象均为证明、论证、计算，谈的是逻辑或数值错误，而非人的过错责任。改为有错误的并同步译文。",
+          "evidence": []
+        },
+        {
+          "index": 3,
+          "originalFinding": {
+            "context": 3,
+            "detail": "计算结果不正确应译为“有错误”，而非“有过失”。",
+            "field": "translation",
+            "senseId": "faulty",
+            "suggestion": "将“是有过失的”改为“是有错误的”。"
+          },
+          "verdict": "label-precision",
+          "reason": "有过失的可作为旧词典宽泛释义，但当前对象均为证明、论证、计算，谈的是逻辑或数值错误，而非人的过错责任。改为有错误的并同步译文。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "faulty",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "finalize",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0025.json",
+        "sha256": "9adf289e2ea816a18e6ce10cad1dd190efdefec2eb4a7723931fe57c8e60a2a3",
+        "entryHash": "0b57862f686ad38aaa37a85c3f86e6caa591ea063cdcaa1f7da4c1a1d2a3bf0e",
+        "objectSHA256": "96557bbbb6f25ad052c7bf3ce98e402e4d54239bfdad310ce8198439ad00cbfe"
+      },
+      "newEntryHash": "b2b3d93ac7a243c2928a75cda8346c315ac323937aee292e1c09e5cae267e0e9",
+      "newObjectSHA256": "efe1f8357271967c9340ad53932b38e00fcea55ec335a5a2f6f3712812b6f9f3",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "使结束并非完全没有 finish 的依据，但在计划、协议、日程语境容易误读成终止或取消。最终确定精确指完成最后细节后定稿；英文不改。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句中的 finalize 都指完成最后细节、最终确定计划、协议或日程；“使结束”容易误教为终止这些事项，未准确呈现所教用法。",
+            "field": "meaning",
+            "senseId": "finalize",
+            "suggestion": "将释义改为“最终确定；完成最后细节”。"
+          },
+          "verdict": "label-precision",
+          "reason": "使结束并非完全没有 finish 的依据，但在计划、协议、日程语境容易误读成终止或取消。最终确定精确指完成最后细节后定稿；英文不改。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "finalize",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "flexibility",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0026.json",
+        "sha256": "6cc324914f0371b94c0e5a10952f66d391673170d8519a604c9ac10e1c78aeb0",
+        "entryHash": "ffc7d5db812d43ca633ed5e095867f3c56a9853bbe8a8ef7a3307f8746fec312",
+        "objectSHA256": "c295ed1d0cf9bc1f534d65fcf11f536245b1f8d32c2a167358814ce4f6140a2d"
+      },
+      "newEntryHash": "3ba630a4286da2085aefba702c50b97af524aeb041cd1c72d8c990853a920497",
+      "newObjectSHA256": "207870d5aca02d0d4a696c2cfe5d9ef8330d418cc217ca5dff6251d40e17e493",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "弹性是常见宽泛译法，不是不存在的意思；本组三句只定义易弯曲而不断裂，没有描述恢复原形。材料学教学采用柔韧性避免与狭义 elasticity 混同。",
+        "evidence": [
+          "flexibility-bending"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "这些材料学例句讲的是易于弯曲而不断裂的柔韧性，不是形变后恢复原状的弹性。",
+            "field": "meaning",
+            "senseId": "flexibility",
+            "suggestion": "将释义改为“柔韧性；可弯曲性”。"
+          },
+          "verdict": "label-precision",
+          "reason": "弹性是常见宽泛译法，不是不存在的意思；本组三句只定义易弯曲而不断裂，没有描述恢复原形。材料学教学采用柔韧性避免与狭义 elasticity 混同。",
+          "evidence": [
+            "flexibility-bending"
+          ]
+        },
+        {
+          "index": 1,
+          "originalFinding": {
+            "context": 1,
+            "detail": "此处按弯曲而不断裂定义 flexibility，译为“弹性”混淆了柔韧性与弹性。",
+            "field": "translation",
+            "senseId": "flexibility",
+            "suggestion": "将“橡胶的弹性”改为“橡胶的柔韧性”。"
+          },
+          "verdict": "label-precision",
+          "reason": "弹性是常见宽泛译法，不是不存在的意思；本组三句只定义易弯曲而不断裂，没有描述恢复原形。材料学教学采用柔韧性避免与狭义 elasticity 混同。",
+          "evidence": [
+            "flexibility-bending"
+          ]
+        },
+        {
+          "index": 2,
+          "originalFinding": {
+            "context": 2,
+            "detail": "测量断裂前的弯曲幅度是在说明柔韧性，不能据此称为测量弹性。",
+            "field": "translation",
+            "senseId": "flexibility",
+            "suggestion": "将“测量其弹性”改为“测量其柔韧性”。"
+          },
+          "verdict": "label-precision",
+          "reason": "弹性是常见宽泛译法，不是不存在的意思；本组三句只定义易弯曲而不断裂，没有描述恢复原形。材料学教学采用柔韧性避免与狭义 elasticity 混同。",
+          "evidence": [
+            "flexibility-bending"
+          ]
+        },
+        {
+          "index": 3,
+          "originalFinding": {
+            "context": 3,
+            "detail": "能够弯曲而不开裂、与刚性相对的性质是柔韧性；“弹性”还涉及恢复形状，原句未表达这一点。",
+            "field": "translation",
+            "senseId": "flexibility",
+            "suggestion": "将“叫作弹性”改为“叫作柔韧性”。"
+          },
+          "verdict": "label-precision",
+          "reason": "弹性是常见宽泛译法，不是不存在的意思；本组三句只定义易弯曲而不断裂，没有描述恢复原形。材料学教学采用柔韧性避免与狭义 elasticity 混同。",
+          "evidence": [
+            "flexibility-bending"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "flexibility",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "from",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-functional-0018.json",
+        "sha256": "d5ec43702111587791c17c936188a89da12ebe6c9a7d556cb27fbd8c35664df3",
+        "entryHash": "eecbe1b1cae3c59c9bdb6c8ebe3f269434cecca2820afbcc86fb41ae2b51c9eb",
+        "objectSHA256": "300fe01be5c93764e657421fa7889c2fe0b08348ced304ba098f2326bcf3fbd2"
+      },
+      "newEntryHash": "3fda48340cb8295f1879139762e718c9e74e15a30250798faee05442208771dd",
+      "newObjectSHA256": "88e05a6a99683d3050be8c6d4e460f14ebdd95adeafee00a47f16f8bc008bd13",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "保留英美弱读 /frəm/ 及美式强读 /frʌm/。标准英式强读为 /frɒm/，原 UK 将美式形式放进强读栏，依 Cambridge/Oxford 纠正。",
+        "evidence": [
+          "from-uk-strong"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "The UK transcription lists /frʌm/ as the strong form; the standard British strong form is /frɒm/. The weak form /frəm/ is correct.",
+            "field": "metadata",
+            "senseId": "from",
+            "suggestion": "Change the UK IPA to /frəm; frɒm/."
+          },
+          "verdict": "confirmed-error",
+          "reason": "保留英美弱读 /frəm/ 及美式强读 /frʌm/。标准英式强读为 /frɒm/，原 UK 将美式形式放进强读栏，依 Cambridge/Oxford 纠正。",
+          "evidence": [
+            "from-uk-strong"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "from",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "glider",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0078.json",
+        "sha256": "8936e2762e1d9fd5cd995067ec5bbde2bff0b219079ce73f3829be2e69aab9df",
+        "entryHash": "01702dd4f8562b35436d76fd197c4923c19689ad888789f8bd1557282b80ecc5",
+        "objectSHA256": "5a97de556207fdee36f228a30db6d936566f768c1cdc5899a8f18c655786fa3c"
+      },
+      "newEntryHash": "01702dd4f8562b35436d76fd197c4923c19689ad888789f8bd1557282b80ecc5",
+      "newObjectSHA256": "5a97de556207fdee36f228a30db6d936566f768c1cdc5899a8f18c655786fa3c",
+      "changed": false,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "retained-valid",
+        "reason": "已找到超出泛指滑行者的直接专指证据：Collins 页面美国英语第4义明确 a person who pilots a glider。当前三句明确选择驾驶员义，故来源缺失疑问已解决；不因为飞机义更常见便自动改义。此证据不宣称驾驶员义是全词唯一意义或最常见默认义。",
+        "evidence": [
+          "glider-person"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句都将 glider 明确定义为滑翔机驾驶员。泛指“滑行的人或物”的用法不足以单独确认这一专指驾驶员的词义；现有材料没有提供该专门用法的来源。",
+            "field": "meaning",
+            "senseId": "glider",
+            "suggestion": "核实并提供 glider 专指“滑翔员／滑翔机驾驶员”的词典或专业来源；若无法证实，改教“滑翔机”，并相应修改三个例句及译文。"
+          },
+          "verdict": "retained-valid",
+          "reason": "已找到超出泛指滑行者的直接专指证据：Collins 页面美国英语第4义明确 a person who pilots a glider。当前三句明确选择驾驶员义，故来源缺失疑问已解决；不因为飞机义更常见便自动改义。此证据不宣称驾驶员义是全词唯一意义或最常见默认义。",
+          "evidence": [
+            "glider-person"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": null,
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "hazard",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0033.json",
+        "sha256": "210ff3a6df5d722bc692ccd459e947683fb95549eddfe4dd0a0b7a7b60a779b9",
+        "entryHash": "c05fee6dc1b517116ad7b4248150386621e5e1f07cd1b5da916b26b1af61366e",
+        "objectSHA256": "8c9a1bb1cd0490d1986fc306ae822d1073f0ddcd7f64a1d670c23dc61ed41272"
+      },
+      "newEntryHash": "ce815d327b5b18cf8786461da074016de01a988cae103f7fde24594c622b3d48",
+      "newObjectSHA256": "d167883cda9c6d403ef76b4e36c1979590254f9a031b667c0d2059d7c962dd68",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "at hazard 是词典收录的处于危险之中，当前名词指风险，不是主动冒险的动作。改为危险；风险，保留原正确的中文句意和正式搭配。",
+        "evidence": [
+          "hazard-risk"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句中的 at hazard 均表示“处于危险之中”；hazard 在此是名词“危险、风险”，不是承担风险的行为“冒险”。",
+            "field": "meaning",
+            "senseId": "hazard",
+            "suggestion": "将释义“冒险”改为“危险；风险”。"
+          },
+          "verdict": "label-precision",
+          "reason": "at hazard 是词典收录的处于危险之中，当前名词指风险，不是主动冒险的动作。改为危险；风险，保留原正确的中文句意和正式搭配。",
+          "evidence": [
+            "hazard-risk"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "hazard",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "hibernate",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0146.json",
+        "sha256": "c760c6c2539c819f077f49283f3a5bf87f41d73febe6d25a4067c5315d25147e",
+        "entryHash": "3d3c6ec3a98a8f76b297b428d271a3db3d345cceb0bf95d1c6bde4a9ad44d152",
+        "objectSHA256": "d40fcf83f73b2c53a91e25c1b4e6b9c01bf4bcf0bd9b432afbc85f4b95d7f393"
+      },
+      "newEntryHash": "e150cfe5e66060fd03e643dc417d37c57c3ce01d7df5428dd6b33eb942761ab2",
+      "newObjectSHA256": "f90b15cdd27ad1f76847b73a6a193f3270130b88d683a8ca1630ecb5f3622890",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "三个例句均有深度休眠或 dormant 事实。单写过冬也可指迁徙、保暖等，不足以表达动词的冬眠义。修短释并让译文直接对应。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句均指动物通过休眠度过冬季；“过冬”本身不包含休眠这一关键含义，容易误教为一般的度过冬天。",
+            "field": "meaning",
+            "senseId": "hibernate",
+            "suggestion": "将释义改为“冬眠”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "三个例句均有深度休眠或 dormant 事实。单写过冬也可指迁徙、保暖等，不足以表达动词的冬眠义。修短释并让译文直接对应。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "hibernate",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "hibernation",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0078.json",
+        "sha256": "8936e2762e1d9fd5cd995067ec5bbde2bff0b219079ce73f3829be2e69aab9df",
+        "entryHash": "54f5c245e5ad4e74306ecf1fb18665f10e91f1d73863a570e0674d41e7c07be8",
+        "objectSHA256": "6701204c394844e61a61e10c49998170ae20deeacf0e2f74ec2996416a41e088"
+      },
+      "newEntryHash": "e4937bbe22593d7ac03e0f8c0b48b4c4b43a5cd18127505651fb6cbbcb17f468",
+      "newObjectSHA256": "43dd8a191d2ad67841ea14efac98fc13c14c738cc0442d0b05570d19205c145e",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "这里是明确的冬季休眠状态，过冬过宽；改为冬眠并去除旧译冬眠过冬的赘复，不动英语或身份。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "这里指体温、心率下降的冬季休眠状态，而不是一般意义上的“过冬”。",
+            "field": "meaning",
+            "senseId": "hibernation",
+            "suggestion": "将释义改为“冬眠”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "这里是明确的冬季休眠状态，过冬过宽；改为冬眠并去除旧译冬眠过冬的赘复，不动英语或身份。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "hibernation",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "icy",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0030.json",
+        "sha256": "40e420585aa46967d5324bf033a65c37d7fd29fed9b1f8f6e29cc1fc08e4e1e7",
+        "entryHash": "b8a6f342c6e713d707416e99fa3879f12f3ce6b425dbd38b83885348319483de",
+        "objectSHA256": "cbfc0f8fe94cf69ded39446a795d2c8ac8480b1c338f64384cadd970e9801cb1"
+      },
+      "newEntryHash": "8172a4ed8267a3236646ea16cd8f7ff3e40cc38eb5a5a441bf9aa539909f63a4",
+      "newObjectSHA256": "ec052a1ad8d1dc2003c4018791ee275eb6296052096df445b55fe79a89e6005e",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "冰的是过宽短释，容易误解为由冰制成。当前三句都是原表面被雨水冻结形成冰层，故精确为结冰的；覆有冰的；现译文已经准确。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句中的 icy 都表示表面结冰或覆有冰，并非表示材质的“冰的”。当前释义没有准确呈现实际教授的义项。",
+            "field": "meaning",
+            "senseId": "icy",
+            "suggestion": "将释义改为“结冰的；覆有冰的”。"
+          },
+          "verdict": "label-precision",
+          "reason": "冰的是过宽短释，容易误解为由冰制成。当前三句都是原表面被雨水冻结形成冰层，故精确为结冰的；覆有冰的；现译文已经准确。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "icy",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "implicit",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0157.json",
+        "sha256": "7c6ec7ff9c11c813d43598538a98c03bd100c44897addd7582dadbc885fcdba8",
+        "entryHash": "2e89b6753ab62dfba8b8fd7a2cfe60b502ea72ac03769e5d4c63e8e03c851280",
+        "objectSHA256": "1e1a421b3236e78d8371d47ef1742e9b63dde6d95bd3b6c858c0d6291abf3508"
+      },
+      "newEntryHash": "a29dbb9420356c4c6548a9cc7c0a527a247d8875effd2ac03098f93540e48258",
+      "newObjectSHA256": "001962805b06c251cd576a05df3498abb44340683a7723b50e21855098b40809",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "原文没有指定接受者是读者。该词也可用于口头批评；删去读者保留推断，属于指称精度修订，不是 implicit 的词义错误。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "英文只说含义留待推断，没有指定由读者推断；译文增加了“读者”这一指称。",
+            "field": "translation",
+            "senseId": "implicit",
+            "suggestion": "将“其含义留待读者推断”改为“其含义留待推断”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "原文没有指定接受者是读者。该词也可用于口头批评；删去读者保留推断，属于指称精度修订，不是 implicit 的词义错误。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "implicit",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "irritate",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add1.json",
+        "sha256": "b879e66a80556210b396ebde686203294ea832dca73babcbdec4a440963f2dcf"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0147.json",
+        "sha256": "a8c2f759d7357a4d8a82c7e8394973238d1b131f117598e0372c07c46289b0b3",
+        "entryHash": "5ccfeccaaaf62eb70da43a1f6a6d9c3d4fd01873d31de9cf77551bc1b3e43119",
+        "objectSHA256": "76179d99447f45573a07876f6b35bcb885e6a38910d28090ebef5b43dea50e28"
+      },
+      "newEntryHash": "c567fedb3b978f142b75a3df3410bc470f29bdc525709cb3dd848e35feb93fa7",
+      "newObjectSHA256": "401f7a35abbceff269ff246d53a3dea77f8044ada825c0c34d778a88cdee0d46",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "sister 未注明长幼；使用姊妹并由她保持单数指向，避免新增姐姐这一年龄关系。英语、动词意义和形态无需改动。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 2,
+            "detail": "sister 未说明年龄关系，译成“姐姐”增加了她比他年长的信息。",
+            "field": "translation",
+            "senseId": "irritate",
+            "suggestion": "将“姐姐”改为“姐妹”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "sister 未注明长幼；使用姊妹并由她保持单数指向，避免新增姐姐这一年龄关系。英语、动词意义和形态无需改动。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "irritate",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "infringe",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0146.json",
+        "sha256": "c760c6c2539c819f077f49283f3a5bf87f41d73febe6d25a4067c5315d25147e",
+        "entryHash": "bc4d239375e0adbd01723b6e86314e4f50e6b366a077526fe1051424c230b7a8",
+        "objectSHA256": "8a736e0524f131a0eced6fda54ae18b06330655016bdd36d7afa95e3ae656ebc"
+      },
+      "newEntryHash": "13dfa925e0ad1a808e3ac7c182721a46f30004caa87e861e9af33a7e17f9fa57",
+      "newObjectSHA256": "b100ca12fd979a34fdef611873bc14093f77007ff2a72524e5ad320e31a1cfc7",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "破坏是过宽短释；三句明确指版权、隐私权和专利权，精确为侵犯（权利），并非物理毁坏。原英语和译文已匹配，不修改。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句中的 infringe 都表示侵犯版权、隐私权或专利权；所教释义“破坏”没有准确呈现这里的法律侵权义。",
+            "field": "meaning",
+            "senseId": "infringe",
+            "suggestion": "将释义改为“侵犯（权利）”。"
+          },
+          "verdict": "label-precision",
+          "reason": "破坏是过宽短释；三句明确指版权、隐私权和专利权，精确为侵犯（权利），并非物理毁坏。原英语和译文已匹配，不修改。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "infringe",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "intrigue",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0099.json",
+        "sha256": "45da2e1eafa21815f5dc0b508b0a961d9b6931cdf783dd9e6cbaae5005b2c989",
+        "entryHash": "26e797d7300883361a60a030b2725396fd005ceeb48133b42d15f1e1dc0b9485",
+        "objectSHA256": "f7e2c52172766ce4c8fd691e0c2bd753b5fbd54b5cb1d2285933c6fbc50c4c24"
+      },
+      "newEntryHash": "0ec67d99dd25b5b52bb716217ae22140f73236a1f17230c837ab8282ae9d3a24",
+      "newObjectSHA256": "672b14dac2a44f34739bfa191b970e8e86dc2956791bc8f28d8654e13b6d351d",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "replace the queen 未指定继任者的性别；以让他人取代女王保留替换意图，不擅自规定继任者也是女王。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "replace the queen 只说明要替换现任女王，未说明继任者也是女性；“另立女王”增加了继任者的性别信息。",
+            "field": "translation",
+            "senseId": "intrigue",
+            "suggestion": "将“密谋另立女王”改为“密谋让他人取代女王”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "replace the queen 未指定继任者的性别；以让他人取代女王保留替换意图，不擅自规定继任者也是女王。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "intrigue",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "jewel",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0038.json",
+        "sha256": "240925244c8bc066632c75a2ef56747f6ff49ec57bad3560fee72f415d4022a9",
+        "entryHash": "1dc9e57caa32411ecac2733cd074d901a8c3f60608598024157f5eb3b8f6048d",
+        "objectSHA256": "fc428aa366462681864dd225a082fad57a81c20192cb81c07643ab1c1843eda9"
+      },
+      "newEntryHash": "04d8a768050dadd98051a11c673e40922d0c9c1167f86089b9b88ed566b32778",
+      "newObjectSHA256": "afa3ee50bcfcc9e4d6b84886a113f6d46b90e3e10d66d3063935ec8ed1a60e73",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "precious stone 没有另行限定天然来源；删天然以保留原显式信息，不把合成与天然宝石的鉴定问题引入本例。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "英文 precious stone 未说明宝石必须是天然的；译文增加了“天然”这一来源限定。",
+            "field": "translation",
+            "senseId": "jewel",
+            "suggestion": "将“这颗宝石是珍贵的天然石头”改为“这颗宝石是珍贵的宝石”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "precious stone 没有另行限定天然来源；删天然以保留原显式信息，不把合成与天然宝石的鉴定问题引入本例。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "jewel",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "jewellery",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0119.json",
+        "sha256": "b31bd7c2bb1d1b5a6ada4f6aa5ad77946cd6ee8c027c47fd76fe00ea878ade86",
+        "entryHash": "90f085db28f449a6445c60aae6fe78096db516759ff54aaa72fcdf8e23230f77",
+        "objectSHA256": "32b0658d089fcea4886d0187706034347fd75de2514faf8f1233752ffabf6724"
+      },
+      "newEntryHash": "48062c03a733a3d2734422b6ccf65bfad776c5fd0f74bb5b21ba53189768d3ea",
+      "newObjectSHA256": "93a7cc5942d60f1ee7769bc4afdb76b18d012eaf7075027fa9f2e53060f5ef13",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "jewellery 是佩戴的首饰集合，不是未经镶嵌的宝石材料。三句均含项链、耳环或手链，采用珠宝首饰，原译文已表达饰品。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "jewellery 指佩戴的珠宝首饰，不是作为材料或单颗石头的“宝石”；三个语境均在讲首饰。",
+            "field": "meaning",
+            "senseId": "jewellery",
+            "suggestion": "将释义“宝石”改为“珠宝首饰”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "jewellery 是佩戴的首饰集合，不是未经镶嵌的宝石材料。三句均含项链、耳环或手链，采用珠宝首饰，原译文已表达饰品。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "jewellery",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "junction",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0099.json",
+        "sha256": "45da2e1eafa21815f5dc0b508b0a961d9b6931cdf783dd9e6cbaae5005b2c989",
+        "entryHash": "7fb19b52be49b5159dd0b0c84029a22e013268d0d896bb3be7366285d961a1a1",
+        "objectSHA256": "020150c47fe5441d6d84a2f97f742a0c477fc276e5fa6aaca93bc5afd199642d"
+      },
+      "newEntryHash": "82e0937057a9cc462022c36725742d8ed8f42e37ed746472c11301a6832ce604",
+      "newObjectSHA256": "9b09c149936c006ab87fff2bb470ae7f4269826dc1fd6bf1f04860ed09ed8e53",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "连接是可接受的宽泛旧短释，但三句均明确 point，即电线、管道或神经相接的位置。精确为连接处；接合点，不把这说成该词从无连接义。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句中的 junction 都指电线、管道或神经相接的位置，而非连接这一动作或关系；释义“连接”未准确体现所教的地点义。",
+            "field": "meaning",
+            "senseId": "junction",
+            "suggestion": "将释义改为“连接处；接合点”。"
+          },
+          "verdict": "label-precision",
+          "reason": "连接是可接受的宽泛旧短释，但三句均明确 point，即电线、管道或神经相接的位置。精确为连接处；接合点，不把这说成该词从无连接义。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "junction",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "knowhow",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0039.json",
+        "sha256": "6ac2d3215686cc84b23644e858cb12bdc891716bf204b6b7c1788c8557ba3630",
+        "entryHash": "4716d29fcc271f60a110640677fba3a3a58afc5081f09ec19a4e455304fe6aa1",
+        "objectSHA256": "e1e3b383e5eaa5005e861f6164b0907ed35cc0f78ed8f9dfe51d5c88ab131558"
+      },
+      "newEntryHash": "0a00edea446e4e33ca3b101f8f27809e94064bc8ee972b1bdd0b0d5dd3413a3e",
+      "newObjectSHA256": "6145f95f4fd9005370c7532c215e569828873d74718d711defd152fe6372fd3f",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "实际装配、维修、焊接的 knowhow 是操作知识和技能，不是情报。改短释和三处译文；原拼写、身份及英文句均不变。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "knowhow 指实际操作知识、技能或诀窍，不是“情报”。",
+            "field": "meaning",
+            "senseId": "knowhow",
+            "suggestion": "将释义改为“实用知识；技术诀窍”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "实际装配、维修、焊接的 knowhow 是操作知识和技能，不是情报。改短释和三处译文；原拼写、身份及英文句均不变。",
+          "evidence": []
+        },
+        {
+          "index": 1,
+          "originalFinding": {
+            "context": 1,
+            "detail": "technical knowhow 是技术操作知识，而非技术情报。",
+            "field": "translation",
+            "senseId": "knowhow",
+            "suggestion": "将“技术情报”改为“技术诀窍”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "实际装配、维修、焊接的 knowhow 是操作知识和技能，不是情报。改短释和三处译文；原拼写、身份及英文句均不变。",
+          "evidence": []
+        },
+        {
+          "index": 2,
+          "originalFinding": {
+            "context": 2,
+            "detail": "practical knowhow 指维修方面的实际知识或技能，“实用情报”未准确表达该义。",
+            "field": "translation",
+            "senseId": "knowhow",
+            "suggestion": "将“维修水泵的实用情报”改为“维修水泵的实用诀窍”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "实际装配、维修、焊接的 knowhow 是操作知识和技能，不是情报。改短释和三处译文；原拼写、身份及英文句均不变。",
+          "evidence": []
+        },
+        {
+          "index": 3,
+          "originalFinding": {
+            "context": 3,
+            "detail": "培训传授的是技术操作知识，不是情报。",
+            "field": "translation",
+            "senseId": "knowhow",
+            "suggestion": "将“传授技术情报”改为“传授技术诀窍”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "实际装配、维修、焊接的 knowhow 是操作知识和技能，不是情报。改短释和三处译文；原拼写、身份及英文句均不变。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "knowhow",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "lottery",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0100.json",
+        "sha256": "9078d810d981fece64443b55eadbf5da010fd161060b9fad41b143f7ebb70261",
+        "entryHash": "0be22207ceb7551b6ee6b38ac2385f1e82471e4b2a31cd364944a29072bfa796",
+        "objectSHA256": "09144d6e8ccd9bb3fb5bc7cab8e1b1899bb336f87d6cd2a8aa5bf2ca3e5d45ff"
+      },
+      "newEntryHash": "ee12102e6467a3003e94c4f31672e75de95030482fa84dbb7300da6f9dc67df3",
+      "newObjectSHA256": "c863860ad5f0313fc83987b483b9d054c41fa7428465c6d59f1ef8d740360679",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "现三句都是 lottery ticket，实体票是整个复合名词而不是 lottery 单独所指。用彩票抽奖说明活动，并在译文将完整词组译作彩票；不改英语。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个语境中的 lottery 都修饰 ticket，指彩票抽奖活动；表示“奖券”的是整个 lottery ticket，而不是 lottery 本身。",
+            "field": "meaning",
+            "senseId": "lottery",
+            "suggestion": "将释义改为“彩票抽奖；彩票博彩”。"
+          },
+          "verdict": "label-precision",
+          "reason": "现三句都是 lottery ticket，实体票是整个复合名词而不是 lottery 单独所指。用彩票抽奖说明活动，并在译文将完整词组译作彩票；不改英语。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "lottery",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "memo",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0120.json",
+        "sha256": "2ff83027739c30ddc2586234c7fa6d3b78bba2244d16b07f0c93eb4ea8c85c21",
+        "entryHash": "d08e817a1c55209829cee2d7c0eb8b7c99b91d485fae36ee4e0be695e972ce1c",
+        "objectSHA256": "9551537cc58731e46b5bbe427671d5d4a8ead05c59a89d3c36cbc2ff2ed11738"
+      },
+      "newEntryHash": "a42b74d3fe18e8e40a3a2ca9468078fc6f13e6328b397699d8d0bfd3d6fe8b69",
+      "newObjectSHA256": "e8c0151f3a93b32aaacde163ea9e402315ad646574a4f51829179ff5664bb33f",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "clarification-edit",
+        "reason": "原译的办公通知事实和名称并未错，只是省略短词与长词的关系。补回 memorandum 作为全称，但不照抄建议中的目标词 memo，以免中文译文泄露填空答案。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "译文遗漏了 memo 是 memorandum 的缩写这一明确的词汇事实。",
+            "field": "translation",
+            "senseId": "memo",
+            "suggestion": "改为“经理发了一份备忘录（memo 是 memorandum 的缩写），公布新的办公时间。”"
+          },
+          "verdict": "clarification-edit",
+          "reason": "原译的办公通知事实和名称并未错，只是省略短词与长词的关系。补回 memorandum 作为全称，但不照抄建议中的目标词 memo，以免中文译文泄露填空答案。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "memo",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "mentor",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0101.json",
+        "sha256": "9a41905501e99c46ec4e886fcb0bcccabdf9402038ef14f12d9e7773a604bb02",
+        "entryHash": "15c54623a23a415c62415b33bb09fa73bdf453e2920d5f25882f098a7d131072",
+        "objectSHA256": "5610f8f1161a386af4baf858c9d9b125c23ec04c5cf17f97443e70989e2383b6"
+      },
+      "newEntryHash": "4e914e6e4fff69f35c1a57f43d6272617e6270d11ec40cdbb1a20119d7e18ca0",
+      "newObjectSHA256": "c8ce03f1f86c67e725b6ddf7d418c41bfec3d345cafccfa2d9210ddff326ce67",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "guided 表示已经给予指导，不必保证项目已经完成。删去完成这一结果推定，保留过去发生的指导。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "guided her first laboratory research project 只说明指导了该项目，未说明项目已完成；“指导她完成了”添加了完成结果。",
+            "field": "translation",
+            "senseId": "mentor",
+            "suggestion": "将“指导她完成了第一个实验室研究项目”改为“指导了她的第一个实验室研究项目”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "guided 表示已经给予指导，不必保证项目已经完成。删去完成这一结果推定，保留过去发生的指导。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "mentor",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "mother",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-editorial-nva-0005.json",
+        "sha256": "1666e9e0454a1487e149492d2ce1fc01de0dc9a1bf5a12b1a371b7955bcbe3d0",
+        "entryHash": "2916eafe1c8754891921f4d7e6b593a57f4d068d65f8fc753c034bad6768f993",
+        "objectSHA256": "117a84d3e3974b51d964f20878eca00a57cb34c0ad6f8bec4a789d990716bf9d"
+      },
+      "newEntryHash": "adb8236b45003a1f488ddf6b156066e0b112bfc2e5c5238f44b16f5e31e2e38b",
+      "newObjectSHA256": "1fcd03686c486420fde545f4a1e016b2e1ff8a0fa9890927e02b92f48b8569a4",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "brother 未给长幼，使用兄弟并由两个孩子及我保持单数兄弟指向，不擅加哥哥。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "brother 未说明年龄长幼，译为“哥哥”增加了原文没有的信息。",
+            "field": "translation",
+            "senseId": "mother",
+            "suggestion": "将“我哥哥和我”改为“我的兄弟和我”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "brother 未给长幼，使用兄弟并由两个孩子及我保持单数兄弟指向，不擅加哥哥。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "mother",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "nerve",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0048.json",
+        "sha256": "585bf802ab0c620513e499fdf1847a69fb9616026939ca758841864af5efa019",
+        "entryHash": "5df5189901fe5a5ac88eefa417e636373742148859a4dcc10e215968c46a8aab",
+        "objectSHA256": "795076aff048e3a7521b7693dd6f6979d6d543c0c11fe6c0f2860b09e5ba7675"
+      },
+      "newEntryHash": "6cf82dc755001893e092f6cefe6ff8eb55d6f32b62c651701c6ef98cd15a398c",
+      "newObjectSHA256": "4c2c03812899ed41098d0e28eae00f05db4673256a795d9b1bf7d9ed939a1441",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "单数 hold/keep/lose one’s nerve 是压力下的胆量或镇定，精神过于泛化，lost his nerve 也不必是精神慌乱。释义和三句译文同步到实际义。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句中的单数 nerve 表示面对危险或压力时的勇气、胆量或镇定，不是泛指“精神”。",
+            "field": "meaning",
+            "senseId": "nerve",
+            "suggestion": "将释义改为“勇气；胆量；镇定”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "单数 hold/keep/lose one’s nerve 是压力下的胆量或镇定，精神过于泛化，lost his nerve 也不必是精神慌乱。释义和三句译文同步到实际义。",
+          "evidence": []
+        },
+        {
+          "index": 1,
+          "originalFinding": {
+            "context": 3,
+            "detail": "lost his nerve 表示失去勇气、胆怯，并不必然表示“精神慌乱”。",
+            "field": "translation",
+            "senseId": "nerve",
+            "suggestion": "改为“他在悬崖边失去了勇气，怎么也无法让自己跳下去。”"
+          },
+          "verdict": "confirmed-error",
+          "reason": "单数 hold/keep/lose one’s nerve 是压力下的胆量或镇定，精神过于泛化，lost his nerve 也不必是精神慌乱。释义和三句译文同步到实际义。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "nerve",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "nicety",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0042.json",
+        "sha256": "ab9320b06523e26cd56a3d154d06c9c92f1be339a9ea4fee6a623ce22d53bcb4",
+        "entryHash": "762676c68ca634ff344f2727d7aac0523f20a52ca104a62bfa1fa645fe82b854",
+        "objectSHA256": "d9ce99c023f8ef9a61191a64ef33a8d56e96ba6d89819acfce0bb67d87d831c5"
+      },
+      "newEntryHash": "bdcbb605650a7693518d8594ac5672c6590970f85ef8816dd8229b006a61020e",
+      "newObjectSHA256": "7b4f1eed1e51fad6b2993a04b43df8c033d44a4ae8f47995aa31328f30e9c678",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "小小的额外舒适细节有 Merriam-Webster 的 elegant/delicate/civilized feature 直接依据。原美好是抽象性质，现三句是可数的小细节或讲究；精确短释而不否定其真实愉悦义。",
+        "evidence": [
+          "nicety-feature"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "这些例句中的 nicety 指令人愉悦的小细节或额外享受，不是抽象的“美好”。",
+            "field": "meaning",
+            "senseId": "nicety",
+            "suggestion": "将释义改为“令人愉悦的小细节；小讲究”。"
+          },
+          "verdict": "label-precision",
+          "reason": "小小的额外舒适细节有 Merriam-Webster 的 elegant/delicate/civilized feature 直接依据。原美好是抽象性质，现三句是可数的小细节或讲究；精确短释而不否定其真实愉悦义。",
+          "evidence": [
+            "nicety-feature"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "nicety",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "object",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-secondary-closeout-generate-published-plain-9d953b76-0001.json",
+        "sha256": "0d870ed5d7dd41acbd96e9203f1c32855d422bd87844e4663a358a83c689ce10",
+        "entryHash": "31a14a709c92f947937fb0eb26678dc02beaf45eea90b66d8193556899d36348",
+        "objectSHA256": "0c5db59ef3370a2f66805036ccbf87e5487ed2126b25bdeae744e02faeac82b0"
+      },
+      "newEntryHash": "31a14a709c92f947937fb0eb26678dc02beaf45eea90b66d8193556899d36348",
+      "newObjectSHA256": "0c5db59ef3370a2f66805036ccbf87e5487ed2126b25bdeae744e02faeac82b0",
+      "changed": false,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "retained-valid",
+        "reason": "solid 除固态、实体外，也有物体坚固、结实的正常义。This solid object 允许该义；钢制和无活动部件是后续描述，而不是译者从材料推导出坚固。当前未明说液态/气态对比或排他定义，不能硬判原译错，保留。",
+        "evidence": [
+          "solid-strong"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 2,
+            "detail": "“solid”在此描述物体的实体或固态性质，并不表示“坚固”；钢制且没有活动部件也不保证物体坚固。",
+            "field": "translation",
+            "senseId": "object",
+            "suggestion": "将“这个坚固的物体”改为“这个固体物件”。"
+          },
+          "verdict": "retained-valid",
+          "reason": "solid 除固态、实体外，也有物体坚固、结实的正常义。This solid object 允许该义；钢制和无活动部件是后续描述，而不是译者从材料推导出坚固。当前未明说液态/气态对比或排他定义，不能硬判原译错，保留。",
+          "evidence": [
+            "solid-strong"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": null,
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "old",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0049.json",
+        "sha256": "b9e60b3a99e4f7756170a1cba67d4ba131d194d8e62d14e49aeb800821665571",
+        "entryHash": "a0d73500516c0e6b86387ec63b71797928165934b02f49d691bf4b365c4fe021",
+        "objectSHA256": "f4fd275d1f76a8a502bec398142660001afe21211998a300f84d4cb5a15adc6f"
+      },
+      "newEntryHash": "2b02181252ec97736ac7e2b80c6eaf845ecc5ae96b98c74f4eb9ed8398744c50",
+      "newObjectSHA256": "e9f4640d2943617be4e95085af4b014293d3706992bce1081b257cf5450da6b2",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "老的是该形容词的真实常用义；但当前三句均是数字加 years old 的年龄结构，不意味着所有采用该结构的人都老。将本教学短释精确为……岁的，不改变既正确的年龄译文。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "三个例句中的 old 均用于“数字 + years old”表示年龄，并非表示“老的”；现有中文释义未覆盖实际教授的用法。",
+            "field": "meaning",
+            "senseId": "old",
+            "suggestion": "将释义改为“……岁的（用于表示年龄）”。"
+          },
+          "verdict": "label-precision",
+          "reason": "老的是该形容词的真实常用义；但当前三句均是数字加 years old 的年龄结构，不意味着所有采用该结构的人都老。将本教学短释精确为……岁的，不改变既正确的年龄译文。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "old",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "organic",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0160.json",
+        "sha256": "56508be93ad50dafb3a810131e8eb313259a55b1ce9092de87b3ab2ae6999997",
+        "entryHash": "dfb2f01b292bdb1d6079e757757cc8ab54b2f6105f191e3da0df17feca123495",
+        "objectSHA256": "acbb96ae63652635a73165ad9408434b3a9fa00bf1ebab4c9c162a4a17f2792f"
+      },
+      "newEntryHash": "c9711e3d72377338c4ae261042ebe937295d419dc51bd362cfef25fff3d5df42",
+      "newObjectSHA256": "c2381555c9aa658cda493e125f6318e0929f8ec7f9ff1bdfcf1e1368df56795e",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "器官的是词典中真实广义，但这三句明确把组织结构病变与纯功能改变相对，选择的是器质性医学义。Collins 直接收录 organ structure alteration；原译文已准确，不改医学事实或扩大临床结论。",
+        "evidence": [
+          "organic-structural"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句中的 organic 均指涉及组织结构病变、而非仅有功能异常的“器质性的”；所教释义“器官的”未准确对应这一医学义项。",
+            "field": "meaning",
+            "senseId": "organic",
+            "suggestion": "将释义“器官的”改为“器质性的”。"
+          },
+          "verdict": "label-precision",
+          "reason": "器官的是词典中真实广义，但这三句明确把组织结构病变与纯功能改变相对，选择的是器质性医学义。Collins 直接收录 organ structure alteration；原译文已准确，不改医学事实或扩大临床结论。",
+          "evidence": [
+            "organic-structural"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "organic",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "painful",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0045.json",
+        "sha256": "771db8a8552245748e647f8a1d7dab5aa459da10fe699f3fa1b8e618688ba2c7",
+        "entryHash": "7db37f7bcdf964f696c38817041a58b3b776afe173cd34686d7b7e3cea2aca90",
+        "objectSHA256": "ed214112db830697567ea48729bfd63e5d681ed13bb425208db27424e5c8b8f6"
+      },
+      "newEntryHash": "395df21499c00d29ba1d24dc25f9d2676e25825f2bf5fc8dd56b39431cb4cb95",
+      "newObjectSHA256": "9cb0ecdf0b6dcb740335b23dd648872c3717d906618f694ca3c8e96a09c92f0c",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "痛苦的可以指人的感受，但痛苦的关节不是正常身体部位描述。用疼痛的；痛苦的同时覆盖身体疼痛和回忆带来痛苦，并只改 C3 词语，不改英文。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "此处 painful 指关节会疼痛；“痛苦的关节”把人的痛苦感受直接归给关节，未正确表达身体部位疼痛的意思。",
+            "field": "translation",
+            "senseId": "painful",
+            "suggestion": "将“痛苦的关节”改为“疼痛的关节”。"
+          },
+          "verdict": "label-precision",
+          "reason": "痛苦的可以指人的感受，但痛苦的关节不是正常身体部位描述。用疼痛的；痛苦的同时覆盖身体疼痛和回忆带来痛苦，并只改 C3 词语，不改英文。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "painful",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "plain",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0055.json",
+        "sha256": "a53ae303b085d0ceedab38a1cc43f4563de02cecf1be7f707bf4bf4cd2bc3af5",
+        "entryHash": "82915de0959e3207b9dc5683ee2b32ca1088f4daf8ea1ff951d6c2b48f594f09",
+        "objectSHA256": "98ac38ffcadeab9cb6c833b56aa223d39e9d44d134b607771f6eea175c1ba61b"
+      },
+      "newEntryHash": "d53d66b17ebb3ec9728992058d4dd1d0a66d49f8630d37c711f695e64021528a",
+      "newObjectSHA256": "1d01800420aa6dc76e698eda2f04279f03d90919d9008ce8782284a9c340ab45",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "英语 plain 的定义不要求低海拔；Oxford 定义为大片平地，且 Great Plains 条目明确 high and flat。移除与 plateau 的绝对高度对立，保留本词平原义和低地个例 C2。",
+        "evidence": [
+          "plain-flat",
+          "great-plains-high"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "此句把海拔不高说成 plain 的定义条件，并据此与 plateau 对立。英语 plain 指大片平坦或较平坦的土地，也可以位于高海拔地区。",
+            "field": "meaning",
+            "senseId": "plain",
+            "suggestion": "改为“A ____ is a broad area of flat or nearly flat land.”，译为“平原是一大片平坦或近乎平坦的土地。”"
+          },
+          "verdict": "confirmed-error",
+          "reason": "英语 plain 的定义不要求低海拔；Oxford 定义为大片平地，且 Great Plains 条目明确 high and flat。移除与 plateau 的绝对高度对立，保留本词平原义和低地个例 C2。",
+          "evidence": [
+            "plain-flat",
+            "great-plains-high"
+          ]
+        }
+      ],
+      "newEnglishChecks": [
+        {
+          "senseId": "plain",
+          "context": 1,
+          "originalCloze": "Unlike a plateau, a ____ is a flat landform without a high elevation.",
+          "cloze": "A ____ is a wide, flat landform; its height above sea level may be high or low.",
+          "translation": "平原是一种宽阔而平坦的地貌，其海拔既可能高，也可能低。",
+          "chosen": [
+            "plain"
+          ],
+          "substitutions": [
+            {
+              "id": "plain",
+              "word": "plain",
+              "pos": "n.",
+              "meaning": "平原",
+              "filled": "A plain is a wide, flat landform; its height above sea level may be high or low.",
+              "plausible": true,
+              "reason": "A plain is a broad flat landform and need not be at low altitude; both parts of the corrected sentence are supported."
+            },
+            {
+              "id": "territory",
+              "word": "territory",
+              "pos": "n.",
+              "meaning": "领土；领地",
+              "filled": "A territory is a wide, flat landform; its height above sea level may be high or low.",
+              "plausible": false,
+              "reason": "Territory is a jurisdiction/region, not the specified flat landform type; sheet/archive are not landforms in their ordinary senses. A new ice-sheet or specialist stratum context is not added.",
+              "source": {
+                "file": "content/words/cet4-core20.json",
+                "sha256": "5b8ebd9065ea8b0914391bd1be584238b478cc82274211f6b7806c84a7d35139",
+                "entryHash": "8844d7d6b6592da5db252804a809436db18ea180b7539a271b60c2ad616bb909"
+              }
+            },
+            {
+              "id": "sheet",
+              "word": "sheet",
+              "pos": "n.",
+              "meaning": "张；床单",
+              "filled": "A sheet is a wide, flat landform; its height above sea level may be high or low.",
+              "plausible": false,
+              "reason": "Territory is a jurisdiction/region, not the specified flat landform type; sheet/archive are not landforms in their ordinary senses. A new ice-sheet or specialist stratum context is not added.",
+              "source": {
+                "file": "content/words/cet4-core14.json",
+                "sha256": "d24954f2c9505e84f2f410545561f46f7a225c2f78e12fa1e188bba075fde34e",
+                "entryHash": "dc57988b7ae3a562fba40d2f23cc9471d6c8e6a927f69253de54eeaa523a28cf"
+              }
+            },
+            {
+              "id": "archive",
+              "word": "archive",
+              "pos": "n.",
+              "meaning": "档案；档案馆",
+              "filled": "A archive is a wide, flat landform; its height above sea level may be high or low.",
+              "plausible": false,
+              "reason": "Territory is a jurisdiction/region, not the specified flat landform type; sheet/archive are not landforms in their ordinary senses. A new ice-sheet or specialist stratum context is not added.",
+              "source": {
+                "file": "content/words/cet4-core16.json",
+                "sha256": "acb92fdcbff48170c01031c5cba6a670521046e8094c22418f0bf76772beae17",
+                "entryHash": "35bfeb214d125cd16d54f458a7e072f5915eddf2d00e0dd6b4749f3621cd5c23"
+              }
+            }
+          ]
+        }
+      ],
+      "strictCheck": {
+        "id": "plain",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "postponement",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0048.json",
+        "sha256": "7cf6f3d1f1f0a91320cba6d22e87b7946d92f20c57618b4a6d8cb55f0e64f9d1",
+        "entryHash": "158087238249f41d45f87c8518476c4d7a18d05c64aa728dbd2fe9ceb83bd86d",
+        "objectSHA256": "f7d50ee6d72ae7125411e2a17cb001879b71d71599edcea8caf6dd1d1e1cb708"
+      },
+      "newEntryHash": "158087238249f41d45f87c8518476c4d7a18d05c64aa728dbd2fe9ceb83bd86d",
+      "newObjectSHA256": "f7d50ee6d72ae7125411e2a17cb001879b71d71599edcea8caf6dd1d1e1cb708",
+      "changed": false,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "retained-valid",
+        "reason": "原音标是合法词典变体：Oxford 原页明确 UK /pəˈspəʊnmənt/、US /pəʊˈspəʊnmənt/，美式 /oʊ/ 与其 /əʊ/ 是转写体系差异。Cambridge 另列含 /t/ 的形式，不代表 Oxford 无 /t/ 形式错误；不机械补音或移动重音。",
+        "evidence": [
+          "postponement-variant"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "英美音标均漏掉了 postponement 中的 /t/，且将 /s/ 放入了重读音节；应与 postpone 的 /stˈp/ 辅音序列保持一致。",
+            "field": "metadata",
+            "senseId": "postponement",
+            "suggestion": "将英式音标改为 /pəʊstˈpəʊnmənt/，美式音标改为 /poʊstˈpoʊnmənt/。"
+          },
+          "verdict": "retained-valid",
+          "reason": "原音标是合法词典变体：Oxford 原页明确 UK /pəˈspəʊnmənt/、US /pəʊˈspəʊnmənt/，美式 /oʊ/ 与其 /əʊ/ 是转写体系差异。Cambridge 另列含 /t/ 的形式，不代表 Oxford 无 /t/ 形式错误；不机械补音或移动重音。",
+          "evidence": [
+            "postponement-variant"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": null,
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "product",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0058.json",
+        "sha256": "cc41c798471fd47617629ce27f197d28dec37c951b0c1822bb00d35b2dc870ee",
+        "entryHash": "9fc3302010c6f6adbdfa6e4cdcd5bf063243f8720cc948ee0ad4106d39693d6c",
+        "objectSHA256": "d9285a46740ff7cf562a29c9a983e5c7225c81c49c8dd4356f36cda82b064c07"
+      },
+      "newEntryHash": "da86857906d6a6267a39edf520844acf4f6ef7c3b4c86cb93491eae1f1eb91a0",
+      "newObjectSHA256": "1cb780062a383f8c01686f4e8be4ac133073558d6eb3d621cb3321cd6fc4c1b2",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "manufactured for sale worldwide 说明生产以供全球销售，不保证已销往全球，也未规定批量生产。去掉这两项新增事实。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "“批量生产并销往世界各地”增加了批量生产及已经向全球销售的事实；原文只说明目前生产该产品以供全球销售。",
+            "field": "translation",
+            "senseId": "product",
+            "suggestion": "将“目前正批量生产并销往世界各地”改为“目前正在生产，供全球销售”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "manufactured for sale worldwide 说明生产以供全球销售，不保证已销往全球，也未规定批量生产。去掉这两项新增事实。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "product",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "raise",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0060.json",
+        "sha256": "49d8eca15daf934bb99582c35aac0c3bfe33c5ca0aff3a8b33d47fb089f29b82",
+        "entryHash": "a4f85ed454340cf7ae14084035e83dabdff290d1f65172e15879aec4cabcdf75",
+        "objectSHA256": "998ef8e1c4526f780245412408b9be3c4d8edb50d8be85e2d2ea161db3078f63"
+      },
+      "newEntryHash": "aaec3a74bad6982e174563b03bc82e9f6320d3cb11b84b7ff817cbe1eea1ed06",
+      "newObjectSHA256": "bfd0360a0e36800009c44eb6d74d175972a9eb9c6f52640fe29329765dcc995f",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "上升是宽泛旧释；当前三句是美式名词加薪或加薪额，不是位置或一般指标上升。将工资专义说清，并把中文自然表达统一为增加/加薪；英文未改。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句中的名词 raise 都指加薪，而不是一般意义的“上升”；现有释义未教出该名词的实际含义。",
+            "field": "meaning",
+            "senseId": "raise",
+            "suggestion": "将释义改为“加薪；加薪额”。"
+          },
+          "verdict": "label-precision",
+          "reason": "上升是宽泛旧释；当前三句是美式名词加薪或加薪额，不是位置或一般指标上升。将工资专义说清，并把中文自然表达统一为增加/加薪；英文未改。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "raise",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "reinforcement",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0053.json",
+        "sha256": "5caaafa472312546ab9ad7b401e6806dc51ed80eedd3d476704f2ff8e4f77d66",
+        "entryHash": "fcdc3556fcec26faad05c89cd589aa0aeceae3b182264e8adbc0d2c10d42aefe",
+        "objectSHA256": "2c7081691ec2d1d96d9b917bb583bf16dc3bb0667c694316e9d1e747d1ff159c"
+      },
+      "newEntryHash": "03beef95717e8ccb39361249892a3c94a648220e0040d1ff4e2bf29d42ea6b9e",
+      "newObjectSHA256": "bc1dcb8811911c65bd2aaa7ce27623b9c993d7b737b987b41a5aa4b8f6c9e4f5",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "clarification-edit",
+        "reason": "整座桥能够承载车辆是原句自然的整体概括，不必当作独立物理错误；但 its beams 明说桥的承重梁，以桥的梁补回部件层级更精确。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "原文明确说加固后桥的梁（its beams）能承载更重的车辆，译文将承载主体改成了整座桥梁。",
+            "field": "translation",
+            "senseId": "reinforcement",
+            "suggestion": "将“使桥梁能够承载更重的车辆”改为“使桥的梁能够承载更重的车辆”。"
+          },
+          "verdict": "clarification-edit",
+          "reason": "整座桥能够承载车辆是原句自然的整体概括，不必当作独立物理错误；但 its beams 明说桥的承重梁，以桥的梁补回部件层级更精确。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "reinforcement",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "renovation",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0054.json",
+        "sha256": "08539134ad8bc0594ef56094894d39e7d2e0ef27d530115e75c35b981d96bdc3",
+        "entryHash": "a8e9ff1023dccabcc552d899988284b3c3c7504ae281d81680ddadd3a1d68eec",
+        "objectSHA256": "9433f13c68d2ecd035ebbdb2b9e8b7f5714a47f4f37400462a29c8ed519d9332"
+      },
+      "newEntryHash": "88efa88f91041b698de02fa440cf091e2764002addadd17405f3c36739966e96",
+      "newObjectSHA256": "8c0249a0fa11ea0e56ababaa334c97913a272f9cde9c3ad04dae8f3da39ad000",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "metadata-correction",
+        "reason": "Cambridge 官方发音页给英美 /ˌren.əˈveɪ.ʃən/，Collins 所列英式 renovate 也为 /ə/。当前 UK 将该非重读元音标作 /əʊ/ 无此主源支持，改为明确核实的 /ə/；美式不动。不把所有实际发音变体作一般性结论。",
+        "evidence": [
+          "renovation-ipa"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "英式音标将第二音节标为 /əʊ/；该词通常读弱元音 /ə/，不是 GOAT 双元音。",
+            "field": "metadata",
+            "senseId": "renovation",
+            "suggestion": "将英式音标改为 /ˌrenəˈveɪʃən/。"
+          },
+          "verdict": "metadata-correction",
+          "reason": "Cambridge 官方发音页给英美 /ˌren.əˈveɪ.ʃən/，Collins 所列英式 renovate 也为 /ə/。当前 UK 将该非重读元音标作 /əʊ/ 无此主源支持，改为明确核实的 /ə/；美式不动。不把所有实际发音变体作一般性结论。",
+          "evidence": [
+            "renovation-ipa"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "renovation",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "resolution",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0054.json",
+        "sha256": "08539134ad8bc0594ef56094894d39e7d2e0ef27d530115e75c35b981d96bdc3",
+        "entryHash": "df4a34a099d24a9803a38e8826a6392b825e25b31c5a688220e587472fcb477d",
+        "objectSHA256": "25d3aff2698fe2cb9cd3982c0c46aa14c308b1c00382e5ce29d84322992d2402"
+      },
+      "newEntryHash": "e41533a193bf3ee6419bc09957a974dc9b668edf1002563b70a9408f51364eb9",
+      "newObjectSHA256": "1df4e71f124dbe0f06b30f8f082e6b6392f074f6b4b35abd1354ecbd27f7ccc5",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "解析度是合法术语，不能机械否定；但单写解析通常是分析过程，未清楚表达图像和光学分辨性能。统一为分辨率；分辨能力，并保留 C3 原解析度。",
+        "evidence": [
+          "resolution-optical"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句讲的都是图像、光学或打印的分辨率或分辨能力；单独的“解析”不能准确表达所教的这一名词义。“解析度”则是可接受的对应术语。",
+            "field": "meaning",
+            "senseId": "resolution",
+            "suggestion": "将释义改为“分辨率；分辨能力（解析度）”。"
+          },
+          "verdict": "label-precision",
+          "reason": "解析度是合法术语，不能机械否定；但单写解析通常是分析过程，未清楚表达图像和光学分辨性能。统一为分辨率；分辨能力，并保留 C3 原解析度。",
+          "evidence": [
+            "resolution-optical"
+          ]
+        },
+        {
+          "index": 1,
+          "originalFinding": {
+            "context": 1,
+            "detail": "“图像解析”通常指对图像进行分析，未准确表达原文所定义的可见细节精细程度。",
+            "field": "translation",
+            "senseId": "resolution",
+            "suggestion": "将“图像解析”改为“图像分辨率”或“图像解析度”。"
+          },
+          "verdict": "label-precision",
+          "reason": "解析度是合法术语，不能机械否定；但单写解析通常是分析过程，未清楚表达图像和光学分辨性能。统一为分辨率；分辨能力，并保留 C3 原解析度。",
+          "evidence": [
+            "resolution-optical"
+          ]
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "resolution",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "robotic",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0056.json",
+        "sha256": "0ca82cc73721f51f8d6296c0011d9e44a0aa2547926e3b2d81e70fc19b167520",
+        "entryHash": "421c52768335cf568d495500bc6c5ac830ea4e5ba0cacde8fc0ef0bd18b1307b",
+        "objectSHA256": "d5b70b924fffb93913d314a5558b5b270c5e5bc9b851b3115b76eab2aa84cf7f"
+      },
+      "newEntryHash": "bcf9fc1ce2f5049eaddd19b242c433dff0a94ade96f77ae8c11a37cd22927d1a",
+      "newObjectSHA256": "b8e823ac294d029ab623a3d90e4730fa365cef2138497b5a486b0afe74c6dbdb",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "自动的是语境中真实运行特征，但自动设备不一定采用机器人技术。保留原已明说的自动/无人工操作内容，同时补回 robotic 的机器人属性；不更换设备事实或英语。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "这三个设备语境中的 robotic 表示机器人或机器人技术的，并非泛指“自动的”；自动设备不一定是机器人设备。",
+            "field": "meaning",
+            "senseId": "robotic",
+            "suggestion": "将释义改为“机器人的；使用机器人技术的”。"
+          },
+          "verdict": "label-precision",
+          "reason": "自动的是语境中真实运行特征，但自动设备不一定采用机器人技术。保留原已明说的自动/无人工操作内容，同时补回 robotic 的机器人属性；不更换设备事实或英语。",
+          "evidence": []
+        },
+        {
+          "index": 1,
+          "originalFinding": {
+            "context": 1,
+            "detail": "“全自动机械臂”保留了自动运行的信息，但未明确 fully robotic 所表达的机器人属性。",
+            "field": "translation",
+            "senseId": "robotic",
+            "suggestion": "将“全自动机械臂”改为“完全采用机器人技术的机械臂”。"
+          },
+          "verdict": "label-precision",
+          "reason": "自动的是语境中真实运行特征，但自动设备不一定采用机器人技术。保留原已明说的自动/无人工操作内容，同时补回 robotic 的机器人属性；不更换设备事实或英语。",
+          "evidence": []
+        },
+        {
+          "index": 2,
+          "originalFinding": {
+            "context": 2,
+            "detail": "“全自动吸尘器”只说明自动化，遗漏 robotic 所限定的机器人设备类型。",
+            "field": "translation",
+            "senseId": "robotic",
+            "suggestion": "将“全自动吸尘器”改为“全自动扫地机器人”。"
+          },
+          "verdict": "label-precision",
+          "reason": "自动的是语境中真实运行特征，但自动设备不一定采用机器人技术。保留原已明说的自动/无人工操作内容，同时补回 robotic 的机器人属性；不更换设备事实或英语。",
+          "evidence": []
+        },
+        {
+          "index": 3,
+          "originalFinding": {
+            "context": 3,
+            "detail": "“全自动焊接系统”未保留 robotic 所表达的使用机器人的信息；后面的自动工作描述不能替代这一限定。",
+            "field": "translation",
+            "senseId": "robotic",
+            "suggestion": "将“全自动焊接系统”改为“全机器人焊接系统”。"
+          },
+          "verdict": "label-precision",
+          "reason": "自动的是语境中真实运行特征，但自动设备不一定采用机器人技术。保留原已明说的自动/无人工操作内容，同时补回 robotic 的机器人属性；不更换设备事实或英语。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "robotic",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "roughly",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-reference-0018.json",
+        "sha256": "93849776d61ae0edcdcd3bac74ad60e96fe5ebbd12075e51aefd2896abcb591b",
+        "entryHash": "3c698f9b1a7a31ab994b22ed4eedf61b6f1cc3b4b3999da88b09884a457ad9fc",
+        "objectSHA256": "68c6430c9e5a01da74f6c82740b57eed2e82e932c025e13b39e51c7eb42a0a43"
+      },
+      "newEntryHash": "336f6002771131ff2c8900f2f67bc38598c82f9d3499bdf1f1f2092fdc541d2a",
+      "newObjectSHA256": "1465dae4d2824a1aa80067e950062ab325831d90dbe4ea211f16d73484342e2c",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "概略地可作宽泛近义短释，不应声称该译法完全不存在；现三句精确比较接近的数值，用大致；大约更直接，中文句原已如此表达。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句中的 roughly 都表示数值上“大致、近似”，而“概略地”表示简略地、不详尽地，未准确标出所教义项。",
+            "field": "meaning",
+            "senseId": "roughly",
+            "suggestion": "将释义改为“大致；大约”。"
+          },
+          "verdict": "label-precision",
+          "reason": "概略地可作宽泛近义短释，不应声称该译法完全不存在；现三句精确比较接近的数值，用大致；大约更直接，中文句原已如此表达。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "roughly",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "rug",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0063.json",
+        "sha256": "541887ff42471ee8b7dac2c10f2c26b2a9e9bbcf8cbae86da56cd9594a124338",
+        "entryHash": "24c4406baf1613a00ddf893c00bb9e50ef2848d0409375b63a6507f7ec0b7d92",
+        "objectSHA256": "3e42806570042d355513f8bb54fae06c953fefa5310dd02cc87f6e80c5073a1e"
+      },
+      "newEntryHash": "659a2161a35b5f36a5ef5432ce401a4b1134f5d2da9b6cf21dd40877ecc45bcf",
+      "newObjectSHA256": "145dabd8bb72be998533e792eb125fac03086665bd07a918c8d24414b93e7308",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "clarification-edit",
+        "reason": "原双脚不算错误，但省略 bare 的明确信息；补赤裸，保留其余场景和英文。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "译文“双脚”遗漏了 bare 所明确表达的“未穿鞋袜”。",
+            "field": "translation",
+            "senseId": "rug",
+            "suggestion": "将“让他的双脚感到温暖”改为“让他赤裸的双脚感到温暖”。"
+          },
+          "verdict": "clarification-edit",
+          "reason": "原双脚不算错误，但省略 bare 的明确信息；补赤裸，保留其余场景和英文。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "rug",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "sauce",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0064.json",
+        "sha256": "f5c6c5d5d934e63d0298763ec678fb2fe60f7e8136a5761931e46fbe649eb096",
+        "entryHash": "0cbbe9673fbc8d1b0ac4659d479436de662914b46b8c85b27dd7b80ac6882f45",
+        "objectSHA256": "2f35885bf8e6c0763be52a37a2131a7f4045387596fa1fdae26924472d6fa79c"
+      },
+      "newEntryHash": "58b7fd8c1a50bea5fe57ad0c4a4269ffbca7e3481b56a6b8492edfccbc90f5d8",
+      "newObjectSHA256": "0487a0b2e5f52c6769e7826bcc2ebfd85f5cfdd6b9b71f0aee7a4767ad1345a9",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "酱油是完整复合词 soy sauce 的意义。当前只把 sauce 填入 soy 后面，不能把词头本身教成酱油；改为调味汁；酱汁，保留三句复合词和酱油译法。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "酱油对应整个短语 soy sauce，不是单独的 sauce。三个例句均依赖 soy 才表达酱油，不能据此把 headword sauce 教成“酱油”。",
+            "field": "meaning",
+            "senseId": "sauce",
+            "suggestion": "将释义改为“调味汁；酱汁”，保留句中的 soy sauce 及其“酱油”译法。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "酱油是完整复合词 soy sauce 的意义。当前只把 sauce 填入 soy 后面，不能把词头本身教成酱油；改为调味汁；酱汁，保留三句复合词和酱油译法。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "sauce",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "sceptical",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-editorial-nva-0009.json",
+        "sha256": "62729db34c32e02eb6a2f0f5c77375513e769b2b5021667efdce0a7f9b7825ff",
+        "entryHash": "fb0f233be22090a4d5540543dcac310b2e3c783644f084f29b92d156bc4ea8ec",
+        "objectSHA256": "51b11ece33133c4c3d860a1c2514e3e70091277645a9e801060af35b3459f7de"
+      },
+      "newEntryHash": "e47ec76e0962130b690aebe0d7c57376cbd3b1549760786a504a7fde8e356fe5",
+      "newObjectSHA256": "474eea88ec14f90ad04abaaeabe8a902910acb968d620d56d3a3c72a952c9e38",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "怀疑论的是一个可能的哲学用法，不能概括当前对具体承诺、传说、数据持疑的三句。精确为怀疑态度，保留已经正确的译文。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "三个例句中的 sceptical 都表示对具体事物持怀疑态度，并非信奉或涉及怀疑论；“怀疑论的”与所教用法不符。",
+            "field": "meaning",
+            "senseId": "sceptical",
+            "suggestion": "将释义改为“怀疑的；持怀疑态度的”。"
+          },
+          "verdict": "label-precision",
+          "reason": "怀疑论的是一个可能的哲学用法，不能概括当前对具体承诺、传说、数据持疑的三句。精确为怀疑态度，保留已经正确的译文。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "sceptical",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "serial",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0108.json",
+        "sha256": "3cc9281196ccbd2ee9103738fd021ce62241e261685eff8fba27508db816fb0e",
+        "entryHash": "515be1f03ece5cb6774c7b662e4228e9f9bd627a6312aa795600456a53379bff",
+        "objectSHA256": "bcbb55e3e8c487bbf5bccae40153ae4e2a0a301fec299dcccc10ae48ca5e2878"
+      },
+      "newEntryHash": "74da31e96d2a65afdcdae4269b2f1469a2a2c49d250e44e37a8b0879d5ec2855",
+      "newObjectSHA256": "574ca056153b9f186aeaba47de8a1239f8f330dc647b65cf8bd0339ef7b1e990",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "separate issues 是刊物的不同期次，不是不同期刊这一载体；改正发行期次关系，英语不改。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 2,
+            "detail": "separate issues 指刊物的不同期次，不是不同的期刊；现译改变了连载的载体关系。",
+            "field": "translation",
+            "senseId": "serial",
+            "suggestion": "将“在不同期刊中”改为“在刊物的不同期次中”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "separate issues 是刊物的不同期次，不是不同期刊这一载体；改正发行期次关系，英语不改。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "serial",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "sexy",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0058.json",
+        "sha256": "92d8ba50fb356905710277e309fa6e63db71ac1ad5f0f4228900eb8ad222aab1",
+        "entryHash": "0a1d38556615ae73a1b47fdcf6d98f17bfc6253c86e8619d4ff489790c963828",
+        "objectSHA256": "ff25c8579475a7f81a2e9e4ac664479900d2e2648b7c721faab1fee712107182"
+      },
+      "newEntryHash": "ccd8db55af15883065d220287778d0b74de2ad6a4a1fc7ab8122df611d3328a1",
+      "newObjectSHA256": "3265bd5fbbb03ed9b911428c4911b1872eb575acc1578caa31bc45464003836e",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "confirmed-error",
+        "reason": "有性感的不是规范的此处形容词短释，删除有；当前三句感官吸引义、译文及真实比较级均保留。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "“有性感的”不是规范的汉语形容词释义；这里应直接用“性感的”。",
+            "field": "meaning",
+            "senseId": "sexy",
+            "suggestion": "将释义改为“性感的”。"
+          },
+          "verdict": "confirmed-error",
+          "reason": "有性感的不是规范的此处形容词短释，删除有；当前三句感官吸引义、译文及真实比较级均保留。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "sexy",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "simplify",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-secondary-closeout-generate-published-metadata-9d953b76-0002.json",
+        "sha256": "6ba586736dfb7683117461ad835542a148a80b333bc18da5892c06ae37b44baa",
+        "entryHash": "583c1296d6ad3780caeb1c92b5e322225850bac244e8e8eb1246a34764e5fd22",
+        "objectSHA256": "cd3ea284c547fb1cfef454626acabf930df0251d2c4bdaf25bd6d64c25b47737"
+      },
+      "newEntryHash": "856f06aeac321d66082530d605c5ec0a7af08e56455292f4d3eccf45296f961a",
+      "newObjectSHA256": "217842e024d94a1aef244a379b9753a3bd347be3f37bfe63d6467f4abd38b448",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "合并成一个流程是当前例句的简化手段，不是 simplify 必然只减少成一项。简化涵盖实际动词含义，三处译文同步；原英语不改。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "simplify表示使事物更简单；将多个程序合并只是例句中的简化手段，“单一化”不能准确概括所教词义。",
+            "field": "meaning",
+            "senseId": "simplify",
+            "suggestion": "将释义“单一化”改为“简化”。"
+          },
+          "verdict": "label-precision",
+          "reason": "合并成一个流程是当前例句的简化手段，不是 simplify 必然只减少成一项。简化涵盖实际动词含义，三处译文同步；原英语不改。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "simplify",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "stall",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0110.json",
+        "sha256": "11133a031024dc6d556c4176160796b387c002d52e0446f847aaed67a7a6a1bd",
+        "entryHash": "5b17814164ac3ec131ba69b851698eb7f05ed27d550012d814f64dfd51d2f1a2",
+        "objectSHA256": "c7c283d646ac5c4de7df7b997d25d8d7a94c9bdc4cd2f41979fe0407cdf0141e"
+      },
+      "newEntryHash": "a182e013f0a81533759c5e187ddb4cc17b0cb9bc2d8acb1a0c3e78d5c56b9095",
+      "newObjectSHA256": "b7742bf0141053bd0b8adb3b13ac1df2c4c568b500ecb7e1552f430853209e74",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "厩是过宽的设施层级；当前三句均将单匹马的隔间与整座 stable 区分，采用厩位；马厩内的隔间。原译已表达该区别，无需改句。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "这里的 stall 是马厩内供单匹马使用的隔间，不是整座“厩”；三个例句及其译文均明确表达了这一层级区别。",
+            "field": "meaning",
+            "senseId": "stall",
+            "suggestion": "将释义改为“厩位；马厩内的隔间”。"
+          },
+          "verdict": "label-precision",
+          "reason": "厩是过宽的设施层级；当前三句均将单匹马的隔间与整座 stable 区分，采用厩位；马厩内的隔间。原译已表达该区别，无需改句。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "stall",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "them",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-functional-0038.json",
+        "sha256": "3276fca0c2d94bf4d39c2ad34aa0856ee59e67742428bb1f125bd82069b08656",
+        "entryHash": "a93d9498c0607570a29e230c5d524f62bfc49c17bf841c762a93ead55122def8",
+        "objectSHA256": "f23bdf03118444a68fd579be225b2b28f139b97cd86ac0fe915e7ec9a45be1bd"
+      },
+      "newEntryHash": "80f2affdbc305588b281708b30de678052d9986dc79d620d6a085e368d28d642",
+      "newObjectSHA256": "ebafe01ad8b8c4033baf5b01549324cd8ccac9d5d0405a7fd655e2e3add451bf",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "twins 没有给性别，删去兄弟；保留中文他们的泛称和每人一张的分配，不把它当作英文代词语法错误。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "“The twins”未说明性别，译为“双胞胎兄弟”增加了两人均为男性的信息。",
+            "field": "translation",
+            "senseId": "them",
+            "suggestion": "将“那对双胞胎兄弟”改为“那对双胞胎”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "twins 没有给性别，删去兄弟；保留中文他们的泛称和每人一张的分配，不把它当作英文代词语法错误。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "them",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "thrust",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0077.json",
+        "sha256": "088ba9e4fa12f3151598c513abb6a51e3f61001c39f1f26112ddc575a13cf2fa",
+        "entryHash": "c1482aede6e30320aea170acc1613ca613978da1c17a5ab38a82e22ee3145974",
+        "objectSHA256": "fe604b6f869df0e66e0f7c980a4d28f58fbcebb77cf9acdd6665ac68533f1253"
+      },
+      "newEntryHash": "566f0c6866b7fdbc003d91a0191d70f309454d8653b52aec3491b22c72201fef",
+      "newObjectSHA256": "8d298ffc26a05048bcdd942bbb4fba0fde19c6cc4abcb58a0426beb20fb4b46b",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "插是宽泛旧释，但本组三句指武器直刺的进攻动作。采用名词刺；刺击，与现译一刺对应；不改变原动作或兵器。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "三个例句中的名词 thrust 都指用剑或矛直刺的动作；“插”未准确表达这一攻击义，且与例句实际教授的“一刺”不一致。",
+            "field": "meaning",
+            "senseId": "thrust",
+            "suggestion": "将释义“插”改为“刺；刺击”。"
+          },
+          "verdict": "label-precision",
+          "reason": "插是宽泛旧释，但本组三句指武器直刺的进攻动作。采用名词刺；刺击，与现译一刺对应；不改变原动作或兵器。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "thrust",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "thunderous",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0065.json",
+        "sha256": "04424cb1897958fe3086f1790f2acfae70269c7032a54bdd8d8fb3c71462898f",
+        "entryHash": "29313f98c3b0d8b258211118ac5941f3788c5834839d383e22b6d853e7684a54",
+        "objectSHA256": "5fa15ee5cb124d0f7155ad3bd97bd60ef7100bd06a6b7c2dbe91e222c25f0ce0"
+      },
+      "newEntryHash": "eb730dcc33266e688b8520f8b873071b9ba4cb26d98bae051199a5ae297753f6",
+      "newObjectSHA256": "9ab39af9d08382e295bb49dd920af15a9024d651ba08d72a1198d9753c433230",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "source-sense-repair",
+        "reason": "Collins 和 Merriam-Webster 直接支持产雷或雷鸣般响亮，并未为原三句限定的尚未响雷但即将产雷给出充分一手证据。保留词头/ID/形容词等身份，改教已核雷鸣般的声音义；不照模型建议偷换 thundery。新三句以巨大音量的因果或事实线索排除真实现库形容词 silent/faint/soft，逐词替换。",
+        "evidence": [
+          "thunderous-loud"
+        ]
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 0,
+            "detail": "释义及三个例句均将 thunderous 专门解释为“即将打雷、尚未响雷”。这一限定不能仅由其“雷鸣般的／发出雷声的”用法推出；目前提供的材料不足以核实该独立义项。",
+            "field": "meaning",
+            "senseId": "thunderous",
+            "suggestion": "核实权威词典是否支持“预示即将打雷的”义及相应用例；若无支持，将该释义和三个例句中的目标词改为 thundery，并同步更新词头元数据。"
+          },
+          "verdict": "source-sense-repair",
+          "reason": "Collins 和 Merriam-Webster 直接支持产雷或雷鸣般响亮，并未为原三句限定的尚未响雷但即将产雷给出充分一手证据。保留词头/ID/形容词等身份，改教已核雷鸣般的声音义；不照模型建议偷换 thundery。新三句以巨大音量的因果或事实线索排除真实现库形容词 silent/faint/soft，逐词替换。",
+          "evidence": [
+            "thunderous-loud"
+          ]
+        }
+      ],
+      "newEnglishChecks": [
+        {
+          "senseId": "thunderous",
+          "context": 1,
+          "originalCloze": "In the forecast, ____ describes weather about to produce thunder, rather than weather already rumbling.",
+          "cloze": "The crash was ____: its deafening roar shook the hall and drowned out every voice.",
+          "translation": "那声巨响如雷鸣般响亮：震耳欲聋的轰鸣震动了大厅，盖过了所有人的说话声。",
+          "chosen": [
+            "thunderous"
+          ],
+          "substitutions": [
+            {
+              "id": "thunderous",
+              "word": "thunderous",
+              "pos": "adj.",
+              "meaning": "雷鸣般的",
+              "filled": "The crash was thunderous: its deafening roar shook the hall and drowned out every voice.",
+              "plausible": true,
+              "reason": "Deafening roar drowning every voice directly supports a thunder-like loud crash."
+            },
+            {
+              "id": "silent",
+              "word": "silent",
+              "pos": "adj.",
+              "meaning": "沉默的",
+              "filled": "The crash was silent: its deafening roar shook the hall and drowned out every voice.",
+              "plausible": false,
+              "reason": "Silent/faint/soft in the acoustic reading contradict the explicit deafening/so-loud/roaring volume and its stated consequences. Unstated special contexts or new figurative stories are not used.",
+              "source": {
+                "file": "content/drafts/openai-full-primary-0162.json",
+                "sha256": "8cea74c3c2c02baa4db845b7a85a8d8b309c8d7b58b93f2907b6726257890b2e",
+                "entryHash": "14f97c532d733caa3703f8d8b019fad4385649046e84af8d114c2adaff0cc9fa"
+              }
+            },
+            {
+              "id": "faint",
+              "word": "faint",
+              "pos": "adj.",
+              "meaning": "微弱的",
+              "filled": "The crash was faint: its deafening roar shook the hall and drowned out every voice.",
+              "plausible": false,
+              "reason": "Silent/faint/soft in the acoustic reading contradict the explicit deafening/so-loud/roaring volume and its stated consequences. Unstated special contexts or new figurative stories are not used.",
+              "source": {
+                "file": "content/drafts/openai-full-primary-0025.json",
+                "sha256": "f7ee5e5778adda54fbe3132d1949fd16c503fcf5b45129231575fe3c269ecee6",
+                "entryHash": "3ac21a3e413394254b782218459b9b55e75092bdae62e2faf6d392e10f7fd57c"
+              }
+            },
+            {
+              "id": "soft",
+              "word": "soft",
+              "pos": "adj.",
+              "meaning": "软的",
+              "filled": "The crash was soft: its deafening roar shook the hall and drowned out every voice.",
+              "plausible": false,
+              "reason": "Silent/faint/soft in the acoustic reading contradict the explicit deafening/so-loud/roaring volume and its stated consequences. Unstated special contexts or new figurative stories are not used.",
+              "source": {
+                "file": "content/drafts/openai-full-primary-0163.json",
+                "sha256": "e7387249f0a585d447223319c38521f3100fa6860769210feca9b8939049f77e",
+                "entryHash": "63663624a48936a5d829ccd53754810ed65dc3c4c3dc4e6699be6dadd5d8e76f"
+              }
+            }
+          ]
+        },
+        {
+          "senseId": "thunderous",
+          "context": 2,
+          "originalCloze": "A ____ sky here means one threatening an approaching thunderstorm, not simply an overcast sky.",
+          "cloze": "A ____ cheer rose from the crowd, so loud that nearby windows rattled.",
+          "translation": "人群中响起雷鸣般的欢呼声，声音大得使附近的窗户都震动了。",
+          "chosen": [
+            "thunderous"
+          ],
+          "substitutions": [
+            {
+              "id": "thunderous",
+              "word": "thunderous",
+              "pos": "adj.",
+              "meaning": "雷鸣般的",
+              "filled": "A thunderous cheer rose from the crowd, so loud that nearby windows rattled.",
+              "plausible": true,
+              "reason": "The explicit so-loud-that clause and rattling windows support very loud cheering."
+            },
+            {
+              "id": "silent",
+              "word": "silent",
+              "pos": "adj.",
+              "meaning": "沉默的",
+              "filled": "A silent cheer rose from the crowd, so loud that nearby windows rattled.",
+              "plausible": false,
+              "reason": "Silent/faint/soft in the acoustic reading contradict the explicit deafening/so-loud/roaring volume and its stated consequences. Unstated special contexts or new figurative stories are not used.",
+              "source": {
+                "file": "content/drafts/openai-full-primary-0162.json",
+                "sha256": "8cea74c3c2c02baa4db845b7a85a8d8b309c8d7b58b93f2907b6726257890b2e",
+                "entryHash": "14f97c532d733caa3703f8d8b019fad4385649046e84af8d114c2adaff0cc9fa"
+              }
+            },
+            {
+              "id": "faint",
+              "word": "faint",
+              "pos": "adj.",
+              "meaning": "微弱的",
+              "filled": "A faint cheer rose from the crowd, so loud that nearby windows rattled.",
+              "plausible": false,
+              "reason": "Silent/faint/soft in the acoustic reading contradict the explicit deafening/so-loud/roaring volume and its stated consequences. Unstated special contexts or new figurative stories are not used.",
+              "source": {
+                "file": "content/drafts/openai-full-primary-0025.json",
+                "sha256": "f7ee5e5778adda54fbe3132d1949fd16c503fcf5b45129231575fe3c269ecee6",
+                "entryHash": "3ac21a3e413394254b782218459b9b55e75092bdae62e2faf6d392e10f7fd57c"
+              }
+            },
+            {
+              "id": "soft",
+              "word": "soft",
+              "pos": "adj.",
+              "meaning": "软的",
+              "filled": "A soft cheer rose from the crowd, so loud that nearby windows rattled.",
+              "plausible": false,
+              "reason": "Silent/faint/soft in the acoustic reading contradict the explicit deafening/so-loud/roaring volume and its stated consequences. Unstated special contexts or new figurative stories are not used.",
+              "source": {
+                "file": "content/drafts/openai-full-primary-0163.json",
+                "sha256": "e7387249f0a585d447223319c38521f3100fa6860769210feca9b8939049f77e",
+                "entryHash": "63663624a48936a5d829ccd53754810ed65dc3c4c3dc4e6699be6dadd5d8e76f"
+              }
+            }
+          ]
+        },
+        {
+          "senseId": "thunderous",
+          "context": 3,
+          "originalCloze": "We call weather ____ when thunder is imminent, even before the first rumble.",
+          "cloze": "Their ____ applause roared through the theater, drowning out the announcer's amplified voice.",
+          "translation": "他们雷鸣般的掌声在剧院中轰然回荡，盖过了报幕员放大后的声音。",
+          "chosen": [
+            "thunderous"
+          ],
+          "substitutions": [
+            {
+              "id": "thunderous",
+              "word": "thunderous",
+              "pos": "adj.",
+              "meaning": "雷鸣般的",
+              "filled": "Their thunderous applause roared through the theater, drowning out the announcer's amplified voice.",
+              "plausible": true,
+              "reason": "Roaring applause drowning amplified speech directly supplies extreme-volume evidence."
+            },
+            {
+              "id": "silent",
+              "word": "silent",
+              "pos": "adj.",
+              "meaning": "沉默的",
+              "filled": "Their silent applause roared through the theater, drowning out the announcer's amplified voice.",
+              "plausible": false,
+              "reason": "Silent/faint/soft in the acoustic reading contradict the explicit deafening/so-loud/roaring volume and its stated consequences. Unstated special contexts or new figurative stories are not used.",
+              "source": {
+                "file": "content/drafts/openai-full-primary-0162.json",
+                "sha256": "8cea74c3c2c02baa4db845b7a85a8d8b309c8d7b58b93f2907b6726257890b2e",
+                "entryHash": "14f97c532d733caa3703f8d8b019fad4385649046e84af8d114c2adaff0cc9fa"
+              }
+            },
+            {
+              "id": "faint",
+              "word": "faint",
+              "pos": "adj.",
+              "meaning": "微弱的",
+              "filled": "Their faint applause roared through the theater, drowning out the announcer's amplified voice.",
+              "plausible": false,
+              "reason": "Silent/faint/soft in the acoustic reading contradict the explicit deafening/so-loud/roaring volume and its stated consequences. Unstated special contexts or new figurative stories are not used.",
+              "source": {
+                "file": "content/drafts/openai-full-primary-0025.json",
+                "sha256": "f7ee5e5778adda54fbe3132d1949fd16c503fcf5b45129231575fe3c269ecee6",
+                "entryHash": "3ac21a3e413394254b782218459b9b55e75092bdae62e2faf6d392e10f7fd57c"
+              }
+            },
+            {
+              "id": "soft",
+              "word": "soft",
+              "pos": "adj.",
+              "meaning": "软的",
+              "filled": "Their soft applause roared through the theater, drowning out the announcer's amplified voice.",
+              "plausible": false,
+              "reason": "Silent/faint/soft in the acoustic reading contradict the explicit deafening/so-loud/roaring volume and its stated consequences. Unstated special contexts or new figurative stories are not used.",
+              "source": {
+                "file": "content/drafts/openai-full-primary-0163.json",
+                "sha256": "e7387249f0a585d447223319c38521f3100fa6860769210feca9b8939049f77e",
+                "entryHash": "63663624a48936a5d829ccd53754810ed65dc3c4c3dc4e6699be6dadd5d8e76f"
+              }
+            }
+          ]
+        }
+      ],
+      "strictCheck": {
+        "id": "thunderous",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "touch",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0078.json",
+        "sha256": "57e1fc653040fb8070a8ebe5a14ce57d1665c39e0ce64544d6f2d2e0ad07dce2",
+        "entryHash": "65f734b6c0201a8b321e8454c81296763c32afac97d2f73e195341a9439c2bb1",
+        "objectSHA256": "fc6d8d538967591a0a8873696288891c45d2fb9a024d2a8af1f3fd5c9beae909"
+      },
+      "newEntryHash": "688dfa58c75a61e3b7c7649e262d637ff2d166274884590fcc71b403f9abf62a",
+      "newObjectSHA256": "cfe1aef6f615d7da7c7087b1811333b0abaf0c98c41dfa34b52cffaf3b4dc2b0",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "while 是同时发生，原译然后改成先后；原文也没说医生要求她转头。删除指令推定并恢复同时关系。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "原文只说她在检查时看向别处；译文“医生让她……然后……”增加了医生要求她转移视线这一事实，并将同时发生改成先后发生。",
+            "field": "translation",
+            "senseId": "touch",
+            "suggestion": "医生在她看向别处时轻刷她的皮肤，以检查她的触觉。"
+          },
+          "verdict": "precision-edit",
+          "reason": "while 是同时发生，原译然后改成先后；原文也没说医生要求她转头。删除指令推定并恢复同时关系。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "touch",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "wake",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-primary-0139.json",
+        "sha256": "d0893ad9ef5007692802cfcb45ea974408061067b599726cad46c3542884b86b",
+        "entryHash": "6f98dd04845230f3c4bd67e00e957f75e0828ec97c755b3127426181c23d6e3f",
+        "objectSHA256": "1fc5834936c85099c986ec65a7afc5ccaad00826283d7ae7a6c5e23322f987e2"
+      },
+      "newEntryHash": "39ae45fbd9404d72ffe65a711b5f242600b2e37027d925413fbea6b61394b489",
+      "newObjectSHA256": "a1a5d4eb53cf90a34ee241169fafd996dc45b19153cba6a97490a39ddae9f7ea",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "nap 不限定午睡，且本句还说明睡到午饭；改为小睡。顺带删除同句 sister 未给的长幼关系，用姊妹，不增加年龄。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 3,
+            "detail": "nap仅指小睡，未限定为午睡；原句还明确说继续睡到午饭时间，译为“午睡”额外限定了睡眠时段。",
+            "field": "translation",
+            "senseId": "wake",
+            "suggestion": "将“从午睡中叫醒”改为“从小睡中叫醒”。"
+          },
+          "verdict": "precision-edit",
+          "reason": "nap 不限定午睡，且本句还说明睡到午饭；改为小睡。顺带删除同句 sister 未给的长幼关系，用姊妹，不增加年龄。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "wake",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "we",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add2.json",
+        "sha256": "99851d57072663250a96f2a74ee2818e7ff9a81ef8e266a98c3074854ccef2ad"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-functional-0045.json",
+        "sha256": "2b18d1fa02aa581a752094335ca9a1803ef182757c2afa8a7f83f044d3b31380",
+        "entryHash": "203b3e0f05836f7bfaa8ffd5fc56f5d8d3cd9627ca98664b301cc867f42dc0cb",
+        "objectSHA256": "36b0a91937a32b6a1e6963d856420ed1ef73374398a55feb31bcaa5a3b192f7c"
+      },
+      "newEntryHash": "acd4852d78ef308497cc40eee874c1a1bea2c0974b1bc283b8dc4e045adc423b",
+      "newObjectSHA256": "0ef04b53fe4db02fa493a776414d018de55753e9910c49d188fe6add4fae2abc",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "precision-edit",
+        "reason": "sister 未给长幼；用姊妹保留女性手足关系，不增姐姐这一年龄信息。原英语人称和反身代词配合无误。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "“sister”未说明年龄长幼，译成“姐姐”增加了她比说话者年长的信息。",
+            "field": "translation",
+            "senseId": "we",
+            "suggestion": "将“我和姐姐”改为“我和我的姐妹”，不限定长幼。"
+          },
+          "verdict": "precision-edit",
+          "reason": "sister 未给长幼；用姊妹保留女性手足关系，不增姐姐这一年龄信息。原英语人称和反身代词配合无误。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "we",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    },
+    {
+      "id": "secretive",
+      "inputSource": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-1-add3-final.json",
+        "sha256": "b465b0ad079b1447447944b59ccede0fdf55dee88218ccf1e06f1855c2415bef"
+      },
+      "source": {
+        "file": "content/drafts/openai-full-family-nva-0057.json",
+        "sha256": "a6e4489fd98879da15b6a2fa81bb38be461c90a2f8603a3d02ceb5eab164629a",
+        "entryHash": "5540fe4bb5efbe5082e421ca83d2460db003a2f51b283254e4a251ea649a0071",
+        "objectSHA256": "bbc994c5aab1cfde4300a462bcc83269e7c339770f31247583367bc025484e1f"
+      },
+      "newEntryHash": "be51c8deee8e1829ee5e7e3e2dc766928c9c5b71114406dfeb1380cbf98181bd",
+      "newObjectSHA256": "b00c0315a49aad94b8a16e2e668bad9c3ace45b09ff5b4a3174c47adf8be963c",
+      "changed": true,
+      "identityPreserved": true,
+      "senseIdsPreserved": true,
+      "decision": {
+        "verdict": "label-precision",
+        "reason": "secretive 在三句形容人或委员会不愿透露信息，不能仅把对象本身称作秘密的。用守口如瓶的；不愿透露信息的准确覆盖实际用法，原译文已正确。",
+        "evidence": []
+      },
+      "flags": [
+        {
+          "index": 0,
+          "originalFinding": {
+            "context": 1,
+            "detail": "本句及后两句中的 secretive 都表示不愿透露信息、惯于保密，而非某人或某事本身是“秘密的”；现有释义未准确教出该用法。",
+            "field": "meaning",
+            "senseId": "secretive",
+            "suggestion": "将本义项释义改为“守口如瓶的；不愿透露信息的”。"
+          },
+          "verdict": "label-precision",
+          "reason": "secretive 在三句形容人或委员会不愿透露信息，不能仅把对象本身称作秘密的。用守口如瓶的；不愿透露信息的准确覆盖实际用法，原译文已正确。",
+          "evidence": []
+        }
+      ],
+      "newEnglishChecks": [],
+      "strictCheck": {
+        "id": "secretive",
+        "errors": [],
+        "warnings": []
+      },
+      "originalPaidReviewCoversNewEntry": false
+    }
+  ],
+  "independentChangedEnglishReview": {
+    "humanReviewed": false,
+    "publicationApproved": false,
+    "scope": [
+      {
+        "id": "alleged",
+        "entryHash": "dcdea383286689dc5c462e7e12f70dc98683859f79bb08109a3695c15bd86f78",
+        "context": 3
+      },
+      {
+        "id": "entertaining",
+        "entryHash": "c67e4b5538a9ef37b136d627b35c94d7ddf1b4247b0408ffd806b6e131251da5",
+        "context": 3
+      },
+      {
+        "id": "plain",
+        "entryHash": "d53d66b17ebb3ec9728992058d4dd1d0a66d49f8630d37c711f695e64021528a",
+        "context": 1
+      },
+      {
+        "id": "thunderous",
+        "entryHash": "eb730dcc33266e688b8520f8b873071b9ba4cb26d98bae051199a5ae297753f6",
+        "context": 1
+      },
+      {
+        "id": "thunderous",
+        "entryHash": "eb730dcc33266e688b8520f8b873071b9ba4cb26d98bae051199a5ae297753f6",
+        "context": 2
+      },
+      {
+        "id": "thunderous",
+        "entryHash": "eb730dcc33266e688b8520f8b873071b9ba4cb26d98bae051199a5ae297753f6",
+        "context": 3
+      }
+    ],
+    "substitutions": 24,
+    "conclusion": "六句完整替换各仅目标为普通自然答案。alleged/entertaining为明确的词义定义语境；territory是辖境/地域而非flat landform，sheet/archive不能另补冰盖或专业岩层来救；thunderous三句明示deafening/drowned out、so loud/windows rattled、roared/drowning out amplified voice，与silent/faint/soft矛盾。未凭最佳答案排除实际普通第二读法。",
+    "limits": "独立复核范围仅为这六句的完整选项替换，不自动声称对整词全部元数据或其他未变句再次审核。"
+  }
+}

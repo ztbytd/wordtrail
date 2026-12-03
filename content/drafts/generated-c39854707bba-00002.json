@@ -2619,18 +2619,18 @@
         "meaning": "空白处；空格",
         "contexts": [
           {
-            "cloze": "Fill in the ____ with the correct form of the verb in brackets.",
-            "translation": "在空格中填入括号内动词的正确形式。",
+            "cloze": "Fill in the ____, a short underline within the sentence, with the missing verb.",
+            "translation": "在空格中填入缺失的动词，空格用句子中的一条短下划线表示。",
             "level": 1
           },
           {
-            "cloze": "On the answer sheet, write the letter A, B, C or D in the ____.",
-            "translation": "在答题卡上，把字母A、B、C或D写在空格里。",
+            "cloze": "Write your chosen letter in the ____, the unfilled line immediately after the question number.",
+            "translation": "把你选定的字母写在空格里，也就是题号后紧接着的那条尚未填写的横线上。",
             "level": 2
           },
           {
-            "cloze": "Each ____ in this exercise stands for one missing word from the passage.",
-            "translation": "这项练习中的每一个空格代表文章中缺失的一个单词。",
+            "cloze": "Each ____ interrupts a sentence with an empty gap for exactly one missing word.",
+            "translation": "每一个空格都在句子中留出一处空缺，恰好用于填写一个缺失的单词。",
             "level": 3
           }
         ],
@@ -2638,7 +2638,7 @@
           "page",
           "corner",
           "sentence",
-          "question"
+          "engine"
         ],
         "collocations": [
           "fill in the blank",
@@ -2652,13 +2652,13 @@
         "meaning": "空白的",
         "contexts": [
           {
-            "cloze": "She handed in a ____ sheet because she could not answer any of the questions.",
-            "translation": "她交了一张空白的答题纸，因为她一道题也答不上来。",
+            "cloze": "She wrote nothing, so her answer sheet remained ____ when she submitted it.",
+            "translation": "她什么也没写，所以交卷时答题纸仍是空白的。",
             "level": 1
           },
           {
-            "cloze": "Write your address in the ____ space provided at the bottom of the form.",
-            "translation": "把地址写在表格底部提供的空白处。",
+            "cloze": "Nothing has been written in this space yet, so it is still ____.",
+            "translation": "这个地方还没有写上任何内容，所以仍然是空白的。",
             "level": 2
           },
           {
@@ -2668,7 +2668,7 @@
           }
         ],
         "distractors": [
-          "narrow",
+          "loyal",
           "rough",
           "heavy",
           "sharp"

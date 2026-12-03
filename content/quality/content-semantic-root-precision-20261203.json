@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "label": "内容审核",
+  "frozen": true,
+  "humanReviewed": false,
+  "source": {
+    "file": "content/quality/content-semantic-part0-review-20261203.json",
+    "sha256": "886273b2b71d7d348b2a80200a07417d3635708f3c908caaf5a7ff0358af9058"
+  },
+  "reviewedAt": "2026-12-03T14:09:16.050Z",
+  "reviewed": 6,
+  "rows": [
+    {
+      "id": "boy",
+      "originalEntryHash": "42a7cd7c70dfd60c67b7ad0230ed7c135dde2a7e0d453243645e61a27045aac0",
+      "newEntryHash": "146e6e5d16834d48a11cf844dfc70de3f0d6d26bc10fedb76be993a101b5f5f2",
+      "decision": "修正后通过",
+      "reason": "采用不增加年龄、性别或丧失对象限定的译文；保留原英文和词义。",
+      "priorAdjudication": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 2,
+            "detail": "“姐姐”增加了原文 sister 未说明的长幼关系。",
+            "field": "translation",
+            "senseId": "boy",
+            "suggestion": "改为“我有个姐妹，她有两个孩子：一个女孩和一个男孩。”"
+          },
+          "disposition": "accepted-variant",
+          "reason": "sister 未编码长幼，但可指姐姐；此虚构日常句选定一个相容的具体关系，不构成目标 boy 的语义或事实冲突。可选择更中性的译法，但本项不判硬错，不重写。"
+        }
+      ],
+      "changedEnglishChecks": []
+    },
+    {
+      "id": "similar",
+      "originalEntryHash": "4c03b73bd8624768ff1e75dbe7ebe44e397d06df88ceb211d66e17313f26c654",
+      "newEntryHash": "1f64b522f7adb02c15e3fa500ae7362c21620baa0cc677b6f53b7b86764aef85",
+      "decision": "修正后通过",
+      "reason": "采用不增加年龄、性别或丧失对象限定的译文；保留原英文和词义。",
+      "priorAdjudication": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 3,
+            "detail": "“Her sister”未说明姐妹的长幼，译成“她姐姐”增加了年龄关系。",
+            "field": "translation",
+            "senseId": "similar",
+            "suggestion": "将“她姐姐的”改为“她的姐妹的”。"
+          },
+          "disposition": "accepted-variant",
+          "reason": "sister 可真实指姐姐；独立日常句选定相容的具体长幼关系，不构成 similar 的意义或事实冲突，作为可接受的情境翻译保留。"
+        }
+      ],
+      "changedEnglishChecks": []
+    },
+    {
+      "id": "sweet",
+      "originalEntryHash": "d3a1422484d6d035d5e64466d6c1c2b3a44bad540fba30fc95cc7c8acdf81df1",
+      "newEntryHash": "1daa3bc96518789b3dee639ae855c239d3b2fe6f9f2ea4e10124e3bd404875ee",
+      "decision": "修正后通过",
+      "reason": "采用不增加年龄、性别或丧失对象限定的译文；保留原英文和词义。",
+      "priorAdjudication": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 3,
+            "detail": "“memories of loss”未说明失去的是亲人；译文“失去亲人的回忆”增加了具体事实。",
+            "field": "translation",
+            "senseId": "sweet",
+            "suggestion": "将“失去亲人的回忆”改为“有关失落的回忆”。"
+          },
+          "disposition": "accepted-variant",
+          "reason": "loss 可指亲友丧失，当前回忆录中是普通相容读法；英文未保证只限亲人，但中文此处具体化不矛盾，不据此判硬错或重写。"
+        }
+      ],
+      "changedEnglishChecks": []
+    },
+    {
+      "id": "their",
+      "originalEntryHash": "7196dbc645505afa4f2e4d56a8829c90c6c185bd1b1864a3fdef801f315b31d5",
+      "newEntryHash": "7bc98c67f12393d33879c6b6e9b9f879a513101dbf2000dc6985b5f626f73291",
+      "decision": "修正后通过",
+      "reason": "采用不增加年龄、性别或丧失对象限定的译文；保留原英文和词义。",
+      "priorAdjudication": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 2,
+            "detail": "“The twins”未说明性别，译为“双胞胎兄弟”增加了两人均为男性的信息。",
+            "field": "translation",
+            "senseId": "their",
+            "suggestion": "将“双胞胎兄弟”改为“双胞胎”。"
+          },
+          "disposition": "accepted-variant",
+          "reason": "twins 本身未编码性别，但可指双胞胎兄弟；当前场景与该译法相容，不影响 their 的共同所有格所教义，保留而非强判事实错误。"
+        }
+      ],
+      "changedEnglishChecks": []
+    },
+    {
+      "id": "wealth",
+      "originalEntryHash": "e03407a3e72a28199c4571cedd422e6092e6151e012d06e887a0e21d86b947f3",
+      "newEntryHash": "364c9f95da3f954b14285140e0c91af9d2a4300840c310100579f892b6e00f25",
+      "decision": "修正后通过",
+      "reason": "将英文aunt具体化为father's sister，与原中文姑妈对齐；不改词义或候选。",
+      "priorAdjudication": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 2,
+            "detail": "“aunt”未限定具体亲属关系；“姑妈”额外指定为父亲的姐妹。",
+            "field": "translation",
+            "senseId": "wealth",
+            "suggestion": "将“姑妈”改为不限定具体亲属关系的“姑姨辈亲属”，或在英文中明确该亲属关系。"
+          },
+          "disposition": "accepted-variant",
+          "reason": "aunt 可真实指姑妈；这一具体亲属关系与继承场景相容，不影响财富义，不把未排除的亲属具体化判为必错。"
+        }
+      ],
+      "changedEnglishChecks": [
+        {
+          "context": 2,
+          "cloze": "He inherited considerable ____ from his father's sister, including several houses and valuable gold coins.",
+          "substitutions": [
+            {
+              "id": "wealth",
+              "word": "wealth",
+              "filled": "He inherited considerable wealth from his father's sister, including several houses and valuable gold coins.",
+              "fits": true,
+              "reason": "houses和gold coins明确列举可继承财产；father's sister使原中文姑妈关系有文本依据。"
+            },
+            {
+              "id": "status",
+              "word": "status",
+              "filled": "He inherited considerable status from his father's sister, including several houses and valuable gold coins.",
+              "fits": false,
+              "reason": "社会地位、信心或愿望不能在此普通字面语境中由数栋房屋和金币作为组成项列举。"
+            },
+            {
+              "id": "confidence",
+              "word": "confidence",
+              "filled": "He inherited considerable confidence from his father's sister, including several houses and valuable gold coins.",
+              "fits": false,
+              "reason": "社会地位、信心或愿望不能在此普通字面语境中由数栋房屋和金币作为组成项列举。"
+            },
+            {
+              "id": "desire",
+              "word": "desire",
+              "filled": "He inherited considerable desire from his father's sister, including several houses and valuable gold coins.",
+              "fits": false,
+              "reason": "社会地位、信心或愿望不能在此普通字面语境中由数栋房屋和金币作为组成项列举。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "with",
+      "originalEntryHash": "ca2eac86e3ac32f163bd15c21c6539ecda66fc93134e3d00a3a3a9ea76343327",
+      "newEntryHash": "da1b164d739a813b90a720547b15cf2f4a81e40687b3210c67d3bc687f520289",
+      "decision": "修正后通过",
+      "reason": "采用不增加年龄、性别或丧失对象限定的译文；保留原英文和词义。",
+      "priorAdjudication": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "sister 未说明年龄关系，译为“姐姐”添加了原文没有的信息。",
+            "field": "translation",
+            "senseId": "with",
+            "suggestion": "将“姐姐”改为“姐妹”。"
+          },
+          "disposition": "accepted-variant",
+          "reason": "sister 可指姐姐，与并肩步行场景相容；不据此判与英文冲突。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 2,
+            "detail": "sister 未说明年龄关系，译为“妹妹”添加了原文没有的信息。",
+            "field": "translation",
+            "senseId": "with",
+            "suggestion": "将“她和妹妹”改为“她和自己的姐妹”。"
+          },
+          "disposition": "accepted-variant",
+          "reason": "另一独立句 sister 可指妹妹，与同时进入场景相容；不是同一人物跨句发生年龄矛盾。"
+        }
+      ],
+      "changedEnglishChecks": []
+    }
+  ],
+  "structureErrors": 0,
+  "contentErrors": 0
+}

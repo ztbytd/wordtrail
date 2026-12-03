@@ -5,8 +5,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkuːpɑːn/",
-      "uk": "/ˈkuːpɒn/"
+      "uk": "/ˈkuːpɒn/",
+      "us": "/ˈkuːpɑːn/"
     },
     "forms": [
       "coupons"
@@ -36,8 +36,8 @@
         ],
         "distractors": [
           "chapter",
-          "section",
-          "property"
+          "index",
+          "novel"
         ],
         "collocations": [
           "bond coupon",
@@ -53,8 +53,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkɜːrɪdʒ/",
-      "uk": "/ˈkʌrɪdʒ/"
+      "uk": "/ˈkʌrɪdʒ/",
+      "us": "/ˈkɜːrɪdʒ/"
     },
     "kind": "word",
     "senses": [
@@ -74,15 +74,15 @@
             "level": 2
           },
           {
-            "cloze": "His ____ helped him face the dangerous operation without running away.",
-            "translation": "他的勇气帮助他面对那场危险的手术，而没有逃避。",
+            "cloze": "The ability to act bravely despite feeling afraid is called ____.",
+            "translation": "尽管感到害怕仍能勇敢行动的能力叫作勇气。",
             "level": 3
           }
         ],
         "distractors": [
-          "tradition",
           "emergency",
-          "territory"
+          "origin",
+          "lack"
         ],
         "collocations": [
           "show courage",
@@ -98,8 +98,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkɔːrtjɑːrd/",
-      "uk": "/ˈkɔːtjɑːd/"
+      "uk": "/ˈkɔːtjɑːd/",
+      "us": "/ˈkɔːrtjɑːrd/"
     },
     "forms": [
       "courtyards"
@@ -128,9 +128,9 @@
           }
         ],
         "distractors": [
-          "castle",
-          "territory",
-          "property"
+          "bone",
+          "actor",
+          "adventure"
         ],
         "collocations": [
           "inner courtyard",
@@ -194,8 +194,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ˈkʌvər/",
-      "uk": "/ˈkʌvə/"
+      "uk": "/ˈkʌvə/",
+      "us": "/ˈkʌvər/"
     },
     "forms": [
       "covers"
@@ -213,8 +213,8 @@
             "level": 1
           },
           {
-            "cloze": "The battery compartment stays shut because its plastic ____ snaps into place.",
-            "translation": "电池仓保持关闭，因为它的塑料盖子能卡紧到位。",
+            "cloze": "Unscrew the rigid ____ from the battery compartment to expose the batteries inside.",
+            "translation": "拧下电池仓的硬质盖子，露出里面的电池。",
             "level": 2
           },
           {
@@ -224,9 +224,9 @@
           }
         ],
         "distractors": [
-          "section",
-          "property",
-          "consumer"
+          "bone",
+          "label",
+          "flash"
         ],
         "collocations": [
           "pot cover",
@@ -634,21 +634,21 @@
       {
         "id": "cream",
         "pos": "n.",
-        "meaning": "乳酪",
+        "meaning": "稀奶油",
         "contexts": [
           {
             "cloze": "The thick ____ separated from the milk and floated to the surface.",
-            "translation": "浓稠的乳酪从牛奶中分离出来，浮到了表面。",
+            "translation": "浓稠的稀奶油从牛奶中分离出来，浮到了表面。",
             "level": 1
           },
           {
             "cloze": "Whip the chilled ____ until it forms soft peaks for the cake.",
-            "translation": "把冷藏的乳酪打发至出现柔软的尖峰，用来制作蛋糕。",
+            "translation": "把冷藏的稀奶油打发至出现柔软的尖峰，用来制作蛋糕。",
             "level": 2
           },
           {
             "cloze": "A spoonful of ____ made the hot coffee richer and paler.",
-            "translation": "一勺乳酪让热咖啡更加香浓，颜色也变浅了。",
+            "translation": "一勺稀奶油让热咖啡更加香浓，颜色也变浅了。",
             "level": 3
           }
         ],

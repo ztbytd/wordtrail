@@ -32,7 +32,7 @@ function jumpToCurrent(){
 }
 function groupedUnits(draft){
  const current=currentUnit(),query=s.courseQuery||'';
- const groups=unitGroups(book.value,{current,open:openGroups(current),query,wordOf:id=>C.words[id]?.word});
+ const groups=unitGroups(book.value,{current,open:openGroups(current),query,wordOf:id=>C.words[id]?.word??C.optionGlosses?.[id]?.word});
  return [
   h('div',{class:'course-tools'},[
    h('label',{for:'course-search',class:'sr-only'},'查找单元或单词'),

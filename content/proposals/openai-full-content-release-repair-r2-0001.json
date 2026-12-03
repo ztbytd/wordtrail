@@ -1,0 +1,194 @@
+[
+  {
+    "id": "faculty",
+    "word": "faculty",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈfækəlti/",
+      "us": "/ˈfækəlti/"
+    },
+    "forms": [
+      "faculties"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "faculty",
+        "pos": "n.",
+        "meaning": "才能",
+        "contexts": [
+          {
+            "cloze": "She has an innate ____ for recognizing voices, identifying callers after just one word.",
+            "translation": "她有天生的辨认声音的才能，来电者只说一个字，她就能认出是谁。",
+            "level": 1
+          },
+          {
+            "cloze": "His inborn ____ for languages lets him master new accents within days.",
+            "translation": "他天生的语言才能让他几天内就能掌握新的口音。",
+            "level": 2
+          },
+          {
+            "cloze": "He displays an inborn ____ for mathematics, solving unfamiliar problems effortlessly without instruction.",
+            "translation": "他展现出天生的数学才能，无需指导就能轻松解决陌生的题目。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "division",
+          "reference",
+          "debate"
+        ],
+        "collocations": [
+          "a natural faculty",
+          "a faculty for languages",
+          "a remarkable faculty"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fake",
+    "word": "fake",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/feɪk/",
+      "us": "/feɪk/"
+    },
+    "forms": [
+      "fakes"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "fake",
+        "pos": "n.",
+        "meaning": "假货",
+        "contexts": [
+          {
+            "cloze": "The painting was a ____, made recently but sold as an ancient original.",
+            "translation": "这幅画是假货，虽是最近制作的，却被当作古代真迹出售。",
+            "level": 1
+          },
+          {
+            "cloze": "The jeweler identified the supposedly genuine diamond as a ____ made of glass.",
+            "translation": "珠宝商认定，那颗号称是真钻石的东西其实是玻璃制成的假货。",
+            "level": 2
+          },
+          {
+            "cloze": "The watch was a ____, with a copied luxury logo and no genuine brand components.",
+            "translation": "这块手表是假货，带着仿冒的奢侈品牌标志，没有任何该品牌的正品零件。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "trick",
+          "detail",
+          "actor"
+        ],
+        "collocations": [
+          "a convincing fake",
+          "spot a fake",
+          "expose a fake"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balcony",
+    "word": "balcony",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈbælkəni/",
+      "us": "/ˈbælkəni/"
+    },
+    "forms": [
+      "balconies"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "balcony",
+        "pos": "n.",
+        "meaning": "阳台",
+        "contexts": [
+          {
+            "cloze": "The apartment's ____ projects over the street and has a waist-high safety railing.",
+            "translation": "这套公寓的阳台向外伸出，悬在街道上方，并设有齐腰高的安全栏杆。",
+            "level": 1
+          },
+          {
+            "cloze": "From our bedroom, glass doors open onto a ____ with outdoor chairs.",
+            "translation": "从我们的卧室推开玻璃门，就能走到摆着户外椅子的阳台上。",
+            "level": 2
+          },
+          {
+            "cloze": "We stood on the ____ outside our upstairs bedroom, surrounded by its protective railing.",
+            "translation": "我们站在楼上卧室外的阳台上，四周有阳台的防护栏杆围着。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "luxury",
+          "connection",
+          "flash"
+        ],
+        "collocations": [
+          "a balcony railing",
+          "stand on the balcony",
+          "a private balcony"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "canal",
+    "word": "canal",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/kəˈnæl/",
+      "us": "/kəˈnæl/"
+    },
+    "forms": [
+      "canals"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "canal",
+        "pos": "n.",
+        "meaning": "运河",
+        "contexts": [
+          {
+            "cloze": "Workers dug the ____ as a long, narrow waterway connecting two rivers.",
+            "translation": "工人们挖了这条运河，形成一条连接两条河流的狭长水道。",
+            "level": 1
+          },
+          {
+            "cloze": "This ____ is a waterway dug for boats, with locks controlling changes in water level.",
+            "translation": "这条运河是为船只开挖的水道，设有控制水位变化的船闸。",
+            "level": 2
+          },
+          {
+            "cloze": "The Suez ____ is a man-made waterway linking the Mediterranean and Red Seas.",
+            "translation": "苏伊士运河是连接地中海和红海的人工水道。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "column",
+          "mass",
+          "zone"
+        ],
+        "collocations": [
+          "dig a canal",
+          "a canal boat",
+          "a canal lock"
+        ]
+      }
+    ]
+  }
+]

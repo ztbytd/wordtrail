@@ -5,9 +5,9 @@ import {catalogStats,assertCatalogStats} from '../scripts/release-metadata.mjs';
 
 test('release metadata describes the complete current catalog rather than the trial vocabulary',()=>{
  const c=catalog(),stats=catalogStats(c);
- assert.deepEqual(stats.wordsPerBook,{cet4:540,cet6:40});
- assert.equal(stats.books,2);assert.equal(stats.uniqueSenses,575);
- assert.equal(stats.contexts,1650);assert.equal(stats.lessons,174);
+ assert.deepEqual(stats.wordsPerBook,{cet4:6122,cet6:7707,'gd-upgrade':3052});
+ assert.equal(stats.books,3);assert.equal(stats.uniqueLexemes,8064);assert.equal(stats.uniqueSenses,8074);
+ assert.equal(stats.contexts,24147);assert.equal(stats.lessons,5073);
  assert.equal(stats.contentVersion,c.contentVersion);
  assert.doesNotThrow(()=>assertCatalogStats({commit:'extra metadata is allowed',...stats},c));
 });

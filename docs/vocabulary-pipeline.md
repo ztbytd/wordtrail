@@ -144,7 +144,7 @@ node --env-file=.local/content.env scripts/generate-vocabulary.mjs --input .loca
 
 日志及 `state.costEstimate` 提供累计估计费用、在途预留和剩余上界，真实费用以服务商账单为准。账本只累计启用该账本后的调用，不自动追溯此前未记入的运行；旧状态仍可恢复，请求数和 Token 限额照常执行。账本放在 `.local/`，不要重建空账本来绕过同一批准额度。
 
-每批结果保存在 `content/drafts/`，保持 draft。生成、独立模型复核和代理审阅均不能标作人工审核。
+每批结果保存在 `content/drafts/`，保持 draft。生成和自动复核不会单独授予发布资格。内容审核与原人工审核使用不同证据类型，不能将模型接受结果登记为人工审核。
 
 ## 本地审校
 
@@ -152,7 +152,7 @@ node --env-file=.local/content.env scripts/generate-vocabulary.mjs --input .loca
 node scripts/content-workbench.mjs serve --port 4317
 ```
 
-用本机浏览器访问终端打印的地址。工作台只监听 127.0.0.1。选择批次，修改并保存 JSON，校验后查看每条填空、填入原形后的完整句、译文及选项。人工核对后填写审校人，记录通过或退回。
+用本机浏览器访问终端打印的地址。工作台只监听 127.0.0.1。选择批次，修改并保存 JSON，校验后查看每条填空、填入原形后的完整句、译文及选项。核对后填写审核人，记录“通过”或“需修正”。原有人工审核入口和记录仍兼容。
 
 审核证据绑定词条内容哈希。正文、义项、例句、变体或版本变化会使旧审核失效。保存草稿、运行校验、模型无问题结论均不会自动发布。
 
@@ -162,7 +162,37 @@ node scripts/content-workbench.mjs serve --port 4317
 node scripts/content-workbench.mjs publish <批次.json> --ids <词条ID列表>
 ```
 
-发布要求当前内容的有效人工审核、完整结构与质量校验、干扰项释义可解析和整个批次无冲突。已有或历史词条 ID 不允许由该入口覆盖；不能通过重排旧义项或旧语境扩词。
+发布要求当前内容的有效审核、完整结构与质量校验、干扰项释义可解析和整个批次无冲突。已有或历史词条 ID 不允许由该入口覆盖；不能通过重排旧义项或旧语境扩词。
+
+### 明确授权的内容审核
+
+负责人可以明确授权使用内容审核结论发布。该路径不设置 `kind: "human"` 或 `humanReviewed: true`，也不自动转换旧模型接受结果。显示名称为“内容审核”，结论为“通过”或“需修正”。
+
+先对本次完整发布批次生成检查快照：
+
+```powershell
+node scripts/content-workbench.mjs snapshot <草稿.json> [更多草稿.json] --output .local/review-checks.json
+```
+
+`createReviewStore().contentReviewSnapshot({files, ids})` 返回 `checksSnapshot`、`checksSnapshotHash` 和 `canApprove`。快照绑定完整词条哈希列表、当前词库及候选标签，记录结构、质量、别名、历史 ID、中文选项和真实内容依赖检查。新内容需要每义至少三条语境、三个不同干扰项；完整的既有已发布内容可以作为依赖终点，词典释义不能代替可练内容。完整批次只构建一次词库并运行各类检查。
+
+负责人提供两份独立 JSON：
+
+- 授权文件：`kind: "owner-content-review-authorization"`，包含 `authorizationId`、`owner`、实际授权原话 `userInstruction`、`authorizedAt`、`decision: "authorize-content-review-publication"`、`humanReviewed: false`、精确的 `entries: [{entryId, contentHash}]`，以及 `evidence: {file, sha256}`。路径均为项目相对 JSON 路径，哈希为文件原始字节 SHA256。最终授权及证据应保存到 `content/review-evidence/` 并随内容保留，保证干净检出后仍能复验；`.local/` 只用于临时检查。
+- 内容审核证据：`kind: "content-review-evidence"`、`humanReviewed: false`，包含未经改写的 `checksSnapshot`、`checksSnapshotHash` 和逐项 `entries`。每项记录 `entryId`、`contentHash`、`reviewer`（可用“内容审核”）、`reviewedAt`、`notes`、`decision: "approved" | "needs-correction"`。`sections` 必须完整包含 `meaning`、`contexts`、`translations`、`distractors`、`metadata`、`sourceIdentity` 六项，每项提供 `status: "passed" | "needs-correction"` 和具体核对说明 `notes`；通过项要求六项均通过。
+
+授权、证据和检查快照的词条范围必须完全一致。快照本身不是审核结论；证据中的说明应来自实际完成的内容审核。导入及发布命令为：
+
+```powershell
+node scripts/content-workbench.mjs import-review <草稿.json> [更多草稿.json] --authorization content/review-evidence/owner-authorization.json --evidence content/review-evidence/content-review-evidence.json
+node scripts/content-workbench.mjs publish <草稿.json> [更多草稿.json]
+```
+
+导入只在 `content/reviews/` 写入当前哈希的 `kind: "content-review"`、`humanReviewed: false` 记录，不发布。发布时重新检查整个批次，并复验授权及证据的原始字节哈希；词条、候选标签、批次范围或来源文件发生变化时拒绝发布。原 `kind: "human"` 校验保持原义。
+
+编排工具使用 `createPublicationReviewVerifier({root})` 缓存每份证据一次，再调用 `publicationReviewValid(entry, record, {verifier})`；写出前调用 `verifier.verifySources()` 检查读取期间的变化。该校验不能代替编排工具本身的结构、范围和历史课程门禁。
+
+受信 CLI 证据和已发布批次限制为 64MiB、100万个 JSON 节点，发布写入也执行相同上限。浏览器编辑及单份草稿仍限制为 1MiB、1000条词条。
 
 ## 课程与旧记录
 
@@ -184,7 +214,7 @@ npm test
 npm run build
 ```
 
-另运行 PostgreSQL 集成测试、严格范围覆盖、人工审核证据与课程编排门禁。验收包括完整范围可查可练、旧账号回放、短语和同形异义题、短尾单元完成、切书、词库更新及离线回退。只有全部必需内容达到发布条件后，才将对应词书标作完整版本。
+另运行 PostgreSQL 集成测试、严格范围覆盖、有效内容审核证据与课程编排门禁。验收包括完整范围可查可练、旧账号回放、短语和同形异义题、短尾单元完成、切书、词库更新及离线回退。只有全部必需内容达到发布条件后，才将对应词书标作完整版本。
 
 当前制作状态（2026-12-03）：本轮枚举范围的全量草稿已生成，共7489条词条、7499个义项、22497条语境。5587个归一主词目和2288个独立/补充词族目标均有完整结构内容，143项明确的常用义纠正已满足。1192项修订合入草稿；包含已发布内容后，完整内容总计8064条词条、8074个义项、24147条语境。证据见 `content/quality/full-corpus-closeout-20261203.json`。
 

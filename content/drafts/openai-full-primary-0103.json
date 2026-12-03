@@ -728,21 +728,21 @@
       {
         "id": "overflow",
         "pos": "n.",
-        "meaning": "溢值",
+        "meaning": "溢出",
         "contexts": [
           {
             "cloze": "Adding one to the largest representable integer causes ____ instead of a valid sum.",
-            "translation": "给可表示的最大整数加一会导致溢值，而不是得到有效的和。",
+            "translation": "给可表示的最大整数加一会导致溢出，而不是得到有效的和。",
             "level": 1
           },
           {
             "cloze": "The calculator reports ____ because the exponent exceeds its limit, not because division involves zero.",
-            "translation": "计算器报告溢值，是因为指数超过了上限，而不是因为除数为零。",
+            "translation": "计算器报告溢出，是因为指数超过了上限，而不是因为除数为零。",
             "level": 2
           },
           {
             "cloze": "The processor detects ____ when multiplication produces a number beyond its fixed numeric range.",
-            "translation": "当乘法产生的数超出固定数值范围时，处理器会检测到溢值。",
+            "translation": "当乘法产生的数超出固定数值范围时，处理器会检测到溢出。",
             "level": 3
           }
         ],

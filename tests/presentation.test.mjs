@@ -40,7 +40,7 @@ test('display labels leave the question and persisted answer grading compatible'
   assert.equal(event.correct,choice.value===q.answerValue);
  }
  assert.deepEqual(q,before);
- assert(choices.some(choice=>choice.value==='@sense:borrow'&&choice.label==='借入；借用'));
+ assert(choices.some(choice=>choice.value==='@sense:borrow'&&choice.label===c.words.borrow.meaning));
  const overridden={...q,meaning:'参加活动'};
  assert.equal(meaningChoices(c,overridden).find(choice=>choice.value===q.answerValue).label,'参加活动');
 });

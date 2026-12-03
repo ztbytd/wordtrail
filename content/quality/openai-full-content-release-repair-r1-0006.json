@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "stage": "content-release-repair-r1",
+  "chunk": "0006",
+  "manifestHash": "2101f047f38163c4125a0706db80aa8fad27edd08b07334432b807bb5b25e32b",
+  "stateHash": "b60a677ee1184d7a29e13a877cedab91adbd4741fc31a04cc809c4b3d641122a",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "dilemma",
+      "entryHash": "843ab888da7e191349da949034dfa46057fea5441780fb476975055507630e86",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:01451",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:01451",
+          "raw": "dilemma",
+          "headword": "dilemma",
+          "page": 50,
+          "pdfPage": 55,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:01451",
+            "raw": "dilemma",
+            "headword": "dilemma",
+            "page": 50,
+            "pdfPage": 55,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:01451",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:01451",
+          "raw": "dilemma",
+          "headword": "dilemma",
+          "page": 50,
+          "pdfPage": 55,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:01451",
+            "raw": "dilemma",
+            "headword": "dilemma",
+            "page": 50,
+            "pdfPage": 55,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

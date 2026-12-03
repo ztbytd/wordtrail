@@ -1,0 +1,5015 @@
+{
+  "schema": 1,
+  "kind": "content-semantic-review",
+  "label": "内容语义审核",
+  "frozen": true,
+  "acceptingAdditionalInputs": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "canonicalChanged": false,
+  "paidModelApiCalls": 0,
+  "createdAt": "2026-12-03T13:46:56.110Z",
+  "inputs": [
+    {
+      "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-2-initial.json",
+      "sha256": "8910edfbcac57882693b40808bea4f78a56b0e5e07ef14b3cb9d27ea2ce7a8ef",
+      "count": 18
+    },
+    {
+      "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-2-add1.json",
+      "sha256": "1bc200a6e97ff45d9e0f9f1a33d969a1fc80bfc089fe16b07e2539910ae930f2",
+      "count": 18
+    },
+    {
+      "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-2-add2.json",
+      "sha256": "cf4510a0535c782e609b09eb72073684643ac455106602554ade50a81c920112",
+      "count": 40,
+      "assignedRange": {
+        "startIndex": 0,
+        "endIndexExclusive": 40
+      },
+      "excludedRootTail": {
+        "file": ".local/vocabulary-openai/semantic-adjudication-20261203/root-part2-tail.json",
+        "sha256": "d8d77f93cff1bbe2388130fe8f86666ee8b4a2dc35eaeb37163208a2242fd3ed",
+        "ids": [
+          "supportive",
+          "supposedly",
+          "supposition",
+          "tempt",
+          "thereby",
+          "too",
+          "transit",
+          "weekday",
+          "whichever",
+          "yours"
+        ]
+      }
+    },
+    {
+      "file": ".local/vocabulary-openai/semantic-adjudication-20261203/part-2-add3-final.json",
+      "sha256": "aa22bc1f6cabc04f08dd5ee6b6d83515a5e96845711fd69df6f1e4d75c25c03a",
+      "count": 0,
+      "finalAppend": true
+    }
+  ],
+  "entries": [
+    {
+      "entryId": "acute",
+      "originalEntryHash": "b54977f660b4d28622179da558da8978890a4201cd3402b7982a90d5ae912f26",
+      "proposedEntryHash": "2d9dcbd42886338a7de1c49e0522f99b83c7792de58e5b5e39c767ba73bb3d0f",
+      "newEntryHash": "2d9dcbd42886338a7de1c49e0522f99b83c7792de58e5b5e39c767ba73bb3d0f",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个例句均使用几何义，指角度小于九十度；“尖锐的”未准确标示这里教授的“锐角的”义。",
+            "field": "meaning",
+            "senseId": "acute",
+            "suggestion": "将释义改为“锐角的”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句实际教角度小于90度的几何形容词；标签“尖锐的”容易教成一般锐利/尖刻义，应明确锐角义。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "尖锐的",
+          "after": "锐角的"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/acute?topic=describing-angles-lines-and-orientations",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        },
+        {
+          "url": "https://scrabble.merriam.com/finder/acuter",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "acuter/acutest为Merriam-Webster收录屈折，不因不常见自动删改。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0003.json",
+        "sha256": "9154af6fb85bd15b18390028e71dfecf4513f387f22f7c59e68207560dbb7497"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "addictive",
+      "originalEntryHash": "e5916ae39f228b78c395c03216104d7b947ec805771e865f2440065aa0e3f6bc",
+      "proposedEntryHash": "dc01bba002417ab2fc625234607d2ff58a7ba03f48ea45041500ed42597a8332",
+      "newEntryHash": "dc01bba002417ab2fc625234607d2ff58a7ba03f48ea45041500ed42597a8332",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "addictive 描述会使人上瘾的事物，而“上瘾的”描述已经成瘾的状态，容易与 addicted 混淆；三个例句的中文翻译已正确表达致瘾义。",
+            "field": "meaning",
+            "senseId": "addictive",
+            "suggestion": "将释义改为“使人上瘾的；令人着迷的”。"
+          },
+          "disposition": "confirmed",
+          "reason": "addictive说明某物使人形成依赖，addicted说明人已上瘾；原标签将致因与状态混为一谈。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "上瘾的",
+          "after": "使人上瘾的"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/addictive",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0003.json",
+        "sha256": "9154af6fb85bd15b18390028e71dfecf4513f387f22f7c59e68207560dbb7497"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "anything",
+      "originalEntryHash": "2967192296851285f625d1ec270ce643093dd6bfefb089e40c671b82ec236190",
+      "proposedEntryHash": "06437996ea1e61e28ad92a24ff46a0a9135078d21d28611c84d03c14f8171400",
+      "newEntryHash": "06437996ea1e61e28ad92a24ff46a0a9135078d21d28611c84d03c14f8171400",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "释义“任何事”未涵盖本义项例句中所指的菜品、所需物品和露营装备等具体事物。",
+            "field": "meaning",
+            "senseId": "anything",
+            "suggestion": "将释义改为“任何事物；任何东西”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句明确涉及菜品、物品与装备，只写“任何事”未覆盖所教指物范围；补任何东西保持原代词义。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "任何事",
+          "after": "任何事物；任何东西"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/anything?topic=intensifying-expressions",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0009.json",
+        "sha256": "5a30982e5d595384f9171a74e5668f3f0812e47f94952f378dddd8c078f77ad0"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "balance",
+      "originalEntryHash": "fa7290a6d0a8a8317ef242ed61767c394c1315bd63564b009acc4f37f443e2c4",
+      "proposedEntryHash": "fa7290a6d0a8a8317ef242ed61767c394c1315bd63564b009acc4f37f443e2c4",
+      "newEntryHash": "fa7290a6d0a8a8317ef242ed61767c394c1315bd63564b009acc4f37f443e2c4",
+      "decision": "keep",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 2,
+            "detail": "这里的 balance 指银行账户中可用的余额，而非通常所说的两项金额之间的差额；句子译文正确，但所教释义缺少“余额”。",
+            "field": "meaning",
+            "senseId": "balance",
+            "suggestion": "将名词释义补充为“平衡；差额；余额”。"
+          },
+          "disposition": "not-a-demonstrated-error",
+          "reason": "“差额”有银行收支净额义的词典依据，原译文已写余额；模型声称其不属于银行义不成立。补“余额”可更直白，但属于可选标签优化，不据此改稿。"
+        }
+      ],
+      "changes": [],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/balance",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        },
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/account-balance",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0015.json",
+        "sha256": "3b9ad730a6809819ac1a35385980233f048527359924714b154d153280539b0c"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "blind",
+      "originalEntryHash": "f580733e57df315990ad6533e89c7d7a44e34c3c76651bfab5077c905dfef024",
+      "proposedEntryHash": "8d405f2e5c00df90e7c010913187a00580905f77d31d01cb38ac462ced48e162",
+      "newEntryHash": "8d405f2e5c00df90e7c010913187a00580905f77d31d01cb38ac462ced48e162",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个例句中的 blind 都是窗户上的遮帘；“蒙蔽物”未准确教出这一具体义项，容易与掩饰物的含义混淆。",
+            "field": "meaning",
+            "senseId": "blind",
+            "suggestion": "将释义改为“窗帘；遮帘（如卷帘、百叶窗）”。"
+          },
+          "disposition": "confirmed",
+          "reason": "原句一致指可拉下/卷起的窗户遮帘；泛称蒙蔽物未明确当前具体名词义。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "蒙蔽物",
+          "after": "遮帘"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/essential-british-english/blind",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0020.json",
+        "sha256": "60b9d728b7189ddd3b22256ed97acaf81b74e40572299d94f2854de19ef54d2b"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "champagne",
+      "originalEntryHash": "d3d3dd886a5df59dbd272173b9d9c1e74e74caf9cddc3e2c811afa3514548c3c",
+      "proposedEntryHash": "f752201b070429583bf0ce0ffa92b9c5b23a232330ae8a2a97b2b7950607dc0a",
+      "newEntryHash": "f752201b070429583bf0ce0ffa92b9c5b23a232330ae8a2a97b2b7950607dc0a",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "tall glasses 描述杯身较高，并未说明杯子有高脚；“高脚杯”改变了这一形状信息。",
+            "field": "translation",
+            "senseId": "champagne",
+            "suggestion": "将“高脚杯”改为“高身玻璃杯”。"
+          },
+          "disposition": "confirmed-after-root-review",
+          "reason": "根复核裁决：tall只写杯身较高，未指定杯脚；采用同样自然且不增加杯脚信息的译文。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "我们把冰镇香槟酒倒入高脚杯，举杯祝贺新婚夫妇。",
+          "after": "我们把冰镇香槟酒倒入杯身较高的玻璃杯，举杯祝贺新婚夫妇。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0027.json",
+        "sha256": "a307bb6d671d1936abc53448cdca3aa257e028da812d057023dbe4b11b1c08d2"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "decisionHistory": [
+        {
+          "decision": "keep",
+          "adjudications": [
+            {
+              "index": 0,
+              "finding": {
+                "context": 1,
+                "detail": "tall glasses 描述杯身较高，并未说明杯子有高脚；“高脚杯”改变了这一形状信息。",
+                "field": "translation",
+                "senseId": "champagne",
+                "suggestion": "将“高脚杯”改为“高身玻璃杯”。"
+              },
+              "disposition": "not-a-demonstrated-error",
+              "reason": "香槟举杯场景中“高脚杯”是可接受的具体译法，与tall glasses不矛盾；英文未明示杯脚不等于译文构成确定事实错误。本项属于过度细分杯型，保留。"
+            }
+          ],
+          "note": "Earlier independent retention judgement; root subsequently requested a more literal, minimal translation correction."
+        }
+      ],
+      "rootEditorialDirection": true
+    },
+    {
+      "entryId": "character",
+      "originalEntryHash": "660d4fb58eeed1f3cbc3553ec87cb431e800deb66cacd78122de477fea0cc0ac",
+      "proposedEntryHash": "f5455b038d8df9343f4946aaa1a6bc87c77f51ef88d5434068fc3f0a14663506",
+      "newEntryHash": "f5455b038d8df9343f4946aaa1a6bc87c77f51ef88d5434068fc3f0a14663506",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 3,
+            "detail": "“Sister”未说明年龄大小，译成“姐姐”增加了她比他年长的信息。",
+            "field": "translation",
+            "senseId": "character",
+            "suggestion": "将“他姐姐”改为“他的姐妹”。"
+          },
+          "disposition": "confirmed-after-root-review",
+          "reason": "根复核裁决：sister未指定长幼，用“他的姐妹”保留原句的不定年龄，避免添加姐姐身份。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "他安静、深思熟虑的个性与他姐姐吵闹、冲动的性情形成了鲜明对比。",
+          "after": "他安静、深思熟虑的个性与他的姐妹吵闹、冲动的性情形成了鲜明对比。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0028.json",
+        "sha256": "e77fea1862f56758f3454ad28fb0ae5db70304c8d0c27fcb64b600d954e62073"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "decisionHistory": [
+        {
+          "decision": "keep",
+          "adjudications": [
+            {
+              "index": 0,
+              "finding": {
+                "context": 3,
+                "detail": "“Sister”未说明年龄大小，译成“姐姐”增加了她比他年长的信息。",
+                "field": "translation",
+                "senseId": "character",
+                "suggestion": "将“他姐姐”改为“他的姐妹”。"
+              },
+              "disposition": "not-a-demonstrated-error",
+              "reason": "sister未编码年龄，但中文亲属称呼自然具体化为姐姐并不与原句矛盾；本题教学character，现译准确保留性格对比，未出现年龄冲突证据，保留。"
+            }
+          ],
+          "note": "Earlier independent retention judgement; root subsequently requested a more literal, minimal translation correction."
+        }
+      ],
+      "rootEditorialDirection": true
+    },
+    {
+      "entryId": "clay",
+      "originalEntryHash": "83842ba7c80c9665bf5b6fabb07f6da987f668285189e76b922cc15e8e50ca51",
+      "proposedEntryHash": "1e7573e3ac38941d76cf96fa2b4789f08d753db5ec2f6753fba08ed0665ae76d",
+      "newEntryHash": "1e7573e3ac38941d76cf96fa2b4789f08d753db5ec2f6753fba08ed0665ae76d",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "Clay 指黏土这一特定土质，不是泛指泥土；三个例句中的细颗粒、黏性和低透水性也都在说明黏土的性质。当前释义及译文未保留这一核心区别。",
+            "field": "meaning",
+            "senseId": "clay",
+            "suggestion": "将释义改为“黏土”，并将三个译文中对应 clay 的“泥土”改为“黏土”。"
+          },
+          "disposition": "confirmed",
+          "reason": "clay为特定黏土，不是所有泥土；按湿黏、颗粒与低透水性线索修正标签和对应译词。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "泥土",
+          "after": "黏土"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "花园里的泥土颗粒细小，浇水后会变黏。",
+          "after": "花园里的黏土颗粒细小，浇水后会变黏。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "我靴子上沾的是黏性的泥土，不是松散的沙子或碎石。",
+          "after": "我靴子上沾的是黏性的黏土，不是松散的沙子或碎石。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "在溪流下方，泥土形成了一层致密的土层，水很难渗透。",
+          "after": "在溪流下方，黏土形成了一层致密的土层，水很难渗透。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/clay",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0030.json",
+        "sha256": "70f8a77387419540150752aa7eb9b744238817cc46514da85eee380e37e68e94"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "complicated",
+      "originalEntryHash": "ccc4745c809cb06e7e483df924c8eecf431524be76a9c10ce9ca10766c944173",
+      "proposedEntryHash": "1bac6beb6a8ce9a46ea5fbf002bf6abb5c174e370300cf7270f7977cdeaa340d",
+      "newEntryHash": "1bac6beb6a8ce9a46ea5fbf002bf6abb5c174e370300cf7270f7977cdeaa340d",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "“solve mentally”指在脑中解题，并未说明涉及数学计算；“心算”加入了原文没有的计算性质。",
+            "field": "translation",
+            "senseId": "complicated",
+            "suggestion": "将“无法只靠心算解开”改为“无法只在脑中推理解开”。"
+          },
+          "disposition": "confirmed",
+          "reason": "solve mentally可指在脑中推理解谜，并未给数学计算前提；心算把解谜方式收窄为计算。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "这道谜题太复杂，无法只靠心算解开，因为几十条规则相互影响。",
+          "after": "这道谜题太复杂，无法只在脑中推理解开，因为几十条规则相互影响。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0034.json",
+        "sha256": "c325226ea5ad6012b66806b9f61da4b5de018fcb0e4834fb65d16257dc4032b7"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "connotation",
+      "originalEntryHash": "2134b2954094993fa8f884b0734ba2ec1f16bbc333b243d78eec2e1b3add2bdf",
+      "proposedEntryHash": "581d9755243329360ed480a06a14132c5899c32ff259b0d76d3c477ebcc8d2c4",
+      "newEntryHash": "581d9755243329360ed480a06a14132c5899c32ff259b0d76d3c477ebcc8d2c4",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个例句中的 connotation 都指词语附带的联想或感情色彩；单独释为“含蓄”会误教成表达含而不露的性质，而非词语的隐含意义。",
+            "field": "meaning",
+            "senseId": "connotation",
+            "suggestion": "将释义“含蓄”改为“隐含意义；附加的感情色彩”。"
+          },
+          "disposition": "confirmed",
+          "reason": "含蓄描述表达方式，不等于名词所指的附加意义或感情色彩；按三句语言例子纠正标签和对应译词。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "含蓄",
+          "after": "附加含义；感情色彩"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "虽然两个词都表示瘦，但“骨瘦如柴”带有贬义的含蓄意味，暗示瘦弱而不好看。",
+          "after": "虽然两个词都表示瘦，但“骨瘦如柴”带有贬义的感情色彩，暗示瘦弱而不好看。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "“家”的含蓄意味包括令人舒适的情感联想，而其字面定义并未明确表达这些内容。",
+          "after": "“家”的感情色彩包括令人舒适的情感联想，而其字面定义并未明确表达这些内容。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "“节俭”和“吝啬”描述相似的消费习惯，但含蓄意味不同，分别传达赞许和不赞许。",
+          "after": "“节俭”和“吝啬”描述相似的消费习惯，但感情色彩不同，分别传达赞许和不赞许。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/connotation",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0036.json",
+        "sha256": "ec2b06259efc95caac1dcad3eb83ccdab7ff5ccb5e19af70378eeecc8203b226"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "consistency",
+      "originalEntryHash": "b064ba80e59d9bbc1034ab360c5117eaf2776f7bbd78a1628b375f8ffb187859",
+      "proposedEntryHash": "7f139495db8ce549e2308a824e1b64e97085154fbb2fd2740393fb360d6b84ff",
+      "newEntryHash": "7f139495db8ce549e2308a824e1b64e97085154fbb2fd2740393fb360d6b84ff",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "此处 consistency 指材料的质地或软硬程度，并非专指坚硬这一性质；firm、hard 才分别限定其坚实或坚硬程度。释义“坚硬性”把该名词的含义限定得过窄。",
+            "field": "meaning",
+            "senseId": "consistency",
+            "suggestion": "将释义改为“质地；软硬程度”。"
+          },
+          "disposition": "confirmed",
+          "reason": "材料的consistency描述质地/软硬程度，firm和hard才说明具体硬度；不能把整个名词等同坚硬性。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "坚硬性",
+          "after": "质地；软硬程度"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/consistency?topic=straight-even-and-level",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "Cambridge物质义可C/U，consistencies不是拼写错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0037.json",
+        "sha256": "75a91022039e370f6afbfb2a97e332d5be59ad8fd25fcf2a33651dc8eafa08e2"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "consulate",
+      "originalEntryHash": "f1553a65de726d92c8c2894ffb692c7178a8dfe45efb0866142532fb10e0c50c",
+      "proposedEntryHash": "e7ecc0466fa0f0af3cb09ea8186a93d1ccaef1be259ee09f75bfd3fac198e82a",
+      "newEntryHash": "e7ecc0466fa0f0af3cb09ea8186a93d1ccaef1be259ee09f75bfd3fac198e82a",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个例句中的 consulate 均指领事馆或领事办公机构，而“领事”指任职人员，对应 consul。",
+            "field": "meaning",
+            "senseId": "consulate",
+            "suggestion": "将释义“领事”改为“领事馆”。"
+          },
+          "disposition": "confirmed",
+          "reason": "领事是consul，consulate为领事办公机构；例句主语可容纳官员并办理文件，须改机构名词标签。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "领事",
+          "after": "领事馆"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/consulate",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原合法US /sə/与UK /sjə/读法；Cambridge American另有无/j/读法。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0037.json",
+        "sha256": "75a91022039e370f6afbfb2a97e332d5be59ad8fd25fcf2a33651dc8eafa08e2"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "cottage",
+      "originalEntryHash": "e8f907aa23f03e0f752e254c871f0805623cacf4728c2142a7da4fe6d805717d",
+      "proposedEntryHash": "fbf156c96ff64cdc701833cafe77672e56f15a72a6810284793a36b9aa1da0ea",
+      "newEntryHash": "fbf156c96ff64cdc701833cafe77672e56f15a72a6810284793a36b9aa1da0ea",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 2,
+            "detail": "“炊烟”特指做饭产生的烟；原文只说烟从烟囱升起，并未说明是在做饭。",
+            "field": "translation",
+            "senseId": "cottage",
+            "suggestion": "将“炊烟”改为“烟”。"
+          },
+          "disposition": "confirmed-after-root-review",
+          "reason": "根复核裁决：原句只写smoke，译成“烟”即可，不增加正在做饭的来源事实。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "炊烟从那间石砌小屋的烟囱里升起。",
+          "after": "烟从那间石砌小屋的烟囱里升起。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0040.json",
+        "sha256": "d5491f611d99687a819ad491101a848dc0608fb25be66c0fe20744ee95c38c23"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "decisionHistory": [
+        {
+          "decision": "keep",
+          "adjudications": [
+            {
+              "index": 0,
+              "finding": {
+                "context": 2,
+                "detail": "“炊烟”特指做饭产生的烟；原文只说烟从烟囱升起，并未说明是在做饭。",
+                "field": "translation",
+                "senseId": "cottage",
+                "suggestion": "将“炊烟”改为“烟”。"
+              },
+              "disposition": "not-a-demonstrated-error",
+              "reason": "乡间小屋烟囱场景中“炊烟”是常见自然译法；原文未指定烟的用途，不能据此确认当前语境出现事实冲突，不作纯精度偏好修订。"
+            }
+          ],
+          "note": "Earlier independent retention judgement; root subsequently requested a more literal, minimal translation correction."
+        }
+      ],
+      "rootEditorialDirection": true
+    },
+    {
+      "entryId": "credibility",
+      "originalEntryHash": "791f0510ea545213f2000f707eefb708081e21e4ff13a793f00280f722f513a2",
+      "proposedEntryHash": "93119b506d646ea1a60de15a896b74d2fd61a9b710310b568e39a96d23e9bba0",
+      "newEntryHash": "93119b506d646ea1a60de15a896b74d2fd61a9b710310b568e39a96d23e9bba0",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "“可信用”不是表示 credibility（值得相信的程度）的正确中文释义，与例句中的“可信性”也不一致。",
+            "field": "meaning",
+            "senseId": "credibility",
+            "suggestion": "将“可信用”改为“可信性”或“可信度”。"
+          },
+          "disposition": "confirmed",
+          "reason": "可信用不是该名词的规范中文标签；可信度对应能否值得相信的性质，与三句译文一致。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "可信用",
+          "after": "可信度"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/credibility",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0042.json",
+        "sha256": "ef7b4fa463df169c93909239de7a9726d5ad8dc3fcf503e34f98cdef56d15949"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "cultivation",
+      "originalEntryHash": "ee771bf5501af916b5e6fb45d22eec98d645df37292fcc6709da5f0b970c7a29",
+      "proposedEntryHash": "21b437a28fdc00bbdade6e9caf5f76be95f25cecf4e50a714806ab9e1879e5b4",
+      "newEntryHash": "21b437a28fdc00bbdade6e9caf5f76be95f25cecf4e50a714806ab9e1879e5b4",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 2,
+            "detail": "“rather than practical job skills”将尊重人的尊严与实用职业技能作排他性对比；“而不只是”却表示也传授职业技能，改变了原文的逻辑关系。",
+            "field": "translation",
+            "senseId": "cultivation",
+            "suggestion": "将“而不只是传授实用的职业技能”改为“而非传授实用的职业技能”。"
+          },
+          "disposition": "confirmed",
+          "reason": "rather than在本句对照两种教育内容，而“不只是”增加同时教授另一内容的含义；保持原有排他对照。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "教育可以提供道德教化，教人尊重人的尊严，而不只是传授实用的职业技能。",
+          "after": "教育可以提供道德教化，教人尊重人的尊严，而非传授实用的职业技能。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0043.json",
+        "sha256": "ab10ff0b26fa50a4bb4851b6871725246ff83ad1e7e1dd1b71d1ce41cd095631"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "dictate",
+      "originalEntryHash": "74a848255b4db24c76ab14a9b2e296b8865861a4fc805ab64818f5678f85d1aa",
+      "proposedEntryHash": "d33d7bf8aa0c3b75400ef68f29a1f5b8f56979814ea5408dc9c631446fa6ac77",
+      "newEntryHash": "d33d7bf8aa0c3b75400ef68f29a1f5b8f56979814ea5408dc9c631446fa6ac77",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个例句中的 dictate 都是说话者口述、让别人记录，不是记录者进行“听写”；当前释义颠倒了动作角色。",
+            "field": "meaning",
+            "senseId": "dictate",
+            "suggestion": "将释义改为“口述供听写；口授”。"
+          },
+          "disposition": "confirmed",
+          "reason": "口述者说出供另一人记录，原标签听写易把执行角色颠倒；改为口述供听写，不动其他动词义。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "听写",
+          "after": "口述供听写"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/dictate",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "原US首音节重音和UK末音节重音均有Cambridge主条依据。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0049.json",
+        "sha256": "ffadd9fd04c04f70810c5a39ff2cca53f7f5de9ab2dee685b3d0cc7a59aecbeb"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "domain",
+      "originalEntryHash": "8a728cf4ca4c9b74926700f73772d9ee9977f2b7fd8aabf4a9f780e27a81ab9c",
+      "proposedEntryHash": "f5638ff365b04ead2f639da75e536dd21cbdace19a30e8db00a6d72163ecd50d",
+      "newEntryHash": "f5638ff365b04ead2f639da75e536dd21cbdace19a30e8db00a6d72163ecd50d",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "“the scientific study of language”指对语言进行科学研究，译文“语言的科学问题”将研究方式改成了研究对象。",
+            "field": "translation",
+            "senseId": "domain",
+            "suggestion": "将“这一专业领域研究的是语言的科学问题”改为“这一专业领域对语言进行科学研究”。"
+          },
+          "disposition": "confirmed",
+          "reason": "scientific修饰study（研究方式），不是给语言问题分类；译文应表达对语言作科学研究。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "她的学术领域是语言学，这一专业领域研究的是语言的科学问题。",
+          "after": "她的学术领域是语言学，这一专业领域对语言进行科学研究。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原元数据；未发现本轮需明确纠正的IPA或forms。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0053.json",
+        "sha256": "5930ea44a0351f7bff2743af41be802e3aee6fca0f1bf437215b8c1f0e0e18f5"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "empirical",
+      "originalEntryHash": "2bad5efed5884a6be742d9cd7b9e0d590fd6eafe0e32f08976cd4571acfef4b9",
+      "proposedEntryHash": "b653ad90dddcd61ab870336d136377eda0b58fd63eaa5f8943deac65a38a1188",
+      "newEntryHash": "b653ad90dddcd61ab870336d136377eda0b58fd63eaa5f8943deac65a38a1188",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "中文释义中的“跟据”为错别字，应为“根据”。",
+            "field": "meaning",
+            "senseId": "empirical",
+            "suggestion": "将“完全跟据经验的”改为“完全根据经验的”。"
+          },
+          "disposition": "confirmed",
+          "reason": "“跟据”为明确错字；仅改为根据，不据此扩大教学义或改变合法英美发音。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "完全跟据经验的",
+          "after": "完全根据经验的"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/empirical",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:46:56.110Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "US /ɪm/有Cambridge American依据，不强行换为另一首元音变体。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0059.json",
+        "sha256": "403fc81147ef975e8b5aa65b745b1d9b850847375d92cc09d5ea599b55868765"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "enjoyable",
+      "originalEntryHash": "f3ff6b209f034b2aba1cc76255eb2478cb5070d856e6955f3e6c768369d660b5",
+      "proposedEntryHash": "c0119c96e0e369eb211c9a28a8cc08c7020294dd6e336e05be18f34727721d3d",
+      "newEntryHash": "c0119c96e0e369eb211c9a28a8cc08c7020294dd6e336e05be18f34727721d3d",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "English 'review' does not specify a film review; “影评” adds an unstated subject.",
+            "field": "translation",
+            "senseId": "enjoyable",
+            "suggestion": "将“在这篇影评中”改为“在这篇评论中”。"
+          },
+          "disposition": "confirmed",
+          "reason": "review可以评论多种观看内容，未限定电影；改“评论”保留范围。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "在这篇影评中，可从中得到乐趣的指观看起来有趣，而不是仅供特定观众观看。",
+          "after": "在这篇评论中，可从中得到乐趣的指观看起来有趣，而不是仅供特定观众观看。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0060.json",
+        "sha256": "65c3c303888348d848b5fec911220951e76128c402e7ac13c213eb589c0d6af7"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "ethnic",
+      "originalEntryHash": "1733be2017a7f6fff104d637852a37094a14b918dd6d609d8069e56927398607",
+      "proposedEntryHash": "d390d82afb8384333b660c0d10dc81f6bc9e27e6be2751837b738edbb211b8d7",
+      "newEntryHash": "d390d82afb8384333b660c0d10dc81f6bc9e27e6be2751837b738edbb211b8d7",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "本义项的例句均指共同祖源、文化传承和族群归属；“人种的”指向生物性人种分类，不能准确概括这里的 ethnic。",
+            "field": "meaning",
+            "senseId": "ethnic",
+            "suggestion": "将释义改为“族群的；民族的”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句聚焦共同祖源、文化与族群归属，“族群的；民族的”比人种生物分类准确；同步术语。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "人种的",
+          "after": "族群的；民族的"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "这里，种族身份指祖先传承，而不是国籍、音乐品味或未经加工的材料。",
+          "after": "这里，族群身份指祖先传承，而不是国籍、音乐品味或未经加工的材料。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "人口普查询问的是种族背景，即祖先所属的族群，而不是法定国籍或音乐训练。",
+          "after": "人口普查询问的是族群背景，即祖先所属的族群，而不是法定国籍或音乐训练。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/ethnic",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0062.json",
+        "sha256": "f3d5b926cb278ddb1cfc3daaa82b730b41d66482f593c0a1e7403e5b96ab2ef6"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "fatherly",
+      "originalEntryHash": "90c0bc51753f76834538a8ab13de6734d79276f04e32f629c96bd9194946ceac",
+      "proposedEntryHash": "a9c4cec6aeb3cc74197326084eab54095df2f088eb3f8e5e77e03b7bff6bb929",
+      "newEntryHash": "a9c4cec6aeb3cc74197326084eab54095df2f088eb3f8e5e77e03b7bff6bb929",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "fatherly 在这些句子中表示具有慈父般关怀的特质，不仅表示属于父亲或由父亲作出；“父亲的”未准确教出这一含义。",
+            "field": "meaning",
+            "senseId": "fatherly",
+            "suggestion": "将释义改为“慈父般的；像父亲一样关爱的”。"
+          },
+          "disposition": "confirmed",
+          "reason": "fatherly特指像慈爱父亲的特质，单写所属关系“父亲的”不足以传达；同步三句中文。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "父亲的",
+          "after": "慈父般的"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "他平静温和的父亲的忠告涉及养育自己的孩子，而非金钱，也没有夸张做作的成分。",
+          "after": "他那平静温和、慈父般的忠告涉及养育自己的孩子，而非金钱，也没有夸张做作的成分。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "她把他的父亲的关怀描述为父亲安静的温柔，绝非粗暴、经济支持或夸张的表演。",
+          "after": "她把他慈父般的关怀描述为父亲安静的温柔，绝非粗暴、经济支持或夸张的表演。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "面对自己的孩子时，他作为父亲的举止温和安静，既不夸张做作，也不以金钱为中心。",
+          "after": "面对自己的孩子时，他慈父般的举止温和安静，既不夸张做作，也不以金钱为中心。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/fatherly",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0067.json",
+        "sha256": "ff0516135b47ca97adfd8fef784f6fcf5536775c8410f755dee0a8556927b4f4"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "feverish",
+      "originalEntryHash": "a9efb19a2f4b3889ff2b3040fb4b270f96d89eaabc61762b787208ab8e90ff5d",
+      "proposedEntryHash": "ca9e61544aec765cf19467f8026bae2363eadb4cab742197f3a2cf410f61cf01",
+      "newEntryHash": "ca9e61544aec765cf19467f8026bae2363eadb4cab742197f3a2cf410f61cf01",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "原文只说病人有感染并且体温异常升高，译文“因感染而”额外断定了感染与发热的因果关系。",
+            "field": "translation",
+            "senseId": "feverish",
+            "suggestion": "将“因感染而体温异常升高的病人”改为“有感染且体温异常升高的病人”。"
+          },
+          "disposition": "confirmed",
+          "reason": "with infection and a high temperature陈述并存情况，未明确因果；去掉额外的“因……而”。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "用发热的来描述因感染而体温异常升高的病人。",
+          "after": "用发热的来描述有感染且体温异常升高的病人。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0067.json",
+        "sha256": "ff0516135b47ca97adfd8fef784f6fcf5536775c8410f755dee0a8556927b4f4"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "fit",
+      "originalEntryHash": "1c026c6114cf467bcf549d937f71d1cf2d1e9891b6c56dd8beacf1d9529aac92",
+      "proposedEntryHash": "90b50d21ac209c7f1512e39ebc4d5c153a37b191e77505b65986c94096aae2ec",
+      "newEntryHash": "90b50d21ac209c7f1512e39ebc4d5c153a37b191e77505b65986c94096aae2ec",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个例句中的名词 fit 指衣服或鞋的合身程度，而非笼统的“适宜”；现有释义未准确标明实际教授的服装用法。",
+            "field": "meaning",
+            "senseId": "fit",
+            "suggestion": "将释义改为“（衣服、鞋等的）合身程度”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三个名词语境均指衣鞋合身程度，不能只标笼统的适宜。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "适宜",
+          "after": "合身程度"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/fit_3",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0068.json",
+        "sha256": "e251bec9788df8c33753e32e8d2f2cff1319713526b0e9e789962183e8cef6fa"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "fixation",
+      "originalEntryHash": "08b1fe38e5df00f0fc396207b7ab0264fa732fede52e2c5168af09757d9e25ef",
+      "proposedEntryHash": "a4a9be43bca2c89b6486b2ee8c20f5b1af3503062713425f7f47c6e0db9bdddb",
+      "newEntryHash": "a4a9be43bca2c89b6486b2ee8c20f5b1af3503062713425f7f47c6e0db9bdddb",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "本义项的例句均指骨折治疗中的固定，不能用“定置”教授这一医学义。",
+            "field": "meaning",
+            "senseId": "fixation",
+            "suggestion": "将释义改为“固定；固定术”。"
+          },
+          "disposition": "confirmed",
+          "reason": "所教为骨折部位的固定，中文医学术语为固定（术）。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "Internal fixation 的医学名称是“内固定（术）”，不是“内定置”。",
+            "field": "translation",
+            "senseId": "fixation",
+            "suggestion": "将“内定置”改为“内固定”。"
+          },
+          "disposition": "confirmed",
+          "reason": "internal fixation对应内固定。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 2,
+            "detail": "用螺钉使骨头保持不动指“固定”，不是“定置”。",
+            "field": "translation",
+            "senseId": "fixation",
+            "suggestion": "将“定置指”改为“固定指”。"
+          },
+          "disposition": "confirmed",
+          "reason": "此处为保持骨头不动的固定。"
+        },
+        {
+          "index": 3,
+          "finding": {
+            "context": 3,
+            "detail": "External fixation 的医学名称是“外固定（术）”，不是“外定置”。",
+            "field": "translation",
+            "senseId": "fixation",
+            "suggestion": "将“外定置”改为“外固定”。"
+          },
+          "disposition": "confirmed",
+          "reason": "external fixation对应外固定。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "定置",
+          "after": "固定；固定术"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "内定置是指用植入的钢板固定骨折的骨头，而不是将它存放起来。",
+          "after": "内固定是指用植入的钢板固定骨折的骨头，而不是将它存放起来。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "这里，定置指用螺钉使骨头保持不动，而不是管理患者的护理事务。",
+          "after": "这里，固定指用螺钉使骨头保持不动，而不是管理患者的护理事务。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "外定置利用体外的支架使骨折的骨头保持稳定。",
+          "after": "外固定利用体外的支架使骨折的骨头保持稳定。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.merriam-webster.com/dictionary/fixation",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0069.json",
+        "sha256": "29e372e5c046d38ed1f165a2dbb5e41a5fb95c46c4cf401d0bd89b2d4678d736"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "flap",
+      "originalEntryHash": "efc226bd3e22ae1f58c1849f8d1eafc6d5b6088feaca5b7fa11b535d024cd4f6",
+      "proposedEntryHash": "e59fa984d03b38f7c0b4889936d60edf021aa5133d0fdc6bdbccf0658cbbe645",
+      "newEntryHash": "e59fa984d03b38f7c0b4889936d60edf021aa5133d0fdc6bdbccf0658cbbe645",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "例句中的 flap 是表示一次拍动或飘动的可数名词；释义“飘”仅呈现动词意义，未匹配所教词性。",
+            "field": "meaning",
+            "senseId": "flap",
+            "suggestion": "将释义改为“拍动；飘动”。"
+          },
+          "disposition": "confirmed",
+          "reason": "所教是一次拍动或飘动的名词，改为相应动作名词释义。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "飘",
+          "after": "拍动；飘动"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/flap_1",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0069.json",
+        "sha256": "29e372e5c046d38ed1f165a2dbb5e41a5fb95c46c4cf401d0bd89b2d4678d736"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "foster",
+      "originalEntryHash": "8634882dea5ccc766678f2327c39e87f7bf49370736d649a1e99aff0f038cc97",
+      "proposedEntryHash": "1a2bdfab1e4e264daad9ca7c355f3d53161ad8b53ba0276b4f11bd2b22f2e16b",
+      "newEntryHash": "1a2bdfab1e4e264daad9ca7c355f3d53161ad8b53ba0276b4f11bd2b22f2e16b",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "本义项的例句明确区分 foster care 与法律上的收养；释义“收养的”混淆了寄养与收养，且与后两句使用的“寄养”不一致。",
+            "field": "meaning",
+            "senseId": "foster",
+            "suggestion": "将释义“收养的”改为“寄养的”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三个语境明确临时照护而非法律收养，标签应为寄养。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "“临时收养的孩子”将 foster child 译成收养关系；原句描述的是亲生父母仍保有法定父母权利的寄养关系。",
+            "field": "translation",
+            "senseId": "foster",
+            "suggestion": "将“他们临时收养的孩子”改为“寄养在他们家的孩子”。"
+          },
+          "disposition": "confirmed",
+          "reason": "亲生父母仍保有法律权利的临时照护应译寄养。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "收养的",
+          "after": "寄养的"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "他们临时收养的孩子暂时与他们同住，亲生父母仍保有法定的父母权利。",
+          "after": "寄养在他们家的孩子暂时与他们同住，亲生父母仍保有法定的父母权利。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/foster",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0071.json",
+        "sha256": "ba20ebf728355ea1b4e2e97eafb2b38bc58ab8b2ea7075c49560cead299a7236"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "franchise",
+      "originalEntryHash": "0c48fb23d4012d75eaefee3ab5b00cc5da852d8c0654352c813601a2025b924c",
+      "proposedEntryHash": "ba964b64f174b51b6009cf61239aa1cf7ab198af8d6efc27946e18720ad3c099",
+      "newEntryHash": "ba964b64f174b51b6009cf61239aa1cf7ab198af8d6efc27946e18720ad3c099",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "All three contexts teach the right to vote, not citizenship or civil rights generally; 公民权 is too broad for this sense.",
+            "field": "meaning",
+            "senseId": "franchise",
+            "suggestion": "Change the meaning to 选举权."
+          },
+          "disposition": "confirmed",
+          "reason": "三个例句均明确定义投票权，公民权范围过宽。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "公民权",
+          "after": "选举权"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/franchise?topic=elections",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0072.json",
+        "sha256": "4051e66bbbeb7f10c8c409f01d21bec0b9f081c3ee12dfe1c09d414b15afb02b"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "gender",
+      "originalEntryHash": "023f252d0a97e8c8b8aea6dec64a2a61fa7bafd40784c90b44d8bba9f4d4981e",
+      "proposedEntryHash": "71828bc3af537d772ac2b54a6d9979eb1c203e4ad18953239b20053cdb787deb",
+      "newEntryHash": "71828bc3af537d772ac2b54a6d9979eb1c203e4ad18953239b20053cdb787deb",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "这些语境指社会性别或性别认同，尤其第二句明确区别于生理性别；释义仅写“性”不能清楚表达所教含义。",
+            "field": "meaning",
+            "senseId": "gender",
+            "suggestion": "将释义改为“性别”。"
+          },
+          "disposition": "confirmed",
+          "reason": "此处指性别及认同性别，单字“性”不能清楚传达所教含义。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "性",
+          "after": "性别"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/gender",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0074.json",
+        "sha256": "dad16412dfb2e5e6a38dd16a28abf1a1248c90698664602b6bcf38d979949642"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "genetically",
+      "originalEntryHash": "8d48abd28dc4e1f6188f1a4de4d9f59b8c84be47268e3b3c3ebcc7e2d6e7ad29",
+      "proposedEntryHash": "99104e718035e38ffec60ecf00409f49b1ec6b4d7a1b1f51ce9089658fbb222e",
+      "newEntryHash": "99104e718035e38ffec60ecf00409f49b1ec6b4d7a1b1f51ce9089658fbb222e",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三句均用 genetically 表示从起源或共同来源来看；“创始”表示开创、创建，不能表达这里的副词含义。句子译文中的“在起源上”则正确。",
+            "field": "meaning",
+            "senseId": "genetically",
+            "suggestion": "将释义改为“在起源上”。"
+          },
+          "disposition": "confirmed",
+          "reason": "Merriam-Webster明确收录origin/development义及genetically副词；三句教共同来源，并非创立行为。保留实际语境，不偷改为遗传学义。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "创始",
+          "after": "在起源上"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.merriam-webster.com/dictionary/genetically",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、无forms；当前来源/亲缘义有primary词典依据，不据常见基因义否定已教用法。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0074.json",
+        "sha256": "dad16412dfb2e5e6a38dd16a28abf1a1248c90698664602b6bcf38d979949642"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "guy",
+      "originalEntryHash": "a83b6968d73bded4eb812f500bbd72003b1e84fa68333ec994d772edb44c6a83",
+      "proposedEntryHash": "e8599226ad88c72e4df6b99190c4c1adb7b1e2fce212943ab92f0ec7ef432f92",
+      "newEntryHash": "e8599226ad88c72e4df6b99190c4c1adb7b1e2fce212943ab92f0ec7ef432f92",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "brother 未说明年龄大小，译为“哥哥”添加了比说话者年长的信息。",
+            "field": "translation",
+            "senseId": "guy",
+            "suggestion": "将“我哥哥”改为“我的兄弟”。"
+          },
+          "disposition": "confirmed",
+          "reason": "brother未指定长幼，改为兄弟以保留原句事实范围。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "那边那个家伙是我哥哥，不是我父亲。",
+          "after": "那边那个家伙是我的兄弟，不是我父亲。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0078.json",
+        "sha256": "ac1ea0eb8c9bb12e7b1b852e3c204457c6c0da4f60987770dba90a9078fc4292"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "heiress",
+      "originalEntryHash": "110943bed933d5582b8505ef4fcd6f61f64a686c19d46d9c1f8195c7ca05f56d",
+      "proposedEntryHash": "454412ccbc855c68c2b89c00739bd7a15fbf03b4ae13281a7ec76bc68dd879e5",
+      "newEntryHash": "454412ccbc855c68c2b89c00739bd7a15fbf03b4ae13281a7ec76bc68dd879e5",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "“嗣女”通常指承嗣的女儿，并不等于有权继承财产的女性；heiress 不要求有女儿这一身份。",
+            "field": "meaning",
+            "senseId": "heiress",
+            "suggestion": "将释义改为“女继承人”。"
+          },
+          "disposition": "confirmed",
+          "reason": "heiress为女性继承人，并不限定承嗣女儿身份。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "“嗣女”误将一般的女性继承人限定为承嗣的女儿。",
+            "field": "translation",
+            "senseId": "heiress",
+            "suggestion": "将“嗣女”改为“女继承人”。"
+          },
+          "disposition": "confirmed",
+          "reason": "原文说明女性继承资格，不是承嗣关系。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 2,
+            "detail": "原文指定的是女继承人，没有说明她是承嗣的女儿。",
+            "field": "translation",
+            "senseId": "heiress",
+            "suggestion": "将“嗣女”改为“女继承人”。"
+          },
+          "disposition": "confirmed",
+          "reason": "原文遗嘱指定的是女性继承人。"
+        },
+        {
+          "index": 3,
+          "finding": {
+            "context": 3,
+            "detail": "原文只说明她具有女性继承人的身份，不说明承嗣关系。",
+            "field": "translation",
+            "senseId": "heiress",
+            "suggestion": "将“嗣女”改为“女继承人”。"
+          },
+          "disposition": "confirmed",
+          "reason": "原文未说明承嗣女儿身份。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "嗣女",
+          "after": "女继承人"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "嗣女是依法有权继承他人财产的女性。",
+          "after": "女继承人是依法有权继承他人财产的女性。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "这份遗嘱指定她为嗣女，即将继承全部遗产的女性。",
+          "after": "这份遗嘱指定她为女继承人，即将继承全部遗产的女性。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "作为嗣女，她有权在这笔财富的现有主人去世后继承它。",
+          "after": "作为女继承人，她有权在这笔财富的现有主人去世后继承它。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/heiress",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0081.json",
+        "sha256": "a6ada2eb889f9bceb729dae1b25eb711c737c24fe22e0cfe85152388fd66129e"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "high",
+      "originalEntryHash": "dface87730546d91ef0e4fe6c4d92900b4edbe53f6a4d2e581ee419896a022b1",
+      "proposedEntryHash": "49d90791d54f4ebfb2bdde70638a321594b60a6b07d9788ac75ace74dee077a6",
+      "newEntryHash": "49d90791d54f4ebfb2bdde70638a321594b60a6b07d9788ac75ace74dee077a6",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "名词 high 指最高点、最高水平或峰值，并非一般的尺寸“高度”；这些句子中的 a high of 应按达到的最高水平理解。",
+            "field": "meaning",
+            "senseId": "high",
+            "suggestion": "将释义改为“最高点；最高水平（峰值）”。"
+          },
+          "disposition": "confirmed",
+          "reason": "名词a high of指达到的最高水平，不是一般高度。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "a high of 表示达到的最高高度，译文仅说升到某高度，遗漏峰值含义。",
+            "field": "translation",
+            "senseId": "high",
+            "suggestion": "改为“气球最高升到了离地三百米的高度。”"
+          },
+          "disposition": "confirmed",
+          "reason": "译文补回a high of的最高点含义。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 3,
+            "detail": "a high of 表示水位达到的最高水平，译文未保留这一含义。",
+            "field": "translation",
+            "senseId": "high",
+            "suggestion": "改为“洪水最高达到了厨房地板以上两米的高度。”"
+          },
+          "disposition": "confirmed",
+          "reason": "译文补回a high of的最高水位含义。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "高度",
+          "after": "最高点；最高水平"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "气球升到了离地三百米的高度。",
+          "after": "气球最高升到了离地三百米的高度。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "洪水达到了厨房地板以上两米的高度。",
+          "after": "洪水最高达到了厨房地板以上两米的高度。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/high_3",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0081.json",
+        "sha256": "a6ada2eb889f9bceb729dae1b25eb711c737c24fe22e0cfe85152388fd66129e"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "hospitalize",
+      "originalEntryHash": "c9020f184f0c1377e39e01a45d8d446dc667511026c85ebadb863ac89642d2b4",
+      "proposedEntryHash": "55de7285cbde246c1f5c9d3ef9ccf14fb44f339e60c40fc40e94b76fe80c26b4",
+      "newEntryHash": "55de7285cbde246c1f5c9d3ef9ccf14fb44f339e60c40fc40e94b76fe80c26b4",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "hospitalize 是及物动词，表示使某人住院；释义“入院”表示患者自己的动作，未体现本义的使动关系。三个例句实际也都使用使动义。",
+            "field": "meaning",
+            "senseId": "hospitalize",
+            "suggestion": "将释义改为“使住院；安排住院治疗”。"
+          },
+          "disposition": "confirmed",
+          "reason": "所教是及物动词使某人住院，不是患者自身入院动作。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "入院",
+          "after": "使住院；安排住院治疗"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/hospitalize",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "Oxford列出的UK/US IPA及hospitalizes/hospitalized/hospitalizing与现条目相符。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0083.json",
+        "sha256": "2c72a390628394ef86c0e701c27ad96bb7ffa5d5a078c3bb45c55b28f63ef920"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "household",
+      "originalEntryHash": "51c2d6c3b8dc8115802add5e2d510a2c5680617cf18b4191ac52cdaaf33dd30a",
+      "proposedEntryHash": "2f93342ebe56ad089d69eb75f100ea0e12c51d1a23c426b130ca5f074b12ec4e",
+      "newEntryHash": "2f93342ebe56ad089d69eb75f100ea0e12c51d1a23c426b130ca5f074b12ec4e",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 3,
+            "detail": "my sister 未说明姐妹的长幼，译为“姐姐”增加了原文没有的年龄关系。",
+            "field": "translation",
+            "senseId": "household",
+            "suggestion": "将“姐姐”改为“我的一位姐妹”。"
+          },
+          "disposition": "confirmed",
+          "reason": "sister不编码长幼，译文不额外指定姐姐。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "我们全家人共同住在这个家里，包括父母、姐姐和我。",
+          "after": "我们全家人共同住在这个家里，包括父母、我的一位姐妹和我。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0083.json",
+        "sha256": "2c72a390628394ef86c0e701c27ad96bb7ffa5d5a078c3bb45c55b28f63ef920"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "idiom",
+      "originalEntryHash": "34dcbc4e6807b1871e29fbe600ec16601b746c4791a9691846a2ca02c6a89ac8",
+      "proposedEntryHash": "0a46af7fac0b23490c6987d2021db15e05c39aaacf6fa262be5f1ef7d90243a4",
+      "newEntryHash": "0a46af7fac0b23490c6987d2021db15e05c39aaacf6fa262be5f1ef7d90243a4",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "将被解释的英语习语 under the weather 换成“身体不适”，使后面的“并不是字面上的处于云层下方”错误地成为对中文短语的字面解释，丢失了原句所解释的表达。",
+            "field": "translation",
+            "senseId": "idiom",
+            "suggestion": "改为“习语 ‘under the weather’ 表示身体不适，并不是字面上的处于云层下方。”"
+          },
+          "disposition": "confirmed",
+          "reason": "原句解释的是英语短语本身，应保留被解释的形式；第三句存在同类问题，同步保留spill the beans。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "习语“身体不适”表示生病，并不是字面上的处于云层下方。",
+          "after": "习语“under the weather”表示身体不适，并不是字面上的处于云层下方。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "我们把“倒出豆子”称为习语，因为它表示泄露秘密。",
+          "after": "我们把“spill the beans”称为习语，因为它表示泄露秘密。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms和身份字段；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0085.json",
+        "sha256": "c714175b1cc3de078cff74f036765060c99556ed15caf8150110b81904be339d"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "iot",
+      "originalEntryHash": "2bf05971483cc96cf41dc0f25cf0e7862e173870610e7df5bbe17b85bb7a1dbc",
+      "proposedEntryHash": "6a683b9f3e1ac182aeb9fd4132d3ea8a360858446ae572ac18b8d3807e3e1614",
+      "newEntryHash": "6a683b9f3e1ac182aeb9fd4132d3ea8a360858446ae572ac18b8d3807e3e1614",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "译文把中文“物联网”说成英文全称的缩写；原文说的是 IOT 代表 Internet of Things。",
+            "field": "translation",
+            "senseId": "iot",
+            "suggestion": "改为“IOT 是 Internet of Things（物联网）的缩写，指由相互连接的实物组成的网络。”"
+          },
+          "disposition": "confirmed",
+          "reason": "缩写指英语字母形式，不能把中文“物联网”称为该英文缩写；使用“这一缩写”并保留英文全称，避免答案IOT泄漏。第三句同步明确英文全称。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "物联网是其英文全称的缩写，指由相互连接的实物组成的网络。",
+          "after": "这一缩写代表 Internet of Things（物联网），即由相互连接的实物组成的网络。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "物联网通过互联网连接传感器和电器；这个缩写的英文全称意为物联网。",
+          "after": "物联网通过互联网连接传感器和电器；其英文全称是 Internet of Things。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://developer.ibm.com/technologies/iot/",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        },
+        {
+          "url": "https://www.ibm.com/docs/en/randori?topic=guidance-iot",
+          "primary": true,
+          "checkedAt": "2026-12-03T13:53:06.061Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原id=iot、word=IOT、abbreviation、caseSensitive=true和逐字母IPA；未改写为IoT或另造身份。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0093.json",
+        "sha256": "d6b169c312121b0e794dc6b3c156c10737cb23fbf1c4a56fa0653d8ca5b41ce4"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "ingenious",
+      "originalEntryHash": "0eee9a1f66a1e7a5e0259219106b9794404c61725472a3401f10a759161f4163",
+      "proposedEntryHash": "d98098621b451444214f93a1ed565fd95405515d7a7ea5d1d914881aee337983",
+      "newEntryHash": "d98098621b451444214f93a1ed565fd95405515d7a7ea5d1d914881aee337983",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "这些例句中的 ingenious 强调巧思和创造性，而“灵敏的”主要表示反应敏捷或感知敏锐，不能准确教授该义。",
+            "field": "meaning",
+            "senseId": "ingenious",
+            "suggestion": "将释义改为“富有巧思的；有创造性的”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句定义的核心是创造性巧思，而非感知敏锐；对应调整标签和译文。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "将 ingenious 译为“灵敏”会把富有巧思的含义误导为反应敏捷。",
+            "field": "translation",
+            "senseId": "ingenious",
+            "suggestion": "将“灵敏描述的是”改为“富有巧思描述的是”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句定义的核心是创造性巧思，而非感知敏锐；对应调整标签和译文。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 2,
+            "detail": "“灵敏的回应”未准确表达 ingenious response 所强调的巧思。",
+            "field": "translation",
+            "senseId": "ingenious",
+            "suggestion": "将“灵敏的回应”改为“富有巧思的回应”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句定义的核心是创造性巧思，而非感知敏锐；对应调整标签和译文。"
+        },
+        {
+          "index": 3,
+          "finding": {
+            "context": 3,
+            "detail": "“思维灵敏”主要表示思维敏捷，未准确表达 ingenious 的创造性巧思。",
+            "field": "translation",
+            "senseId": "ingenious",
+            "suggestion": "将“说她的思维灵敏”改为“说她的思维富有巧思”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句定义的核心是创造性巧思，而非感知敏锐；对应调整标签和译文。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "灵敏的",
+          "after": "富有巧思的；有创造性的"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "在这道谜题中，灵敏描述的是敏捷而富有创造性的思维，而非实用性、金钱价值或音乐能力。",
+          "after": "在这道谜题中，富有巧思描述的是敏捷而富有创造性的思维，而非实用性、金钱价值或音乐能力。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "这里，灵敏的回应指思维敏捷、富有创意的回答，而非实用、宝贵或与音乐有关的回答。",
+          "after": "这里，富有巧思的回应指思维敏捷、富有创意的回答，而非实用、宝贵或与音乐有关的回答。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "说她的思维灵敏，强调的是思维敏捷和创造力，而非实用性、珍贵程度或音乐天赋。",
+          "after": "说她的思维富有巧思，强调的是思维敏捷和创造力，而非实用性、珍贵程度或音乐天赋。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0089.json",
+        "sha256": "b1b5674d14a49ed5c3bfe7e66db844d13ec5adfc7845cb9e40d3693ec7b14f5f"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "invariably",
+      "originalEntryHash": "d2fca5b4e502a7a341081cf6860703f08cc8d0813f97bc9df1fb240eb47607fe",
+      "proposedEntryHash": "010b8b3c289bdbcd68b75c09b953e977fbdcdfb4b73003d80f43fabdc9b17395",
+      "newEntryHash": "010b8b3c289bdbcd68b75c09b953e977fbdcdfb4b73003d80f43fabdc9b17395",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个例句中的 invariably 表示每次都发生、无例外；almost invariably 即“几乎总是”。“不变化地”不能准确表达这里的频率含义。",
+            "field": "meaning",
+            "senseId": "invariably",
+            "suggestion": "将释义改为“总是；无例外地”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句的almost invariably明确指几乎每次如此，而非事物性质不变化。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "不变化地",
+          "after": "总是；无例外地"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0092.json",
+        "sha256": "ff2275ead0a95accbaebc33b6ab78ba8a163a9e3b23a116950a9206d4f7a48a3"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "jerk",
+      "originalEntryHash": "83c8d5eae07b4485d6937429fd6b2aee40065df877e4431e42e1100e3ab1491a",
+      "proposedEntryHash": "b19ff1b0beddf8b64a9d4b30a4e48fbb589cba4b022c9c926d250cf1560dd30e",
+      "newEntryHash": "b19ff1b0beddf8b64a9d4b30a4e48fbb589cba4b022c9c926d250cf1560dd30e",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "这三个语境中的 jerk 均指令人讨厌、不讲理的人，而不是仅仅性情古怪的人；后两个语境还明确排除了单纯古怪的意思。",
+            "field": "meaning",
+            "senseId": "jerk",
+            "suggestion": "将释义改为“讨厌鬼；混蛋”。"
+          },
+          "disposition": "confirmed",
+          "reason": "例句明确侮辱不讲理且令人讨厌的人，并排除只是古怪；不能仅标性情古怪。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "“怪人”主要表达古怪，未准确传达 jerk 在此针对不讲理行为的贬斥。",
+            "field": "translation",
+            "senseId": "jerk",
+            "suggestion": "将“称她的老板为怪人”改为“称她的老板为混蛋”。"
+          },
+          "disposition": "confirmed",
+          "reason": "例句明确侮辱不讲理且令人讨厌的人，并排除只是古怪；不能仅标性情古怪。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 2,
+            "detail": "将 jerk 译为“怪人”与句中明确排除“仅仅不同寻常”的对比不符。",
+            "field": "translation",
+            "senseId": "jerk",
+            "suggestion": "将“她用怪人一词”改为“她用讨厌鬼一词”。"
+          },
+          "disposition": "confirmed",
+          "reason": "例句明确侮辱不讲理且令人讨厌的人，并排除只是古怪；不能仅标性情古怪。"
+        },
+        {
+          "index": 3,
+          "finding": {
+            "context": 3,
+            "detail": "“怪人”不能准确表达 obnoxious person，并削弱了与 harmless eccentric 的明确区别。",
+            "field": "translation",
+            "senseId": "jerk",
+            "suggestion": "将“怪人这个称呼”改为“讨厌鬼这个称呼”。"
+          },
+          "disposition": "confirmed",
+          "reason": "例句明确侮辱不讲理且令人讨厌的人，并排除只是古怪；不能仅标性情古怪。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "性情古怪的人",
+          "after": "讨厌鬼；混蛋"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "称她的老板为怪人是在辱骂他不讲理的行为，而不是说他的职业。",
+          "after": "称她的老板为讨厌鬼是在辱骂他不讲理的行为，而不是说他的职业。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "她用怪人一词辱骂令人讨厌又不讲理的人，而不只是不同寻常的人。",
+          "after": "她用讨厌鬼一词辱骂令人讨厌又不讲理的人，而不只是不同寻常的人。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "怪人这个称呼指令人讨厌的人，而非无害的怪咖或职业调查员。",
+          "after": "讨厌鬼这个称呼指令人讨厌的人，而非无害的怪咖或职业调查员。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0094.json",
+        "sha256": "8a11c06c201ca691996192c333533d411dddab3468bb9101556819674d92780e"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "kilo",
+      "originalEntryHash": "3f8176cd77f25baab8e33ddddba149b7e6a5f0cb504e83eee27123acf4e08de5",
+      "proposedEntryHash": "04b5c698a79ad988a90aef5e679b7aacb8327c7df9a30ab9efb7aa1c075d6710",
+      "newEntryHash": "04b5c698a79ad988a90aef5e679b7aacb8327c7df9a30ab9efb7aa1c075d6710",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个例句讲解的都是单位名称中表示一千倍的前缀 kilo-，与标注的名词词性不符；名词 kilo 的“千克”义不能解释这些用法。",
+            "field": "meaning",
+            "senseId": "kilo",
+            "suggestion": "保留表示“千”的教学内容，将词性由“n.”改为“prefix”，并注明这是前缀 kilo- 的用法。"
+          },
+          "disposition": "confirmed",
+          "reason": "根裁决采用真实常用名词kilo=kilogram；旧三句实为前缀说明，与n./独立词slot不符，完整改为重量语境并补真实复数及搭配。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "千",
+          "after": "千克（口语）"
+        },
+        {
+          "path": "forms",
+          "beforePresent": false,
+          "after": [
+            "kilos"
+          ]
+        },
+        {
+          "path": "senses/0/contexts",
+          "before": [
+            {
+              "cloze": "In kilowatts, ____ means thousand, so one kilowatt equals a thousand watts.",
+              "translation": "在千瓦这个单位中，千表示一千，因此一千瓦等于一千瓦特。",
+              "level": 1
+            },
+            {
+              "cloze": "In kilometers, ____ means thousand, making each kilometer equal to a thousand meters.",
+              "translation": "在千米这个单位中，千表示一千，因此每千米等于一千米。",
+              "level": 2
+            },
+            {
+              "cloze": "In kilojoules, ____ means thousand, so one kilojoule contains a thousand joules.",
+              "translation": "在千焦这个单位中，千表示一千，因此一千焦包含一千焦耳。",
+              "level": 3
+            }
+          ],
+          "after": [
+            {
+              "cloze": "In everyday speech, a ____ is a mass unit equal to one thousand grams.",
+              "translation": "日常口语中的千克是等于1000克的一个质量单位。",
+              "level": 1
+            },
+            {
+              "cloze": "The flour weighs one ____ on the scale, exactly one thousand grams.",
+              "translation": "面粉在秤上称重一千克，正好是1000克。",
+              "level": 2
+            },
+            {
+              "cloze": "This parcel weighs one ____, twice the mass of a five-hundred-gram packet.",
+              "translation": "这个包裹重一千克，是一个五百克小包质量的两倍。",
+              "level": 3
+            }
+          ]
+        },
+        {
+          "path": "senses/0/collocations",
+          "before": [
+            "the prefix kilo",
+            "kilo means thousand"
+          ],
+          "after": [
+            "a kilo of flour",
+            "weigh one kilo",
+            "per kilo"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/kilo",
+          "primary": true,
+          "checkedAt": "2026-12-03T14:01:09.142Z",
+          "rawPageBytesArchived": false
+        },
+        {
+          "url": "https://dictionary.cambridge.org/pronunciation/english/kilo",
+          "primary": true,
+          "checkedAt": "2026-12-03T14:01:09.142Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": true,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "默认义纠正；原word/id/version/kind/n./UK和US IPA全部保持。Collins确认名词plural kilos，补该屈折；未将前缀义错误冒认为原名词义正确。"
+      },
+      "englishChanged": true,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": true,
+        "reason": "Kilo contexts rewritten for the common kilogram noun; all four exact substitutions checked below.",
+        "exactSubstitutions": [
+          {
+            "context": 1,
+            "choiceId": "kilo",
+            "word": "kilo",
+            "meaning": "千克（口语）",
+            "filled": "In everyday speech, a kilo is a mass unit equal to one thousand grams.",
+            "fits": true,
+            "reason": "A kilo is the ordinary mass unit of one thousand grams; all three statements agree."
+          },
+          {
+            "context": 1,
+            "choiceId": "finance",
+            "word": "finance",
+            "meaning": "财政；金融",
+            "filled": "In everyday speech, a finance is a mass unit equal to one thousand grams.",
+            "fits": false,
+            "reason": "Finance is money management, not a countable mass unit or a value after weighs one."
+          },
+          {
+            "context": 1,
+            "choiceId": "flow",
+            "word": "flow",
+            "meaning": "流动；流量",
+            "filled": "In everyday speech, a flow is a mass unit equal to one thousand grams.",
+            "fits": false,
+            "reason": "A flow is movement/rate of material, not the mass unit specified by grams."
+          },
+          {
+            "context": 1,
+            "choiceId": "species",
+            "word": "species",
+            "meaning": "物种",
+            "filled": "In everyday speech, a species is a mass unit equal to one thousand grams.",
+            "fits": false,
+            "reason": "Species is a biological class, not a unit measuring the mass of flour or a parcel."
+          },
+          {
+            "context": 2,
+            "choiceId": "kilo",
+            "word": "kilo",
+            "meaning": "千克（口语）",
+            "filled": "The flour weighs one kilo on the scale, exactly one thousand grams.",
+            "fits": true,
+            "reason": "A kilo is the ordinary mass unit of one thousand grams; all three statements agree."
+          },
+          {
+            "context": 2,
+            "choiceId": "finance",
+            "word": "finance",
+            "meaning": "财政；金融",
+            "filled": "The flour weighs one finance on the scale, exactly one thousand grams.",
+            "fits": false,
+            "reason": "Finance is money management, not a countable mass unit or a value after weighs one."
+          },
+          {
+            "context": 2,
+            "choiceId": "flow",
+            "word": "flow",
+            "meaning": "流动；流量",
+            "filled": "The flour weighs one flow on the scale, exactly one thousand grams.",
+            "fits": false,
+            "reason": "A flow is movement/rate of material, not the mass unit specified by grams."
+          },
+          {
+            "context": 2,
+            "choiceId": "species",
+            "word": "species",
+            "meaning": "物种",
+            "filled": "The flour weighs one species on the scale, exactly one thousand grams.",
+            "fits": false,
+            "reason": "Species is a biological class, not a unit measuring the mass of flour or a parcel."
+          },
+          {
+            "context": 3,
+            "choiceId": "kilo",
+            "word": "kilo",
+            "meaning": "千克（口语）",
+            "filled": "This parcel weighs one kilo, twice the mass of a five-hundred-gram packet.",
+            "fits": true,
+            "reason": "A kilo is the ordinary mass unit of one thousand grams; all three statements agree."
+          },
+          {
+            "context": 3,
+            "choiceId": "finance",
+            "word": "finance",
+            "meaning": "财政；金融",
+            "filled": "This parcel weighs one finance, twice the mass of a five-hundred-gram packet.",
+            "fits": false,
+            "reason": "Finance is money management, not a countable mass unit or a value after weighs one."
+          },
+          {
+            "context": 3,
+            "choiceId": "flow",
+            "word": "flow",
+            "meaning": "流动；流量",
+            "filled": "This parcel weighs one flow, twice the mass of a five-hundred-gram packet.",
+            "fits": false,
+            "reason": "A flow is movement/rate of material, not the mass unit specified by grams."
+          },
+          {
+            "context": 3,
+            "choiceId": "species",
+            "word": "species",
+            "meaning": "物种",
+            "filled": "This parcel weighs one species, twice the mass of a five-hundred-gram packet.",
+            "fits": false,
+            "reason": "Species is a biological class, not a unit measuring the mass of flour or a parcel."
+          }
+        ]
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0095.json",
+        "sha256": "fce97414e01c02cf54d42cf760f7692e491dae4f8ffced67861ec066fc82d9d5"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "kilogram",
+      "originalEntryHash": "d82180a80985c7075969d85a8632e98a5bcfa29cec82a0ceb2072026617b192c",
+      "proposedEntryHash": "567337af44a3d956d1dacaa6c8728cfeb35d125bec5288fb5579ca6a12dc8396",
+      "newEntryHash": "567337af44a3d956d1dacaa6c8728cfeb35d125bec5288fb5579ca6a12dc8396",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "grams 的规范中文单位名称是“克”，“克拉姆”不是这里应使用的质量单位名称。",
+            "field": "translation",
+            "senseId": "kilogram",
+            "suggestion": "将“一千克拉姆”改为“1000克”。"
+          },
+          "disposition": "confirmed",
+          "reason": "grams的规范中文单位是克，克拉姆不是本质量单位的正确译名。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 2,
+            "detail": "one thousand grams 被译为“一千克拉姆”，未使用正确的中文单位名称“克”。",
+            "field": "translation",
+            "senseId": "kilogram",
+            "suggestion": "将“一千克拉姆”改为“1000克”。"
+          },
+          "disposition": "confirmed",
+          "reason": "grams的规范中文单位是克，克拉姆不是本质量单位的正确译名。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "一千克等于一千克拉姆，是质量单位而不是长度单位。",
+          "after": "一千克等于1000克，是质量单位而不是长度单位。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "面粉重一千克，在厨房秤上称出来正好是一千克拉姆。",
+          "after": "面粉重一千克，在厨房秤上称出来正好是1000克。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0095.json",
+        "sha256": "fce97414e01c02cf54d42cf760f7692e491dae4f8ffced67861ec066fc82d9d5"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "knowledgeable",
+      "originalEntryHash": "b2aa85af0a8f9b7c532d6840bcb29e929c787623eb20944929409dfabc90c77c",
+      "proposedEntryHash": "a86ceab60a2d01fbb7899ba6e5a11e8049b988a6873942e5dcf9a8c6ee3e9b1a",
+      "newEntryHash": "a86ceab60a2d01fbb7899ba6e5a11e8049b988a6873942e5dcf9a8c6ee3e9b1a",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "knowledgeable 表示知识丰富或熟悉某领域，不表示聪明。",
+            "field": "meaning",
+            "senseId": "knowledgeable",
+            "suggestion": "将释义改为“知识渊博的；熟悉的”。"
+          },
+          "disposition": "confirmed",
+          "reason": "knowledgeable表示掌握丰富知识或熟悉领域，不是笼统智力聪明。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "is knowledgeable about how machines work 表示熟悉机器运作原理，不是理解机器时很聪明。",
+            "field": "translation",
+            "senseId": "knowledgeable",
+            "suggestion": "将“她在理解机器运作方面很聪明”改为“她对机器的运作原理很了解”。"
+          },
+          "disposition": "confirmed",
+          "reason": "knowledgeable表示掌握丰富知识或熟悉领域，不是笼统智力聪明。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 2,
+            "detail": "is knowledgeable about practical problems 表示对实际问题有丰富知识，而非处理问题时聪明。",
+            "field": "translation",
+            "senseId": "knowledgeable",
+            "suggestion": "将“他在处理实际问题方面很聪明”改为“他对实际问题有丰富的知识”。"
+          },
+          "disposition": "confirmed",
+          "reason": "knowledgeable表示掌握丰富知识或熟悉领域，不是笼统智力聪明。"
+        },
+        {
+          "index": 3,
+          "finding": {
+            "context": 3,
+            "detail": "is knowledgeable about language patterns 表示熟悉语言规律，不表示理解能力聪明。",
+            "field": "translation",
+            "senseId": "knowledgeable",
+            "suggestion": "将“他们在理解语言规律方面很聪明”改为“他们对语言规律很了解”。"
+          },
+          "disposition": "confirmed",
+          "reason": "knowledgeable表示掌握丰富知识或熟悉领域，不是笼统智力聪明。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "聪明的",
+          "after": "知识渊博的；熟悉的"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "她在理解机器运作方面很聪明，无须指导就能准确解释陌生的机械装置。",
+          "after": "她对机器的运作原理很了解，无须指导就能准确解释陌生的机械装置。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "他在处理实际问题方面很聪明，能迅速理解原因并解释合理的解决办法。",
+          "after": "他对实际问题有丰富的知识，能迅速理解原因并解释合理的解决办法。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "他们在理解语言规律方面很聪明，能识别陌生的结构并正确解释其作用。",
+          "after": "他们对语言规律很了解，能识别陌生的结构并正确解释其作用。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0096.json",
+        "sha256": "a3b960668f80d01830321b773b853fd79079e5dc6e400f80c0d7b1267ab6e94f"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "lag",
+      "originalEntryHash": "6fce87340e9ea3c471dd4883bfcaca5b0977c7f883187933f68ea38e443cbe52",
+      "proposedEntryHash": "92b7f2f6abcf54e0c0ec550582709a61475a3787a96e0bf8f8d83d0b863eae80",
+      "newEntryHash": "92b7f2f6abcf54e0c0ec550582709a61475a3787a96e0bf8f8d83d0b863eae80",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 3,
+            "detail": "backwardness 指落后状态，不必意味着相较过去发生了“退步”；译文加入了倒退的含义。",
+            "field": "translation",
+            "senseId": "lag",
+            "suggestion": "将“是退步而非进步的状态”改为“是落后而非进步的状态”。"
+          },
+          "disposition": "confirmed",
+          "reason": "backwardness描述落后状态，不能额外断言相较过去发生倒退。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "这种工业上的落后是退步而非进步的状态：当地机械仍落后于国际标准数十年。",
+          "after": "这种工业上的落后是落后而非进步的状态：当地机械仍落后于国际标准数十年。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0096.json",
+        "sha256": "a3b960668f80d01830321b773b853fd79079e5dc6e400f80c0d7b1267ab6e94f"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "largely",
+      "originalEntryHash": "536f8502f281f496cc4f318eb8a1fd2638246df693a9811ac38bc114b6229c2e",
+      "proposedEntryHash": "69b3fe97526beb285e1372ab95413d64c839702b53aca86b208f18fabf9ad992",
+      "newEntryHash": "69b3fe97526beb285e1372ab95413d64c839702b53aca86b208f18fabf9ad992",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "这些句子中的 largely 表示主要成分或大部分覆盖程度，不是绝对数量上的“大量地”。",
+            "field": "meaning",
+            "senseId": "largely",
+            "suggestion": "将释义改为“主要地；大部分地”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三个百分之九十的事实均表达占比，大量的绝对数量不能准确替代大部分。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "largely wooden 表示主要由木材制成，而“大量使用木材”只表示用量大，未准确表达占比关系。",
+            "field": "translation",
+            "senseId": "largely",
+            "suggestion": "将“一座大量使用木材的桥”改为“一座主要由木材建成的桥”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三个百分之九十的事实均表达占比，大量的绝对数量不能准确替代大部分。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 2,
+            "detail": "largely cotton 表示主要成分为棉，不只是使用了大量棉纤维。",
+            "field": "translation",
+            "senseId": "largely",
+            "suggestion": "将“一种大量使用棉纤维的织物”改为“一种主要成分为棉的织物”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三个百分之九十的事实均表达占比，大量的绝对数量不能准确替代大部分。"
+        },
+        {
+          "index": 3,
+          "finding": {
+            "context": 3,
+            "detail": "largely forested 表示岛屿大部分面积被森林覆盖，“有大量森林覆盖”未准确表达该比例含义。",
+            "field": "translation",
+            "senseId": "largely",
+            "suggestion": "将“一座有大量森林覆盖的岛屿”改为“一座大部分被森林覆盖的岛屿”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三个百分之九十的事实均表达占比，大量的绝对数量不能准确替代大部分。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "大量地",
+          "after": "主要地；大部分地"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "我们检查了一座大量使用木材的桥；木材占其结构材料的百分之九十。",
+          "after": "我们检查了一座主要由木材建成的桥；木材占其结构材料的百分之九十。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "他们测试了一种大量使用棉纤维的织物，其中棉占百分之九十，聚酯纤维仅占百分之十。",
+          "after": "他们测试了一种主要成分为棉的织物，其中棉占百分之九十，聚酯纤维仅占百分之十。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "我们勘测了一座有大量森林覆盖的岛屿，树木覆盖了百分之九十的面积，草地覆盖了剩余的十分之一。",
+          "after": "我们勘测了一座大部分被森林覆盖的岛屿，树木覆盖了百分之九十的面积，草地覆盖了剩余的十分之一。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0096.json",
+        "sha256": "a3b960668f80d01830321b773b853fd79079e5dc6e400f80c0d7b1267ab6e94f"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "legitimacy",
+      "originalEntryHash": "42a3872e604cf96cc2b440f99f8f5e0bf28816bb01889878b69b18c1522e55aa",
+      "proposedEntryHash": "b0779f5c91caa64fe3df364a3a11f3afe3f2cf151e6da947d4469aae9d920f49",
+      "newEntryHash": "b0779f5c91caa64fe3df364a3a11f3afe3f2cf151e6da947d4469aae9d920f49",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "legitimacy 是表示合法这一性质或状态的名词；释义“合法”未清楚体现名词意义，例句实际教授的是“合法性”。",
+            "field": "meaning",
+            "senseId": "legitimacy",
+            "suggestion": "将“合法”改为“合法性”。"
+          },
+          "disposition": "confirmed",
+          "reason": "所教为合法这一性质的名词，使用合法性与实际句法、后两句术语一致。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "合法",
+          "after": "合法性"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "合法意味着得到法律授权，而不只是受欢迎或有利可图。",
+          "after": "合法性意味着得到法律授权，而不只是受欢迎或有利可图。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0098.json",
+        "sha256": "d8f8dbc235cae831d2fa6a1c5150139ec8f0e2bc15ede7e40cedfbffff09a21e"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "lot",
+      "originalEntryHash": "11977aff30fecd136034bf53ba01c2ae970494eba158ed37dd9de26e1fe1a5f8",
+      "proposedEntryHash": "12e45762f31457bd46915ec34ff691b3d41c9345d07f9c97dac7bbe57f01744e",
+      "newEntryHash": "12e45762f31457bd46915ec34ff691b3d41c9345d07f9c97dac7bbe57f01744e",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "这三个语境中的 lot 指人生所分得的命运或际遇，而不是使随机事件有利或不利的运气；现有释义混淆了 lot 与 luck。",
+            "field": "meaning",
+            "senseId": "lot",
+            "suggestion": "将释义改为“命运；际遇”。"
+          },
+          "disposition": "confirmed",
+          "reason": "lot in life及it was his lot说明人生所分得的命运或际遇，不只是随机事件的运气；同步第一、三句译法。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "运气",
+          "after": "命运；际遇"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "他碰巧有这样的好运，继承了一大笔财产，而不用过贫困的生活。",
+          "after": "他碰巧有这样的际遇：继承了一大笔财产，而不用过贫困的生活。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "出生在和平而非战争年代，她觉得自己一生的运气很好。",
+          "after": "她出生在和平而非战争年代，认为自己人生的际遇很幸运。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/lot?topic=groups-and-collections-of-things",
+          "primary": true,
+          "checkedAt": "2026-12-03T14:01:09.142Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0101.json",
+        "sha256": "581b58223cab36761708642e4be84ca4fba83e383c7c8f6b220bf7a3de147b02"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "microphone",
+      "originalEntryHash": "2e117f3e2e4e1db1d140ab8ce247a8f16ee0f7bde97d70a5b4820b54bcb2f276",
+      "proposedEntryHash": "5f911d679fa30015d8ceb7d6c4885feba06fc604399b5ee8c0b4c90d1be91d88",
+      "newEntryHash": "5f911d679fa30015d8ceb7d6c4885feba06fc604399b5ee8c0b4c90d1be91d88",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "Microphone 指拾取声音的麦克风，不是放大或播放声音的扩音器；三个语境均使用拾音设备这一义。",
+            "field": "meaning",
+            "senseId": "microphone",
+            "suggestion": "将释义“扩音器”改为“麦克风；话筒”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句均为收音、传送声音的麦克风，不能与扩音/播放设备混淆。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "原文是对着麦克风讲话，再将声音传到扬声器；“扩音器”混淆了拾音设备与扩音设备。",
+            "field": "translation",
+            "senseId": "microphone",
+            "suggestion": "将“她对着扩音器讲话”改为“她对着麦克风讲话”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句均为收音、传送声音的麦克风，不能与扩音/播放设备混淆。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 2,
+            "detail": "歌手举到嘴边的是麦克风，而不是扩音器。",
+            "field": "translation",
+            "senseId": "microphone",
+            "suggestion": "将“歌手把扩音器举到嘴边”改为“歌手把麦克风举到嘴边”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句均为收音、传送声音的麦克风，不能与扩音/播放设备混淆。"
+        },
+        {
+          "index": 3,
+          "finding": {
+            "context": 3,
+            "detail": "夹在衣领上收录声音的是麦克风，“扩音器”不能准确表达该设备。",
+            "field": "translation",
+            "senseId": "microphone",
+            "suggestion": "将“把扩音器夹在衣领上”改为“把麦克风夹在衣领上”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句均为收音、传送声音的麦克风，不能与扩音/播放设备混淆。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "扩音器",
+          "after": "麦克风；话筒"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "她对着扩音器讲话，声音随之传到了扬声器。",
+          "after": "她对着麦克风讲话，声音随之传到了扬声器。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "歌手把扩音器举到嘴边，好让观众听清。",
+          "after": "歌手把麦克风举到嘴边，好让观众听清。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "把扩音器夹在衣领上，以便收录你的声音。",
+          "after": "把麦克风夹在衣领上，以便收录你的声音。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0106.json",
+        "sha256": "8be13f4b3317d6a3d7dfa4345eefe446f65149c4fc2561e62cdcde13ad45ab57"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "moment",
+      "originalEntryHash": "6255778c08eb86a28b37acab3243809139bc23c45756ca731d3731d30ae02287",
+      "proposedEntryHash": "d02e6537126a942a5c32684ada5bbe4380a3ab6ba5636e6450f8669226bbbfee",
+      "newEntryHash": "d02e6537126a942a5c32684ada5bbe4380a3ab6ba5636e6450f8669226bbbfee",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 3,
+            "detail": "此处的 moment 指气球爆裂的确切时刻，而不是“片刻”这一短暂的时间段；现有释义未覆盖该用法。",
+            "field": "meaning",
+            "senseId": "moment",
+            "suggestion": "将释义补充为“片刻；时刻”。"
+          },
+          "disposition": "confirmed",
+          "reason": "前两句为短时段，第三句为爆裂的确切时刻；标签补入实际已教时点义，不扩写例句。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "片刻",
+          "after": "片刻；时刻"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0108.json",
+        "sha256": "1983a83a288b88543cb969c39dfa227b945bb99a10e4af3ea7979ba3b93ebb15"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "monitor",
+      "originalEntryHash": "f081060d90eb3df396c39af423a34e8fd868c2fbbb50390bf723c9cbcf168fdb",
+      "proposedEntryHash": "627cc7195f26e6f8d18a0c2ae3ac5eed3ead34079c50cb9f77e08f5eab3a3b70",
+      "newEntryHash": "627cc7195f26e6f8d18a0c2ae3ac5eed3ead34079c50cb9f77e08f5eab3a3b70",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个语境均指监测生理指标的仪器；“监督器”未准确表达此处的医疗监测义。",
+            "field": "meaning",
+            "senseId": "monitor",
+            "suggestion": "将释义改为“监测器；监护仪”。"
+          },
+          "disposition": "confirmed",
+          "reason": "实际例句是测量心率、血氧、呼吸的仪器，监督器不能准确标注这一用途。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "监督器",
+          "after": "监测器；监护仪"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0109.json",
+        "sha256": "77d2fd4f9ce1429fb19a4570fdc456c3b2bb935cd86652bb623d0fb996f5963e"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "mostly",
+      "originalEntryHash": "4f3ca9955d30c0cb237faea1d2995ea92f784219bf2e8b3062fff8058f7a887f",
+      "proposedEntryHash": "34e08eccd44882ff67f9e55459db85c20e12e9b822f9c6bb4d8ed82d68f1cb32",
+      "newEntryHash": "34e08eccd44882ff67f9e55459db85c20e12e9b822f9c6bb4d8ed82d68f1cb32",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个语境中的 mostly 均表示成分或人数占大部分，并非“大概”所表达的估计或不确定性。",
+            "field": "meaning",
+            "senseId": "mostly",
+            "suggestion": "将释义改为“大部分；主要地”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句给出确切九成成分或人数，表示大部分而不是估计或不确定。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "大概",
+          "after": "大部分；主要地"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0109.json",
+        "sha256": "77d2fd4f9ce1429fb19a4570fdc456c3b2bb935cd86652bb623d0fb996f5963e"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "motherly",
+      "originalEntryHash": "4c6a2996158b119ac3f96204067b812884162797bda69161070e8ade305be88c",
+      "proposedEntryHash": "a5ce5e182aa0597d92b46411b50a3fc04e9817c0fa82b602fd8dbc02298937ad",
+      "newEntryHash": "a5ce5e182aa0597d92b46411b50a3fc04e9817c0fa82b602fd8dbc02298937ad",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "此处 motherly 表示像母亲一样温柔、关爱的性质，不是仅表示归属或关系的“母亲的”。",
+            "field": "meaning",
+            "senseId": "motherly",
+            "suggestion": "将释义改为“母亲般的；慈母般的”。"
+          },
+          "disposition": "confirmed",
+          "reason": "这里描述像慈爱母亲的特质，不是单纯属于母亲；同步两处术语。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "母亲的",
+          "after": "慈母般的"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "这里，母亲的形容像母亲一样的关爱，而非身体接触或令人赞叹的展示。",
+          "after": "这里，慈母般的形容像母亲一样的关爱，而非身体接触或令人赞叹的展示。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "她所说的“母亲的关怀”指母亲那样悉心养育的关爱，而非身体治疗或学术指导。",
+          "after": "她所说的“慈母般的关怀”指母亲那样悉心养育的关爱，而非身体治疗或学术指导。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0109.json",
+        "sha256": "77d2fd4f9ce1429fb19a4570fdc456c3b2bb935cd86652bb623d0fb996f5963e"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "multitude",
+      "originalEntryHash": "6d0fa956d7702fbba7fa455e2baae8c026c25ff6be2a09f4dcc6e525eb35ff9e",
+      "proposedEntryHash": "9e1b74f1b6906898cd49b52323b69eb8100da6748d3d412c6389a70cf4476af2",
+      "newEntryHash": "9e1b74f1b6906898cd49b52323b69eb8100da6748d3d412c6389a70cf4476af2",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个例句中的 multitude 均表示数量很多，不表示占总数大部分的“多数”；现有释义容易误教为 majority。",
+            "field": "meaning",
+            "senseId": "multitude",
+            "suggestion": "将“多数”改为“大量；众多”。"
+          },
+          "disposition": "confirmed",
+          "reason": "例句说明数量众多而未给总数占比，不应混作majority的多数。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "多数",
+          "after": "大量；众多"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0110.json",
+        "sha256": "a57ebf857c28f0452ac3badeb7135a165ae70c88bcd47194e4523181be0a22a9"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "municipality",
+      "originalEntryHash": "97cabca009b8f38faac813c895f74ceecc1a89f78b032874ebd9b4f601cf2992",
+      "proposedEntryHash": "6e92671ca4f944f8d5d24c6d265bce8b9142cd8cf3d623effea0d573c77ab5e9",
+      "newEntryHash": "6e92671ca4f944f8d5d24c6d265bce8b9142cd8cf3d623effea0d573c77ab5e9",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "此处 municipality 指具有地方自治政府的市、镇或地方行政区；“自治区”容易误指具有特殊自治地位的区域，不能准确表达这里的市镇行政单位。",
+            "field": "meaning",
+            "senseId": "municipality",
+            "suggestion": "改为“自治市（镇）；地方自治行政区”。"
+          },
+          "disposition": "confirmed",
+          "reason": "municipality是自有地方政府的市镇/地方行政区，不能误教为具有特殊自治地位的自治区。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "将一般的地方自治市镇或行政区译作“自治区”，混淆了行政单位的性质。",
+            "field": "translation",
+            "senseId": "municipality",
+            "suggestion": "将“自治区”改为“地方自治行政区”。"
+          },
+          "disposition": "confirmed",
+          "reason": "municipality是自有地方政府的市镇/地方行政区，不能误教为具有特殊自治地位的自治区。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 2,
+            "detail": "municipality 在此是选举地方议会的地方行政单位，不特指“自治区”。",
+            "field": "translation",
+            "senseId": "municipality",
+            "suggestion": "将“每个自治区”改为“每个地方自治行政区”。"
+          },
+          "disposition": "confirmed",
+          "reason": "municipality是自有地方政府的市镇/地方行政区，不能误教为具有特殊自治地位的自治区。"
+        },
+        {
+          "index": 3,
+          "finding": {
+            "context": 3,
+            "detail": "原文说该镇取得地方自治市镇地位，并非成为“自治区”。",
+            "field": "translation",
+            "senseId": "municipality",
+            "suggestion": "将“它便成为了自治区”改为“它便成为了自治镇”。"
+          },
+          "disposition": "confirmed",
+          "reason": "municipality是自有地方政府的市镇/地方行政区，不能误教为具有特殊自治地位的自治区。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "自治区",
+          "after": "自治市（镇）；地方自治行政区"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "自治区是具有法定边界并实行地方自治的城镇或地区。",
+          "after": "地方自治行政区是具有法定边界并实行地方自治的城镇或地区。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "每个自治区都选举自己的地方议会，管理辖区内的居民。",
+          "after": "每个地方自治行政区都选举自己的地方议会，管理辖区内的居民。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "当该镇的宪章确立在固定边界内实行地方自治时，它便成为了自治区。",
+          "after": "当该镇的宪章确立在固定边界内实行地方自治时，它便成为了自治镇。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/municipality",
+          "primary": true,
+          "checkedAt": "2026-12-03T14:01:09.142Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0110.json",
+        "sha256": "a57ebf857c28f0452ac3badeb7135a165ae70c88bcd47194e4523181be0a22a9"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "noodle",
+      "originalEntryHash": "b59ec9804d08a658cee266b26090d9c5b0bd29de41a27461b82e2499c03289a3",
+      "proposedEntryHash": "4b65d28847b1a13531b545e774172a634aeacdb6316ff1470af15a28857d8ce3",
+      "newEntryHash": "4b65d28847b1a13531b545e774172a634aeacdb6316ff1470af15a28857d8ce3",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 2,
+            "detail": "with tomato sauce 仅说明搭配番茄酱食用，没有说明“蘸”的动作；译文增加了具体吃法。",
+            "field": "translation",
+            "senseId": "noodle",
+            "suggestion": "将“蘸着番茄酱吃了”改为“配着番茄酱吃了”。"
+          },
+          "disposition": "confirmed",
+          "reason": "with说明搭配番茄酱食用，未指定蘸取动作。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "她把那根长面条卷在叉子上，蘸着番茄酱吃了。",
+          "after": "她把那根长面条卷在叉子上，配着番茄酱吃了。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0113.json",
+        "sha256": "968fc8bf24ee14460fcc49606c9bcaf27c4810c32d2459a0e2091598cd28dd95"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "normally",
+      "originalEntryHash": "19c8275dc8efe90d33abfcaa98021cf54275ae33d89ee6e83c5c2dfcf1a4ce08",
+      "proposedEntryHash": "747d2e75100f37bfb1f59ac16961db4b4e63f10f03e5be7653024557d074e177",
+      "newEntryHash": "747d2e75100f37bfb1f59ac16961db4b4e63f10f03e5be7653024557d074e177",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "normally 表示“正常地、照常、通常”，不表示遵守正式规章的“正规地”；句中的程序和合法性要求来自其他词语。",
+            "field": "meaning",
+            "senseId": "normally",
+            "suggestion": "将释义改为“正常地；照常”。"
+          },
+          "disposition": "confirmed",
+          "reason": "normally本身表示照常或正常，句中合规条件另由official procedures/rules等表达。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "“正规地”将 normally 误译为符合正式规范，而不是按正常方式处理。",
+            "field": "translation",
+            "senseId": "normally",
+            "suggestion": "将“按照正式程序正规地处理这些申请”改为“按照正式程序照常处理这些申请”。"
+          },
+          "disposition": "confirmed",
+          "reason": "normally本身表示照常或正常，句中合规条件另由official procedures/rules等表达。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 2,
+            "detail": "normally 描述正常开展业务，不等于“正规地”；遵守规则的要求由后面的短语表达。",
+            "field": "translation",
+            "senseId": "normally",
+            "suggestion": "将“正规地开展业务”改为“正常开展业务”。"
+          },
+          "disposition": "confirmed",
+          "reason": "normally本身表示照常或正常，句中合规条件另由official procedures/rules等表达。"
+        },
+        {
+          "index": 3,
+          "finding": {
+            "context": 3,
+            "detail": "normally 表示检查正常进行，不是“正规地”；规定程序是句中另行说明的条件。",
+            "field": "translation",
+            "senseId": "normally",
+            "suggestion": "将“按照规定程序正规地进行”改为“按照规定程序正常进行”。"
+          },
+          "disposition": "confirmed",
+          "reason": "normally本身表示照常或正常，句中合规条件另由official procedures/rules等表达。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "正规地",
+          "after": "正常地；照常"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "按照正式程序正规地处理这些申请，不给予特殊豁免，也不违规走捷径。",
+          "after": "按照正式程序照常处理这些申请，不给予特殊豁免，也不违规走捷径。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "在既定规则范围内正规地开展业务，不采用违法安排或私下交易的方式。",
+          "after": "在既定规则范围内正常开展业务，不采用违法安排或私下交易的方式。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "让检查按照规定程序正规地进行，不容许违规干预或特殊例外。",
+          "after": "让检查按照规定程序正常进行，不容许违规干预或特殊例外。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0113.json",
+        "sha256": "968fc8bf24ee14460fcc49606c9bcaf27c4810c32d2459a0e2091598cd28dd95"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "notwithstanding",
+      "originalEntryHash": "73866f70f2985f4a4edb455d0a7d0fbf07c7e690b77d9b75205f1c465da839c9",
+      "proposedEntryHash": "d01d5f909f760acbf1a8ff4e8cc81eec5b1d94d018e264226129bc7eea9cfb81",
+      "newEntryHash": "d01d5f909f760acbf1a8ff4e8cc81eec5b1d94d018e264226129bc7eea9cfb81",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "三个例句中的 notwithstanding 均为副词，表示“尽管如此；仍然”，不是引导让步从句的“虽然”。现有译句整体保留了让步关系，但释义未对应所教的副词用法。",
+            "field": "meaning",
+            "senseId": "notwithstanding",
+            "suggestion": "将副词释义“虽然”改为“尽管如此；仍然”。"
+          },
+          "disposition": "confirmed",
+          "reason": "句末副词表示nevertheless，不是引导从句的虽然；原整句译文已保留让步关系。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "虽然",
+          "after": "尽管如此；仍然"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/notwithstanding",
+          "primary": true,
+          "checkedAt": "2026-12-03T14:01:09.142Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0114.json",
+        "sha256": "e08463cd1911d14c3af81d3435521f9e2a4212ebeac88a09128b6d18f2d422b7"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "overflow",
+      "originalEntryHash": "e142d8710eb9bf04712ddacd818666245753438e5bb02631eb788b4026be8c1f",
+      "proposedEntryHash": "c56a0734a6f09417e8a3a4331ba10006a704dc3880e53fdc8d4280e042089502",
+      "newEntryHash": "c56a0734a6f09417e8a3a4331ba10006a704dc3880e53fdc8d4280e042089502",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "本义及三条译文将数值超出可表示范围的 overflow 称为“溢值”；这里所指的是“溢出”这一现象，而不是某个数值。",
+            "field": "meaning",
+            "senseId": "overflow",
+            "suggestion": "将释义及三条译文中的“溢值”统一改为“溢出”。"
+          },
+          "disposition": "confirmed",
+          "reason": "实际教数值超过可表示范围的溢出现象，不是某一个溢出数值。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "溢值",
+          "after": "溢出"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "给可表示的最大整数加一会导致溢值，而不是得到有效的和。",
+          "after": "给可表示的最大整数加一会导致溢出，而不是得到有效的和。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "计算器报告溢值，是因为指数超过了上限，而不是因为除数为零。",
+          "after": "计算器报告溢出，是因为指数超过了上限，而不是因为除数为零。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "当乘法产生的数超出固定数值范围时，处理器会检测到溢值。",
+          "after": "当乘法产生的数超出固定数值范围时，处理器会检测到溢出。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dotnet/api/system.overflowexception?view=netframework-4.8",
+          "primary": true,
+          "checkedAt": "2026-12-03T14:01:09.142Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0119.json",
+        "sha256": "ff847450700168484740200f1cd13d555b09579b01a78bf7a861931940f9140e"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "overstate",
+      "originalEntryHash": "feb3791138e98897b184cb0392f925b1fccac1b172ca0dc039540536712bf702",
+      "proposedEntryHash": "4989c850cad0b0491c303630e0568540a82fbf2e3b878b168252d7d1f7a9ee13",
+      "newEntryHash": "4989c850cad0b0491c303630e0568540a82fbf2e3b878b168252d7d1f7a9ee13",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "“夸大的叙述”是名词性表述，未准确呈现此处动词的意义；修饰“叙述”这一动作应使用“地”。",
+            "field": "meaning",
+            "senseId": "overstate",
+            "suggestion": "改为“夸大；夸张地叙述”。"
+          },
+          "disposition": "confirmed",
+          "reason": "修正动词释义，避免把夸大的叙述读成名词短语。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "夸大的叙述",
+          "after": "夸大；夸张地叙述"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0120.json",
+        "sha256": "c46e20d76954a96e90cc822f93a0436d5692334c899927d3b4a1aa1ca296092f"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "peanut",
+      "originalEntryHash": "e060a0b9ea2f56733c16268c8a307a970f303be2ba72d432217d12146acef989",
+      "proposedEntryHash": "5edad6a1a58ed23a1ae3efd6853778d91debdca17f76f5b408bd4d870b733663",
+      "newEntryHash": "5edad6a1a58ed23a1ae3efd6853778d91debdca17f76f5b408bd4d870b733663",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 3,
+            "detail": "英文说这颗花生已经分成两瓣，译文“能分成两瓣”改成了能力或可能性，未保留实际发生的动作。",
+            "field": "translation",
+            "senseId": "peanut",
+            "suggestion": "将“而且能分成两瓣”改为“而且分成了两瓣”。"
+          },
+          "disposition": "confirmed",
+          "reason": "过去式split描述已经分开的状态/动作，不是仅有这种可能或能力。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "这颗烤花生的壳下有一层红皮，而且能分成两瓣。",
+          "after": "这颗烤花生的壳下有一层红皮，而且分成了两瓣。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0123.json",
+        "sha256": "ee190f6f2432bbd2ffa61ccdf36802754cfd2e1476297fe758bf32888b94d0fa"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "physician",
+      "originalEntryHash": "4b28122df9c8c836cecb18f8054e38dd941e82e0d71165096ebd6211b64e4db4",
+      "proposedEntryHash": "9cb4872cec10e1a6ea1892c119f735d4385e8104a4d4398bf281c9a672ae4fb5",
+      "newEntryHash": "9cb4872cec10e1a6ea1892c119f735d4385e8104a4d4398bf281c9a672ae4fb5",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 2,
+            "detail": "senior physician 表示资深或高级医师，并未明确其具有“主任医师”这一特定职称；译文添加了未经说明的职称。",
+            "field": "translation",
+            "senseId": "physician",
+            "suggestion": "将“主任医师”改为“资深医师”。"
+          },
+          "disposition": "confirmed",
+          "reason": "senior只说明资深/高级，未指定中国医疗体系中的主任医师职称。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "这家医院的主任医师是负责诊治患者而非实施手术的医生。",
+          "after": "这家医院的资深医师是负责诊治患者而非实施手术的医生。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0125.json",
+        "sha256": "bf149ee64a9d661b835252e9e8ff3b53c45e054c411f49f9a2750229483f826b"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "plenty",
+      "originalEntryHash": "28504ab9d2e856747efcd8b30c27aac89bb71bf935732533b59eb5dd65118387",
+      "proposedEntryHash": "3e9572a3a4b0ac2096226e399b9af915d449335870539f7c923fc29cbd232e47",
+      "newEntryHash": "3e9572a3a4b0ac2096226e399b9af915d449335870539f7c923fc29cbd232e47",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "所标词性为名词，但释义“充分”未表达这里 plenty 所指的充足数量；三个例句均使用 plenty of 表示大量或足够的某物。",
+            "field": "meaning",
+            "senseId": "plenty",
+            "suggestion": "将释义改为“大量；充足的数量”。"
+          },
+          "disposition": "confirmed",
+          "reason": "plenty of实际表示足够或大量的数量；充分未清楚呈现所教名词含义。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "充分",
+          "after": "大量；充足的数量"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0127.json",
+        "sha256": "6f62290c0f299712731659463f4ba443b15343f3a660b43cf8f25a573138820d"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "plural",
+      "originalEntryHash": "14c0bb6b22c9b5227c20701816cd15a7fa1037a4985877ef4d5a57b803681369",
+      "proposedEntryHash": "f9dc99237416208ac5329ce9ad0573adc3b596ba56f8336aa12754fa80839f20",
+      "newEntryHash": "f9dc99237416208ac5329ce9ad0573adc3b596ba56f8336aa12754fa80839f20",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "原句说明英语 child 的复数是 children；译文替换成“孩子”和“孩子们”，把英语词形变化误写成了汉语词形关系。",
+            "field": "translation",
+            "senseId": "plural",
+            "suggestion": "改为“英语 child（孩子）的复数形式是 children，表示不止一个孩子。”"
+          },
+          "disposition": "confirmed",
+          "reason": "原句教授英语child/children的词形变化，不能替换成中文孩子/孩子们后假称同一复数规则。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "“孩子”这个词的复数形式是“孩子们”，表示不止一个孩子。",
+          "after": "英语 child（孩子）的复数形式是 children，表示不止一个孩子。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0127.json",
+        "sha256": "6f62290c0f299712731659463f4ba443b15343f3a660b43cf8f25a573138820d"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "presently",
+      "originalEntryHash": "2e9e1455954638a3851f32caf8ad11b81bbaaca1bbdc9f5bc5c1c5f7682b9d6b",
+      "proposedEntryHash": "bd312fcd4d616a2081430e7b204c5b4b45eecb1e7f90b1f2119e042b6268eebe",
+      "newEntryHash": "bd312fcd4d616a2081430e7b204c5b4b45eecb1e7f90b1f2119e042b6268eebe",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 3,
+            "detail": "next June 指接下来到来的六月，未必是明年的六月；译文“明年六月”加入了原文未确定的年份关系。",
+            "field": "translation",
+            "senseId": "presently",
+            "suggestion": "将“明年六月”改为“接下来的六月”。"
+          },
+          "disposition": "confirmed",
+          "reason": "无固定叙述日期时next June不必等于明年六月，收窄为接下来的六月。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "我们目前已经结婚十年，明年六月将迎来结婚十一周年纪念日。",
+          "after": "我们目前已经结婚十年，接下来的六月将迎来结婚十一周年纪念日。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0130.json",
+        "sha256": "000e1ab1645a73eb0c6234e90d591900fdbdb0d5e08cefc9ec8da455ec7d1797"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "prosecute",
+      "originalEntryHash": "cd6df382fc88e33f7428e39f898a469de0b1d671ceba2b889fbed688c8c68404",
+      "proposedEntryHash": "89c4bd3f786c64230bb91a26186ab4836d67bb4ad7129f3e2543cfb652c7b9f2",
+      "newEntryHash": "89c4bd3f786c64230bb91a26186ab4836d67bb4ad7129f3e2543cfb652c7b9f2",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "此处 prosecute 指在刑事诉讼中起诉、提起公诉，不只是向有关机关举报或告发。三个例句都明确涉及法院审判或定罪。",
+            "field": "meaning",
+            "senseId": "prosecute",
+            "suggestion": "将“告发”改为“起诉；提起公诉”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三个语境均涉及刑事法庭的正式诉讼，不是向机关举报或告发。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "“向刑事法庭告发”将刑事起诉译成了举报，未准确保留 prosecute 在此处的诉讼含义。",
+            "field": "translation",
+            "senseId": "prosecute",
+            "suggestion": "将“向刑事法庭告发这名涉嫌诈骗的人”改为“在刑事法庭以诈骗罪起诉这名嫌疑人”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三个语境均涉及刑事法庭的正式诉讼，不是向机关举报或告发。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 3,
+            "detail": "英文指依据刑法起诉污染者并请求法院处罚，不只是告发污染者。",
+            "field": "translation",
+            "senseId": "prosecute",
+            "suggestion": "将“依据刑法告发污染者”改为“依据刑法起诉污染者”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三个语境均涉及刑事法庭的正式诉讼，不是向机关举报或告发。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "告发",
+          "after": "起诉；提起公诉"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "当局将向刑事法庭告发这名涉嫌诈骗的人，寻求定罪而非赔偿。",
+          "after": "当局将在刑事法庭以诈骗罪起诉这名嫌疑人，寻求定罪而非赔偿。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "官员打算依据刑法告发污染者，请求法院予以惩处。",
+          "after": "官员打算依据刑法起诉污染者，请求法院予以惩处。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/prosecute",
+          "primary": true,
+          "checkedAt": "2026-12-03T14:01:09.142Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0133.json",
+        "sha256": "8da8703b89e99ecacc5854d922f03f796490a01fb0431716721a606962b18f45"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "pushy",
+      "originalEntryHash": "7af1e7fb9efc6a54378b15926db77f6f173d2f19be6cde2ac36d7798a308874b",
+      "proposedEntryHash": "b024402e94a5bd4bc397b82417e018376b152c4a6b1a809b9eb42533415a57c5",
+      "newEntryHash": "b024402e94a5bd4bc397b82417e018376b152c4a6b1a809b9eb42533415a57c5",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "pushy 的核心意思是过分强求、咄咄逼人，而不是泛指粗鲁；三个例句均体现强迫别人接受要求这一特征。",
+            "field": "meaning",
+            "senseId": "pushy",
+            "suggestion": "将释义“粗鲁的”改为“咄咄逼人的；强求的”。"
+          },
+          "disposition": "confirmed",
+          "reason": "核心是对他人过分施压或强求，粗鲁过于宽泛；同步第三句实际译法。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "粗鲁的",
+          "after": "咄咄逼人的；强求的"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "销售员态度粗鲁而非有礼，尽管我一再拒绝，仍强行要求签字。",
+          "after": "销售员咄咄逼人而非彬彬有礼，尽管我一再拒绝，仍强行要求签字。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0134.json",
+        "sha256": "0cd8c3eb90bc9952380c18fbc7ab663349d36a79f3caa97dda8f4484e508238b"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "questionnaire",
+      "originalEntryHash": "c1507b1377d0d43ec127f44c809b2b66e06c4b7872f0ab0825ddd5c0fe739fc6",
+      "proposedEntryHash": "0fc78ca7121b7615446d739f6b32256a9bad8786f75e11078a9263acfa49b457",
+      "newEntryHash": "0fc78ca7121b7615446d739f6b32256a9bad8786f75e11078a9263acfa49b457",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 3,
+            "detail": "“with no interviewer present”说明没有访员在场；“无须访员在场”只表示不需要访员，未保留实际不在场这一事实。",
+            "field": "translation",
+            "senseId": "questionnaire",
+            "suggestion": "将“无须访员在场”改为“没有访员在场”。"
+          },
+          "disposition": "confirmed",
+          "reason": "no interviewer present为实际无人访谈的事实，不是仅表示不必有人在场。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "这份匿名调查表通过书面问题收集调查回答，无须访员在场。",
+          "after": "这份匿名调查表通过书面问题收集调查回答，没有访员在场。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0135.json",
+        "sha256": "8c530e4ff3eb456d18d7735ba5fedf9e78801280a3d4fb313ee9c4549d34699a"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "rank",
+      "originalEntryHash": "2b5554d7d0eba45dc0b17d3f9f0d0f4633b2c0cd4ba32f45d9b37f5fe53391ce",
+      "proposedEntryHash": "334005b9e692ba0e9ba5e9f65d049a8412e0a3983e4283440ca48fa9b90a8e7c",
+      "newEntryHash": "334005b9e692ba0e9ba5e9f65d049a8412e0a3983e4283440ca48fa9b90a8e7c",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "译文“紧低于少校”中的“紧低于”搭配不成立，未清楚表达 immediately below 的相邻等级关系。",
+            "field": "translation",
+            "senseId": "rank",
+            "suggestion": "将“在这支军队中紧低于少校”改为“在这支军队中比少校低一级”。"
+          },
+          "disposition": "confirmed",
+          "reason": "“紧低于”搭配不自然，改低一级明确immediately below的相邻等级关系。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "他的军衔等级是上尉，在这支军队中紧低于少校。",
+          "after": "他的军衔等级是上尉，在这支军队中比少校低一级。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0136.json",
+        "sha256": "753e33685940d0c3b4ec2836872cfcc96c6c83b33cf09c4a9d99c7c0ecffa6a3"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "recurrence",
+      "originalEntryHash": "019b9f25935e39c819b64f94383f29e4bdace81bd14f2f642906dba9599f33d7",
+      "proposedEntryHash": "019b9f25935e39c819b64f94383f29e4bdace81bd14f2f642906dba9599f33d7",
+      "newEntryHash": "019b9f25935e39c819b64f94383f29e4bdace81bd14f2f642906dba9599f33d7",
+      "decision": "keep",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "英式音标将重读元音误写为 /ʌ/；recurrence 的该元音应为 /ɜː/。",
+            "field": "metadata",
+            "senseId": "recurrence",
+            "suggestion": "将 uk 音标改为 /rɪˈkɜːrəns/。"
+          },
+          "disposition": "not-a-demonstrated-error",
+          "reason": "模型把UK /ʌ/一概判错不成立。Cambridge明确列UK /riˈkʌr.əns/，现有/rɪˈkʌrəns/为同一合法重读元音，非必须改/ɜː/。US /ɜːr/与rhotic /ɝː/记法兼容，保留原IPA/forms。"
+        }
+      ],
+      "changes": [],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/recurrence?q=recurrences",
+          "primary": true,
+          "checkedAt": "2026-12-03T14:01:09.142Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "primary明确支持UK /ʌ/变体；不因不同词典或模型偏好强制统一到/ɜː/。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0138.json",
+        "sha256": "5574a1d4b7863c71bd4900a75294d00503252bf8405228a1e924de28e5b4eeaa"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "rhythm",
+      "originalEntryHash": "272d7e56cee3e6bcb7ca53618311ed18a524712ca5a7bd1347cd47ff75919ce7",
+      "proposedEntryHash": "e192ae4308bbc8cf4edf09183cbbeb4f4abe1ac9b75ce8bc90e5a96da5dbb1e2",
+      "newEntryHash": "e192ae4308bbc8cf4edf09183cbbeb4f4abe1ac9b75ce8bc90e5a96da5dbb1e2",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "Rhythm 指节奏或韵律，不是旋律；三个例句均描述节拍的时间模式，而非音高组成的曲调。",
+            "field": "meaning",
+            "senseId": "rhythm",
+            "suggestion": "将释义“旋律”改为“节奏；韵律”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句都是节拍时间模式，不是音高构成的旋律；标签及译文统一节奏。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "原文描述鼓点的节奏模式，译为“旋律”混淆了节奏与曲调。",
+            "field": "translation",
+            "senseId": "rhythm",
+            "suggestion": "将“同一段旋律”改为“同一种节奏”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句都是节拍时间模式，不是音高构成的旋律；标签及译文统一节奏。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 2,
+            "detail": "原文要求在桌上敲出歌曲的节奏，而不是旋律。",
+            "field": "translation",
+            "senseId": "rhythm",
+            "suggestion": "将“这首歌的旋律”改为“这首歌的节奏”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句都是节拍时间模式，不是音高构成的旋律；标签及译文统一节奏。"
+        },
+        {
+          "index": 3,
+          "finding": {
+            "context": 3,
+            "detail": "三短一长的拍击模式是节奏，译为“旋律”不准确。",
+            "field": "translation",
+            "senseId": "rhythm",
+            "suggestion": "将“这段旋律”改为“这个节奏”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句都是节拍时间模式，不是音高构成的旋律；标签及译文统一节奏。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "旋律",
+          "after": "节奏；韵律"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "鼓手反复敲着同一段旋律：先敲两下快的，再敲一下慢的。",
+          "after": "鼓手反复敲着同一种节奏：先敲两下快的，再敲一下慢的。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "在桌上敲出这首歌的旋律，每一拍都要准确对应。",
+          "after": "在桌上敲出这首歌的节奏，每一拍都要准确对应。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "把这段旋律拍两遍：三拍短的，一拍长的。",
+          "after": "把这个节奏拍两遍：三拍短的，一拍长的。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0143.json",
+        "sha256": "65b62d8fc3112e62ca821ac7e80bb7126f7dc4c7e9c811d5d203d2560c3b57f3"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "scatter",
+      "originalEntryHash": "3b0344655da3d1d7c74cd4fe12f4dc03b7cbb8d9b8ce9885c0db145c8ce9d6ae",
+      "proposedEntryHash": "693cfe85b87d2cd82f394a655951444170d095c753931a0cc04cdcf2a46b9d22",
+      "newEntryHash": "693cfe85b87d2cd82f394a655951444170d095c753931a0cc04cdcf2a46b9d22",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "三个例句均使用光或电磁波改变传播方向的技术名词 scatter，中文应为“散射”，不是表示消失或耗散的“消散”。",
+            "field": "meaning",
+            "senseId": "scatter",
+            "suggestion": "将本义释义改为“散射”。"
+          },
+          "disposition": "confirmed",
+          "reason": "光/雷达波偏离原传播方向是散射，消散会混成耗散或消失；Merriam-Webster收录技术名词及辐射散射义。"
+        },
+        {
+          "index": 1,
+          "finding": {
+            "context": 1,
+            "detail": "light scatter 在此指光偏离原方向的散射，不是光的消散。",
+            "field": "translation",
+            "senseId": "scatter",
+            "suggestion": "将“光的消散”改为“光的散射”。"
+          },
+          "disposition": "confirmed",
+          "reason": "光/雷达波偏离原传播方向是散射，消散会混成耗散或消失；Merriam-Webster收录技术名词及辐射散射义。"
+        },
+        {
+          "index": 2,
+          "finding": {
+            "context": 2,
+            "detail": "灰尘使激光向侧面传播，描述的是散射而非消散。",
+            "field": "translation",
+            "senseId": "scatter",
+            "suggestion": "将“激光的消散”改为“激光的散射”。"
+          },
+          "disposition": "confirmed",
+          "reason": "光/雷达波偏离原传播方向是散射，消散会混成耗散或消失；Merriam-Webster收录技术名词及辐射散射义。"
+        },
+        {
+          "index": 3,
+          "finding": {
+            "context": 3,
+            "detail": "radar scatter 指雷达波的散射，译为消散混淆了传播方向变化与耗散。",
+            "field": "translation",
+            "senseId": "scatter",
+            "suggestion": "将“雷达波的消散”改为“雷达波的散射”。"
+          },
+          "disposition": "confirmed",
+          "reason": "光/雷达波偏离原传播方向是散射，消散会混成耗散或消失；Merriam-Webster收录技术名词及辐射散射义。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "消散",
+          "after": "散射"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "当光线偏离原来的方向散开时，这台仪器会测量光的消散。",
+          "after": "当光线偏离原来的方向散开时，这台仪器会测量光的散射。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "灰尘增加了激光的消散，使光向侧面散开，而不是形成笔直的光束。",
+          "after": "灰尘增加了激光的散射，使光向侧面散开，而不是形成笔直的光束。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "工程师减少雷达波的消散，使发射出去的波保持集中而不分散。",
+          "after": "工程师减少雷达波的散射，使发射出去的波保持集中而不分散。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.merriam-webster.com/dictionary/scatter",
+          "primary": true,
+          "checkedAt": "2026-12-03T14:01:09.142Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0147.json",
+        "sha256": "f63a5a7c0ac33d6499bcc1caafd9562f2bcdde6e08c8a2f0bbddfae4271ed248"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "scream",
+      "originalEntryHash": "76e3a4b62652fd80d540279a3eb69358d639f24c592d30a15f1dd36979bdb4f9",
+      "proposedEntryHash": "e6cb22284e72c7fe77b21852b2ce29b21e51b5887bd8f7e10ee163e1299dbf4a",
+      "newEntryHash": "e6cb22284e72c7fe77b21852b2ce29b21e51b5887bd8f7e10ee163e1299dbf4a",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 2,
+            "detail": "wordless 表示尖叫不含言语，并不表示他无法说话；“喊不出话来”添加了原文没有说明的能力限制。",
+            "field": "translation",
+            "senseId": "scream",
+            "suggestion": "将“他发出了一声响亮的尖叫，喊不出话来”改为“他发出了一声响亮、不含言语的尖叫”。"
+          },
+          "disposition": "confirmed",
+          "reason": "wordless只说明这声尖叫没有言语，不断言当事人失去说话能力。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "沸水烫伤他的手时，他发出了一声响亮的尖叫，喊不出话来。",
+          "after": "沸水烫伤他的手时，他发出了一声响亮、不含言语的尖叫。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0148.json",
+        "sha256": "55655fc6ecc2d8f9910ee029a197481cb29bb00916ff50560a7d4e77d5a61c11"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "sense",
+      "originalEntryHash": "713157431ba300149e3315d209c329e2bd543fc27a57dbc8a0d04383c0a3a477",
+      "proposedEntryHash": "f0d5f888f47e1be8f3750e73139e58821f4faba26c066a2d7bf1c948b4d46e27",
+      "newEntryHash": "f0d5f888f47e1be8f3750e73139e58821f4faba26c066a2d7bf1c948b4d46e27",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "这里的 sense 指嗅觉、触觉等感觉能力；“感应”不能准确概括这些语境，容易与对刺激的反应或物理感应混淆。",
+            "field": "meaning",
+            "senseId": "sense",
+            "suggestion": "将释义改为“感觉；感知能力”。"
+          },
+          "disposition": "confirmed",
+          "reason": "嗅觉、触觉、热感觉均为感知能力，标签感应容易混成物理感应或反应。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "感应",
+          "after": "感觉；感知能力"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0150.json",
+        "sha256": "f24a4c1c4e267f9b51c5272f83b7f4f678d51662b552c3c05abec07d9486cb50"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "solution",
+      "originalEntryHash": "113a2c97d0c277f6d4b102539d85232f5c6775d8b1ea77f58941eb892155f293",
+      "proposedEntryHash": "af086ffba7d8b0ab0b571447d96e22304595e93763ef36be6c016a658ca3e54b",
+      "newEntryHash": "af086ffba7d8b0ab0b571447d96e22304595e93763ef36be6c016a658ca3e54b",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "此句的 solution 指使方程成立的数值，即数学上的“解”，不是“解决”这一过程或“解决办法”；现有释义未涵盖句中实际教授的含义。",
+            "field": "meaning",
+            "senseId": "solution",
+            "suggestion": "在释义中补充“（方程的）解”。"
+          },
+          "disposition": "confirmed",
+          "reason": "第一句明确教使方程两边相等的数值解，标签应包括已教数学用法。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "解决；解决办法",
+          "after": "解决；解决办法；方程的解"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/solution",
+          "primary": true,
+          "checkedAt": "2026-12-03T14:01:09.142Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0156.json",
+        "sha256": "296a870c03783bfe0a5b80f6b1de9668f042deac274db9f679055c9e950a213f"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "steamy",
+      "originalEntryHash": "7e90f9e37f2886bb2543a771946f01250e10ff04ef7d049d1f37c8d3f6dd310d",
+      "proposedEntryHash": "c95e06f5365c570f21dfe7a9f1c0a57b1b9194153b720c42bc1c6a918ebd4923",
+      "newEntryHash": "c95e06f5365c570f21dfe7a9f1c0a57b1b9194153b720c42bc1c6a918ebd4923",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "本义指充满蒸汽或水汽的状态，不是泛指与蒸汽有关的；三个例句实际教授的也是“充满蒸汽的”。",
+            "field": "meaning",
+            "senseId": "steamy",
+            "suggestion": "将释义“蒸汽的”改为“充满蒸汽的”。"
+          },
+          "disposition": "confirmed",
+          "reason": "三句均定义蒸汽弥漫状态，不是泛泛属于蒸汽。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "蒸汽的",
+          "after": "充满蒸汽的"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0161.json",
+        "sha256": "bac55ed06e5ab73090a1893a7b014bac97e6abe10e25148102cc6c74e97c6244"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "stumble",
+      "originalEntryHash": "43c85c9d493c6595b460be7525c227e4e211611f67d9e085098f0155fd5febd6",
+      "proposedEntryHash": "3418078f2f56f02a4fad6fb8aae2c2fbbf0fc1544b9a7f50bd5d1b997b665432",
+      "newEntryHash": "3418078f2f56f02a4fad6fb8aae2c2fbbf0fc1544b9a7f50bd5d1b997b665432",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 0,
+            "detail": "本组教的是被绊后短暂失去平衡，且第2、3句明确没有摔倒；释义“绊倒”却表示倒下，与这里的实际用法不符。第1句译文也沿用了这一不准确的表述。",
+            "field": "meaning",
+            "senseId": "stumble",
+            "suggestion": "将释义改为“绊一下；踉跄”，并将第1句译文开头的“绊倒”改为“绊一下”。"
+          },
+          "disposition": "confirmed",
+          "reason": "所教是短暂失衡并恢复，后两句明确未摔倒；绊倒会错误暗示倒地。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "绊倒",
+          "after": "绊一下；踉跄"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "绊倒是走路时被绊住而短暂失去平衡。",
+          "after": "绊一下是走路时被绊住而短暂失去平衡。"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dictionaryblog.cambridge.org/2026/03/25/stumbling-and-tumbling-the-language-of-falling/",
+          "primary": true,
+          "checkedAt": "2026-12-03T14:01:09.142Z",
+          "rawPageBytesArchived": false
+        }
+      ],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0163.json",
+        "sha256": "e28fe8ef601341009dca2e0dc0e06c8b6410b88209eaf24dd8e1c747d3dfe63d"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "entryId": "successive",
+      "originalEntryHash": "9ed9262139e7cd6ebaf373692654d6bab59efc9eb5dc29e4a6b5595d0011218c",
+      "proposedEntryHash": "63ab3969c027656ea3c23e260a7918c0ab0e5f54b3ed5e822660f10fe9b46662",
+      "newEntryHash": "63ab3969c027656ea3c23e260a7918c0ab0e5f54b3ed5e822660f10fe9b46662",
+      "decision": "needs-correction-proposed",
+      "modelFindingAdjudications": [
+        {
+          "index": 0,
+          "finding": {
+            "context": 1,
+            "detail": "In 'each successive king', successive means following one another in order, not inheriting. The inheritance is expressed separately by inherits. The same distinction applies to the heirs and holders in contexts 2 and 3, so these examples do not teach the supplied gloss 继承的.",
+            "field": "meaning",
+            "senseId": "successive",
+            "suggestion": "Change the taught meaning to 相继的；接连的, and render the phrases as 每一位相继即位的国王、每一位相继承接产业的继承人 and 后继的持有人."
+          },
+          "disposition": "confirmed",
+          "reason": "successive说明依次相继，继承行为由inherits等另行表达；不能把相继误教为继承。"
+        }
+      ],
+      "changes": [
+        {
+          "path": "senses/0/meaning",
+          "before": "继承的",
+          "after": "相继的；接连的"
+        },
+        {
+          "path": "senses/0/contexts/0/translation",
+          "before": "每一位继承王位的国王都在前任国王去世后依次继承这个地方王位。",
+          "after": "每一位相继即位的国王都在前任国王去世后依次继承这个地方王位。"
+        },
+        {
+          "path": "senses/0/contexts/1/translation",
+          "before": "每一位承继遗产的继承人都依次接手这份产业，只有在前一位持有人去世后才继承。",
+          "after": "每一位相继承接产业的继承人都依次接手这份产业，只有在前一位持有人去世后才继承。"
+        },
+        {
+          "path": "senses/0/contexts/2/translation",
+          "before": "承继这一头衔的持有人从前任那里继承该头衔，而不是获得一个无关的头衔。",
+          "after": "后继的持有人从前任那里继承这一头衔，而不是获得一个无关的头衔。"
+        }
+      ],
+      "sources": [],
+      "metadataReview": {
+        "phoneticChanged": false,
+        "formsChanged": false,
+        "posChanged": false,
+        "definiteAdditionalErrorFound": false,
+        "notes": "保留原IPA、forms、词性及身份；本轮未发现需要明确纠正的额外元数据错误。"
+      },
+      "englishChanged": false,
+      "distractorsChanged": false,
+      "englishReview": {
+        "newExactSubstitutionRequired": false,
+        "reason": "No English context or candidate text changed; this proposal does not claim a new paid blind review."
+      },
+      "sourceBatch": {
+        "file": ".local/vocabulary-openai/release-audit-20261203/semantic-review/batch-0164.json",
+        "sha256": "781b36602d1899e5d1a4a4fbafd69ceea99385e1558495a01d89ae049a6a6857"
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "summary": {
+    "reviewedEntries": 76,
+    "proposedRepairs": 74,
+    "kept": 2,
+    "englishChanged": 1,
+    "unresolved": 0
+  },
+  "proposal": {
+    "file": "content/proposals/content-semantic-part2-repairs-20261203.json",
+    "sha256": "1809e2e1995a34d896ffc28940e09b5e5819673000eba5593608bca13a60bda8"
+  },
+  "notes": [
+    "逐项离线裁决；模型提示不自动构成错误。",
+    "未改canonical、旧state或冻结课程映射；新增分片仅追加未审的ID/hash。"
+  ],
+  "updatedAt": "2026-12-03T14:01:09.142Z",
+  "validation": {
+    "at": "2026-12-03T14:01:09.142Z",
+    "validateEntriesErrors": 0,
+    "contentCheckErrors": 0,
+    "meaningChoicesErrors": 0,
+    "metadataChanges": 1,
+    "englishChanges": 1,
+    "warnings": [],
+    "canonicalSourceFiles": 402,
+    "canonicalSourceFilesRechecked": true,
+    "finalRecheckedAt": "2026-12-03T14:04:07.591Z",
+    "allCurrentCanonicalEntryHashesMatch": true,
+    "allSourceBatchRawHashesMatch": true,
+    "allAssignedInputRawHashesMatch": true,
+    "allProposalEntryHashesMatch": true,
+    "rootTailOverlap": 0
+  },
+  "frozenAt": "2026-12-03T14:04:07.591Z",
+  "finalAssignment": {
+    "reviewedEntries": 76,
+    "proposedCorrections": 74,
+    "retainedEntries": 2,
+    "unresolvedEntries": 0,
+    "retainedIds": [
+      "balance",
+      "recurrence"
+    ],
+    "rootTailExcluded": {
+      "file": ".local/vocabulary-openai/semantic-adjudication-20261203/root-part2-tail.json",
+      "sha256": "d8d77f93cff1bbe2388130fe8f86666ee8b4a2dc35eaeb37163208a2242fd3ed",
+      "ids": [
+        "supportive",
+        "supposedly",
+        "supposition",
+        "tempt",
+        "thereby",
+        "too",
+        "transit",
+        "weekday",
+        "whichever",
+        "yours"
+      ]
+    },
+    "englishRevisedEntries": [
+      "kilo"
+    ],
+    "englishRevisedContexts": 3,
+    "kiloExactSubstitutions": 12,
+    "canonicalChanged": false,
+    "formalCurriculumMembershipChanged": false
+  }
+}

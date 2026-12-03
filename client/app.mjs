@@ -21,7 +21,7 @@ import {createDictionaryPage} from './pages/dictionary.mjs';
 import {createCatalogLoader,readRecords} from './catalog.mjs';
 const config=window.WORDTRAIL_CONFIG||{},basePath=normalizeBasePath(config.basePath),localAuth=config.authMode==='local';
 // The page embeds only the catalog index; word shards are loaded before the app
-// mounts (current book first) and C gains each further shard as it arrives.
+// mounts (the current book's starting block first), then gains detail on demand.
 const catalogLoader=createCatalogLoader({index:window.WORDTRAIL_CATALOG_INDEX,fetch:(url,options)=>fetch(url,options),basePath});
 const C=catalogLoader.C;
 const contentReady=catalogLoader.boot((()=>{try{localStorage.getItem('wordtrail-check');return localStorage;}catch{return null;}})());
@@ -117,9 +117,8 @@ function hydrate(identity){
 function addEvent(e){const clean=sanitizeEvent({id:uid(),at:Date.now(),...e},C);s.events=mergeEvents(s.events,[clean]);s.now=Date.now();persistLocal();void sync();return clean;}
 function setPreferences(extra={}){addEvent({type:'settings',book:state.value.book,goal:state.value.goal,onboarded:true,...extra});}
 function openLibrary(){s.libraryFrom=['home','review','profile'].includes(s.view)?s.view:'home';s.query='';s.libraryChoice=book.value.id;go('library');}
-// A book's shard is loaded before the book becomes current; already loaded
-// shards switch synchronously.
-function withBook(id,then){if(catalogLoader.hasBook(id))return then();catalogLoader.loadBook(id).then(then,()=>flash('词书下载失败，联网后重试。'));}
+// Load a starting block before switching books; existing blocks switch immediately.
+function withBook(id,then){if(catalogLoader.hasBookStart(id))return then();catalogLoader.loadBookStart(id).then(then,()=>flash('词书下载失败，联网后重试。'));}
 function chooseBook(id){if(id===book.value.id){go(s.libraryFrom);return;}withBook(id,()=>{setPreferences({book:id});go(s.libraryFrom);});}
 function pendingDrafts(){return s.draftRecords.filter(record=>s.draftAck[record.bookId]!==draftRecordKey(record));}
 function acceptRemoteDrafts(records=[]){
@@ -447,11 +446,19 @@ async function initialize(){
  if(emailLink?.kind==='verify')void confirmEmail(emailLink.token);
 }
 function canStart(l){if(unitLocked(l.bookId,l.unitIndex))return false;if(l.unitIndex>(state.value.unlocked[l.bookId]||0))return false;if(l.index===0||state.value.completed[l.id])return true;const all=lessonsFor(C.books.find(b=>b.id===l.bookId));return all.filter(x=>x.unitIndex===l.unitIndex&&x.index<l.index).every(x=>state.value.completed[x.id]);}
-function createRun({kind='lesson',lessonId,unitIndex=0,wordIds}={}){
+let startingRun=false;
+async function createRun({kind='lesson',lessonId,unitIndex=0,wordIds}={}){
  if(kind==='challenge'&&unitLocked(book.value.id,unitIndex)){flash('这本词书的后续单元需要兑换码解锁。');return;}
  if(s.drafts[book.value.id]){resume();flash('已恢复这本词书尚未完成的练习。');return;}
- const id='r_'+uid();const queue=makeQueue(C,{kind,bookId:book.value.id,lessonId,unitIndex,wordIds,dueSkills:state.value.due,seed:id});if(!queue.length){flash('先完成一小课，再来复习。');return;}
+ if(startingRun)return;const id='r_'+uid(),bookId=book.value.id,userId=s.identity?.signedIn?s.identity.userId:null,options={kind,bookId,lessonId,unitIndex,wordIds,dueSkills:state.value.due,seed:id};
+ const needed=catalogLoader.practiceWordIds(options);startingRun=true;
+ try{
+  if(!catalogLoader.hasWords(needed))await catalogLoader.loadWords(needed);
+  if(book.value.id!==bookId||(s.identity?.signedIn?s.identity.userId:null)!==userId)return;
+  if(s.drafts[bookId]){resume();return;}
+ const queue=makeQueue(C,options);if(!queue.length){flash('先完成一小课，再来复习。');return;}
  s.run={id,kind,lessonId,unitIndex,bookId:book.value.id,queue,baseCount:queue.length,practiceVersion:2,index:0,startedAt:Math.max(Date.now(),(s.draftRecords.find(record=>record.bookId===book.value.id)?.startedAt||0)+1),preview:kind==='lesson'&&lessons.value.find(l=>l.id===lessonId)?.kind==='new'};s.summary=null;resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');
+ }catch{flash('课程内容下载失败，请联网后重试。');}finally{startingRun=false;}
 }
 function resetQuestion(){speech.stop();s.answer=s.run?.inputSenseId?'@sense:'+s.run.inputSenseId:s.run?.input||'';s.checked=false;s.nearMiss=s.run?.nearMiss||'';s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answerSenseId?'@sense:'+existing.answerSenseId:existing.answer;s.checked=true;s.nearMiss=existing.nearMiss||'';s.hinted=existing.hinted;s.played=existing.played;}}
 function startLesson(l){if(unitLocked(l.bookId,l.unitIndex)){flash('这本词书的后续单元需要兑换码解锁。');go('courses');return;}if(!canStart(l)){flash('先完成前面的课程，也可以在单元页挑战进入。');go('courses');return;}createRun({lessonId:l.id,unitIndex:l.unitIndex});}

@@ -874,12 +874,12 @@
         "contexts": [
           {
             "cloze": "A ____ equals one thousand grams and measures mass rather than length.",
-            "translation": "一千克等于一千克拉姆，是质量单位而不是长度单位。",
+            "translation": "一千克等于1000克，是质量单位而不是长度单位。",
             "level": 1
           },
           {
             "cloze": "The flour weighs one ____, exactly one thousand grams on the kitchen scale.",
-            "translation": "面粉重一千克，在厨房秤上称出来正好是一千克拉姆。",
+            "translation": "面粉重一千克，在厨房秤上称出来正好是1000克。",
             "level": 2
           },
           {
@@ -963,21 +963,21 @@
       {
         "id": "kilo",
         "pos": "n.",
-        "meaning": "千",
+        "meaning": "千克（口语）",
         "contexts": [
           {
-            "cloze": "In kilowatts, ____ means thousand, so one kilowatt equals a thousand watts.",
-            "translation": "在千瓦这个单位中，千表示一千，因此一千瓦等于一千瓦特。",
+            "cloze": "In everyday speech, a ____ is a mass unit equal to one thousand grams.",
+            "translation": "日常口语中的千克是等于1000克的一个质量单位。",
             "level": 1
           },
           {
-            "cloze": "In kilometers, ____ means thousand, making each kilometer equal to a thousand meters.",
-            "translation": "在千米这个单位中，千表示一千，因此每千米等于一千米。",
+            "cloze": "The flour weighs one ____ on the scale, exactly one thousand grams.",
+            "translation": "面粉在秤上称重一千克，正好是1000克。",
             "level": 2
           },
           {
-            "cloze": "In kilojoules, ____ means thousand, so one kilojoule contains a thousand joules.",
-            "translation": "在千焦这个单位中，千表示一千，因此一千焦包含一千焦耳。",
+            "cloze": "This parcel weighs one ____, twice the mass of a five-hundred-gram packet.",
+            "translation": "这个包裹重一千克，是一个五百克小包质量的两倍。",
             "level": 3
           }
         ],
@@ -987,10 +987,14 @@
           "species"
         ],
         "collocations": [
-          "the prefix kilo",
-          "kilo means thousand"
+          "a kilo of flour",
+          "weigh one kilo",
+          "per kilo"
         ]
       }
+    ],
+    "forms": [
+      "kilos"
     ]
   },
   {

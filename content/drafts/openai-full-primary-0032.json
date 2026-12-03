@@ -194,8 +194,8 @@
     "status": "draft",
     "version": 1,
     "phonetic": {
-      "us": "/ɡɑːrd/",
-      "uk": "/ɡɑːd/"
+      "uk": "/ɡɑːd/",
+      "us": "/ɡɑːrd/"
     },
     "forms": [
       "guards"
@@ -208,13 +208,13 @@
         "meaning": "守卫者",
         "contexts": [
           {
-            "cloze": "The ____ checked my badge before allowing me through the factory gate.",
-            "translation": "守卫检查了我的证件，才让我通过工厂大门。",
+            "cloze": "The factory ____ checked my badge before allowing me through the locked gate.",
+            "translation": "工厂的守卫检查了我的证件，才让我通过上锁的大门。",
             "level": 1
           },
           {
-            "cloze": "A uniformed ____ stood beside the prisoner throughout the court hearing.",
-            "translation": "在整个庭审期间，一名穿制服的守卫一直站在囚犯旁边。",
+            "cloze": "A uniformed prison ____ stood beside the prisoner throughout the court hearing.",
+            "translation": "在整个庭审期间，一名穿制服的监狱守卫一直站在囚犯旁边。",
             "level": 2
           },
           {
@@ -224,9 +224,9 @@
           }
         ],
         "distractors": [
-          "satellite",
-          "presence",
-          "virus"
+          "citizen",
+          "castle",
+          "resort"
         ],
         "collocations": [
           "security guard",
@@ -394,7 +394,7 @@
       {
         "id": "guilt",
         "pos": "n.",
-        "meaning": "罪行",
+        "meaning": "有罪；罪责",
         "contexts": [
           {
             "cloze": "The verdict established his ____, meaning legal responsibility for the robbery rather than an emotion.",
@@ -686,7 +686,7 @@
         "contexts": [
           {
             "cloze": "That ____ over there is my brother, not my father.",
-            "translation": "那边那个家伙是我哥哥，不是我父亲。",
+            "translation": "那边那个家伙是我的兄弟，不是我父亲。",
             "level": 1
           },
           {

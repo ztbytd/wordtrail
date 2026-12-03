@@ -1,0 +1,50 @@
+[
+  {
+    "id": "dilemma",
+    "word": "dilemma",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/dɪˈlemə/",
+      "us": "/dɪˈlemə/"
+    },
+    "forms": [
+      "dilemmas"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "dilemma",
+        "pos": "n.",
+        "meaning": "困境",
+        "contexts": [
+          {
+            "cloze": "The doctor's ____ was having to choose between risky surgery and leaving the illness untreated.",
+            "translation": "医生的困境在于，不得不在冒险做手术和任由疾病得不到治疗之间作出选择。",
+            "level": 1
+          },
+          {
+            "cloze": "Her ____ was choosing between betraying a friend and losing her job.",
+            "translation": "她的困境在于，要在背叛朋友和失去工作之间作出选择。",
+            "level": 2
+          },
+          {
+            "cloze": "The committee's ____ was having to choose between cutting essential services and raising unpopular taxes.",
+            "translation": "委员会的困境在于，不得不在削减必要服务和提高不受欢迎的税收之间作出选择。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "argument",
+          "format",
+          "construction"
+        ],
+        "collocations": [
+          "face a dilemma",
+          "a moral dilemma",
+          "resolve a dilemma"
+        ]
+      }
+    ]
+  }
+]

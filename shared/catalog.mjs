@@ -27,11 +27,23 @@ export function wordGroups(books){
  groupsCache.set(books,groups);return groups;
 }
 export function shardBucket(id,count){let value=2166136261;for(const char of id)value=Math.imul(value^char.charCodeAt(0),16777619);return (value>>>0)%count;}
+const unitGroupsCache=new WeakMap();
+export function unitWordGroups(books,unitsPerShard=10){
+ if(!unitGroupsCache.has(books))unitGroupsCache.set(books,new Map());const cache=unitGroupsCache.get(books);if(cache.has(unitsPerShard))return cache.get(unitsPerShard);
+ const groups=wordGroups(books),out=new Map();
+ for(const book of [...books].sort((a,b)=>a.id.localeCompare(b.id)))for(const [index,unit]of book.units.entries())for(const id of unit.words)if(!out.has(id))out.set(id,groups.get(id)+'-part-'+String(Math.floor(index/unitsPerShard)).padStart(4,'0'));
+ cache.set(unitsPerShard,out);return out;
+}
+export const lazyBook=(index,id)=>index.loading?.mode==='unit-v1'&&(index.books.find(book=>book.id===id)?.units.reduce((n,unit)=>n+unit.words.length,0)||0)>=index.loading.minimumWords;
+export const unitWords=(index,bookId,unitIndex=0)=>index.books.find(book=>book.id===bookId)?.units[unitIndex]?.words||[];
 export function wordShard(index,id){
  if(typeof id!=='string')return null;
  if(!wordGroups(index.books).has(id)&&Object.hasOwn(index.aliases||{},id))id=index.aliases[id];
  let shard;
- if(index.shardLayout?.algorithm==='owner-fnv1a-v1'){
+ if(index.shardLayout?.algorithm==='owner-unit-v2'){
+  shard=unitWordGroups(index.books,index.shardLayout.unitsPerShard).get(id);
+  if(!shard){const count=index.shardLayout.extraBuckets;shard=count===1?EXTRA_SHARD:EXTRA_SHARD+'-'+String(shardBucket(id,count)).padStart(2,'0');}
+ }else if(index.shardLayout?.algorithm==='owner-fnv1a-v1'){
   const group=wordGroups(index.books).get(id)??EXTRA_SHARD,count=index.shardLayout.groups[group];
   if(!count)return null;
   shard=count===1?group:group+'-'+String(shardBucket(id,count)).padStart(2,'0');
@@ -66,12 +78,12 @@ export function currentBook(index,events=[],now=Date.now()){
 }
 
 // Shards that stored or received records need so every record resolves: the
-// books named by settings, completions and practice snapshots, plus individual
-// answered/bookmarked/queued words (including retired senses and old aliases).
+// legacy whole books, plus actual answered/bookmarked/queued words. Large books
+// do not turn an old settings/completion record into a whole-book download.
 export function shardsFor(index,{events=[],records=[],legacy=null}={}){
  const known=new Set(index.books.map(book=>book.id));
  const result=new Set(),words=new Set();
- const book=id=>{if(typeof id==='string'&&known.has(id))for(const shard of bookShards(index,id))result.add(shard);};
+ const book=id=>{if(typeof id==='string'&&known.has(id)&&!lazyBook(index,id))for(const shard of bookShards(index,id))result.add(shard);};
  const run=(bookId,raw)=>{book(bookId);for(const item of list(raw?.queue))words.add(wordOf(item));};
  for(const e of list(events)){
   if(!e||typeof e!=='object')continue;
