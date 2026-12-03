@@ -1,0 +1,817 @@
+[
+  {
+    "id": "such",
+    "word": "such",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/sʌtʃ/",
+      "uk": "/sʌtʃ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "such",
+        "pos": "adj.",
+        "meaning": "如此的",
+        "contexts": [
+          {
+            "cloze": "It was ____ a cold night that the pond froze solid.",
+            "translation": "那是一个如此寒冷的夜晚，池塘都冻实了。",
+            "level": 1
+          },
+          {
+            "cloze": "He told ____ a funny story that nobody could stop laughing.",
+            "translation": "他讲了一个如此好笑的故事，大家都笑个不停。",
+            "level": 2
+          },
+          {
+            "cloze": "We faced ____ a strong wind that walking forward became impossible.",
+            "translation": "我们迎着如此强劲的风，根本无法向前走。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "broad",
+          "massive",
+          "initial"
+        ],
+        "collocations": [
+          "such a surprise",
+          "such good news",
+          "such cold weather"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sunday",
+    "word": "Sunday",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈsʌndeɪ/",
+      "uk": "/ˈsʌndeɪ/"
+    },
+    "forms": [
+      "Sundays"
+    ],
+    "kind": "word",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "sunday",
+        "pos": "n.",
+        "meaning": "星期日",
+        "contexts": [
+          {
+            "cloze": "Our shop closes on ____, the day after Saturday and before Monday.",
+            "translation": "我们店星期日不营业，也就是星期六之后、星期一之前的那一天。",
+            "level": 1
+          },
+          {
+            "cloze": "On a Monday-first calendar, ____ is the seventh day, immediately after Saturday.",
+            "translation": "在以星期一为一周起点的日历上，星期日是第七天，紧接着星期六。",
+            "level": 2
+          },
+          {
+            "cloze": "Count forward from Friday: Saturday comes next, then ____ completes the weekend.",
+            "translation": "从星期五往后数：接下来是星期六，然后是星期日，周末就结束了。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "cycle",
+          "location",
+          "format"
+        ],
+        "collocations": [
+          "on Sunday",
+          "Sunday morning",
+          "every Sunday"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thursday",
+    "word": "Thursday",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈθɜːrzdeɪ/",
+      "uk": "/ˈθɜːzdeɪ/"
+    },
+    "forms": [
+      "Thursdays"
+    ],
+    "kind": "word",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "thursday",
+        "pos": "n.",
+        "meaning": "星期四",
+        "contexts": [
+          {
+            "cloze": "Our class meets on ____, the day after Wednesday and before Friday.",
+            "translation": "我们班星期四上课，也就是星期三之后、星期五之前的那一天。",
+            "level": 1
+          },
+          {
+            "cloze": "On a Monday-first calendar, ____ is the fourth day, immediately following Wednesday.",
+            "translation": "在以星期一为一周起点的日历上，星期四是第四天，紧接着星期三。",
+            "level": 2
+          },
+          {
+            "cloze": "The quiz asks which day follows Wednesday and precedes Friday; answer ____.",
+            "translation": "这道测验题问哪一天在星期三之后、星期五之前；答案写星期四。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "cycle",
+          "target",
+          "concept"
+        ],
+        "collocations": [
+          "on Thursday",
+          "Thursday afternoon",
+          "every Thursday"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trousers",
+    "word": "trousers",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈtraʊzərz/",
+      "uk": "/ˈtraʊzəz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "trousers",
+        "pos": "n.",
+        "meaning": "裤子",
+        "contexts": [
+          {
+            "cloze": "These ____ have two separate legs and fasten around the waist.",
+            "translation": "这条裤子有两条独立的裤腿，在腰部系紧。",
+            "level": 1
+          },
+          {
+            "cloze": "My ____ cover both legs from waist to ankle, unlike shorts.",
+            "translation": "我的裤子从腰部一直遮到脚踝，和短裤不同。",
+            "level": 2
+          },
+          {
+            "cloze": "These ____ are worn over underwear and have a pocket on each leg.",
+            "translation": "这条裤子穿在内裤外面，每条裤腿上都有一个口袋。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "chain",
+          "format",
+          "target"
+        ],
+        "collocations": [
+          "a pair of trousers",
+          "wear trousers",
+          "black trousers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tuesday",
+    "word": "Tuesday",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈtuːzdeɪ/",
+      "uk": "/ˈtjuːzdeɪ/"
+    },
+    "forms": [
+      "Tuesdays"
+    ],
+    "kind": "word",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "tuesday",
+        "pos": "n.",
+        "meaning": "星期二",
+        "contexts": [
+          {
+            "cloze": "The parcel arrives on ____, one day after Monday and before Wednesday.",
+            "translation": "包裹星期二送到，也就是星期一后一天、星期三之前。",
+            "level": 1
+          },
+          {
+            "cloze": "On a Monday-first calendar, ____ is day two, immediately before Wednesday.",
+            "translation": "在以星期一为一周起点的日历上，星期二是第二天，就在星期三之前。",
+            "level": 2
+          },
+          {
+            "cloze": "The quiz asks for the day between Monday and Wednesday; write ____.",
+            "translation": "这道测验题要求写出星期一和星期三之间的那一天；写星期二。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "cycle",
+          "location",
+          "concept"
+        ],
+        "collocations": [
+          "on Tuesday",
+          "Tuesday evening",
+          "every Tuesday"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "upload",
+    "word": "upload",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌʌpˈloʊd/",
+      "uk": "/ˌʌpˈləʊd/"
+    },
+    "forms": [
+      "uploads",
+      "uploaded",
+      "uploading"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "upload",
+        "pos": "v.",
+        "meaning": "上传",
+        "contexts": [
+          {
+            "cloze": "To ____ is to send digital files from your device to a remote server.",
+            "translation": "上传就是将数字文件从你的设备发送到远程服务器。",
+            "level": 1
+          },
+          {
+            "cloze": "The opposite of downloading is to ____, sending local data to an internet server.",
+            "translation": "与下载相反的操作是上传，即把本地数据发送到互联网服务器。",
+            "level": 2
+          },
+          {
+            "cloze": "To transfer your video from your phone to online storage, choose the button marked '____'.",
+            "translation": "要把视频从手机传到在线存储空间，请选择标有“上传”的按钮。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "load",
+          "contain",
+          "mount"
+        ],
+        "collocations": [
+          "upload a file",
+          "upload photos",
+          "upload to a server"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wednesday",
+    "word": "Wednesday",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈwenzdeɪ/",
+      "uk": "/ˈwenzdeɪ/"
+    },
+    "forms": [
+      "Wednesdays"
+    ],
+    "kind": "word",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "wednesday",
+        "pos": "n.",
+        "meaning": "星期三",
+        "contexts": [
+          {
+            "cloze": "____ falls between Tuesday and Thursday in the seven-day week.",
+            "translation": "在一周七天中，星期三位于星期二和星期四之间。",
+            "level": 1
+          },
+          {
+            "cloze": "Because today is Tuesday, tomorrow is ____, not Thursday.",
+            "translation": "因为今天是星期二，所以明天是星期三，而不是星期四。",
+            "level": 2
+          },
+          {
+            "cloze": "Monday, Tuesday, ____, and Thursday are the first four days of this workweek.",
+            "translation": "星期一、星期二、星期三和星期四是这个工作周的前四天。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "schedule",
+          "commitment",
+          "vision"
+        ],
+        "collocations": [
+          "on Wednesday",
+          "Wednesday morning",
+          "every Wednesday"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "buddhism",
+    "word": "Buddhism",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈbuːdɪzəm/",
+      "uk": "/ˈbʊdɪzəm/"
+    },
+    "kind": "word",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "buddhism",
+        "pos": "n.",
+        "meaning": "佛教",
+        "contexts": [
+          {
+            "cloze": "____ teaches the Four Noble Truths and follows the path described by the Buddha.",
+            "translation": "佛教传授四圣谛，并遵循佛陀所指引的道路。",
+            "level": 1
+          },
+          {
+            "cloze": "Followers of ____ seek enlightenment through the Noble Eightfold Path, rather than worshipping a creator god.",
+            "translation": "佛教信徒通过八正道寻求觉悟，而非崇拜造物神。",
+            "level": 2
+          },
+          {
+            "cloze": "Originating in ancient India, ____ is the religion founded on the teachings of Siddhartha Gautama.",
+            "translation": "佛教起源于古印度，是以悉达多·乔达摩的教诲为基础的宗教。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "commitment",
+          "vision",
+          "protection"
+        ],
+        "collocations": [
+          "practice Buddhism",
+          "study Buddhism",
+          "convert to Buddhism"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deregulate",
+    "word": "deregulate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌdiːˈreɡjəleɪt/",
+      "uk": "/ˌdiːˈreɡjəleɪt/"
+    },
+    "forms": [
+      "deregulates",
+      "deregulated",
+      "deregulating"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "deregulate",
+        "pos": "v.",
+        "meaning": "解除管制",
+        "contexts": [
+          {
+            "cloze": "To ____ banking is to remove its legal restrictions, including government limits on lending.",
+            "translation": "解除对银行业的管制，就是取消其法律限制，包括政府对放贷的限制。",
+            "level": 1
+          },
+          {
+            "cloze": "Officials will ____ airlines, meaning they will abolish government controls over fares and routes.",
+            "translation": "官员将解除对航空公司的管制，也就是废除政府对票价和航线的控制。",
+            "level": 2
+          },
+          {
+            "cloze": "The plan is to ____ electricity markets by removing, rather than adding, government trading restrictions.",
+            "translation": "该计划旨在通过取消而非增加政府交易限制，解除对电力市场的管制。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "contain",
+          "submit",
+          "advertise"
+        ],
+        "collocations": [
+          "deregulate an industry",
+          "deregulate banking",
+          "deregulate the market"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "easter",
+    "word": "Easter",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈiːstər/",
+      "uk": "/ˈiːstə/"
+    },
+    "forms": [
+      "Easters"
+    ],
+    "kind": "word",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "easter",
+        "pos": "n.",
+        "meaning": "复活节",
+        "contexts": [
+          {
+            "cloze": "Christians celebrate Jesus's resurrection at ____, a festival that always falls on a Sunday.",
+            "translation": "基督徒在复活节庆祝耶稣复活，这个节日总是在星期日。",
+            "level": 1
+          },
+          {
+            "cloze": "In Western Christianity, ____ falls in March or April and commemorates Jesus rising from the dead.",
+            "translation": "在西方基督教传统中，复活节在三月或四月，用于纪念耶稣死而复生。",
+            "level": 2
+          },
+          {
+            "cloze": "Good Friday commemorates the crucifixion, while ____ Sunday celebrates the resurrection two days later.",
+            "translation": "耶稣受难日纪念耶稣被钉十字架，而两天后的复活节星期日则庆祝他的复活。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "schedule",
+          "protection",
+          "commitment"
+        ],
+        "collocations": [
+          "Easter Sunday",
+          "Easter eggs",
+          "at Easter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apologise",
+    "word": "apologise",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈpɑːlədʒaɪz/",
+      "uk": "/əˈpɒlədʒaɪz/"
+    },
+    "forms": [
+      "apologises",
+      "apologised",
+      "apologising"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "apologise",
+        "pos": "v.",
+        "meaning": "道歉",
+        "contexts": [
+          {
+            "cloze": "I owe her an apology, so I must ____ to her for lying.",
+            "translation": "我欠她一个道歉，所以我必须为撒谎向她道歉。",
+            "level": 1
+          },
+          {
+            "cloze": "Please ____ to your brother for insulting him; tell him you are sorry.",
+            "translation": "请为侮辱你兄弟的事向他道歉，告诉他你很抱歉。",
+            "level": 2
+          },
+          {
+            "cloze": "To ____ sincerely for your mistake, say you are sorry without making excuses.",
+            "translation": "要为你的错误真诚道歉，就说你很抱歉，不要找借口。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "register",
+          "deliver",
+          "delay"
+        ],
+        "collocations": [
+          "apologise sincerely",
+          "apologise to someone",
+          "apologise for a mistake"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "christmas",
+    "word": "Christmas",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkrɪsməs/",
+      "uk": "/ˈkrɪsməs/"
+    },
+    "forms": [
+      "Christmases"
+    ],
+    "kind": "word",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "christmas",
+        "pos": "n.",
+        "meaning": "圣诞节",
+        "contexts": [
+          {
+            "cloze": "We celebrate ____ on December twenty-fifth, remembering the birth of Jesus.",
+            "translation": "我们在十二月二十五日庆祝圣诞节，纪念耶稣的诞生。",
+            "level": 1
+          },
+          {
+            "cloze": "At ____, children hang stockings for Santa beside the decorated tree.",
+            "translation": "圣诞节时，孩子们在装饰好的树旁挂上长袜，等待圣诞老人送礼物。",
+            "level": 2
+          },
+          {
+            "cloze": "The church holds a midnight service at ____ to celebrate Jesus's birth.",
+            "translation": "教堂在圣诞节举行午夜礼拜，庆祝耶稣的诞生。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "career",
+          "identity",
+          "luxury"
+        ],
+        "collocations": [
+          "celebrate Christmas",
+          "Christmas Eve",
+          "Christmas presents"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cola",
+    "word": "cola",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈkoʊlə/",
+      "uk": "/ˈkəʊlə/"
+    },
+    "forms": [
+      "colas"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "cola",
+        "pos": "n.",
+        "meaning": "可乐饮料",
+        "contexts": [
+          {
+            "cloze": "Unlike clear lemonade, ____ is usually dark brown and often contains caffeine.",
+            "translation": "与清澈的柠檬汽水不同，可乐通常呈深棕色，而且往往含有咖啡因。",
+            "level": 1
+          },
+          {
+            "cloze": "The label identifies this drink as ____, a brown soda flavored with kola nuts.",
+            "translation": "标签注明这款饮料是可乐，一种用可乐果调味的棕色汽水。",
+            "level": 2
+          },
+          {
+            "cloze": "Pour some ____ into my glass; I want that fizzy, brown soft drink.",
+            "translation": "往我的杯子里倒些可乐吧，我想喝那种冒泡的棕色软饮料。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "engine",
+          "frame",
+          "luxury"
+        ],
+        "collocations": [
+          "a can of cola",
+          "diet cola",
+          " cola with ice"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "confucianism",
+    "word": "Confucianism",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kənˈfjuːʃənɪzəm/",
+      "uk": "/kənˈfjuːʃənɪzəm/"
+    },
+    "kind": "word",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "confucianism",
+        "pos": "n.",
+        "meaning": "孔子思想",
+        "contexts": [
+          {
+            "cloze": "____ is the Chinese philosophy named after Confucius, stressing moral behavior and respect for elders.",
+            "translation": "孔子思想是以孔子命名的中国哲学，强调道德行为和尊敬长辈。",
+            "level": 1
+          },
+          {
+            "cloze": "In ____, Confucius's teachings connect good government with rulers setting a moral example.",
+            "translation": "在孔子思想中，孔子的教导将良好的治理与统治者树立道德榜样联系起来。",
+            "level": 2
+          },
+          {
+            "cloze": "Students study ____ through the Analects, exploring Confucius's ideas about kindness and proper conduct.",
+            "translation": "学生通过《论语》学习孔子思想，探究孔子关于仁爱和恰当行为的观念。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "protection",
+          "frame",
+          "identity"
+        ],
+        "collocations": [
+          "study Confucianism",
+          "traditional Confucianism",
+          "the influence of Confucianism"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "confucius",
+    "word": "Confucius",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/kənˈfjuːʃəs/",
+      "uk": "/kənˈfjuːʃəs/"
+    },
+    "kind": "word",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "confucius",
+        "pos": "n.",
+        "meaning": "孔子",
+        "contexts": [
+          {
+            "cloze": "____ was a Chinese teacher and philosopher born in five hundred fifty-one BC.",
+            "translation": "孔子是一位中国教师和哲学家，出生于公元前五百五十一年。",
+            "level": 1
+          },
+          {
+            "cloze": "The Analects records sayings of ____, the ancient Chinese teacher whose surname was Kong.",
+            "translation": "《论语》记载了孔子的言论，这位中国古代教师姓孔。",
+            "level": 2
+          },
+          {
+            "cloze": "Born in the state of Lu, ____ taught disciples about kindness and proper conduct.",
+            "translation": "孔子出生于鲁国，向弟子传授仁爱和恰当行为的道理。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "career",
+          "salary",
+          "audience"
+        ],
+        "collocations": [
+          "the teachings of Confucius",
+          "the sayings of Confucius",
+          "disciples of Confucius"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ok",
+    "word": "OK",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌoʊˈkeɪ/",
+      "uk": "/ˌəʊˈkeɪ/"
+    },
+    "kind": "abbreviation",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "ok",
+        "pos": "adj.",
+        "meaning": "好",
+        "contexts": [
+          {
+            "cloze": "The soup tastes ____, but a little more salt would improve it.",
+            "translation": "这汤味道还好，不过再加一点盐会更好。",
+            "level": 1
+          },
+          {
+            "cloze": "This short essay is ____, with no major mistakes but nothing especially impressive.",
+            "translation": "这篇短文还好，没有大错，但也没有特别出彩的地方。",
+            "level": 2
+          },
+          {
+            "cloze": "The tiny hotel was just ____, neither particularly good nor particularly bad.",
+            "translation": "这家小旅馆还好，既不是特别好，也不是特别差。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "senior",
+          "massive",
+          "previous"
+        ],
+        "collocations": [
+          "look OK",
+          "taste OK",
+          "an OK result"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-shirt",
+    "word": "T-shirt",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈtiː ʃɝːt/",
+      "uk": "/ˈtiː ʃɜːt/"
+    },
+    "forms": [
+      "T-shirts"
+    ],
+    "kind": "word",
+    "caseSensitive": true,
+    "senses": [
+      {
+        "id": "t-shirt",
+        "pos": "n.",
+        "meaning": "圆领汗衫",
+        "contexts": [
+          {
+            "cloze": "She wore a cotton ____ with short sleeves and a round neckline.",
+            "translation": "她穿着一件短袖圆领的棉质汗衫。",
+            "level": 1
+          },
+          {
+            "cloze": "He pulled his ____ over his head; it had no collar or buttons.",
+            "translation": "他把圆领汗衫从头上套下去；这件衣服没有衣领，也没有纽扣。",
+            "level": 2
+          },
+          {
+            "cloze": "This ____ has a ribbed round neck and two short sleeves.",
+            "translation": "这件圆领汗衫有罗纹圆领和两只短袖。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "variety",
+          "addition",
+          "device"
+        ],
+        "collocations": [
+          "a cotton T-shirt",
+          "a plain T-shirt",
+          "wear a T-shirt"
+        ]
+      }
+    ]
+  }
+]
