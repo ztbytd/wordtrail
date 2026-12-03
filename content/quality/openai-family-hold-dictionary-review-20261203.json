@@ -1,0 +1,811 @@
+{
+  "schema": 1,
+  "kind": "agent-family-hold-primary-dictionary-review",
+  "date": "2026-12-03",
+  "checkedAt": "2026-12-03T06:27:25.609Z",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "canonicalReplacementApproved": false,
+  "paidApiCalls": 0,
+  "status": "evidence-supported-proposals-not-publication-approval",
+  "scope": {
+    "requestedHolds": 7,
+    "independentLexemesSupported": 6,
+    "newTargets": 6,
+    "nvaTargets": 5,
+    "referenceTargets": 1,
+    "spellingHoldRetained": 1,
+    "original2282Modified": false,
+    "officialMainDenominatorAdded": 0
+  },
+  "inputs": {
+    "classification": {
+      "path": "content/quality/openai-family-classification-20261203.json",
+      "sha256": "dce6fe87e16e6ba9ac992489b54ac40d558afd12eb1d462791df18c81e9556c7"
+    },
+    "frozen2282": {
+      "path": ".local/vocabulary-openai/family-targets.json",
+      "sha256": "f1a86fd337d488bcc54ea4e3edc88078e7020126e9f78335b17ee1a66c83f583",
+      "items": 2282
+    }
+  },
+  "coordination": {
+    "agent": "/root/fix_auth_entitlements_dec03",
+    "confirmedSevenAbsentFromFrozen2282": true,
+    "jewelleryPrimaryPlanned": true,
+    "ownershipRefreshStillRequired": true,
+    "noLiveDraftOrStateRead": true
+  },
+  "authoritativeSources": [
+    {
+      "id": "cambridge-dating",
+      "publisher": "Cambridge University Press",
+      "url": "https://dictionary.cambridge.org/dictionary/english/dating",
+      "retrieval": "first-party indexed page returned by web search; direct open tool unavailable",
+      "shortQuote": "dating noun (ROMANTIC MEETINGS)",
+      "facts": {
+        "pos": "noun",
+        "countability": "uncountable",
+        "ukIpa": "ˈdeɪ.tɪŋ",
+        "usIpa": "ˈdeɪ.t̬ɪŋ"
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "cambridge-microwavable",
+      "publisher": "Cambridge University Press",
+      "url": "https://dictionary.cambridge.org/dictionary/english/microwavable",
+      "retrieval": "first-party indexed page returned by web search; direct open tool unavailable",
+      "shortQuote": "US (UK microwaveable)",
+      "facts": {
+        "pos": "adjective",
+        "ukIpa": "ˌmaɪ.krəˈweɪ.və.bəl",
+        "usIpa": "ˌmaɪ.krəˈweɪ.və.bəl",
+        "normalization": "joined the displayed b ə l syllabic-schwa markup into bəl without changing stress"
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "cambridge-networking",
+      "publisher": "Cambridge University Press",
+      "url": "https://dictionary.cambridge.org/dictionary/english/networking",
+      "retrieval": "first-party indexed page returned by web search; direct open tool unavailable",
+      "shortQuote": "networking noun [ U ]",
+      "facts": {
+        "pos": "noun",
+        "countability": "uncountable",
+        "ukIpa": "ˈnet.wɜː.kɪŋ",
+        "usIpa": "ˈnet.wɝː.kɪŋ",
+        "sensesPresent": [
+          "professional contacts",
+          "computer connections"
+        ]
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "mw-retelling",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/retelling",
+      "retrieval": "first-party page successfully opened",
+      "shortQuote": "a new version of a story",
+      "facts": {
+        "pos": "noun",
+        "alsoPresentParticiple": true,
+        "pronunciationRespelling": "(ˌ)rē-ˈte-liŋ",
+        "respellingIsNotIpa": true
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "collins-retelling",
+      "publisher": "HarperCollins",
+      "url": "https://www.collinsdictionary.com/dictionary/english/retelling",
+      "retrieval": "first-party page successfully opened",
+      "shortQuote": "retelling in British English",
+      "facts": {
+        "ukIpa": "ˌriːˈtɛlɪŋ",
+        "pos": "noun"
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "collins-retell-forms",
+      "publisher": "HarperCollins",
+      "url": "https://www.collinsdictionary.com/dictionary/english/retell",
+      "retrieval": "first-party indexed page returned by web search",
+      "shortQuote": "retelling Word forms: plural retellings countable noun",
+      "facts": {
+        "derivedNoun": "retelling",
+        "countability": "countable",
+        "plural": "retellings",
+        "parentVerbFormsNotNounForms": [
+          "retells",
+          "retold"
+        ]
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "oxford-retell-form",
+      "publisher": "Oxford University Press",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/retell",
+      "retrieval": "first-party indexed page returned by web search",
+      "shortQuote": "-ing form retelling",
+      "facts": {
+        "ukIpa": "ˌriːˈtelɪŋ",
+        "usIpa": "ˌriːˈtelɪŋ",
+        "evidenceIsWordFormPronunciationNotIndependentNounDefinition": true
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "cambridge-whatsoever",
+      "publisher": "Cambridge University Press",
+      "url": "https://dictionary.cambridge.org/dictionary/english/whatsoever",
+      "retrieval": "first-party indexed page returned by web search",
+      "shortQuote": "used after a negative phrase to add emphasis",
+      "facts": {
+        "pos": "adverb",
+        "notGradable": true,
+        "ukIpa": "ˌwɒt.səʊˈev.ə",
+        "usIpa": "ˌwɑːt.soʊˈev.ɚ",
+        "ukLinkingRNote": "citation-form IPA omits the final superscript linking r displayed by Cambridge",
+        "whateverIsContextualEquivalentNotSpellingVariant": true
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "collins-auditing",
+      "publisher": "HarperCollins",
+      "url": "https://www.collinsdictionary.com/dictionary/english/auditing",
+      "retrieval": "first-party page successfully opened",
+      "shortQuote": "the act of inspecting, correcting, and certifying (accounts, etc)",
+      "facts": {
+        "pos": "noun",
+        "domain": "finance",
+        "ukIpa": "ˈɔːdɪtɪŋ",
+        "usIpa": null,
+        "usIpaIndependentlyVerified": false
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "cambridge-auditing-boundary",
+      "publisher": "Cambridge University Press",
+      "url": "https://dictionary.cambridge.org/dictionary/english/auditing",
+      "retrieval": "first-party indexed page returned by web search",
+      "shortQuote": "present participle of audit",
+      "facts": {
+        "entryType": "parent verb participle",
+        "notSufficientAloneToProveIndependentNoun": true
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "cambridge-jewelry",
+      "publisher": "Cambridge University Press",
+      "url": "https://dictionary.cambridge.org/dictionary/english/jewelry",
+      "retrieval": "first-party indexed page returned by web search",
+      "shortQuote": "US spelling of jewellery",
+      "facts": {
+        "pos": "noun",
+        "countability": "uncountable",
+        "usSpelling": "jewelry",
+        "ukSpelling": "jewellery",
+        "ukIpa": "ˈdʒuː.əl.ri",
+        "usIpa": [
+          "ˈdʒuːl.ri",
+          "ˈdʒuː.əl.ri"
+        ],
+        "jeweleryNotListedAsExplicitModernVariant": true
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "cambridge-jewellery",
+      "publisher": "Cambridge University Press",
+      "url": "https://dictionary.cambridge.org/dictionary/english/jewellery?topic=jewellery",
+      "retrieval": "first-party indexed page returned by web search",
+      "shortQuote": "mainly UK (US usually jewelry)",
+      "facts": {
+        "pos": "noun",
+        "countability": "uncountable",
+        "ukSpelling": "jewellery",
+        "usSpelling": "jewelry"
+      },
+      "checkedAt": "2026-12-03T06:27:25.609Z"
+    },
+    {
+      "id": "oxford-auditing-form",
+      "publisher": "Oxford University Press",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/audit_2",
+      "retrieval": "first-party indexed page returned by web search",
+      "shortQuote": "-ing form auditing",
+      "facts": {
+        "ukIpa": "ˈɔːdɪtɪŋ",
+        "usIpa": "ˈɔːdɪtɪŋ",
+        "evidenceIsWordFormPronunciationNotIndependentNounDefinition": true
+      },
+      "checkedAt": "2026-12-03T06:28:43.865Z"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "dating",
+      "word": "dating",
+      "decision": "propose-independent-lexeme-generation",
+      "pos": "n.",
+      "meaning": "恋爱交往",
+      "reason": "Cambridge明确独立列出恋爱交往的不可数名词，补足旧参考仅有记日期或测年的缺口；不是仅因-ing词形而新造义项。",
+      "ipa": {
+        "uk": "ˈdeɪ.tɪŋ",
+        "us": "ˈdeɪ.t̬ɪŋ",
+        "note": null
+      },
+      "forms": [],
+      "countability": "uncountable",
+      "formsAreSelectedSenseOnly": true,
+      "notParentInflections": true,
+      "evidenceSourceIds": [
+        "cambridge-dating"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:01298",
+          "parentHeadword": "date",
+          "relatedIndex": 0,
+          "page": 46,
+          "pdfPage": 51,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01298:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01298:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01298:related:00",
+          "sourceHeadword": "dating",
+          "raw": "dating",
+          "includedInFormalDenominator": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:01298",
+          "parentHeadword": "date",
+          "relatedIndex": 0,
+          "page": 46,
+          "pdfPage": 51,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:01298:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:01298:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:01298:related:00",
+          "sourceHeadword": "dating",
+          "raw": "dating",
+          "includedInFormalDenominator": false
+        }
+      ],
+      "physicalRelatedIds": [
+        "cet-english-2016:cet-english-2016:01298:related:0"
+      ],
+      "raw": [
+        "dating"
+      ],
+      "sourceRole": "family",
+      "includedInFormalDenominator": false,
+      "sourceCoverageResolved": false,
+      "documentedSpellingAlternatives": [],
+      "inNewTargets": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "microwavable",
+      "word": "microwavable",
+      "decision": "propose-independent-lexeme-generation",
+      "pos": "adj.",
+      "meaning": "可用于微波炉的",
+      "reason": "Cambridge独立列出microwavable形容词并明示UK microwaveable；原印刷拼写本身是规范US词头，无需纠正为另一个新词。",
+      "ipa": {
+        "uk": "ˌmaɪ.krəˈweɪ.və.bəl",
+        "us": "ˌmaɪ.krəˈweɪ.və.bəl",
+        "note": null
+      },
+      "forms": [],
+      "countability": "not-applicable",
+      "formsAreSelectedSenseOnly": true,
+      "notParentInflections": true,
+      "evidenceSourceIds": [
+        "cambridge-microwavable"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:03044",
+          "parentHeadword": "microwave",
+          "relatedIndex": 0,
+          "page": 88,
+          "pdfPage": 93,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:03044:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03044:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03044:related:00",
+          "sourceHeadword": "microwavable",
+          "raw": "microwavable",
+          "includedInFormalDenominator": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03044",
+          "parentHeadword": "microwave",
+          "relatedIndex": 0,
+          "page": 88,
+          "pdfPage": 93,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:03044:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03044:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03044:related:00",
+          "sourceHeadword": "microwavable",
+          "raw": "microwavable",
+          "includedInFormalDenominator": false
+        }
+      ],
+      "physicalRelatedIds": [
+        "cet-english-2016:cet-english-2016:03044:related:0"
+      ],
+      "raw": [
+        "microwavable"
+      ],
+      "sourceRole": "family",
+      "includedInFormalDenominator": false,
+      "sourceCoverageResolved": false,
+      "documentedSpellingAlternatives": [
+        {
+          "word": "microwaveable",
+          "relationship": "documented-regional-spelling-alternative",
+          "sourceId": "cambridge-microwavable",
+          "automaticallyAccepted": false
+        }
+      ],
+      "inNewTargets": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "networking",
+      "word": "networking",
+      "decision": "propose-independent-lexeme-generation",
+      "pos": "n.",
+      "meaning": "人脉拓展",
+      "reason": "Cambridge明确列出独立不可数名词的人际联络义；旧参考只有计算机连网中文及动词英文，不能代表该常规名词。",
+      "ipa": {
+        "uk": "ˈnet.wɜː.kɪŋ",
+        "us": "ˈnet.wɝː.kɪŋ",
+        "note": null
+      },
+      "forms": [],
+      "countability": "uncountable",
+      "formsAreSelectedSenseOnly": true,
+      "notParentInflections": true,
+      "evidenceSourceIds": [
+        "cambridge-networking"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:03207",
+          "parentHeadword": "network",
+          "relatedIndex": 0,
+          "page": 92,
+          "pdfPage": 97,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:03207:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03207:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03207:related:00",
+          "sourceHeadword": "networking",
+          "raw": "networking",
+          "includedInFormalDenominator": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03207",
+          "parentHeadword": "network",
+          "relatedIndex": 0,
+          "page": 92,
+          "pdfPage": 97,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:03207:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03207:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:03207:related:00",
+          "sourceHeadword": "networking",
+          "raw": "networking",
+          "includedInFormalDenominator": false
+        }
+      ],
+      "physicalRelatedIds": [
+        "cet-english-2016:cet-english-2016:03207:related:0"
+      ],
+      "raw": [
+        "networking"
+      ],
+      "sourceRole": "family",
+      "includedInFormalDenominator": false,
+      "sourceCoverageResolved": false,
+      "documentedSpellingAlternatives": [],
+      "inNewTargets": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "retelling",
+      "word": "retelling",
+      "decision": "propose-independent-lexeme-generation",
+      "pos": "n.",
+      "meaning": "重述版本",
+      "reason": "Merriam-Webster将名词与retell现在分词分列；Collins明确给出可数名词及复数retellings，支持作为独立词目。",
+      "ipa": {
+        "uk": "ˌriːˈtɛlɪŋ",
+        "us": "ˌriːˈtelɪŋ",
+        "note": "UK来自Collins独立名词；US采用Oxford同形retelling词形的IPA，并由Merriam-Webster名词重音拼写相互印证，不把Oxford误标为独立名词词头。"
+      },
+      "forms": [
+        "retellings"
+      ],
+      "countability": "countable",
+      "formsAreSelectedSenseOnly": true,
+      "notParentInflections": true,
+      "evidenceSourceIds": [
+        "mw-retelling",
+        "collins-retelling",
+        "collins-retell-forms",
+        "oxford-retell-form"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:04033",
+          "parentHeadword": "retell",
+          "relatedIndex": 0,
+          "page": 112,
+          "pdfPage": 117,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04033:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04033:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04033:related:00",
+          "sourceHeadword": "retelling",
+          "raw": "retelling",
+          "includedInFormalDenominator": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:04033",
+          "parentHeadword": "retell",
+          "relatedIndex": 0,
+          "page": 112,
+          "pdfPage": 117,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:04033:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:04033:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:04033:related:00",
+          "sourceHeadword": "retelling",
+          "raw": "retelling",
+          "includedInFormalDenominator": false
+        }
+      ],
+      "physicalRelatedIds": [
+        "cet-english-2016:cet-english-2016:04033:related:0"
+      ],
+      "raw": [
+        "retelling"
+      ],
+      "sourceRole": "family",
+      "includedInFormalDenominator": false,
+      "sourceCoverageResolved": false,
+      "documentedSpellingAlternatives": [],
+      "inNewTargets": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "whatsoever",
+      "word": "whatsoever",
+      "decision": "propose-independent-lexeme-generation",
+      "pos": "adv.",
+      "meaning": "丝毫",
+      "reason": "Cambridge现代主词条标为adverb，说明其否定后强调功能，足以替代旧参考的宽泛代词默认；保持单一现代功能。",
+      "ipa": {
+        "uk": "ˌwɒt.səʊˈev.ə",
+        "us": "ˌwɑːt.soʊˈev.ɚ",
+        "note": null
+      },
+      "forms": [],
+      "countability": "not-applicable",
+      "formsAreSelectedSenseOnly": true,
+      "notParentInflections": true,
+      "evidenceSourceIds": [
+        "cambridge-whatsoever"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:05261",
+          "parentHeadword": "what",
+          "relatedIndex": 1,
+          "page": 141,
+          "pdfPage": 146,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:05261:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05261:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:05261:related:01",
+          "sourceHeadword": "whatsoever",
+          "raw": "whatsoever",
+          "includedInFormalDenominator": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:05261",
+          "parentHeadword": "what",
+          "relatedIndex": 1,
+          "page": 141,
+          "pdfPage": 146,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:05261:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05261:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:05261:related:01",
+          "sourceHeadword": "whatsoever",
+          "raw": "whatsoever",
+          "includedInFormalDenominator": false
+        }
+      ],
+      "physicalRelatedIds": [
+        "cet-english-2016:cet-english-2016:05261:related:1"
+      ],
+      "raw": [
+        "whatsoever"
+      ],
+      "sourceRole": "family",
+      "includedInFormalDenominator": false,
+      "sourceCoverageResolved": false,
+      "documentedSpellingAlternatives": [],
+      "inNewTargets": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "auditing",
+      "word": "auditing",
+      "decision": "propose-independent-lexeme-generation",
+      "pos": "n.",
+      "meaning": "审计",
+      "reason": "Collins单列finance名词及审查认证账目的定义，提供独立名词正面证据；Cambridge页面只有现在分词说明不能单独作名词依据。",
+      "ipa": {
+        "uk": "ˈɔːdɪtɪŋ",
+        "us": "ˈɔːdɪtɪŋ",
+        "note": "独立名词由Collins证明；US IPA由Oxford的auditing词形表明确提供，未把Oxford误标为独立名词词头，也未自行拼接父词读音。"
+      },
+      "forms": [],
+      "countability": "mass-process-use",
+      "formsAreSelectedSenseOnly": true,
+      "notParentInflections": true,
+      "evidenceSourceIds": [
+        "collins-auditing",
+        "cambridge-auditing-boundary",
+        "oxford-auditing-form"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00341",
+          "parentHeadword": "audit",
+          "relatedIndex": 0,
+          "page": 24,
+          "pdfPage": 29,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:00341:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00341:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00341:related:00",
+          "sourceHeadword": "auditing",
+          "raw": "auditing",
+          "includedInFormalDenominator": false
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:00341",
+          "parentHeadword": "audit",
+          "relatedIndex": 0,
+          "page": 24,
+          "pdfPage": 29,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:00341:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:00341:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:00341:related:00",
+          "sourceHeadword": "auditing",
+          "raw": "auditing",
+          "includedInFormalDenominator": false
+        }
+      ],
+      "physicalRelatedIds": [
+        "cet-english-2016:cet-english-2016:00341:related:0"
+      ],
+      "raw": [
+        "auditing"
+      ],
+      "sourceRole": "family",
+      "includedInFormalDenominator": false,
+      "sourceCoverageResolved": false,
+      "documentedSpellingAlternatives": [],
+      "inNewTargets": true,
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "id": "jewelery",
+      "word": "jewelery",
+      "decision": "retain-spelling-hold-no-new-target",
+      "reason": "所核现代词典明示US jewelry与UK jewellery；jewelery未被词头或明示异拼列表确认为规范拼写。个别例句、旧ECDICT空定义或印刷可选字母展开不能充当accepted variant证据。保留原始jewel(l)ery及两个展开分支的区别，不虚构官方勘误。",
+      "raw": [
+        "jewel(l)ery"
+      ],
+      "sourceVariantCandidates": [
+        "jewellery"
+      ],
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:02672",
+          "parentHeadword": "jewel",
+          "relatedIndex": 0,
+          "page": 79,
+          "pdfPage": 84,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02672:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02672:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:02672:related:00",
+          "sourceHeadword": "jewelery",
+          "raw": "jewel(l)ery",
+          "includedInFormalDenominator": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:02672",
+          "parentHeadword": "jewel",
+          "relatedIndex": 0,
+          "page": 79,
+          "pdfPage": 84,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:02672:related:00",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:02672:related:0",
+          "sourceFamilyEntryId": "cet-english-2016:02672:related:00",
+          "sourceHeadword": "jewelery",
+          "raw": "jewel(l)ery",
+          "includedInFormalDenominator": false
+        }
+      ],
+      "physicalRelatedIds": [
+        "cet-english-2016:cet-english-2016:02672:related:0"
+      ],
+      "documentedCanonicalSpellings": [
+        {
+          "word": "jewelry",
+          "variety": "US",
+          "pos": "n.",
+          "meaning": "珠宝首饰",
+          "forms": []
+        },
+        {
+          "word": "jewellery",
+          "variety": "UK",
+          "pos": "n.",
+          "meaning": "珠宝首饰",
+          "forms": []
+        }
+      ],
+      "canonicalMetadataEvidence": {
+        "ukIpa": "ˈdʒuː.əl.ri",
+        "usIpa": [
+          "ˈdʒuːl.ri",
+          "ˈdʒuː.əl.ri"
+        ],
+        "appliesOnlyToDocumentedCanonicalSpellings": true,
+        "notAppliedToJewelery": true
+      },
+      "recommendedAction": "复用已primary-planned的jewellery时，只审明示合法alternate分支；不创建jewelery、jewelry或重复jewellery新目标，不增加jewelery全局别名。源拼写分支绑定继续pending。",
+      "existingOwnershipEvidence": {
+        "kind": "auth-agent-coordination",
+        "agent": "/root/fix_auth_entitlements_dec03",
+        "statement": "jewellery已primary-planned；7项均不在2282.items；当前ownership须在付费前重新核查。",
+        "notLiveCanonicalVerification": true
+      },
+      "sourceRole": "family",
+      "includedInFormalDenominator": false,
+      "sourceCoverageResolved": false,
+      "sourceBindingResolved": false,
+      "officialPrintCorrectionConfirmed": false,
+      "evidenceSourceIds": [
+        "cambridge-jewelry",
+        "cambridge-jewellery"
+      ],
+      "inNewTargets": false,
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "sourceBoundary": [
+    "本轮只提供语言学证据和生成输入，不把family扩展算进正式primary主行分母。",
+    "保留真实family entryId、parentEntryId、relatedIndex、物理ID、书别及页码；不改印刷原文，不解除任何source ordinal或branch绑定。",
+    "microwavable/microwaveable是词典明示的区域异拼，可在独立确认后维护一个词目的同义拼写；本轮未自动开启全局variants，也不新增重复canonical。",
+    "jewel(l)ery展开出的jewelery分支继续hold；字典例句中的误写不是异拼许可。规范jewelry/jewellery本身可对应同一词汇单位，但不能因此宣称不规范分支已覆盖。",
+    "whatsoever与whatever仅在特定功能中同义，不是可无条件互换的拼写变体。",
+    "retelling与auditing既可能出现在父动词屈折中，也有本轮词典独立名词证据；本轮各只选一个名词义，不把所有-ing形式自动升级。"
+  ],
+  "remainingMetadataChecks": [
+    "auditing独立名词由Collins证明，UK/US同形词读音由Oxford词形表补充；来源层级分别保留，不能称Oxford单列了审计过程名词。",
+    "不逐字复制词典例句；实际生成的三语境与完整干扰项替换仍须独立审查。",
+    "生成前由auth/root的refresh工具重查当前published/draft/queued ownership，避免与新增进展重复。"
+  ],
+  "artifacts": {
+    "newTargets": ".local/vocabulary-openai/family-hold-reviewed-targets.json",
+    "newTargetsSha256": "29988362e31079818d10573327cab8007cc2b5f48fafb3e623d9d6911907065f"
+  },
+  "integrity": {
+    "classificationUnchanged": true,
+    "frozen2282Unchanged": true,
+    "sourceScopesModified": false,
+    "liveDraftsOrStateModified": false,
+    "keysRead": false,
+    "paidApiCalls": 0
+  }
+}

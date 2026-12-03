@@ -1,0 +1,910 @@
+[
+  {
+    "id": "absurd",
+    "word": "absurd",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əbˈsɝːd/",
+      "uk": "/əbˈsɜːd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "absurd",
+        "pos": "adj.",
+        "meaning": "荒谬的",
+        "contexts": [
+          {
+            "cloze": "The judge called the argument ____, meaning laughably illogical rather than merely difficult.",
+            "translation": "法官称这一论点荒谬，意思是不合逻辑到可笑，而不只是难以理解。",
+            "level": 1
+          },
+          {
+            "cloze": "Her demand for a square circle was ____: logically impossible, not just complicated.",
+            "translation": "她要求画一个方形的圆，这很荒谬：逻辑上根本不可能，而不只是复杂。",
+            "level": 2
+          },
+          {
+            "cloze": "In the comedy review, ____ meant ridiculously senseless, not simply unlikely or challenging.",
+            "translation": "在这篇喜剧评论中，荒谬指的是毫无道理到可笑，而不只是可能性低或具有挑战性。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tough",
+          "complex",
+          "likely"
+        ],
+        "collocations": [
+          "an absurd idea",
+          "an absurd claim",
+          "absolutely absurd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adjacent",
+    "word": "adjacent",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈdʒeɪsənt/",
+      "uk": "/əˈdʒeɪsənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "adjacent",
+        "pos": "adj.",
+        "meaning": "毗连的",
+        "contexts": [
+          {
+            "cloze": "Our room is ____ to the kitchen, with only one wall between them.",
+            "translation": "我们的房间与厨房毗连，两者之间只有一堵墙。",
+            "level": 1
+          },
+          {
+            "cloze": "On this grid, cells are ____ to each other only when they share an edge.",
+            "translation": "在这个网格中，只有共用一条边的格子才彼此毗连。",
+            "level": 2
+          },
+          {
+            "cloze": "The two plots are ____ to each other; their boundaries meet without any gap.",
+            "translation": "这两块地彼此毗连，边界相接，没有任何间隔。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "familiar",
+          "complex",
+          "mobile"
+        ],
+        "collocations": [
+          "adjacent rooms",
+          "adjacent buildings",
+          "adjacent to the park"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adolescent",
+    "word": "adolescent",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˌædəˈlesənt/",
+      "uk": "/ˌædəˈlesənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "adolescent",
+        "pos": "adj.",
+        "meaning": "青春期的",
+        "contexts": [
+          {
+            "cloze": "The clinic uses ____ for patients between puberty and adulthood, describing developmental age rather than health.",
+            "translation": "诊所用青春期的来描述处于青春发育开始至成年之间的患者，指的是发育年龄而非健康状况。",
+            "level": 1
+          },
+          {
+            "cloze": "In this survey, ____ describes the teenage developmental period, not someone's personality or abilities.",
+            "translation": "在这项调查中，青春期的描述的是青少年的发育阶段，而不是某人的性格或能力。",
+            "level": 2
+          },
+          {
+            "cloze": "The textbook defines ____ development as maturation after childhood but before adulthood.",
+            "translation": "这本教科书将青春期的发育定义为童年之后、成年之前的成熟过程。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tough",
+          "secure",
+          "mobile"
+        ],
+        "collocations": [
+          "adolescent development",
+          "adolescent health",
+          "adolescent growth"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adverse",
+    "word": "adverse",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ædˈvɝːs/",
+      "uk": "/ˈædvɜːs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "adverse",
+        "pos": "adj.",
+        "meaning": "不利的",
+        "contexts": [
+          {
+            "cloze": "Doctors use ____ to mean harmful when describing unwanted reactions to a medicine.",
+            "translation": "医生描述药物引起的不良反应时，用不利的表示有害。",
+            "level": 1
+          },
+          {
+            "cloze": "In the farming guide, ____ means unfavorable to crop growth, not merely noticeable or complicated.",
+            "translation": "在这本农业指南中，不利的表示不利于作物生长，而不只是引人注意或复杂。",
+            "level": 2
+          },
+          {
+            "cloze": "The contract defines an ____ event as one that harms, rather than benefits, the business.",
+            "translation": "合同将不利事件定义为损害企业而非使其受益的事件。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "obvious",
+          "complex",
+          "secure"
+        ],
+        "collocations": [
+          "adverse effects",
+          "adverse conditions",
+          "an adverse impact"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aesthetic",
+    "word": "aesthetic",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/esˈθetɪk/",
+      "uk": "/iːsˈθetɪk/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "aesthetic",
+        "pos": "adj.",
+        "meaning": "美学的",
+        "contexts": [
+          {
+            "cloze": "The architect used ____ to mean concerned with beauty, not strength or safety.",
+            "translation": "建筑师用美学的表示与美感有关，而不是与强度或安全有关。",
+            "level": 1
+          },
+          {
+            "cloze": "The museum defines ____ value as beauty of form, independent of price or usefulness.",
+            "translation": "博物馆将美学价值定义为形式之美，与价格或实用性无关。",
+            "level": 2
+          },
+          {
+            "cloze": "In our design brief, ____ considerations concern visual harmony rather than practical performance.",
+            "translation": "在我们的设计说明中，美学方面的考量涉及视觉和谐，而非实际性能。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "tough",
+          "familiar",
+          "obvious"
+        ],
+        "collocations": [
+          "aesthetic value",
+          "aesthetic appeal",
+          "aesthetic considerations"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "afloat",
+    "word": "afloat",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈfloʊt/",
+      "uk": "/əˈfləʊt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "afloat",
+        "pos": "adj.",
+        "meaning": "飘浮着的",
+        "contexts": [
+          {
+            "cloze": "The raft stayed ____ rather than submerged, with water supporting it from below.",
+            "translation": "木筏保持漂浮，没有沉入水下，水从下方托着它。",
+            "level": 1
+          },
+          {
+            "cloze": "The cork was ____ rather than on the bottom, because water held it at the surface.",
+            "translation": "软木塞漂在水面上，而没有沉到底部，因为水将它托在表面。",
+            "level": 2
+          },
+          {
+            "cloze": "A life jacket keeps you ____ rather than underwater by supporting you at the surface.",
+            "translation": "救生衣在水面上托住你，让你漂浮着，而不是沉在水下。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "independent",
+          "false",
+          "rare"
+        ],
+        "collocations": [
+          "stay afloat",
+          "keep afloat",
+          "remain afloat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airborne",
+    "word": "airborne",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈer.bɔːrn/",
+      "uk": "/ˈeə.bɔːn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "airborne",
+        "pos": "adj.",
+        "meaning": "升空的",
+        "contexts": [
+          {
+            "cloze": "Once ____ rather than grounded, the plane had no wheels touching the runway.",
+            "translation": "飞机一旦升空而不再停留在地面，所有机轮便都离开了跑道。",
+            "level": 1
+          },
+          {
+            "cloze": "The helicopter became ____ at takeoff, rising until its skids no longer touched the ground.",
+            "translation": "直升机起飞升空，不断上升，直到滑橇不再接触地面。",
+            "level": 2
+          },
+          {
+            "cloze": "We call a plane ____ while it is flying, not while it stands on land.",
+            "translation": "飞机正在飞行时，我们称它为已升空，而不是在它停在地面时。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rare",
+          "independent",
+          "annual"
+        ],
+        "collocations": [
+          "become airborne",
+          "remain airborne",
+          "an airborne aircraft"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "akin",
+    "word": "akin",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈkɪn/",
+      "uk": "/əˈkɪn/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "akin",
+        "pos": "adj.",
+        "meaning": "同类的",
+        "contexts": [
+          {
+            "cloze": "The instrument is ____ to a violin: both have strings played with a bow.",
+            "translation": "这种乐器与小提琴属于同类：两者都有用弓拉奏的琴弦。",
+            "level": 1
+          },
+          {
+            "cloze": "Her symptoms are ____ to mine: both include fever and the same unusual rash.",
+            "translation": "她的症状与我的相似：都有发烧和同一种不常见的皮疹。",
+            "level": 2
+          },
+          {
+            "cloze": "This task is ____ to a puzzle, since both require fitting separate pieces together.",
+            "translation": "这项任务类似于拼图，因为两者都需要把分开的碎片拼在一起。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "aware",
+          "independent",
+          "false"
+        ],
+        "collocations": [
+          "akin to",
+          "closely akin to",
+          "something akin to"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "allergic",
+    "word": "allergic",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈlɝː.dʒɪk/",
+      "uk": "/əˈlɜː.dʒɪk/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "allergic",
+        "pos": "adj.",
+        "meaning": "对……过敏的",
+        "contexts": [
+          {
+            "cloze": "I am ____ to penicillin: even a small dose triggers an immune reaction and hives.",
+            "translation": "我对青霉素过敏：即使很小的剂量也会引发免疫反应和荨麻疹。",
+            "level": 1
+          },
+          {
+            "cloze": "She is ____ to peanuts; tests confirm her immune system overreacts when she eats them.",
+            "translation": "她对花生过敏；检测证实，她吃花生时免疫系统会产生过度反应。",
+            "level": 2
+          },
+          {
+            "cloze": "Doctors confirmed he was ____ to pollen, which triggers sneezing through an abnormal immune response.",
+            "translation": "医生确认他对花粉过敏，花粉会通过异常的免疫反应引发喷嚏。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "aware",
+          "chemical",
+          "instant"
+        ],
+        "collocations": [
+          "allergic to peanuts",
+          "allergic to pollen",
+          "an allergic reaction"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "almighty",
+    "word": "almighty",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɔːlˈmaɪ.ti/",
+      "uk": "/ɔːlˈmaɪ.ti/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "almighty",
+        "pos": "adj.",
+        "meaning": "万能的",
+        "contexts": [
+          {
+            "cloze": "In this religion, God is ____, able to do anything without any limit on his power.",
+            "translation": "在这个宗教中，上帝是万能的，能做任何事，力量不受任何限制。",
+            "level": 1
+          },
+          {
+            "cloze": "The story describes an ____ creator whose unlimited power makes every possible action achievable.",
+            "translation": "这个故事描绘了一位万能的创造者，其无限的力量使一切可能的行动都能实现。",
+            "level": 2
+          },
+          {
+            "cloze": "The philosopher uses ____ to mean all-powerful, distinguishing unlimited ability from merely knowing everything.",
+            "translation": "这位哲学家用万能来表示无所不能，将无限的能力与仅仅无所不知区分开来。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "independent",
+          "aware",
+          "rare"
+        ],
+        "collocations": [
+          "almighty God",
+          "an almighty being",
+          "an almighty creator"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alternate",
+    "word": "alternate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈɔːltɚnət/",
+      "uk": "/ˈɔːltənət/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "alternate",
+        "pos": "adj.",
+        "meaning": "交替的",
+        "contexts": [
+          {
+            "cloze": "These stripes are ____, meaning black and white take turns in a repeating sequence.",
+            "translation": "这些条纹是交替的，也就是说，黑色和白色按顺序反复轮换。",
+            "level": 1
+          },
+          {
+            "cloze": "The roster specifies ____ days, meaning one day working followed by one day resting, repeatedly.",
+            "translation": "值班表规定隔天上班，也就是工作一天后休息一天，如此反复。",
+            "level": 2
+          },
+          {
+            "cloze": "Her ____ use of both hands means she switches left, right, left, right while tapping.",
+            "translation": "她交替使用双手，意思是敲击时左手、右手、左手、右手地轮换。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "odd",
+          "annual",
+          "overall"
+        ],
+        "collocations": [
+          "alternate days",
+          "alternate stripes",
+          "alternate layers"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ambiguous",
+    "word": "ambiguous",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/æmˈbɪɡjuəs/",
+      "uk": "/æmˈbɪɡjuəs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ambiguous",
+        "pos": "adj.",
+        "meaning": "不明确的",
+        "contexts": [
+          {
+            "cloze": "The instruction is ____, meaning its wording permits two interpretations instead of one clear meaning.",
+            "translation": "这条指示不明确，也就是说，它的措辞容许两种解释，而不是只有一个清楚的意思。",
+            "level": 1
+          },
+          {
+            "cloze": "Calling the deadline ____ means its wording leaves two possible dates, rather than specifying one.",
+            "translation": "说截止日期不明确，是指其措辞留下了两个可能的日期，而没有明确指定一个。",
+            "level": 2
+          },
+          {
+            "cloze": "Here, an ____ reply means one supporting conflicting interpretations, leaving the intended answer unclear.",
+            "translation": "这里，不明确的答复是指可以作出相互矛盾的解释，让人无法确定其本意的答复。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "secure",
+          "relevant",
+          "unique"
+        ],
+        "collocations": [
+          "ambiguous wording",
+          "ambiguous instructions",
+          "ambiguous answer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amiable",
+    "word": "amiable",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈeɪmiəbəl/",
+      "uk": "/ˈeɪmiəbəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "amiable",
+        "pos": "adj.",
+        "meaning": "亲切的",
+        "contexts": [
+          {
+            "cloze": "Calling our host ____ refers to her friendly welcome and pleasant conversation, not her unusual appearance.",
+            "translation": "说我们的主人亲切，指的是她友好的迎接和愉快的交谈，而不是她不寻常的外表。",
+            "level": 1
+          },
+          {
+            "cloze": "His ____ personality means he is friendly and easy to talk to, not merely confident.",
+            "translation": "他亲切的性格是指他待人友好、容易交谈，而不仅仅是自信。",
+            "level": 2
+          },
+          {
+            "cloze": "The review describes the receptionist as ____, explicitly praising her friendliness rather than her distinctive appearance.",
+            "translation": "这篇评价形容接待员很亲切，明确赞扬的是她友好的态度，而不是她独特的外表。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "secure",
+          "odd",
+          "unique"
+        ],
+        "collocations": [
+          "amiable host",
+          "amiable manner",
+          "amiable smile"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apt",
+    "word": "apt",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/æpt/",
+      "uk": "/æpt/"
+    },
+    "forms": [
+      "apter",
+      "aptest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "apt",
+        "pos": "adj.",
+        "meaning": "有……倾向的",
+        "contexts": [
+          {
+            "cloze": "These old pipes are ____ to burst in winter, as freezing repeatedly weakens them.",
+            "translation": "这些旧水管冬天容易爆裂，因为反复结冰会使管壁变得脆弱。",
+            "level": 1
+          },
+          {
+            "cloze": "Without regular watering, these seedlings are ____ to wilt because their shallow roots dry out quickly.",
+            "translation": "如果不定期浇水，这些幼苗容易枯萎，因为它们的浅根很快就会干透。",
+            "level": 2
+          },
+          {
+            "cloze": "I am ____ to forget names after introductions; it happens repeatedly, especially when I am tired.",
+            "translation": "别人介绍过后，我容易忘记姓名；这种情况反复发生，尤其是在我疲倦的时候。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "odd",
+          "annual",
+          "principal"
+        ],
+        "collocations": [
+          "apt to forget",
+          "apt to change",
+          "apt to happen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ardent",
+    "word": "ardent",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈɑːrdənt/",
+      "uk": "/ˈɑːdənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "ardent",
+        "pos": "adj.",
+        "meaning": "热心的",
+        "contexts": [
+          {
+            "cloze": "An ____ supporter is passionately enthusiastic about the cause, not merely its most important donor.",
+            "translation": "热心的支持者对这项事业满怀热情，而不只是最重要的捐助者。",
+            "level": 1
+          },
+          {
+            "cloze": "Calling her an ____ campaigner emphasizes her intense enthusiasm, not her importance within the organization.",
+            "translation": "称她为热心的活动倡导者，强调的是她强烈的热情，而不是她在组织中的重要地位。",
+            "level": 2
+          },
+          {
+            "cloze": "His ____ devotion to music means passionate enthusiasm, not simply confidence or an unusual personal interest.",
+            "translation": "他对音乐的热心投入意味着满怀热情，而不只是自信或一种不同寻常的个人兴趣。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "secure",
+          "unique",
+          "principal"
+        ],
+        "collocations": [
+          "ardent supporter",
+          "ardent campaigner",
+          "ardent admirer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arrogant",
+    "word": "arrogant",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ˈerəɡənt/",
+      "uk": "/ˈærəɡənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "arrogant",
+        "pos": "adj.",
+        "meaning": "自大的",
+        "contexts": [
+          {
+            "cloze": "His ____ reply, 'Only an idiot would question my brilliance,' showed contempt, not justified confidence.",
+            "translation": "他那句自大的回答“只有傻瓜才会质疑我的才华”表现的是轻蔑，而非有根据的自信。",
+            "level": 1
+          },
+          {
+            "cloze": "In class, being ____ means treating classmates as inferior, not simply trusting your own ability.",
+            "translation": "在课堂上，自大意味着认为同学低人一等，而不只是相信自己的能力。",
+            "level": 2
+          },
+          {
+            "cloze": "During negotiations, her ____ manner implied everyone else was beneath her, not merely that she felt confident.",
+            "translation": "谈判时，她自大的举止暗示其他人都不如她，而不只是表明她有信心。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "independent",
+          "reasonable",
+          "sensitive"
+        ],
+        "collocations": [
+          "an arrogant attitude",
+          "an arrogant reply",
+          "sound arrogant"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "articulate",
+    "word": "articulate",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɑrˈtɪkjələt/",
+      "uk": "/ɑːˈtɪkjələt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "articulate",
+        "pos": "adj.",
+        "meaning": "发音清晰的",
+        "contexts": [
+          {
+            "cloze": "For this recording, ____ means distinctly pronounced syllables and crisp consonants, not persuasive arguments.",
+            "translation": "就这次录音而言，发音清晰指的是音节读得分明、辅音清楚，而不是论点有说服力。",
+            "level": 1
+          },
+          {
+            "cloze": "The actor's delivery was ____ in the phonetic sense: no swallowed syllables or blurred consonants.",
+            "translation": "这位演员的台词在语音上发音清晰，既不吞音，辅音也不含混。",
+            "level": 2
+          },
+          {
+            "cloze": "The therapist marked speech as ____ only when consonants sounded distinct and syllables stayed clearly separated.",
+            "translation": "治疗师只有在辅音听起来分明、音节保持清楚分隔时，才将言语标记为发音清晰。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "sensitive",
+          "reasonable",
+          "visual"
+        ],
+        "collocations": [
+          "articulate speech",
+          "an articulate voice",
+          "clear and articulate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "assorted",
+    "word": "assorted",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/əˈsɔrtɪd/",
+      "uk": "/əˈsɔːtɪd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "assorted",
+        "pos": "adj.",
+        "meaning": "各种各样的",
+        "contexts": [
+          {
+            "cloze": "For these chocolates, ____ means several fillings and mixed coatings, rather than one uniform variety.",
+            "translation": "对于这些巧克力，各种各样指的是有多种夹心和不同外层，而不是只有统一的一种。",
+            "level": 1
+          },
+          {
+            "cloze": "Shelved under '____ buttons,' the jar mixes several sizes and different colors, rather than matching pieces.",
+            "translation": "这个罐子放在标有“各种各样的纽扣”的货架上，里面混装着不同尺寸和颜色的纽扣，而非统一配套的纽扣。",
+            "level": 2
+          },
+          {
+            "cloze": "These flowers are described as ____ because both their species and their colors vary.",
+            "translation": "这些花被描述为各种各样的，因为它们的品种和颜色都各不相同。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "essential",
+          "global",
+          "visual"
+        ],
+        "collocations": [
+          "assorted chocolates",
+          "assorted colors",
+          "assorted sizes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "autonomous",
+    "word": "autonomous",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/ɔˈtɑnəməs/",
+      "uk": "/ɔːˈtɒnəməs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "autonomous",
+        "pos": "adj.",
+        "meaning": "自治的",
+        "contexts": [
+          {
+            "cloze": "Here, ____ means governing local affairs independently while remaining constitutionally within another country.",
+            "translation": "这里，自治意味着独立管理地方事务，同时在宪法上仍属于另一个国家。",
+            "level": 1
+          },
+          {
+            "cloze": "The island is ____ rather than centrally ruled: its elected assembly controls domestic laws.",
+            "translation": "这座岛实行自治，而非由中央直接统治，其民选议会掌管内部立法。",
+            "level": 2
+          },
+          {
+            "cloze": "The treaty made the region ____, granting local legislative power instead of rule from the capital.",
+            "translation": "该条约使这个地区获得自治，赋予其地方立法权，而不再由首都直接统治。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "global",
+          "senior",
+          "sensitive"
+        ],
+        "collocations": [
+          "an autonomous region",
+          "an autonomous province",
+          "autonomous government"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bald",
+    "word": "bald",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "us": "/bɔld/",
+      "uk": "/bɔːld/"
+    },
+    "forms": [
+      "balder",
+      "baldest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "bald",
+        "pos": "adj.",
+        "meaning": "秃头的",
+        "contexts": [
+          {
+            "cloze": "In this portrait, ____ means a completely hairless scalp, not simply gray or thinning hair.",
+            "translation": "在这幅肖像中，秃头指的是头皮上完全没有头发，而不只是头发灰白或稀疏。",
+            "level": 1
+          },
+          {
+            "cloze": "The barber described him as ____: no hair on his scalp, rather than merely thinning hair.",
+            "translation": "理发师说他是秃头，头皮上没有头发，而不只是头发稀疏。",
+            "level": 2
+          },
+          {
+            "cloze": "Draw the character ____, with a completely hairless head rather than short or thinning hair.",
+            "translation": "把这个人物画成秃头，头上完全没有头发，而不是留着短发或稀疏的头发。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "senior",
+          "sensitive",
+          "reasonable"
+        ],
+        "collocations": [
+          "go bald",
+          "a bald head",
+          "completely bald"
+        ]
+      }
+    ]
+  }
+]
