@@ -164,3 +164,61 @@ test('invalid native messages cannot complete speech and missing English voices 
   x.deliver({type: 'end', id: 'unrelated'});
   assert.equal(ended, 0);
 });
+
+test('Android voice quality survives the bridge and a metadata update refreshes the list once', () => {
+  const x = fixture();
+  let changes = 0;
+  x.synth.addEventListener('voiceschanged', () => changes++);
+  x.voices([{...english, quality: 200, latency: 100}]);
+  const first = x.synth.getVoices()[0];
+  assert.equal(first.quality, 200);
+  assert.equal(first.latency, 100);
+  x.voices([{...english, quality: 500, latency: 300}]);
+  assert.equal(changes, 2);
+  assert.equal(x.synth.getVoices()[0].quality, 500);
+  x.voices([{...english, quality: 500, latency: 300}]);
+  assert.equal(changes, 2);
+});
+
+test('normal, slow and normal again retain distinct rates and the same voice through the real controller', t => {
+  const x = fixture();
+  x.voices([{...english, quality: 500}]);
+  const played = [];
+  const controller = createSpeechController({synth: x.synth, Utterance: x.window.SpeechSynthesisUtterance,
+    onPlayed: value => played.push(value)});
+  t.after(() => controller.destroy());
+  const ids = new Set();
+  for (const rate of [1, .55, 1]) {
+    controller.speak('Please review this word.', {rate, questionAudio: true, context: {rate}});
+    const request = x.speakRequest();
+    assert.equal(request.rate, rate);
+    assert.equal(request.voice, english.voiceURI);
+    ids.add(request.id);
+    x.deliver({type: 'start', id: request.id});
+    x.deliver({type: 'end', id: request.id});
+  }
+  assert.equal(ids.size, 3);
+  assert.deepEqual(played.map(value => value.rate), [1, .55, 1]);
+});
+
+test('a native engine rate error cannot count as completed listening or overwrite a later playback', t => {
+  const x = fixture();
+  x.voices([english]);
+  const states = [], played = [];
+  const controller = createSpeechController({synth: x.synth, Utterance: x.window.SpeechSynthesisUtterance,
+    onState: value => states.push(value), onPlayed: value => played.push(value)});
+  t.after(() => controller.destroy());
+  controller.speak('First word.', {rate: .55, questionAudio: true});
+  const failed = x.speakRequest();
+  x.deliver({type: 'error', id: failed.id, error: 'rate-unavailable'});
+  assert.equal(played.length, 0);
+  assert.equal(states.at(-1).playing, false);
+  assert.match(states.at(-1).audioError, /朗读未完成/);
+  controller.speak('Next word.', {rate: 1, questionAudio: true});
+  const next = x.speakRequest();
+  x.deliver({type: 'start', id: next.id});
+  x.deliver({type: 'end', id: failed.id});
+  assert.equal(played.length, 0);
+  x.deliver({type: 'end', id: next.id});
+  assert.equal(played.length, 1);
+});

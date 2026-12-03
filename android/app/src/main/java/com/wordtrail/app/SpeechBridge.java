@@ -109,8 +109,10 @@ public final class SpeechBridge {
                         && "en".equalsIgnoreCase(voice.getLocale().getLanguage())
                         && (voice.getFeatures() == null || !voice.getFeatures().contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED))) english.add(voice);
             }
-            english.sort(Comparator.comparing(Voice::isNetworkConnectionRequired)
-                    .thenComparing(voice -> !"US".equalsIgnoreCase(voice.getLocale().getCountry()))
+            english.sort(Comparator.comparingInt((Voice voice) -> englishLocalePriority(voice.getLocale()))
+                    .thenComparing(Comparator.comparingInt(Voice::getQuality).reversed())
+                    .thenComparing(Voice::isNetworkConnectionRequired)
+                    .thenComparingInt(Voice::getLatency)
                     .thenComparing(Voice::getName));
             for (Voice voice : english) voices.put(voice.getName(), voice);
             // Some vendor engines support English but do not enumerate Voice objects.
@@ -119,6 +121,12 @@ public final class SpeechBridge {
         } catch (RuntimeException ignored) {
             voices.clear();
         }
+    }
+
+    private static int englishLocalePriority(Locale locale) {
+        if ("US".equalsIgnoreCase(locale.getCountry())) return 0;
+        if ("GB".equalsIgnoreCase(locale.getCountry())) return 1;
+        return 2;
     }
 
     private void sendVoices(JavaScriptReplyProxy reply) {
@@ -130,6 +138,8 @@ public final class SpeechBridge {
                 list.put(new JSONObject().put("voiceURI", entry.getKey()).put("name", entry.getKey())
                         .put("lang", voice == null ? "en-US" : voice.getLocale().toLanguageTag())
                         .put("localService", voice == null || !voice.isNetworkConnectionRequired())
+                        .put("quality", voice == null ? 0 : voice.getQuality())
+                        .put("latency", voice == null ? 0 : voice.getLatency())
                         .put("default", list.length() == 0));
             } catch (JSONException ignored) { /* Values are fixed strings and booleans. */ }
         }
@@ -149,8 +159,13 @@ public final class SpeechBridge {
             Voice voice = voices.get(voiceId);
             int selected = voice == null ? engine.setLanguage(Locale.US) : engine.setVoice(voice);
             if (selected < TextToSpeech.SUCCESS) { event(reply, id, "error", "voice-unavailable"); return; }
-            engine.setSpeechRate(bounded(message.optDouble("rate", 1), .5f, 1.5f, 1));
-            engine.setPitch(bounded(message.optDouble("pitch", 1), .5f, 2, 1));
+            // Select the voice before applying every request's rate: engines can reset it on setVoice().
+            if (engine.setSpeechRate(bounded(message.optDouble("rate", 1), .5f, 1.5f, 1)) == TextToSpeech.ERROR) {
+                event(reply, id, "error", "rate-unavailable"); return;
+            }
+            if (engine.setPitch(bounded(message.optDouble("pitch", 1), .5f, 2, 1)) == TextToSpeech.ERROR) {
+                event(reply, id, "error", "pitch-unavailable"); return;
+            }
             Job job = new Job(id, "wordtrail-" + (++sequence), reply);
             active = job;
             Bundle parameters = new Bundle();

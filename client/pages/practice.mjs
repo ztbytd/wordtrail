@@ -3,8 +3,9 @@ import {practiceProgress} from '../../shared/practice.mjs';
 import {questionChoices} from '../../shared/presentation.mjs';
 import {lessonsFor,grade} from '../../shared/core.mjs';
 import {pronunciationText} from '../../shared/pronunciation.mjs';
+import {NORMAL_SPEECH_RATE,SLOW_SPEECH_RATE} from '../speech-options.mjs';
 export function createPracticePages(ctx){
-const {C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,openWord,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton}=ctx;
+const {C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,guestProgressNotice,h,icon,lessons,openHint,openPopup,openWord,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton}=ctx;
 function intro(){
  const ids=[...new Set(s.run.queue.map(q=>q.wordId))],lesson=lessons.value.find(l=>l.id===s.run.lessonId);
  return [dashboardHeader('本课词汇',exitRun,h('span',{class:'dashboard-meta'},ids.length+' 词')),
@@ -25,13 +26,13 @@ function exercise(){
  if(q.skill==='meaning')prompt=h('div',{class:'word-prompt'},[
   h('h1',{class:'practice-word'},q.word),h('div',{class:'word-pronunciation'},[
    button([icon('audio',17),'朗读'],()=>say(spoken),{class:'pronunciation-chip app-button','aria-label':'朗读'+q.word}),
-   button([icon('audio',17),'慢速'],()=>say(spoken,.65),{class:'pronunciation-chip app-button','aria-label':'慢速朗读'+q.word})
+   button([icon('audio',17),'慢读'],()=>say(spoken,SLOW_SPEECH_RATE),{class:'pronunciation-chip app-button','aria-label':'慢速朗读'+q.word})
   ]),s.audioError?h('p',{class:'practice-audio-error'},s.audioError):null
  ]);
  else if(q.skill==='listening')prompt=h('div',{class:'practice-audio'},[
   sentenceAudio?h('p',{class:'spelling-meaning'},q.meaning):null,
-  button(icon('audio',38),()=>say(spoken,.85,true),{class:'practice-speaker app-button','aria-label':s.playing?'正在播放':sentenceAudio?'播放句子':'播放单词'}),
-  button([icon('audio',17),'慢速播放'],()=>say(spoken,.65,true),{class:'pronunciation-chip app-button','aria-label':'慢速播放'}),
+  button(icon('audio',38),()=>say(spoken,NORMAL_SPEECH_RATE,true),{class:'practice-speaker app-button','aria-label':s.playing?'正在播放':sentenceAudio?'播放句子':'播放单词'}),
+  button([icon('audio',17),'慢速播放'],()=>say(spoken,SLOW_SPEECH_RATE,true),{class:'pronunciation-chip app-button','aria-label':'慢速播放'}),
   s.audioError?h('p',{class:'practice-audio-error'},s.audioError):null
  ]);
  else{const parts=q.cloze.split('____');prompt=h('div',{class:'practice-sentence'},[h('p',{class:'w2-sentence'},[parts[0],h('em','____'),parts[1]]),q.skill==='spelling'?h('p',{class:'spelling-meaning'},q.meaning):null]);}
@@ -75,7 +76,7 @@ function summary(){
   placement?h('p','建议从第 '+((state.value.recommended[run.bookId]||0)+1)+' 单元开始'):challenge&&!result?.pass?h('p','先巩固前面的词汇，再来挑战'):checkpoint&&!result?.pass?h('p','首次正确率达到 80% 可通过检测'):null,
   h('div',{class:'result-stat-grid'},[h('div',[h('strong',ratio+'%'),h('span','首次正确率')]),h('div',[h('strong',stats.corrected+' 题'),h('span','纠错完成')])]),
   stats.skipped?h('p',{class:'result-listening-note'},stats.skipped+' 道听力留待下次练习'):null
- ]),!placement&&wordIds.length?h('section',{class:'result-words','aria-label':'本次单词'},[
+ ]),guestProgressNotice('summary'),!placement&&wordIds.length?h('section',{class:'result-words','aria-label':'本次单词'},[
   sectionTitle(run.kind==='lesson'?'本课单词':'本次单词',h('span',{class:'dashboard-meta'},missed.size?missed.size+' 个答错过':wordIds.length+' 词')),
   h('div',{class:'preview-word-list'},wordIds.map(id=>{const word=C.words[id];return h('div',{class:'preview-word'},[button(h('span',{class:'preview-word-copy'},[h('strong',[word.word,missed.has(id)?h('span',{class:'weak-word-label'},'答错过'):null]),h('span',{class:'preview-word-meaning'},word.meaning)]),()=>openWord(id),{class:'review-word-detail app-button','aria-label':'查看'+word.word}),button(icon('audio',20),()=>say(pronunciationText(word)),{'aria-label':'朗读'+word.word,class:'word-audio-button app-button'})]);}))
  ]):null,h('div',{class:'dashboard-bottom-action'},[primary(placement?'开始学习':challenge?'返回课程':'完成',()=>go(challenge?'courses':'home'))])];

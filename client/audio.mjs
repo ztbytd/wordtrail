@@ -1,4 +1,4 @@
-const englishVoice=voices=>voices.find(voice=>/^en(?:[-_]|$)/i.test(String(voice?.lang||'')));
+import {NORMAL_SPEECH_RATE,selectEnglishVoice} from './speech-options.mjs';
 const delay=(value,fallback)=>Number.isFinite(Number(value))&&Number(value)>=0?Number(value):fallback;
 
 export function createSpeechController({synth,Utterance,onState=()=>{},onPlayed=()=>{},voiceWaitMs=1500,playbackTimeoutMs=20000}={}){
@@ -56,7 +56,7 @@ export function createSpeechController({synth,Utterance,onState=()=>{},onPlayed=
   const ready=()=>{
    if(!current(job))return;
    const available=voices(job);if(!available)return;
-   const voice=englishVoice(available);if(voice)play(job,voice);
+   const voice=selectEnglishVoice(available);if(voice)play(job,voice);
   };
   if(typeof synth.addEventListener==='function'&&typeof synth.removeEventListener==='function'){
    synth.addEventListener('voiceschanged',ready);
@@ -70,23 +70,23 @@ export function createSpeechController({synth,Utterance,onState=()=>{},onPlayed=
   job.voiceTimer=setTimeout(()=>{
    if(!current(job))return;
    const available=voices(job);if(!available)return;
-   const voice=englishVoice(available);
+   const voice=selectEnglishVoice(available);
    if(voice)play(job,voice);else finish(job,{reason:available.length?'voice':'waiting',cancelAudio:true});
   },delay(voiceWaitMs,1500));
   // Catch a voice list that became ready between the first read and subscription.
   ready();
  }
- function speak(text,{rate=.85,questionAudio=false,context=null}={}){
+ function speak(text,{rate=NORMAL_SPEECH_RATE,questionAudio=false,context=null}={}){
   if(destroyed)return false;
   invalidate(false);
-  const job={token:generation,text:String(text??'').trim(),rate:Math.max(.1,Math.min(Number(rate)||.85,10)),questionAudio:!!questionAudio,context:context&&typeof context==='object'?{...context}:context,voiceTimer:null,playTimer:null,unsubscribe:null,utterance:null,succeeded:false};
+  const job={token:generation,text:String(text??'').trim(),rate:Math.max(.1,Math.min(Number(rate)||NORMAL_SPEECH_RATE,10)),questionAudio:!!questionAudio,context:context&&typeof context==='object'?{...context}:context,voiceTimer:null,playTimer:null,unsubscribe:null,utterance:null,succeeded:false};
   active=job;update({playing:true,audioError:''});
   if(!current(job))return false;
   if(!job.text||!synth||typeof synth.speak!=='function'||typeof synth.getVoices!=='function'||typeof Utterance!=='function'){
    finish(job,{reason:'unavailable',cancelAudio:true});return false;
   }
   const available=voices(job);if(!available)return false;
-  const voice=englishVoice(available);
+  const voice=selectEnglishVoice(available);
   if(voice)play(job,voice);else listenForVoices(job);
   return current(job)||job.succeeded;
  }

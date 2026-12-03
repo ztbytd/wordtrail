@@ -4,6 +4,9 @@ import {sanitizeDraftRecord,draftRecordForRun,draftRecordKey,mergeDraftRecords,d
 import {requestJSON,readLastSession,rememberSession,normalizeBasePath} from './network.mjs';
 import {loadDeviceState,saveDeviceState,storageScope} from './storage.mjs';
 import {createSpeechController} from './audio.mjs';
+import {NORMAL_SPEECH_RATE} from './speech-options.mjs';
+import {createFeedbackAudio} from './feedback-audio.mjs';
+import {createGuestProgress} from './guest-progress.mjs';
 import {createNavigation} from './navigation.mjs';
 import {SKILLS,SKILL_LABELS,lessonsFor,makeQueue,mergeEvents,sanitizeEvent,runSummary,goalForNewWords,grade,isNearMiss} from '../shared/core.mjs';
 import {createState} from './state.mjs';
@@ -54,6 +57,7 @@ async function openDictionaryWord(id){
 }
 let syncPromise=null,sessionPromise=null,syncTimer=null,storage=null,lastPopup='',popupReturnFocus=null;
 const {names,icon,button,primary,textButton,bar,cover,dashboardHeader,sectionTitle,weekStrip,heading}=createComponents({Button,Icon,Progress,h});
+const {guestProgressNotice,prepareGuestProgressReminder}=createGuestProgress({s,localAuth,getStorage:()=>storage,h,icon,button,openAuth});
 // Theme: 'light' / 'dark' pin color-scheme on <html>; 'system' restores the
 // stylesheet default (light dark). The choice is mirrored to localStorage so
 // the inline script in index.html can apply it before first paint.
@@ -63,6 +67,7 @@ function applyTheme(theme){
  try{localStorage.setItem('wordtrail-theme',value||'system');}catch{}
 }
 function flash(text){s.notice=text;setTimeout(()=>{if(s.notice===text)s.notice='';},4500);}
+const answerAudio=createFeedbackAudio({AudioContext:window.AudioContext||window.webkitAudioContext});
 const speech=createSpeechController({synth:window.speechSynthesis,Utterance:window.SpeechSynthesisUtterance,
  onState:patch=>Object.assign(s,patch),onPlayed:context=>{
   if(s.view==='exercise'&&s.run?.id===context?.runId&&s.run.index===context.index){s.played=true;s.run.played=true;persistLocal();}
@@ -83,7 +88,7 @@ const navigation=createNavigation({host:window,read:()=>({view:s.view,popup:s.po
  // The data page is for administrators; the server enforces it too.
  if(view==='metrics'&&s.identity?.role!=='admin')view='profile';
  if(!s.popup&&popup)popupReturnFocus={element:document.activeElement,view:s.view,runId:s.run?.id,index:s.run?.index};
- speech.stop();s.view=view;s.popup=popup||'';s.notice='';window.scrollTo({top:0,behavior:'instant'});
+ answerAudio.stop();speech.stop();s.view=view;s.popup=popup||'';s.notice='';window.scrollTo({top:0,behavior:'instant'});
  if(view==='exercise'&&!popup)focusQuestion();
  }});
 function go(view,options={}){if(['exercise','intro'].includes(s.view)&&s.run)persistLocal();navigation.go(view,{context:view==='summary'?{...routeContext(),runId:s.summary?.run.id}:routeContext(),...options});}
@@ -105,7 +110,8 @@ function persistLocal({schedule=true,stamp=true}={}){
  }
  normalizeClosedRecords();
  const saved=saveDeviceState(storage,s.identity?.signedIn?s.identity.userId:null,{events:s.events,ack:s.ack,draftRecords:s.draftRecords,snapshot:snapshots.get()},C,s.protectedKeys);
- s.localError=!saved||s.storageUnavailable?'此浏览器暂时无法保存离线进度。':s.localReadIssue?'部分旧记录无法读取，原始记录已保留。':'';
+ s.localSaveUnavailable=!saved||s.storageUnavailable;
+ s.localError=s.localSaveUnavailable?'此浏览器暂时无法保存离线进度。':s.localReadIssue?'部分旧记录无法读取，原始记录已保留。':'';
  if(schedule)scheduleSync();return saved&&!s.storageUnavailable;
 }
 function hydrate(identity){
@@ -366,14 +372,14 @@ function authForm(){
  const register=s.authMode==='register';
  const field=(id,label,props)=>h('div',{class:'auth-field'},[h('label',{for:id},label),h(Field,{id,border:false,readonly:s.authBusy,...props})]);
  return h('form',{class:'auth-form',onSubmit:event=>{event.preventDefault();void submitAuth();}},[
+  h('p',{class:'auth-benefit'},'学习进度会随账号保存，网页和 App 都能继续。'),
   field('auth-email','邮箱',{name:'email',type:'email',inputmode:'email',autocomplete:'username',autocapitalize:'off',spellcheck:false,maxlength:254,placeholder:'输入邮箱地址',modelValue:s.authEmail,'onUpdate:modelValue':value=>{s.authEmail=value;s.authError='';}}),
   field('auth-password','密码',{name:'password',type:'password',autocomplete:register?'new-password':'current-password',placeholder:register?'至少 8 位':'输入密码',modelValue:s.authPassword,'onUpdate:modelValue':value=>{s.authPassword=value;s.authError='';}}),
   register?field('auth-confirm','确认密码',{name:'password_confirmation',type:'password',autocomplete:'new-password',placeholder:'再次输入密码',modelValue:s.authConfirm,'onUpdate:modelValue':value=>{s.authConfirm=value;s.authError='';}}):null,
   ...authMessages(),
   button(register?'注册并登录':'登录',undefined,{type:'primary',nativeType:'submit',block:true,loading:s.authBusy,disabled:s.authBusy,class:'w2-primary app-button'}),
   textButton(register?'已有账户？登录':'还没有账户？注册',()=>changeAuthMode()),
-  register?null:textButton('忘记密码？',()=>changeAuthMode('forgot')),
-  h('p',{class:'auth-note'},'独立版账户，与原 Sites 账户分开。')
+  register?null:textButton('忘记密码？',()=>changeAuthMode('forgot'))
  ]);
 }
 function authMessages(){return [s.authError?h('p',{class:'auth-error',role:'alert'},s.authError):null,s.authNotice?h('p',{class:'auth-notice',role:'status'},s.authNotice):null];}
@@ -425,8 +431,8 @@ async function initialize(){
  navigation.init(state.value.onboarded?'home':'onboarding');
  if(emailLink?.kind==='reset'){Object.assign(s,{resetToken:emailLink.token,authMode:'reset',authPassword:'',authConfirm:'',authError:emailLink.token?'':'重置链接无效，请重新申请。',authNotice:''});openPopup('auth');}
  window.addEventListener('online',()=>void reconnect());
- document.addEventListener('visibilitychange',()=>{if(document.hidden){speech.stop();persistLocal();}else{s.now=Date.now();void reconnect();}});
- window.addEventListener('pagehide',()=>{speech.stop();persistLocal();});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){answerAudio.stop();speech.stop();persistLocal();}else{s.now=Date.now();void reconnect();}});
+ window.addEventListener('pagehide',()=>{answerAudio.stop();speech.stop();persistLocal();});
  window.addEventListener('storage',event=>{if(event.key===s.storageKey||event.key==='wordtrail:draft-records:'+storageScope(s.identity?.userId)){
   // Another tab may have switched to a book whose shards this tab has not loaded.
   const userId=s.identity?.signedIn?s.identity.userId:null;
@@ -460,7 +466,7 @@ async function createRun({kind='lesson',lessonId,unitIndex=0,wordIds}={}){
  s.run={id,kind,lessonId,unitIndex,bookId:book.value.id,queue,baseCount:queue.length,practiceVersion:2,index:0,startedAt:Math.max(Date.now(),(s.draftRecords.find(record=>record.bookId===book.value.id)?.startedAt||0)+1),preview:kind==='lesson'&&lessons.value.find(l=>l.id===lessonId)?.kind==='new'};s.summary=null;resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');
  }catch{flash('课程内容下载失败，请联网后重试。');}finally{startingRun=false;}
 }
-function resetQuestion(){speech.stop();s.answer=s.run?.inputSenseId?'@sense:'+s.run.inputSenseId:s.run?.input||'';s.checked=false;s.nearMiss=s.run?.nearMiss||'';s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answerSenseId?'@sense:'+existing.answerSenseId:existing.answer;s.checked=true;s.nearMiss=existing.nearMiss||'';s.hinted=existing.hinted;s.played=existing.played;}}
+function resetQuestion(){answerAudio.stop();speech.stop();s.answer=s.run?.inputSenseId?'@sense:'+s.run.inputSenseId:s.run?.input||'';s.checked=false;s.nearMiss=s.run?.nearMiss||'';s.hinted=!!s.run?.hinted;s.played=!!s.run?.played;s.questionStart=Date.now();const existing=s.events.find(e=>e.id===s.run?.id+':a'+s.run?.index);if(existing){s.answer=existing.answerSenseId?'@sense:'+existing.answerSenseId:existing.answer;s.checked=true;s.nearMiss=existing.nearMiss||'';s.hinted=existing.hinted;s.played=existing.played;}}
 function startLesson(l){if(unitLocked(l.bookId,l.unitIndex)){flash('这本词书的后续单元需要兑换码解锁。');go('courses');return;}if(!canStart(l)){flash('先完成前面的课程，也可以在单元页挑战进入。');go('courses');return;}createRun({lessonId:l.id,unitIndex:l.unitIndex});}
 function resume(){s.run=s.drafts[book.value.id]||s.run;if(!s.run)return;s.run=preparePractice(C,s.run,s.events);resetQuestion();persistLocal();go(s.run.preview?'intro':'exercise');}
 function startPlacement(){withBook(s.bookChoice,()=>{setPreferences({book:s.bookChoice,newWords:s.goalChoice,goal:goalForNewWords(s.goalChoice)});createRun({kind:'placement'});});}
@@ -472,12 +478,12 @@ function toggleBookmark(wordId){const on=!isBookmarked(wordId);addEvent({type:'b
 function bookmarkButton(wordId,size){const on=isBookmarked(wordId);return button(icon(on?'starred':'star',size),()=>toggleBookmark(wordId),{class:['bookmark-button app-button',on?'is-marked':''],'aria-pressed':on,'aria-label':(on?'取消收藏 ':'收藏 ')+C.words[wordId].word});}
 function openWord(wordId){if(!C.words[wordId])return;s.wordId=wordId;openPopup('word');}
 function startFocus(ids){if(ids.length)createRun({kind:'review',wordIds:ids});}
-function say(text,rate=.85,questionAudio=false){speech.speak(text,{rate,questionAudio,context:{runId:s.run?.id,index:s.run?.index}});}
+function say(text,rate=NORMAL_SPEECH_RATE,questionAudio=false){answerAudio.stop();speech.speak(text,{rate,questionAudio,context:{runId:s.run?.id,index:s.run?.index}});}
 function submit(skip=false){const q=currentQ.value;if(!q||s.checked)return;if(q.skill==='listening'&&!s.played&&!skip){flash('先播放音频，或暂时跳过听辨。');return;}if(!s.answer&&!skip)return;
  // T17: one letter off earns one more try; the attempt still counts as wrong (and as hinted for older versions).
- if(!skip&&q.skill==='spelling'&&!s.nearMiss&&isNearMiss(q,s.answer)){s.nearMiss=s.answer;s.run.nearMiss=s.answer;s.run.input=s.answer;s.hinted=true;s.run.hinted=true;persistLocal();return;}
+ if(!skip&&q.skill==='spelling'&&!s.nearMiss&&isNearMiss(q,s.answer)){s.nearMiss=s.answer;s.run.nearMiss=s.answer;s.run.input=s.answer;s.hinted=true;s.run.hinted=true;persistLocal();speech.stop();void answerAudio.play('incorrect');return;}
  const near=!skip&&q.skill==='spelling'?s.nearMiss:'';
- addEvent({type:'attempt',id:s.run.id+':a'+s.run.index,runId:s.run.id,index:s.run.index,qid:q.id,answer:s.answer,hinted:s.hinted||!!near,...near&&{nearMiss:near},played:s.played,skipped:skip,durationMs:Date.now()-s.questionStart});s.checked=true;persistLocal();requestAnimationFrame(()=>document.querySelector('.practice-submit')?.focus({preventScroll:true}));}
+ const attempt=addEvent({type:'attempt',id:s.run.id+':a'+s.run.index,runId:s.run.id,index:s.run.index,qid:q.id,answer:s.answer,hinted:s.hinted||!!near,...near&&{nearMiss:near},played:s.played,skipped:skip,durationMs:Date.now()-s.questionStart});s.checked=true;persistLocal();speech.stop();if(skip)answerAudio.stop();else void answerAudio.play(grade(q,attempt.answer,attempt.answerSenseId)?'correct':'incorrect');requestAnimationFrame(()=>document.querySelector('.practice-submit')?.focus({preventScroll:true}));}
 function advance(){
  if(!s.checked)return;
  const next=nextPracticeStep(C,s.run,s.events);
@@ -485,14 +491,14 @@ function advance(){
  s.run=next.run;resetQuestion();persistLocal();window.scrollTo({top:0,behavior:'instant'});focusQuestion();
 }
 function closeRun(status){const run=s.run;if(!run)return null;s.run=null;s.draftRecords=mergeDraftRecords(s.draftRecords,[draftRecordForRun(run,status)]);normalizeClosedRecords();return run;}
-function completeRun(){const run=closeRun('completed');if(!run)return;addEvent({type:'run_complete',id:run.id+':complete',runId:run.id,kind:run.kind,bookId:run.bookId,lessonId:run.lessonId,unitIndex:run.unitIndex,practiceVersion:run.practiceVersion});s.summary={run,stats:runSummary(C,s.events,run),result:state.value.runs[run.id]};persistLocal();go('summary',{replace:true});}
+function completeRun(){const run=closeRun('completed');if(!run)return;addEvent({type:'run_complete',id:run.id+':complete',runId:run.id,kind:run.kind,bookId:run.bookId,lessonId:run.lessonId,unitIndex:run.unitIndex,practiceVersion:run.practiceVersion});s.summary={run,stats:runSummary(C,s.events,run),result:state.value.runs[run.id]};persistLocal();prepareGuestProgressReminder(run);go('summary',{replace:true});}
 function exitRun(){const saved=persistLocal();go('home',{replace:true});flash(saved?'已保存当前进度，可随时继续。':'离线进度暂未保存，请保持页面打开。');}
 function endRun(){closeRun('stopped');persistLocal();go('home',{replace:true});flash('本次练习已结束，已答记录保留。');}
 const {home}=createHomePage({activeLesson,bar,book,button,cover,dashboardHeader,go,h,icon,lessons,openLibrary,primary,progressCount,resume,s,sectionTitle,startLesson,state,textButton,weekStrip});
 const {courseRow,courses}=createCoursesPage({C,Search,bar,book,button,canStart,cover,createRun,dashboardHeader,go,h,icon,lessons,openDictionary,openRedeem,progressCount,resume,s,startLesson,state,textButton,unitLocked});
 const {dictionary}=createDictionaryPage({Search,book,button,dashboardHeader,go,h,openDictionaryWord,s,searchDictionary,textButton});
-const {bookGroupRows,library,onboarding}=createLibraryPages({C,Search,book,button,chooseBook,cover,go,h,icon,localAuth,openAuth,primary,s,startDirect,startPlacement,state,textButton});
-const {intro,exercise,summary}=createPracticePages({C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,h,icon,lessons,openHint,openPopup,openWord,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton});
+const {bookGroupRows,library,onboarding}=createLibraryPages({C,Search,book,button,chooseBook,cover,go,guestProgressNotice,h,icon,localAuth,openAuth,primary,s,startDirect,startPlacement,state,textButton});
+const {intro,exercise,summary}=createPracticePages({C,Field,advance,book,button,currentQ,dashboardHeader,exitRun,go,guestProgressNotice,h,icon,lessons,openHint,openPopup,openWord,persistLocal,primary,resetQuestion,s,say,sectionTitle,state,submit,textButton});
 function openHint(){s.hinted=true;s.run.hinted=true;persistLocal();openPopup('hint');}
 const {review}=createReviewPage({C,Search,book,bookmarkButton,button,dashboardHeader,go,h,icon,openPopup,primary,resume,s,say,sectionTitle,startFocus,startReview,state,textButton});
 const {wordSheet}=createWordPage({C,book,bookmarkButton,button,createRun,h,icon,primary,resume,s,say,sectionTitle,state});
@@ -522,7 +528,7 @@ function popup(){
  ]);
  else if(mode==='word'&&s.wordId)body=wordSheet(s.wordId);
  else if(mode==='feedback')body=h('div',{class:'feedback-form'},[h('label',{for:'feedback-text',class:'sr-only'},'反馈内容'),h(Field,{id:'feedback-text',modelValue:s.feedbackText,'onUpdate:modelValue':v=>s.feedbackText=v,type:'textarea',rows:4,maxlength:1000,placeholder:'描述题目问题',class:'feedback-input','aria-label':'反馈内容'}),primary('提交反馈',()=>void sendFeedback(),!s.feedbackText.trim()),h('p',{role:'status'},s.feedbackMessage)]);
- else body=h('div',{class:'about-copy'},[h('p','当前提供'+C.books.map(book=>book.name+' '+new Set(book.units.flatMap(unit=>unit.words)).size+' 词').join('、')+'；后续继续扩充。'),h('p','学习进度自动保存。登录后可在其他设备继续学习。'),h('p','听力朗读使用设备英语语音。')]);
+ else body=h('div',{class:'about-copy'},[h('p','当前提供'+C.books.map(book=>book.name+' '+new Set(book.units.flatMap(unit=>unit.words)).size+' 词').join('、')+'；后续继续扩充。'),h('p','未登录时进度保存在本机；登录后自动同步，可在其他设备继续学习。'),h('p','听力朗读使用设备英语语音。')]);
  return h(Popup,{show:!!s.popup,'onUpdate:show':v=>{if(!v)closePopup();},position:'bottom',round:true,duration:.18,role:'dialog',tabindex:0,'aria-modal':true,class:'app-popup',
  onOpened:()=>{if(s.popup)document.querySelector('.app-popup .w2-sheet-head button')?.focus({preventScroll:true});},
  onClosed:()=>{if(s.popup)return;const previous=popupReturnFocus;popupReturnFocus=null;if(previous?.view===s.view&&previous.runId===s.run?.id&&previous.index===s.run?.index&&previous.element?.isConnected&&previous.element.getClientRects().length)previous.element.focus({preventScroll:true});else if(s.view==='exercise')focusQuestion();},

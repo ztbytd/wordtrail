@@ -13,7 +13,7 @@ const c=catalog(),lesson=lessonsFor(c.books[0])[0],shards=catalogFiles(c),serveC
 
 // Exercise the real client routing and playback callbacks without replacing the
 // production navigation, audio, persistence, or learning modules.
-async function client(t,{config,request,location,storage:providedStorage,catalogData=shards}={}){
+async function client(t,{config,request,location,storage:providedStorage,catalogData=shards,audioContext}={}){
  let source=fs.readFileSync(new URL('../client/app.mjs',import.meta.url),'utf8');
  const bindings={};
  for(const match of source.matchAll(/^import\s+\{([^}]+)\}\s+from\s+['"]([^'"]+)['"];?\r?$/gm)){
@@ -34,7 +34,8 @@ async function client(t,{config,request,location,storage:providedStorage,catalog
   back(){if(position>0){position--;events.push({state:entries[position]});}},
   forward(){if(position<entries.length-1){position++;events.push({state:entries[position]});}}
  };
- const synth={getVoices:()=>[{lang:'en-US'}],speak:utterance=>utterances.push(utterance),cancel(){cancelled++;}};
+ const testVoice={lang:'en-US'};
+ const synth={getVoices:()=>[testVoice],speak:utterance=>utterances.push(utterance),cancel(){cancelled++;}};
  const document={hidden:false,activeElement:null,
   addEventListener:(type,fn)=>add(documentListeners,type,fn),removeEventListener:(type,fn)=>documentListeners.get(type)?.delete(fn),
   querySelector(selector){
@@ -44,15 +45,15 @@ async function client(t,{config,request,location,storage:providedStorage,catalog
   },querySelectorAll:()=>[],getElementById:()=>null};
  const ui={reactive:value=>value,computed:get=>({get value(){return get();}}),h:(type,props,children)=>({type,props,children}),onMounted:()=>{},nextTick:fn=>Promise.resolve().then(fn),createApp:()=>({mount(){}})};
  for(const name of ['Button','Popup','Search','Progress','Tabbar','TabbarItem','ConfigProvider','Icon','Field','Calendar','Stepper'])ui[name]=name;
- const window={location,WORDTRAIL_CATALOG_INDEX:catalogData.index,WORDTRAIL_CONFIG:config,WTUi:ui,history,speechSynthesis:synth,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},
+ const window={location,WORDTRAIL_CATALOG_INDEX:catalogData.index,WORDTRAIL_CONFIG:config,WTUi:ui,history,AudioContext:audioContext,speechSynthesis:synth,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},
   addEventListener:(type,fn)=>add(listeners,type,fn),removeEventListener:(type,fn)=>listeners.get(type)?.delete(fn),scrollTo(){}};
  const catalogResponse=catalogResponder(catalogData.files);
  const context={...bindings,console,URL,URLSearchParams,Headers,Request,Response,AbortController,Date,Intl,Set,Map,JSON,Math,Object,Number,String,Array,Promise,structuredClone,crypto:{randomUUID},localStorage:storage,window,document,navigator:{get onLine(){return connection.online;},serviceWorker:{register:(url,options)=>{registrations.push({url,options});return Promise.resolve();}}},fetch:async(path,options)=>{const shard=catalogResponse(path);if(shard){catalogRequests.push(path);return shard;}requests.push({path,options});if(request)return request(path,options);assert.equal(path,'/api/session');return new Response(JSON.stringify({signedIn:false,userId:null}),{headers:{'content-type':'application/json'}});},
   setTimeout(fn,delay=0,...args){const id=++timerId;timers.set(id,{fn,delay,args});return id;},clearTimeout:id=>timers.delete(id),setInterval:()=>++timerId,clearInterval(){},requestAnimationFrame:fn=>{frames.push(fn);return frames.length;},cancelAnimationFrame(){}};
  vm.createContext(context);
- vm.runInContext(source+'\nglobalThis.__testApp={s,contentReady,catalogLoader,initialize,reconnect,sync,go,openPopup,closePopup,startDirect,createRun,resume,exitRun,endRun,submit,advance,intro,exercise,say,speech,acceptRemoteDrafts,persistLocal,routeContext,openAuth,submitAuth,logout,authForm,profile,changeAuthMode,changePassword,openPasswordForm,openDevices,revokeDevice,resendVerification,deviceList,passwordForm,searchDictionary,openDictionary,openDictionaryWord,dictionary};',context,{filename:'client/app.mjs'});
+ vm.runInContext(source+'\nglobalThis.__testApp={s,contentReady,catalogLoader,initialize,reconnect,sync,go,openPopup,closePopup,startDirect,createRun,resume,exitRun,endRun,submit,advance,intro,exercise,summary,onboarding,say,speech,answerAudio,acceptRemoteDrafts,persistLocal,routeContext,openAuth,submitAuth,logout,authForm,profile,changeAuthMode,changePassword,openPasswordForm,openDevices,revokeDevice,resendVerification,deviceList,passwordForm,searchDictionary,openDictionary,openDictionaryWord,dictionary};',context,{filename:'client/app.mjs'});
  app=context.__testApp;await app.contentReady;
- t.after(()=>{app.speech.destroy();timers.clear();frames.length=0;});
+ t.after(()=>{app.speech.destroy();app.answerAudio.destroy();timers.clear();frames.length=0;});
  await app.initialize();app.startDirect();
  function flushHistory(){while(events.length)emit(listeners,'popstate',events.shift());}
  function flushFrames(){while(frames.length)frames.shift()();}
@@ -187,6 +188,51 @@ test('an unchanged session reconnect preserves active pronunciation and the ques
 });
 
 const nativeConfig={basePath:'/wordtrail/',authMode:'local'};
+
+function feedbackContext(){
+ const instances=[];
+ const param=()=>({setValueAtTime(){},linearRampToValueAtTime(){},exponentialRampToValueAtTime(){},cancelScheduledValues(){}});
+ class AudioContext{
+  constructor(){this.state='running';this.currentTime=0;this.destination={};this.notes=[];instances.push(this);}
+  createGain(){return {gain:param(),connect(){},disconnect(){}};}
+  createOscillator(){const note={frequency:{setValueAtTime(value){note.pitch=value;}},connect(){},disconnect(){},start(){},stop(){},onended:null};this.notes.push(note);return note;}
+  close(){this.state='closed';return Promise.resolve();}
+ }
+ return {AudioContext,instances};
+}
+
+test('submitted correct and incorrect answers play different tones once, while skipped listening stays quiet',async t=>{
+ const audio=feedbackContext(),x=await client(t,{audioContext:audio.AudioContext});x.start();assert.equal(audio.instances.length,0);
+ const wrong=vnodes(x.app.exercise()).find(n=>n.type==='Button'&&Array.isArray(n.props.class)&&n.props.class.includes('w2-answer app-button')&&n.props['aria-label']!==x.app.s.run.queue[0].meaning);
+ assert(wrong);wrong.props.onClick();x.app.submit();
+ const ctx=audio.instances[0];assert.equal(ctx.notes.length,2);assert(ctx.notes[1].pitch<ctx.notes[0].pitch);
+ x.app.submit();assert.equal(ctx.notes.length,2);
+ x.app.advance();x.answer();assert(ctx.notes[3].pitch>ctx.notes[2].pitch);
+ while(x.app.s.run.queue[x.app.s.run.index].skill!=='listening')x.answer();
+ const before=ctx.notes.length;x.app.submit(true);assert.equal(ctx.notes.length,before);assert.equal(x.app.s.checked,true);
+});
+
+test('normal and slow practice buttons use distinct rates with the same English voice',async t=>{
+ const x=await client(t);x.start();const word=x.app.s.run.queue[0].word;
+ const click=label=>vnodes(x.app.exercise()).find(n=>n.type==='Button'&&n.props['aria-label']===label).props.onClick();
+ click('朗读'+word);const normal=x.utterances.at(-1);assert.equal(normal.rate,1);
+ click('慢速朗读'+word);const slow=x.utterances.at(-1);assert.equal(slow.rate,.55);assert.equal(slow.voice,normal.voice);
+ click('朗读'+word);assert.equal(x.utterances.at(-1).rate,1);
+});
+
+test('a near spelling gets the error tone and a successful correction gets the success tone without rewriting the first error',async t=>{
+ const audio=feedbackContext(),x=await client(t,{audioContext:audio.AudioContext});x.start();
+ while(x.app.s.run.queue[x.app.s.run.index].id!=='course|spelling|0')x.answer();
+ const before=audio.instances[0].notes.length,eventCount=x.app.s.events.length;
+ x.app.s.answer='coure';x.app.submit();
+ assert.equal(x.app.s.checked,false);assert.equal(x.app.s.events.length,eventCount);
+ const notes=audio.instances[0].notes;assert(notes[before+1].pitch<notes[before].pitch);
+ x.app.s.answer='course';x.app.submit();assert.equal(x.app.s.checked,true);
+ assert(notes[before+3].pitch>notes[before+2].pitch);
+ const last=x.app.s.events.find(e=>e.id===x.app.s.run.id+':a'+x.app.s.run.index);
+ assert.equal(last.correct,false);assert.equal(last.nearMiss,'coure');
+});
+
 function authServer(){
  let identity={signedIn:false,userId:null},events=[],drafts=[];
  return {async request(path,options){
@@ -225,6 +271,18 @@ test('native configuration scopes the worker and renders real email/password aut
  assert.equal(fields[1].props.type,'password');assert.equal(fields[1].props.autocomplete,'current-password');
  x.app.s.authMode='register';const registration=vnodes(x.app.authForm()).filter(node=>node.type==='Field');
  assert.equal(registration.length,3);assert(registration.slice(1).every(node=>node.props.autocomplete==='new-password'));
+});
+
+test('a guest can finish a lesson before the one-time save reminder and cancelling login preserves the completed work',async t=>{
+ const x=await client(t,{config:nativeConfig});x.start();while(x.app.s.run)x.answer();
+ assert.equal(x.app.s.view,'summary');assert.equal(x.app.s.popup,'');assert.equal(x.app.s.guestProgressReminder,true);
+ const before=JSON.stringify(x.app.s.events);
+ x.button(x.app.summary(),'登录保存进度').props.onClick();assert.equal(x.app.s.popup,'auth');
+ x.app.closePopup();x.flushHistory();assert.equal(x.app.s.view,'summary');assert.equal(x.app.s.popup,'');
+ assert.equal(JSON.stringify(x.app.s.events),before);assert.equal(x.app.s.guestProgressReminder,false);
+ x.app.go('home');x.start();while(x.app.s.run)x.answer();assert.equal(x.app.s.guestProgressReminder,false);
+ const refreshed=await client(t,{config:nativeConfig,storage:x.storage});refreshed.start();while(refreshed.app.s.run)refreshed.answer();
+ assert.equal(refreshed.app.s.guestProgressReminder,false);assert.equal(refreshed.app.s.popup,'');
 });
 
 test('registration validates confirmation before requesting and retains every input',async t=>{
