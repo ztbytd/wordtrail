@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "stage": "family-reference",
+  "chunk": "0025",
+  "manifestHash": "4ec3965a011591444ee06c6dd7b467828c49d54bf832327459459360847254e0",
+  "stateHash": "1de6d8947735044c32271bfe245c7252ba4476722f5147f30b9a8df49e1f01d8",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "presumably",
+      "entryHash": "1e5f497d7b2f54dd9ce6350c20dde9a82bbee195ca727c9b9a00ca8dddbd6b8b",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03725",
+          "parentHeadword": "presume",
+          "relatedIndex": 1,
+          "page": 104,
+          "pdfPage": 109,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:03725:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03725:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:03725:related:01",
+          "sourceHeadword": "presumably",
+          "raw": "presumably",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "presumably"
+        },
+        {
+          "scopeId": "cet6-increment-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:03725",
+          "parentHeadword": "presume",
+          "relatedIndex": 1,
+          "page": 104,
+          "pdfPage": 109,
+          "grade": "cet6",
+          "entryId": "cet-english-2016:03725:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:03725:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:03725:related:01",
+          "sourceHeadword": "presumably",
+          "raw": "presumably",
+          "includedInFormalDenominator": false,
+          "sourceMember": "headword",
+          "selectedSpelling": "presumably"
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "whatsoever",
+      "entryHash": "0d46a4c4caa8f78c108c9df502e0177e03b8e9096722876070a8c72cd397e302",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "parentEntryId": "cet-english-2016:05261",
+          "parentHeadword": "what",
+          "relatedIndex": 1,
+          "page": 141,
+          "pdfPage": 146,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:05261:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05261:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:05261:related:01",
+          "sourceHeadword": "whatsoever",
+          "raw": "whatsoever",
+          "includedInFormalDenominator": false
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "parentEntryId": "cet-english-2016:05261",
+          "parentHeadword": "what",
+          "relatedIndex": 1,
+          "page": 141,
+          "pdfPage": 146,
+          "grade": "cet4",
+          "entryId": "cet-english-2016:05261:related:01",
+          "role": "family",
+          "sourceRole": "family",
+          "physicalRelatedId": "cet-english-2016:cet-english-2016:05261:related:1",
+          "sourceFamilyEntryId": "cet-english-2016:05261:related:01",
+          "sourceHeadword": "whatsoever",
+          "raw": "whatsoever",
+          "includedInFormalDenominator": false
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

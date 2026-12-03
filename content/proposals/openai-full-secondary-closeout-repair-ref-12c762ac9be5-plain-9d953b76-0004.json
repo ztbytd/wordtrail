@@ -1,0 +1,235 @@
+[
+  {
+    "id": "she",
+    "word": "she",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ʃiː/",
+      "us": "/ʃiː/"
+    },
+    "forms": [
+      "her",
+      "hers"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "she",
+        "pos": "pron.",
+        "meaning": "她",
+        "contexts": [
+          {
+            "cloze": "My sister says ____ is proud of herself as a new mother.",
+            "translation": "我姐姐说，她为自己初为人母而感到自豪。",
+            "level": 1
+          },
+          {
+            "cloze": "Anna is my aunt; ____ introduces herself as my mother's younger sister.",
+            "translation": "安娜是我的姨妈；她自我介绍说，她是我妈妈的妹妹。",
+            "level": 2
+          },
+          {
+            "cloze": "My grandmother smiles whenever ____ sees herself in an old wedding photograph.",
+            "translation": "每当我奶奶在一张旧结婚照中看到自己时，她都会微笑。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "it",
+          "they",
+          "itself"
+        ],
+        "collocations": [
+          "she is",
+          "she has",
+          "she can"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "so",
+    "word": "so",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/səʊ/",
+      "us": "/soʊ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "so",
+        "pos": "adv.",
+        "meaning": "如此",
+        "contexts": [
+          {
+            "cloze": "The suitcase was ____ heavy that two adults could barely lift it.",
+            "translation": "这个手提箱如此沉重，以至于两个成年人都几乎抬不动它。",
+            "level": 1
+          },
+          {
+            "cloze": "Her whisper was ____ quiet that only the nearest listener heard it.",
+            "translation": "她的低语声如此轻，以至于只有离她最近的人听见了。",
+            "level": 2
+          },
+          {
+            "cloze": "The print was ____ tiny that I needed a magnifying glass to read it.",
+            "translation": "印刷的字如此小，以至于我需要用放大镜才能看清。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "very",
+          "quite",
+          "likewise"
+        ],
+        "collocations": [
+          "so heavy that",
+          "so quiet that",
+          "so tiny that"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "soon",
+    "word": "soon",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/suːn/",
+      "us": "/suːn/"
+    },
+    "forms": [
+      "sooner",
+      "soonest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "soon",
+        "pos": "adv.",
+        "meaning": "不久",
+        "contexts": [
+          {
+            "cloze": "With only ten seconds left on the countdown, the rocket will launch very ____.",
+            "translation": "倒计时只剩十秒，火箭很快就要发射了。",
+            "level": 1
+          },
+          {
+            "cloze": "The ice cube will disappear very ____; only a tiny sliver remains in the warm water.",
+            "translation": "冰块很快就会完全融化；温水里只剩下薄薄的一小片冰了。",
+            "level": 2
+          },
+          {
+            "cloze": "Our train will arrive very ____; the display says it is just one minute away.",
+            "translation": "我们的列车很快就要到了；显示屏上写着距离到站仅剩一分钟。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "eventually",
+          "indeed",
+          "extremely"
+        ],
+        "collocations": [
+          "very soon",
+          "soon after",
+          "see you soon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the",
+    "word": "the",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ðə, ðiː/",
+      "us": "/ðə, ði/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "the",
+        "pos": "art.",
+        "meaning": "这个；那个（特指）",
+        "contexts": [
+          {
+            "cloze": "We bought one red vase; ____ vase now stands alone on our dining table.",
+            "translation": "我们买了一个红色花瓶；那个花瓶现在单独摆在我们的餐桌上。",
+            "level": 1
+          },
+          {
+            "cloze": "Only one door leads outside; ____ door is marked with a large green arrow.",
+            "translation": "只有一扇门通向外面；那扇门上标着一个很大的绿色箭头。",
+            "level": 2
+          },
+          {
+            "cloze": "A single bridge crosses this river; ____ bridge connects our village to a nearby town.",
+            "translation": "这条河上只有一座桥；那座桥连接着我们村和附近的一个城镇。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "those",
+          "four",
+          "sixteen"
+        ],
+        "collocations": [
+          "the front door",
+          "the nearest town",
+          "the red vase"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thereby",
+    "word": "thereby",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌðeəˈbaɪ/",
+      "us": "/ˌðerˈbaɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "thereby",
+        "pos": "adv.",
+        "meaning": "因此",
+        "contexts": [
+          {
+            "cloze": "We must turn both keys simultaneously; only ____ can we release this double lock.",
+            "translation": "我们必须同时转动两把钥匙；只有这样才能打开这把双重锁。",
+            "level": 1
+          },
+          {
+            "cloze": "Only ____ can we decrypt this file: by entering its sole valid password.",
+            "translation": "只有输入唯一有效的密码，我们才能解密这个文件。",
+            "level": 2
+          },
+          {
+            "cloze": "We must remove every oxygen molecule; only ____ can we guarantee an oxygen-free chamber.",
+            "translation": "我们必须清除每一个氧分子；只有这样才能确保舱内完全无氧。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "however",
+          "likewise",
+          "somehow"
+        ],
+        "collocations": [
+          "thereby enabling",
+          "thereby ensuring",
+          "thereby reducing"
+        ]
+      }
+    ]
+  }
+]

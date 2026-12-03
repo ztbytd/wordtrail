@@ -1,0 +1,93 @@
+[
+  {
+    "id": "presumably",
+    "word": "presumably",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/prɪˈzjuːməbli/",
+      "us": "/prɪˈzuːməbli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "presumably",
+        "pos": "adv.",
+        "meaning": "推测上",
+        "contexts": [
+          {
+            "cloze": "____, the shop is closed, since its shutters are down, but we have not checked.",
+            "translation": "店铺的卷帘门拉下来了，推测已经关门，不过我们还没有核实。",
+            "level": 1
+          },
+          {
+            "cloze": "____, someone is inside, since the lights just came on, but we have no confirmation.",
+            "translation": "灯刚刚亮了，推测里面有人，但我们还没有得到证实。",
+            "level": 2
+          },
+          {
+            "cloze": "____, she took the train, given her rail ticket, although nobody witnessed her journey.",
+            "translation": "从她的火车票来看，推测她坐了火车，不过没人亲眼看到她乘车。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hardly",
+          "rather",
+          "precisely"
+        ],
+        "collocations": [
+          "presumably because",
+          "presumably true",
+          "presumably intended"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whatsoever",
+    "word": "whatsoever",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌwɒt.səʊˈev.ə/",
+      "us": "/ˌwɑːt.soʊˈev.ɚ/"
+    },
+    "kind": "word",
+    "variants": [],
+    "senses": [
+      {
+        "id": "whatsoever",
+        "pos": "adv.",
+        "meaning": "丝毫",
+        "contexts": [
+          {
+            "cloze": "There is no evidence ____ of tampering; every seal remains intact.",
+            "translation": "没有丝毫被动过手脚的迹象；所有封条都完好无损。",
+            "level": 1
+          },
+          {
+            "cloze": "She has no intention ____ of selling; she explicitly vows to keep the house.",
+            "translation": "她丝毫没有出售的打算；她明确发誓要保留这栋房子。",
+            "level": 2
+          },
+          {
+            "cloze": "He has no memory ____ of the accident; he was unconscious throughout it.",
+            "translation": "他对那场事故没有丝毫记忆；事故发生的整个过程中，他都处于昏迷状态。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "where",
+          "over",
+          "hence"
+        ],
+        "collocations": [
+          "no evidence whatsoever",
+          "no intention whatsoever",
+          "no memory whatsoever"
+        ]
+      }
+    ]
+  }
+]

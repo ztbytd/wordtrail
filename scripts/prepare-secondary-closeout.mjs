@@ -66,7 +66,7 @@ function targetOf(input){return {...clone(input),id:idOf(input),pos:input.pos??i
 
 function collect(items,state,adapter,publishedWords,mode){
  const targets=new Map(runnerItems(items,mode).map(item=>[idOf(item),item])),records=Object.entries(state.records??{}),found=new Map(),errors=[];
- const add=(entry,origin,recordId,protocolErrors=[],rawEvidence=null)=>{if(!targets.has(entry?.id)||!legal(entry)||entry.word!==targets.get(entry.id).word)return;if(!found.has(entry.id))found.set(entry.id,[]);found.get(entry.id).push({entry,hash:entryHash(entry),origin,recordId,protocolErrors,rawEvidence});};
+ const add=(entry,origin,recordId,protocolErrors=[],rawEvidence=null,rawReplayMethod=null)=>{if(!targets.has(entry?.id)||!legal(entry)||entry.word!==targets.get(entry.id).word)return;if(!found.has(entry.id))found.set(entry.id,[]);found.get(entry.id).push({entry,hash:entryHash(entry),origin,recordId,protocolErrors,rawEvidence,rawReplayMethod});};
  for(const kind of ['accepted','rejected'])for(const row of list(state[kind])){
   if(!targets.has(row.entry?.id)){errors.push('output-ID-outside-chunk');continue;}
   if(row.entryHash!==undefined&&legal(row.entry)&&row.entryHash!==entryHash(row.entry)){errors.push('stored-entry-hash-mismatch:'+row.entry.id);continue;}
@@ -82,10 +82,10 @@ function collect(items,state,adapter,publishedWords,mode){
    if(!list(record.ids).includes(value?.id))continue;const input=targets.get(value.id),protocolErrors=[];
    const rawEvidence={parsedEntriesIndex:rawIndex,jsonHash:hash(value)};
    if(triples.get(JSON.stringify([...list(value.sense?.distractors)].sort()))>1)protocolErrors.push('original-batch-repeated-distractor-triple');
-   try{if(bankError)throw new Error(bankError);const [entry]=adapter.normalizeBatch({entries:[value]},[input],{publishedWords,candidateBank});if(mode==='repair')preserveRepairIdentity(entry,input.existingEntry);add(entry,raw.origin,recordId,protocolErrors,rawEvidence);}
+   try{if(bankError)throw new Error(bankError);const [entry]=adapter.normalizeBatch({entries:[value]},[input],{publishedWords,candidateBank});if(mode==='repair')preserveRepairIdentity(entry,input.existingEntry);add(entry,raw.origin,recordId,protocolErrors,rawEvidence,'adapter.normalizeBatch');}
    catch(error){
     if(!value||Object.keys(value).some(key=>!['id','phonetic','forms','sense'].includes(key)))continue;
-    try{const entry=normalizeDraft({phonetic:value.phonetic,forms:value.forms,senses:[{...value.sense,contexts:list(value.sense?.contexts).map((context,index)=>({...context,level:index+1}))}]},input);if(mode==='repair')preserveRepairIdentity(entry,input.existingEntry);add(entry,raw.origin,recordId,[...protocolErrors,error.message],rawEvidence);}catch{}
+    try{const entry=normalizeDraft({phonetic:value.phonetic,forms:value.forms,senses:[{...value.sense,contexts:list(value.sense?.contexts).map((context,index)=>({...context,level:index+1}))}]},input);if(mode==='repair')preserveRepairIdentity(entry,input.existingEntry);add(entry,raw.origin,recordId,[...protocolErrors,error.message],rawEvidence,'normalizeDraft-fallback');}catch{}
    }
   }
  }
@@ -137,7 +137,7 @@ export function prepareSecondaryCloseout({phases=[],publishedBank={words:{}},can
    }catch(error){errors.push(error.message);}
    const referenceHash=Array.isArray(m.references)?hash(m.references):null;if(referenceHash)report.referenceBanks[referenceHash]=clone(m.references);
    for(const input of items){const id=idOf(input),recordPair=Object.entries(state?.records??{}).find(([,record])=>list(record.ids).includes(id)),candidates=collected.found.get(id)??[];observations.push({phase,chunk,input,id,source,state,adapter,errors,referenceHash,candidates,recordId:recordPair?.[0]??null,record:recordPair?.[1]??null,rank:rank(phase.name),output:status.output??'content/'+(m.mode==='repair'||phase.name==='primary-review-gaps'?'proposals':'drafts')+'/openai-full-'+phase.name+'-'+chunk+'.json'});
-    if(!errors.length){const seen=new Set();for(const candidate of candidates)if(!seen.has(candidate.hash)){seen.add(candidate.hash);report.recoveredEntries.push({entry:clone(candidate.entry),entryHash:candidate.hash,stage:phase.name,chunk,origin:candidate.origin,rawEntryEvidence:clone(candidates.filter(row=>row.hash===candidate.hash&&row.rawEvidence).map(row=>row.rawEvidence)),statePath:source.path,stateSHA:source.sha256,manifestPath:phase.manifestPath,manifestSHA:phase.manifestSHA,humanReviewed:false,publicationApproved:false});}}
+    if(!errors.length){const seen=new Set();for(const candidate of candidates)if(!seen.has(candidate.hash)){seen.add(candidate.hash);const matching=candidates.filter(row=>row.hash===candidate.hash);report.recoveredEntries.push({entry:clone(candidate.entry),entryHash:candidate.hash,stage:phase.name,chunk,recordId:candidate.recordId,origin:candidate.origin,rawEntryEvidence:clone(matching.filter(row=>row.rawEvidence).map(row=>row.rawEvidence)),rawReplayMethods:unique(matching.map(row=>row.rawReplayMethod).filter(Boolean)),protocolErrors:unique(matching.flatMap(row=>row.protocolErrors)),statePath:source.path,stateSHA:source.sha256,manifestPath:phase.manifestPath,manifestSHA:phase.manifestSHA,humanReviewed:false,publicationApproved:false});}}
    }
   }
  }

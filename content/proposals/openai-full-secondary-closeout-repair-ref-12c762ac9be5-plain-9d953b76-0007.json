@@ -1,0 +1,133 @@
+[
+  {
+    "id": "whereby",
+    "word": "whereby",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/weəˈbaɪ/",
+      "us": "/werˈbaɪ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "whereby",
+        "pos": "adv.",
+        "meaning": "靠什么",
+        "contexts": [
+          {
+            "cloze": "The question of ____ to cross the river remains: by boat or by bridge.",
+            "translation": "靠什么过河的问题仍未解决：乘船还是走桥？",
+            "level": 1
+          },
+          {
+            "cloze": "Our discussion of ____ to fasten the lid concerns screws versus glue.",
+            "translation": "我们讨论靠什么固定盖子，具体是在螺丝和胶水之间作选择。",
+            "level": 2
+          },
+          {
+            "cloze": "The problem of ____ to power the pump requires choosing between electricity and compressed air.",
+            "translation": "要解决靠什么驱动水泵的问题，就得在电力和压缩空气之间作选择。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "perhaps",
+          "oftentimes",
+          "afterward"
+        ],
+        "collocations": []
+      }
+    ]
+  },
+  {
+    "id": "backwards",
+    "word": "backwards",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈbækwədz/",
+      "us": "/ˈbækwərdz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "backwards",
+        "pos": "adv.",
+        "meaning": "向后",
+        "contexts": [
+          {
+            "cloze": "To walk ____ is to move away from whatever you are facing, without turning around.",
+            "translation": "向后走就是不转身，朝着远离自己所面对事物的方向移动。",
+            "level": 1
+          },
+          {
+            "cloze": "For this cart, rolling ____ means travelling rear first, the opposite of rolling forwards.",
+            "translation": "对这辆手推车来说，向后滚动就是车尾在前地移动，与向前滚动相反。",
+            "level": 2
+          },
+          {
+            "cloze": "The required direction was ____, opposite to forwards and towards the space behind you.",
+            "translation": "要求的方向是向后，与向前相反，朝向你身后的空间。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "partly",
+          "twice",
+          "nowhere"
+        ],
+        "collocations": [
+          "walk backwards",
+          "step backwards",
+          "move backwards"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oh",
+    "word": "oh",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əʊ/",
+      "us": "/oʊ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "oh",
+        "pos": "interj.",
+        "meaning": "哦（感叹）",
+        "contexts": [
+          {
+            "cloze": "'____ my!' she gasped, staring at the enormous diamond inside the tiny gift box.",
+            "translation": "“天哪！”她盯着小小礼盒里那颗硕大的钻石，惊得倒吸了一口气。",
+            "level": 1
+          },
+          {
+            "cloze": "'____ my goodness!' he exclaimed when lightning split the oak directly outside his window.",
+            "translation": "一道闪电劈开了就在窗外的橡树，他惊呼：“哦，天哪！”",
+            "level": 2
+          },
+          {
+            "cloze": "'____ my word!' she exclaimed, astonished that the silent toddler had recited the entire poem.",
+            "translation": "“天哪！”她惊呼道，没想到那个一直不出声的幼童竟然背出了整首诗。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hi",
+          "hello",
+          "goodbye"
+        ],
+        "collocations": [
+          "oh my",
+          "oh my goodness",
+          "oh my word"
+        ]
+      }
+    ]
+  }
+]

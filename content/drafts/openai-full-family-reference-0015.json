@@ -1,0 +1,227 @@
+[
+  {
+    "id": "owing_to",
+    "word": "owing to",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈəʊɪŋ tə/",
+      "us": "/ˈoʊɪŋ tə/"
+    },
+    "kind": "phrase",
+    "senses": [
+      {
+        "id": "owing_to",
+        "pos": "prep.",
+        "meaning": "由于",
+        "contexts": [
+          {
+            "cloze": "The delay was ____ engine failure; the broken engine prevented departure.",
+            "translation": "延误是由于发动机故障；发动机损坏导致无法出发。",
+            "level": 1
+          },
+          {
+            "cloze": "The evacuation was ____ a gas leak; escaping gas made the building unsafe.",
+            "translation": "此次疏散是由于燃气泄漏；泄漏的燃气使这栋楼变得不安全。",
+            "level": 2
+          },
+          {
+            "cloze": "The closure was ____ flooding; floodwater had submerged every road into the village.",
+            "translation": "封路是由于洪灾；洪水已经淹没了所有进村的道路。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "via",
+          "versus",
+          "without"
+        ],
+        "collocations": [
+          "owing to bad weather",
+          "owing to engine failure",
+          "owing to unforeseen circumstances"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "partially",
+    "word": "partially",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈpɑːʃəli/",
+      "us": "/ˈpɑːrʃəli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "partially",
+        "pos": "adv.",
+        "meaning": "部分地",
+        "contexts": [
+          {
+            "cloze": "The window is definitely ____ open, with a narrow gap rather than its full opening.",
+            "translation": "窗户确实只开了一部分，留着一道窄缝，并没有完全打开。",
+            "level": 1
+          },
+          {
+            "cloze": "The door is certainly ____ open: the ten-centimetre gap is far smaller than its full width.",
+            "translation": "门确实只开了一部分：十厘米的门缝远小于门的整个宽度。",
+            "level": 2
+          },
+          {
+            "cloze": "The lid is definitely ____ open: a small visible gap remains, nowhere near its maximum opening.",
+            "translation": "盖子确实只打开了一部分：可以看到一条小缝，远没有开到最大程度。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "almost",
+          "perhaps",
+          "not"
+        ],
+        "collocations": [
+          "partially open",
+          "partially completed",
+          "partially responsible"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "particularly",
+    "word": "particularly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pəˈtɪk.jə.lə.li/",
+      "us": "/pɚˈtɪk.jə.lɚ.li/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "particularly",
+        "pos": "adv.",
+        "meaning": "特别",
+        "contexts": [
+          {
+            "cloze": "I enjoy all fruit, ____ mangoes, which I prefer to every other variety.",
+            "translation": "我喜欢所有水果，特别是芒果，比起其他任何一种水果，我都更喜欢它。",
+            "level": 1
+          },
+          {
+            "cloze": "People of all ages need sleep, ____ infants, who need the most hours.",
+            "translation": "各个年龄段的人都需要睡眠，特别是婴儿，他们需要的睡眠时间最长。",
+            "level": 2
+          },
+          {
+            "cloze": "She studies many languages, ____ Arabic, which receives more of her time than any other.",
+            "translation": "她学习多种语言，特别是阿拉伯语，她花在这门语言上的时间比其他任何一门都多。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "quite",
+          "too",
+          "immediately"
+        ],
+        "collocations": [
+          "particularly important",
+          "particularly useful",
+          "particularly interested in"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "personally",
+    "word": "personally",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈpɜːsənəli/",
+      "us": "/ˈpɝːsənəli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "personally",
+        "pos": "adv.",
+        "meaning": "亲自地",
+        "contexts": [
+          {
+            "cloze": "Deliver the parcel ____; go to her door yourself rather than sending a courier.",
+            "translation": "请亲自送去包裹；自己到她家门口去，不要派快递员去。",
+            "level": 1
+          },
+          {
+            "cloze": "Sign the form ____; use your own hand, not a representative's signature.",
+            "translation": "请亲自在表格上签字；要自己动手签，不能由代理人代签。",
+            "level": 2
+          },
+          {
+            "cloze": "Inspect the damage ____; visit the site yourself instead of relying on photographs.",
+            "translation": "请亲自检查受损情况；自己到现场去，不要只凭照片判断。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "lately",
+          "anymore",
+          "yet"
+        ],
+        "collocations": [
+          "deliver something personally",
+          "sign a document personally",
+          "inspect something personally"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "possibly",
+    "word": "possibly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈpɒsəbli/",
+      "us": "/ˈpɑːsəbli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "possibly",
+        "pos": "adv.",
+        "meaning": "可能",
+        "contexts": [
+          {
+            "cloze": "The caller was either Anna or ____ Beth; the recording is too faint to tell.",
+            "translation": "打电话的人要么是安娜，也可能是贝丝；录音声音太小，无法分辨。",
+            "level": 1
+          },
+          {
+            "cloze": "Either a fox or ____ a badger left these tracks; the blurred photograph cannot distinguish them.",
+            "translation": "这些足迹要么是狐狸留下的，也可能是獾留下的；照片模糊，无法区分这两种动物。",
+            "level": 2
+          },
+          {
+            "cloze": "The parcel contains either tea or ____ coffee; its label is unreadable, and it remains sealed.",
+            "translation": "包裹里装的要么是茶叶，也可能是咖啡；标签上的字看不清，而且包裹还没拆封。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "almost",
+          "always",
+          "so"
+        ],
+        "collocations": [
+          "possibly because",
+          "quite possibly",
+          "possibly true"
+        ]
+      }
+    ]
+  }
+]

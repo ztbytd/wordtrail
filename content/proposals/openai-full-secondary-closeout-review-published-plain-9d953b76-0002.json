@@ -1,0 +1,558 @@
+[
+  {
+    "id": "magnificent",
+    "word": "magnificent",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/mæɡˈnɪfɪsənt/",
+      "us": "/mæɡˈnɪfɪsənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "magnificent",
+        "pos": "adj.",
+        "meaning": "华丽的",
+        "contexts": [
+          {
+            "cloze": "The famous, tiny palace was ____, with dazzling gold ceilings and exquisitely carved marble walls.",
+            "translation": "这座闻名遐迩的小宫殿十分华丽，有耀眼的金色天花板和雕刻精美的大理石墙壁。",
+            "level": 1
+          },
+          {
+            "cloze": "The world-famous miniature gown was ____, covered in dazzling jewels and intricate gold embroidery.",
+            "translation": "这件举世闻名的微型礼服十分华丽，缀满耀眼的珠宝和繁复精美的金线刺绣。",
+            "level": 2
+          },
+          {
+            "cloze": "The tiny, world-famous ballroom was ____, its gilded ceiling and intricate marble mosaics creating breathtaking splendor.",
+            "translation": "这间举世闻名的小舞厅十分华丽，镀金天花板和精美繁复的大理石镶嵌图案营造出令人惊叹的富丽景象。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ordinary",
+          "giant",
+          "unknown"
+        ],
+        "collocations": [
+          "a magnificent palace",
+          "a magnificent gown",
+          "magnificent decorations"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "middle-class",
+    "word": "middle-class",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌmɪdəl ˈklɑːs/",
+      "us": "/ˌmɪdəl ˈklæs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "middle-class",
+        "pos": "adj.",
+        "meaning": "中层社会的",
+        "contexts": [
+          {
+            "cloze": "In this survey, ____ means having a moderate income and social status between rich and poor.",
+            "translation": "在这项调查中，中层社会的意思是收入适中，社会地位介于富人和穷人之间。",
+            "level": 1
+          },
+          {
+            "cloze": "The historian used ____ to mean intermediate social rank, above workers but below the aristocracy.",
+            "translation": "这位历史学家用中层社会的来表示介于工人和贵族之间的社会等级。",
+            "level": 2
+          },
+          {
+            "cloze": "Here, ____ describes a social class with moderate income, neither wealthy nor working-class.",
+            "translation": "这里，中层社会的描述的是收入适中的社会阶层，既非富裕阶层，也非工人阶级。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ordinary",
+          "fancy",
+          "financial"
+        ],
+        "collocations": [
+          "a middle-class family",
+          "a middle-class background",
+          "a middle-class neighborhood"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mild",
+    "word": "mild",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/maɪld/",
+      "us": "/maɪld/"
+    },
+    "forms": [
+      "milder",
+      "mildest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "mild",
+        "pos": "adj.",
+        "meaning": "温和的",
+        "contexts": [
+          {
+            "cloze": "A ____ tone is, by definition, gentle and unaggressive, not merely normal or elaborately worded.",
+            "translation": "温和的语气按定义是柔和而不咄咄逼人的，而不仅仅是平常或措辞华丽。",
+            "level": 1
+          },
+          {
+            "cloze": "Calling a response ____ describes its gentleness and lack of aggression, not its normality or elaborate style.",
+            "translation": "称一个回应温和，描述的是它柔和而不具攻击性，而非它是否平常或风格是否华丽。",
+            "level": 2
+          },
+          {
+            "cloze": "In describing manner, ____ means gentle rather than harsh, and unaggressive rather than confrontational.",
+            "translation": "在描述态度时，温和的意思是柔和而非严厉，不咄咄逼人而非针锋相对。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "technical",
+          "ordinary",
+          "fancy"
+        ],
+        "collocations": [
+          "a mild manner",
+          "a mild tone",
+          "a mild response"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rational",
+    "word": "rational",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈræʃənəl/",
+      "us": "/ˈræʃənəl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "rational",
+        "pos": "adj.",
+        "meaning": "理性的",
+        "contexts": [
+          {
+            "cloze": "To think in a ____ way is to weigh evidence logically, not let emotion dictate conclusions.",
+            "translation": "以理性的方式思考，就是合乎逻辑地权衡证据，而不是让情绪决定结论。",
+            "level": 1
+          },
+          {
+            "cloze": "By a ____ judgment, I mean one based on evidence and logic rather than personal wishes.",
+            "translation": "我说理性的判断，是指依据证据和逻辑而非个人意愿作出的判断。",
+            "level": 2
+          },
+          {
+            "cloze": "Calling someone ____ describes their use of reason and evidence, not blind obedience to emotional impulses.",
+            "translation": "称某人理性，是说这个人运用理智和证据，而不是盲目听从情绪冲动。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "obvious",
+          "odd",
+          "unknown"
+        ],
+        "collocations": [
+          "a rational decision",
+          "rational thought",
+          "a rational explanation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "serious",
+    "word": "serious",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsɪəriəs/",
+      "us": "/ˈsɪriəs/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "serious",
+        "pos": "adj.",
+        "meaning": "严肃的",
+        "contexts": [
+          {
+            "cloze": "By a ____ expression, I mean a solemn face without any trace of amusement.",
+            "translation": "我说严肃的表情，是指庄重而没有丝毫笑意的面容。",
+            "level": 1
+          },
+          {
+            "cloze": "A ____ tone, meaning solemn and free of joking, suits this formal remembrance ceremony.",
+            "translation": "严肃的语气，也就是庄重而不带玩笑的语气，适合这场正式的纪念仪式。",
+            "level": 2
+          },
+          {
+            "cloze": "In this discussion, being ____ means treating the subject solemnly and refusing to joke.",
+            "translation": "在这次讨论中，保持严肃意味着郑重对待这个话题，不开玩笑。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "reasonable",
+          "odd",
+          "senior"
+        ],
+        "collocations": [
+          "a serious expression",
+          "a serious tone",
+          "look serious"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slender",
+    "word": "slender",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈslendə/",
+      "us": "/ˈslendər/"
+    },
+    "forms": [
+      "slenderer",
+      "slenderest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "slender",
+        "pos": "adj.",
+        "meaning": "苗条的",
+        "contexts": [
+          {
+            "cloze": "The tailor describes this build as ____: that means slim, narrow, and not stocky.",
+            "translation": "裁缝把这种身材描述为苗条，也就是纤瘦、窄细而不粗壮。",
+            "level": 1
+          },
+          {
+            "cloze": "In this portrait, ____ describes the sitter's slim figure and narrow waist, not a broad build.",
+            "translation": "在这幅肖像中，苗条描述的是画中人纤瘦的体形和细腰，而非宽壮的身材。",
+            "level": 2
+          },
+          {
+            "cloze": "For this dancer, ____ describes a slim body with delicate limbs, rather than a stocky physique.",
+            "translation": "对这位舞者而言，苗条描述的是纤瘦的身体和纤细的四肢，而非粗壮的体格。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "massive",
+          "senior",
+          "odd"
+        ],
+        "collocations": [
+          "a slender figure",
+          "a slender waist",
+          "slender arms"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lenient",
+    "word": "lenient",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈliːniənt/",
+      "us": "/ˈliːniənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "lenient",
+        "pos": "adj.",
+        "meaning": "宽大的",
+        "contexts": [
+          {
+            "cloze": "The judge was ____ rather than severe, choosing a warning instead of the permitted prison sentence.",
+            "translation": "法官采取了宽大而非严厉的处理方式，选择给予警告，而没有判处法律允许的监禁。",
+            "level": 1
+          },
+          {
+            "cloze": "Our teacher is ____ about deadlines, accepting late work without penalties instead of enforcing strict rules.",
+            "translation": "我们的老师对截止日期很宽容，会接受迟交的作业而不扣分，而不是严格执行规定。",
+            "level": 2
+          },
+          {
+            "cloze": "The punishment was unusually ____: just a warning for an offense normally carrying a heavy fine.",
+            "translation": "这次处罚异常宽大：这种违规通常会招致高额罚款，这次却只给了警告。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rough",
+          "exclusive",
+          "permanent"
+        ],
+        "collocations": [
+          "lenient judge",
+          "lenient punishment",
+          "lenient sentence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "militant",
+    "word": "militant",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈmɪlɪtənt/",
+      "us": "/ˈmɪlɪtənt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "militant",
+        "pos": "adj.",
+        "meaning": "好战的",
+        "contexts": [
+          {
+            "cloze": "Calling the faction \"____\" means it favors armed confrontation rather than peaceful negotiation.",
+            "translation": "称这个派别好战，意思是它主张武装对抗，而不是和平谈判。",
+            "level": 1
+          },
+          {
+            "cloze": "By \"____\" here, the reporter means eager to fight, not simply willing to disagree.",
+            "translation": "记者在这里用好战一词，指的是急于动武，而不只是愿意表达异议。",
+            "level": 2
+          },
+          {
+            "cloze": "Describing rhetoric as \"____\" identifies its aggressive advocacy of confrontation, as opposed to peaceful compromise.",
+            "translation": "把言辞形容为好战，是指其咄咄逼人地主张对抗，而非和平妥协。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "ideal",
+          "exclusive",
+          "permanent"
+        ],
+        "collocations": [
+          "militant faction",
+          "militant rhetoric",
+          "militant attitude"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "noteworthy",
+    "word": "noteworthy",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈnəʊtˌwɜːði/",
+      "us": "/ˈnoʊtˌwɝːði/"
+    },
+    "forms": [
+      "noteworthier",
+      "noteworthiest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "noteworthy",
+        "pos": "adj.",
+        "meaning": "值得注目的",
+        "contexts": [
+          {
+            "cloze": "It is ____ that this fossil preserves both an unknown species and its complete skeleton.",
+            "translation": "值得注目的是，这块化石既保存了一个未知物种，又保存了它的完整骨架。",
+            "level": 1
+          },
+          {
+            "cloze": "It is ____ that the comet's green tail was exceptionally bright and unlike any previously recorded.",
+            "translation": "值得注目的是，这颗彗星的绿色彗尾异常明亮，而且不同于以往任何记录。",
+            "level": 2
+          },
+          {
+            "cloze": "It is ____ that this recording preserves an extinct language and its last speaker's voice.",
+            "translation": "值得注目的是，这段录音既保存了一门已经消亡的语言，又保存了最后一位使用者的声音。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rough",
+          "exclusive",
+          "desperate"
+        ],
+        "collocations": [
+          "noteworthy achievement",
+          "noteworthy example",
+          "particularly noteworthy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wicked",
+    "word": "wicked",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈwɪkɪd/",
+      "us": "/ˈwɪkɪd/"
+    },
+    "forms": [
+      "wickeder",
+      "wickedest"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "wicked",
+        "pos": "adj.",
+        "meaning": "坏的",
+        "contexts": [
+          {
+            "cloze": "In this fable, ____ means morally evil: the ruler enjoys cruelty, although no law forbids it.",
+            "translation": "在这则寓言中，坏指道德上的邪恶：统治者以残暴为乐，尽管没有法律禁止这种行为。",
+            "level": 1
+          },
+          {
+            "cloze": "The judge uses ____ to mean deliberately cruel, not illegal; the abuse breaks no law.",
+            "translation": "法官用坏来表示蓄意残忍，而非违法；这种虐待行为并未触犯法律。",
+            "level": 2
+          },
+          {
+            "cloze": "Her accusation of ____ conduct means intentional evil, not mere error or a breach of law.",
+            "translation": "她指责行为坏，指的是蓄意作恶，而非单纯犯错或触犯法律。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "illegal",
+          "appropriate",
+          "actual"
+        ],
+        "collocations": [
+          "a wicked person",
+          "a wicked act",
+          "wicked conduct"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wretched",
+    "word": "wretched",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈretʃɪd/",
+      "us": "/ˈretʃɪd/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "wretched",
+        "pos": "adj.",
+        "meaning": "可怜的",
+        "contexts": [
+          {
+            "cloze": "The report calls the refugee ____, meaning deeply miserable and deserving pity because of severe suffering.",
+            "translation": "报道说这名难民很可怜，意思是其处境极其悲惨，因遭受深重苦难而值得同情。",
+            "level": 1
+          },
+          {
+            "cloze": "Here, a ____ animal means a pitiful creature, starving and helpless, rather than valuable or suitable.",
+            "translation": "这里，可怜的动物指的是饥饿无助、令人怜悯的生灵，而不是珍贵或合适的动物。",
+            "level": 2
+          },
+          {
+            "cloze": "The novelist uses ____ to mean pitiable: the prisoner is miserable, helpless, and deserving of compassion.",
+            "translation": "小说家用可怜来表示令人怜悯：这名囚犯处境悲惨、无依无靠，值得同情。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "precious",
+          "potential",
+          "appropriate"
+        ],
+        "collocations": [
+          "a wretched creature",
+          "a wretched prisoner",
+          "a wretched beggar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "according",
+    "word": "according",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/əˈkɔːdɪŋ/",
+      "us": "/əˈkɔːrdɪŋ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "according",
+        "pos": "adj.",
+        "meaning": "相符的",
+        "contexts": [
+          {
+            "cloze": "The old chronicle calls the account ____, meaning consistent with the testimony and free from contradiction.",
+            "translation": "这部古老的编年史称这段叙述是相符的，意思是它与证词一致，没有矛盾。",
+            "level": 1
+          },
+          {
+            "cloze": "In archaic usage, an ____ voice is harmonious in agreement, not merely real or possible.",
+            "translation": "在古旧用法中，相符的声音表示和谐一致，而不只是确实存在或可能出现的声音。",
+            "level": 2
+          },
+          {
+            "cloze": "The poet uses ____ in its old adjectival sense: agreeing in judgment and showing no discord.",
+            "translation": "诗人采用相符的这一古旧形容词义：判断一致，毫无分歧。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "actual",
+          "potential",
+          "appropriate"
+        ],
+        "collocations": [
+          "according voices",
+          "according minds",
+          "according accounts"
+        ]
+      }
+    ]
+  }
+]

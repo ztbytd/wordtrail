@@ -1,0 +1,50 @@
+[
+  {
+    "id": "recruit",
+    "word": "recruit",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/rɪˈkruːt/",
+      "us": "/rɪˈkruːt/"
+    },
+    "forms": [
+      "recruits"
+    ],
+    "kind": "word",
+    "senses": [
+      {
+        "id": "recruit",
+        "pos": "n.",
+        "meaning": "新兵",
+        "contexts": [
+          {
+            "cloze": "A ____ is a newly enlisted soldier, not someone still applying to join the army.",
+            "translation": "新兵是刚刚入伍的士兵，而不是仍在申请参军的人。",
+            "level": 1
+          },
+          {
+            "cloze": "For the clue 'newly enlisted soldier,' write ____; the answer has seven letters.",
+            "translation": "根据“刚入伍的士兵”这一提示，填入表示新兵的单词；答案有七个字母。",
+            "level": 2
+          },
+          {
+            "cloze": "Our military glossary defines ____ as a soldier who has just enlisted and needs initial training.",
+            "translation": "我们的军事词汇表将新兵定义为刚刚入伍、需要接受初步训练的士兵。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "citizen",
+          "client",
+          "process"
+        ],
+        "collocations": [
+          "army recruit",
+          "new recruit",
+          "train a recruit"
+        ]
+      }
+    ]
+  }
+]

@@ -6,6 +6,10 @@ import {fileURLToPath} from 'node:url';
 import {validateEntries} from '../shared/core.mjs';
 import {entryHash} from './content-workbench.mjs';
 import {planDraftRevisions} from './merge-vocabulary-draft-revisions.mjs';
+import {prepareSecondaryCloseout,secondaryFingerprint,metadataPipelineHash} from './prepare-secondary-closeout.mjs';
+import {savedGenerationEntries} from './prepare-vocabulary-closeout.mjs';
+import {createQualityAdapter} from './vocabulary-quality-protocol.mjs';
+import {createReferenceQualityAdapter} from './generate-vocabulary-reference-quality.mjs';
 
 const PROJECT=fileURLToPath(new URL('../',import.meta.url));
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
@@ -125,12 +129,64 @@ function expectedItems(stage,queue,common,commonFile,manifest){
  if(stage==='primary-review-gaps'||manifest?.reviewProjection===true)items=items.map(item=>item.existingEntry);return items;
 }
 
+// An approved common request may have failed before producing B. Preserve its
+// priority on a later A->C repair only after replaying the original provenance.
+export function verifyInheritedCommonPriority({root,jobDir,wrapper,commonTargets,commonTargetsFile,queueFiles={},read,evidence}={}){
+ const origin=wrapper?.stage;if(typeof origin!=='string'||!origin.startsWith('common-'))return null;
+ const modes={'common-nva-generate':'generate','common-nva-repair':'repair','common-reference-generate':'generate','common-reference-repair':'repair'},need=(ok,message)=>{if(!ok)throw Error(message);};
+ need(Object.hasOwn(modes,origin),'unknown-common-origin-stage');
+ const targets=list(commonTargets.items).filter(target=>target.id===(wrapper.id??wrapper.word)),target=targets[0];need(targets.length===1&&wrapper.word===target.word&&wrapper.pos===target.pos&&wrapper.meaning===target.meaning,'current-common-target-label-mismatch');
+ need(wrapper.commonSenseCorrectionSource===commonTargetsFile&&wrapper.commonSenseSourceHash===objectHash(commonTargets),'common-target-source-hash-mismatch');
+ const chunk=wrapper.chunk,recordId=wrapper.recordId,claim=wrapper.evidence;need(/^\d{4}$/.test(chunk??'')&&/^[1-9]\d*$/.test(recordId??'')&&claim,'missing-original-common-record-binding');
+ const dir=jobDir+'/secondary/'+origin,manifestFile=dir+'/manifest.json',stateFile=dir+'/'+chunk+'/state.json',summaryFile=dir+'/summary.json',queueFile=queueFiles[origin]??SECONDARY_QUEUE_FILES[origin];
+ need(claim.manifestPath===manifestFile&&claim.statePath===stateFile&&claim.recordPath===stateFile+'#/records/'+recordId&&hex(claim.manifestSHA)&&hex(claim.stateSHA)&&wrapper.originalStateSHA===claim.stateSHA,'original-common-path-or-SHA-claim-mismatch');
+ const manifest=read(manifestFile),state=read(stateFile),summary=read(summaryFile),queue=read(queueFile),bankFile=jobDir+'/published-bank.json',bank=read(bankFile);
+ need(evidence(manifestFile).sha256===claim.manifestSHA&&evidence(stateFile).sha256===claim.stateSHA,'original-common-source-SHA-mismatch');
+ need(manifest.stage===origin&&manifest.mode===modes[origin]&&Number.isInteger(manifest.batchSize)&&manifest.batchSize>=1&&manifest.batchSize<=5&&manifest.inputHash===objectHash(queue)&&equal(manifest.items,expectedItems(origin,queue,commonTargets,commonTargetsFile,manifest)),'original-common-queue-or-manifest-mismatch');
+ need(summary.stage===origin&&summary.manifestHash===objectHash(manifest)&&summary.chunks?.[chunk]?.status==='complete','original-common-chunk-not-bound-complete');
+ const offset=(Number(chunk)-1)*manifest.batchSize*5,batch=list(manifest.items).slice(offset,offset+manifest.batchSize*5),sources=batch.filter(item=>(item.id??item.word)===target.id),original=sources[0];
+ need(sources.length===1&&equal(original,wrapper.input)&&original.word===target.word&&original.pos===target.pos&&original.meaning===target.meaning&&equal(original.sourceRefs,target.sourceRefs)&&equal(wrapper.sourceRefs,target.sourceRefs),'original-common-target-payload-mismatch');
+ need(original.commonSenseCorrectionSource===commonTargetsFile&&original.commonSenseSourceHash===objectHash(commonTargets),'original-common-target-source-mismatch');
+ const metadataFile='.local/common-metadata-adapter.mjs',metadataSHA=sha(fs.readFileSync(projectPath(root,metadataFile))),reference=Array.isArray(manifest.references),base=reference?createReferenceQualityAdapter(batch,{references:manifest.references}):createQualityAdapter(),protocolHash=metadataPipelineHash(base.hash,batch,metadataSHA);
+ if(reference)need(equal(manifest.references,queue.references),'original-common-reference-bank-mismatch');
+ need(manifest.publishedBankHash===objectHash(bank)&&state.kind==='compact-openai-vocabulary'&&state.mode===manifest.mode&&state.model==='gpt-6.1-sol'&&state.protocolHash===protocolHash&&(!wrapper.originalAdapterHash||wrapper.originalAdapterHash===protocolHash),'original-common-adapter-or-published-bank-mismatch');
+ need(state.fingerprint===secondaryFingerprint(batch,{mode:manifest.mode,batchSize:manifest.batchSize,protocolHash,publishedWords:bank.words}),'original-common-input-fingerprint-mismatch');
+ const record=state.records?.[recordId],recordItems=batch.slice((Number(recordId)-1)*manifest.batchSize,Number(recordId)*manifest.batchSize);need(record&&equal(record.ids,recordItems.map(item=>item.id??item.word))&&record.ids.includes(target.id),'original-common-record-identity-mismatch');
+ if(manifest.mode==='repair'){const originalHash=entryHash(original.existingEntry),hashes=list(record.originalHashes).filter(row=>row.entryId===target.id);need(original.existingEntry?.id===target.id&&original.existingEntry.word===target.word&&original.existingEntry.status==='draft'&&!validateEntries([original.existingEntry]).length&&original.originalEntryHash===originalHash&&hashes.length===1&&hashes[0].entryHash===originalHash,'original-common-repair-original-hash-mismatch');}
+ return {kind:'verified-original-common-request',sourceStage:origin,chunk,recordId,target:{...evidence(commonTargetsFile),targetHash:objectHash(target),pos:target.pos,meaning:target.meaning},sourceQueue:{...evidence(queueFile),inputHash:manifest.inputHash},manifest:evidence(manifestFile),state:evidence(stateFile),summary:evidence(summaryFile),metadataAdapter:{file:metadataFile,sha256:metadataSHA},protocolHash,inputFingerprint:state.fingerprint,originalTargetHash:objectHash(original),grantsAcceptance:false,grantsReachability:false,humanReviewed:false,publicationApproved:false};
+}
+
+/** Strictly reconstructed repair raw is a non-accepting edge, not an export or QA result. */
+export function replayRepairRawBridges({phase,publishedBank,metadataSourceHash=null}={}){
+ if(phase?.manifest?.mode!=='repair')return {bridges:[],issues:[]};
+ const collected=prepareSecondaryCloseout({phases:[phase],publishedBank,metadataSourceHash,priorities:{items:[]}}),recovered=collected.recoveredEntries,bridges=[],issues=[],rawOrigins=new Set(['generateResponse','generateRawResponse.complete-json','generateRawResponse.closed-object-prefix']);
+ for(const id of [...new Set(recovered.filter(row=>rawOrigins.has(row.origin)).map(row=>row.entry.id))]){
+  const rows=recovered.filter(row=>row.entry.id===id&&rawOrigins.has(row.origin));
+  try{
+   if(new Set(rows.map(row=>row.entryHash)).size!==1)throw Error('repair-raw-version-fork');const recovery=rows[0];if(!recovery.rawReplayMethods?.includes('adapter.normalizeBatch'))throw Error('repair-raw-needs-nonstrict-fallback');
+   const source=phase.states?.[recovery.chunk],state=source?.state,m=phase.manifest,offset=(Number(recovery.chunk)-1)*m.batchSize*5,batch=m.items.slice(offset,offset+m.batchSize*5),items=batch.filter(item=>(item.id??item.word)===id),records=Object.entries(state?.records??{}).filter(([,r])=>list(r.ids).includes(id));
+   if(items.length!==1||records.length!==1)throw Error('repair-raw-source-target-or-record-not-unique');const input=items[0],[recordId,record]=records[0],original=input.existingEntry,parentHash=original?entryHash(original):null;
+   if(!original||draftErrors(original).length||draftErrors(recovery.entry).length||identityErrors(original,recovery.entry).length||input.originalEntryHash!==undefined&&input.originalEntryHash!==parentHash)throw Error('repair-raw-original-or-identity-mismatch');
+   const originalHashes=list(record.originalHashes).filter(row=>row.entryId===id);if(originalHashes.length!==1||originalHashes[0].entryHash!==parentHash)throw Error('repair-raw-record-original-hash-mismatch');
+   if([...list(state.accepted).map(row=>row.entry),...list(state.rejected).map(row=>row.entry),...Object.values(state.records??{}).flatMap(r=>list(r.normalizedEntries))].some(entry=>entry?.id===id))continue;
+   const parsed=savedGenerationEntries(record),objects=parsed.entries.map((value,index)=>({value,index})).filter(row=>row.value?.id===id);if(objects.length!==1)throw Error('repair-raw-object-not-unique');const object=objects[0],objectHashValue=objectHash(object.value),rawEvidence=list(recovery.rawEntryEvidence);
+   if(!rawEvidence.some(row=>row.parsedEntriesIndex===object.index&&row.jsonHash===objectHashValue))throw Error('repair-raw-object-hash-unbound');
+   const content=record.generateRawResponse?.content,wire=typeof content==='string'?savedGenerationEntries({generateRawResponse:record.generateRawResponse}):null;
+   if(wire){const wireObjects=wire.entries.filter(value=>value?.id===id);if(wireObjects.length!==1||objectHash(wireObjects[0])!==objectHashValue)throw Error('repair-raw-wire-and-parsed-response-conflict');}
+   const rawRecovery={kind:'strict-secondary-repair-raw-bridge',entry:clone(recovery.entry),entryHash:recovery.entryHash,originalEntryHash:parentHash,sourceState:{file:source.path,sha256:source.sha256},sourceManifest:{file:phase.manifestPath,sha256:phase.manifestSHA},stage:phase.name,chunk:recovery.chunk,recordId,sourceMode:'repair',stateProtocolHash:state.protocolHash,inputFingerprint:state.fingerprint,recomputedInputFingerprint:secondaryFingerprint(batch,{mode:'repair',batchSize:m.batchSize,protocolHash:state.protocolHash,publishedWords:publishedBank.words}),metadataSourceHash,referenceBankHash:Array.isArray(m.references)?objectHash(m.references):null,rawOrigin:parsed.origin,rawContentSHA256:typeof content==='string'?sha(content):null,generateResponseJsonHash:record.generateResponse?objectHash(record.generateResponse):null,rawObjectJsonHash:objectHashValue,parsedEntriesIndex:object.index,strictReplayMethod:'adapter.normalizeBatch',originalHashes:clone(record.originalHashes),wholeBatchProtocolErrors:clone(recovery.protocolErrors??[]),originalRecordError:record.error??null,grantsAcceptance:false,humanReviewed:false,publicationApproved:false};
+   bridges.push({entry:clone(recovery.entry),entryHash:recovery.entryHash,parentHash,originalEntry:clone(original),recordId,rawRecovery});
+  }catch(error){issues.push({id,reason:error.message});}
+ }
+ for(const source of Object.values(phase.states??{})){const state=source.state;if(!state)continue;const saved=new Set([...list(state.accepted).map(row=>row.entry?.id),...list(state.rejected).map(row=>row.entry?.id),...Object.values(state.records??{}).flatMap(record=>list(record.normalizedEntries).map(entry=>entry?.id))]);for(const record of Object.values(state.records??{}))for(const value of savedGenerationEntries(record).entries)if(record.ids?.includes(value?.id)&&!saved.has(value.id)&&!bridges.some(row=>row.entry.id===value.id)&&!issues.some(row=>row.id===value.id))issues.push({id:value.id,reason:'strict-repair-raw-not-verified',collectorIssues:collected.conflicts.filter(row=>row.id===value.id).flatMap(row=>row.issues??[])});}
+ return {bridges,issues};
+}
+
 /** Snapshot completed chunks; writes a new .local planning directory, never any input. */
 export function main({root=PROJECT,jobDir='.local/vocabulary-openai/full-20261203',outDir,commonTargetsFile='.local/vocabulary-openai/common-sense-production-targets.json',commonMeaningEquivalencesFile,queueFiles={},insertionTargetFile='content/drafts/openai-final-revision-insertions-20261203.json'}={}){
  root=fs.realpathSync(root);outDir??='.local/vocabulary-openai/draft-revision-inventory-'+new Date().toISOString().replace(/[:.]/g,'-');
  if(!outDir.startsWith('.local/'))throw new Error('规划输出仅允许新的.local目录');const output=projectPath(root,outDir);if(fs.existsSync(output))throw new Error('输出目录已存在，拒绝覆盖');
  if(!insertionTargetFile.startsWith('content/drafts/')||!insertionTargetFile.endsWith('.json'))throw new Error('插入目标必须在content/drafts');projectPath(root,insertionTargetFile);
- const snapshots=new Map(),mutableSummaries=[],skipped=[],issues=[],chunkInventory=[],coveredProposals=new Set();
+ const snapshots=new Map(),mutableSummaries=[],skipped=[],issues=[],chunkInventory=[],coveredProposals=new Set(),inheritedCommonCodeSources=new Map(),rawBridgeCodeSources=new Map();
  const read=(name,{mutable=false}={})=>{if(snapshots.has(name))return snapshots.get(name).value;const file=projectPath(root,name),bytes=fs.readFileSync(file);if(bytes.length>64*1024*1024)throw new Error('JSON超过64MiB：'+name);const value=JSON.parse(bytes.toString('utf8'));snapshots.set(name,{file,sha256:sha(bytes),value,mutable});return value;};
  const evidence=name=>({file:name,sha256:snapshots.get(name).sha256});
  const bound=(ref,errors)=>{const name=ref?.path??ref?.file;if(!name||!hex(ref?.sha256)){errors.push('missing-source-file-binding');return null;}try{const value=read(name);if(snapshots.get(name).sha256!==ref.sha256){errors.push('stale-source-file:'+name);return null;}return {name,value};}catch(error){errors.push('unreadable-source-file:'+name);return null;}};
@@ -201,38 +257,50 @@ export function main({root=PROJECT,jobDir='.local/vocabulary-openai/full-2026120
    if(state.kind!=='compact-openai-vocabulary'||state.mode!==manifest.mode||state.lastRun?.stopped!==null||state.humanReviewed!==false||state.publicationApproved!==false)errors.push('invalid-completed-state');
    const offset=(Number(chunk)-1)*manifest.batchSize*5,batch=list(manifest.items).slice(offset,offset+manifest.batchSize*5),items=new Map(batch.map(item=>[item.id??item.word,item]));
    if(!/^\d{4}$/.test(chunk)||!Number.isSafeInteger(offset)||offset<0||completed.input!==batch.length)errors.push('chunk-manifest-slice-mismatch');
-   const outputFile=completed.output,qualityFile='content/quality/openai-full-'+stage+'-'+chunk+'.json';let output=[],quality={};
+   const stateErrors=[...errors],outputFile=completed.output,qualityFile='content/quality/openai-full-'+stage+'-'+chunk+'.json';let output=[],quality={};
    try{output=read(outputFile);coveredProposals.add(outputFile);quality=read(qualityFile);if(quality.stateHash!==objectHash(state)||quality.manifestHash!==objectHash(manifest))errors.push('quality-state-binding-mismatch');}catch{errors.push('missing-output-or-quality-binding');}
    const accepted=list(state.accepted),rejected=list(state.rejected),records=Object.entries(state.records??{}),all=new Map();
    for(const [recordKey,record]of records)for(const [i,entry]of list(record.normalizedEntries).entries())all.set(entry.id,{entry,record,recordKey,pointer:'/records/'+recordKey+'/normalizedEntries/'+i});
    for(const [key,rows]of [['rejected',rejected],['accepted',accepted]])for(const [i,row]of rows.entries())all.set(row.entry.id,{...(all.get(row.entry.id)??{}),entry:row.entry,reportedHash:row.entryHash,pointer:'/'+key+'/'+i+'/entry'});
+   const rawBridgeById=new Map();
+   if(manifest.mode==='repair'&&!stateErrors.length&&batch.some(item=>!all.has(item.id??item.word))&&records.some(([,record])=>savedGenerationEntries(record).entries.length)){
+    const bank=read(jobDir+'/published-bank.json'),metadataFile='.local/common-metadata-adapter.mjs',needsMetadata=manifest.metadata===true||/^(common-|family-)/.test(stage),metadataSourceHash=needsMetadata?sha(fs.readFileSync(projectPath(root,metadataFile))):null;
+    if(needsMetadata)rawBridgeCodeSources.set(metadataFile,{file:metadataFile,sha256:metadataSourceHash});
+    const replay=replayRepairRawBridges({phase:{name:stage,manifest,manifestPath:manifestFile,manifestSHA:evidence(manifestFile).sha256,summary:{...summary,chunks:{[chunk]:completed}},states:{[chunk]:{state,path:stateFile,sha256:evidence(stateFile).sha256}}},publishedBank:bank,metadataSourceHash});
+    for(const bridge of replay.bridges)if(!all.has(bridge.entry.id)){all.set(bridge.entry.id,{entry:bridge.entry,record:state.records[bridge.recordId],recordKey:bridge.recordId,rawBridge:bridge});rawBridgeById.set(bridge.entry.id,bridge);}
+    for(const issue of replay.issues)issues.push({stage,chunk,...issue,reason:'repair-raw-bridge-unverified',detail:issue.reason});
+   }
    chunkInventory.push({stage,chunk,state:evidence(stateFile),summary:evidence(summaryFile),input:batch.length,accepted:accepted.length,rejected:rejected.length,reviewIncomplete:[...all.keys()].filter(id=>!accepted.some(r=>r.entry?.id===id)&&!rejected.some(r=>r.entry?.id===id)).length,missingGeneratedIds:[...items.keys()].filter(id=>!all.has(id))});
    for(const [id,data]of all){
-    const item=items.get(id),ownErrors=[...errors],hash=entryHash(data.entry),a=accepted.filter(row=>row.entry?.id===id),r=rejected.filter(row=>row.entry?.id===id);
+    const rawBridge=rawBridgeById.get(id),item=items.get(id),ownErrors=[...(rawBridge?stateErrors:errors)],hash=entryHash(data.entry),a=accepted.filter(row=>row.entry?.id===id),r=rejected.filter(row=>row.entry?.id===id);
     const acceptance=a.length===1&&!r.length?'accepted':r.length===1&&!a.length?'rejected':'reviewIncomplete';
     if(acceptance==='accepted'&&data.record?.status!=='complete')ownErrors.push('accepted-record-not-complete');
     if(a.length+r.length>1)ownErrors.push('duplicate-state-result');if(a.length+r.length&&data.reportedHash!==hash)ownErrors.push('state-entry-hash-mismatch');
     if(!item||!data.record||!list(data.record.ids).includes(id))ownErrors.push('entry-not-bound-to-record-and-input');
-    const outputs=list(output).filter(e=>e.id===id);if(outputs.length!==1||entryHash(outputs[0])!==hash)ownErrors.push('output-entry-mismatch');
-    const qs=list(quality.entries).filter(e=>e.entryId===id),expectedStatus=acceptance==='accepted'?'machine-accepted':acceptance==='rejected'?'needs-repair':'review-incomplete';if(qs.length!==1||qs[0].entryHash!==hash||qs[0].status!==expectedStatus)ownErrors.push('quality-entry-status-mismatch');
+    const outputs=list(output).filter(e=>e.id===id);if(!rawBridge&&(outputs.length!==1||entryHash(outputs[0])!==hash))ownErrors.push('output-entry-mismatch');
+    const qs=list(quality.entries).filter(e=>e.entryId===id),expectedStatus=acceptance==='accepted'?'machine-accepted':acceptance==='rejected'?'needs-repair':'review-incomplete';if(!rawBridge&&(qs.length!==1||qs[0].entryHash!==hash||qs[0].status!==expectedStatus))ownErrors.push('quality-entry-status-mismatch');
     let originalEntry=null,parentHash=null;
     if(manifest.mode==='repair'){
      originalEntry=item?.existingEntry;parentHash=originalEntry?entryHash(originalEntry):undefined;
      const originals=list(data.record?.originalHashes).filter(row=>row.entryId===id);if(originals.length!==1||originals[0].entryHash!==parentHash||item?.originalEntryHash&&item.originalEntryHash!==parentHash)ownErrors.push('repair-original-hash-mismatch');
     }else if(manifest.mode==='review'){originalEntry=item;parentHash=item?entryHash(item):undefined;if(parentHash!==hash)ownErrors.push('readonly-review-changed-content');}
-    const isCommon=stage.startsWith('common-')||stage==='primary-generation-gaps'&&item?.commonSenseCorrectionSource===commonTargetsFile;
-    const sourceEvidence={...evidence(stateFile),entryPointer:data.pointer,entryHash:hash};
-    candidates.push({candidateKey:stateFile+'#'+id,entry:data.entry,entryHash:hash,parentHash,originalEntry,acceptance,priority:isCommon?'common':'generic',sourceEvidence,evidenceErrors:ownErrors,evidence:{kind:'secondary-state',stage,chunk,mode:manifest.mode,state:evidence(stateFile),manifest:evidence(manifestFile),sourceQueue:evidence(queueFile),sourceQueueInputHash:manifest.inputHash,output:snapshots.has(outputFile)?evidence(outputFile):null,quality:snapshots.has(qualityFile)?evidence(qualityFile):null,originalHashes:list(data.record?.originalHashes),existingEntryHash:originalEntry?entryHash(originalEntry):null,recordStatus:data.record?.status??null,issues:r[0]?.issues??[],errors:r[0]?.errors??[]}});
+    const directCommon=stage.startsWith('common-')||stage==='primary-generation-gaps'&&item?.commonSenseCorrectionSource===commonTargetsFile;let inheritedCommon=null;
+    if(!directCommon){const wrapper=manifest.reviewProjection===true?list(manifest.adapterItems).find(value=>(value.id??value.word)===id):item;try{inheritedCommon=verifyInheritedCommonPriority({root,jobDir,wrapper,commonTargets:common,commonTargetsFile,queueFiles,read,evidence});if(inheritedCommon){const source=inheritedCommon.metadataAdapter,old=inheritedCommonCodeSources.get(source.file);if(old&&old.sha256!==source.sha256)throw Error('common-metadata-source-changed');inheritedCommonCodeSources.set(source.file,source);}}catch(error){inheritedCommon=null;ownErrors.push('unverified-inherited-common-priority:'+error.message);}}
+    const isCommon=directCommon||inheritedCommon!==null;
+    const sourceEvidence=rawBridge?null:{...evidence(stateFile),entryPointer:data.pointer,entryHash:hash};
+    candidates.push({candidateKey:stateFile+'#'+id,entry:data.entry,entryHash:hash,parentHash,originalEntry,acceptance,priority:isCommon?'common':'generic',sourceEvidence,evidenceErrors:ownErrors,evidence:{kind:'secondary-state',stage,chunk,mode:manifest.mode,state:evidence(stateFile),manifest:evidence(manifestFile),sourceQueue:evidence(queueFile),sourceQueueInputHash:manifest.inputHash,...inheritedCommon&&{commonPriorityProvenance:inheritedCommon},...rawBridge&&{rawRecovery:rawBridge.rawRecovery},output:snapshots.has(outputFile)?evidence(outputFile):null,quality:snapshots.has(qualityFile)?evidence(qualityFile):null,originalHashes:list(data.record?.originalHashes),existingEntryHash:originalEntry?entryHash(originalEntry):null,recordStatus:data.record?.status??null,issues:r[0]?.issues??[],errors:r[0]?.errors??[]}});
    }
   }
  }
  for(const file of proposalFiles.filter(file=>!coveredProposals.has(file)))for(const [i,entry]of list(read(file)).entries())candidates.push({candidateKey:file+'#'+i,entry,parentHash:null,priority:'generic',acceptance:'reviewIncomplete',evidenceErrors:['proposal-has-no-completed-state-or-frozen-audit'],evidence:{proposal:evidence(file)}});
  const report=planRevisionInventory({canonicalEntries,protectedIds,candidates,commonTargets:list(common.items),commonMeaningEquivalences}),selections=report.selections;delete report.selections;
  if(commonMeaningEquivalencesFile)report.commonMeaningEquivalences={source:evidence(commonMeaningEquivalencesFile),verifiedMappings:commonMeaningEquivalences.map(row=>({id:row.id,targetHash:row.targetHash,entryHash:row.entryHash,sourceState:row.sourceState})),scope:'Target matching only; acceptance, priority and source content are unchanged.'};
- report.snapshot={createdAt:new Date().toISOString(),jobDir,dispatchMayBeActive:true,onlyCompletedUnlockedChunks:true,commonTargets:snapshots.has(commonTargetsFile)?evidence(commonTargetsFile):null,inputFiles:[...snapshots].map(([file,s])=>({file,sha256:s.sha256,mutableSummary:s.mutable}))};report.chunks=chunkInventory;report.skipped=skipped;report.sourceIssues=issues;
+ report.snapshot={createdAt:new Date().toISOString(),jobDir,dispatchMayBeActive:true,onlyCompletedUnlockedChunks:true,commonTargets:snapshots.has(commonTargetsFile)?evidence(commonTargetsFile):null,inputFiles:[...snapshots].map(([file,s])=>({file,sha256:s.sha256,mutableSummary:s.mutable})),inheritedCommonCodeSources:[...inheritedCommonCodeSources.values()],rawBridgeCodeSources:[...rawBridgeCodeSources.values()]};report.chunks=chunkInventory;report.skipped=skipped;report.sourceIssues=issues;
  const proposalFile=outDir+'/selected-proposals.json',manifest={schema:1,kind:'draft-revision-change-draft',humanReviewed:false,publicationApproved:false,applied:false,changes:selections.map(s=>({id:s.id,targetFile:s.targetFile??insertionTargetFile,proposalFile,originalEntryHash:s.originalEntryHash,newEntryHash:s.newEntryHash,expectedAbsent:s.expectedAbsent,...s.expectedAbsent&&{sourceEvidence:s.sourceEvidence}}))};
  const verify=()=>{
   for(const [name,s]of snapshots)if(!s.mutable&&(!fs.existsSync(s.file)||sha(fs.readFileSync(s.file))!==s.sha256))throw new Error('快照输入已改变，请重建规划：'+name);
+  for(const source of inheritedCommonCodeSources.values())if(sha(fs.readFileSync(projectPath(root,source.file)))!==source.sha256)throw new Error('Common metadata source changed during inventory');
+  for(const source of rawBridgeCodeSources.values())if(sha(fs.readFileSync(projectPath(root,source.file)))!==source.sha256)throw new Error('Raw bridge metadata source changed during inventory');
   if(!equal(files(root,'content/drafts'),canonicalFiles)||!equal(files(root,'content/words'),wordFiles)||!equal(files(root,'content/proposals'),proposalFiles))throw new Error('内容文件清单已改变，请重建规划');
   for(const p of mutableSummaries){const latest=JSON.parse(fs.readFileSync(projectPath(root,p.summaryFile),'utf8'));if(!equal(latest.chunks?.[p.chunk],p.completed))throw new Error('已完成chunk证据已改变');const dir=path.posix.dirname(p.summaryFile)+'/'+p.chunk;if(['state.json.lock','state.lock'].some(name=>fs.existsSync(projectPath(root,dir+'/'+name))))throw new Error('已完成chunk意外获得锁');}
  };verify();

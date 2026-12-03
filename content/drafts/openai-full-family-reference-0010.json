@@ -1,0 +1,182 @@
+[
+  {
+    "id": "including",
+    "word": "including",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɪnˈkluːdɪŋ/",
+      "us": "/ɪnˈkluːdɪŋ/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "including",
+        "pos": "prep.",
+        "meaning": "包括",
+        "contexts": [
+          {
+            "cloze": "The total is ten dollars, ____ a two-dollar fee already counted in that total.",
+            "translation": "总额为十美元，包括一笔已计入总额的两美元费用。",
+            "level": 1
+          },
+          {
+            "cloze": "Exactly four people attended, ____ Mia, who was one of those four.",
+            "translation": "恰好有四人出席，包括米娅，她是这四人之一。",
+            "level": 2
+          },
+          {
+            "cloze": "The pack holds three cards, ____ the ace, which counts as one of the three.",
+            "translation": "这包里有三张牌，包括那张幺点牌，它算在这三张之内。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "without",
+          "among",
+          "amongst"
+        ],
+        "collocations": [
+          "including tax",
+          "including postage",
+          "including children"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "increasingly",
+    "word": "increasingly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɪnˈkriːsɪŋli/",
+      "us": "/ɪnˈkriːsɪŋli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "increasingly",
+        "pos": "adv.",
+        "meaning": "逐渐地",
+        "contexts": [
+          {
+            "cloze": "Each month brought an ____ large bill, rising from ten dollars to fifty without any decrease.",
+            "translation": "每个月的账单金额逐渐增大，从十美元涨到五十美元，期间从未减少。",
+            "level": 1
+          },
+          {
+            "cloze": "The hikers followed an ____ narrow path; each bend reduced its width, eventually forcing single-file walking.",
+            "translation": "徒步者沿着一条逐渐变窄的小路前行；每转一个弯，路就更窄一些，最后只能排成一列行走。",
+            "level": 2
+          },
+          {
+            "cloze": "We faced an ____ serious shortage: supplies fell every week, while demand kept rising.",
+            "translation": "我们面临着逐渐加重的短缺：供应量每周都在下降，而需求却持续上升。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "rarely",
+          "too",
+          "soon"
+        ],
+        "collocations": [
+          "increasingly large",
+          "increasingly narrow",
+          "increasingly serious"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "incredibly",
+    "word": "incredibly",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɪnˈkredəbli/",
+      "us": "/ɪnˈkredəbli/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "incredibly",
+        "pos": "adv.",
+        "meaning": "不能相信地",
+        "contexts": [
+          {
+            "cloze": "____, her single ticket won yesterday's one-off lottery against billion-to-one odds.",
+            "translation": "难以置信的是，昨天那场仅举行一次的彩票抽奖中，她仅有的一张彩票竟然中了奖，尽管中奖概率只有十亿分之一。",
+            "level": 1
+          },
+          {
+            "cloze": "____, everyone survived yesterday's plane crash without injury, although the entire cabin was crushed.",
+            "translation": "难以置信的是，尽管整个机舱都被压毁了，昨天那场空难中的所有人却都毫发无伤地幸存下来。",
+            "level": 2
+          },
+          {
+            "cloze": "____, the vase survived its single hundred-foot fall without a crack, despite being thin glass.",
+            "translation": "难以置信的是，这只薄玻璃花瓶从一百英尺高处摔落了一次，竟然连一条裂纹都没有。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "never",
+          "extremely",
+          "oftentimes"
+        ],
+        "collocations": [
+          "incredibly, nobody was hurt",
+          "incredibly, she survived",
+          "incredibly, it still worked"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "indoors",
+    "word": "indoors",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌɪnˈdɔːz/",
+      "us": "/ˌɪnˈdɔːrz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "indoors",
+        "pos": "adv.",
+        "meaning": "在户内",
+        "contexts": [
+          {
+            "cloze": "The children are ____ in a ground-floor classroom, not outside in the playground.",
+            "translation": "孩子们在一楼的教室内，不在外面的操场上。",
+            "level": 1
+          },
+          {
+            "cloze": "The lunch guests are ____ in a ground-floor dining room, not outside on the terrace.",
+            "translation": "来吃午饭的客人在一楼的餐厅内，不在外面的露台上。",
+            "level": 2
+          },
+          {
+            "cloze": "Please remain ____ in this ground-floor hall; its walls and roof keep the storm outside.",
+            "translation": "请留在这间一楼的大厅内；大厅的墙壁和屋顶能遮挡外面的暴风雨。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "aloft",
+          "atop",
+          "gradually"
+        ],
+        "collocations": [
+          "stay indoors",
+          "remain indoors",
+          "play indoors"
+        ]
+      }
+    ]
+  }
+]

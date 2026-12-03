@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "stage": "secondary-closeout-repair-published-plain-9d953b76",
+  "chunk": "0006",
+  "manifestHash": "779c096622a58e612fbfc34590842c0790a26301382cb60a3817323b28dfce23",
+  "stateHash": "3a7e53e90c06f585c97a9cd8263188de21537ba1660c29c1d6df0234837083c1",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": false,
+  "entries": [
+    {
+      "entryId": "cafeteria",
+      "entryHash": "1c2e6ef68e91262c9a9d936945b74dd7321ce5d9174fb21ef38bbbae5cbf36a3",
+      "status": "machine-accepted",
+      "sourceRefs": [],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "climate",
+      "entryHash": "e8a2f5698007bbd47905016f8c397312fbd62516202ecd0f412feeb417502bdf",
+      "status": "machine-accepted",
+      "sourceRefs": [],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "diplomat",
+      "entryHash": "af64ca2ba4dd4d05f6275584278d668d6b768821afdc7905493b84f7ab0f51a6",
+      "status": "machine-accepted",
+      "sourceRefs": [],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "disorder",
+      "entryHash": "b046e1e52aa2aa2211eb72ddbd1a5ecad15a6407915d82aa5c37494d104ff757",
+      "status": "machine-accepted",
+      "sourceRefs": [],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "elbow",
+      "entryHash": "cbac73fc82c1e1f58a151905d72e945555333319a2b2d5a924ccf7f8ee3c95ad",
+      "status": "machine-accepted",
+      "sourceRefs": [],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "file",
+      "entryHash": "8adb41ad9369eabccc41f6b335bf672ab397b41f76e273113c642300e72fb1d9",
+      "status": "machine-accepted",
+      "sourceRefs": [],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "spy",
+      "entryHash": "f0c8a4d6b5a8a8ba0c0a609662291a0d7d6ab7d50a7e46e848189dfc72971703",
+      "status": "machine-accepted",
+      "sourceRefs": [],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "stack",
+      "entryHash": "9513cf5c323e7fbf75364a59161e2992437fe314f1236b91e78da9a8567f7e96",
+      "status": "machine-accepted",
+      "sourceRefs": [],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "celsius",
+      "entryHash": "467a782740de0f592be505500798c65e9489c89004cc75c01a23c4312fb7aeae",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00798",
+          "bookId": "cet4",
+          "scopeStatus": "extracted-count-review",
+          "raw": "Celsius/Ｇcius",
+          "headword": "Celsius",
+          "variants": [
+            "Celcius"
+          ],
+          "homograph": null,
+          "page": 34,
+          "pdfPage": 39,
+          "grade": "cet4",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "Celsius/-cius",
+            "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "entryId": "cet-english-2016:00798",
+          "bookId": "cet6",
+          "scopeStatus": "extracted-count-review",
+          "raw": "Celsius/Ｇcius",
+          "headword": "Celsius",
+          "variants": [
+            "Celcius"
+          ],
+          "homograph": null,
+          "page": 34,
+          "pdfPage": 39,
+          "grade": "cet4",
+          "editorialCorrection": {
+            "status": "needs-review",
+            "sourceForm": "Celsius/-cius",
+            "issue": "The printed suffix alternative produces a questionable spelling. Preserve the source form and require editorial review; do not silently correct it."
+          }
+        }
+      ],
+      "requiresClosure": false
+    },
+    {
+      "entryId": "shelf",
+      "entryHash": "a1eb154d19559c642261926910bb97d8243ac9315aae5b36d47fc4dc9dc5d6d4",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:04266",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04266",
+          "raw": "shelf",
+          "headword": "shelf",
+          "page": 117,
+          "pdfPage": 122,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04266",
+            "raw": "shelf",
+            "headword": "shelf",
+            "page": 117,
+            "pdfPage": 122,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:04266",
+          "scopeStatus": "extracted-count-review",
+          "id": "cet-english-2016:04266",
+          "raw": "shelf",
+          "headword": "shelf",
+          "page": 117,
+          "pdfPage": 122,
+          "grade": "cet4",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "cet-english-2016:04266",
+            "raw": "shelf",
+            "headword": "shelf",
+            "page": 117,
+            "pdfPage": 122,
+            "grade": "cet4",
+            "variants": [],
+            "homograph": null
+          }
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:02363",
+          "scopeStatus": "extracted",
+          "id": "hvet-english-2021:02363",
+          "raw": "*shelf",
+          "headword": "shelf",
+          "page": 51,
+          "pdfPage": 53,
+          "grade": "foundation",
+          "variants": [],
+          "homograph": null,
+          "sourceRow": {
+            "id": "hvet-english-2021:02363",
+            "raw": "*shelf",
+            "headword": "shelf",
+            "page": 51,
+            "pdfPage": 53,
+            "grade": "foundation",
+            "variants": [],
+            "homograph": null
+          }
+        }
+      ],
+      "requiresClosure": false
+    }
+  ]
+}

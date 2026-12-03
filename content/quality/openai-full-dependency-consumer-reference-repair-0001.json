@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "stage": "dependency-consumer-reference-repair",
+  "chunk": "0001",
+  "manifestHash": "8cbbfcb28be9fad0fa1593960e0b7e0da108305e5a5a0435c29e0c5d274532e7",
+  "stateHash": "fc4b76529f8e7f2fa820107919f45df8a4689fa1766bbbb13ba93ae66a5e140f",
+  "provisional": false,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "requiresClosure": true,
+  "entries": [
+    {
+      "entryId": "according_to",
+      "entryHash": "c2118abe817df1c2f82391721a6fdaa9764d941cf13b990b7968daf7f882a633",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:00035",
+          "scopeStatus": "extracted-count-review",
+          "role": "primary",
+          "raw": "according to",
+          "headword": "according to",
+          "variants": [],
+          "homograph": null,
+          "page": 16,
+          "pdfPage": 21
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:00035",
+          "scopeStatus": "extracted-count-review",
+          "role": "primary",
+          "raw": "according to",
+          "headword": "according to",
+          "variants": [],
+          "homograph": null,
+          "page": 16,
+          "pdfPage": 21
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "aloud",
+      "entryHash": "3f84ad262c8d1ffc624218a1be62ca055cf5bc96a21f20b967accade8d5c1f60",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:00159",
+          "scopeStatus": "extracted-count-review",
+          "role": "primary",
+          "raw": "aloud",
+          "headword": "aloud",
+          "variants": [],
+          "homograph": null,
+          "page": 19,
+          "pdfPage": 24
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:00159",
+          "scopeStatus": "extracted-count-review",
+          "role": "primary",
+          "raw": "aloud",
+          "headword": "aloud",
+          "variants": [],
+          "homograph": null,
+          "page": 19,
+          "pdfPage": 24
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:00091",
+          "scopeStatus": "extracted",
+          "role": "primary",
+          "raw": "aloud",
+          "headword": "aloud",
+          "variants": [],
+          "homograph": null,
+          "page": 22,
+          "pdfPage": 24
+        }
+      ],
+      "requiresClosure": true
+    },
+    {
+      "entryId": "badly",
+      "entryHash": "b8f8d5be6e97b6e9c0ce6bec3b6ffcfd2dc5b3cf3298e15c018c35a49a95d356",
+      "status": "machine-accepted",
+      "sourceRefs": [
+        {
+          "scopeId": "cet4-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet4",
+          "entryId": "cet-english-2016:00387",
+          "scopeStatus": "extracted-count-review",
+          "role": "primary",
+          "raw": "badly",
+          "headword": "badly",
+          "variants": [],
+          "homograph": null,
+          "page": 25,
+          "pdfPage": 30
+        },
+        {
+          "scopeId": "cet6-full-2016",
+          "sourceId": "cet-english-2016",
+          "bookId": "cet6",
+          "entryId": "cet-english-2016:00387",
+          "scopeStatus": "extracted-count-review",
+          "role": "primary",
+          "raw": "badly",
+          "headword": "badly",
+          "variants": [],
+          "homograph": null,
+          "page": 25,
+          "pdfPage": 30
+        },
+        {
+          "scopeId": "hvet-english-2021",
+          "sourceId": "hvet-english-2021",
+          "bookId": "gd-upgrade",
+          "entryId": "hvet-english-2021:00215",
+          "scopeStatus": "extracted",
+          "role": "primary",
+          "raw": "badly",
+          "headword": "badly",
+          "variants": [],
+          "homograph": null,
+          "page": 23,
+          "pdfPage": 25
+        }
+      ],
+      "requiresClosure": true
+    }
+  ]
+}

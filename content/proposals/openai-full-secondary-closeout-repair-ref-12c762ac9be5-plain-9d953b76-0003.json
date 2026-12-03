@@ -1,0 +1,227 @@
+[
+  {
+    "id": "himself",
+    "word": "himself",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/hɪmˈself/",
+      "us": "/hɪmˈsɛlf/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "himself",
+        "pos": "pron.",
+        "meaning": "他自己",
+        "contexts": [
+          {
+            "cloze": "The boy ____ carried every box upstairs; nobody helped with the lifting.",
+            "translation": "男孩自己把每个箱子都搬上了楼，没有人帮忙搬运。",
+            "level": 1
+          },
+          {
+            "cloze": "The man ____ signed his name; no assistant signed it for him.",
+            "translation": "那名男子自己签了名，没有助手代他签字。",
+            "level": 2
+          },
+          {
+            "cloze": "The boy did his homework all by ____, without anyone helping him.",
+            "translation": "男孩完全靠自己完成了家庭作业，没有任何人帮助他。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "oneself",
+          "itself",
+          "someone"
+        ],
+        "collocations": [
+          "by himself",
+          "introduce himself",
+          "look at himself"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "me",
+    "word": "me",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/miː/",
+      "us": "/miː/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "me",
+        "pos": "pron.",
+        "meaning": "我",
+        "contexts": [
+          {
+            "cloze": "The teacher gave the prize to ____, her only male pupil; I alone won.",
+            "translation": "老师把奖品给了我这个她唯一的男学生；只有我获奖了。",
+            "level": 1
+          },
+          {
+            "cloze": "She addressed the envelope to ____, her father; I recognized my own name.",
+            "translation": "她在信封上写下了我这个父亲的收件地址；我认出了自己的名字。",
+            "level": 2
+          },
+          {
+            "cloze": "They chose ____, the only boy present; I was the sole person selected.",
+            "translation": "他们选中了我这个在场唯一的男孩；我是唯一入选的人。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "her",
+          "everyone",
+          "we"
+        ],
+        "collocations": [
+          "to me",
+          "for me",
+          "with me"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "myself",
+    "word": "myself",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/maɪˈself/",
+      "us": "/maɪˈself/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "myself",
+        "pos": "pron.",
+        "meaning": "我自己",
+        "contexts": [
+          {
+            "cloze": "I ____ baked this bread from scratch; nobody helped me.",
+            "translation": "这面包是我自己从头做的，没有人帮忙。",
+            "level": 1
+          },
+          {
+            "cloze": "I repaired the broken lock ____; no locksmith did any work.",
+            "translation": "坏锁是我自己修好的，锁匠一点也没参与。",
+            "level": 2
+          },
+          {
+            "cloze": "I ____ wrote every line of this poem, without anyone else's help.",
+            "translation": "这首诗的每一行都是我自己写的，没有任何人帮忙。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "me",
+          "she",
+          "yours"
+        ],
+        "collocations": [
+          "I myself",
+          "do it myself",
+          "make it myself"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "please",
+    "word": "please",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/pliːz/",
+      "us": "/pliːz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "please",
+        "pos": "adv.",
+        "meaning": "请",
+        "contexts": [
+          {
+            "cloze": "'Yes, ____' politely accepts an offer, without hesitation; 'No, thank you' politely refuses it.",
+            "translation": "“好的，请给我吧”是毫不犹豫地礼貌接受提议的说法；“不用了，谢谢”则是礼貌拒绝。",
+            "level": 1
+          },
+          {
+            "cloze": "Pretty ____, with sugar on top; I am politely begging you to agree.",
+            "translation": "求求你啦，拜托拜托；我正客客气气地恳求你答应。",
+            "level": 2
+          },
+          {
+            "cloze": "Children learn to say '____' when requesting something; it rhymes with 'cheese'.",
+            "translation": "孩子们学着在请求东西时说“请”；这个词与表示奶酪的词押韵。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "maybe",
+          "very",
+          "furthermore"
+        ],
+        "collocations": [
+          "please help me",
+          "yes, please",
+          "please sit down"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "seventy",
+    "word": "seventy",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsevənti/",
+      "us": "/ˈsevənti/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "seventy",
+        "pos": "num.",
+        "meaning": "七十",
+        "contexts": [
+          {
+            "cloze": "Grandma is ____ today; she was born seven decades ago and was sixty-nine yesterday.",
+            "translation": "奶奶今天七十岁；她出生于七十年前，昨天还是六十九岁。",
+            "level": 1
+          },
+          {
+            "cloze": "We packed ____ eggs: seven full cartons of ten, exactly ten fewer than eighty.",
+            "translation": "我们装好了七十个鸡蛋：整整七盒，每盒十个，正好比八十个少十个。",
+            "level": 2
+          },
+          {
+            "cloze": "The speedometer showed ____ miles per hour, halfway between sixty and eighty and twice thirty-five.",
+            "translation": "速度表显示时速七十英里，正好在六十与八十之间，也是三十五的两倍。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "sixty",
+          "eighty",
+          "nineteen"
+        ],
+        "collocations": [
+          "seventy years old",
+          "seventy percent",
+          "seventy people"
+        ]
+      }
+    ]
+  }
+]
