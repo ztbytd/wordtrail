@@ -161,6 +161,7 @@ export function parseReviewBatchArgs(argv){
  for(const name of ['inputFile','stateFile','costLedger'])if(result[name])result[name]=path.resolve(result[name]);return result;
 }
 export async function main(argv=process.argv.slice(2),env=process.env,{fetch=globalThis.fetch,log=value=>console.log(JSON.stringify(value))}={}){
+ if(env.WORDTRAIL_AI_PROVIDER==='openai')throw new Error('OpenAI配置请使用generate-vocabulary-openai.mjs；旧逐词矩阵复核已禁用');
  const args=parseReviewBatchArgs(argv);if(!env.WORDTRAIL_AI_KEY)throw new Error('需要 WORDTRAIL_AI_KEY；使用 node --env-file=.local/content.env 加载本机接口配置');
  if(fs.statSync(args.inputFile).size>16*1024*1024)throw new Error('草稿批次超过16 MiB');
  const entries=inputEntries(JSON.parse(fs.readFileSync(args.inputFile,'utf8'))),c=catalog();

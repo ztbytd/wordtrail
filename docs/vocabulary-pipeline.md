@@ -2,6 +2,32 @@
 
 本流程把来源范围、词典参考、未审草稿和已发布课程分开保存。生成任务不会修改课程，自动复核不会产生人工审校记录。
 
+## 当前 OpenAI 生成流程
+
+当前本机接口已切为 OpenAI，使用 `gpt-6.1-sol`，中等推理，并发上限5，每批最多5词。密钥仅在被 Git 忽略的 `.local/content.env` 中；不修改 Codex 登录方式或订阅配置。旧逐词生成和长矩阵复核入口遇到 OpenAI 配置会直接拒绝调用。
+
+新入口为 `scripts/generate-vocabulary-openai.mjs`。先准备明确单一常用义的输入，每词给出 `id`、`word`、`pos`、`meaning`、`hint` 和来源引用；词典的其他意思不会覆盖显式 `meaning`。可提供每词独立的 `candidateIds` 子池，所有候选必须为已发布且同词性的可解析义项。参考词典数据不会直接变成已审干扰项。
+
+```powershell
+node --env-file=.local/content.env scripts/generate-vocabulary-openai.mjs --input .local/vocabulary-openai/pilot-new-10.json --run-dir .local/vocabulary-openai/sol-new-run --ledger .local/vocabulary-openai/sol-cost-usd.json --mode generate --limit 5 --concurrency 5 --max-usd 0.10 --max-requests 8 --max-tokens 40000
+```
+
+每批只生成一次，先在本机检查结构、释义、候选依赖和重复内容，合格项再进行一次紧凑英文盲审。盲审隐藏答案、中文与原词条ID，每句返回全部可成立选项的短ID，只对异常给简短理由。缺选项、重复判断或多答案均阻止接受，不再逐选项输出长篇判定理由。失败保留原输出和问题，不自动重复生成；少量题目通过不能作为全量正确率依据。
+
+输出仅保存在运行目录的 `state.json`、`accepted.json`、`rejected.json` 中。`--mode repair` 需要输入原 `existingEntry` 和简短 `repairIssues`，只产生修复提案，保留原ID、类型、大小写规则、变体和版本，不覆盖原草稿。并发提交前再次对全部已接受内容检查重复；状态绑定输入、批次大小、协议、模型与价格。`--resume` 复用已存生成/复核响应，不能靠改批次大小重新收费；导出丢失时从状态恢复。
+
+美元账本独立于旧 DeepSeek 人民币账本，使用微美元整数和每请求向上取整。以官方2026-12-03价格为依据，标准输入为2美元/百万Token、输出10美元/百万Token，预留与估算按含缓存写入上界的输入2.5美元计算，忽略缓存折扣，详见 [GPT-6.1 Sol](https://developers.openai.com/api/docs/models/gpt-6.1-sol)。费用字段为估算上界，不是实际账单。
+
+本次验证累计硬上限为US$0.10，所有小批运行共享同一美元账本。五并发共享请求数、Token和费用预留；预算暂被在途请求占用时等待结算，真实不足则暂停，不自动加额。缺usage、断线和崩溃预留保守计入。续跑不得换账本、提高上限、修改价格或回滚已记录费用；现存锁需要先核实进程再恢复。HTTP400/401/402/429停止新增调用。旧账本与旧状态保持原样，不能用新建账本绕过同一预算。
+
+首批 Sol 实测5词，生成和复核合计2次请求、5396个Token，累计费用估算上界US$0.03089。语言小样本逐句检查和教学干扰质量分别记录；原始结果全部复用同一三元组干扰项，已据此增加每词子池与重复三元组门禁。原始证据保留，未发布为正式课程。后续真实验证仍共用本次US$0.10上限。
+
+第二轮只验证一个有独立子池的动词。两轮共4次请求、7500个Token，累计估算上界US$0.042758，无在途预留，随后停止付费调用。独立审查发现 `hire` 在免费器材租借语境也可能成立，模型紧凑复核未检出；该词按错误候选返修，不能把模型接受数等同于题目全部正确。内容编辑修订与机器原始输出分别留证，均未标人工批准。
+
+六词已离线编辑修订，共18条语境，54次候选替换复核；严格校验为0错误、0警告。草稿位于 `content/drafts/openai-sol-pilot-20261203.json`，来源和调用快照见 `content/quality/openai-sol-generation-20261203.json`，原/新哈希与修订检查见 `openai-sol-editorial-repairs-20261203.json`。这些是小样本制作证据，正式课程仍为原有575个独立义项。
+
+以下 DeepSeek 运行记录与命令用于历史状态对账。当前 OpenAI 配置应使用上面的新入口，不恢复旧批量调用。
+
 已有草稿可用 `scripts/review-vocabulary-batch.mjs --input <批次.json> --limit 10 --state .local/vocabulary-review/state.json --max-requests 60 --max-tokens 250000` 只读复核；使用 `node --env-file=.local/content.env` 加载本机接口配置。也可用 `--ids a,b` 选择词条，不能与 `--limit` 同用。固定使用 deepseek-flash，默认并发3，现代复核分别保存元数据检查和英文盲审证据，结果均标记非人工审校。
 
 复核可显式添加 `--max-cost-cny <批准额度> --cost-ledger <生成任务正在使用的同一账本路径>`。CNY状态绑定账本路径和批准上限，`--resume` 必须保留同一账本且不得提额；漏参数、换账本或账本缺失都会拒绝。内容哈希或复核协议变化时重审，旧结果保留在history；同哈希的error/invalid-review须加 `--retry-failed` 重试。费用估计快照与实际HTTP请求分开计数。

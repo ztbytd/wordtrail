@@ -1,0 +1,373 @@
+{
+  "schema": 1,
+  "kind": "openai-vocabulary-production-snapshot",
+  "date": "2026-12-03",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "configuredConcurrency": 5,
+  "actualLiveBatchSizes": [
+    5,
+    1
+  ],
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "usage": {
+    "requests": 4,
+    "promptTokens": 4299,
+    "completionTokens": 3201,
+    "unknownTokens": 0,
+    "totalTokens": 7500
+  },
+  "cost": {
+    "currency": "USD",
+    "kind": "estimated-upper-bound-not-actual-bill",
+    "estimatedUpperBoundUsd": 0.042758,
+    "reservations": 0,
+    "inputUsdPerMillionUpperBound": 2.5,
+    "outputUsdPerMillion": 10,
+    "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+    "pilotHardCapUsd": 0.1
+  },
+  "runs": [
+    {
+      "runId": "sol-pilot-new-20261203",
+      "model": "gpt-6.1-sol",
+      "configuredConcurrency": 5,
+      "entryCount": 5,
+      "mode": "generate",
+      "protocolHash": "3a94014a7be2562af086c1d16ec9e4742910f1bc60b30b573977c22a5390ff59",
+      "queueFingerprint": "468219b1bbe7cf43585204d91766f386958ea1453ebbfab018f0e4c2786ca7ed",
+      "evidence": [
+        {
+          "path": ".local/vocabulary-openai/sol-pilot-new-20261203/state.json",
+          "sha256": "1f7821390a16cc50694a36b38f068bda8dfbea12c39c749cf0d7d5e01b8823f4"
+        },
+        {
+          "path": ".local/vocabulary-openai/sol-pilot-new-20261203/accepted.json",
+          "sha256": "daba945031c9ac1ea535196d0076c88970d67a8fb681249f664fc0468a99bc0f"
+        },
+        {
+          "path": ".local/vocabulary-openai/sol-pilot-new-20261203/rejected.json",
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        }
+      ],
+      "entries": [
+        {
+          "id": "basket",
+          "entryHash": "04923556a237404944e37b48017518517f2cd3637ae01638db311f0199b6b2cb",
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:00433",
+              "bookId": "cet4",
+              "raw": "basket",
+              "homograph": null,
+              "page": 26,
+              "pdfPage": 31,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:00433",
+              "bookId": "cet6",
+              "raw": "basket",
+              "homograph": null,
+              "page": 26,
+              "pdfPage": 31,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "sourceId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00238",
+              "bookId": "gd-upgrade",
+              "raw": "basket",
+              "homograph": null,
+              "page": 24,
+              "pdfPage": 26,
+              "grade": "entry"
+            }
+          ],
+          "humanReviewed": false
+        },
+        {
+          "id": "ceiling",
+          "entryHash": "48f2cdaf20294f1108e8c4648b5adb3c76fb6049d16383333e69a6bbf56f7945",
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:00792",
+              "bookId": "cet4",
+              "raw": "ceiling",
+              "homograph": null,
+              "page": 34,
+              "pdfPage": 39,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:00792",
+              "bookId": "cet6",
+              "raw": "ceiling",
+              "homograph": null,
+              "page": 34,
+              "pdfPage": 39,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "sourceId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00441",
+              "bookId": "gd-upgrade",
+              "raw": "ceiling",
+              "homograph": null,
+              "page": 26,
+              "pdfPage": 28,
+              "grade": "entry"
+            }
+          ],
+          "humanReviewed": false
+        },
+        {
+          "id": "elephant",
+          "entryHash": "41094cee46896023f1796d0e2328a110204339bba4156720c8fa045e2bbe166d",
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:01666",
+              "bookId": "cet4",
+              "raw": "elephant",
+              "homograph": null,
+              "page": 55,
+              "pdfPage": 60,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:01666",
+              "bookId": "cet6",
+              "raw": "elephant",
+              "homograph": null,
+              "page": 55,
+              "pdfPage": 60,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "sourceId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00891",
+              "bookId": "gd-upgrade",
+              "raw": "elephant",
+              "homograph": null,
+              "page": 32,
+              "pdfPage": 34,
+              "grade": "entry"
+            }
+          ],
+          "humanReviewed": false
+        },
+        {
+          "id": "flour",
+          "entryHash": "8e47456f7f3e454af79d42e997caeb16980667d377db2cd6c11958432c4e0c05",
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:01992",
+              "bookId": "cet4",
+              "raw": "flour",
+              "homograph": null,
+              "page": 63,
+              "pdfPage": 68,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:01992",
+              "bookId": "cet6",
+              "raw": "flour",
+              "homograph": null,
+              "page": 63,
+              "pdfPage": 68,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "sourceId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01069",
+              "bookId": "gd-upgrade",
+              "raw": "*flour",
+              "homograph": null,
+              "page": 34,
+              "pdfPage": 36,
+              "grade": "foundation"
+            }
+          ],
+          "humanReviewed": false
+        },
+        {
+          "id": "factory",
+          "entryHash": "cb6af12efefc06048cd589ded2805d5d3be9d8334aff59f7ec869de998892961",
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:01873",
+              "bookId": "cet4",
+              "raw": "factory",
+              "homograph": null,
+              "page": 60,
+              "pdfPage": 65,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:01873",
+              "bookId": "cet6",
+              "raw": "factory",
+              "homograph": null,
+              "page": 60,
+              "pdfPage": 65,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "sourceId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:01000",
+              "bookId": "gd-upgrade",
+              "raw": "factory",
+              "homograph": null,
+              "page": 34,
+              "pdfPage": 36,
+              "grade": "entry"
+            }
+          ],
+          "humanReviewed": false
+        }
+      ],
+      "result": {
+        "at": 1796263488076,
+        "stopped": null,
+        "accepted": 5,
+        "rejected": 0,
+        "pending": 0
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    },
+    {
+      "runId": "sol-pilot-curated-20261203",
+      "model": "gpt-6.1-sol",
+      "configuredConcurrency": 5,
+      "entryCount": 1,
+      "mode": "generate",
+      "protocolHash": "579eace5307bcdaca0fef8035d6f441af716e7fc1d3a33d030fb1234073399d8",
+      "queueFingerprint": "29c792bcc722339f2b9fb64fcc5fb55bd503494904c98ea849b7a541a788deb4",
+      "evidence": [
+        {
+          "path": ".local/vocabulary-openai/sol-pilot-curated-20261203/state.json",
+          "sha256": "22efc4a7ecc989240e3dcb44501d19c2146363c29e2df5d095385990d1a6ca2c"
+        },
+        {
+          "path": ".local/vocabulary-openai/sol-pilot-curated-20261203/accepted.json",
+          "sha256": "be26b5755789c8974e6df64add14f1133c423ff73f4a7c24dece4824e564e680"
+        },
+        {
+          "path": ".local/vocabulary-openai/sol-pilot-curated-20261203/rejected.json",
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        }
+      ],
+      "entries": [
+        {
+          "id": "borrow",
+          "entryHash": "35fe651844f0e6a01745fee5138715b5fe8aae660ac98215d3193b747fc851c2",
+          "sourceRefs": [
+            {
+              "scopeId": "cet4-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:00582",
+              "bookId": "cet4",
+              "raw": "borrow",
+              "homograph": null,
+              "page": 29,
+              "pdfPage": 34,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "cet6-full-2016",
+              "sourceId": "cet-english-2016",
+              "entryId": "cet-english-2016:00582",
+              "bookId": "cet6",
+              "raw": "borrow",
+              "homograph": null,
+              "page": 29,
+              "pdfPage": 34,
+              "grade": "cet4"
+            },
+            {
+              "scopeId": "hvet-english-2021",
+              "sourceId": "hvet-english-2021",
+              "entryId": "hvet-english-2021:00326",
+              "bookId": "gd-upgrade",
+              "raw": "borrow",
+              "homograph": null,
+              "page": 25,
+              "pdfPage": 27,
+              "grade": "entry"
+            }
+          ],
+          "humanReviewed": false
+        }
+      ],
+      "result": {
+        "at": 1796263943158,
+        "stopped": null,
+        "accepted": 1,
+        "rejected": 0,
+        "pending": 0
+      },
+      "humanReviewed": false,
+      "publicationApproved": false
+    }
+  ],
+  "quality": {
+    "originalFiveEntryReview": "content/quality/openai-sol-pilot-20261203-agent-review.json",
+    "originalFiveEntryTeachingIssue": "Repeated weak abstract distractors; per-word curated pools and nonrepeated triplets added afterward.",
+    "curatedOneEntryIssue": "Model missed a natural free-hire reading. The hire distractor requires editorial replacement.",
+    "editorialRevisions": "content/quality/openai-sol-editorial-repairs-20261203.json"
+  },
+  "verification": {
+    "fullRegressionTests": 530,
+    "passed": 530,
+    "skipped": 0,
+    "build": "passed",
+    "publishedUniqueSenses": 575,
+    "paidCallsStopped": true,
+    "secretConfigurationCommitted": false,
+    "productionDeployed": false
+  },
+  "limitations": [
+    "These are two small non-random batches, not an overall quality or cost estimate for all examination words.",
+    "The concurrency setting is five. The live trials each contained only one batch; five simultaneous requests were verified by local mock tests, not claimed for these live trials.",
+    "Source scope and human publication gates remain in force. No machine or agent review is human approval.",
+    "Original model outputs remain unchanged in the local audit files; later editorial content has distinct hashes."
+  ],
+  "editorialContent": {
+    "path": "content/drafts/openai-sol-pilot-20261203.json",
+    "sha256": "8e9f6f3d8077a576c15adcc5d6fcd16d7da0dbe9eecc9233ca3b1eda2149fce6",
+    "entries": 6,
+    "contexts": 18,
+    "strictErrors": 0,
+    "strictWarnings": 0,
+    "humanReviewed": false,
+    "publicationApproved": false
+  }
+}

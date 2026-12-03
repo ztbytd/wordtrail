@@ -1,0 +1,1221 @@
+{
+  "schema": 1,
+  "kind": "agent-editorial-revision",
+  "revisionDate": "2026-12-03",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "paidApiCalls": 0,
+  "sources": [
+    {
+      "path": ".local/vocabulary-openai/sol-pilot-new-20261203/accepted.json",
+      "sha256": "daba945031c9ac1ea535196d0076c88970d67a8fb681249f664fc0468a99bc0f",
+      "modified": false
+    },
+    {
+      "path": ".local/vocabulary-openai/sol-pilot-new-20261203/state.json",
+      "sha256": "1f7821390a16cc50694a36b38f068bda8dfbea12c39c749cf0d7d5e01b8823f4",
+      "modified": false
+    },
+    {
+      "path": ".local/vocabulary-openai/sol-pilot-curated-20261203/accepted.json",
+      "sha256": "be26b5755789c8974e6df64add14f1133c423ff73f4a7c24dece4824e564e680",
+      "modified": false
+    },
+    {
+      "path": ".local/vocabulary-openai/sol-pilot-curated-20261203/state.json",
+      "sha256": "22efc4a7ecc989240e3dcb44501d19c2146363c29e2df5d095385990d1a6ca2c",
+      "modified": false
+    }
+  ],
+  "target": {
+    "path": "content/drafts/openai-sol-pilot-20261203.json",
+    "status": "draft"
+  },
+  "hashAlgorithm": "sha256-canonical-entry-excluding-status",
+  "method": {
+    "generation": "从原始accepted克隆条目，仅编辑独立新draft中的语境、译文和干扰项；不改原始accepted/state。",
+    "checks": [
+      "checkReadyDraft带全部6条batchEntries",
+      "严格checkDraft带published和其余5个新draft",
+      "validateEntries",
+      "逐句完整替换54项",
+      "英文6至18词与ASCII半角标点",
+      "published中文释义及同POS",
+      "a/an不直接限定答案",
+      "所有要求保留的元数据深比较"
+    ],
+    "uniqueness": "只判断英文通常自然读法，不以中文译文或目标提示排除；不额外发明品牌、道具、特殊加工或临时兼用身份。",
+    "externalApiCalls": 0,
+    "apiCallsNowStopped": true
+  },
+  "summary": {
+    "entries": 6,
+    "contexts": 18,
+    "distractorSubstitutions": 54,
+    "originalBorrowSubstitutions": 9,
+    "originalBorrowConfirmedAlternativeContexts": [
+      "borrow:C3"
+    ],
+    "originalBorrowPossibleAlternativeContexts": [
+      "borrow:C1",
+      "borrow:C2"
+    ],
+    "newConfirmedOrdinarySecondAnswers": 0,
+    "strictValidationErrors": 0,
+    "unresolvedPublishedLabels": 0,
+    "englishWordCounts": [
+      14,
+      14,
+      14,
+      15,
+      14,
+      15,
+      16,
+      14,
+      10,
+      12,
+      14,
+      15,
+      15,
+      16,
+      12,
+      12,
+      14,
+      14
+    ],
+    "humanReviewed": false,
+    "publicationApproved": false
+  },
+  "machineFalseNegative": {
+    "entryId": "borrow",
+    "originalHash": "35fe651844f0e6a01745fee5138715b5fe8aae660ac98215d3193b747fc851c2",
+    "originalMachineAccepted": true,
+    "originalModel": "gpt-6.1-sol",
+    "originalMachineContextChecks": 3,
+    "confirmedContext": "borrow:C3",
+    "counterexample": "We can hire the club's tent without paying, provided we return it after camping.",
+    "explanation": "免费hire在社团器材场景是普通自然读法，Sol紧凑盲审将原题全部判为唯一，漏检了该反例；其余两句for free也不能作为hire必错的充分依据。",
+    "matrix": [
+      {
+        "contextId": "borrow:C1",
+        "distractorId": "purchase",
+        "filled": "May I purchase your ladder for free and return it this afternoon?",
+        "plausible": false,
+        "certainty": "agent-rejected",
+        "reason": "purchase通常表示购买并取得物品，不能自然表达这里免费临时使用、随后归还原物的借用安排；零价促销加退货政策是额外条件。"
+      },
+      {
+        "contextId": "borrow:C1",
+        "distractorId": "hire",
+        "filled": "May I hire your ladder for free and return it this afternoon?",
+        "plausible": true,
+        "certainty": "ordinary-service-reading-possible",
+        "reason": "for free不能排除免租金或免费租借服务；hire梯子或雨伞后按时归还也有自然服务读法。"
+      },
+      {
+        "contextId": "borrow:C1",
+        "distractorId": "quote",
+        "filled": "May I quote your ladder for free and return it this afternoon?",
+        "plausible": false,
+        "certainty": "agent-rejected",
+        "reason": "quote表示引用或报价，不表示取得实物使用后归还；报价或引述也不解释这里的使用、露营和按时归还条件。"
+      },
+      {
+        "contextId": "borrow:C2",
+        "distractorId": "purchase",
+        "filled": "Can I purchase your umbrella for free and return it when the rain stops?",
+        "plausible": false,
+        "certainty": "agent-rejected",
+        "reason": "purchase通常表示购买并取得物品，不能自然表达这里免费临时使用、随后归还原物的借用安排；零价促销加退货政策是额外条件。"
+      },
+      {
+        "contextId": "borrow:C2",
+        "distractorId": "hire",
+        "filled": "Can I hire your umbrella for free and return it when the rain stops?",
+        "plausible": true,
+        "certainty": "ordinary-service-reading-possible",
+        "reason": "for free不能排除免租金或免费租借服务；hire梯子或雨伞后按时归还也有自然服务读法。"
+      },
+      {
+        "contextId": "borrow:C2",
+        "distractorId": "quote",
+        "filled": "Can I quote your umbrella for free and return it when the rain stops?",
+        "plausible": false,
+        "certainty": "agent-rejected",
+        "reason": "quote表示引用或报价，不表示取得实物使用后归还；报价或引述也不解释这里的使用、露营和按时归还条件。"
+      },
+      {
+        "contextId": "borrow:C3",
+        "distractorId": "purchase",
+        "filled": "We can purchase the club's tent without paying, provided we return it after camping.",
+        "plausible": false,
+        "certainty": "agent-rejected",
+        "reason": "purchase通常表示购买并取得物品，不能自然表达这里免费临时使用、随后归还原物的借用安排；零价促销加退货政策是额外条件。"
+      },
+      {
+        "contextId": "borrow:C3",
+        "distractorId": "hire",
+        "filled": "We can hire the club's tent without paying, provided we return it after camping.",
+        "plausible": true,
+        "certainty": "confirmed-ordinary-club-equipment-reading",
+        "reason": "社团免费器材租借是普通自然情境，free hire不要求向成员收费；俱乐部免费租借帐篷并要求露营后归还完全成立。"
+      },
+      {
+        "contextId": "borrow:C3",
+        "distractorId": "quote",
+        "filled": "We can quote the club's tent without paying, provided we return it after camping.",
+        "plausible": false,
+        "certainty": "agent-rejected",
+        "reason": "quote表示引用或报价，不表示取得实物使用后归还；报价或引述也不解释这里的使用、露营和按时归还条件。"
+      }
+    ],
+    "repair": "只将hire换为define并完成新9项逐句替换。不能把累计6条机器accepted说成6条原题全部正确。"
+  },
+  "runAccountingSnapshot": {
+    "apiCallsTotal": 4,
+    "estimatedUpperBoundUsd": 0.042758,
+    "amountIsActualBill": false,
+    "reportAddedApiCalls": 0
+  },
+  "preservation": {
+    "originalAcceptedAndStateUnchanged": true,
+    "publishedEntriesModified": false,
+    "originalDraftsModified": false,
+    "metadataUnchanged": true,
+    "editorialOutputStatus": "draft",
+    "noHumanApprovalOrPublication": true
+  },
+  "limitations": [
+    "本轮仅6词的代理编辑及审查，不能据此外推全量内容质量。",
+    "published候选库仍有限，例如elephant候选为人物而非近邻动物词；修订提高了实体可比性，未证明题目具有充分区分度。",
+    "所有新句与新候选尚需root独立语言复查，本报告不等于人工审核或发布批准。",
+    "免费hire的反例说明机器ok及完整盲审响应仍可能漏检常见替代读法；不得将6条machine accepted解释为原题全部正确。"
+  ],
+  "entries": [
+    {
+      "entryId": "basket",
+      "source": ".local/vocabulary-openai/sol-pilot-new-20261203/accepted.json",
+      "originalHash": "04923556a237404944e37b48017518517f2cd3637ae01638db311f0199b6b2cb",
+      "newHash": "f1a332cace097f909e36aa4cb1a28f536fbad6861219f984f282e1daee5eeda8",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "status": "editorial-draft-awaiting-independent-review",
+      "metadataPreserved": [
+        "id",
+        "word",
+        "status",
+        "version",
+        "phonetic",
+        "forms",
+        "kind",
+        "variants",
+        "sense.id",
+        "sense.pos",
+        "sense.meaning",
+        "collocations"
+      ],
+      "changedFields": [
+        "senses[0].contexts",
+        "senses[0].distractors"
+      ],
+      "repairs": [
+        "去除五词重复的抽象名词三元组，改用每词独立的published同POS实体或物质候选。",
+        "调整英文线索和对应译文，全部英文6至18词、ASCII半角标点，不靠a/an排除全部候选。"
+      ],
+      "candidates": [
+        {
+          "id": "tank",
+          "word": "tank",
+          "meaning": "水箱；油箱",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "pipe",
+          "word": "pipe",
+          "meaning": "管子；烟斗",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "sheet",
+          "word": "sheet",
+          "meaning": "张；床单",
+          "pos": "n.",
+          "published": true
+        }
+      ],
+      "validation": {
+        "entryId": "basket",
+        "checkReadyDraft": {
+          "ok": true,
+          "errors": [],
+          "warnings": [],
+          "dependencies": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "strictCheckDraft": {
+          "errors": [],
+          "warnings": []
+        },
+        "wordCounts": [
+          14,
+          14,
+          14
+        ],
+        "englishAsciiOnly": true,
+        "fixedArticleBeforeBlank": false
+      },
+      "contexts": [
+        {
+          "contextId": "basket:C1",
+          "cloze": "She carried apples in a woven ____ with handles, sides, and a closed bottom.",
+          "translation": "她用一个编织篮子装苹果，篮子有提手、侧壁和封闭的底部。",
+          "wordCount": 14,
+          "targetFilled": "She carried apples in a woven basket with handles, sides, and a closed bottom.",
+          "targetPlausible": true,
+          "englishClue": "编织结构、提手、侧壁及封闭底部明确要求完整容器。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "tank",
+              "filled": "She carried apples in a woven tank with handles, sides, and a closed bottom.",
+              "plausible": false,
+              "reason": "编织结构、提手、侧壁及封闭底部明确要求完整容器。 tank通常指储液箱或坦克，不是有编织侧壁的野餐或果物篮。"
+            },
+            {
+              "distractorId": "pipe",
+              "filled": "She carried apples in a woven pipe with handles, sides, and a closed bottom.",
+              "plausible": false,
+              "reason": "编织结构、提手、侧壁及封闭底部明确要求完整容器。 pipe是管子，通常为导通物质的长管，不是有侧壁、封底和提手的编织盛物篮。"
+            },
+            {
+              "distractorId": "sheet",
+              "filled": "She carried apples in a woven sheet with handles, sides, and a closed bottom.",
+              "plausible": false,
+              "reason": "编织结构、提手、侧壁及封闭底部明确要求完整容器。 sheet是平面的床单或片材，不是具有侧壁、底部和容纳空间的完整编织容器；不能另加缝成袋子的工序。"
+            }
+          ]
+        },
+        {
+          "contextId": "basket:C2",
+          "cloze": "This ____ has woven walls and a woven bottom that keep loose apples inside.",
+          "translation": "这个篮子的侧壁和底部都是编织的，可以把散放的苹果装在里面。",
+          "wordCount": 14,
+          "targetFilled": "This basket has woven walls and a woven bottom that keep loose apples inside.",
+          "targetPlausible": true,
+          "englishClue": "编织侧壁和编织底部必须把散放的苹果装在里面。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "tank",
+              "filled": "This tank has woven walls and a woven bottom that keep loose apples inside.",
+              "plausible": false,
+              "reason": "编织侧壁和编织底部必须把散放的苹果装在里面。 tank通常指储液箱或坦克，不是有编织侧壁的野餐或果物篮。"
+            },
+            {
+              "distractorId": "pipe",
+              "filled": "This pipe has woven walls and a woven bottom that keep loose apples inside.",
+              "plausible": false,
+              "reason": "编织侧壁和编织底部必须把散放的苹果装在里面。 pipe是管子，通常为导通物质的长管，不是有侧壁、封底和提手的编织盛物篮。"
+            },
+            {
+              "distractorId": "sheet",
+              "filled": "This sheet has woven walls and a woven bottom that keep loose apples inside.",
+              "plausible": false,
+              "reason": "编织侧壁和编织底部必须把散放的苹果装在里面。 sheet是平面的床单或片材，不是具有侧壁、底部和容纳空间的完整编织容器；不能另加缝成袋子的工序。"
+            }
+          ]
+        },
+        {
+          "contextId": "basket:C3",
+          "cloze": "He lifted the picnic ____ by its handle, with sandwiches inside its woven walls.",
+          "translation": "他握着提手提起野餐篮，三明治装在编织的篮身里。",
+          "wordCount": 14,
+          "targetFilled": "He lifted the picnic basket by its handle, with sandwiches inside its woven walls.",
+          "targetPlausible": true,
+          "englishClue": "野餐器具的提手和装有三明治的编织篮身明确其容器功能。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "tank",
+              "filled": "He lifted the picnic tank by its handle, with sandwiches inside its woven walls.",
+              "plausible": false,
+              "reason": "野餐器具的提手和装有三明治的编织篮身明确其容器功能。 tank通常指储液箱或坦克，不是有编织侧壁的野餐或果物篮。"
+            },
+            {
+              "distractorId": "pipe",
+              "filled": "He lifted the picnic pipe by its handle, with sandwiches inside its woven walls.",
+              "plausible": false,
+              "reason": "野餐器具的提手和装有三明治的编织篮身明确其容器功能。 pipe是管子，通常为导通物质的长管，不是有侧壁、封底和提手的编织盛物篮。"
+            },
+            {
+              "distractorId": "sheet",
+              "filled": "He lifted the picnic sheet by its handle, with sandwiches inside its woven walls.",
+              "plausible": false,
+              "reason": "野餐器具的提手和装有三明治的编织篮身明确其容器功能。 sheet是平面的床单或片材，不是具有侧壁、底部和容纳空间的完整编织容器；不能另加缝成袋子的工序。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "ceiling",
+      "source": ".local/vocabulary-openai/sol-pilot-new-20261203/accepted.json",
+      "originalHash": "48f2cdaf20294f1108e8c4648b5adb3c76fb6049d16383333e69a6bbf56f7945",
+      "newHash": "0b2c3a9a0235bc794f5b22b3c1ac9d9b8b85051bcfea6a8272436aeea58a9442",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "status": "editorial-draft-awaiting-independent-review",
+      "metadataPreserved": [
+        "id",
+        "word",
+        "status",
+        "version",
+        "phonetic",
+        "forms",
+        "kind",
+        "variants",
+        "sense.id",
+        "sense.pos",
+        "sense.meaning",
+        "collocations"
+      ],
+      "changedFields": [
+        "senses[0].contexts",
+        "senses[0].distractors"
+      ],
+      "repairs": [
+        "去除五词重复的抽象名词三元组，改用每词独立的published同POS实体或物质候选。",
+        "调整英文线索和对应译文，全部英文6至18词、ASCII半角标点，不靠a/an排除全部候选。"
+      ],
+      "candidates": [
+        {
+          "id": "counter",
+          "word": "counter",
+          "meaning": "柜台",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "platform",
+          "word": "platform",
+          "meaning": "站台；平台",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "column",
+          "word": "column",
+          "meaning": "柱子；专栏；列",
+          "pos": "n.",
+          "published": true
+        }
+      ],
+      "validation": {
+        "entryId": "ceiling",
+        "checkReadyDraft": {
+          "ok": true,
+          "errors": [],
+          "warnings": [],
+          "dependencies": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "strictCheckDraft": {
+          "errors": [],
+          "warnings": []
+        },
+        "wordCounts": [
+          15,
+          14,
+          15
+        ],
+        "englishAsciiOnly": true,
+        "fixedArticleBeforeBlank": false
+      },
+      "contexts": [
+        {
+          "contextId": "ceiling:C1",
+          "cloze": "The lamp hangs from the ____, the flat surface closing the top of this room.",
+          "translation": "灯悬挂在天花板上，天花板是封住这个房间顶部的平面。",
+          "wordCount": 15,
+          "targetFilled": "The lamp hangs from the ceiling, the flat surface closing the top of this room.",
+          "targetPlausible": true,
+          "englishClue": "同位语明确指封住房间顶部的平面。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "counter",
+              "filled": "The lamp hangs from the counter, the flat surface closing the top of this room.",
+              "plausible": false,
+              "reason": "同位语明确指封住房间顶部的平面。 counter是柜台或计数器，不能成为这里定义的房间顶面。"
+            },
+            {
+              "distractorId": "platform",
+              "filled": "The lamp hangs from the platform, the flat surface closing the top of this room.",
+              "plausible": false,
+              "reason": "同位语明确指封住房间顶部的平面。 platform是站台或平台，不是这里定义的室内顶部表面；不能另补上层平台下方临时充当天花板的建筑情境。"
+            },
+            {
+              "distractorId": "column",
+              "filled": "The lamp hangs from the column, the flat surface closing the top of this room.",
+              "plausible": false,
+              "reason": "同位语明确指封住房间顶部的平面。 column是柱子或列，不是这里明确指称的房间顶部内表面。"
+            }
+          ]
+        },
+        {
+          "contextId": "ceiling:C2",
+          "cloze": "In this room, the ____ is the upper inside surface above all four walls.",
+          "translation": "在这个房间里，天花板就是四面墙上方的室内顶面。",
+          "wordCount": 14,
+          "targetFilled": "In this room, the ceiling is the upper inside surface above all four walls.",
+          "targetPlausible": true,
+          "englishClue": "定义明确要求四面墙上方的室内顶面。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "counter",
+              "filled": "In this room, the counter is the upper inside surface above all four walls.",
+              "plausible": false,
+              "reason": "定义明确要求四面墙上方的室内顶面。 counter是柜台或计数器，不能成为这里定义的房间顶面。"
+            },
+            {
+              "distractorId": "platform",
+              "filled": "In this room, the platform is the upper inside surface above all four walls.",
+              "plausible": false,
+              "reason": "定义明确要求四面墙上方的室内顶面。 platform是站台或平台，不是这里定义的室内顶部表面；不能另补上层平台下方临时充当天花板的建筑情境。"
+            },
+            {
+              "distractorId": "column",
+              "filled": "In this room, the column is the upper inside surface above all four walls.",
+              "plausible": false,
+              "reason": "定义明确要求四面墙上方的室内顶面。 column是柱子或列，不是这里明确指称的房间顶部内表面。"
+            }
+          ]
+        },
+        {
+          "contextId": "ceiling:C3",
+          "cloze": "A roof leak stained the ____, so we must repaint the room's top interior surface.",
+          "translation": "屋顶漏水弄脏了天花板，所以我们必须重新粉刷房间顶部的内表面。",
+          "wordCount": 15,
+          "targetFilled": "A roof leak stained the ceiling, so we must repaint the room's top interior surface.",
+          "targetPlausible": true,
+          "englishClue": "前后同一被水弄脏、需要重刷的对象被明确称为室内顶面。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "counter",
+              "filled": "A roof leak stained the counter, so we must repaint the room's top interior surface.",
+              "plausible": false,
+              "reason": "前后同一被水弄脏、需要重刷的对象被明确称为室内顶面。 counter是柜台或计数器，不能成为这里定义的房间顶面。"
+            },
+            {
+              "distractorId": "platform",
+              "filled": "A roof leak stained the platform, so we must repaint the room's top interior surface.",
+              "plausible": false,
+              "reason": "前后同一被水弄脏、需要重刷的对象被明确称为室内顶面。 platform是站台或平台，不是这里定义的室内顶部表面；不能另补上层平台下方临时充当天花板的建筑情境。"
+            },
+            {
+              "distractorId": "column",
+              "filled": "A roof leak stained the column, so we must repaint the room's top interior surface.",
+              "plausible": false,
+              "reason": "前后同一被水弄脏、需要重刷的对象被明确称为室内顶面。 column是柱子或列，不是这里明确指称的房间顶部内表面。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "elephant",
+      "source": ".local/vocabulary-openai/sol-pilot-new-20261203/accepted.json",
+      "originalHash": "41094cee46896023f1796d0e2328a110204339bba4156720c8fa045e2bbe166d",
+      "newHash": "ff63de548960ec9fdcac70609d02af07b649d0db850134cea7c02afe93085c20",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "status": "editorial-draft-awaiting-independent-review",
+      "metadataPreserved": [
+        "id",
+        "word",
+        "status",
+        "version",
+        "phonetic",
+        "forms",
+        "kind",
+        "variants",
+        "sense.id",
+        "sense.pos",
+        "sense.meaning",
+        "collocations"
+      ],
+      "changedFields": [
+        "senses[0].contexts",
+        "senses[0].distractors"
+      ],
+      "repairs": [
+        "去除五词重复的抽象名词三元组，改用每词独立的published同POS实体或物质候选。",
+        "调整英文线索和对应译文，全部英文6至18词、ASCII半角标点，不靠a/an排除全部候选。"
+      ],
+      "candidates": [
+        {
+          "id": "actor",
+          "word": "actor",
+          "meaning": "演员",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "chef",
+          "word": "chef",
+          "meaning": "厨师",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "merchant",
+          "word": "merchant",
+          "meaning": "商人",
+          "pos": "n.",
+          "published": true
+        }
+      ],
+      "validation": {
+        "entryId": "elephant",
+        "checkReadyDraft": {
+          "ok": true,
+          "errors": [],
+          "warnings": [],
+          "dependencies": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "strictCheckDraft": {
+          "errors": [],
+          "warnings": []
+        },
+        "wordCounts": [
+          16,
+          14,
+          10
+        ],
+        "englishAsciiOnly": true,
+        "fixedArticleBeforeBlank": false
+      },
+      "contexts": [
+        {
+          "contextId": "elephant:C1",
+          "cloze": "The ____ used its long trunk to lift a branch while standing on four huge legs.",
+          "translation": "这头大象站在四条粗大的腿上，用长鼻子举起了一根树枝。",
+          "wordCount": 16,
+          "targetFilled": "The elephant used its long trunk to lift a branch while standing on four huge legs.",
+          "targetPlausible": true,
+          "englishClue": "长鼻举枝并用四条粗腿站立是明确动物特征。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "actor",
+              "filled": "The actor used its long trunk to lift a branch while standing on four huge legs.",
+              "plausible": false,
+              "reason": "长鼻举枝并用四条粗腿站立是明确动物特征。 actor是演员，不是有长鼻、四足或象牙的动物；穿道具服装需要另设拍摄条件。"
+            },
+            {
+              "distractorId": "chef",
+              "filled": "The chef used its long trunk to lift a branch while standing on four huge legs.",
+              "plausible": false,
+              "reason": "长鼻举枝并用四条粗腿站立是明确动物特征。 chef是厨师，没有这里所需动物身体结构。"
+            },
+            {
+              "distractorId": "merchant",
+              "filled": "The merchant used its long trunk to lift a branch while standing on four huge legs.",
+              "plausible": false,
+              "reason": "长鼻举枝并用四条粗腿站立是明确动物特征。 merchant是商人，没有这里所需动物身体结构。"
+            }
+          ]
+        },
+        {
+          "contextId": "elephant:C2",
+          "cloze": "We watched the ____ spray water from its long trunk over its enormous body.",
+          "translation": "我们看着这头大象从长鼻子里喷出水，洒在它庞大的身躯上。",
+          "wordCount": 14,
+          "targetFilled": "We watched the elephant spray water from its long trunk over its enormous body.",
+          "targetPlausible": true,
+          "englishClue": "从长鼻喷水、洒在庞大身体上是明确动物特征，定冠词the不提供元音捷径。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "actor",
+              "filled": "We watched the actor spray water from its long trunk over its enormous body.",
+              "plausible": false,
+              "reason": "从长鼻喷水、洒在庞大身体上是明确动物特征，定冠词the不提供元音捷径。 actor是演员，不是有长鼻、四足或象牙的动物；穿道具服装需要另设拍摄条件。"
+            },
+            {
+              "distractorId": "chef",
+              "filled": "We watched the chef spray water from its long trunk over its enormous body.",
+              "plausible": false,
+              "reason": "从长鼻喷水、洒在庞大身体上是明确动物特征，定冠词the不提供元音捷径。 chef是厨师，没有这里所需动物身体结构。"
+            },
+            {
+              "distractorId": "merchant",
+              "filled": "We watched the merchant spray water from its long trunk over its enormous body.",
+              "plausible": false,
+              "reason": "从长鼻喷水、洒在庞大身体上是明确动物特征，定冠词the不提供元音捷径。 merchant是商人，没有这里所需动物身体结构。"
+            }
+          ]
+        },
+        {
+          "contextId": "elephant:C3",
+          "cloze": "The keeper checked the ____ for injuries around its tusks.",
+          "translation": "饲养员检查了这头大象的象牙周围是否有伤。",
+          "wordCount": 10,
+          "targetFilled": "The keeper checked the elephant for injuries around its tusks.",
+          "targetPlausible": true,
+          "englishClue": "饲养员检查象牙周围伤口，明确对象是有象牙的动物。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "actor",
+              "filled": "The keeper checked the actor for injuries around its tusks.",
+              "plausible": false,
+              "reason": "饲养员检查象牙周围伤口，明确对象是有象牙的动物。 actor是演员，不是有长鼻、四足或象牙的动物；穿道具服装需要另设拍摄条件。"
+            },
+            {
+              "distractorId": "chef",
+              "filled": "The keeper checked the chef for injuries around its tusks.",
+              "plausible": false,
+              "reason": "饲养员检查象牙周围伤口，明确对象是有象牙的动物。 chef是厨师，没有这里所需动物身体结构。"
+            },
+            {
+              "distractorId": "merchant",
+              "filled": "The keeper checked the merchant for injuries around its tusks.",
+              "plausible": false,
+              "reason": "饲养员检查象牙周围伤口，明确对象是有象牙的动物。 merchant是商人，没有这里所需动物身体结构。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "flour",
+      "source": ".local/vocabulary-openai/sol-pilot-new-20261203/accepted.json",
+      "originalHash": "8e47456f7f3e454af79d42e997caeb16980667d377db2cd6c11958432c4e0c05",
+      "newHash": "c889a5f6928a8140728e5847dfdb90eba43eb1144613f1ab5044219d16629847",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "status": "editorial-draft-awaiting-independent-review",
+      "metadataPreserved": [
+        "id",
+        "word",
+        "status",
+        "version",
+        "phonetic",
+        "forms",
+        "kind",
+        "variants",
+        "sense.id",
+        "sense.pos",
+        "sense.meaning",
+        "collocations"
+      ],
+      "changedFields": [
+        "senses[0].contexts",
+        "senses[0].distractors"
+      ],
+      "repairs": [
+        "去除五词重复的抽象名词三元组，改用每词独立的published同POS实体或物质候选。",
+        "调整英文线索和对应译文，全部英文6至18词、ASCII半角标点，不靠a/an排除全部候选。",
+        "从原curated候选中采用protein/fuel/leather；不沿用dust，因为dust与细粉的上位类关系会增加无谓争议。"
+      ],
+      "candidates": [
+        {
+          "id": "protein",
+          "word": "protein",
+          "meaning": "蛋白质",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "fuel",
+          "word": "fuel",
+          "meaning": "燃料",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "leather",
+          "word": "leather",
+          "meaning": "皮革",
+          "pos": "n.",
+          "published": true
+        }
+      ],
+      "validation": {
+        "entryId": "flour",
+        "checkReadyDraft": {
+          "ok": true,
+          "errors": [],
+          "warnings": [],
+          "dependencies": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "strictCheckDraft": {
+          "errors": [],
+          "warnings": []
+        },
+        "wordCounts": [
+          12,
+          14,
+          15
+        ],
+        "englishAsciiOnly": true,
+        "fixedArticleBeforeBlank": false
+      },
+      "contexts": [
+        {
+          "contextId": "flour:C1",
+          "cloze": "For ordinary bread dough, mix starchy wheat ____ with water and yeast.",
+          "translation": "制作普通面包面团时，把富含淀粉的小麦面粉与水和酵母混合。",
+          "wordCount": 12,
+          "targetFilled": "For ordinary bread dough, mix starchy wheat flour with water and yeast.",
+          "targetPlausible": true,
+          "englishClue": "普通面包面团的食品原料被限定为富含淀粉的小麦制品。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "protein",
+              "filled": "For ordinary bread dough, mix starchy wheat protein with water and yeast.",
+              "plausible": false,
+              "reason": "普通面包面团的食品原料被限定为富含淀粉的小麦制品。 protein是蛋白质，不能按未说明的混合补充剂改读；它本身不是富含淀粉的小麦粉，也不能为面包提供淀粉。"
+            },
+            {
+              "distractorId": "fuel",
+              "filled": "For ordinary bread dough, mix starchy wheat fuel with water and yeast.",
+              "plausible": false,
+              "reason": "普通面包面团的食品原料被限定为富含淀粉的小麦制品。 fuel是作为能源燃烧的燃料，不是这里作为面包淀粉来源的常用食品原料；不能另造谷物生物燃料或把食物比喻为燃料。"
+            },
+            {
+              "distractorId": "leather",
+              "filled": "For ordinary bread dough, mix starchy wheat leather with water and yeast.",
+              "plausible": false,
+              "reason": "普通面包面团的食品原料被限定为富含淀粉的小麦制品。 leather是动物皮加工而成的皮革，不是小麦粉，也不能作为面包的淀粉来源。"
+            }
+          ]
+        },
+        {
+          "contextId": "flour:C2",
+          "cloze": "She sifted the ____, the starchy powder made by grinding wheat, before baking bread.",
+          "translation": "烤面包前，她筛了筛面粉，也就是磨碎小麦得到的富含淀粉的粉末。",
+          "wordCount": 14,
+          "targetFilled": "She sifted the flour, the starchy powder made by grinding wheat, before baking bread.",
+          "targetPlausible": true,
+          "englishClue": "同位语把对象限定为磨碎小麦所得的富含淀粉的粉末。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "protein",
+              "filled": "She sifted the protein, the starchy powder made by grinding wheat, before baking bread.",
+              "plausible": false,
+              "reason": "同位语把对象限定为磨碎小麦所得的富含淀粉的粉末。 protein是蛋白质，不能按未说明的混合补充剂改读；它本身不是富含淀粉的小麦粉，也不能为面包提供淀粉。"
+            },
+            {
+              "distractorId": "fuel",
+              "filled": "She sifted the fuel, the starchy powder made by grinding wheat, before baking bread.",
+              "plausible": false,
+              "reason": "同位语把对象限定为磨碎小麦所得的富含淀粉的粉末。 fuel是作为能源燃烧的燃料，不是这里作为面包淀粉来源的常用食品原料；不能另造谷物生物燃料或把食物比喻为燃料。"
+            },
+            {
+              "distractorId": "leather",
+              "filled": "She sifted the leather, the starchy powder made by grinding wheat, before baking bread.",
+              "plausible": false,
+              "reason": "同位语把对象限定为磨碎小麦所得的富含淀粉的粉末。 leather是动物皮加工而成的皮革，不是小麦粉，也不能作为面包的淀粉来源。"
+            }
+          ]
+        },
+        {
+          "contextId": "flour:C3",
+          "cloze": "Bakers buy sacks of ____ made from ground wheat to provide the starch in bread.",
+          "translation": "面包师购买成袋的小麦面粉，为面包提供淀粉。",
+          "wordCount": 15,
+          "targetFilled": "Bakers buy sacks of flour made from ground wheat to provide the starch in bread.",
+          "targetPlausible": true,
+          "englishClue": "磨碎小麦所得食品粉料的作用是提供面包中的淀粉。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "protein",
+              "filled": "Bakers buy sacks of protein made from ground wheat to provide the starch in bread.",
+              "plausible": false,
+              "reason": "磨碎小麦所得食品粉料的作用是提供面包中的淀粉。 protein是蛋白质，不能按未说明的混合补充剂改读；它本身不是富含淀粉的小麦粉，也不能为面包提供淀粉。"
+            },
+            {
+              "distractorId": "fuel",
+              "filled": "Bakers buy sacks of fuel made from ground wheat to provide the starch in bread.",
+              "plausible": false,
+              "reason": "磨碎小麦所得食品粉料的作用是提供面包中的淀粉。 fuel是作为能源燃烧的燃料，不是这里作为面包淀粉来源的常用食品原料；不能另造谷物生物燃料或把食物比喻为燃料。"
+            },
+            {
+              "distractorId": "leather",
+              "filled": "Bakers buy sacks of leather made from ground wheat to provide the starch in bread.",
+              "plausible": false,
+              "reason": "磨碎小麦所得食品粉料的作用是提供面包中的淀粉。 leather是动物皮加工而成的皮革，不是小麦粉，也不能作为面包的淀粉来源。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "factory",
+      "source": ".local/vocabulary-openai/sol-pilot-new-20261203/accepted.json",
+      "originalHash": "cb6af12efefc06048cd589ded2805d5d3be9d8334aff59f7ec869de998892961",
+      "newHash": "9cafcccd19d3cf30d957caed8f8ccbc5a47092225e8e8847a4d498d225eba680",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "status": "editorial-draft-awaiting-independent-review",
+      "metadataPreserved": [
+        "id",
+        "word",
+        "status",
+        "version",
+        "phonetic",
+        "forms",
+        "kind",
+        "variants",
+        "sense.id",
+        "sense.pos",
+        "sense.meaning",
+        "collocations"
+      ],
+      "changedFields": [
+        "senses[0].contexts",
+        "senses[0].distractors"
+      ],
+      "repairs": [
+        "去除五词重复的抽象名词三元组，改用每词独立的published同POS实体或物质候选。",
+        "调整英文线索和对应译文，全部英文6至18词、ASCII半角标点，不靠a/an排除全部候选。"
+      ],
+      "candidates": [
+        {
+          "id": "clinic",
+          "word": "clinic",
+          "meaning": "诊所",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "studio",
+          "word": "studio",
+          "meaning": "工作室；演播室",
+          "pos": "n.",
+          "published": true
+        },
+        {
+          "id": "temple",
+          "word": "temple",
+          "meaning": "寺庙；庙宇",
+          "pos": "n.",
+          "published": true
+        }
+      ],
+      "validation": {
+        "entryId": "factory",
+        "checkReadyDraft": {
+          "ok": true,
+          "errors": [],
+          "warnings": [],
+          "dependencies": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "strictCheckDraft": {
+          "errors": [],
+          "warnings": []
+        },
+        "wordCounts": [
+          15,
+          16,
+          12
+        ],
+        "englishAsciiOnly": true,
+        "fixedArticleBeforeBlank": false
+      },
+      "contexts": [
+        {
+          "contextId": "factory:C1",
+          "cloze": "This ____ uses an industrial assembly line to manufacture hundreds of identical car engines daily.",
+          "translation": "这家工厂使用工业装配线，每天制造数百台相同的汽车发动机。",
+          "wordCount": 15,
+          "targetFilled": "This factory uses an industrial assembly line to manufacture hundreds of identical car engines daily.",
+          "targetPlausible": true,
+          "englishClue": "每天数百台相同发动机及工业装配线明确大规模工业制造。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "clinic",
+              "filled": "This clinic uses an industrial assembly line to manufacture hundreds of identical car engines daily.",
+              "plausible": false,
+              "reason": "每天数百台相同发动机及工业装配线明确大规模工业制造。 clinic是诊所，不是通过工业装配线批量制造汽车发动机的场所。"
+            },
+            {
+              "distractorId": "studio",
+              "filled": "This studio uses an industrial assembly line to manufacture hundreds of identical car engines daily.",
+              "plausible": false,
+              "reason": "每天数百台相同发动机及工业装配线明确大规模工业制造。 studio是工作室或演播室，不是这里每天大量同品制造汽车发动机的工业生产场所；不能另加特设工厂兼工作室的身份。"
+            },
+            {
+              "distractorId": "temple",
+              "filled": "This temple uses an industrial assembly line to manufacture hundreds of identical car engines daily.",
+              "plausible": false,
+              "reason": "每天数百台相同发动机及工业装配线明确大规模工业制造。 temple是寺庙，不是汽车发动机工业批量制造场所。"
+            }
+          ]
+        },
+        {
+          "contextId": "factory:C2",
+          "cloze": "On the ____ floor, workers operate machines that mass-produce car engines on an industrial assembly line.",
+          "translation": "在工厂车间里，工人操作工业装配线上的机器，批量生产汽车发动机。",
+          "wordCount": 16,
+          "targetFilled": "On the factory floor, workers operate machines that mass-produce car engines on an industrial assembly line.",
+          "targetPlausible": true,
+          "englishClue": "车间内的机器和工业装配线正在批量生产汽车发动机。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "clinic",
+              "filled": "On the clinic floor, workers operate machines that mass-produce car engines on an industrial assembly line.",
+              "plausible": false,
+              "reason": "车间内的机器和工业装配线正在批量生产汽车发动机。 clinic是诊所，不是通过工业装配线批量制造汽车发动机的场所。"
+            },
+            {
+              "distractorId": "studio",
+              "filled": "On the studio floor, workers operate machines that mass-produce car engines on an industrial assembly line.",
+              "plausible": false,
+              "reason": "车间内的机器和工业装配线正在批量生产汽车发动机。 studio是工作室或演播室，不是这里每天大量同品制造汽车发动机的工业生产场所；不能另加特设工厂兼工作室的身份。"
+            },
+            {
+              "distractorId": "temple",
+              "filled": "On the temple floor, workers operate machines that mass-produce car engines on an industrial assembly line.",
+              "plausible": false,
+              "reason": "车间内的机器和工业装配线正在批量生产汽车发动机。 temple是寺庙，不是汽车发动机工业批量制造场所。"
+            }
+          ]
+        },
+        {
+          "contextId": "factory:C3",
+          "cloze": "The ____ stopped mass-producing car engines when its industrial assembly line broke.",
+          "translation": "工业装配线发生故障后，这家工厂停止了汽车发动机的批量生产。",
+          "wordCount": 12,
+          "targetFilled": "The factory stopped mass-producing car engines when its industrial assembly line broke.",
+          "targetPlausible": true,
+          "englishClue": "对象通过自己的工业装配线批量生产汽车发动机，故障使生产停止。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "clinic",
+              "filled": "The clinic stopped mass-producing car engines when its industrial assembly line broke.",
+              "plausible": false,
+              "reason": "对象通过自己的工业装配线批量生产汽车发动机，故障使生产停止。 clinic是诊所，不是通过工业装配线批量制造汽车发动机的场所。"
+            },
+            {
+              "distractorId": "studio",
+              "filled": "The studio stopped mass-producing car engines when its industrial assembly line broke.",
+              "plausible": false,
+              "reason": "对象通过自己的工业装配线批量生产汽车发动机，故障使生产停止。 studio是工作室或演播室，不是这里每天大量同品制造汽车发动机的工业生产场所；不能另加特设工厂兼工作室的身份。"
+            },
+            {
+              "distractorId": "temple",
+              "filled": "The temple stopped mass-producing car engines when its industrial assembly line broke.",
+              "plausible": false,
+              "reason": "对象通过自己的工业装配线批量生产汽车发动机，故障使生产停止。 temple是寺庙，不是汽车发动机工业批量制造场所。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "borrow",
+      "source": ".local/vocabulary-openai/sol-pilot-curated-20261203/accepted.json",
+      "originalHash": "35fe651844f0e6a01745fee5138715b5fe8aae660ac98215d3193b747fc851c2",
+      "newHash": "7aba59a93c6c991b83b1e6ad376ece2cfd9762efd74d25677be867cfde1f6660",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "status": "editorial-draft-awaiting-independent-review",
+      "metadataPreserved": [
+        "id",
+        "word",
+        "status",
+        "version",
+        "phonetic",
+        "forms",
+        "kind",
+        "variants",
+        "sense.id",
+        "sense.pos",
+        "sense.meaning",
+        "collocations"
+      ],
+      "changedFields": [
+        "senses[0].distractors"
+      ],
+      "repairs": [
+        "原Sol紧凑复核漏检免费hire读法；以published同POS的define替换hire，保留purchase/quote及三句原文。"
+      ],
+      "candidates": [
+        {
+          "id": "purchase",
+          "word": "purchase",
+          "meaning": "购买",
+          "pos": "v.",
+          "published": true
+        },
+        {
+          "id": "define",
+          "word": "define",
+          "meaning": "给……下定义；明确",
+          "pos": "v.",
+          "published": true
+        },
+        {
+          "id": "quote",
+          "word": "quote",
+          "meaning": "引用；引述",
+          "pos": "v.",
+          "published": true
+        }
+      ],
+      "validation": {
+        "entryId": "borrow",
+        "checkReadyDraft": {
+          "ok": true,
+          "errors": [],
+          "warnings": [],
+          "dependencies": [],
+          "humanReviewed": false,
+          "publicationApproved": false
+        },
+        "strictCheckDraft": {
+          "errors": [],
+          "warnings": []
+        },
+        "wordCounts": [
+          12,
+          14,
+          14
+        ],
+        "englishAsciiOnly": true,
+        "fixedArticleBeforeBlank": false
+      },
+      "contexts": [
+        {
+          "contextId": "borrow:C1",
+          "cloze": "May I ____ your ladder for free and return it this afternoon?",
+          "translation": "我可以免费借用你的梯子，今天下午归还吗？",
+          "wordCount": 12,
+          "targetFilled": "May I borrow your ladder for free and return it this afternoon?",
+          "targetPlausible": true,
+          "englishClue": "暂时拿来使用并在当天下午归还梯子。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "purchase",
+              "filled": "May I purchase your ladder for free and return it this afternoon?",
+              "plausible": false,
+              "reason": "暂时拿来使用并在当天下午归还梯子。 purchase通常表示购买并取得物品，不能自然表达这里免费临时使用、随后归还原物的借用安排；零价促销加退货政策是额外条件。"
+            },
+            {
+              "distractorId": "define",
+              "filled": "May I define your ladder for free and return it this afternoon?",
+              "plausible": false,
+              "reason": "暂时拿来使用并在当天下午归还梯子。 define表示下定义或明确，不表示拿来使用并在使用后归还实物。"
+            },
+            {
+              "distractorId": "quote",
+              "filled": "May I quote your ladder for free and return it this afternoon?",
+              "plausible": false,
+              "reason": "暂时拿来使用并在当天下午归还梯子。 quote表示引用或报价，不表示取得实物使用后归还；报价或引述也不解释这里的使用、露营和按时归还条件。"
+            }
+          ]
+        },
+        {
+          "contextId": "borrow:C2",
+          "cloze": "Can I ____ your umbrella for free and return it when the rain stops?",
+          "translation": "我可以免费借用你的伞，雨停后归还吗？",
+          "wordCount": 14,
+          "targetFilled": "Can I borrow your umbrella for free and return it when the rain stops?",
+          "targetPlausible": true,
+          "englishClue": "暂时取得实物雨伞，雨停后归还。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "purchase",
+              "filled": "Can I purchase your umbrella for free and return it when the rain stops?",
+              "plausible": false,
+              "reason": "暂时取得实物雨伞，雨停后归还。 purchase通常表示购买并取得物品，不能自然表达这里免费临时使用、随后归还原物的借用安排；零价促销加退货政策是额外条件。"
+            },
+            {
+              "distractorId": "define",
+              "filled": "Can I define your umbrella for free and return it when the rain stops?",
+              "plausible": false,
+              "reason": "暂时取得实物雨伞，雨停后归还。 define表示下定义或明确，不表示拿来使用并在使用后归还实物。"
+            },
+            {
+              "distractorId": "quote",
+              "filled": "Can I quote your umbrella for free and return it when the rain stops?",
+              "plausible": false,
+              "reason": "暂时取得实物雨伞，雨停后归还。 quote表示引用或报价，不表示取得实物使用后归还；报价或引述也不解释这里的使用、露营和按时归还条件。"
+            }
+          ]
+        },
+        {
+          "contextId": "borrow:C3",
+          "cloze": "We can ____ the club's tent without paying, provided we return it after camping.",
+          "translation": "我们可以免费借用俱乐部的帐篷，前提是露营后归还。",
+          "wordCount": 14,
+          "targetFilled": "We can borrow the club's tent without paying, provided we return it after camping.",
+          "targetPlausible": true,
+          "englishClue": "俱乐部帐篷在露营后必须归还，明确临时借用的责任。",
+          "translationAssessment": "agent-found-consistent",
+          "fixedArticleEliminatesAllDistractors": false,
+          "alternatives": [
+            {
+              "distractorId": "purchase",
+              "filled": "We can purchase the club's tent without paying, provided we return it after camping.",
+              "plausible": false,
+              "reason": "俱乐部帐篷在露营后必须归还，明确临时借用的责任。 purchase通常表示购买并取得物品，不能自然表达这里免费临时使用、随后归还原物的借用安排；零价促销加退货政策是额外条件。"
+            },
+            {
+              "distractorId": "define",
+              "filled": "We can define the club's tent without paying, provided we return it after camping.",
+              "plausible": false,
+              "reason": "俱乐部帐篷在露营后必须归还，明确临时借用的责任。 define表示下定义或明确，不表示拿来使用并在使用后归还实物。"
+            },
+            {
+              "distractorId": "quote",
+              "filled": "We can quote the club's tent without paying, provided we return it after camping.",
+              "plausible": false,
+              "reason": "俱乐部帐篷在露营后必须归还，明确临时借用的责任。 quote表示引用或报价，不表示取得实物使用后归还；报价或引述也不解释这里的使用、露营和按时归还条件。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

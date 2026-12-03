@@ -173,6 +173,7 @@ export function parseGenerationArgs(argv){
 }
 
 export async function main(argv=process.argv.slice(2),env=process.env,{fetch=globalThis.fetch,print=value=>console.log(JSON.stringify(value))}={}){
+ if(env.WORDTRAIL_AI_PROVIDER==='openai'&&!argv.includes('--queue-only'))throw new Error('OpenAI配置请使用generate-vocabulary-openai.mjs；旧逐词多轮任务已禁用');
  const args=parseGenerationArgs(argv),entries=readEntries(),drafts=readDraftFiles(args.drafts).flat();
  let queue;
  if(args.resume&&fs.existsSync(args.state)&&!args.input)queue=JSON.parse(fs.readFileSync(path.join(path.dirname(args.state),'queue.json'),'utf8'));
