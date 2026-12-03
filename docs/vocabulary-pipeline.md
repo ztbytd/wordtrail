@@ -12,6 +12,8 @@
 
 新入口为 `scripts/generate-vocabulary-openai.mjs`。先准备明确单一常用义的输入，每词给出 `id`、`word`、`pos`、`meaning`、`hint` 和来源引用；词典的其他意思不会覆盖显式 `meaning`。可提供每词独立的 `candidateIds` 子池，所有候选必须为已发布且同词性的可解析义项。参考词典数据不会直接变成已审干扰项。
 
+下面是早期试产命令的历史记录，不能用其中的US$0.10限额恢复本轮全量任务；本轮应使用原控制器、冻结输入和同一累计账本。
+
 ```powershell
 node --env-file=.local/content.env scripts/generate-vocabulary-openai.mjs --input .local/vocabulary-openai/pilot-new-10.json --run-dir .local/vocabulary-openai/sol-new-run --ledger .local/vocabulary-openai/sol-cost-usd.json --mode generate --limit 5 --concurrency 5 --max-usd 0.10 --max-requests 8 --max-tokens 40000
 ```
@@ -38,7 +40,23 @@ node --env-file=.local/content.env scripts/generate-vocabulary-openai.mjs --inpu
 
 功能词使用独立的来源参考协议：候选必须有真实词性、明确中文释义和来源条目，不能伪造完整例句充当已发布词条。参考依赖尚未生成时保持 `requiresClosure`，后续要核对完整义项和干扰项闭包。冠词与限定词的兼容槽需要逐项显式声明，不把不同词性改写成同一词性来绕过检查。
 
-以下 DeepSeek 运行记录与命令用于历史状态对账。当前 OpenAI 配置应使用上面的新入口，不恢复旧批量调用。
+### 全量续跑与尾项整理
+
+本轮私有主控制器使用 `withOpenaiVocabularySession`，多个分块共用5个批次槽和同一费用账本。每个槽依次完成生成、检查和复核，再领取下一批；各分块分别保存状态。恢复前应核对控制器与状态锁，使用备份中的原控制器、冻结输入和原账本，不从示例新建任务重复购买已有内容。
+
+`scripts/prepare-vocabulary-closeout.mjs` 只读整理主阶段的缺生成、仅复核、返修、待裁定和冲突队列。它复用已付费响应中可完整校验的词条，肯定说明或纯风格理由只能经逐行哈希绑定的离线裁定处理，不能批量抹除真实多解或语言错误。
+
+`scripts/prepare-common-sense-queues.mjs` 使用独立冻结的111项常用义与词性修订输入，原75项和追加36项的证据分别保留。修订会重新核对对应词性的音标和真实变形；改变了词性时不沿用旧名词复数或旧动词读音。
+
+词族分类另有2282个独立目标和6个经词典核实的补充目标。`scripts/prepare-family-queues.mjs` 在派发前刷新已发布词、草稿和现有队列的归属，完整内容才可复用，参考释义和排队记录不算已生成课程。`family-final` 需要显式停稳声明、各阶段摘要与完成日志的SHA证据，且所有协调锁、状态锁均已释放。词族引用始终保留 `sourceRole=family`，不增加官方主词目分母。
+
+`scripts/prepare-secondary-closeout.mjs` 只读检查其他阶段，输出缺生成、补复核和返修队列。若一批因重复干扰项而整体解析失败，先逐条恢复合法词条，把实际重复的词单独返修；没有完整付费回答的词才进入补生成。参考协议沿用原目标、候选来源和复核清单，依赖完整性另行核对。
+
+所有生成和归档控制器停稳后，使用 `scripts/merge-vocabulary-draft-revisions.mjs --manifest <明确变更清单>` 先做dry run。变更清单必须绑定当前词条哈希、提案哈希和目标文件；显式 `--apply` 也只合并草稿，不写人工审校或发布记录。合并后不能再用原主阶段归档器覆盖已修订草稿。
+
+最后一组20词60句盲抽检记录在 `content/quality/openai-final-primary-blind-sample-20261203.json`：53句仅有预期常规读法，4句发现第二读法，3句使用带旧式或文学语域的义项。问题另做修订提案。抽检不能推断总体正确率，也不能替代完整内容与依赖检查。
+
+以下 DeepSeek 运行记录与命令用于历史状态对账，不用于本轮 OpenAI 续跑。
 
 已有草稿可用 `scripts/review-vocabulary-batch.mjs --input <批次.json> --limit 10 --state .local/vocabulary-review/state.json --max-requests 60 --max-tokens 250000` 只读复核；使用 `node --env-file=.local/content.env` 加载本机接口配置。也可用 `--ids a,b` 选择词条，不能与 `--limit` 同用。固定使用 deepseek-flash，默认并发3，现代复核分别保存元数据检查和英文盲审证据，结果均标记非人工审校。
 
@@ -78,7 +96,7 @@ node scripts/validate-coverage.mjs --require-spelling-coverage
 
 严格命令在缺词或范围待确认时失败。词形匹配不等于对应义项、题目质量和人工审校均已完成；这些需要编排与审核门禁分别验证。
 
-## 建立生成队列
+## 历史 DeepSeek 生成队列
 
 ```powershell
 node scripts/generate-vocabulary.mjs --queue-only --state .local/vocabulary-generation/run-01/state.json
@@ -86,7 +104,7 @@ node scripts/generate-vocabulary.mjs --queue-only --state .local/vocabulary-gene
 
 队列去重三本书共用的词条，保留来源行、书别、义项提示和风险清单。已有已发布内容和其他草稿不重复生成。同形异义、多义选择、大小写歧义及来源拼写疑点需要单独复核，不能仅凭拼写相同判为完成。
 
-接口配置仅放在本机 `.local/content.env`，使用 `WORDTRAIL_AI_URL`、`WORDTRAIL_AI_KEY`、`WORDTRAIL_AI_MODEL`、`WORDTRAIL_AI_REVIEW_MODEL`。当前生成与独立复核均采用 deepseek-flash。勿将实际密钥写入文档、前端、队列清单或运行日志。
+历史接口配置仅放在本机 `.local/content.env`，使用 `WORDTRAIL_AI_URL`、`WORDTRAIL_AI_KEY`、`WORDTRAIL_AI_MODEL`、`WORDTRAIL_AI_REVIEW_MODEL`。下列历史命令的生成与独立复核均采用 deepseek-flash。勿将实际密钥写入文档、前端、队列清单或运行日志。
 
 ```powershell
 node --env-file=.local/content.env scripts/generate-vocabulary.mjs --input .local/vocabulary-generation/run-01/queue.json --state .local/vocabulary-generation/run-01/state.json --limit 100 --concurrency 6 --max-requests 1000 --max-tokens 2000000

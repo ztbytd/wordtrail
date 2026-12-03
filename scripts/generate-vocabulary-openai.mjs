@@ -16,6 +16,22 @@ export const OPENAI_VOCABULARY_PRICING=Object.freeze({model:'gpt-6.1-sol',inputU
 const GENERATE_TOKENS=5000,REVIEW_TOKENS=3000,REASONING='medium';
 const DEFAULT_PROTOCOL=Object.freeze({buildCandidateBank,compactGenerationMessages,normalizeBatch,checkReadyDraft,prepareCompactReview,parseCompactReview,compactGenerationSchema,compactReviewSchema});
 const hash=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
+const REPAIR_IDENTITY_DEFAULTS=Object.freeze({kind:'word',caseSensitive:false,variants:[]});
+// Legacy JSON may omit optional identity fields. Compare their legal defaults,
+// but retain the original field presence in the repaired draft and its hash.
+export function preserveRepairIdentity(entry,original){
+ for(const field of Object.keys(REPAIR_IDENTITY_DEFAULTS)){
+  if(original?.[field]===undefined)delete entry[field];else entry[field]=structuredClone(original[field]);
+ }
+ entry.version=original?.version;return entry;
+}
+export function repairIdentityInput(raw){
+ for(const [field,fallback] of Object.entries(REPAIR_IDENTITY_DEFAULTS)){
+  const original=raw.existingEntry?.[field];
+  if(raw[field]!==undefined&&hash(raw[field])!==hash(original===undefined?fallback:original))throw new Error('返修身份字段与原草稿不一致：'+field);
+ }
+ return preserveRepairIdentity({...raw.existingEntry,...raw},raw.existingEntry);
+}
 const protocolHash=()=>hash(['compact-batch-v1',fs.readFileSync(new URL('./vocabulary-batch-protocol.mjs',import.meta.url),'utf8')]);
 const positive=(value,name,max)=>{const n=Number(value);if(!Number.isSafeInteger(n)||n<1||n>max)throw new Error(name+' 必须为1至'+max+'的整数');return n;};
 const read=file=>JSON.parse(fs.readFileSync(file,'utf8'));
@@ -74,13 +90,12 @@ async function runOpenaiVocabularyRun(input,options={},shared=null){
  const stateFile=path.join(runDir,'state.json');if(['state.json','accepted.json','rejected.json'].some(name=>path.relative(canonicalUsdLedger(ledgerFile),canonicalUsdLedger(path.join(runDir,name)))===''))throw new Error('状态、导出和费用账本必须使用不同文件');
  const ids=new Set(),reserved=new Set(reservedIds);
  const items=input.map(raw=>{
-  const base=mode==='review'?raw:draftItem(mode==='repair'?{...raw.existingEntry,...raw,...Object.fromEntries(['kind','caseSensitive','variants'].filter(k=>raw.existingEntry?.[k]!==undefined).map(k=>[k,raw.existingEntry[k]]))}:raw);
+  const base=mode==='review'?raw:draftItem(mode==='repair'?repairIdentityInput(raw):raw);
   const item=mode==='review'?raw:{...base,id:base.id??base.word,...raw.pos&&{pos:raw.pos},...raw.meaning&&{meaning:raw.meaning},...raw.reference&&{reference:raw.reference},...raw.candidateIds&&{candidateIds:raw.candidateIds},...raw.candidateFamily&&{candidateFamily:raw.candidateFamily},...raw.existingEntry&&{existingEntry:raw.existingEntry},...raw.repairIssues&&{repairIssues:raw.repairIssues}};
   const id=item.id??item.word;if(!id||ids.has(id))throw new Error('输入ID重复或缺失');ids.add(id);
   if(mode==='generate'&&(reserved.has(id)||Object.hasOwn(publishedWords,id)))throw new Error('不能重新生成已有词条：'+id);
   if(mode==='review'&&(item.status!=='draft'||validateEntries([item]).length))throw new Error('只读复核必须提供合法draft词条');
   if(mode==='repair'&&(!item.existingEntry||item.existingEntry.id!==id||item.existingEntry.word!==item.word||item.existingEntry.status!=='draft'||item.existingEntry.senses?.length!==1||validateEntries([item.existingEntry]).length||Object.hasOwn(publishedWords,id)))throw new Error('返修只接受身份一致的未发布单义草稿');
-  if(mode==='repair')for(const field of ['kind','caseSensitive','variants'])if(raw[field]!==undefined&&hash(raw[field])!==hash(item.existingEntry[field]))throw new Error('返修身份字段与原草稿不一致：'+field);
   return item;
  });
  const selected=items.slice(0,limit),fingerprint=hash({mode,batchSize,items:selected,protocol:pipelineHash,publishedWords,pricing:OPENAI_VOCABULARY_PRICING,reasoning:REASONING,generateTokens:GENERATE_TOKENS,reviewTokens:REVIEW_TOKENS});
@@ -153,7 +168,7 @@ async function runOpenaiVocabularyRun(input,options={},shared=null){
       }
       const raw=record.generateResponse||await request(messages,'generate',record,compactGenerationSchema(batch,{publishedWords,candidateBank:bank}));
       entries=normalizeBatch(raw,batch,{publishedWords,candidateBank:bank});
-      if(mode==='repair')for(const entry of entries)entry.version=batch.find(item=>item.id===entry.id).existingEntry.version;
+      if(mode==='repair')for(const entry of entries)preserveRepairIdentity(entry,batch.find(item=>item.id===entry.id).existingEntry);
      }
      record.normalizedEntries=entries;record.localChecks=entries.map(entry=>({entryId:entry.id,entryHash:entryHash(entry),...checkReadyDraft(entry,{publishedWords,batchEntries:full?entries:[...state.accepted.map(row=>row.entry),...entries],candidateBank:bank,books,basicWords})}));save();
      const valid=entries.filter(entry=>!record.localChecks.find(check=>check.entryId===entry.id)?.errors.length);
