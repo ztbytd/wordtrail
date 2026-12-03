@@ -6,6 +6,7 @@ import static org.junit.Assert.assertTrue;
 import android.content.Context;
 import android.graphics.Bitmap;
 import android.os.SystemClock;
+import android.os.ParcelFileDescriptor;
 import android.util.Log;
 import android.webkit.WebView;
 
@@ -20,6 +21,7 @@ import org.junit.runner.RunWith;
 
 import java.io.File;
 import java.io.FileOutputStream;
+import java.io.FileInputStream;
 import java.util.UUID;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
@@ -75,10 +77,9 @@ public final class AppSmokeTest {
                     "0", evaluate("return document.querySelectorAll('input[type=date]').length;"));
             screenshot("wordtrail-calendar.png");
 
-            onWebView(webView -> {
-                assertTrue("The calendar must create a history entry", webView.canGoBack());
-                webView.goBack();
-            });
+            assertEquals("The calendar must create a JavaScript history entry", "true",
+                    evaluate("return history.length > 1 && !!history.state.popup;"));
+            activity.getScenario().onActivity(current -> current.getOnBackPressedDispatcher().onBackPressed());
             waitFor("back closes calendar without leaving the profile",
                     "(function () { var calendar = document.querySelector('.app-popup .van-calendar');"
                     + "return !(calendar && calendar.getClientRects().length > 0) && "
@@ -167,24 +168,17 @@ public final class AppSmokeTest {
     }
 
     private static void screenshot(String name) {
-        Bitmap image = null;
         try {
-            Context context = InstrumentationRegistry.getInstrumentation().getTargetContext();
-            File directory = new File(context.getExternalFilesDir(null), "smoke");
-            if (!directory.isDirectory() && !directory.mkdirs()) {
-                Log.w(TAG, "Screenshot directory unavailable");
-                return;
-            }
-            image = InstrumentationRegistry.getInstrumentation().getUiAutomation().takeScreenshot();
-            if (image == null) return;
-            try (FileOutputStream output = new FileOutputStream(new File(directory, name))) {
-                image.compress(Bitmap.CompressFormat.PNG, 100, output);
+            // Test teardown removes app storage; shell-owned evidence survives uninstall.
+            try (ParcelFileDescriptor descriptor = InstrumentationRegistry.getInstrumentation().getUiAutomation()
+                    .executeShellCommand("screencap -p /sdcard/" + name);
+                 FileInputStream result = new FileInputStream(descriptor.getFileDescriptor())) {
+                byte[] buffer = new byte[1024];
+                while (result.read(buffer) != -1) { /* Wait for screenshot completion. */ }
             }
             Log.i(TAG, "Screenshot saved: " + name);
         } catch (Exception error) {
             Log.w(TAG, "Screenshot unavailable", error);
-        } finally {
-            if (image != null) image.recycle();
         }
     }
 }

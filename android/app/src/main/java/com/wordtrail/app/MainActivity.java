@@ -160,7 +160,12 @@ public final class MainActivity extends ComponentActivity {
     }
     private void navigateBack() {
         if (speech != null) speech.cancel();
-        if (supported && webView.canGoBack()) webView.goBack(); else finish();
+        if (!supported) { finish(); return; }
+        // WebView's native history can omit pushState entries with an unchanged URL.
+        webView.evaluateJavascript("(()=>{const s=history.state;if(s&&s.wordtrail&&history.length>1&&(s.popup||(s.view!=='home'&&s.view!=='onboarding'))){history.back();return true;}return false;})()", handled -> {
+            if (isFinishing() || isDestroyed() || "true".equals(handled)) return;
+            if (webView.canGoBack()) webView.goBack(); else finish();
+        });
     }
 
     private void configureInsets() {
