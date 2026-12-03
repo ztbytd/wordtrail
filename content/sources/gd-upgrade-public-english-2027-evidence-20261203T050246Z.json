@@ -1,0 +1,572 @@
+{
+  "schema": 1,
+  "id": "gd-upgrade-public-english-2027-evidence-20261203T050246Z",
+  "kind": "agent-timestamped-source-verification",
+  "examYear": 2027,
+  "checkedAt": "2026-12-03T05:06:38.065Z",
+  "evidenceFetchStartedAt": "2026-12-03T05:02:46Z",
+  "timezone": "UTC",
+  "supplements": "content/sources/gd-upgrade-public-english-2027-update.json",
+  "supersedesPreviousRecord": false,
+  "previousRecordSha256": "6eb3d1e612540053458e67eeae38d3a2ee2a4ea06d575a0bf883af49cbe89348",
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "paidAiCalls": 0,
+  "loginPerformed": false,
+  "purchasePerformed": false,
+  "status": "pending-subject-original-not-verified",
+  "notOfficialScopeConfirmation": true,
+  "notAssertionOfNonpublication": true,
+  "conclusions": {
+    "admissionsNoticePublished": true,
+    "officialNoticePublishedAt": "2026-11-27 18:21:05 Asia/Shanghai",
+    "officialNoticeNumber": "粤招办普〔2026〕48号",
+    "subjectRequirementsPointer": "《广东省2027年普通高等学校专升本招生专业目录及考试要求》",
+    "publicEnglishSectionRetrieved": false,
+    "explicit2021HvetReferenceConfirmedFor2027PublicEnglish": false,
+    "explicit3000WordRequirementConfirmedFor2027PublicEnglish": false,
+    "explicit3400WordRequirementConfirmedFor2027PublicEnglish": false,
+    "other2027OfficialVocabularyInventoryConfirmed": false,
+    "scopeDecision": "保持2027广东公共英语范围pending。高职2021课标3000主行仍只能作为现有provisional学习基线，不能凭招生通知或培训转载升级为2027考试范围。",
+    "publicationStatusInference": "本轮未核验原文，不等于该书、英语章节或其他正式出版物尚未发布。"
+  },
+  "officialEvidence": [
+    {
+      "id": "official-notice",
+      "url": "https://eea.gd.gov.cn/ptgk/content/post_4986276.html",
+      "checkedAt": "2026-12-03T05:02:46.083292+00:00",
+      "status": 200,
+      "finalUrl": "https://eea.gd.gov.cn/ptgk/content/post_4986276.html",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 123308,
+      "sha256": "87db27452b009c0975209901b301a34d7a4b03fbd032cacce5e7f3de04a19afa",
+      "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/official-notice.html",
+      "title": "广东省招生委员会办公室关于印发《广东省2027年普通高等学校专升本招生工作规定》的通知",
+      "authority": "广东省教育考试院",
+      "section": "三（三）",
+      "shortQuote": "详见《专业目录及考试要求》",
+      "quoteWhitespaceNormalized": true,
+      "quoteCharacters": 13,
+      "observations": [
+        "已重新公开下载HTTP200，SHA与既有记录一致。",
+        "正文确认公共课含英语，并把省统考考试要求转指专业目录及考试要求。",
+        "正文未见3000、3400、课程标准或词汇要求；唯一2021指职业教育专业目录，不是2021英语课程标准。"
+      ],
+      "doesNotEstablishVocabularyScope": true
+    },
+    {
+      "id": "official-notice-attachment",
+      "url": "https://eea.gd.gov.cn/attachment/0/631/631187/4986276.pdf",
+      "checkedAt": "2026-12-03T05:02:46.083876+00:00",
+      "status": 200,
+      "finalUrl": "https://eea.gd.gov.cn/attachment/0/631/631187/4986276.pdf",
+      "contentType": "application/pdf",
+      "bytes": 1762935,
+      "sha256": "de3bf65e0a2b593adbf224253ac0c38bcfacf8f0cb514e896ca3c65a5eb8f168",
+      "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/official-notice-attachment.pdf",
+      "title": "2027普通专升本招生工作规定附件1—6",
+      "authority": "广东省教育考试院",
+      "pdfPages": 13,
+      "pageNumberConvention": "PDF物理页1起；本附件可见页码亦为1—13",
+      "shortQuote": "招生专业与统考科目对应表",
+      "quotePdfPage": 4,
+      "quoteCharacters": 12,
+      "inspectionMethod": "pypdf逐页提取文本、核对各页附件标题与关键词，不把未命中词等同于其他文件未发布。",
+      "attachmentSections": [
+        {
+          "attachment": 1,
+          "pdfPages": [
+            1
+          ],
+          "kind": "考生诚信考试承诺书"
+        },
+        {
+          "attachment": 2,
+          "pdfPages": [
+            2
+          ],
+          "kind": "补报资料承诺书"
+        },
+        {
+          "attachment": 3,
+          "pdfPages": [
+            3
+          ],
+          "kind": "考生专科毕业学历验证方式"
+        },
+        {
+          "attachment": 4,
+          "pdfPages": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "kind": "拟招生专业与公共课和专业基础课对应表"
+        },
+        {
+          "attachment": 5,
+          "pdfPages": [
+            9,
+            10,
+            11
+          ],
+          "kind": "拟招生专业统考专业综合课对应表"
+        },
+        {
+          "attachment": 6,
+          "pdfPages": [
+            12,
+            13
+          ],
+          "kind": "招生体格检查表"
+        }
+      ],
+      "keywordCounts": {
+        "3000": 0,
+        "3400": 0,
+        "课程标准": 0,
+        "词汇": 0
+      },
+      "observations": [
+        "已取得原始合法公开PDF并核对13页。",
+        "该PDF为招生表格及科目对应等附件，不是专业目录及考试要求的英语章节，也不是词汇表。",
+        "PDF第4、11页再次转指专业目录及考试要求，没有给出英语词汇清单。"
+      ],
+      "doesNotEstablishVocabularyScope": true
+    }
+  ],
+  "officialServiceEvidence": {
+    "id": "official-service-https",
+    "url": "https://www.eesc.com.cn/",
+    "checkedAt": "2026-12-03T05:02:46.084229+00:00",
+    "status": 200,
+    "finalUrl": "https://www.eesc.com.cn/",
+    "contentType": "text/html",
+    "bytes": 2545,
+    "sha256": "6cecaab5c280e3499abb827c4306a685dc01e9fb3d2a937e5b05cfb7845f51c1",
+    "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/official-service-https.html",
+    "title": "广东教育考试服务网",
+    "authority": "广东省教育考试服务中心",
+    "frontEndType": "公开SPA首页",
+    "publicListRetrieval": {
+      "method": "按实际公开页面JS观察到的只读POST列表查询，不带认证或个人信息",
+      "frontendScript": {
+        "url": "https://www.eesc.com.cn/js/app.2a0c5110.js",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/service-app.js",
+        "sha256": "7aa49dd496bfa080caf9c24c60edb0258b68c2bb06bba5fff38470066114d721"
+      },
+      "endpoint": "https://api.eesc.com.cn/home/api/PortalIndex/GetPortalArticleList",
+      "informationCategoryId": "0f364dc7-2fe8-9322-3d80-93c9a7434793",
+      "noticeCategoryId": "39582891-371b-8767-7691-02c5fa9ee4b3",
+      "informationTotalReported": 1260,
+      "informationInspectedPages": 12,
+      "informationPageSize": 1,
+      "informationDateRange": [
+        "2026-11-18 17:29:58",
+        "2026-12-02 14:07:51"
+      ],
+      "noticeTotalReported": 203,
+      "noticeRowsInspected": 100,
+      "noticeLatestReturnedDate": "2026-07-20 09:43:50",
+      "notFullArchiveExhaustion": true
+    },
+    "recentInformation": [
+      {
+        "page": 1,
+        "status": 200,
+        "sha256": "52d7f535965d7f1d11f94c9884d9bc1ab07c2a552099b81ec93a5bc1381dbdac",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-1.json",
+        "articles": [
+          {
+            "id": "5ce31778-87c9-4c7a-bf95-d84af976ed74",
+            "title": "广东省2026年下半年自学考试实践性学习环节考核成绩于12月4日公布",
+            "issueTime": "2026-12-02 14:07:51",
+            "tokens": {
+              "2021": 0,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 0
+            }
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "status": 200,
+        "sha256": "c29a86156275161350a4fa349bd9c4208e0a77c7b0d402dbd7968c3e3f3a7f15",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-2.json",
+        "articles": [
+          {
+            "id": "88379063-ed30-43af-a89b-6bca3b6b3758",
+            "title": "广东省招生委员会办公室关于做好广东省2027年普通高等学校三二分段专升本转段招生工作的通知",
+            "issueTime": "2026-11-30 09:19:27",
+            "tokens": {
+              "2021": 0,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 2
+            }
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "status": 200,
+        "sha256": "10619dea1746eb5de06efa200db99c618d8263c7248a01ca8850e59853b9e6a4",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-3.json",
+        "articles": [
+          {
+            "id": "f32d1764-34c3-4dbf-88c7-56bf19db8724",
+            "title": "广东省招生委员会办公室关于印发《广东省2027年普通高等学校专升本招生工作规定》的通知",
+            "issueTime": "2026-11-30 09:18:15",
+            "tokens": {
+              "2021": 1,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 6
+            }
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "status": 200,
+        "sha256": "630e7085654d8ee3634a9a65be138b26af05ced1b77fa4effb2e5a080ccbc88e",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-4.json",
+        "articles": [
+          {
+            "id": "d5aaadb2-1461-42b2-9592-832b66f9c9d3",
+            "title": "广东省2026年成人高等学校招生录取工作安排",
+            "issueTime": "2026-11-25 14:11:10",
+            "tokens": {
+              "2021": 0,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 0
+            }
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "status": 200,
+        "sha256": "7a7d120978c8b19c7f4195f9797bccd9ecd1456c3548f9b8d46777ca1fae5a15",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-5.json",
+        "articles": [
+          {
+            "id": "bcd66c97-2581-4b2f-92af-6057e6818dfd",
+            "title": "2027年广东省硕士研究生招生考试安全工作视频会召开",
+            "issueTime": "2026-11-25 09:01:37",
+            "tokens": {
+              "2021": 0,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 0
+            }
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "status": 200,
+        "sha256": "86e82f365a0d832ef8eea0f6f22c994724b12a9e06bfe10c27b7e1a2fcaf2ca2",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-6.json",
+        "articles": [
+          {
+            "id": "43cefe7c-ff77-461a-b5d9-8b1086208e52",
+            "title": "广东省2027年普通高校招生表（导）演类（服装表演方向）专业省统考温馨提示",
+            "issueTime": "2026-11-24 17:27:00",
+            "tokens": {
+              "2021": 0,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 3
+            }
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "status": 200,
+        "sha256": "bf2729e19cce27b57d6e3da2429808cd67e26a8470bf310a0ef744afebffdb8d",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-7.json",
+        "articles": [
+          {
+            "id": "9a8f3987-d5ab-4d8c-969b-3558ee11ed1c",
+            "title": "广东省2027年普通高校招生播音与主持类、表(导)演类(戏剧影视表演方向)和(戏剧影视导演方向)面试科目省统考温馨提示",
+            "issueTime": "2026-11-24 17:21:45",
+            "tokens": {
+              "2021": 0,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 3
+            }
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "status": 200,
+        "sha256": "149837294973dc4c07157a3fbcd1a3b84b01d0ecc27297d965d31ec087a257b1",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-8.json",
+        "articles": [
+          {
+            "id": "38e4cd44-acb3-47ac-8b30-3ade501c2a58",
+            "title": "广东省2027年普通高校招生书法类专业省统考温馨提示",
+            "issueTime": "2026-11-20 17:22:20",
+            "tokens": {
+              "2021": 0,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 0
+            }
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "status": 200,
+        "sha256": "a3c7ff7bb8ee89cb9248f0a6ff4959711a02b3be66888a5fd11ff674dcfa7b73",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-9.json",
+        "articles": [
+          {
+            "id": "d7aff4c4-23dc-47cd-bd97-6a3650b1b325",
+            "title": "广东省2027年普通高校招生美术与设计类专业省统考温馨提示",
+            "issueTime": "2026-11-20 17:21:50",
+            "tokens": {
+              "2021": 0,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 0
+            }
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "status": 200,
+        "sha256": "b737a4967ea7f15cee617f1d050d6e850e28b81917acf76d007369a67ce5cfa1",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-10.json",
+        "articles": [
+          {
+            "id": "f89a552d-405a-4f3c-a265-96ad614efe1f",
+            "title": "广东省2027年普通高校招生表（导）演类（戏剧影视导演方向）专业省统考笔试科目温馨提示",
+            "issueTime": "2026-11-20 17:21:13",
+            "tokens": {
+              "2021": 0,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 0
+            }
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "status": 200,
+        "sha256": "79ada04e722e5235a3112e185a0f69b8a9146db2b8dbb74720b828c17302b58f",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-11.json",
+        "articles": [
+          {
+            "id": "c4e92238-d6ec-4120-918c-a2341f76cb0f",
+            "title": "广东省2027年普通高校招生艺术类专业省统考考生须知",
+            "issueTime": "2026-11-20 09:01:18",
+            "tokens": {
+              "2021": 0,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 2
+            }
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "status": 200,
+        "sha256": "8077fa391e119deffc0b79da697fb78c53dbf34613350c61d7da92baed03a3db",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-12.json",
+        "articles": [
+          {
+            "id": "0ac6c3ec-a50d-480a-880f-99c3535dc00a",
+            "title": "广东省招生委员会办公室关于做好2027年度民航在广东省招收高中毕业生飞行学员工作的通知",
+            "issueTime": "2026-11-18 17:29:58",
+            "tokens": {
+              "2021": 0,
+              "3000": 0,
+              "3400": 0,
+              "词汇": 0,
+              "课程标准": 0,
+              "考试要求": 0
+            }
+          }
+        ]
+      }
+    ],
+    "relevantArticles": [
+      {
+        "title": "广东省招生委员会办公室关于做好广东省2027年普通高等学校三二分段专升本转段招生工作的通知",
+        "publishedAt": "2026-11-30 09:19:27",
+        "url": "https://www.eesc.com.cn/#/InformationDetails?id=88379063-ed30-43af-a89b-6bca3b6b3758",
+        "rawResponseSha256": "c29a86156275161350a4fa349bd9c4208e0a77c7b0d402dbd7968c3e3f3a7f15",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-2.json",
+        "observation": "三二分段转段招生通知，仍转指2027专业目录及考试要求，不包含课程标准/3000/3400/词汇要求。"
+      },
+      {
+        "title": "广东省招生委员会办公室关于印发《广东省2027年普通高等学校专升本招生工作规定》的通知",
+        "publishedAt": "2026-11-30 09:18:15",
+        "url": "https://www.eesc.com.cn/#/InformationDetails?id=f32d1764-34c3-4dbf-88c7-56bf19db8724",
+        "rawResponseSha256": "10619dea1746eb5de06efa200db99c618d8263c7248a01ca8850e59853b9e6a4",
+        "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-page-3.json",
+        "observation": "普通专升本招生通知的服务网转载，含同一13页官方附件链接，仍不是公共英语具体考试要求。"
+      }
+    ],
+    "doesNotEstablishVocabularyScope": true
+  },
+  "universityReprintEvidence": [
+    {
+      "id": "college-reprint",
+      "url": "https://xxgk.gzist.edu.cn/info/2020/4448.htm",
+      "checkedAt": "2026-12-03T05:02:46.362245+00:00",
+      "status": 200,
+      "finalUrl": "https://xxgk.gzist.edu.cn/info/2020/4448.htm",
+      "contentType": "text/html",
+      "bytes": 53714,
+      "sha256": "6207ba2e1562fa50b76b33e840cf25d294a8d16fe5d7bb8e16b1fd8e960648ad",
+      "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/college-reprint.html",
+      "title": "广东省2027年普通高等学校专升本招生工作规定",
+      "publisher": "广州理工学院高校信息公开专栏",
+      "publishedAt": "2026-12-01",
+      "declaredOriginalSource": "广东省教育考试院",
+      "section": "三（三）",
+      "shortQuote": "详见《专业目录及考试要求》",
+      "quoteCharacters": 13,
+      "observation": "正式.edu.cn转载，正文没有3000/3400/课程标准/词汇要求，未附公共英语章节。",
+      "doesNotEstablishVocabularyScope": true
+    },
+    {
+      "id": "college-zsb-reprint",
+      "url": "https://zsb.gzist.edu.cn/info/1342/3084.htm",
+      "checkedAt": "2026-12-03T05:02:46.455050+00:00",
+      "status": 200,
+      "finalUrl": "https://zsb.gzist.edu.cn/info/1342/3084.htm",
+      "contentType": "text/html",
+      "bytes": 59400,
+      "sha256": "4e6821c4cf30ecf0bd14a63791dfe4220cefd45af8ab427b2ae70cdc95cd42ae",
+      "localPath": ".local/sources/gd-upgrade-scope-20261203T050246Z/college-zsb-reprint.html",
+      "title": "广东省2027年普通高等学校专升本招生工作规定",
+      "publisher": "广州理工学院招生网",
+      "observation": "同一招生通知的校方转载；不是英语考试要求独立原文。",
+      "doesNotEstablishVocabularyScope": true
+    }
+  ],
+  "searchChecks": [
+    {
+      "channel": "web-search",
+      "queries": [
+        "2027 广东 普通专升本 公共英语 考试要求 词汇 3000 3400 site:eea.gd.gov.cn",
+        "2027 广东 普通专升本 公共英语 考试要求 3000 site:eeagd.edu.cn",
+        "2027 普通高等学校专升本 公共英语 考试要求 词汇 site:edu.cn",
+        "\"2027\" \"广东\" \"英语\" \"高等职业教育专科英语课程标准\"",
+        "\"广东\" \"英语\" \"3400\" site:edu.cn \"专升本\"",
+        "\"广东\" \"英语\" \"3000\" site:edu.cn \"2027\" \"专升本\"",
+        "\"2027\" \"广东\" \"专业目录及考试要求\" pdf"
+      ],
+      "result": "可核对结果为招生通知、高校正式转载和其他省份/年度或商业备考材料；本轮未取得2027广东公共英语具体章节。检索未命中不是非发布证明。"
+    },
+    {
+      "id": "official-search",
+      "url": "https://search.gd.gov.cn/search/local_msg/166?keywords=2027%20%E4%B8%93%E5%8D%87%E6%9C%AC%20%E8%8B%B1%E8%AF%AD",
+      "checkedAt": "2026-12-03T05:02:46.587262+00:00",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "channel": "official-on-site-search",
+      "result": "直接公开访问真实HTTP403，不能据此判断目标文件是否存在或已经出版。"
+    }
+  ],
+  "excludedEvidence": [
+    {
+      "url": "https://mtoutiao.xdf.cn/zsb/202607/15267881.html",
+      "title": "广东专升本2027年教材参考",
+      "reason": "商业培训备考材料，且标注2026年7月；其引用2021课标不能作为2027广东官方英语要求已经核验的证据。"
+    },
+    {
+      "url": "https://zs.hatu.edu.cn/main/upload/202401/04/202401041552513429.pdf",
+      "reason": "湖南2024年公共科目要求，不是广东2027。"
+    },
+    {
+      "url": "https://www.gxjcxy.edu.cn/Upload/jwcqrz/ContentManage/Article/File/2024/01/14/202401141937226366.pdf",
+      "reason": "广西2025年英语大纲，不是广东2027。"
+    },
+    {
+      "url": "https://jw.cdcas.edu.cn/cdwlxy_images/jwc/ovo_web_upload/20233/12/202303/20230312163605918.pdf",
+      "reason": "四川大学英语考试大纲的3400词信息，不能移用于广东2027。"
+    }
+  ],
+  "accessLimitations": [
+    {
+      "channel": "web-tool-open",
+      "sites": [
+        "eea.gd.gov.cn",
+        "www.eesc.com.cn"
+      ],
+      "result": "工具报告不可访问，没有可归为HTTP403的状态；随后使用普通公开HTTP下载成功。"
+    },
+    {
+      "channel": "restricted-shell-network",
+      "result": "初次受限环境出现getaddrinfo失败；属于执行环境网络限制，不能归为官网不存在或拒绝。",
+      "logPath": ".local/sources/gd-upgrade-scope-20261203T050207Z/fetch-log.json"
+    },
+    {
+      "channel": "official-search",
+      "httpStatus": 403,
+      "observedAt": "2026-12-03T05:02:46.587262+00:00",
+      "url": "https://search.gd.gov.cn/search/local_msg/166?keywords=2027%20%E4%B8%93%E5%8D%87%E6%9C%AC%20%E8%8B%B1%E8%AF%AD"
+    },
+    {
+      "channel": "service-large-list",
+      "result": "pageSize100的考试资讯响应48991字节且JSON未闭合，原因未判定；没有把该响应当完整列表。改用实际分页pageSize1，12条响应均有效且hash已记录。",
+      "rawResponsePath": ".local/sources/gd-upgrade-scope-20261203T050246Z/information-list.json",
+      "rawResponseSha256": "4c5ec8861d497c7fc5bf3d558419d845e43931ee9c3c485d6c73329c518626eb"
+    }
+  ],
+  "remainingVerification": [
+    "取得《广东省2027年普通高等学校专升本招生专业目录及考试要求》中公共英语考试要求原文、正式附件或合法公开预览。",
+    "核对是否逐字引用2021高职英语课标、指定词汇数量及具体附录，还是另有3400或其他清单。",
+    "取得原文之前保持hvet-english-2021 provisional基线与gd-upgrade-public-english-2027 pending的区别。"
+  ],
+  "artifactIntegrity": {
+    "previousRecordUnchanged": true,
+    "scopeFilesModified": false,
+    "stateOrDraftsAccessed": false,
+    "keysAccessed": false,
+    "localEvidenceFolder": ".local/sources/gd-upgrade-scope-20261203T050246Z",
+    "primaryFetchLog": ".local/sources/gd-upgrade-scope-20261203T050246Z/fetch-log.json",
+    "pdfInspection": ".local/sources/gd-upgrade-scope-20261203T050246Z/pdf-inspection.json",
+    "serviceInformationInspection": ".local/sources/gd-upgrade-scope-20261203T050246Z/service-information-inspection.json",
+    "paidAiCalls": 0
+  }
+}
