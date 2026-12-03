@@ -54,6 +54,23 @@ test('accepted B-to-B review can validate reachable rejected B without creating 
  const stale=planRevisionInventory({canonicalEntries:[canonical(a)],candidates:[edge,{...review,evidenceErrors:['stale-review-entry-hash']}]});assert.equal(stale.selections.length,0);
 });
 
+test('verified common meaning equivalence matches only its exact target, accepted content and source without granting acceptance or priority',()=>{
+ const a=entry(),b=revise(a,'B'),target={id:a.id,word:a.word,pos:'v.',meaning:'调整'};b.senses[0].meaning='调整（改变位置）';
+ const c=candidate(a,b,{priority:'common'}),mapping={verified:true,id:a.id,targetHash:objectHash(target),entryHash:entryHash(b),expected:{pos:'v.',meaning:'调整'},actual:{pos:'v.',meaning:b.senses[0].meaning},sourceState:copy(c.evidence.state)};
+ const options={canonicalEntries:[canonical(a)],commonTargets:[target],candidates:[c]};assert.equal(planRevisionInventory(options).selections.length,0);
+ assert.equal(planRevisionInventory({...options,commonMeaningEquivalences:[mapping]}).selections[0].newEntryHash,entryHash(b));
+ for(const stale of [{...mapping,verified:false},{...mapping,targetHash:'f'.repeat(64)},{...mapping,entryHash:'f'.repeat(64)},{...mapping,sourceState:{...mapping.sourceState,sha256:'f'.repeat(64)}}])assert.equal(planRevisionInventory({...options,commonMeaningEquivalences:[stale]}).selections.length,0);
+ assert.equal(planRevisionInventory({...options,candidates:[{...c,acceptance:'rejected'}],commonMeaningEquivalences:[mapping]}).selections.length,0);
+ assert.equal(planRevisionInventory({...options,candidates:[{...c,priority:'generic'}],commonMeaningEquivalences:[mapping]}).selections.length,0);
+ const sibling=revise(b,'old-primary');assert.equal(planRevisionInventory({...options,candidates:[candidate(a,sibling,{priority:'common'})],commonMeaningEquivalences:[mapping]}).selections.length,0);
+});
+
+test('already current same-hash accepted common content needs no revision and unaccepted current content remains pending',()=>{
+ const a=entry(),target={id:a.id,word:a.word,pos:'v.',meaning:'调整'},c=candidate(a,a,{priority:'common'}),options={canonicalEntries:[canonical(a)],commonTargets:[target],candidates:[c]};
+ const plan=planRevisionInventory(options);assert.equal(plan.entries[0].status,'already-current-common');assert.equal(plan.counts.alreadyCurrentCommon,1);assert.equal(plan.selections.length,0);assert.equal(plan.entries[0].selectedHash,entryHash(a));
+ assert.equal(planRevisionInventory({...options,candidates:[{...c,acceptance:'rejected'}]}).entries[0].status,'awaiting-common-revision');
+});
+
 test('published/history/sense IDs, duplicate owners and every identity field are protected',()=>{
  const a=entry(),b=revise(a,'B');
  for(const protectedIds of [[a.id],[a.senses[0].id]])assert.equal(planRevisionInventory({canonicalEntries:[canonical(a)],protectedIds,candidates:[candidate(a,b)]}).entries[0].status,'protected');
@@ -91,6 +108,18 @@ test('filesystem inventory binds queue/state/original hashes and emits a valid d
  assert.equal(x.get('.local/inventory/merge-dry-run.json').manifestSHA,sha(fs.readFileSync(path.join(x.root,'.local/inventory/manifest.json'))));
  assert.equal(report.entries[0].candidates[0].evidence.sourceQueue.sha256,sha(fs.readFileSync(path.join(x.root,p.queueFile))));assert.equal(fs.existsSync(path.join(x.root,'.local/draft-revision-merge.lock')),false);
  assert.throws(()=>main({root:x.root,outDir:'.local/inventory'}),/已存在/);
+});
+
+test('filesystem meaning equivalences pin frozen editorial evidence and fail closed on stale targets, source state, duplicate or unaccepted entries',t=>{
+ const x=fixture(t),target={id:x.a.id,word:x.a.word,pos:'v.',meaning:'调整'},b=revise(x.a,'expanded');b.senses[0].meaning='调整（改变位置）';x.put('.local/common.json',{items:[target]});const p=phase(x,'common-nva-repair',x.a,b),equivFile='content/quality/equivalences.json',stateFile=p.dir+'/0001/state.json';
+ const row={id:x.a.id,targetHash:objectHash(target),entryHash:entryHash(b),expected:{pos:'v.',meaning:'调整'},actual:{pos:'v.',meaning:b.senses[0].meaning},sourceState:{file:stateFile,sha256:sha(fs.readFileSync(path.join(x.root,stateFile))),recordId:'1'},agentEditorialDecision:'same-selected-common-sense',humanReviewed:false,publicationApproved:false};
+ const document={kind:'agent-editorial-common-meaning-equivalences',frozen:true,humanReviewed:false,publicationApproved:false,targetSource:{file:'.local/common.json',sha256:sha(fs.readFileSync(path.join(x.root,'.local/common.json')))},items:[row]};x.put(equivFile,document);
+ const options={root:x.root,jobDir:'.local/job',commonTargetsFile:'.local/common.json',queueFiles:{'common-nva-repair':p.queueFile}};assert.equal(main({...options,outDir:'.local/without'}).changes,0);
+ assert.equal(main({...options,commonMeaningEquivalencesFile:equivFile,outDir:'.local/with'}).changes,1);const report=x.get('.local/with/report.json');assert.equal(report.counts.accepted,1);assert.equal(report.entries[0].priority,'common');assert(report.snapshot.inputFiles.some(r=>r.file===equivFile));assert.equal(report.commonMeaningEquivalences.verifiedMappings.length,1);
+ const cases=[d=>d.frozen=false,d=>d.items.push(copy(row)),d=>d.items[0].targetHash='f'.repeat(64),d=>d.items[0].sourceState.sha256='f'.repeat(64),d=>d.items[0].actual.meaning='另一义项'];
+ cases.forEach((mutate,i)=>{const bad=copy(document);mutate(bad);x.put(equivFile,bad);assert.throws(()=>main({...options,commonMeaningEquivalencesFile:equivFile,outDir:'.local/bad-'+i}),/Common meaning equivalence/);});
+ const state=copy(p.state);state.rejected=state.accepted;state.accepted=[];x.put(stateFile,state);const rejected=copy(document);rejected.items[0].sourceState.sha256=sha(fs.readFileSync(path.join(x.root,stateFile)));x.put(equivFile,rejected);assert.throws(()=>main({...options,commonMeaningEquivalencesFile:equivFile,outDir:'.local/unaccepted'}),/accepted entry hash mismatch/);
+ assert.deepEqual(parseRevisionInventoryArgs(['--common-meaning-equivalences-file',equivFile]),{commonMeaningEquivalencesFile:equivFile});
 });
 
 test('a newly named reviewProjection phase binds original wrappers and accepts reachable B after failed repair',t=>{

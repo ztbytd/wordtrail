@@ -64,6 +64,8 @@ node --env-file=.local/content.env scripts/generate-vocabulary-openai.mjs --inpu
 
 所有生成和归档控制器停稳后，使用 `scripts/merge-vocabulary-draft-revisions.mjs --manifest <明确变更清单>` 先做dry run。变更清单必须绑定当前词条哈希、提案哈希和目标文件；显式 `--apply` 也只合并草稿，不写人工审校或发布记录。合并后不能再用原主阶段归档器覆盖已修订草稿。
 
+修订清单按明确常用义、冻结编辑提案和普通修订的顺序选择，后续版本必须有真实内容哈希链。目标中文标签增加了同义解释时，可显式传入 `--common-meaning-equivalences-file content/quality/common-meaning-equivalences-20261203.json`；该文件只对列出的10条接受内容核对首义，绑定原目标、实际接受状态及词条哈希。它不授予机器接受或人工审核，也不采用字符串包含规则放行其他义项。当前内容已完全符合常用义且有对应接受证据时，报告为 `already-current-common`，不创建空修订或重复调用。
+
 最后一组20词60句盲抽检记录在 `content/quality/openai-final-primary-blind-sample-20261203.json`：53句仅有预期常规读法，4句发现第二读法，3句使用带旧式或文学语域的义项。问题另做修订提案。抽检不能推断总体正确率，也不能替代完整内容与依赖检查。
 
 以下 DeepSeek 运行记录与命令用于历史状态对账，不用于本轮 OpenAI 续跑。

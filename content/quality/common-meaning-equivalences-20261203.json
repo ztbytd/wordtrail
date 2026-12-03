@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "kind": "agent-editorial-common-meaning-equivalences",
+  "frozen": true,
+  "humanReviewed": false,
+  "publicationApproved": false,
+  "agentEditorialDecision": true,
+  "hashAlgorithm": "SHA256(JSON.stringify(full target)); canonical entryHash; raw-byte source SHA256",
+  "targetSource": {
+    "file": ".local/vocabulary-openai/common-sense-production-targets.json",
+    "sha256": "c53cf37f6e5eb5b3d9181b1972241919fe9e8a6068e85966f5d66ff0c4c016ae"
+  },
+  "sourceInventory": {
+    "file": ".local/vocabulary-openai/draft-revision-pre-family-audit-20261203/report.json",
+    "sha256": "b16800a79f30cb72179be858d2184ba7e07d9fa417e9a2f01b1f0a3de6cbd56f"
+  },
+  "scope": "Only these ten exact currently accepted common-repair entries. No acceptance or priority is conferred; historical primary siblings are excluded.",
+  "items": [
+    {
+      "id": "commission",
+      "targetHash": "84fdfe9f18a6c477618c4b66aed2b883493a98e080932ebbf532ab310cb7bc64",
+      "expected": {
+        "pos": "n.",
+        "meaning": "佣金"
+      },
+      "actual": {
+        "pos": "n.",
+        "meaning": "佣金（按成交额或业务金额的一定比例支付的报酬）"
+      },
+      "entryHash": "1b5a6c4c63ad37348189ddb25a3c404143bab019e05a4c43fb804c39ef1c4896",
+      "machineAccepted": true,
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-nva-repair/0003/state.json",
+        "sha256": "fd9785adf4903c47f35ad346bf6fefd0d0931f2ed34ee1676d4dfaee690b767e",
+        "recordId": "2"
+      },
+      "recordStatus": "complete",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "agentEditorialDecision": "same-selected-common-sense",
+      "reason": "The expanded Chinese wording retains the selected POS and taught common sense; approval is limited to this exact accepted content hash."
+    },
+    {
+      "id": "intellectual",
+      "targetHash": "663806b3cf42335334660d002a79e0f7d51c4497bd88af0018974ec314095d3d",
+      "expected": {
+        "pos": "n.",
+        "meaning": "知识分子"
+      },
+      "actual": {
+        "pos": "n.",
+        "meaning": "知识分子（从事思想或智力活动的人）"
+      },
+      "entryHash": "de52b9db1f246ef5ba6e5fc93e246d889c0e319c04357147cbc1329156efe9f4",
+      "machineAccepted": true,
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-nva-repair/0003/state.json",
+        "sha256": "fd9785adf4903c47f35ad346bf6fefd0d0931f2ed34ee1676d4dfaee690b767e",
+        "recordId": "2"
+      },
+      "recordStatus": "complete",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "agentEditorialDecision": "same-selected-common-sense",
+      "reason": "The expanded Chinese wording retains the selected POS and taught common sense; approval is limited to this exact accepted content hash."
+    },
+    {
+      "id": "primary",
+      "targetHash": "df68a44176dd1263c522b140dd0400711a84053c6a7f79f681d9f72506d0a44c",
+      "expected": {
+        "pos": "adj.",
+        "meaning": "主要的"
+      },
+      "actual": {
+        "pos": "adj.",
+        "meaning": "主要的；首要的"
+      },
+      "entryHash": "95650e4dfa3019f0ba648dbdf4b6ba03feb62fe51f675ebf3045deed124a59a8",
+      "machineAccepted": true,
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-nva-repair/0001/state.json",
+        "sha256": "39c49eb4e23aea9683f2d38604ead393b6e7da31c5ca03d75f0a82f52a95eab8",
+        "recordId": "4"
+      },
+      "recordStatus": "complete",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "agentEditorialDecision": "same-selected-common-sense",
+      "reason": "The expanded Chinese wording retains the selected POS and taught common sense; approval is limited to this exact accepted content hash."
+    },
+    {
+      "id": "protocol",
+      "targetHash": "0db5173b0d00e1840835c7091882f655fdb3b1d36a7e837db14d3986ae4554f5",
+      "expected": {
+        "pos": "n.",
+        "meaning": "协议"
+      },
+      "actual": {
+        "pos": "n.",
+        "meaning": "协议（规定系统或设备之间通信规则）"
+      },
+      "entryHash": "ef982fd822afd2f706bf989cd0939e06b99ec84fc790cac60e43e5eeeddb2b85",
+      "machineAccepted": true,
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-nva-repair/0003/state.json",
+        "sha256": "fd9785adf4903c47f35ad346bf6fefd0d0931f2ed34ee1676d4dfaee690b767e",
+        "recordId": "2"
+      },
+      "recordStatus": "complete",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "agentEditorialDecision": "same-selected-common-sense",
+      "reason": "The expanded Chinese wording retains the selected POS and taught common sense; approval is limited to this exact accepted content hash."
+    },
+    {
+      "id": "super",
+      "targetHash": "198d5ef38116c775753f7674ebdd381b83c82e4281ecce8b9fa06f4506be4226",
+      "expected": {
+        "pos": "adj.",
+        "meaning": "极好的"
+      },
+      "actual": {
+        "pos": "adj.",
+        "meaning": "极好的（非正式）"
+      },
+      "entryHash": "47f7def0c53b7f510377d5ef8d875c44b2fbe274a9630a6a0c69f1bd8f4b6a02",
+      "machineAccepted": true,
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-nva-repair/0002/state.json",
+        "sha256": "97fb3f23f08b663ecbfa0324abbf8ac9a08ae170bc16ef7cd83b332bf76cf5bd",
+        "recordId": "1"
+      },
+      "recordStatus": "complete",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "agentEditorialDecision": "same-selected-common-sense",
+      "reason": "The expanded Chinese wording retains the selected POS and taught common sense; approval is limited to this exact accepted content hash."
+    },
+    {
+      "id": "superficial",
+      "targetHash": "7f32efeb4545fd5d4ff2c2935b09e603c221242a5b671e269ff17febac3d293b",
+      "expected": {
+        "pos": "adj.",
+        "meaning": "表面的"
+      },
+      "actual": {
+        "pos": "adj.",
+        "meaning": "表面的（仅涉及外表，未深入）"
+      },
+      "entryHash": "d5eebc713706a78c9dd7d2b4d7717522a6c401ec381ae4c60473950db251645f",
+      "machineAccepted": true,
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-nva-repair/0002/state.json",
+        "sha256": "97fb3f23f08b663ecbfa0324abbf8ac9a08ae170bc16ef7cd83b332bf76cf5bd",
+        "recordId": "1"
+      },
+      "recordStatus": "complete",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "agentEditorialDecision": "same-selected-common-sense",
+      "reason": "The expanded Chinese wording retains the selected POS and taught common sense; approval is limited to this exact accepted content hash."
+    },
+    {
+      "id": "supreme",
+      "targetHash": "685249cd4b494fdc2c2804bb5c844bf26ab36638db1f373714aa0eef6ac53166",
+      "expected": {
+        "pos": "adj.",
+        "meaning": "至高的"
+      },
+      "actual": {
+        "pos": "adj.",
+        "meaning": "至高的（等级或权力最高的）"
+      },
+      "entryHash": "e6fcdfebfd6988dfe6d560dd5ca7891d4ad8a0c6c1300c63bea256674c5941a8",
+      "machineAccepted": true,
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-nva-repair/0002/state.json",
+        "sha256": "97fb3f23f08b663ecbfa0324abbf8ac9a08ae170bc16ef7cd83b332bf76cf5bd",
+        "recordId": "1"
+      },
+      "recordStatus": "complete",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "agentEditorialDecision": "same-selected-common-sense",
+      "reason": "The expanded Chinese wording retains the selected POS and taught common sense; approval is limited to this exact accepted content hash."
+    },
+    {
+      "id": "tangible",
+      "targetHash": "d78c73e08c36f825f90aa18410cca382f47a2bd622655e6ecf53ed662d8ac5c4",
+      "expected": {
+        "pos": "adj.",
+        "meaning": "有形的"
+      },
+      "actual": {
+        "pos": "adj.",
+        "meaning": "有形的（有实体、可触摸的）"
+      },
+      "entryHash": "dda56bb690e7662abe8ff2858a87d42ef70c665b29ffbd8debcdf0b92fa9dac5",
+      "machineAccepted": true,
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-nva-repair/0002/state.json",
+        "sha256": "97fb3f23f08b663ecbfa0324abbf8ac9a08ae170bc16ef7cd83b332bf76cf5bd",
+        "recordId": "1"
+      },
+      "recordStatus": "complete",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "agentEditorialDecision": "same-selected-common-sense",
+      "reason": "The expanded Chinese wording retains the selected POS and taught common sense; approval is limited to this exact accepted content hash."
+    },
+    {
+      "id": "upgrade",
+      "targetHash": "5b06fd598d88ec932223a03d98ea87e1c73d5bf175a9d6b0469317aa46c9534d",
+      "expected": {
+        "pos": "n.",
+        "meaning": "升级"
+      },
+      "actual": {
+        "pos": "n.",
+        "meaning": "升级（将软件或设备提升到更高版本或配置）"
+      },
+      "entryHash": "23aea2dafd2a59ee6924af9e88a3e162272c28402b54cce759161db66ab6a996",
+      "machineAccepted": true,
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-nva-repair/0003/state.json",
+        "sha256": "fd9785adf4903c47f35ad346bf6fefd0d0931f2ed34ee1676d4dfaee690b767e",
+        "recordId": "2"
+      },
+      "recordStatus": "complete",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "agentEditorialDecision": "same-selected-common-sense",
+      "reason": "The expanded Chinese wording retains the selected POS and taught common sense; approval is limited to this exact accepted content hash."
+    },
+    {
+      "id": "variable",
+      "targetHash": "524f752fff91cac848cd00f8bc8abb6812ed6493c7f9fb53aae2f65d5d1893c2",
+      "expected": {
+        "pos": "n.",
+        "meaning": "变量"
+      },
+      "actual": {
+        "pos": "n.",
+        "meaning": "变量（数学中可取不同数值的量）"
+      },
+      "entryHash": "a108470e303fd7e2a7c0c77cfe0aa3fdfcde08415155858d42d5f07889aa4c46",
+      "machineAccepted": true,
+      "sourceState": {
+        "file": ".local/vocabulary-openai/full-20261203/secondary/common-nva-repair/0003/state.json",
+        "sha256": "fd9785adf4903c47f35ad346bf6fefd0d0931f2ed34ee1676d4dfaee690b767e",
+        "recordId": "2"
+      },
+      "recordStatus": "complete",
+      "humanReviewed": false,
+      "publicationApproved": false,
+      "agentEditorialDecision": "same-selected-common-sense",
+      "reason": "The expanded Chinese wording retains the selected POS and taught common sense; approval is limited to this exact accepted content hash."
+    }
+  ]
+}

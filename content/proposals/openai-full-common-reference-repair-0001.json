@@ -1,0 +1,226 @@
+[
+  {
+    "id": "enough",
+    "word": "enough",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ɪˈnʌf/",
+      "us": "/ɪˈnʌf/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "enough",
+        "pos": "adv.",
+        "meaning": "足够",
+        "contexts": [
+          {
+            "cloze": "At eighteen, she is old ____ to vote; the minimum voting age is eighteen.",
+            "translation": "她十八岁了，已达到可以投票的年龄；最低投票年龄是十八岁。",
+            "level": 1
+          },
+          {
+            "cloze": "The shelf is wide ____ for this box: both measure exactly thirty centimeters across.",
+            "translation": "这个架子的宽度足够放下这个盒子：两者的宽度都恰好是三十厘米。",
+            "level": 2
+          },
+          {
+            "cloze": "This rope is long ____ to span six meters; it measures exactly six meters.",
+            "translation": "这根绳子足够长，能横跨六米；它的长度恰好是六米。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hardly",
+          "extremely",
+          "ultimately"
+        ],
+        "collocations": [
+          "old enough to vote",
+          "wide enough for",
+          "long enough to reach"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "downstairs",
+    "word": "downstairs",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˌdaʊnˈsteəz/",
+      "us": "/ˌdaʊnˈsterz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "downstairs",
+        "pos": "adv.",
+        "meaning": "在楼下",
+        "contexts": [
+          {
+            "cloze": "The kitchen is one floor ____, directly beneath this upstairs bedroom.",
+            "translation": "厨房在楼下一层，就在楼上这间卧室的正下方。",
+            "level": 1
+          },
+          {
+            "cloze": "My room is two floors ____, directly below yours in the same building.",
+            "translation": "我的房间在楼下两层，在同一栋楼里，位于你房间的正下方。",
+            "level": 2
+          },
+          {
+            "cloze": "Our neighbors live directly ____ from us, beneath our apartment rather than beside it.",
+            "translation": "我们的邻居就住在我们楼下，在我们公寓的正下方，而不是旁边。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "behind",
+          "apart",
+          "atop"
+        ],
+        "collocations": [
+          "be downstairs",
+          "wait downstairs",
+          "live downstairs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meanwhile",
+    "word": "meanwhile",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈmiːnwaɪl/",
+      "us": "/ˈmiːnwaɪl/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "meanwhile",
+        "pos": "adv.",
+        "meaning": "同时",
+        "contexts": [
+          {
+            "cloze": "At noon in 1850, Anna started cooking; ____, Ben started gardening at exactly the same instant.",
+            "translation": "1850年的一天正午，安娜开始做饭；与此同时，本也在完全相同的一刻开始打理花园。",
+            "level": 1
+          },
+          {
+            "cloze": "At noon in 1920, bells rang outside; ____, a baby awoke indoors at that exact instant.",
+            "translation": "1920年的一天正午，外面的钟声响起；与此同时，屋里的一个婴儿恰好在那一刻醒来。",
+            "level": 2
+          },
+          {
+            "cloze": "In 1880, one ship sank; ____, another exploded miles away at precisely the same moment.",
+            "translation": "1880年，一艘船沉没了；与此同时，几英里外的另一艘船恰好在同一时刻发生了爆炸。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "lately",
+          "shortly",
+          "never"
+        ],
+        "collocations": [
+          "meanwhile, elsewhere",
+          "meanwhile, back at home"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nowadays",
+    "word": "nowadays",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈnaʊ.ə.deɪz/",
+      "us": "/ˈnaʊ.ə.deɪz/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "nowadays",
+        "pos": "adv.",
+        "meaning": "现今",
+        "contexts": [
+          {
+            "cloze": "People used to pay only cash; ____ they all pay by card, without a single exception.",
+            "translation": "人们过去只用现金付款；现今他们全都刷卡付款，无一例外。",
+            "level": 1
+          },
+          {
+            "cloze": "Letters once took weeks; ____ messages arrive instantly, with delivery times measured in milliseconds.",
+            "translation": "信件过去要花数周才能送达；现今消息即时送达，传送时间以毫秒计。",
+            "level": 2
+          },
+          {
+            "cloze": "This village formerly had no electricity; ____ every home has power, as today's inspection confirms.",
+            "translation": "这个村庄以前没有电；现今家家户户都通了电，今天的检查也证实了这一点。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "hardly",
+          "likewise",
+          "over"
+        ],
+        "collocations": [
+          "people nowadays",
+          "common nowadays",
+          "widely used nowadays"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "somewhat",
+    "word": "somewhat",
+    "status": "draft",
+    "version": 1,
+    "phonetic": {
+      "uk": "/ˈsʌmwɒt/",
+      "us": "/ˈsʌmwʌt/"
+    },
+    "kind": "word",
+    "senses": [
+      {
+        "id": "somewhat",
+        "pos": "adv.",
+        "meaning": "稍微",
+        "contexts": [
+          {
+            "cloze": "We chose a ____ larger box, only one centimeter wider than the original.",
+            "translation": "我们选了一个稍微大一点的箱子，只比原来的宽一厘米。",
+            "level": 1
+          },
+          {
+            "cloze": "The sensor recorded a ____ lower temperature, just half a degree below yesterday's reading.",
+            "translation": "传感器记录到的温度稍微低了一点，只比昨天的读数低半度。",
+            "level": 2
+          },
+          {
+            "cloze": "They built a ____ narrower path, reducing its width by only five centimeters.",
+            "translation": "他们修了一条稍微窄一点的小路，宽度只缩减了五厘米。",
+            "level": 3
+          }
+        ],
+        "distractors": [
+          "so",
+          "always",
+          "invariably"
+        ],
+        "collocations": [
+          "somewhat larger",
+          "somewhat lower",
+          "somewhat narrower"
+        ]
+      }
+    ]
+  }
+]

@@ -27,10 +27,14 @@ function identityErrors(before,after){
 }
 const priority={generic:1,manual:2,common:3};
 const selectable=c=>['accepted','manual-proposal'].includes(c.acceptance);
-const commonMatch=(entry,target)=>entry.word===target.word&&entry.senses?.length===1&&entry.senses[0].pos===target.pos&&entry.senses[0].meaning===target.meaning;
+const commonMatch=(entry,target,equivalences=[],candidate)=>{
+ if(entry.word!==target.word||entry.senses?.length!==1||entry.senses[0].pos!==target.pos)return false;
+ if(entry.senses[0].meaning===target.meaning)return true;
+ return equivalences.some(row=>row.verified===true&&row.id===target.id&&row.targetHash===objectHash(target)&&row.entryHash===entryHash(entry)&&row.expected?.pos===target.pos&&row.expected?.meaning===target.meaning&&row.actual?.pos===entry.senses[0].pos&&row.actual?.meaning===entry.senses[0].meaning&&row.sourceState?.sha256===candidate?.evidence?.state?.sha256&&row.sourceState?.file===candidate?.evidence?.state?.file);
+};
 
 /** Pure planner. Evidence is verified by main; callers of this pure API must supply evidenceErrors. */
-export function planRevisionInventory({canonicalEntries=[],protectedIds=[],candidates=[],commonTargets=[]}={}){
+export function planRevisionInventory({canonicalEntries=[],protectedIds=[],candidates=[],commonTargets=[],commonMeaningEquivalences=[]}={}){
  const protectedSet=new Set(protectedIds),owners=new Map(),targets=new Map(commonTargets.map(t=>[t.id,t]));
  for(const row of canonicalEntries){const id=row.entry?.id;if(!owners.has(id))owners.set(id,[]);owners.get(id).push(row);}
  const grouped=new Map();for(const [index,raw]of candidates.entries()){
@@ -41,7 +45,7 @@ export function planRevisionInventory({canonicalEntries=[],protectedIds=[],candi
   if(c.parentHash!==null&&!hex(c.parentHash))c.evidenceErrors.push('missing-parent-hash');
   if(c.parentHash!==null){if(!c.originalEntry||entryHash(c.originalEntry)!==c.parentHash)c.evidenceErrors.push('original-entry-hash-mismatch');c.evidenceErrors.push(...identityErrors(c.originalEntry,c.entry));}
   if(c.parentHash===null&&(!c.sourceEvidence||!hex(c.sourceEvidence.sha256)||c.sourceEvidence.entryHash!==c.entryHash))c.evidenceErrors.push('missing-independent-insertion-evidence');
-  if(c.priority==='common'&&(!targets.has(c.entry.id)||!commonMatch(c.entry,targets.get(c.entry.id))))c.evidenceErrors.push('common-target-mismatch');
+  if(c.priority==='common'&&(!targets.has(c.entry.id)||!commonMatch(c.entry,targets.get(c.entry.id),commonMeaningEquivalences,c)))c.evidenceErrors.push('common-target-mismatch');
   if(!grouped.has(c.entry.id))grouped.set(c.entry.id,[]);grouped.get(c.entry.id).push(c);
  }
  const rows=[],selections=[];
@@ -54,6 +58,7 @@ export function planRevisionInventory({canonicalEntries=[],protectedIds=[],candi
   if(current&&draftErrors(current).length){row.status='conflict';row.reason='canonical-not-valid-draft';rows.push(row);continue;}
   // Failed or unreviewed B may prove lineage A->B->D; only accepted/manual D can be selected.
   const eligible=all.filter(c=>['accepted','manual-proposal','rejected','reviewIncomplete'].includes(c.acceptance)&&!c.evidenceErrors.length);
+  const currentCommon=targets.has(id)&&current?eligible.filter(c=>c.priority==='common'&&c.acceptance==='accepted'&&c.entryHash===rootHash&&commonMatch(current,targets.get(id),commonMeaningEquivalences,c)):[];
   if(current&&eligible.some(c=>selectable(c)&&c.parentHash===null&&c.entryHash!==rootHash)){row.status='conflict';row.reason='generated-candidate-has-existing-canonical-without-revision-edge';rows.push(row);continue;}
   // Edges are hash-bound, never ordered by file name or timestamp. Record all strongest paths.
   const reached=new Map([[rootHash,{rank:0,paths:[[]]}]]);let changed=true;
@@ -74,7 +79,8 @@ export function planRevisionInventory({canonicalEntries=[],protectedIds=[],candi
    const acceptedPaths=v.paths.filter(p=>selectable(p.at(-1))),acceptanceEvidence=eligible.filter(c=>c.acceptance==='accepted'&&c.parentHash===hash&&c.entryHash===hash);
    return [hash,{...v,paths:acceptedPaths.length?acceptedPaths:acceptanceEvidence.length?v.paths:[],acceptanceEvidence}];
   }).filter(([,v])=>v.paths.length);
-  if(targets.has(id))possible=possible.filter(([,v])=>v.rank===priority.common&&commonMatch(v.paths[0].at(-1).entry,targets.get(id)));
+  if(targets.has(id))possible=possible.filter(([,v])=>v.rank===priority.common&&commonMatch(v.paths[0].at(-1).entry,targets.get(id),commonMeaningEquivalences,v.paths[0].at(-1)));
+  if(!possible.length&&currentCommon.length){row.status='already-current-common';row.selectedHash=rootHash;row.priority='common';row.acceptanceEvidence=currentCommon.map(c=>({candidateKey:c.candidateKey,entryHash:c.entryHash,evidence:c.evidence}));rows.push(row);continue;}
   if(!possible.length){row.status=targets.has(id)?'awaiting-common-revision':all.some(c=>c.evidenceErrors.length)?'evidence-unassessed':'no-accepted-revision';rows.push(row);continue;}
   const maxRank=Math.max(...possible.map(([,v])=>v.rank));possible=possible.filter(([,v])=>v.rank===maxRank);
   if(maxRank<priority.manual&&all.some(c=>c.priority==='manual'&&c.evidenceErrors.length)){row.status='awaiting-manual-evidence';rows.push(row);continue;}
@@ -89,7 +95,7 @@ export function planRevisionInventory({canonicalEntries=[],protectedIds=[],candi
   selections.push({id,entry:clone(selected.entry),originalEntryHash:rootHash,newEntryHash:hash,expectedAbsent:!current,targetFile:owner[0]?.file,sourceEvidence:!current?chain[0].sourceEvidence:null,chain:row.chain});rows.push(row);
  }
  const count=key=>rows.filter(r=>r.status===key).length;
- return {schema:1,kind:'offline-draft-revision-inventory',humanReviewed:false,publicationApproved:false,applied:false,policy:{selection:'explicit common targets > frozen manual proposals > generic revisions; descendants require exact hash edges; equal-priority branches conflict',acceptance:'Only accepted or frozen-manual endpoints; rejected/reviewIncomplete intermediate versions prove lineage only. Machine acceptance and agent proposals are never human review.',noTimestampSelection:true},counts:{entries:rows.length,candidates:candidates.length,accepted:candidates.filter(c=>c.acceptance==='accepted').length,rejected:candidates.filter(c=>c.acceptance==='rejected').length,reviewIncomplete:candidates.filter(c=>c.acceptance==='reviewIncomplete').length,manualProposals:candidates.filter(c=>c.acceptance==='manual-proposal').length,proposedChanges:selections.length,conflicts:count('conflict'),protected:count('protected'),awaitingCommon:count('awaiting-common-revision'),awaitingManual:count('awaiting-manual-evidence'),evidenceUnassessed:count('evidence-unassessed')},entries:rows,selections};
+ return {schema:1,kind:'offline-draft-revision-inventory',humanReviewed:false,publicationApproved:false,applied:false,policy:{selection:'explicit common targets > frozen manual proposals > generic revisions; descendants require exact hash edges; equal-priority branches conflict',acceptance:'Only accepted or frozen-manual endpoints; rejected/reviewIncomplete intermediate versions prove lineage only. Machine acceptance and agent proposals are never human review.',noTimestampSelection:true},counts:{entries:rows.length,candidates:candidates.length,accepted:candidates.filter(c=>c.acceptance==='accepted').length,rejected:candidates.filter(c=>c.acceptance==='rejected').length,reviewIncomplete:candidates.filter(c=>c.acceptance==='reviewIncomplete').length,manualProposals:candidates.filter(c=>c.acceptance==='manual-proposal').length,proposedChanges:selections.length,conflicts:count('conflict'),protected:count('protected'),alreadyCurrentCommon:count('already-current-common'),awaitingCommon:count('awaiting-common-revision'),awaitingManual:count('awaiting-manual-evidence'),evidenceUnassessed:count('evidence-unassessed')},entries:rows,selections};
 }
 
 export const SECONDARY_QUEUE_FILES={
@@ -120,7 +126,7 @@ function expectedItems(stage,queue,common,commonFile,manifest){
 }
 
 /** Snapshot completed chunks; writes a new .local planning directory, never any input. */
-export function main({root=PROJECT,jobDir='.local/vocabulary-openai/full-20261203',outDir,commonTargetsFile='.local/vocabulary-openai/common-sense-production-targets.json',queueFiles={},insertionTargetFile='content/drafts/openai-final-revision-insertions-20261203.json'}={}){
+export function main({root=PROJECT,jobDir='.local/vocabulary-openai/full-20261203',outDir,commonTargetsFile='.local/vocabulary-openai/common-sense-production-targets.json',commonMeaningEquivalencesFile,queueFiles={},insertionTargetFile='content/drafts/openai-final-revision-insertions-20261203.json'}={}){
  root=fs.realpathSync(root);outDir??='.local/vocabulary-openai/draft-revision-inventory-'+new Date().toISOString().replace(/[:.]/g,'-');
  if(!outDir.startsWith('.local/'))throw new Error('规划输出仅允许新的.local目录');const output=projectPath(root,outDir);if(fs.existsSync(output))throw new Error('输出目录已存在，拒绝覆盖');
  if(!insertionTargetFile.startsWith('content/drafts/')||!insertionTargetFile.endsWith('.json'))throw new Error('插入目标必须在content/drafts');projectPath(root,insertionTargetFile);
@@ -133,6 +139,28 @@ export function main({root=PROJECT,jobDir='.local/vocabulary-openai/full-2026120
  for(const file of wordFiles)for(const entry of read(file))protectedIds.push(entry.id,...list(entry.senses).map(s=>s.id));
  if(fs.existsSync(projectPath(root,'content/published-ids.json')))protectedIds.push(...read('content/published-ids.json'));
  const common=fs.existsSync(projectPath(root,commonTargetsFile))?read(commonTargetsFile):{items:[]},candidates=[];
+ const commonMeaningEquivalences=[];
+ if(commonMeaningEquivalencesFile){
+  const document=read(commonMeaningEquivalencesFile),require=(ok,message)=>{if(!ok)throw new Error('Common meaning equivalence: '+message);};
+  require(document.kind==='agent-editorial-common-meaning-equivalences'&&document.frozen===true&&document.humanReviewed===false&&document.publicationApproved===false&&Array.isArray(document.items),'unfrozen or invalid editorial document');
+  require(document.targetSource?.file===commonTargetsFile&&document.targetSource.sha256===snapshots.get(commonTargetsFile)?.sha256,'target source SHA/path mismatch');
+  const seen=new Set();
+  for(const row of document.items){
+   require(!seen.has(row.id),'duplicate target ID');seen.add(row.id);
+   const targets=list(common.items).filter(t=>t.id===row.id),target=targets[0];require(targets.length===1&&objectHash(target)===row.targetHash,'target hash mismatch');
+   require(row.agentEditorialDecision==='same-selected-common-sense'&&row.humanReviewed===false&&row.publicationApproved===false,'unapproved editorial row');
+   require(row.expected?.pos===target.pos&&row.expected?.meaning===target.meaning&&row.actual?.pos===target.pos&&typeof row.actual.meaning==='string','POS or expected meaning mismatch');
+   const source=row.sourceState;require(typeof source?.file==='string'&&hex(source.sha256)&&typeof source.recordId==='string','missing accepted-state binding');
+   const statePath=projectPath(root,source.file);require(!fs.existsSync(statePath+'.lock')&&!fs.existsSync(path.join(path.dirname(statePath),'state.lock')),'source state is locked');
+   const state=read(source.file);require(snapshots.get(source.file).sha256===source.sha256,'source state SHA mismatch');
+   require(state.kind==='compact-openai-vocabulary'&&state.lastRun?.stopped===null&&state.humanReviewed===false&&state.publicationApproved===false,'source state not completed');
+   const accepted=list(state.accepted).filter(r=>r.entry?.id===row.id),record=state.records?.[source.recordId],entry=accepted[0]?.entry;
+   require(accepted.length===1&&!list(state.rejected).some(r=>r.entry?.id===row.id)&&accepted[0].entryHash===row.entryHash&&entryHash(entry)===row.entryHash,'accepted entry hash mismatch');
+   require(record?.status==='complete'&&list(record.ids).filter(id=>id===row.id).length===1&&list(record.normalizedEntries).filter(e=>e.id===row.id&&entryHash(e)===row.entryHash).length===1,'accepted record binding mismatch');
+   require(!draftErrors(entry).length&&entry.word===target.word&&entry.senses.length===1&&entry.senses[0].pos===row.actual.pos&&entry.senses[0].meaning===row.actual.meaning,'actual accepted meaning mismatch');
+   commonMeaningEquivalences.push({...clone(row),verified:true,proof:evidence(commonMeaningEquivalencesFile)});
+  }
+ }
  // Known frozen manual proposals have independent per-entry original/new hashes and bound sources.
  for(const file of proposalFiles.filter(name=>MANUAL_FILES.has(path.posix.basename(name)))){
   coveredProposals.add(file);const entries=read(file),auditFile='content/quality/'+path.posix.basename(file),baseErrors=[];let audit;
@@ -199,7 +227,8 @@ export function main({root=PROJECT,jobDir='.local/vocabulary-openai/full-2026120
   }
  }
  for(const file of proposalFiles.filter(file=>!coveredProposals.has(file)))for(const [i,entry]of list(read(file)).entries())candidates.push({candidateKey:file+'#'+i,entry,parentHash:null,priority:'generic',acceptance:'reviewIncomplete',evidenceErrors:['proposal-has-no-completed-state-or-frozen-audit'],evidence:{proposal:evidence(file)}});
- const report=planRevisionInventory({canonicalEntries,protectedIds,candidates,commonTargets:list(common.items)}),selections=report.selections;delete report.selections;
+ const report=planRevisionInventory({canonicalEntries,protectedIds,candidates,commonTargets:list(common.items),commonMeaningEquivalences}),selections=report.selections;delete report.selections;
+ if(commonMeaningEquivalencesFile)report.commonMeaningEquivalences={source:evidence(commonMeaningEquivalencesFile),verifiedMappings:commonMeaningEquivalences.map(row=>({id:row.id,targetHash:row.targetHash,entryHash:row.entryHash,sourceState:row.sourceState})),scope:'Target matching only; acceptance, priority and source content are unchanged.'};
  report.snapshot={createdAt:new Date().toISOString(),jobDir,dispatchMayBeActive:true,onlyCompletedUnlockedChunks:true,commonTargets:snapshots.has(commonTargetsFile)?evidence(commonTargetsFile):null,inputFiles:[...snapshots].map(([file,s])=>({file,sha256:s.sha256,mutableSummary:s.mutable}))};report.chunks=chunkInventory;report.skipped=skipped;report.sourceIssues=issues;
  const proposalFile=outDir+'/selected-proposals.json',manifest={schema:1,kind:'draft-revision-change-draft',humanReviewed:false,publicationApproved:false,applied:false,changes:selections.map(s=>({id:s.id,targetFile:s.targetFile??insertionTargetFile,proposalFile,originalEntryHash:s.originalEntryHash,newEntryHash:s.newEntryHash,expectedAbsent:s.expectedAbsent,...s.expectedAbsent&&{sourceEvidence:s.sourceEvidence}}))};
  const verify=()=>{
@@ -221,7 +250,7 @@ export function main({root=PROJECT,jobDir='.local/vocabulary-openai/full-2026120
  return {outDir,counts:report.counts,changes:manifest.changes.length,sourceIssues:issues.length,skipped:skipped.length,humanReviewed:false,publicationApproved:false,applied:false};
 }
 export function parseRevisionInventoryArgs(argv){
- const options={},names={'--root':'root','--job-dir':'jobDir','--out-dir':'outDir','--common-targets-file':'commonTargetsFile','--insertion-target-file':'insertionTargetFile'};
+ const options={},names={'--root':'root','--job-dir':'jobDir','--out-dir':'outDir','--common-targets-file':'commonTargetsFile','--common-meaning-equivalences-file':'commonMeaningEquivalencesFile','--insertion-target-file':'insertionTargetFile'};
  for(let i=0;i<argv.length;i++){const key=names[argv[i]],value=argv[++i];if(!key||!value)throw new Error('使用 --out-dir <新的.local目录> [--job-dir ...] [--common-targets-file ...]');options[key]=value;}return options;
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))try{console.log(JSON.stringify(main(parseRevisionInventoryArgs(process.argv.slice(2))),null,2));}catch(error){console.error(error.message);process.exitCode=1;}
