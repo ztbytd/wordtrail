@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createSpeechController} from '../client/audio.mjs';
+import {NORMAL_SPEECH_RATE,SLOW_SPEECH_RATE,selectEnglishVoice} from '../client/speech-options.mjs';
 
 const EN={lang:'en-US',name:'English'},ZH={lang:'zh-CN',name:'Chinese'};
 class Utterance{constructor(text){this.text=text;}}
@@ -29,6 +30,49 @@ test('English playback uses the requested text/rate and only a normal listening 
 });
 test('ordinary pronunciation never counts as completed listening',t=>{
  const x=setup(t);x.controller.speak('attend');x.utterances[0].onend();assert.equal(x.played.length,0);
+});
+
+test('normal and slow replay send clearly different rates while keeping the same selected English voice',t=>{
+ const natural={lang:'en-US',name:'Microsoft Aria Online (Natural)',voiceURI:'aria'};
+ const plain={lang:'en-US',name:'Microsoft David',default:true,voiceURI:'david'};
+ const x=setup(t,{voiceList:[{lang:'en-IN',name:'First English'},plain,natural]});
+ x.controller.speak('lecture');
+ const oldEnd=x.utterances[0].onend;
+ x.controller.speak('lecture',{rate:SLOW_SPEECH_RATE,questionAudio:true,context:{runId:'slow',index:0}});
+ oldEnd();assert.equal(x.played.length,0);
+ x.setVoices([natural,plain,{lang:'en-IN',name:'First English'}]);
+ x.controller.speak('lecture',{rate:NORMAL_SPEECH_RATE});
+ assert.deepEqual(x.utterances.map(u=>u.rate),[1,.55,1]);
+ assert(x.utterances.every(u=>u.voice===natural));
+ assert.equal(x.played.length,0);
+});
+
+test('voice selection uses standard locale, reported quality and stable identity rather than list order',()=>{
+ const indian={lang:'en-IN',name:'English',default:true};
+ const british={lang:'en-GB',name:'British English'};
+ const high={lang:'en_US',name:'Z high quality',voiceURI:'us-high',quality:500};
+ const low={lang:'en-US',name:'Google US English Natural',default:true,quality:100};
+ const voices=[indian,british,low,ZH,high];
+ assert.equal(selectEnglishVoice(voices),high);
+ assert.equal(selectEnglishVoice([...voices].reverse()),high);
+ assert.equal(voices[0],indian);
+ const alpha={lang:'en-US',name:'A English',voiceURI:'a'},zulu={lang:'en-US',name:'Z English',voiceURI:'z'};
+ assert.equal(selectEnglishVoice([zulu,alpha]),alpha);
+ assert.equal(selectEnglishVoice([alpha,zulu]),alpha);
+});
+
+test('voice selection prefers natural browser voices and retains English fallbacks',()=>{
+ const standard={lang:'en-US',name:'Microsoft David',default:true};
+ const google={lang:'en-US',name:'Google US English'};
+ const neural={lang:'en-US',name:'Microsoft Jenny Online (Natural)'};
+ assert.equal(selectEnglishVoice([standard,google,neural]),neural);
+ assert.equal(selectEnglishVoice([standard,google]),google);
+ const british={lang:'en-GB',name:'British English'},generic={lang:'en',name:'English'},australian={lang:'en-AU',name:'Australian English'};
+ assert.equal(selectEnglishVoice([ZH,generic,australian,british]),british);
+ assert.equal(selectEnglishVoice([australian,generic]),generic);
+ assert.equal(selectEnglishVoice([ZH,australian]),australian);
+ assert.equal(selectEnglishVoice([ZH]),undefined);
+ assert.equal(selectEnglishVoice(null),undefined);
 });
 test('stop cancels playback and late end/error callbacks cannot change state or evidence',t=>{
  const x=setup(t);x.controller.speak('old',{questionAudio:true,context:{runId:'old',index:0}});

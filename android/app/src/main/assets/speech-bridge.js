@@ -82,7 +82,9 @@
       const next = Array.isArray(message.voices) ? message.voices.filter(voice =>
         voice && typeof voice.voiceURI === 'string' && /^en(?:[-_]|$)/i.test(voice.lang || '')
       ).map(voice => Object.freeze({voiceURI: voice.voiceURI, name: String(voice.name || voice.voiceURI),
-        lang: String(voice.lang), localService: !!voice.localService, default: !!voice.default})) : [];
+        lang: String(voice.lang), localService: !!voice.localService, default: !!voice.default,
+        quality: Number.isFinite(voice.quality) ? Math.max(0, Math.min(500, voice.quality)) : 0,
+        latency: Number.isFinite(voice.latency) ? Math.max(0, Math.min(500, voice.latency)) : 0})) : [];
       if (JSON.stringify(next) !== JSON.stringify(available)) { available = next; dispatch(synth, 'voiceschanged'); }
       return;
     }

@@ -1,7 +1,7 @@
 // Onboarding and word book library pages. Moved verbatim from app.mjs; dependencies arrive through ctx.
 import {NEW_WORD_GOALS} from '../../shared/core.mjs';
 export function createLibraryPages(ctx){
-const {C,Search,book,button,chooseBook,cover,go,h,icon,localAuth,openAuth,primary,s,startDirect,startPlacement,state,textButton}=ctx;
+const {C,Search,book,button,chooseBook,cover,go,guestProgressNotice,h,icon,primary,s,startDirect,startPlacement,state,textButton}=ctx;
 function bookGroupRows(books,selected,onSelect){
  const groups=[...new Set(books.map(b=>b.category))];
  return groups.map(category=>h('section',{class:'book-group'},[
@@ -35,7 +35,8 @@ function onboarding(){return [
  h('div',{class:'welcome-copy'},[h('h1','选择词书')]),...bookGroupRows(C.books,s.bookChoice,id=>s.bookChoice=id),
  h('div',{class:'w2-section-head'},[h('h2','每日新词')]),
  h('div',{class:'goal-options'},NEW_WORD_GOALS.map(n=>button(n+' 个',()=>s.goalChoice=n,{class:['goal-button app-button',s.goalChoice===n?'is-selected':''],'aria-pressed':s.goalChoice===n}))),
- h('div',{class:'bottom-actions'},[primary('摸底找起点',startPlacement),button('直接开始学习',startDirect,{block:true}),localAuth?textButton('已有账户？登录',()=>openAuth()):null])
+ guestProgressNotice('onboarding'),
+ h('div',{class:'bottom-actions'},[primary('摸底找起点',startPlacement),button('直接开始学习',startDirect,{block:true})])
  ];}
 return {bookGroupRows,library,onboarding};
 }

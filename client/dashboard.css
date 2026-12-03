@@ -346,3 +346,17 @@
 .app-popup .exam-calendar .van-calendar__weekday{color:var(--w2-muted);font-size:12px}
 .app-popup .exam-calendar .van-calendar__footer{padding:10px 0 0}
 .app-popup .exam-calendar .van-calendar__confirm{margin:0;border-radius:11px;font-size:14px}
+
+/* Explain guest progress at the point of starting and saving a lesson. */
+#wordtrail-app .guest-progress-notice{display:flex;flex-direction:column;gap:12px;width:100%;padding:15px;border:1px solid var(--w2-line);border-radius:16px;background:var(--w2-surface)}
+#wordtrail-app .guest-progress-main{display:flex;align-items:flex-start;gap:10px}
+#wordtrail-app .guest-progress-copy{flex:1;min-width:0}
+#wordtrail-app .guest-progress-copy h2{font-size:14px;line-height:1.5;font-weight:600;color:var(--w2-ink)}
+#wordtrail-app .guest-progress-copy p{margin-top:4px;color:var(--w2-muted);font-size:13px;line-height:1.6}
+#wordtrail-app .guest-progress-actions{display:flex;align-items:center;gap:10px}
+#wordtrail-app .guest-progress-login.van-button{height:36px;padding:0 14px;border-radius:10px;font-size:13px;background:var(--w2-blue);border-color:var(--w2-blue);color:var(--w2-onblue)}
+#wordtrail-app .guest-progress-dismiss.van-button{height:36px;min-width:0;padding:0 4px;font-size:13px;white-space:nowrap}
+#wordtrail-app .learning-result:has(+ .guest-progress-notice){flex:0 0 auto;padding:28px 0 4px}
+#wordtrail-app .learner-identity.is-guest p{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.6}
+#wordtrail-app .learner-identity.is-guest .learner-login{flex:none;padding:0 12px;box-shadow:none}
+.app-popup .auth-benefit{font-size:13px;line-height:1.65;color:var(--w2-muted);text-align:left}
